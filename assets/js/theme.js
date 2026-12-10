@@ -19,6 +19,7 @@
     /* ---------- Calculator index for search ---------- */
     var CALCS = [
         ['Income Tax Calculator FY 2026-27', 'income-tax-calculator', 'Tax', 'itr new old regime slab salary'],
+        ['80C Tax-Saving Planner', '80c-tax-saving-calculator', 'Tax', '80c 80d nps elss tax saving investment deduction'],
         ['In-Hand Salary Calculator', 'salary-calculator', 'Salary', 'ctc take home net pay'],
         ['GST Calculator', 'gst-calculator', 'Tax', 'gst 2.0 cgst sgst igst'],
         ['HRA Calculator', 'hra-calculator', 'Salary', 'house rent allowance exemption'],

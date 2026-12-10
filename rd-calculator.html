@@ -49,7 +49,7 @@
                 "url": "https://anupammondal.in"
             },
             "datePublished": "2023-11-26T10:00:00+05:30",
-            "dateModified": "2023-11-29T14:20:00+05:30",
+            "dateModified": "2026-12-10T10:00:00+05:30",
             "publisher": {
                 "@type": "Organization",
                 "name": "Nivesguru"
@@ -385,6 +385,7 @@
                                     <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
                                     <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
                                     <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -710,11 +711,11 @@
             <div class="row">
                 <div class="col-lg-9 col-md-6 col-12">
                     <h2 class="h4 my-3">The formula used by the calculator is:</h2>
-                    <p class="lead fs-6">M = P [(1 + r/n)^(n*t) - 1]
-                        <br> Where: <br> A = maturity amount <br> P = principal amount (investment amount) <br> r =
-                        interest rate (in decimal) <br> n = compounding frequency (annually, semi-annually, quarterly,
-                        or monthly)
-                        <br> t = tenure of the investment (in years)
+                    <p class="lead fs-6">M = R × [(1 + i)<sup>n</sup> − 1] ÷ [1 − (1 + i)<sup>−1/3</sup>]
+                        <br> Where: <br> M = maturity amount <br> R = monthly instalment
+                        <br> i = yearly interest rate ÷ 400 (banks compound RD interest every quarter)
+                        <br> n = number of quarters (tenure in years × 4)
+                        <br> Example: ₹10,000 a month for 5 years at 7% grows to about ₹7,19,328.
                     </p>
                 </div>
                 <!-- <div class="col-lg-3 col-md-6 col-12"></div> -->
@@ -730,11 +731,7 @@
             <div class="row">
                 <div class="col-12">
                     <h2 class="h4 mb-3">Tax benefits on Recurring Deposit / RD investments </h2>
-                    <p class="lead fs-6">You can get tax exemption on your recurring deposit account interest upto
-                        ₹10,000 under the ACT of under section 80TTA of the Income Tax Act of India. You can deposit
-                        minimum ₹25 per month and maximum ₹1 lakh per month, tenure could be maximum 10 years. No tax
-                        exemption could be availed by owner of the account for recurring deposit. Premature withdrawal
-                        possible in recurring deposit and need to pay fine for it or abnormal interest amount.</p>
+                    <p class="lead fs-6">RD interest is fully taxable at your income-tax slab rate. Banks deduct TDS when interest on all your deposits with them crosses ₹50,000 in a year (₹1 lakh for senior citizens). The ₹10,000 deduction under Section 80TTA applies only to savings-account interest, not to RD. Senior citizens can instead claim up to ₹50,000 under Section 80TTB on interest from deposits, including RD (old tax regime only). Most banks accept RD instalments from ₹100 a month for 6 months to 10 years, and allow premature closure with a small interest penalty.</p>
                 </div>
             </div>
         </div>
@@ -820,6 +817,7 @@
                                 <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                             </ul>
                         </div>
                     </div>
@@ -979,7 +977,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-Sponserd -
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team

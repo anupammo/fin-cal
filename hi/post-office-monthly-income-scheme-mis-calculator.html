@@ -1145,7 +1145,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-Sponserd -
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -1178,7 +1178,7 @@
             let fdtoti = document.getElementById("fd_toti").value;
             let fdroi = document.getElementById("fd_roi").value;
             let fdidur = document.getElementById("fd_idur").value;
-            let toti = ((fdtoti * fdroi * fdidur) / 100);
+            let toti = ((fdtoti * fdroi * fdidur) / 100); // MIS pays interest out monthly: no compounding
             let pmincome = (Math.round(toti / 60));
             document.getElementById("pm_income").innerHTML = pmincome;
             // console.log(Math.round(toti / 60));

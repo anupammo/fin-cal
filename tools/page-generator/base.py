@@ -16,6 +16,7 @@ STYLE = TPL[TPL.index('<meta name="msapplication-TileColor"'):TPL.index('</head>
 STYLE = re.sub(r'\s*<link rel="canonical"[^>]*>', '', STYLE)
 NAV = TPL[TPL.index('<body>'):TPL.index('<div class="container py-5">')]
 LINKS_FOOTER = TPL[TPL.index('<section class="internal-links'):TPL.index('</footer>') + len('</footer>')]
+LINKS_FOOTER = re.sub(r'(&copy;?|©)(\s*)20\d\d', lambda m: m.group(1) + m.group(2) + TODAY[:4], LINKS_FOOTER)
 BOOTSTRAP_JS = '''    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
         crossorigin="anonymous"></script>

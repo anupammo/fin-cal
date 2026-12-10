@@ -803,7 +803,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-Sponserd -
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -841,7 +841,7 @@
             let fdroi = document.getElementById("scroll_ri").value;
             let fdidur = document.getElementById("scroll_tm").value;
 
-            let toti = ((fdtoti * fdroi * fdidur) / 100);
+            let toti = Math.round(fdtoti * (Math.pow(1 + fdroi / 400, 4 * fdidur) - 1)); // quarterly compounding, as banks do for cumulative FDs
             let mamnt = (parseInt(toti) + parseInt(fdtoti));
             // document.getElementById("inte").innerHTML = toti;
             // document.getElementById("mval").innerHTML = mamnt;

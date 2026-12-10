@@ -127,6 +127,7 @@
                                     <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
                                     <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
                                     <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -577,6 +578,7 @@
                                 <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                             </ul>
                         </div>
                     </div>
@@ -736,7 +738,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-Sponserd -
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -769,7 +771,7 @@
             let fdtoti = document.getElementById("fd_toti").value;
             let fdroi = document.getElementById("fd_roi").value;
             let fdidur = document.getElementById("fd_idur").value;
-            let toti = ((fdtoti * fdroi * fdidur) / 100);
+            let toti = Math.round(fdtoti * (Math.pow(1 + fdroi / 400, 4 * fdidur) - 1)); // quarterly compounding, as banks do for cumulative FDs
             let mamnt = (parseInt(toti) + parseInt(fdtoti));
             let xtinv = (mamnt - toti);
             // document.getElementById("inte").innerHTML = "interest earned : ₹" + toti;

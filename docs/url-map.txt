@@ -1,5 +1,6 @@
 /
 /404
+/80c-tax-saving-calculator
 /about-us
 /apy-calculator
 /bank-balance-check

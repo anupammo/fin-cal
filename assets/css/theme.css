@@ -565,3 +565,7 @@ ins.adsbygoogle { margin: 1.5rem auto; }
 #flows input { min-width: 0; width: 100%; padding-left: .5rem; padding-right: .5rem; }
 #flows td { padding-left: .2rem; padding-right: .2rem; }
 #flows .btn { padding: .35rem .55rem; }
+
+/* Calculator cards: grow with their results (h-100 alone fixed the height before results were filled in) */
+header .card.h-100 { height: auto !important; min-height: 100%; }
+@media (max-width: 575.98px) { .ng-best::after { position: static; display: block; margin-top: .2rem; } }

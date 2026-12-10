@@ -530,13 +530,13 @@
                 <div class="col-lg-9 col-md-6 col-12">
                     <h2 class="h4 my-3">एसबीआई एसबी कैलकुलेटर द्वारा उपयोग किया जाने वाला सूत्र है:
                     </h2>
-                    <p class="lead fs-6">ए = पी एक्स (1 + आर/एन)^(एन*टी)
+                    <p class="lead fs-6">A = P × (1 + r/n)<sup>n × t</sup>
                         <br> जहां:
-                        <br> ए = परिपक्वता राशि
-                        <br> पी = मूल राशि (निवेश राशि)
-                        <br> आर = ब्याज दर (दशमलव में)
-                        <br> एन = चक्रवृद्धि आवृत्ति (वार्षिक, अर्ध-वार्षिक, त्रैमासिक, या मासिक)
-                        <br> t = निवेश की अवधि (वर्षों में)
+                        <br> A = परिपक्वता राशि
+                        <br> P = मूल राशि (निवेश राशि)
+                        <br> r = वार्षिक ब्याज दर ÷ 100
+                        <br> n = साल में कितनी बार ब्याज जुड़ता है (बैंक तिमाही जोड़ते हैं, यानी n = 4)
+                        <br> t = अवधि (वर्षों में)
                     </p>
                     <div class="my-4">
                         <a href="#calculator" title="State Bank of India (SBI) SB कैलकुलेटर"
@@ -821,7 +821,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-Sponserd -
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -854,7 +854,7 @@
             let fdtoti = document.getElementById("fd_toti").value;
             let fdroi = document.getElementById("fd_roi").value;
             let fdidur = document.getElementById("fd_idur").value;
-            let toti = ((fdtoti * fdroi * fdidur) / 100);
+            let toti = Math.round(fdtoti * (Math.pow(1 + fdroi / 400, 4 * fdidur) - 1)); // quarterly compounding, as banks do for cumulative FDs
             let mamnt = (parseInt(toti) + parseInt(fdtoti));
             // document.getElementById("inte").innerHTML = toti;
             // document.getElementById("mval").innerHTML = mamnt;
