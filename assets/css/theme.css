@@ -569,3 +569,5 @@ ins.adsbygoogle { margin: 1.5rem auto; }
 /* Calculator cards: grow with their results (h-100 alone fixed the height before results were filled in) */
 header .card.h-100 { height: auto !important; min-height: 100%; }
 @media (max-width: 575.98px) { .ng-best::after { position: static; display: block; margin-top: .2rem; } }
+:lang(hi) .ng-best::after { content: "कम टैक्स"; }
+:lang(bn) .ng-best::after { content: "কম কর"; }

@@ -148,6 +148,7 @@ faqs = [
 ]
 
 PAGE = dict(
+    alternates=['en', 'hi'],
     slug='80c-tax-saving-calculator',
     title='80C Calculator FY 2026-27: Tax-Saving Planner | Nivesguru',
     description='Plan your 80C, 80D and NPS tax saving for FY 2026-27. See how much of the ₹1.5 lakh limit you have used, what more would save, and old vs new regime tax.',

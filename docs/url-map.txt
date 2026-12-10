@@ -67,6 +67,7 @@
 /gst-calculator
 /hdu16dvs7z7j2wf1um4dj8md16j4v0
 /hi/
+/hi/80c-tax-saving-calculator
 /hi/about-us
 /hi/apy-calculator
 /hi/bank-balance-check
@@ -81,6 +82,7 @@
 /hi/emi-calculator-online
 /hi/faq-page
 /hi/fixed-deposit-fd-calculator
+/hi/income-tax-calculator
 /hi/inflation-calculator-india
 /hi/kvp-calculator
 /hi/lumpsum-calculator-online

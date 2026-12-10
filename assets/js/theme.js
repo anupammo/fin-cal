@@ -20,6 +20,8 @@
     var CALCS = [
         ['Income Tax Calculator FY 2026-27', 'income-tax-calculator', 'Tax', 'itr new old regime slab salary'],
         ['80C Tax-Saving Planner', '80c-tax-saving-calculator', 'Tax', '80c 80d nps elss tax saving investment deduction'],
+        ['इनकम टैक्स कैलकुलेटर (हिंदी)', 'hi/income-tax-calculator', 'Tax', 'income tax hindi aaykar'],
+        ['80C टैक्स बचत प्लानर (हिंदी)', 'hi/80c-tax-saving-calculator', 'Tax', '80c hindi tax saving'],
         ['In-Hand Salary Calculator', 'salary-calculator', 'Salary', 'ctc take home net pay'],
         ['GST Calculator', 'gst-calculator', 'Tax', 'gst 2.0 cgst sgst igst'],
         ['HRA Calculator', 'hra-calculator', 'Salary', 'house rent allowance exemption'],

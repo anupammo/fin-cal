@@ -58,6 +58,11 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 - [x] **Layout bug:** results overflowed their card on salary, EPF, home loan, XIRR (desktop and phone). Fixed in theme.css.
 - [x] **New: 80C Tax-Saving Planner** for the Jan–Mar rush (80C/80D/NPS, old vs new regime, what the remaining room really saves).
 
+### Batch 4 — 10 Dec 2026 (Hindi)
+- [x] Hindi income tax calculator (`/hi/income-tax-calculator`) and Hindi 80C planner (`/hi/80c-tax-saving-calculator`), written in natural Hindi, linked both ways with the English pages (hreflang + language switcher), added to all Hindi menus, the Hindi homepage, sitemaps and search.
+- [x] Page generator supports Hindi (`lang='hi'`); "Lower tax" badge localized.
+- [x] Scheduled: small-savings rate update on 1 Jan 2027, Budget update on 1 Feb 2027.
+
 ### Still to fix
 - Hindi/Bengali versions of the 10 new calculators and the rebuilt income tax/GST pages.
 
