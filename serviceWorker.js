@@ -5,7 +5,7 @@
  * - Money Hub: daily check-in reminder via Periodic Background Sync (where supported) and notification clicks.
  * Bump VERSION whenever cached assets change in a way that must reach users at once.
  */
-const VERSION = 'ng-v2-2026-12-11';
+const VERSION = 'ng-v2-2026-12-11b';
 const STATIC = VERSION + '-static';
 const PAGES = VERSION + '-pages';
 const CORE = [

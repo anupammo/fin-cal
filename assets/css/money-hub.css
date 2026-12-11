@@ -168,3 +168,69 @@
     .hub-habit.on .hub-tick, .hub-toast { animation: none; }
     .hub-bar span, .hub-ring-fg { transition: none; }
 }
+
+/* ---------- profile ---------- */
+.hub-h { font-size: 1.15rem; font-weight: 750; color: var(--ng-heading); margin: 1.6rem 0 .8rem; }
+.hub-tag { display: inline-block; font-size: .72rem; font-weight: 650; padding: .08rem .5rem; border-radius: 999px; background: var(--ng-surface-3); color: var(--ng-text); white-space: nowrap; }
+.hub-tag.good { background: var(--ng-green-soft); color: var(--ng-green); }
+.hub-tag.warn { background: #fff1d6; color: #9a5b00; }
+.hub-tag.bad { background: #ffe3ec; color: #c21d56; }
+[data-bs-theme="dark"] .hub-tag.warn { background: rgba(242,165,12,.16); color: #ffcf6e; }
+[data-bs-theme="dark"] .hub-tag.bad { background: rgba(229,57,122,.18); color: #ff8fb6; }
+.hub-mtags { display: flex; flex-wrap: wrap; gap: .35rem; }
+.hub-secchips { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 172px), 1fr)); gap: .5rem; }
+.hub-secchip { display: flex; align-items: center; gap: .5rem; padding: .5rem .65rem; border-radius: 14px; border: 1px dashed var(--ng-border-strong); background: var(--ng-surface-2); color: var(--ng-text); font-size: .85rem; font-weight: 600; text-align: left; cursor: pointer; transition: transform .12s var(--ng-ease), border-color .15s; }
+.hub-secchip:hover { border-color: var(--ng-primary); transform: translateY(-1px); }
+.hub-secchip span { flex: 1; min-width: 0; overflow-wrap: normal; word-break: normal; }
+.hub-secchip em { white-space: nowrap; }
+.hub-secchip em { font-style: normal; font-size: .72rem; font-weight: 700; color: #b26a00; }
+.hub-secchip.on { border-style: solid; border-color: color-mix(in srgb, var(--ng-green) 40%, transparent); background: var(--ng-green-soft); }
+.hub-secchip.on em { color: var(--ng-green); }
+.hub-break { list-style: none; padding: 0; margin: 0; }
+.hub-break li { display: grid; grid-template-columns: auto 1fr auto; column-gap: .6rem; align-items: center; padding: .4rem 0; border-bottom: 1px solid var(--ng-border); font-size: .9rem; }
+.hub-break li:last-child { border-bottom: 0; }
+.hub-break li b { font-variant-numeric: tabular-nums; color: var(--ng-heading); text-align: right; }
+.hub-break li small { grid-column: 2 / 4; text-align: right; color: var(--ng-muted); font-size: .74rem; margin-top: -.2rem; }
+.hub-stack { display: flex; height: 14px; border-radius: 999px; overflow: hidden; background: var(--ng-surface-3); }
+.hub-stack span { display: block; height: 100%; }
+.hub-legend { list-style: none; padding: 0; margin: .5rem 0 0; display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .82rem; }
+.hub-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: .35rem; vertical-align: -1px; }
+.hub-privacy { background: linear-gradient(135deg, var(--ng-green-soft), var(--ng-surface) 70%) !important; }
+.hub-addcard { display: grid; place-items: center; min-height: 120px; border-style: dashed !important; }
+.hub-sec .hub-card-h .btn { flex: none; }
+.hub-items { list-style: none; padding: 0; margin: 0; display: grid; gap: .45rem; }
+.hub-item { width: 100%; display: flex; align-items: center; gap: .65rem; text-align: left; padding: .55rem .7rem; border-radius: 14px; border: 1px solid var(--ng-border); background: var(--ng-surface-2); color: var(--ng-text); cursor: pointer; transition: border-color .15s, transform .12s var(--ng-ease); }
+.hub-item:hover { border-color: var(--ng-primary); }
+.hub-item:active { transform: scale(.99); }
+.hub-item > svg { flex: none; }
+.hub-item-t { flex: 1; min-width: 0; }
+.hub-item-t b { display: block; font-size: .92rem; color: var(--ng-heading); font-weight: 650; }
+.hub-item-t small { display: block; font-size: .76rem; color: var(--ng-muted); line-height: 1.6; }
+.hub-item-a { text-align: right; flex: none; }
+.hub-item-a b { display: block; font-variant-numeric: tabular-nums; color: var(--ng-heading); }
+.hub-item-a small { font-size: .7rem; color: var(--ng-muted); }
+.hub-flash { animation: hub-flash 1.6s var(--ng-ease); }
+@keyframes hub-flash { 0%, 60% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--ng-primary) 45%, transparent); } 100% { box-shadow: var(--ng-shadow-sm); } }
+.hub-events { list-style: none; padding: 0; margin: 0; }
+.hub-events li { display: flex; align-items: center; gap: .6rem; padding: .45rem 0; border-bottom: 1px solid var(--ng-border); }
+.hub-events li:last-child { border-bottom: 0; }
+.hub-events li span { flex: 1; min-width: 0; }
+.hub-events li span b { display: block; font-size: .9rem; color: var(--ng-heading); font-weight: 600; }
+.hub-events li span small { color: var(--ng-muted); font-size: .76rem; }
+.hub-events li.soon span small { color: #c21d56; font-weight: 650; }
+.hub-nudge { background: linear-gradient(135deg, var(--ng-primary-soft), var(--ng-surface) 70%) !important; }
+.hub-fromprof { display: flex; gap: .7rem; align-items: center; padding: .7rem .9rem; margin-bottom: .8rem; border-radius: 14px; background: var(--ng-green-soft); }
+.hub-fromprof b { display: block; color: var(--ng-heading); font-size: .92rem; }
+.hub-fromprof small { color: var(--ng-muted); font-size: .8rem; }
+
+/* bottom sheet editor */
+html.hub-sheet-open { overflow: hidden; }
+.hub-sheet { position: fixed; inset: 0; z-index: 1070; display: flex; align-items: flex-end; justify-content: center; }
+.hub-sheet-bg { position: absolute; inset: 0; background: rgba(8, 12, 30, .45); backdrop-filter: blur(3px); animation: hub-fade .2s; }
+.hub-sheet-card { position: relative; width: min(100%, 640px); max-height: 92vh; overflow-y: auto; background: var(--ng-surface); border-radius: 26px 26px 0 0; padding: 1.25rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom)); box-shadow: var(--ng-shadow-lg); animation: hub-up .28s var(--ng-ease); }
+.hub-sheet-card h2 { font-size: 1.2rem; margin: 0; color: var(--ng-heading); font-weight: 750; }
+@media (min-width: 700px) { .hub-sheet { align-items: center; } .hub-sheet-card { border-radius: 26px; } }
+@keyframes hub-up { from { transform: translateY(40px); opacity: 0; } }
+@keyframes hub-fade { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .hub-sheet-card, .hub-sheet-bg, .hub-flash { animation: none; } }
+@media (max-width: 640px) { .hub-secchips { grid-template-columns: 1fr 1fr; } .hub-secchip { font-size: .8rem; padding: .45rem .5rem; } .hub-secchip em { display: none; } }

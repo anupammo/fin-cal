@@ -1,4 +1,4 @@
-app_html = '''                        <link rel="stylesheet" href="/assets/css/money-hub.css?v=1">
+app_html = '''                        <link rel="stylesheet" href="/assets/css/money-hub.css?v=2">
                         <div id="hub" class="hub" aria-live="off">
                             <noscript><div class="card hub-card hub-noscript">The Money Hub needs JavaScript. Please enable it to build your family plan.</div></noscript>
                             <div class="hub-loading">Loading your Money Hub…</div>
@@ -31,6 +31,20 @@ content = '''                    <h2>What is the Family Money Hub?</h2>
                         education fund for children, regular income for parents above 60 and a retirement target. Each step
                         explains why it matters, how to do it and links to the right calculator.</p>
 
+                    <h2>A complete family money profile</h2>
+                    <p>For sharper advice, add the details in the <b>Profile</b> tab, one item at a time:</p>
+                    <ul>
+                        <li><b>Bank &amp; savings</b> – savings and salary accounts, FDs, RDs and cash, and which of them count as your emergency fund.</li>
+                        <li><b>Insurance</b> – health, term life, LIC/endowment and ULIP policies: who is covered, the cover, the premium and the next renewal date.</li>
+                        <li><b>Loans &amp; EMIs</b> – home, car, personal and education loans and credit card dues, with interest rate and EMI date.</li>
+                        <li><b>Investments</b> – mutual funds, stocks, EPF, PPF, NPS, gold, post office schemes and property.</li>
+                    </ul>
+                    <p>The hub then shows your savings breakdown, net worth and investment mix, and recommends next steps:
+                        who in the family has no health cover, which costly loan to prepay first, which low-cover policies to review,
+                        whether your equity share suits your age, and where nominees are missing. Premiums, EMIs and FD maturities due in the next
+                        30 days appear on the Today screen. Each completed profile section earns XP and badges.
+                        Never enter account numbers, policy numbers, passwords or OTPs — names and amounts are enough.</p>
+
                     <h2>Daily habits, streaks and rewards</h2>
                     <p>Money is built by small things done every day. Tick off a few habits — log your spending, stay within
                         today's budget, skip an impulse buy, read the money tip — to earn XP. Do at least one every day to keep
@@ -55,6 +69,8 @@ faqs = [
      'Yes. The Money Hub is completely free, needs no sign-up and has no hidden charges.'),
     ("Is my family's financial data safe?",
      "Your data never leaves your device. It is stored only in your browser's local storage, is not uploaded to any server and can be deleted at any time from the Rewards tab."),
+    ('Do I need to enter my bank account or policy numbers?',
+     'No, and you should not. The Money Hub only needs the bank or insurer name, the type of account or policy and the amounts. Never type account numbers, card numbers, passwords, PINs or OTPs into any app or website you do not fully trust.'),
     ('What is a good family money health score?',
      'A score of 60 or more is good and 80 or more is excellent. Most families start between 40 and 60 because health insurance, the emergency fund or term cover is short. Fixing those first raises the score quickly.'),
     ('How much emergency fund does a family need?',
@@ -78,7 +94,7 @@ PAGE = dict(
     basis='Guidance based on common financial-planning rules; limits as applicable for FY 2026-27',
     image='https://nivesguru.in/res/meta/money-hub.png',
     app_html=app_html,
-    scripts=['/assets/js/hub-icons.js?v=1', '/assets/js/hub-core.js?v=1', '/assets/js/money-hub.js?v=1'],
+    scripts=['/assets/js/hub-icons.js?v=2', '/assets/js/hub-core.js?v=2', '/assets/js/money-hub.js?v=2'],
     script='',
     form='', result='', content=content, faqs=faqs,
 )
