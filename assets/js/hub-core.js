@@ -39,6 +39,16 @@
         ['realestate', 'Property (other than your home)', 'other', 'realestate'], ['house', 'Your own home (market value)', 'other', 'home'],
         ['crypto', 'Crypto', 'other', 'equity'], ['other', 'Other investment', 'other', 'debt']
     ];
+    var INCOME_KINDS = [             // [id, label, passive?]
+        ['rent', 'Rent from property', true], ['pension', 'Pension / annuity', true], ['interest', 'Interest payouts (FD, MIS, SCSS)', true],
+        ['dividend', 'Dividends / SWP', true], ['business', 'Business income', false], ['freelance', 'Freelance / side work', false],
+        ['other', 'Other regular income', false]
+    ];
+    var GOAL_KINDS = [               // [id, label, icon, inflation %]
+        ['education', 'Child\'s education', 'cap', 10], ['wedding', 'Wedding', 'gift', 7], ['house', 'Buy a home', 'home', 7],
+        ['car', 'Car / bike', 'rocket', 5], ['travel', 'Family trip', 'star', 7], ['emergency', 'Big medical reserve', 'heart', 10],
+        ['early', 'Retire early', 'flame', 6], ['other', 'Other goal', 'target', 6]
+    ];
     var FREQS = [[12, 'Monthly'], [4, 'Quarterly'], [2, 'Half-yearly'], [1, 'Yearly']];
     function kind(list, id) { return list.filter(function (k) { return k[0] === id; })[0] || list[list.length - 1]; }
 
@@ -66,7 +76,7 @@
             v: 1, createdAt: today(), family: { name: '' }, members: [],
             expenses: {}, emi: 0, costlyDebt: 0, liquid: 0, investMonthly: 0, assets: {},
             termCover: 0, healthCover: 0,
-            accounts: [], policies: [], loans: [], holdings: [], flags: {},
+            accounts: [], policies: [], loans: [], holdings: [], incomes: [], goals: [], answers: {}, flags: {}, toolsUsed: {}, nudgeRead: {},
             log: [], checks: {}, xp: {}, badges: {}, done: {}, tipsRead: {},
             settings: { reminder: { enabled: false, hour: 20 } }
         };
@@ -89,7 +99,12 @@
     function totals(s) {
         var A = s.accounts || [], P = s.policies || [], L = s.loans || [], Hd = s.holdings || [], F = s.flags || {};
         var has = { accounts: A.length > 0, policies: P.length > 0, loans: L.length > 0, holdings: Hd.length > 0 };
-        var income = s.members.reduce(function (t, m) { return t + num(m.income); }, 0);
+        var salary = s.members.reduce(function (t, m) { return t + num(m.income); }, 0);
+        var monthlyOf = function (x) { return num(x.amount) * (num(x.freq) || 12) / 12; };
+        var IN = s.incomes || [];
+        var otherIncome = sum(IN, monthlyOf);
+        var passiveIncome = sum(IN.filter(function (x) { return kind(INCOME_KINDS, x.kind)[2]; }), monthlyOf);
+        var income = salary + otherIncome;
         var spend = EXPENSE_CATS.reduce(function (t, c) { return t + num(s.expenses[c[0]]); }, 0);
 
         var liquidAcc = sum(A.filter(function (a) { return a.emergency; }), 'balance');
@@ -128,7 +143,7 @@
         var earners = s.members.filter(function (m) { return num(m.income) > 0; }).length;
         var dependents = s.members.filter(function (m) { return !num(m.income); }).length;
         return {
-            has: has, income: income, spend: spend, emi: emi, surplus: surplus, invested: invested, assets: assets, alloc: alloc,
+            has: has, income: income, salary: salary, otherIncome: otherIncome, passiveIncome: passiveIncome, spend: spend, emi: emi, surplus: surplus, invested: invested, assets: assets, alloc: alloc,
             liquid: liquid, home: home, loanTotal: loanTotal, costlyDebt: costlyDebt,
             netWorth: invested + liquid + home - loanTotal, investMonthly: investMonthly,
             termCover: termCover, healthCover: healthCover, healthOwn: healthOwn, healthEmployer: healthEmployer,
@@ -331,7 +346,10 @@
             { id: 'policies', name: 'Insurance', icon: 'shield', xp: 75, done: (s.policies || []).length > 0 || !!F.noPolicies },
             { id: 'loans', name: 'Loans & EMIs', icon: 'receipt', xp: 75, done: (s.loans || []).length > 0 || !!F.noLoans },
             { id: 'holdings', name: 'Investments', icon: 'chart', xp: 75, done: (s.holdings || []).length > 0 || !!F.noHoldings },
-            { id: 'nominees', name: 'Nominees', icon: 'check', xp: 100, done: items.length >= 3 && items.every(function (x) { return x.nominee; }) }
+            { id: 'nominees', name: 'Nominees', icon: 'check', xp: 100, done: items.length >= 3 && items.every(function (x) { return x.nominee; }) },
+            { id: 'about', name: 'Money personality', icon: 'bulb', xp: 75, done: !!(s.answers && s.answers.job && s.answers.r5 && s.answers.retireAge) },
+            { id: 'incomes', name: 'Other income', icon: 'coin', xp: 50, done: (s.incomes || []).length > 0 || !!F.noIncomes },
+            { id: 'goals', name: 'Family goals', icon: 'target', xp: 75, done: (s.goals || []).length > 0 }
         ];
         var done = sections.filter(function (x) { return x.done; }).length;
         return { sections: sections, done: done, pct: done / sections.length };
@@ -472,6 +490,7 @@
 
     root.HubCore = {
         KEY: KEY, EXPENSE_CATS: EXPENSE_CATS, ASSETS: ASSETS, RELATIONS: RELATIONS, PILLARS: PILLARS, HABITS: HABITS,
+        INCOME_KINDS: INCOME_KINDS, GOAL_KINDS: GOAL_KINDS, selfAge: selfAge, lerp: lerp, clamp: clamp,
         ACCOUNT_KINDS: ACCOUNT_KINDS, POLICY_KINDS: POLICY_KINDS, LOAN_KINDS: LOAN_KINDS, HOLDING_KINDS: HOLDING_KINDS, FREQS: FREQS,
         kind: kind, covers: covers, isCostly: isCostly, profile: profile, upcoming: upcoming, addMonths: addMonths, memberLabel: memberLabel,
         BADGES: BADGES, TIPS: TIPS, LEVELS: LEVELS,

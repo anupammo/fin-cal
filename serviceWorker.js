@@ -2,10 +2,10 @@
  * - Pages: network first (always fresh), cached copy when offline, offline.html as last resort.
  * - Static files (CSS, JS, fonts, images): served from cache, refreshed in the background.
  * - Third-party requests (ads, analytics) are never touched.
- * - Money Hub: daily check-in reminder via Periodic Background Sync (where supported) and notification clicks.
+ * - Money Hub: smart notifications via Periodic Background Sync (where supported) and notification clicks.
  * Bump VERSION whenever cached assets change in a way that must reach users at once.
  */
-const VERSION = 'ng-v2-2026-12-11b';
+const VERSION = 'ng-v2-2026-12-12a';
 const STATIC = VERSION + '-static';
 const PAGES = VERSION + '-pages';
 const CORE = [
@@ -94,9 +94,51 @@ function readReminder() {
 function localDate(d) {
     return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 }
+/* Smart nudges: the page stores a snapshot of the hub in IndexedDB; the same planning code picks the message here. */
+try { importScripts('/assets/js/hub-core.js?v=3', '/assets/js/hub-tools.js?v=3'); } catch (e) { }
+function idbGet(key) {
+    return new Promise((resolve) => {
+        const rq = indexedDB.open('ng-hub', 1);
+        rq.onupgradeneeded = () => rq.result.createObjectStore('kv');
+        rq.onerror = () => resolve(null);
+        rq.onsuccess = () => {
+            try {
+                const g = rq.result.transaction('kv', 'readonly').objectStore('kv').get(key);
+                g.onsuccess = () => resolve(g.result || null);
+                g.onerror = () => resolve(null);
+            } catch (e) { resolve(null); }
+        };
+    });
+}
+function idbPut(key, value) {
+    return new Promise((resolve) => {
+        const rq = indexedDB.open('ng-hub', 1);
+        rq.onupgradeneeded = () => rq.result.createObjectStore('kv');
+        rq.onerror = () => resolve();
+        rq.onsuccess = () => {
+            try { const tx = rq.result.transaction('kv', 'readwrite'); tx.objectStore('kv').put(value, key); tx.oncomplete = () => resolve(); tx.onerror = () => resolve(); } catch (e) { resolve(); }
+        };
+    });
+}
 async function dailyNudge() {
-    const r = await readReminder();
     const now = new Date(), today = localDate(now);
+    const state = await idbGet('state');
+    if (state && self.HubCore && self.HubTools && state.members && state.members.length) {
+        const s = Object.assign(self.HubCore.blank(), state);
+        const sent = await idbGet('sent');
+        const list = sent && sent.date === today ? sent.list : [];
+        const n = self.HubTools.pickNotification(s, now, list);
+        if (!n) return;
+        list.push(n.id + '|' + n.slot);
+        await idbPut('sent', { date: today, list: list });
+        try {
+            await self.registration.showNotification(n.title, {
+                body: n.body, icon: '/android-icon-192x192.png', badge: '/maskable_icon_x96.png', tag: 'ng-nudge', data: { url: '/money-hub#' + (n.go || 'today') }
+            });
+        } catch (e) { /* permission withdrawn: the nudge still shows under the bell in the app */ }
+        return;
+    }
+    const r = await readReminder();           // fallback: plain daily check-in reminder
     if (!r || !r.enabled || now.getHours() < r.hour || r.checkedToday === today) return;
     const shown = await self.registration.getNotifications({ tag: 'ng-daily' });
     if (shown.length) return;
@@ -113,7 +155,9 @@ self.addEventListener('notificationclick', (event) => {
     const target = new URL((event.notification.data && event.notification.data.url) || '/money-hub', self.location.origin).href;
     event.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((list) => {
         for (const c of list) {
-            if (new URL(c.url).pathname.replace(/\.html$/, '') === '/money-hub' && 'focus' in c) return c.focus();
+            if (new URL(c.url).pathname.replace(/\.html$/, '') === '/money-hub' && 'focus' in c) {
+                return c.focus().then((w) => (w && w.navigate ? w.navigate(target) : w)).catch(() => c);
+            }
         }
         return self.clients.openWindow(target);
     }));

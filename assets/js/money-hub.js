@@ -1,12 +1,24 @@
 /*! Nivesguru Family Money Hub — UI. Depends on hub-core.js and hub-icons.js. Local-first: no data leaves the device. */
 (function () {
     'use strict';
-    var H = window.HubCore, I = window.NGIcon, root = document.getElementById('hub');
-    if (!H || !I || !root) return;
-    var s = H.load(), view = (location.hash || '#today').slice(1), wiz = null;
-    var VIEWS = [['today', 'Today', 'check'], ['plan', 'Plan', 'target'], ['health', 'Health', 'heart'], ['profile', 'Profile', 'family'], ['rewards', 'Rewards', 'trophy']];
-    if (view === 'family') view = 'profile';
-    if (!VIEWS.some(function (v) { return v[0] === view; })) view = 'today';
+    var H = window.HubCore, T = window.HubTools, I = window.NGIcon, root = document.getElementById('hub');
+    if (!H || !T || !I || !root) return;
+    var s = H.load(), view = 'today', tool = '', wiz = null;
+    var VIEWS = [['today', 'Today', 'check'], ['plan', 'Plan', 'target'], ['tools', 'Tools', 'rocket'], ['health', 'Health', 'heart'], ['profile', 'Profile', 'family'], ['rewards', 'Rewards', 'trophy']];
+    function route(h) {                // '#tools/retirement' -> view 'tools', tool 'retirement'
+        var parts = String(h || '').replace(/^#/, '').split('/'), v = parts[0] === 'family' ? 'profile' : parts[0];
+        if (!VIEWS.some(function (x) { return x[0] === v; })) return ['today', ''];
+        return [v, v === 'tools' ? (parts[1] || '') : ''];
+    }
+    (function () { var r = route(location.hash); view = r[0]; tool = r[1]; })();
+    function go(h) {
+        var r = route(h); view = r[0]; tool = r[1];
+        history.replaceState(null, '', '#' + view + (tool ? '/' + tool : ''));
+        if (tool) useTool(tool);
+        render();
+        var tv = root.querySelector('.hub-tabs'); if (tv && tv.getBoundingClientRect().top < 0) tv.scrollIntoView({ block: 'start' });
+        if (tool) { var c = root.querySelector('.hub-view'); if (c) c.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+    }
 
     /* ---------- helpers ---------- */
     function esc(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -86,6 +98,7 @@
             '<div class="hub-hello">Namaste' + (s.family.name ? ', ' + esc(s.family.name) + ' family' : '') + '</div>' +
             '<div class="hub-sub">Level ' + lv.n + ' · ' + esc(lv.name) + ' · ' + xp + ' XP</div>' + bar(lv.pct, 'linear-gradient(90deg,#f2a50c,#ff7a1a)') + '</div></div>' +
             '<div class="hub-head-stats">' +
+            '<button class="hub-stat hub-bell" data-action="inbox" aria-label="Notifications, ' + unread() + ' new">' + I('bell', 34) + (unread() ? '<i class="hub-dot">' + unread() + '</i>' : '') + '<small>alerts</small></button>' +
             '<button class="hub-stat" data-go="rewards" aria-label="Streak ' + st + ' days">' + I('flame', 34) + '<b>' + st + '</b><small>day streak</small></button>' +
             '<button class="hub-stat" data-go="health" aria-label="Money health score ' + sc.total + '">' + ring(sc.total / 100, 44, 6, scoreColor(sc.total), sc.total) + '<small>health</small></button>' +
             '</div></div>';
@@ -102,7 +115,7 @@
         var budget = H.dailyBudget(s), spent = H.spentOn(s, d), month = H.spentMonth(s), plannedMonth = H.totals(s).spend;
         var tipIdx = H.tipOfDay(d), next = H.plan(s).filter(function (x) { return !x.done; })[0];
         var todays = s.log.filter(function (e) { return e.date === d; });
-        return '<div class="hub-grid">' +
+        return '<div class="hub-grid">' + forYou() +
             '<section class="card hub-card"><div class="hub-card-h">' + ring(done / n, 56, 7, '#12a150', done + '/' + n) +
             '<div><h2>Today\'s money habits</h2><p class="hub-muted">Tick them off for XP. Keep your streak alive!</p></div></div>' +
             '<ul class="hub-habits">' + H.HABITS.map(function (h) {
@@ -148,7 +161,7 @@
     function profileNudge() {
         var pr = H.profile(s), next = pr.sections.filter(function (x) { return !x.done; })[0];
         if (!next) return '';
-        var target = { members: 'data-action="edit-members"', budget: 'data-action="edit"' }[next.id] || 'data-jump="' + next.id + '"';
+        var target = { members: 'data-action="edit-members"', budget: 'data-action="edit"', about: 'data-go="tools/quiz"' }[next.id] || 'data-jump="' + next.id + '"';
         return '<section class="card hub-card hub-nudge"><div class="hub-card-h">' + ring(pr.pct, 56, 7, '#2848d6', Math.round(pr.pct * 100) + '%') +
             '<div><small class="hub-muted">Complete your profile</small><h2>Add your ' + next.name.toLowerCase() + '</h2><p class="hub-muted">Unlocks personalised recommendations · +' + next.xp + ' XP</p></div></div>' +
             '<button class="btn btn-primary rounded-pill" ' + target + '>Add now</button></section>';
@@ -206,7 +219,7 @@
         accounts: function (x) { return x.kind !== 'cash' && x.kind !== 'wallet'; },
         policies: function (x) { return H.kind(H.POLICY_KINDS, x.kind)[3] === 'life'; },
         holdings: function (x) { return x.kind !== 'house'; },
-        loans: function () { return false; }
+        loans: function () { return false; }, incomes: function () { return false; }, goals: function () { return false; }
     };
     var SECTIONS = {
         accounts: { title: 'Bank & savings', icon: 'piggy', noun: 'account or deposit', kinds: H.ACCOUNT_KINDS,
@@ -257,17 +270,38 @@
                 { k: 'monthly', label: 'Monthly SIP / contribution', type: 'money', show: function (x) { return x.kind !== 'house' && x.kind !== 'realestate'; } },
                 { k: 'emergency', label: 'Count this as emergency fund (liquid fund)', type: 'check', show: function (x) { return x.kind === 'mf_debt'; } },
                 { k: 'nominee', label: 'Nominee added', type: 'check', show: NOMINEE.holdings }
+            ] },
+        incomes: { title: 'Other regular income', icon: 'coin', noun: 'income', kinds: H.INCOME_KINDS, none: 'noIncomes', noneText: 'No other income',
+            intro: 'Rent, pension, interest payouts, dividends or side work — anything not in the take-home pay above.',
+            fields: [
+                { k: 'kind', label: 'Type', type: 'kind' },
+                { k: 'name', label: 'Source (optional)', type: 'text', ph: 'e.g. Flat in Pune, SCSS' },
+                { k: 'member', label: 'Who receives it', type: 'member' },
+                { k: 'amount', label: 'Amount', type: 'money' },
+                { k: 'freq', label: 'Received', type: 'freq' }
+            ] },
+        goals: { title: 'Family goals', icon: 'target', noun: 'goal', kinds: H.GOAL_KINDS,
+            intro: 'Education, a home, a car, a wedding or a family trip — with a year and today\'s cost.',
+            fields: [
+                { k: 'kind', label: 'Goal', type: 'kind' },
+                { k: 'name', label: 'Name it (optional)', type: 'text', ph: 'e.g. Anu\'s engineering' },
+                { k: 'cost', label: 'Cost in today\'s money', type: 'money' },
+                { k: 'year', label: 'Target year', type: 'num', min: 2026, max: 2090 },
+                { k: 'saved', label: 'Already saved for it', type: 'money' },
+                { k: 'monthly', label: 'Monthly SIP / saving towards it', type: 'money' }
             ] }
     };
-    var SEC_ORDER = ['accounts', 'policies', 'loans', 'holdings'];
+    var SEC_ORDER = ['accounts', 'policies', 'loans', 'holdings', 'incomes', 'goals'];
     var FREQ_SHORT = { 12: '/month', 4: '/quarter', 2: '/half-year', 1: '/year' };
     function fmtDate(iso) { if (!iso) return ''; var d = new Date(iso + 'T12:00:00'); return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }); }
     function defaults(sec, x) {
         if (sec === 'accounts' && x.emergency === undefined) x.emergency = H.kind(H.ACCOUNT_KINDS, x.kind)[2];
         if (sec === 'loans' && !H.num(x.rate)) x.rate = H.kind(H.LOAN_KINDS, x.kind)[2];
         if (sec === 'policies' && !x.freq) x.freq = 1;
+        if (sec === 'incomes' && !x.freq) x.freq = 12;
+        if (sec === 'goals' && !H.num(x.year)) x.year = new Date().getFullYear() + 5;
         if (sec === 'policies' && !x.covered) x.covered = (s.members[0] || {}).id;
-        if (x.member === undefined && sec !== 'policies') x.member = (s.members[0] || {}).id;
+        if (x.member === undefined && sec !== 'policies' && sec !== 'goals') x.member = (s.members[0] || {}).id;
         return x;
     }
     function itemTitle(sec, x) {
@@ -299,6 +333,8 @@
             if (H.num(x.monthly)) bits.push('SIP ' + inr(x.monthly) + '/month');
             if (x.emergency) bits.push(chip('Emergency fund', 'good'));
         }
+        if (sec === 'incomes') { if (H.num(x.amount)) bits.push(inr(x.amount) + (FREQ_SHORT[x.freq] || '/month')); if (H.kind(H.INCOME_KINDS, x.kind)[2]) bits.push(chip('Passive', 'good')); }
+        if (sec === 'goals') { bits.push('by ' + (H.num(x.year) || '')); if (H.num(x.saved)) bits.push(lakh(x.saved) + ' saved'); var gp = T.goalPlan(s, x); if (gp.years) bits.push(chip('Needs ' + inr(gp.sip) + '/mo', gp.on ? 'good' : 'warn')); }
         if (NOMINEE[sec](x)) bits.push(x.nominee ? chip('Nominee ✓', 'good') : chip('No nominee', 'warn'));
         return bits.join(' · ');
     }
@@ -306,6 +342,8 @@
         if (sec === 'accounts') return [x.balance, 'balance'];
         if (sec === 'policies') return [x.cover, 'cover'];
         if (sec === 'loans') return [x.outstanding, 'to repay'];
+        if (sec === 'incomes') return [H.num(x.amount) * (H.num(x.freq) || 12) / 12, 'a month'];
+        if (sec === 'goals') return [x.cost, 'today\'s cost'];
         return [x.value, 'value'];
     }
     function sectionCard(sec) {
@@ -317,7 +355,7 @@
             (list.length ? '<ul class="hub-items">' + list.map(function (x) {
                 var amt = itemAmount(sec, x);
                 return '<li><button class="hub-item" data-edit="' + sec + ':' + x.id + '" aria-label="Edit ' + esc(H.kind(S.kinds, x.kind)[1]) + '">' +
-                    I(sec === 'policies' ? H.kind(H.POLICY_KINDS, x.kind)[2] : S.icon, 34) +
+                    I(sec === 'policies' ? H.kind(H.POLICY_KINDS, x.kind)[2] : sec === 'goals' ? H.kind(H.GOAL_KINDS, x.kind)[2] : S.icon, 34) +
                     '<span class="hub-item-t"><b>' + itemTitle(sec, x) + '</b><small>' + itemMeta(sec, x) + '</small></span>' +
                     '<span class="hub-item-a"><b>' + lakh(H.num(amt[0])) + '</b><small>' + amt[1] + '</small></span></button></li>';
             }).join('') + '</ul>' :
@@ -353,7 +391,7 @@
             '<div><h2>Your family money profile</h2><p class="hub-muted">' + (pr.pct < 1 ? 'Complete each section to earn XP and unlock personalised recommendations.' : 'Profile complete! Keep it updated when anything changes.') + '</p></div></div>' +
             '<div class="hub-secchips">' + pr.sections.map(function (x) {
                 var target = { members: 'edit-members', budget: 'edit' }[x.id];
-                return '<button class="hub-secchip' + (x.done ? ' on' : '') + '" ' + (target ? 'data-action="' + target + '"' : 'data-jump="' + x.id + '"') + '>' + I(x.done ? 'check' : x.icon, 24) +
+                return '<button class="hub-secchip' + (x.done ? ' on' : '') + '" ' + (x.id === 'about' ? 'data-go="tools/quiz"' : target ? 'data-action="' + target + '"' : 'data-jump="' + x.id + '"') + '>' + I(x.done ? 'check' : x.icon, 24) +
                     '<span>' + x.name + '</span><em>' + (x.done ? '✓' : '+' + x.xp + ' XP') + '</em></button>';
             }).join('') + '</div>' +
             (nextSec ? '<p class="hub-muted mt-2 mb-0">Next: <b>' + nextSec.name + '</b> · +' + nextSec.xp + ' XP</p>' : '') + '</section>' +
@@ -447,14 +485,269 @@
                 var on = !!s.badges[b.id];
                 return '<li class="' + (on ? 'on' : '') + '" title="' + esc(b.desc) + '">' + I(b.icon, 46, on ? b.name : '') + '<b>' + esc(b.name) + '</b><small>' + esc(on ? 'Earned ' + s.badges[b.id] : b.desc) + '</small></li>';
             }).join('') + '</ul></section>' +
-            '<section class="card hub-card"><div class="hub-card-h">' + I('bell', 48) + '<div><h2 class="h5">Daily reminder</h2><p class="hub-muted">A nudge to check in, log spends and keep your streak.</p></div></div>' +
-            '<div class="form-check form-switch mb-2"><input class="form-check-input" type="checkbox" role="switch" id="hubRem"' + (r.enabled ? ' checked' : '') + '><label class="form-check-label" for="hubRem">Remind me every day at</label></div>' +
-            '<select class="form-select hub-hour" id="hubHour" aria-label="Reminder time">' + [7, 8, 9, 12, 13, 18, 19, 20, 21, 22].map(function (h) { return '<option value="' + h + '"' + (h === r.hour ? ' selected' : '') + '>' + (h % 12 || 12) + ':00 ' + (h < 12 ? 'AM' : 'PM') + '</option>'; }).join('') + '</select>' +
-            '<p class="small hub-muted mt-2" id="hubRemNote">' + reminderNote() + '</p></section>' +
+            notifyCard() +
             '<section class="card hub-card"><div class="hub-card-h">' + I('shield', 48) + '<div><h2 class="h5">Your data, your device</h2><p class="hub-muted">Everything you enter is stored only in this browser. Nothing is sent to Nivesguru.</p></div></div>' +
             '<div class="hub-step-actions"><button class="btn btn-outline-primary btn-sm rounded-pill" data-action="export">Download backup</button>' +
             '<label class="btn btn-outline-secondary btn-sm rounded-pill mb-0">Restore backup<input type="file" accept="application/json" id="hubImport" hidden></label>' +
             '<button class="btn btn-outline-danger btn-sm rounded-pill" data-action="reset">Delete all data</button></div></section></div>';
+    }
+
+    /* ---------- Planning tools ---------- */
+    var toolOpts = {};
+    function opt(id, k, def) { var o = toolOpts[id] = toolOpts[id] || {}; return o[k] !== undefined ? o[k] : def; }
+    function monthYear(months) { var d = new Date(); d.setMonth(d.getMonth() + months); return d.toLocaleDateString('en-IN', { month: 'short', year: 'numeric' }); }
+    function slider(tool, k, label, val, min, max, step, fmt) {
+        return '<div class="hub-sl"><label for="op_' + k + '">' + label + ' <b data-v="' + k + '">' + fmt(val) + '</b></label>' +
+            '<input type="range" class="form-range" id="op_' + k + '" data-opt="' + k + '" data-fmt="' + (fmt === inr ? 'inr' : fmt === pctFmt ? 'pct' : fmt === yrs ? 'yrs' : 'n') + '" min="' + min + '" max="' + max + '" step="' + step + '" value="' + val + '"></div>';
+    }
+    function pctFmt(v) { return v + '%'; }
+    function yrs(v) { return v + (+v === 1 ? ' year' : ' years'); }
+    function plain(v) { return String(v); }
+    var FMT = { inr: inr, pct: pctFmt, yrs: yrs, n: plain };
+    function insight(icon, html, cls) { return '<div class="hub-insight ' + (cls || '') + '">' + I(icon, 30) + '<p>' + html + '</p></div>'; }
+    function lineChart(lines, xLabels, opts) {
+        opts = opts || {};
+        var W = 640, Hh = 220, P = { l: 8, r: 8, t: 14, b: 26 }, all = [];
+        lines.forEach(function (l) { all = all.concat(l.data); });
+        var max = Math.max.apply(null, all.concat(opts.hline || 0, 1)) * 1.08, n = lines[0].data.length;
+        var x = function (i) { return P.l + (W - P.l - P.r) * (n > 1 ? i / (n - 1) : 0); }, y = function (v) { return P.t + (Hh - P.t - P.b) * (1 - v / max); };
+        var paths = lines.map(function (l) {
+            var d = l.data.map(function (v, i) { return (i ? 'L' : 'M') + x(i).toFixed(1) + ' ' + y(v).toFixed(1); }).join(' ');
+            var area = l.fill ? '<path d="' + d + ' L' + x(n - 1).toFixed(1) + ' ' + y(0) + ' L' + x(0) + ' ' + y(0) + 'Z" fill="' + l.color + '" opacity=".12"/>' : '';
+            return area + '<path d="' + d + '" fill="none" stroke="' + l.color + '" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"' + (l.dash ? ' stroke-dasharray="6 6"' : '') + '/>';
+        }).join('');
+        var hl = opts.hline ? '<line x1="' + P.l + '" x2="' + (W - P.r) + '" y1="' + y(opts.hline) + '" y2="' + y(opts.hline) + '" stroke="#e5397a" stroke-width="2" stroke-dasharray="4 5"/><text x="' + (W - P.r) + '" y="' + (y(opts.hline) - 6) + '" text-anchor="end" class="hub-ch-t" fill="#e5397a">' + esc(opts.hlabel || '') + '</text>' : '';
+        var ticks = xLabels.map(function (t, i) { return t === '' ? '' : '<text x="' + x(i) + '" y="' + (Hh - 6) + '" text-anchor="' + (i === 0 ? 'start' : i === n - 1 ? 'end' : 'middle') + '" class="hub-ch-t">' + esc(t) + '</text>'; }).join('');
+        var leg = '<ul class="hub-legend">' + lines.map(function (l) { return '<li><i style="background:' + l.color + '"></i>' + esc(l.name) + '</li>'; }).join('') + '</ul>';
+        return '<svg class="hub-chart" viewBox="0 0 ' + W + ' ' + Hh + '" role="img" aria-label="' + esc(opts.label || 'Chart') + '"><line x1="' + P.l + '" x2="' + (W - P.r) + '" y1="' + y(0) + '" y2="' + y(0) + '" class="hub-ch-axis"/>' + hl + paths + ticks + '</svg>' + leg;
+    }
+    function pyramidSvg(py) {
+        var L = py.layers, n = L.length, W = 340, rowH = 34, gap = 4, Hh = n * (rowH + gap);
+        var col = { done: '#12a150', partial: '#f2a50c', missing: 'var(--ng-surface-3)', optional: 'var(--ng-surface-2)', 'optional-on': '#8b5cf6' };
+        var txt = { done: '#fff', partial: '#3b2a00', missing: 'var(--ng-muted)', optional: 'var(--ng-muted)', 'optional-on': '#fff' };
+        var short = { ef: 'Emergency fund', health: 'Health insurance', life: 'Term life cover', debt: 'No costly debt', safe: 'EPF · PPF · NPS', growth: 'Equity SIPs', gold: 'Gold', sat: 'Satellite' };
+        var out = L.map(function (l, i) {          // i = 0 is the base
+            var yTop = Hh - (i + 1) * (rowH + gap), w0 = W - i * (W - 70) / n, w1 = W - (i + 1) * (W - 70) / n;
+            var x0 = (W - w0) / 2, x1 = (W - w1) / 2;
+            var pts = [x0, yTop + rowH, W - x0, yTop + rowH, W - x1, yTop, x1, yTop].map(function (v) { return v.toFixed(1); });
+            var fillW = l.status === 'partial' ? '<clipPath id="pc' + i + '"><rect x="' + x0 + '" y="' + yTop + '" width="' + ((W - 2 * x0) * l.pct).toFixed(1) + '" height="' + rowH + '"/></clipPath><polygon clip-path="url(#pc' + i + ')" points="' + pts.join(' ') + '" fill="#f2a50c"/>' : '';
+            return '<g class="hub-py-l" data-layer="' + l.id + '"><polygon points="' + pts.join(' ') + '" fill="' + (l.status === 'partial' ? 'var(--ng-surface-3)' : col[l.status]) + '"' + (l.status === 'missing' || l.status === 'optional' ? ' stroke="var(--ng-border)" stroke-dasharray="4 3"' : '') + '/>' + fillW +
+                '<text x="' + W / 2 + '" y="' + (yTop + rowH / 2) + '" text-anchor="middle" dominant-baseline="central" fill="' + (l.status === 'partial' ? 'var(--ng-heading)' : txt[l.status]) + '" class="hub-py-t">' + (l.status === 'done' ? '✓ ' : '') + short[l.id] + '</text></g>';
+        }).join('');
+        return '<svg class="hub-pyramid" viewBox="0 0 ' + W + ' ' + Hh + '" role="img" aria-label="Investment pyramid: ' + py.done + ' of ' + py.total + ' layers complete">' + out + '</svg>';
+    }
+
+    var TOOLV = {
+        emergency: {
+            inputs: function () {
+                var e = T.emergency(s);
+                return slider('emergency', 'months', 'Target', opt('emergency', 'months', e.months), 3, 12, 1, function (v) { return v + ' months'; }) +
+                    slider('emergency', 'save', 'I can set aside', opt('emergency', 'save', e.save), 0, Math.max(50000, round500(H.totals(s).surplus)), 500, inr) + '<small class="hub-muted">per month</small>';
+            },
+            out: function () {
+                var e = T.emergency(s, { months: opt('emergency', 'months'), save: opt('emergency', 'save') });
+                var splitTot = e.split.reduce(function (a, x) { return a + x[1]; }, 0) || 1, cols = ['#2848d6', '#12a150', '#f2a50c'];
+                return '<div class="hub-tool-hero">' + ring(e.pct, 120, 12, e.pct >= 1 ? '#12a150' : '#2848d6', Math.round(e.pct * 100) + '%') +
+                    '<div><small class="hub-muted">You have</small><div class="hub-bigv">' + lakh(e.have) + '</div><p class="hub-muted mb-1">' + e.covered.toFixed(1) + ' months of expenses (' + inr(e.monthly) + '/month incl. EMIs and premiums)</p>' +
+                    '<p class="mb-0">Target: <b>' + lakh(e.target) + '</b> · ' + e.months + ' months</p></div></div>' +
+                    (e.gap ? insight('target', e.save ? 'Saving <b>' + inr(e.save) + '/month</b> closes the ' + lakh(e.gap) + ' gap in <b>' + e.monthsToFill + ' months</b> — by ' + monthYear(e.monthsToFill) + '.' : 'Set an amount above to see when your fund will be ready.') :
+                        insight('check', '<b>Your safety net is complete.</b> Top it up whenever your expenses go up.', 'good')) +
+                    '<h3 class="h6 mt-3">Milestones</h3><ul class="hub-ms">' + e.steps.map(function (st) {
+                        return '<li class="' + (st.done ? 'on' : '') + '"><span>' + (st.done ? '✓' : st.months) + '</span><b>' + st.months + (st.months === 1 ? ' month' : ' months') + '</b><small>' + lakh(st.amount) + '</small></li>';
+                    }).join('') + '</ul>' +
+                    '<h3 class="h6 mt-3">Where to keep it</h3><div class="hub-stack">' + e.split.map(function (x, k) { return x[1] ? '<span style="width:' + (x[1] / splitTot * 100).toFixed(1) + '%;background:' + cols[k] + '"></span>' : ''; }).join('') + '</div>' +
+                    '<ul class="hub-legend">' + e.split.map(function (x, k) { return x[1] ? '<li><i style="background:' + cols[k] + '"></i>' + x[0] + ' <b>' + lakh(x[1]) + '</b></li>' : ''; }).join('') + '</ul>' +
+                    insight('bulb', esc(e.why) + (s.answers.job ? '' : ' <button class="btn btn-link btn-sm p-0 align-baseline" data-go="tools/quiz">Tell us your job type</button> for a sharper target.')) +
+                    '<div class="hub-step-actions"><button class="btn btn-outline-primary btn-sm rounded-pill" data-add="accounts" data-kind="savings">+ Add a savings account</button><button class="btn btn-outline-primary btn-sm rounded-pill" data-add="accounts" data-kind="sweep">+ Add a sweep-in FD</button></div>';
+            }
+        },
+        income: {
+            out: function () {
+                var x = T.income(s), cols = ['#2848d6', '#12a150', '#f2a50c', '#e5397a', '#8b5cf6', '#06b6d4', '#64748b'];
+                return '<div class="hub-tool-hero">' + ring(Math.min(1, x.ratio), 120, 12, '#12a150', Math.round(x.ratio * 100) + '%') +
+                    '<div><small class="hub-muted">Money that comes without working</small><div class="hub-bigv">' + inr(x.passive) + '<small>/month</small></div>' +
+                    '<p class="hub-muted mb-1">covers ' + Math.round(x.ratio * 100) + '% of your ' + inr(x.need) + ' monthly needs</p><span class="hub-tag good">' + esc(x.stage) + '</span></div></div>' +
+                    '<h3 class="h6 mt-3">Your income streams · ' + inr(x.total) + '/month</h3>' +
+                    (x.streams.length ? '<div class="hub-stack">' + x.streams.map(function (st, k) { return '<span style="width:' + (st.amount / x.total * 100).toFixed(1) + '%;background:' + cols[k % cols.length] + '"></span>'; }).join('') + '</div>' +
+                        '<ul class="hub-legend">' + x.streams.map(function (st, k) { return '<li><i style="background:' + cols[k % cols.length] + '"></i>' + esc(st.label) + ' <b>' + inr(st.amount) + '</b>' + (st.passive ? ' <span class="hub-tag good">passive</span>' : '') + '</li>'; }).join('') + '</ul>' : '<p class="hub-muted">Add family members\' income to see your streams.</p>') +
+                    (x.sources <= 1 ? insight('shield', '<b>One income pays for everything.</b> A second stream — rent, interest from SCSS/MIS, or freelance work — protects the family if that income stops.', 'warn') :
+                        x.dependence > 0.8 ? insight('shield', 'One source brings in ' + Math.round(x.dependence * 100) + '% of income. Grow the others to spread the risk.', 'warn') : '') +
+                    insight('coin', 'Your investments of ' + lakh(H.totals(s).invested) + ' could pay about <b>' + inr(x.safeDraw) + '/month</b> at a cautious 4% withdrawal rate.') +
+                    (x.corpusForFree ? insight('flame', 'To cover all expenses from investments you would need about <b>' + lakh(x.corpusForFree) + '</b> (today\'s money). Every SIP moves this meter.') : '') +
+                    '<div class="hub-step-actions"><button class="btn btn-primary btn-sm rounded-pill" data-add="incomes">+ Add rent, pension or other income</button><a class="btn btn-outline-primary btn-sm rounded-pill" href="/post-office-monthly-income-scheme-mis-calculator">MIS income calculator</a></div>';
+            }
+        },
+        retirement: {
+            inputs: function () {
+                var r = T.retirement(s);
+                return slider('retirement', 'retireAge', 'Retire at age', opt('retirement', 'retireAge', r.retireAge), Math.max(40, r.age + 1), 70, 1, plain) +
+                    slider('retirement', 'spend', 'Monthly expenses (today\'s money)', opt('retirement', 'spend', Math.round(r.spendNow / 1000) * 1000), 5000, Math.max(300000, round500(r.spendNow * 2)), 1000, inr) +
+                    slider('retirement', 'stepUp', 'Raise my SIP every year by', opt('retirement', 'stepUp', 0), 0, 20, 1, pctFmt) +
+                    '<details class="hub-more"><summary>Assumptions</summary>' +
+                    slider('retirement', 'inflation', 'Inflation', opt('retirement', 'inflation', 6), 3, 9, 0.5, pctFmt) +
+                    slider('retirement', 'ret', 'Return before retirement', opt('retirement', 'ret', r.pre), 6, 14, 0.5, pctFmt) +
+                    slider('retirement', 'lifeTo', 'Plan money until age', opt('retirement', 'lifeTo', 85), 75, 100, 1, plain) + '</details>';
+            },
+            out: function () {
+                var o = toolOpts.retirement || {}, r = T.retirement(s, o), ok = r.pct >= 1;
+                var step = Math.max(1, Math.ceil(r.series.length / 6));
+                return '<div class="hub-tool-hero">' + ring(Math.min(1, r.pct), 120, 12, ok ? '#12a150' : r.pct >= 0.6 ? '#f2a50c' : '#e5397a', Math.round(Math.min(1, r.pct) * 100) + '%') +
+                    '<div><small class="hub-muted">' + (r.years ? 'At ' + r.retireAge + ', in ' + r.years + ' years' : 'You are retired') + '</small><div class="hub-bigv">' + lakh(r.projected) + '</div>' +
+                    '<p class="hub-muted mb-1">projected vs <b>' + lakh(r.need) + '</b> needed</p>' +
+                    '<span class="hub-tag ' + (ok ? 'good' : 'warn') + '">' + (ok ? 'On track' : Math.round(r.pct * 100) + '% on track') + '</span></div></div>' +
+                    (r.years ? lineChart([{ name: 'Your path', data: r.series.map(function (p) { return p[1]; }), color: '#2848d6', fill: true }].concat(r.gap ? [{ name: 'With the extra SIP', data: r.series.map(function (p) { return p[2]; }), color: '#12a150', dash: true }] : []),
+                        r.series.map(function (p, i) { return i % step === 0 || i === r.series.length - 1 ? 'Age ' + p[0] : ''; }), { hline: r.need, hlabel: 'Needed ' + lakh(r.need), label: 'Retirement corpus projection' }) : '') +
+                    '<div class="hub-kpis mt-2"><div><small>Expenses at ' + r.retireAge + '</small><b>' + inr(r.spendThen) + '/mo</b><small>' + inr(r.spendNow) + ' today, ' + r.infl + '% inflation</small></div>' +
+                    '<div><small>Money lasts until</small><b class="' + (r.lastsTo > r.lifeTo ? 'hub-good' : 'hub-bad') + '">' + (r.lastsTo > r.lifeTo ? 'Age ' + r.lifeTo + '+' : 'Age ' + r.lastsTo) + '</b><small>at ' + r.post + '% after retiring</small></div></div>' +
+                    (r.gap && r.years ? insight('target', 'Close the gap with an extra SIP of <b>' + inr(r.extraSip) + '/month</b> — or start with <b>' + inr(r.extraSipStep) + '</b> and raise it 10% every year.') : '') +
+                    (r.passiveThen ? insight('coin', 'Your rent/pension income (' + inr(r.passiveThen) + '/month by then) is already counted.', 'good') : '') +
+                    insight('bulb', 'Counts all your investments (' + lakh(r.pot) + ') and current SIPs (' + inr(r.sip) + '/month). EPF, PPF and NPS are the safest base; equity index funds do the heavy lifting over 10+ years.') +
+                    '<div class="hub-step-actions"><a class="btn btn-outline-primary btn-sm rounded-pill" href="/retirement-calculator">Detailed retirement calculator</a><a class="btn btn-outline-primary btn-sm rounded-pill" href="/step-up-sip-calculator">Step-up SIP calculator</a></div>';
+            }
+        },
+        portfolio: {
+            out: function () {
+                var p = T.portfolio(s), names = { equity: 'Equity', debt: 'Debt / fixed income', gold: 'Gold' }, cols = { equity: '#2848d6', debt: '#12a150', gold: '#f2a50c' };
+                if (!p.fin) return insight('chart', 'Add your investments (mutual funds, EPF, PPF, gold…) in your profile to check your mix.') +
+                    '<div class="hub-step-actions"><button class="btn btn-primary btn-sm rounded-pill" data-add="holdings">+ Add an investment</button></div>';
+                return '<div class="hub-tool-hero">' + ring(p.health / 100, 120, 12, scoreColor(p.health), p.health) +
+                    '<div><small class="hub-muted">Mix score</small><div class="hub-bigv">' + lakh(p.fin) + '</div><p class="hub-muted mb-1">in financial investments' + (p.alloc.realestate ? ' + ' + lakh(p.alloc.realestate) + ' property' : '') + '</p>' +
+                    '<button class="hub-tag" data-go="tools/quiz">' + (p.risk.done ? 'Risk profile: ' + esc(p.risk.profile.name) : 'Take the risk quiz →') + '</button></div></div>' +
+                    '<h3 class="h6 mt-3">Now vs the right mix for you</h3><ul class="hub-mix">' + p.moves.map(function (m) {
+                        return '<li><span>' + names[m.k] + '</span><div class="hub-mixbar"><i style="width:' + Math.min(100, m.now).toFixed(1) + '%;background:' + cols[m.k] + '"></i><em style="left:' + m.target + '%" title="Target ' + m.target + '%"></em></div><b>' + Math.round(m.now) + '%</b><small>target ' + m.target + '%</small></li>';
+                    }).join('') + '</ul>' +
+                    p.moves.filter(function (m) { return Math.abs(m.drift) >= 5; }).map(function (m) {
+                        return insight(m.amount > 0 ? 'rocket' : 'shield', (m.amount > 0 ? 'Add about <b>' + lakh(m.amount) + '</b> to ' : 'You have about <b>' + lakh(-m.amount) + '</b> more than needed in ') + names[m.k].toLowerCase() + '. ' +
+                            (m.amount > 0 ? 'Point new SIPs here first — no need to sell anything.' : 'Pause new money here and let other parts catch up.'));
+                    }).join('') +
+                    '<div class="hub-kpis mt-2"><div><small>Expected return now</small><b>' + p.blended.toFixed(1) + '%</b><small>a year, long term</small></div><div><small>With the target mix</small><b class="hub-good">' + p.targetRet.toFixed(1) + '%</b><small>a year, long term</small></div></div>' +
+                    p.warn.map(function (w) { return insight('receipt', esc(w), 'warn'); }).join('') +
+                    insight('bulb', 'Target: equity ' + p.target.equity + '% (age and risk based), gold 10%, rest in debt (EPF, PPF, FDs, debt funds). Rebalance once a year, not every month.');
+            }
+        },
+        pyramid: {
+            out: function () {
+                var py = T.pyramid(s);
+                return '<div class="hub-tool-hero hub-py-hero"><div><small class="hub-muted">Your investor stage</small><div class="hub-bigv">' + esc(py.stage) + '</div><p class="hub-muted mb-0">' + py.done + ' of ' + py.total + ' core layers in place</p></div></div>' +
+                    pyramidSvg(py) +
+                    (py.topHeavy ? insight('receipt', '<b>Upside-down pyramid:</b> you have market investments but the safety layers at the bottom are missing. One emergency could force you to sell at a loss — build the base first.', 'bad') : '') +
+                    (py.tooMuchSat ? insight('receipt', 'Satellite bets are over 25% of your investments. Keep them to 10–15%.', 'warn') : '') +
+                    '<ol class="hub-layers">' + py.layers.slice().reverse().map(function (l) {
+                        var btn = l.status === 'done' || !l.act ? '' : l.tool ? '<button class="btn btn-link btn-sm p-0" data-go="tools/' + l.tool + '">' + esc(l.act) + ' →</button>' : '<button class="btn btn-link btn-sm p-0" data-jump="' + l.jump + '">' + esc(l.act) + ' →</button>';
+                        return '<li class="' + l.status + '">' + I(l.status === 'done' ? 'check' : l.icon, 34) + '<div><b>' + esc(l.name) + '</b>' + (l.optional ? '' : '<span class="hub-tag ' + (l.status === 'done' ? 'good' : l.status === 'partial' ? 'warn' : 'bad') + '">' + (l.status === 'done' ? 'Done' : l.status === 'partial' ? Math.round(l.pct * 100) + '%' : 'Missing') + '</span>') +
+                            '<small>' + esc(l.desc) + '</small>' + btn + '</div></li>';
+                    }).join('') + '</ol>' +
+                    insight('bulb', 'Build from the bottom up: each layer protects the ones above it. Satellite bets are optional — many wealthy families never need them.');
+            }
+        },
+        lifestyle: {
+            inputs: function () {
+                return slider('lifestyle', 'upgrade', 'Upgrade my lifestyle by', opt('lifestyle', 'upgrade', 20), 0, 100, 5, pctFmt) +
+                    slider('lifestyle', 'years', 'In', opt('lifestyle', 'years', 5), 1, 15, 1, yrs) +
+                    slider('lifestyle', 'raise', 'Expected yearly income growth', opt('lifestyle', 'raise', 8), 0, 20, 1, pctFmt);
+            },
+            out: function () {
+                var o = toolOpts.lifestyle || {}, x = T.lifestyle(s, o), at = function (a, y) { return a[Math.min(y, a.length - 1)]; };
+                return '<div class="hub-tool-hero">' + ring(Math.max(0, Math.min(1, x.rateThen / 0.3)), 120, 12, x.ok ? '#12a150' : x.rateThen > 0 ? '#f2a50c' : '#e5397a', Math.round(x.rateThen * 100) + '%') +
+                    '<div><small class="hub-muted">Savings rate in ' + x.years + ' years</small><div class="hub-bigv">' + (x.ok ? 'Affordable ✓' : x.rateThen > 0 ? 'Tight' : 'Not affordable') + '</div>' +
+                    '<p class="hub-muted mb-0">Spending ' + inr(x.spendThen) + '/mo vs income ' + inr(x.incomeThen) + '/mo' + (x.emiThen ? ' and EMIs ' + inr(x.emiThen) : '') + '</p></div></div>' +
+                    insight(x.ok ? 'check' : 'shield', x.ok ? 'You can afford a <b>' + x.up + '% better lifestyle</b> and still save ' + Math.round(x.rateThen * 100) + '% of income. You could go up to about <b>' + Math.round(x.maxUp) + '%</b> while keeping a 20% savings rate.' :
+                        'This upgrade would leave only ' + Math.round(x.rateThen * 100) + '% for savings. Keep it to about <b>' + Math.round(x.maxUp) + '%</b> to protect a 20% savings rate.', x.ok ? 'good' : 'warn') +
+                    (x.loanEnds ? insight('gift', 'Loans with EMIs of ' + inr(x.loanEnds) + '/month end within this time — that money can fund the upgrade or your SIPs.') : '') +
+                    '<h3 class="h6 mt-3">Net worth in 20 years</h3>' +
+                    lineChart([{ name: 'Keep SIPs as they are', data: x.flat, color: '#94a3b8' }, { name: 'Step up 10% a year + invest half of every raise', data: x.smart, color: '#12a150', fill: true }],
+                        x.flat.map(function (v, i) { return i % 5 === 0 ? (i ? i + ' yrs' : 'Now') : ''; }), { label: 'Net worth projection' }) +
+                    '<div class="hub-kpis hub-kpis-4 mt-2">' + [5, 10, 20].map(function (y) { return '<div><small>In ' + y + ' years</small><b>' + lakh(at(x.smart, y)) + '</b><small>vs ' + lakh(at(x.flat, y)) + '</small></div>'; }).join('') + '</div>' +
+                    insight('bulb', '<b>The 50% raise rule:</b> every time income goes up, put half the raise into SIPs and enjoy the other half. Your lifestyle still improves — and wealth grows ' + (at(x.flat, 20) ? (at(x.smart, 20) / at(x.flat, 20)).toFixed(1) + '×' : 'much') + ' faster.') +
+                    '<h3 class="h6 mt-4">Family goals</h3>' +
+                    (x.goals.length ? '<ul class="hub-goals">' + x.goals.map(function (g) {
+                        return '<li><button class="hub-item" data-edit="goals:' + g.goal.id + '">' + I(g.k[2], 34) + '<span class="hub-item-t"><b>' + esc(g.goal.name || g.k[1]) + '</b><small>' + (g.years ? 'In ' + g.years + ' years · ' : 'This year · ') + lakh(g.future) + ' with inflation · ' + esc(g.where) + '</small>' + bar(g.pct, '#12a150') + '</span>' +
+                            '<span class="hub-item-a"><b>' + inr(g.sip) + '</b><small>' + (g.years ? '/month' : 'needed now') + '</small></span></button></li>';
+                    }).join('') + '</ul>' + (x.goalSip ? insight(x.goalSip <= Math.max(0, x.surplus - x.invest) ? 'check' : 'shield', 'All goals together need about <b>' + inr(x.goalSip) + '/month</b>. You have ' + inr(Math.max(0, x.surplus - x.invest)) + '/month left after current SIPs.' + (x.goalSip > Math.max(0, x.surplus - x.invest) ? ' Push a goal back a year or two, or trim the cost.' : ''), x.goalSip <= Math.max(0, x.surplus - x.invest) ? 'good' : 'warn') : '') :
+                        '<p class="hub-muted">Add goals like your child\'s education, a home or a family trip to see the monthly SIP each one needs.</p>') +
+                    '<div class="hub-step-actions"><button class="btn btn-primary btn-sm rounded-pill" data-add="goals">+ Add a goal</button></div>';
+            }
+        }
+    };
+    function round500(v) { return Math.max(0, Math.ceil(v / 500) * 500); }
+    function toolStat(id) {
+        try {
+            if (id === 'emergency') { var e = T.emergency(s); return [e.pct, Math.round(e.pct * 100) + '% · ' + e.covered.toFixed(1) + ' of ' + e.months + ' months']; }
+            if (id === 'income') { var x = T.income(s); return [Math.min(1, x.ratio), x.stage + ' · ' + Math.round(x.ratio * 100) + '% passive']; }
+            if (id === 'retirement') { var r = T.retirement(s); return [Math.min(1, r.pct), Math.round(Math.min(1, r.pct) * 100) + '% on track for age ' + r.retireAge]; }
+            if (id === 'portfolio') { var p = T.portfolio(s); return p.fin ? [p.health / 100, 'Mix score ' + p.health + '/100'] : [0, 'Add investments to check']; }
+            if (id === 'pyramid') { var py = T.pyramid(s); return [py.done / py.total, py.done + '/' + py.total + ' layers · ' + py.stage]; }
+            if (id === 'lifestyle') { var g = (s.goals || []).length; return [Math.min(1, g / 3), g ? g + (g === 1 ? ' goal' : ' goals') + ' planned' : 'Plan upgrades and goals']; }
+        } catch (err) { }
+        return [0, ''];
+    }
+    function vTools() {
+        if (tool === 'quiz') return vQuiz();
+        if (tool && TOOLV[tool]) {
+            var meta = T.TOOLS.filter(function (x) { return x.id === tool; })[0], tv = TOOLV[tool];
+            return '<button class="btn btn-link px-0 mb-2" data-go="tools">← All tools</button>' +
+                '<section class="card hub-card hub-tool"><div class="hub-card-h">' + I(meta.icon, 56) + '<div><h2>' + esc(meta.name) + '</h2><p class="hub-muted">' + esc(meta.blurb) + '</p></div></div>' +
+                (tv.inputs ? '<div class="hub-tool-in">' + tv.inputs() + '</div>' : '') +
+                '<div id="toolOut" aria-live="polite">' + tv.out() + '</div></section>' +
+                '<p class="small hub-muted mt-2">Estimates for planning and learning — not personalised investment advice. Returns are not guaranteed.</p>';
+        }
+        var rk = T.risk(s), used = s.toolsUsed || {};
+        return '<section class="card hub-card hub-quizcard"><div class="hub-card-h">' + I('bulb', 56) + '<div>' +
+            (rk.done && s.answers.job ? '<small class="hub-muted">Your money personality</small><h2>' + esc(rk.profile.name) + '</h2><p class="hub-muted mb-0">' + esc(rk.profile.desc) + '</p>' :
+                '<small class="hub-muted">2 minutes · +75 XP</small><h2>What kind of investor are you?</h2><p class="hub-muted mb-0">Answer 7 quick questions so every tool and notification fits your family.</p>') + '</div></div>' +
+            '<button class="btn ' + (rk.done ? 'btn-outline-primary' : 'btn-primary') + ' rounded-pill mt-2" data-go="tools/quiz">' + (rk.done ? 'Retake quiz' : 'Start the quiz') + '</button></section>' +
+            '<div class="hub-tools">' + T.TOOLS.map(function (x) {
+                var st = toolStat(x.id);
+                return '<button class="card hub-card hub-toolcard" data-go="tools/' + x.id + '">' + (used[x.id] ? '' : '<span class="hub-new">NEW · +30 XP</span>') + I(x.icon, 52) +
+                    '<b>' + esc(x.name) + '</b><small>' + esc(x.blurb) + '</small>' + bar(st[0], st[0] >= 0.999 ? '#12a150' : '') + '<em>' + esc(st[1]) + '</em></button>';
+            }).join('') + '</div>' +
+            '<p class="small hub-muted mt-2">Tools use the details in your profile. The more you add, the sharper they get.</p>';
+    }
+    function vQuiz() {
+        var A = s.answers, n = T.QUIZ.filter(function (q) { return A[q.id]; }).length + (A.job ? 1 : 0) + (A.retireAge ? 1 : 0), tot = T.QUIZ.length + 2;
+        var ages = []; for (var a = 45; a <= 70; a++) ages.push(a);
+        return '<button class="btn btn-link px-0 mb-2" data-go="tools">← All tools</button>' +
+            '<section class="card hub-card hub-quiz"><div class="hub-card-h">' + ring(n / tot, 56, 7, '#2848d6', n + '/' + tot) + '<div><h2>Your money personality</h2><p class="hub-muted">No right or wrong answers. This only changes the advice you see.</p></div></div>' +
+            '<fieldset class="hub-q"><legend>1. What best describes your work?</legend><div class="hub-opts">' + T.JOBS.map(function (j) {
+                return '<label class="hub-opt"><input type="radio" name="job" value="' + j[0] + '" data-ans="job"' + (A.job === j[0] ? ' checked' : '') + '><span>' + esc(j[1]) + '</span></label>';
+            }).join('') + '</div></fieldset>' +
+            T.QUIZ.map(function (q, i) {
+                return '<fieldset class="hub-q"><legend>' + (i + 2) + '. ' + esc(q.q) + '</legend><div class="hub-opts">' + q.a.map(function (o) {
+                    return '<label class="hub-opt"><input type="radio" name="' + q.id + '" value="' + o[1] + '" data-ans="' + q.id + '"' + (+A[q.id] === o[1] ? ' checked' : '') + '><span>' + esc(o[0]) + '</span></label>';
+                }).join('') + '</div></fieldset>';
+            }).join('') +
+            '<fieldset class="hub-q"><legend>' + (T.QUIZ.length + 2) + '. At what age would you like to stop working?</legend><select class="form-select hub-hour" data-ans="retireAge" aria-label="Retirement age"><option value="">Choose</option>' +
+            ages.map(function (a) { return '<option' + (+A.retireAge === a ? ' selected' : '') + '>' + a + '</option>'; }).join('') + '</select></fieldset>' +
+            (T.risk(s).done ? '<div class="hub-result">' + I('star', 48) + '<div><small class="hub-muted">You are a</small><h3>' + esc(T.risk(s).profile.name) + '</h3><p class="mb-0">' + esc(T.risk(s).profile.desc) + '</p></div></div>' : '') +
+            '</section>';
+    }
+    function useTool(id) {
+        if (!TOOLV[id]) return;
+        s.toolsUsed = s.toolsUsed || {};
+        if (!s.toolsUsed[id]) { s.toolsUsed[id] = H.today(); if (H.award(s, 'tool:' + id, 30)) setTimeout(function () { toast('<b>New tool explored! +30 XP</b>', 'target'); }, 250); commit(); }
+    }
+
+    /* ---------- Notifications inbox ---------- */
+    var inbox = false;
+    function myNudges() { return s.members.length ? T.nudges(s) : []; }
+    function unread() { return myNudges().filter(function (n) { return !s.nudgeRead[n.id]; }).length; }
+    function nudgeItem(n) {
+        return '<li class="' + (s.nudgeRead[n.id] ? '' : 'new') + '"><button class="hub-nudge-i" data-nudge="' + esc(n.id) + '" data-go="' + esc(n.go) + '">' + I(n.icon, 36) +
+            '<span><b>' + esc(n.title) + '</b><small>' + esc(n.body) + '</small></span></button></li>';
+    }
+    function forYou() {
+        var list = myNudges().slice(0, 3); if (!list.length) return '';
+        return '<section class="card hub-card hub-foryou"><div class="hub-card-h">' + I('bell', 48) + '<div><h2>For you today</h2><p class="hub-muted">Picked from your profile, goals and due dates</p></div></div>' +
+            '<ul class="hub-nudges">' + list.map(nudgeItem).join('') + '</ul></section>';
+    }
+    function vInbox() {
+        var list = myNudges();
+        return '<div class="hub-sheet" role="dialog" aria-modal="true" aria-labelledby="hubInboxT"><div class="hub-sheet-bg" data-action="inbox-close"></div>' +
+            '<div class="hub-sheet-card"><div class="hub-card-h">' + I('bell', 44) + '<div><h2 id="hubInboxT">Notifications</h2><p class="hub-muted">' + (list.length ? list.length + ' for today' : 'All caught up') + '</p></div>' +
+            '<button type="button" class="hub-x ms-auto" data-action="inbox-close" aria-label="Close">×</button></div>' +
+            (list.length ? '<ul class="hub-nudges">' + list.map(nudgeItem).join('') + '</ul>' : '<p class="hub-muted">Nothing new. Come back this evening for your check-in.</p>') +
+            '<div class="hub-wiz-nav"><button class="btn btn-link btn-sm" data-go="rewards" data-action="inbox-close">Notification settings</button>' +
+            (list.length ? '<button class="btn btn-outline-primary btn-sm rounded-pill" data-action="inbox-read">Mark all read</button>' : '') + '</div></div></div>';
     }
 
     /* ---------- onboarding / edit wizard ---------- */
@@ -531,16 +824,18 @@
     function render() {
         if (!s.members.length && !wiz) startWizardSilently();
         if (wiz) { root.innerHTML = vWizard(); return; }
-        var v = { today: vToday, plan: vPlan, health: vHealth, profile: vProfile, rewards: vRewards }[view];
-        root.innerHTML = header() + tabs() + '<div class="hub-view" id="hubView">' + v() + '</div>' + (edit ? vSheet() : '');
-        document.documentElement.classList.toggle('hub-sheet-open', !!edit);
+        var v = { today: vToday, plan: vPlan, tools: vTools, health: vHealth, profile: vProfile, rewards: vRewards }[view];
+        root.innerHTML = header() + tabs() + '<div class="hub-view" id="hubView">' + v() + '</div>' + (edit ? vSheet() : inbox ? vInbox() : '');
+        document.documentElement.classList.toggle('hub-sheet-open', !!(edit || inbox));
     }
     function startWizardSilently() { wiz = { step: 0, d: JSON.parse(JSON.stringify(s)) }; wiz.d.members = [{ id: H.uid(), name: '', relation: 'Self', age: '', income: '' }]; }
 
     /* ---------- events ---------- */
     root.addEventListener('click', function (e) {
         var b = e.target.closest('button, [data-go], .hub-sheet-bg'); if (!b || !root.contains(b)) return;
-        if (b.dataset.go) { view = b.dataset.go; history.replaceState(null, '', '#' + view); render(); var tv = root.querySelector('.hub-tabs'); if (tv && tv.getBoundingClientRect().top < 0) tv.scrollIntoView({ block: 'start' }); return; }
+        if (b.dataset.nudge) { s.nudgeRead[b.dataset.nudge] = H.today(); inbox = false; H.save(s); }
+        if (b.dataset.action === 'inbox-close') inbox = false;
+        if (b.dataset.go) { go(b.dataset.go); return; }
         if (b.dataset.habit) {
             toggleHabit(b.dataset.habit);
             if (b.dataset.habit === 'tip' && s.checks[H.today()].tip) s.tipsRead[H.today()] = true;
@@ -557,14 +852,17 @@
         if (b.dataset.edit) { var pe = b.dataset.edit.split(':'); openEditor(pe[0], pe[1]); return; }
         if (b.dataset.none) { var nf = SECTIONS[b.dataset.none].none; if (s.flags[nf]) delete s.flags[nf]; else s.flags[nf] = true; commit(); return; }
         if (b.dataset.jump) {
-            if (view !== 'profile') { view = 'profile'; history.replaceState(null, '', '#profile'); render(); }
+            if (view !== 'profile') { go('profile'); }
             var js = b.dataset.jump === 'nominees' ? 'accounts' : b.dataset.jump, el = document.getElementById('sec-' + js);
             if (el) { el.scrollIntoView({ behavior: 'smooth', block: 'center' }); el.classList.add('hub-flash'); setTimeout(function () { el.classList.remove('hub-flash'); }, 1600); }
             return;
         }
         if (b.dataset.wdel !== undefined) { readWizard(); wiz.d.members.splice(+b.dataset.wdel, 1); render(); return; }
         var a = b.dataset.action;
-        if (a === 'tip') { s.tipsRead[H.today()] = true; toggleHabit('tip', true); commit(); }
+        if (a === 'inbox') { inbox = true; render(); var ib = document.querySelector('.hub-sheet .hub-x'); if (ib) ib.focus(); }
+        else if (a === 'inbox-close') render();
+        else if (a === 'inbox-read') { myNudges().forEach(function (n) { s.nudgeRead[n.id] = H.today(); }); inbox = false; H.save(s); render(); }
+        else if (a === 'tip') { s.tipsRead[H.today()] = true; toggleHabit('tip', true); commit(); }
         else if (a === 'edit') startWizard(2);
         else if (a === 'edit-members') startWizard(1);
         else if (a === 'w-add') { readWizard(); wiz.d.members.push({ id: H.uid(), name: '', relation: 'Spouse', age: '', income: '' }); render(); var rows = root.querySelectorAll('.hub-mrow input[name=m_name]'); rows[rows.length - 1].focus(); }
@@ -573,6 +871,7 @@
         else if (a === 'sheet-close') { edit = null; render(); }
         else if (a === 'item-delete' && confirm('Delete this item?')) { var ds = edit.sec, did = edit.item.id; s[ds] = (s[ds] || []).filter(function (x) { return x.id !== did; }); edit = null; commit(); }
         else if (a === 'export') exportData();
+        else if (a === 'notify-test') { var tn = myNudges()[0]; if ('Notification' in window && Notification.permission === 'granted') notify(tn ? tn.title : 'Nivesguru Money Hub', tn ? tn.body : 'Notifications are working.', tn ? tn.go : 'today'); else toast('Allow notifications in your browser first.', 'bell'); }
         else if (a === 'reset' && confirm('Delete all your Money Hub data from this device? This cannot be undone.')) { s = H.blank(); H.save(s); syncReminder(); view = 'today'; render(); }
     });
     root.addEventListener('submit', function (e) {
@@ -590,7 +889,22 @@
             commit(); var n = root.querySelector('#hubAmt'); if (n) n.focus();
         }
     });
+    root.addEventListener('input', function (e) {
+        var el = e.target; if (!el.dataset || !el.dataset.opt || !TOOLV[tool]) return;
+        (toolOpts[tool] = toolOpts[tool] || {})[el.dataset.opt] = +el.value;
+        var lab = root.querySelector('[data-v="' + el.dataset.opt + '"]');
+        if (lab) lab.textContent = el.dataset.opt === 'months' ? el.value + ' months' : FMT[el.dataset.fmt](+el.value);
+        var out = document.getElementById('toolOut'); if (out) out.innerHTML = TOOLV[tool].out();
+    });
     root.addEventListener('change', function (e) {
+        if (e.target.dataset && e.target.dataset.ans) {
+            var k = e.target.dataset.ans; s.answers[k] = k === 'job' ? e.target.value : H.num(e.target.value);
+            var y = window.scrollY; commit(); window.scrollTo(0, y); return;
+        }
+        if (e.target.dataset && e.target.dataset.ncat) { notifySettings().cats[e.target.dataset.ncat] = e.target.checked; H.save(s); syncReminder(); return; }
+        if (e.target.id === 'hubMax' || e.target.id === 'hubQf' || e.target.id === 'hubQt') {
+            var ns = notifySettings(); ns[{ hubMax: 'max', hubQf: 'quietFrom', hubQt: 'quietTo' }[e.target.id]] = +e.target.value; H.save(s); syncReminder(); return;
+        }
         if (edit && e.target.id === 'it_kind') {
             readSheet(); var it = edit.item;
             if (edit.sec === 'accounts') it.emergency = H.kind(H.ACCOUNT_KINDS, it.kind)[2];
@@ -621,11 +935,30 @@
         rd.readAsText(file);
     }
 
+    /* ---------- smart notifications (service worker + periodic background sync where supported) ---------- */
+    function notifySettings() { s.settings.notify = Object.assign(T.defaultNotify(), s.settings.notify || {}); return s.settings.notify; }
+    function hourOpt(h, sel) { return '<option value="' + h + '"' + (h === sel ? ' selected' : '') + '>' + (h % 12 || 12) + ':00 ' + (h < 12 ? 'AM' : 'PM') + '</option>'; }
+    function notifyCard() {
+        var r = s.settings.reminder, n = notifySettings(), hrs = [];
+        for (var h = 5; h <= 23; h++) hrs.push(h);
+        return '<section class="card hub-card hub-notify"><div class="hub-card-h">' + I('bell', 48) + '<div><h2 class="h5">Smart notifications</h2><p class="hub-muted">A few helpful nudges through the day — due dates, your streak, budget, rewards within reach and advice from your profile.</p></div></div>' +
+            '<div class="form-check form-switch mb-2"><input class="form-check-input" type="checkbox" role="switch" id="hubRem"' + (r.enabled ? ' checked' : '') + '><label class="form-check-label" for="hubRem">Turn on notifications</label></div>' +
+            '<div class="hub-nset' + (r.enabled ? '' : ' off') + '">' +
+            '<div class="hub-2col"><label class="small">Evening check-in at<select class="form-select" id="hubHour">' + [17, 18, 19, 20, 21, 22].map(function (h) { return hourOpt(h, r.hour); }).join('') + '</select></label>' +
+            '<label class="small">At most, per day<select class="form-select" id="hubMax">' + [1, 2, 3, 4, 5].map(function (k) { return '<option' + (k === n.max ? ' selected' : '') + '>' + k + '</option>'; }).join('') + '</select></label>' +
+            '<label class="small">Quiet from<select class="form-select" id="hubQf">' + hrs.map(function (h) { return hourOpt(h, n.quietFrom); }).join('') + '</select></label>' +
+            '<label class="small">Quiet until<select class="form-select" id="hubQt">' + hrs.map(function (h) { return hourOpt(h, n.quietTo); }).join('') + '</select></label></div>' +
+            '<p class="small fw-semibold mt-3 mb-1">Notify me about</p><div class="hub-ncats">' + T.NUDGE_CATS.map(function (c) {
+                return '<label class="form-check"><input class="form-check-input" type="checkbox" data-ncat="' + c[0] + '"' + (n.cats[c[0]] !== false ? ' checked' : '') + '><span class="form-check-label">' + esc(c[1]) + '</span></label>';
+            }).join('') + '</div>' +
+            '<button class="btn btn-outline-primary btn-sm rounded-pill mt-2" data-action="notify-test">Send a test notification</button></div>' +
+            '<p class="small hub-muted mt-2" id="hubRemNote">' + reminderNote() + '</p></section>';
+    }
     /* ---------- reminders (service worker + periodic background sync where supported) ---------- */
     function reminderNote() {
         if (!('Notification' in window)) return 'Notifications are not supported in this browser.';
         if (Notification.permission === 'denied') return 'Notifications are blocked for this site. Allow them in your browser settings to get reminders.';
-        return 'Works best when Nivesguru is installed as an app (browser menu → Install app / Add to Home Screen). Reminders show when your browser is running.';
+        return 'Works best when Nivesguru is installed as an app (browser menu → Install app / Add to Home Screen). Your phone decides how often the app may wake in the background; everything also appears under the bell in the app.';
     }
     function setReminder(on) {
         if (on && 'Notification' in window && Notification.permission !== 'granted') {
@@ -637,10 +970,10 @@
         }
         s.settings.reminder.enabled = !!on; H.save(s); syncReminder(); if (on) registerPeriodic(); render();
     }
-    function notify(title, body) {
-        if (!('serviceWorker' in navigator) || Notification.permission !== 'granted') return;
+    function notify(title, body, go) {
+        if (!('serviceWorker' in navigator) || !('Notification' in window) || Notification.permission !== 'granted') return;
         navigator.serviceWorker.ready.then(function (reg) {
-            reg.showNotification(title, { body: body, icon: '/android-icon-192x192.png', badge: '/maskable_icon_x96.png', tag: 'ng-daily', data: { url: '/money-hub#today' } });
+            reg.showNotification(title, { body: body, icon: '/android-icon-192x192.png', badge: '/maskable_icon_x96.png', tag: 'ng-nudge', data: { url: '/money-hub#' + (go || 'today') } });
         });
     }
     function registerPeriodic() {
@@ -648,7 +981,7 @@
         navigator.serviceWorker.ready.then(function (reg) {
             if (!reg.periodicSync) return;
             navigator.permissions.query({ name: 'periodic-background-sync' }).then(function (st) {
-                if (st.state === 'granted') reg.periodicSync.register('ng-daily', { minInterval: 6 * 60 * 60 * 1000 }).catch(function () { });
+                if (st.state === 'granted') reg.periodicSync.register('ng-daily', { minInterval: 3 * 60 * 60 * 1000 }).catch(function () { });
             }).catch(function () { });
         });
     }
@@ -660,21 +993,38 @@
     }
     function syncReminder() {
         var r = s.settings.reminder, d = H.today();
-        idb(function (st) { st.put({ enabled: !!r.enabled, hour: r.hour, checkedToday: H.checkedCount(s, d) > 0 ? d : '', streak: H.streak(s) }, 'reminder'); });
+        idb(function (st) {
+            st.put({ enabled: !!r.enabled, hour: r.hour, checkedToday: H.checkedCount(s, d) > 0 ? d : '', streak: H.streak(s) }, 'reminder');
+            st.put(JSON.parse(JSON.stringify(s)), 'state');            // snapshot for the service worker's smart nudges
+        });
     }
-    var lastNotified = '';
-    setInterval(function () {        // while the page is open: fire the daily nudge at the chosen hour
-        var r = s.settings.reminder, d = H.today();
-        if (!r.enabled || lastNotified === d || new Date().getHours() < r.hour || H.checkedCount(s, d)) return;
-        lastNotified = d;
-        var st = H.streak(s);
-        notify(st ? 'Keep your ' + st + '-day streak!' : 'Your daily money check-in', 'Tick today\'s habits and log your spends — it takes a minute.');
-    }, 60000);
+    /* Today's sent notifications are shared with the service worker, so nothing is sent twice. */
+    function withSent(fn) {
+        idb(function (st) {
+            var g = st.get('sent');
+            g.onsuccess = function () {
+                var d = H.today(), v = g.result && g.result.date === d ? g.result : { date: d, list: [] };
+                if (fn(v.list)) idb(function (st2) { st2.put(v, 'sent'); });
+            };
+        });
+    }
+    function tick() {                   // while the page is open: send at most one nudge per time slot
+        if (!s.members.length || !s.settings.reminder.enabled) return;
+        withSent(function (list) {
+            var n = T.pickNotification(s, new Date(), list); if (!n) return false;
+            list.push(n.id + '|' + n.slot);
+            if (document.visibilityState === 'visible') toast('<b>' + esc(n.title) + '</b><br><small>' + esc(n.body) + '</small>', n.icon);
+            else notify(n.title, n.body, n.go);
+            return true;
+        });
+    }
+    setInterval(tick, 60000); setTimeout(tick, 4000);
 
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && edit) { edit = null; render(); } });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && (edit || inbox)) { edit = null; inbox = false; render(); } });
     window.addEventListener('hashchange', function () {
-        var h = location.hash.slice(1); if (h === 'family') h = 'profile'; if (VIEWS.some(function (v) { return v[0] === h; }) && h !== view) { view = h; render(); }
+        var r = route(location.hash); if (r[0] !== view || r[1] !== tool) { view = r[0]; tool = r[1]; if (tool) useTool(tool); render(); }
     });
+    if (tool) setTimeout(function () { useTool(tool); }, 0);
     render();
     syncReminder();
     window.NGHub = { state: function () { return s; } };   // for debugging and tests
