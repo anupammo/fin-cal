@@ -9,7 +9,21 @@ NG_DATE=2026-11-12 python3 build.py p_xirr        # writes ../../xirr-calculator
 python3 inject_links.py && python3 inject_links_2.py   # menu + related links
 python3 ../apply-theme.py && python3 fix_logo.py       # design system + logo
 python3 ../pwa-head.py && python3 ../inject-hub-nav.py # PWA tags + Money Hub nav link
+python3 inject_links_3.py && python3 inject_links_hi.py  # more related links + Hindi menu
+python3 ../localize-chrome.py                           # Hindi/Bengali menus, footer and dates on hi/ and bn/ pages
 ```
+
+### Hindi and Bengali pages
+
+- `regional.py` holds the shared calculator widgets (form, results, maths) for the six small-savings
+  calculators, with every label written separately in Hindi and Bengali, plus page helpers
+  (`glance`, `note`, `table`, `make`).
+- `p_<calc>_hi.py` / `p_<calc>_bn.py` (ppf, ssy, fd, rd, mis, scss) hold the hand-written article text
+  and FAQs. They replace the old machine-translated pages at the same URLs under `/hi/` and `/bn/`.
+- Write in everyday spoken language (Hindi with common English money words; colloquial Bengali),
+  use 0-9 digits for amounts, and present worked examples as "suppose…", never as real customers.
+- When small-savings rates change each quarter, update the rate defaults in `regional.py` and the
+  figures in the page files, then rebuild.
 
 - `base.py` holds the shared page shell (head, schema, nav, footer). It reuses the nav/footer of the
   original GST page from git commit `0c320d5`.

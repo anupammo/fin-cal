@@ -9,7 +9,7 @@ SITE = 'https://nivesguru.in/'
 
 # Template pieces come from original pages in git (commit 0c320d5) so the look stays identical:
 # the GST page for English, the PPF page for Hindi.
-TEMPLATES = {'en': '0c320d5:gst-calculator.html', 'hi': '0c320d5:hi/ppf-calculator.html'}
+TEMPLATES = {'en': '0c320d5:gst-calculator.html', 'hi': '0c320d5:hi/ppf-calculator.html', 'bn': '0c320d5:bn/ppf-calculator.html'}
 
 
 def _pieces(lang):
@@ -19,7 +19,8 @@ def _pieces(lang):
     style = re.sub(r'\s*<link rel="canonical"[^>]*>', '', style)
     style = re.sub(r'\s*<link rel="alternate"[^>]*hreflang[^>]*>', '', style)
     style = re.sub(r'\s*<!-- Multilingual[^>]*-->', '', style)
-    nav = tpl[tpl.index('<body>'):tpl.index('<div class="container py-5">')]
+    nav_end = tpl.index('</nav>', tpl.index('<nav class="navbar')) + len('</nav>')
+    nav = tpl[tpl.index('<body>'):tpl.index('<div class="container', nav_end)]
     start = tpl.index('<section class="internal-links') if '<section class="internal-links' in tpl else tpl.index('<footer')
     links_footer = tpl[start:tpl.index('</footer>') + len('</footer>')]
     links_footer = re.sub(r'(&copy;?|©)(\s*)20\d\d', lambda m: m.group(1) + m.group(2) + TODAY[:4], links_footer)
@@ -35,6 +36,7 @@ PIECES = {lang: _pieces(lang) for lang in TEMPLATES}
 TOP, STYLE, NAV, LINKS_FOOTER = (PIECES['en'][k] for k in ('TOP', 'STYLE', 'NAV', 'LINKS_FOOTER'))
 
 HI_MONTHS = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर']
+BN_MONTHS = ['জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর']
 _d = datetime.date.fromisoformat(TODAY)
 LABELS = {
     'en': dict(home='Home', share='Share on WhatsApp', share_text='free & accurate', print='Print / Save PDF',
@@ -45,6 +47,10 @@ LABELS = {
                updated=f'अपडेट: {_d.day} {HI_MONTHS[_d.month - 1]} {_d.year}', author='लेखक', faq='अक्सर पूछे जाने वाले सवाल',
                disclaimer='अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।',
                locale='hi_IN', inlang='hi-IN', name='अनुपम मंडल'),
+    'bn': dict(home='হোম', share='WhatsApp-এ শেয়ার করুন', share_text='বিনামূল্যে, নির্ভুল হিসাব', print='প্রিন্ট / PDF সেভ করুন',
+               updated=f'আপডেট: {_d.day} {BN_MONTHS[_d.month - 1]} {_d.year}', author='লেখক', faq='সাধারণ প্রশ্নোত্তর',
+               disclaimer='সতর্কতা: এখানে দেখানো ফল পরিকল্পনার জন্য আনুমানিক হিসাব। সুদের হার ও প্রকল্পের নিয়ম বদলায়; কোনো সিদ্ধান্ত নেওয়ার আগে পোস্ট অফিস, ব্যাংক বা যোগ্য পরামর্শদাতার কাছ থেকে মিলিয়ে নিন।',
+               locale='bn_IN', inlang='bn-IN', name='অনুপম মণ্ডল'),
 }
 
 BOOTSTRAP_JS = '''    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
@@ -221,7 +227,13 @@ def page(p):
     scripts = p.get('scripts') or ['/calc-core.js']
     script_tags = ''.join(f'    <script src="{x}"></script>\n' for x in scripts)
     inline = f"    <script>\n{p['script']}\n    </script>\n" if p.get('script') else ''
-    body = f'''{P['NAV']}<div class="container py-5">
+    # Language menu (shown on phones): point each language at this page, or that language's home page.
+    alt = set(p.get('alternates', [])) | {lang}
+    lang_href = {'en': ('/' + p['slug']) if 'en' in alt else '/', 'hi': ('/hi/' + p['slug']) if 'hi' in alt else '/hi/',
+                 'bn': ('/bn/' + p['slug']) if 'bn' in alt else '/bn/'}
+    nav = re.sub(r'(<a class="dropdown-item" href=")[^"]*(">)(English|हिंदी|বাংলা)(</a>)',
+                 lambda m: m.group(1) + lang_href[{'English': 'en', 'हिंदी': 'hi', 'বাংলা': 'bn'}[m.group(3)]] + m.group(2) + m.group(3) + m.group(4), P['NAV'])
+    body = f'''{nav}<div class="container py-5">
 {main}                <div class="row">
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
