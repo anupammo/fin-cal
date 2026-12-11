@@ -74,6 +74,19 @@
   ],
   "shortcuts": [
     {
+      "name": "Daily money check-in",
+      "short_name": "Check-in",
+      "description": "Family Money Hub: habits, streak and plan",
+      "url": "/money-hub?source=pwa-shortcut#today",
+      "icons": [
+        {
+          "src": "/maskable_icon_x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
       "name": "Income Tax Calculator",
       "short_name": "Income tax",
       "description": "FY 2026-27, new vs old regime",
@@ -104,19 +117,6 @@
       "short_name": "EMI",
       "description": "Home and personal loan EMI",
       "url": "/home-loan-emi-calculator?source=pwa-shortcut",
-      "icons": [
-        {
-          "src": "/maskable_icon_x96.png",
-          "sizes": "96x96",
-          "type": "image/png"
-        }
-      ]
-    },
-    {
-      "name": "PPF Calculator",
-      "short_name": "PPF",
-      "description": "Public Provident Fund at 7.1%",
-      "url": "/ppf-calculator?source=pwa-shortcut",
       "icons": [
         {
           "src": "/maskable_icon_x96.png",

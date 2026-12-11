@@ -119,6 +119,7 @@
 /kvp-calculator
 /lumpsum-calculator-online
 /mahila-samman-savings-certificate-mssc-calculator
+/money-hub
 /national-pension-system-nps-calculator
 /national-savings-certificate-nsc-calculator
 /offline

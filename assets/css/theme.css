@@ -571,3 +571,32 @@ header .card.h-100 { height: auto !important; min-height: 100%; }
 @media (max-width: 575.98px) { .ng-best::after { position: static; display: block; margin-top: .2rem; } }
 :lang(hi) .ng-best::after { content: "कम टैक्स"; }
 :lang(bn) .ng-best::after { content: "কম কর"; }
+
+/* Money Hub nav link */
+.navbar .nav-link.ng-nav-hub { white-space: nowrap; display: inline-flex; align-items: center; gap: .4rem; color: var(--ng-primary) !important; font-weight: 700; }
+.ng-nav-hub-dot { width: 8px; height: 8px; border-radius: 50%; background: #ff8c1a; box-shadow: 0 0 0 0 rgba(255,140,26,.6); animation: ng-hub-pulse 2.4s infinite; }
+@keyframes ng-hub-pulse { 0% { box-shadow: 0 0 0 0 rgba(255,140,26,.55); } 70% { box-shadow: 0 0 0 7px rgba(255,140,26,0); } 100% { box-shadow: 0 0 0 0 rgba(255,140,26,0); } }
+@media (prefers-reduced-motion: reduce) { .ng-nav-hub-dot { animation: none; } }
+.ng-hub-promo { display: flex; align-items: center; gap: 1rem; max-width: 46rem; margin: 1.5rem auto 0; padding: .9rem 1rem .9rem 1.1rem; text-align: left;
+    border-radius: var(--ng-radius-lg); border: 1px solid var(--ng-border); background: linear-gradient(120deg, var(--ng-primary-soft), var(--ng-surface) 60%);
+    box-shadow: var(--ng-shadow-sm); color: var(--ng-text); text-decoration: none; transition: transform .2s var(--ng-ease), box-shadow .2s; }
+.ng-hub-promo:hover { transform: translateY(-2px); box-shadow: var(--ng-shadow); color: var(--ng-text); }
+.ng-hub-promo-icons { display: flex; align-items: flex-end; flex: none; }
+.ng-hub-promo-icons svg + svg { margin-left: -10px; }
+.ng-hub-promo-text { flex: 1; min-width: 0; text-align: left; }
+.ng-hub-promo-text b { display: block; color: var(--ng-heading); font-size: 1.02rem; }
+.ng-hub-promo-text small { color: var(--ng-muted); font-size: .86rem; line-height: 1.4; display: block; }
+@media (max-width: 575px) { .ng-hub-promo { flex-wrap: wrap; } .ng-hub-promo-text { flex-basis: calc(100% - 140px); } .ng-hub-promo .btn { width: 100%; } }
+@media (max-width: 380px) { .ng-hub-promo-text { flex-basis: 100%; } }
+/* compact desktop nav between 992 and 1399px so all items fit on one line */
+@media (min-width: 992px) and (max-width: 1399.98px) {
+    .ng-nav .container { max-width: 100%; }
+    .ng-nav .nav-link { font-size: .88rem; padding: .5rem .5rem !important; }
+    .ng-nav .ng-search-btn span, .ng-nav .ng-search-btn kbd { display: none !important; }
+    .ng-nav .ng-search-btn { padding: 0; }
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .ng-nav .navbar-brand p, .ng-nav .navbar-brand .h4 { font-size: 1.1rem; }
+    .ng-nav .nav-link { font-size: .84rem; padding: .5rem .4rem !important; }
+    .ng-nav .nav-link .ng-nav-hub-dot { display: none; }
+}

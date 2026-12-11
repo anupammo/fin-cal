@@ -1,0 +1,84 @@
+app_html = '''                        <link rel="stylesheet" href="/assets/css/money-hub.css?v=1">
+                        <div id="hub" class="hub" aria-live="off">
+                            <noscript><div class="card hub-card hub-noscript">The Money Hub needs JavaScript. Please enable it to build your family plan.</div></noscript>
+                            <div class="hub-loading">Loading your Money Hub…</div>
+                        </div>'''
+
+content = '''                    <h2>What is the Family Money Hub?</h2>
+                    <p>The Money Hub is a free, private money coach for your whole family. You add the people you plan for, your
+                        monthly income and spending, your savings and your insurance. In about two minutes you get a
+                        <b>money health score out of 100</b>, a <b>step-by-step plan</b> in the right order, and a short list of
+                        <b>daily money habits</b> that earn XP, keep a streak going and unlock badges.</p>
+
+                    <h2>How the money health score works</h2>
+                    <p>The score is made of six pillars that financial planners check first. Each pillar is scored from 0 to 100
+                        and weighted:</p>
+                    <ul>
+                        <li><b>Savings rate (20%)</b> – share of family income left after spending and EMIs. 20–30% is healthy.</li>
+                        <li><b>Emergency fund (20%)</b> – months of expenses you can cover from easy-access savings. Aim for 6.</li>
+                        <li><b>Debt load (15%)</b> – EMIs as a share of income, under 30%, and no credit-card debt.</li>
+                        <li><b>Life cover (15%)</b> – pure term insurance of about 10 times yearly income when someone depends on you.</li>
+                        <li><b>Health cover (15%)</b> – a family floater of ₹10 lakh or more, including a super top-up.</li>
+                        <li><b>Investing habit (15%)</b> – 15–20% of income invested every month through SIPs, PPF, NPS or EPF.</li>
+                    </ul>
+                    <p>80 and above is <i>Excellent</i>, 60–79 <i>Good</i>, 40–59 <i>Fair</i> and below 40 <i>Needs care</i>.
+                        The fastest way to raise your score is to fix the weakest pillar first — the plan tab puts those steps at the top.</p>
+
+                    <h2>Your step-by-step plan</h2>
+                    <p>The plan follows the order most planners recommend in India: protect first (health insurance, emergency
+                        fund, term cover), then clear costly debt, then grow (raise your savings rate, start SIPs, use tax
+                        benefits) and finally plan goals for each family member — Sukanya Samriddhi for a young daughter, an
+                        education fund for children, regular income for parents above 60 and a retirement target. Each step
+                        explains why it matters, how to do it and links to the right calculator.</p>
+
+                    <h2>Daily habits, streaks and rewards</h2>
+                    <p>Money is built by small things done every day. Tick off a few habits — log your spending, stay within
+                        today's budget, skip an impulse buy, read the money tip — to earn XP. Do at least one every day to keep
+                        your streak alive, level up from <i>Saver Seed</i> to <i>Legend</i>, and collect badges for milestones
+                        like a 7-day streak, a 3-month emergency fund or a score above 80. You can switch on a daily reminder at
+                        the time that suits you.</p>
+
+                    <h2>Your data stays on your device</h2>
+                    <p>Nothing you type is sent to Nivesguru or anyone else. Your profile is saved only in this browser on this
+                        device. Use <b>Download backup</b> in the Rewards tab to keep a copy or move to a new phone, and
+                        <b>Delete all data</b> to clear it at any time. For the best experience, install Nivesguru as an app
+                        from your browser menu.</p>
+
+                    <h2>Related calculators</h2>
+                    <p><a href="income-tax-calculator">Income tax calculator</a> · <a href="80c-tax-saving-calculator">80C tax-saving planner</a> ·
+                        <a href="systematic-investment-plan-sip-return-calculator">SIP calculator</a> · <a href="retirement-calculator">Retirement calculator</a> ·
+                        <a href="sukanya-samriddhi-yojana-ssy-calculator">Sukanya Samriddhi calculator</a> · <a href="home-loan-emi-calculator">Home loan EMI calculator</a></p>
+'''
+
+faqs = [
+    ('Is the Money Hub free?',
+     'Yes. The Money Hub is completely free, needs no sign-up and has no hidden charges.'),
+    ("Is my family's financial data safe?",
+     "Your data never leaves your device. It is stored only in your browser's local storage, is not uploaded to any server and can be deleted at any time from the Rewards tab."),
+    ('What is a good family money health score?',
+     'A score of 60 or more is good and 80 or more is excellent. Most families start between 40 and 60 because health insurance, the emergency fund or term cover is short. Fixing those first raises the score quickly.'),
+    ('How much emergency fund does a family need?',
+     'Keep at least 6 months of household expenses and EMIs in easy-access savings such as a savings account, sweep-in FD or liquid fund. Families with one earner or irregular income should aim for 9 to 12 months.'),
+    ('How much term insurance should I buy?',
+     'A common rule is about 10 times your yearly income, plus any outstanding loans, if someone depends on your income. Buy a pure term plan; endowment and money-back policies give far less cover for the same premium.'),
+    ('Will I lose my streak and data if I change phones?',
+     'Your data lives on the device you use. Download a backup from the Rewards tab and restore it on the new phone or browser to keep your streak, badges and plan.'),
+    ('Is this investment advice?',
+     'No. The Money Hub gives general educational guidance based on common financial-planning rules. It is not personalised investment advice. Check product details or speak to a SEBI-registered adviser before investing.'),
+]
+
+PAGE = dict(
+    slug='money-hub',
+    title='Family Money Hub: Free Money Health Score & Daily Plan | Nivesguru',
+    description='Get your family money health score, a step-by-step savings and insurance plan, and daily money habits with streaks and rewards. Free, private, no sign-up.',
+    app_name='Family Money Hub',
+    h1='Family Money Hub',
+    crumb='Money Hub',
+    tagline='Money health score · step-by-step plan · daily habits, streaks & badges · private to your device',
+    basis='Guidance based on common financial-planning rules; limits as applicable for FY 2026-27',
+    image='https://nivesguru.in/res/meta/money-hub.png',
+    app_html=app_html,
+    scripts=['/assets/js/hub-icons.js?v=1', '/assets/js/hub-core.js?v=1', '/assets/js/money-hub.js?v=1'],
+    script='',
+    form='', result='', content=content, faqs=faqs,
+)

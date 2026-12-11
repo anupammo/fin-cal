@@ -167,13 +167,28 @@ def page(p):
     <meta property="article:modified_time" content="{TODAY}T10:00:00+05:30">
     {P['STYLE'].strip()}
     <link rel="canonical" href="{url}">{alts}
-{EXTRA_CSS}</head>
+{p.get('extra_head', '')}{EXTRA_CSS}</head>
 '''
     share_text = esc(f"{p['app_name']} – {L['share_text']}: {url}")
     from urllib.parse import quote
     wa = 'https://wa.me/?text=' + quote(f"{p['app_name']} – {L['share_text']}: {url}")
-    body = f'''{P['NAV']}<div class="container py-5">
-                <div class="row g-3">
+    if p.get('app_html'):
+        main = f'''                <div class="row g-3">
+                    <div class="col-12">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb mb-2">
+                                <li class="breadcrumb-item"><a href="./">{L['home']}</a></li>
+                                <li class="breadcrumb-item active" aria-current="page">{esc(p['crumb'])}</li>
+                            </ol>
+                        </nav>
+                        <h1 class="lead fs-3 mb-1">{esc(p['h1'])}</h1>
+                        <p class="text-muted small mb-3">{p['tagline']}</p>
+{p['app_html']}
+                    </div>
+                </div>
+'''
+    else:
+        main = f'''                <div class="row g-3">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
                             <div class="card-body p-4 p-md-5">
@@ -202,7 +217,12 @@ def page(p):
                         </div>
                     </div>
                 </div>
-                <div class="row">
+'''
+    scripts = p.get('scripts') or ['/calc-core.js']
+    script_tags = ''.join(f'    <script src="{x}"></script>\n' for x in scripts)
+    inline = f"    <script>\n{p['script']}\n    </script>\n" if p.get('script') else ''
+    body = f'''{P['NAV']}<div class="container py-5">
+{main}                <div class="row">
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
@@ -229,11 +249,7 @@ def page(p):
         </div>
     </section>
     {P['LINKS_FOOTER']}
-{BOOTSTRAP_JS}    <script src="/calc-core.js"></script>
-    <script>
-{p['script']}
-    </script>
-    <script src="/app.js"></script>
+{BOOTSTRAP_JS}{script_tags}{inline}    <script src="/app.js"></script>
 </body>
 </html>
 '''

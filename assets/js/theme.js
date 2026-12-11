@@ -18,6 +18,7 @@
 
     /* ---------- Calculator index for search ---------- */
     var CALCS = [
+        ['Family Money Hub – health score & daily plan', 'money-hub', 'Plan', 'family budget savings health score habits streak goals expense tracker plan'],
         ['Income Tax Calculator FY 2026-27', 'income-tax-calculator', 'Tax', 'itr new old regime slab salary'],
         ['80C Tax-Saving Planner', '80c-tax-saving-calculator', 'Tax', '80c 80d nps elss tax saving investment deduction'],
         ['इनकम टैक्स कैलकुलेटर (हिंदी)', 'hi/income-tax-calculator', 'Tax', 'income tax hindi aaykar'],
