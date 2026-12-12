@@ -301,6 +301,36 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function sipFactor(i, months, step) {   // value of a ₹1 SIP rising by step every year
+            var v = 0, s = 1;
+            for (var m = 1; m <= months; m++) { v = (v + s) * (1 + i); if (m % 12 === 0) s *= 1 + step; }
+            return v;
+        }
+        function calc() {
+            var age = Math.round(NG.val('age')), ret = Math.round(NG.val('ret')), life = Math.round(NG.val('life'));
+            var inf = NG.val('inf') / 100, pre = NG.val('pre') / 100, post = NG.val('post') / 100, step = NG.val('step') / 100;
+            var n = Math.max(ret - age, 0), yrs = Math.max(life - ret, 1);
+            var annual = NG.val('exp') * 12 * Math.pow(1 + inf, n);
+            var corpus = 0;
+            for (var k = 0; k < yrs; k++) corpus += annual * Math.pow(1 + inf, k) / Math.pow(1 + post, k);
+            var fvs = NG.val('sav') * Math.pow(1 + pre, n), gap = Math.max(0, corpus - fvs);
+            var sip = n > 0 ? gap / sipFactor(pre / 12, n * 12, step) : 0;
+            NG.setText('corpus', NG.inr(corpus));
+            NG.setText('expRet', NG.inr(annual / 12));
+            NG.setText('fvs', NG.inr(fvs));
+            NG.setText('gap', NG.inr(gap));
+            NG.setText('sip', gap > 0 ? NG.inr(sip) : '₹ 0');
+            document.getElementById('boxSip').classList.toggle('ng-best', gap === 0);
+            NG.setHTML('msg', gap === 0 ? 'Your current savings are on track to cover retirement. Keep investing to stay ahead of inflation.' :
+                'The corpus covers ' + yrs + ' years of expenses that keep rising with inflation, while the remaining money earns ' + (post * 100).toFixed(1) + '%. ' +
+                (step > 0 ? 'The SIP above rises by ' + (step * 100) + '% every year.' : ''));
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -644,34 +674,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="calc-core.js"></script>
-    <script>
-        function sipFactor(i, months, step) {   // value of a ₹1 SIP rising by step every year
-            var v = 0, s = 1;
-            for (var m = 1; m <= months; m++) { v = (v + s) * (1 + i); if (m % 12 === 0) s *= 1 + step; }
-            return v;
-        }
-        function calc() {
-            var age = Math.round(NG.val('age')), ret = Math.round(NG.val('ret')), life = Math.round(NG.val('life'));
-            var inf = NG.val('inf') / 100, pre = NG.val('pre') / 100, post = NG.val('post') / 100, step = NG.val('step') / 100;
-            var n = Math.max(ret - age, 0), yrs = Math.max(life - ret, 1);
-            var annual = NG.val('exp') * 12 * Math.pow(1 + inf, n);
-            var corpus = 0;
-            for (var k = 0; k < yrs; k++) corpus += annual * Math.pow(1 + inf, k) / Math.pow(1 + post, k);
-            var fvs = NG.val('sav') * Math.pow(1 + pre, n), gap = Math.max(0, corpus - fvs);
-            var sip = n > 0 ? gap / sipFactor(pre / 12, n * 12, step) : 0;
-            NG.setText('corpus', NG.inr(corpus));
-            NG.setText('expRet', NG.inr(annual / 12));
-            NG.setText('fvs', NG.inr(fvs));
-            NG.setText('gap', NG.inr(gap));
-            NG.setText('sip', gap > 0 ? NG.inr(sip) : '₹ 0');
-            document.getElementById('boxSip').classList.toggle('ng-best', gap === 0);
-            NG.setHTML('msg', gap === 0 ? 'Your current savings are on track to cover retirement. Keep investing to stay ahead of inflation.' :
-                'The corpus covers ' + yrs + ' years of expenses that keep rising with inflation, while the remaining money earns ' + (post * 100).toFixed(1) + '%. ' +
-                (step > 0 ? 'The SIP above rises by ' + (step * 100) + '% every year.' : ''));
-        }
-        NG.bind(calc);
-    </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 {% endraw %}

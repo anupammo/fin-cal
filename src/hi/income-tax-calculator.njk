@@ -299,6 +299,49 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+        function row(label, a, b) {
+            return '<tr><td>' + label + '</td><td class="text-end">' + a + '</td><td class="text-end">' + b + '</td></tr>';
+        }
+        function lakh(v) { return v === Infinity ? 'से ऊपर' : '₹' + (v / 100000).toLocaleString('en-IN') + ' लाख'; }
+        function calc() {
+            var o = {
+                gross: NG.val('gross'), other: NG.val('other'), salaried: document.getElementById('salaried').checked,
+                ageGroup: document.getElementById('age').value, employerNps: NG.val('enps'),
+                ded80C: NG.val('d80c'), ded80D: NG.val('d80d'), hra: NG.val('hra'), homeLoan: NG.val('home'),
+                nps1B: NG.val('nps'), otherDed: NG.val('oth')
+            };
+            var n = NG.computeTax('new', o), d = NG.computeTax('old', o), f = NG.inr;
+            NG.setText('newTotal', f(n.total));
+            NG.setText('oldTotal', f(d.total));
+            var best = n.total <= d.total ? n : d;
+            document.getElementById('boxNew').classList.toggle('ng-best', best === n);
+            document.getElementById('boxOld').classList.toggle('ng-best', best === d);
+            var diff = Math.abs(n.total - d.total);
+            NG.setHTML('verdict', diff === 0 ? 'दोनों व्यवस्थाओं में टैक्स बराबर है।' :
+                '<b>' + (best === n ? 'नई' : 'पुरानी') + ' व्यवस्था में आपके ' + f(diff) + ' सालाना बचते हैं</b> (' + f(diff / 12) + ' प्रति माह)।');
+            NG.setHTML('cmp',
+                row('कुल आय', f(n.grossIncome), f(d.grossIncome)) +
+                row('स्टैंडर्ड डिडक्शन', f(n.stdDeduction), f(d.stdDeduction)) +
+                row('अन्य कटौतियाँ', f(n.deductions), f(d.deductions)) +
+                row('<b>कर योग्य आय</b>', '<b>' + f(n.taxable) + '</b>', '<b>' + f(d.taxable) + '</b>') +
+                row('स्लैब के अनुसार टैक्स', f(n.slabTax), f(d.slabTax)) +
+                row('रिबेट 87A / मार्जिनल रिलीफ़', '− ' + f(n.rebate), '− ' + f(d.rebate)) +
+                row('सरचार्ज', f(n.surcharge), f(d.surcharge)) +
+                row('स्वास्थ्य और शिक्षा सेस (4%)', f(n.cess), f(d.cess)) +
+                row('<b>कुल टैक्स</b>', '<b>' + f(n.total) + '</b>', '<b>' + f(d.total) + '</b>') +
+                row('मासिक टैक्स (TDS)', f(n.total / 12), f(d.total / 12)) +
+                row('प्रभावी टैक्स दर', n.effectiveRate.toFixed(2) + '%', d.effectiveRate.toFixed(2) + '%'));
+            NG.setText('slabFor', best === n ? 'नई' : 'पुरानी');
+            NG.setHTML('slabs', best.rows.map(function (r) {
+                return '<tr><td>' + lakh(r.from) + ' – ' + lakh(r.to) + '</td><td class="text-end">' + (r.rate * 100) + '%</td><td class="text-end">' + f(r.tax) + '</td></tr>';
+            }).join(''));
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -563,47 +606,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/calc-core.js"></script>
-    <script>
-        function row(label, a, b) {
-            return '<tr><td>' + label + '</td><td class="text-end">' + a + '</td><td class="text-end">' + b + '</td></tr>';
-        }
-        function lakh(v) { return v === Infinity ? 'से ऊपर' : '₹' + (v / 100000).toLocaleString('en-IN') + ' लाख'; }
-        function calc() {
-            var o = {
-                gross: NG.val('gross'), other: NG.val('other'), salaried: document.getElementById('salaried').checked,
-                ageGroup: document.getElementById('age').value, employerNps: NG.val('enps'),
-                ded80C: NG.val('d80c'), ded80D: NG.val('d80d'), hra: NG.val('hra'), homeLoan: NG.val('home'),
-                nps1B: NG.val('nps'), otherDed: NG.val('oth')
-            };
-            var n = NG.computeTax('new', o), d = NG.computeTax('old', o), f = NG.inr;
-            NG.setText('newTotal', f(n.total));
-            NG.setText('oldTotal', f(d.total));
-            var best = n.total <= d.total ? n : d;
-            document.getElementById('boxNew').classList.toggle('ng-best', best === n);
-            document.getElementById('boxOld').classList.toggle('ng-best', best === d);
-            var diff = Math.abs(n.total - d.total);
-            NG.setHTML('verdict', diff === 0 ? 'दोनों व्यवस्थाओं में टैक्स बराबर है।' :
-                '<b>' + (best === n ? 'नई' : 'पुरानी') + ' व्यवस्था में आपके ' + f(diff) + ' सालाना बचते हैं</b> (' + f(diff / 12) + ' प्रति माह)।');
-            NG.setHTML('cmp',
-                row('कुल आय', f(n.grossIncome), f(d.grossIncome)) +
-                row('स्टैंडर्ड डिडक्शन', f(n.stdDeduction), f(d.stdDeduction)) +
-                row('अन्य कटौतियाँ', f(n.deductions), f(d.deductions)) +
-                row('<b>कर योग्य आय</b>', '<b>' + f(n.taxable) + '</b>', '<b>' + f(d.taxable) + '</b>') +
-                row('स्लैब के अनुसार टैक्स', f(n.slabTax), f(d.slabTax)) +
-                row('रिबेट 87A / मार्जिनल रिलीफ़', '− ' + f(n.rebate), '− ' + f(d.rebate)) +
-                row('सरचार्ज', f(n.surcharge), f(d.surcharge)) +
-                row('स्वास्थ्य और शिक्षा सेस (4%)', f(n.cess), f(d.cess)) +
-                row('<b>कुल टैक्स</b>', '<b>' + f(n.total) + '</b>', '<b>' + f(d.total) + '</b>') +
-                row('मासिक टैक्स (TDS)', f(n.total / 12), f(d.total / 12)) +
-                row('प्रभावी टैक्स दर', n.effectiveRate.toFixed(2) + '%', d.effectiveRate.toFixed(2) + '%'));
-            NG.setText('slabFor', best === n ? 'नई' : 'पुरानी');
-            NG.setHTML('slabs', best.rows.map(function (r) {
-                return '<tr><td>' + lakh(r.from) + ' – ' + lakh(r.to) + '</td><td class="text-end">' + (r.rate * 100) + '%</td><td class="text-end">' + f(r.tax) + '</td></tr>';
-            }).join(''));
-        }
-        NG.bind(calc);
-    </script>
     <script src="/app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 {% endraw %}

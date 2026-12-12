@@ -264,6 +264,28 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function calc() {
+            var sal = NG.val('sal'), y = Math.floor(NG.val('yrs')), mo = Math.floor(NG.val('mos'));
+            var cov = document.getElementById('cov').value === 'yes';
+            var years = cov ? y + (mo >= 6 ? 1 : 0) : y;
+            var raw = cov ? sal * 15 * years / 26 : sal * 15 * years / 30;
+            var g = Math.min(raw, 2000000);
+            NG.setText('g', NG.inr(g));
+            NG.setHTML('det',
+                '<tr><td>Formula</td><td class="text-end">' + (cov ? '15 × salary × years ÷ 26' : '15 × salary × years ÷ 30') + '</td></tr>' +
+                '<tr><td>Years counted</td><td class="text-end">' + years + '</td></tr>' +
+                '<tr><td>Calculated amount</td><td class="text-end">' + NG.inr(raw) + '</td></tr>' +
+                '<tr><td>Tax-free limit (private sector)</td><td class="text-end">₹ 20,00,000</td></tr>');
+            var note = y + mo / 12 < 5 ? '⚠ Permanent employees normally need 5 years of continuous service (fixed-term employees: 1 year; not required on death or disability).' :
+                (raw > 2000000 ? 'Capped at the ₹20 lakh ceiling.' : 'Fully tax-free up to ₹20 lakh for private-sector employees.');
+            NG.setText('note', note);
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -608,26 +630,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="calc-core.js"></script>
-    <script>
-        function calc() {
-            var sal = NG.val('sal'), y = Math.floor(NG.val('yrs')), mo = Math.floor(NG.val('mos'));
-            var cov = document.getElementById('cov').value === 'yes';
-            var years = cov ? y + (mo >= 6 ? 1 : 0) : y;
-            var raw = cov ? sal * 15 * years / 26 : sal * 15 * years / 30;
-            var g = Math.min(raw, 2000000);
-            NG.setText('g', NG.inr(g));
-            NG.setHTML('det',
-                '<tr><td>Formula</td><td class="text-end">' + (cov ? '15 × salary × years ÷ 26' : '15 × salary × years ÷ 30') + '</td></tr>' +
-                '<tr><td>Years counted</td><td class="text-end">' + years + '</td></tr>' +
-                '<tr><td>Calculated amount</td><td class="text-end">' + NG.inr(raw) + '</td></tr>' +
-                '<tr><td>Tax-free limit (private sector)</td><td class="text-end">₹ 20,00,000</td></tr>');
-            var note = y + mo / 12 < 5 ? '⚠ Permanent employees normally need 5 years of continuous service (fixed-term employees: 1 year; not required on death or disability).' :
-                (raw > 2000000 ? 'Capped at the ₹20 lakh ceiling.' : 'Fully tax-free up to ₹20 lakh for private-sector employees.');
-            NG.setText('note', note);
-        }
-        NG.bind(calc);
-    </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 {% endraw %}

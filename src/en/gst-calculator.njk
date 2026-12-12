@@ -269,6 +269,31 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function calc() {
+            var amt = NG.val('amt'), mode = document.getElementById('mode').value;
+            var sel = document.getElementById('rate').value;
+            document.getElementById('customBox').classList.toggle('d-none', sel !== 'custom');
+            var rate = sel === 'custom' ? NG.val('crate') : parseFloat(sel);
+            var net, gst;
+            if (mode === 'add') { net = amt; gst = amt * rate / 100; }
+            else { net = amt * 100 / (100 + rate); gst = amt - net; }
+            var total = net + gst, f = function (v) { return '₹ ' + v.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+            NG.setText('net', f(net)); NG.setText('gst', f(gst)); NG.setText('total', f(total));
+            var inter = document.getElementById('supply').value === 'inter';
+            NG.setHTML('split', inter
+                ? '<tr><td>IGST @ ' + rate + '%</td><td class="text-end">' + f(gst) + '</td></tr>'
+                : '<tr><td>CGST @ ' + rate / 2 + '%</td><td class="text-end">' + f(gst / 2) + '</td></tr>' +
+                  '<tr><td>SGST / UTGST @ ' + rate / 2 + '%</td><td class="text-end">' + f(gst / 2) + '</td></tr>');
+            var p = total > 0 ? net / total * 100 : 100;
+            document.getElementById('barNet').style.width = p + '%';
+            document.getElementById('barGst').style.width = (100 - p) + '%';
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -630,29 +655,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="calc-core.js"></script>
-    <script>
-        function calc() {
-            var amt = NG.val('amt'), mode = document.getElementById('mode').value;
-            var sel = document.getElementById('rate').value;
-            document.getElementById('customBox').classList.toggle('d-none', sel !== 'custom');
-            var rate = sel === 'custom' ? NG.val('crate') : parseFloat(sel);
-            var net, gst;
-            if (mode === 'add') { net = amt; gst = amt * rate / 100; }
-            else { net = amt * 100 / (100 + rate); gst = amt - net; }
-            var total = net + gst, f = function (v) { return '₹ ' + v.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
-            NG.setText('net', f(net)); NG.setText('gst', f(gst)); NG.setText('total', f(total));
-            var inter = document.getElementById('supply').value === 'inter';
-            NG.setHTML('split', inter
-                ? '<tr><td>IGST @ ' + rate + '%</td><td class="text-end">' + f(gst) + '</td></tr>'
-                : '<tr><td>CGST @ ' + rate / 2 + '%</td><td class="text-end">' + f(gst / 2) + '</td></tr>' +
-                  '<tr><td>SGST / UTGST @ ' + rate / 2 + '%</td><td class="text-end">' + f(gst / 2) + '</td></tr>');
-            var p = total > 0 ? net / total * 100 : 100;
-            document.getElementById('barNet').style.width = p + '%';
-            document.getElementById('barGst').style.width = (100 - p) + '%';
-        }
-        NG.bind(calc);
-    </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 {% endraw %}

@@ -280,7 +280,8 @@
     <link rel="alternate" href="https://nivesguru.in/hi/senior-citizens-savings-scheme-scss-calculator" hreflang="hi" />
     <link rel="alternate" href="https://nivesguru.in/bn/senior-citizens-savings-scheme-scss-calculator" hreflang="bn" />
     <link rel="alternate" href="https://nivesguru.in/senior-citizens-savings-scheme-scss-calculator" hreflang="x-default" />
-    <link rel="stylesheet" href="/assets/css/theme.css?v=2">
+    <link rel="stylesheet" href="/assets/css/theme.css?v=3">
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
 </head>
 <body>
     <a class="visually-hidden-focusable ng-skip" href="#main">मुख्य जानकारी पर जाएँ</a>
@@ -511,6 +512,24 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+        var T = {"yrs": "साल", "yr_after": "साल पूरे होने पर", "deposited": "कुल जमा", "balance": "खाते में रकम", "interest": "ब्याज की कमाई", "mat": "मैच्योरिटी पर मिलेंगे", "deposits": "आपकी जमा", "interest_leg": "ब्याज", "rate": "ब्याज दर (सालाना)", "ppf_dep": "हर साल कितना जमा करेंगे", "ppf_yrs": "कितने साल (15 साल + 5-5 साल का विस्तार)", "ppf_help": "एक साल में कम से कम ₹500 और ज़्यादा से ज़्यादा ₹1.5 लाख। अक्टूबर–दिसंबर 2026 की दर 7.1% है।", "ssy_dep": "हर साल कितना जमा करेंगे", "ssy_age": "बेटी की आज की उम्र", "ssy_help": "सालाना ₹250 से ₹1.5 लाख तक। पैसा सिर्फ़ पहले 15 साल जमा होता है।", "ssy_age_opt": "{n} साल", "ssy_age_0": "1 साल से कम", "ssy_when": "खाता {y} में मैच्योर होगा — तब बेटी लगभग {a} साल की होगी।", "ssy_note": "16वें से 21वें साल तक कोई जमा नहीं, फिर भी ब्याज जुड़ता रहता है।", "fd_amt": "FD की रकम", "fd_yrs": "कितने साल के लिए", "fd_senior": "मैं 60 साल या उससे ज़्यादा उम्र का हूँ (आमतौर पर +0.5%)", "fd_help": "ज़्यादातर बैंक हर तिमाही ब्याज जोड़ते हैं। अपने बैंक की आज की दर डालें।", "fd_eff": "असल सालाना कमाई (तिमाही चक्रवृद्धि)", "rd_dep": "हर महीने कितना जमा करेंगे", "rd_yrs": "कितने साल", "rd_help": "पोस्ट ऑफिस RD: 5 साल, 6.7% (अक्टूबर–दिसंबर 2026)। बैंक RD के लिए अपने बैंक की दर डालें।", "mis_amt": "एक बार में कितना जमा करेंगे", "mis_joint": "जॉइंट खाता (पति-पत्नी या 2-3 लोग मिलकर)", "mis_help": "सिंगल खाते में अधिकतम ₹9 लाख, जॉइंट में ₹15 लाख। दर 7.4% (अक्टूबर–दिसंबर 2026)।", "mis_month": "हर महीने मिलेंगे", "mis_year": "साल भर में", "mis_total": "5 साल में कुल ब्याज", "mis_back": "5 साल बाद पूरी रकम वापस", "mis_over": "सिंगल खाते की सीमा ₹9 लाख है — ज़्यादा रकम के लिए जॉइंट खाता चुनें।", "mis_over_j": "जॉइंट खाते की सीमा ₹15 लाख है।", "scss_amt": "कितना जमा करेंगे", "scss_help": "अधिकतम ₹30 लाख (पति-पत्नी के अलग-अलग खाते में कुल ₹60 लाख)। दर 8.2% (अक्टूबर–दिसंबर 2026)।", "scss_q": "हर तिमाही मिलेंगे", "scss_m": "यानी हर महीने लगभग", "scss_y": "साल भर में", "scss_total": "5 साल में कुल ब्याज", "scss_tds": "सालाना ब्याज ₹1 लाख से ज़्यादा है, इसलिए TDS कट सकता है। आय टैक्स के दायरे से कम हो तो बैंक/पोस्ट ऑफिस में फ़ॉर्म 15H जमा करें।", "scss_notds": "सालाना ब्याज ₹1 लाख से कम है, इसलिए वरिष्ठ नागरिकों के लिए TDS नहीं कटेगा।", "title_ppf": "15 साल बाद आपका PPF", "title_ssy": "सुकन्या खाते की मैच्योरिटी", "title_fd": "FD पूरी होने पर", "title_rd": "RD पूरी होने पर", "title_mis": "आपकी पक्की मासिक आमदनी", "title_scss": "आपकी तिमाही पेंशन जैसी आमदनी"};
+        function calc() {
+            var P = Math.min(NG.val('amt'), 3000000), r = NG.val('rate'), q = P * r / 400;
+            NG.setText('q', NG.inr(q)); NG.setText('m', NG.inr(q / 3)); NG.setText('y', NG.inr(q * 4)); NG.setText('total', NG.inr(q * 20));
+            NG.setText('tds', q * 4 > 100000 ? T.scss_tds : T.scss_notds);
+        }
+        Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
+            b.addEventListener('click', function () {
+                var el = document.getElementById(b.dataset.for); el.value = b.dataset.pick;
+                el.dispatchEvent(new Event('input', { bubbles: true }));
+            });
+        });
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -758,23 +777,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/calc-core.js"></script>
-    <script>
-        var T = {"yrs": "साल", "yr_after": "साल पूरे होने पर", "deposited": "कुल जमा", "balance": "खाते में रकम", "interest": "ब्याज की कमाई", "mat": "मैच्योरिटी पर मिलेंगे", "deposits": "आपकी जमा", "interest_leg": "ब्याज", "rate": "ब्याज दर (सालाना)", "ppf_dep": "हर साल कितना जमा करेंगे", "ppf_yrs": "कितने साल (15 साल + 5-5 साल का विस्तार)", "ppf_help": "एक साल में कम से कम ₹500 और ज़्यादा से ज़्यादा ₹1.5 लाख। अक्टूबर–दिसंबर 2026 की दर 7.1% है।", "ssy_dep": "हर साल कितना जमा करेंगे", "ssy_age": "बेटी की आज की उम्र", "ssy_help": "सालाना ₹250 से ₹1.5 लाख तक। पैसा सिर्फ़ पहले 15 साल जमा होता है।", "ssy_age_opt": "{n} साल", "ssy_age_0": "1 साल से कम", "ssy_when": "खाता {y} में मैच्योर होगा — तब बेटी लगभग {a} साल की होगी।", "ssy_note": "16वें से 21वें साल तक कोई जमा नहीं, फिर भी ब्याज जुड़ता रहता है।", "fd_amt": "FD की रकम", "fd_yrs": "कितने साल के लिए", "fd_senior": "मैं 60 साल या उससे ज़्यादा उम्र का हूँ (आमतौर पर +0.5%)", "fd_help": "ज़्यादातर बैंक हर तिमाही ब्याज जोड़ते हैं। अपने बैंक की आज की दर डालें।", "fd_eff": "असल सालाना कमाई (तिमाही चक्रवृद्धि)", "rd_dep": "हर महीने कितना जमा करेंगे", "rd_yrs": "कितने साल", "rd_help": "पोस्ट ऑफिस RD: 5 साल, 6.7% (अक्टूबर–दिसंबर 2026)। बैंक RD के लिए अपने बैंक की दर डालें।", "mis_amt": "एक बार में कितना जमा करेंगे", "mis_joint": "जॉइंट खाता (पति-पत्नी या 2-3 लोग मिलकर)", "mis_help": "सिंगल खाते में अधिकतम ₹9 लाख, जॉइंट में ₹15 लाख। दर 7.4% (अक्टूबर–दिसंबर 2026)।", "mis_month": "हर महीने मिलेंगे", "mis_year": "साल भर में", "mis_total": "5 साल में कुल ब्याज", "mis_back": "5 साल बाद पूरी रकम वापस", "mis_over": "सिंगल खाते की सीमा ₹9 लाख है — ज़्यादा रकम के लिए जॉइंट खाता चुनें।", "mis_over_j": "जॉइंट खाते की सीमा ₹15 लाख है।", "scss_amt": "कितना जमा करेंगे", "scss_help": "अधिकतम ₹30 लाख (पति-पत्नी के अलग-अलग खाते में कुल ₹60 लाख)। दर 8.2% (अक्टूबर–दिसंबर 2026)।", "scss_q": "हर तिमाही मिलेंगे", "scss_m": "यानी हर महीने लगभग", "scss_y": "साल भर में", "scss_total": "5 साल में कुल ब्याज", "scss_tds": "सालाना ब्याज ₹1 लाख से ज़्यादा है, इसलिए TDS कट सकता है। आय टैक्स के दायरे से कम हो तो बैंक/पोस्ट ऑफिस में फ़ॉर्म 15H जमा करें।", "scss_notds": "सालाना ब्याज ₹1 लाख से कम है, इसलिए वरिष्ठ नागरिकों के लिए TDS नहीं कटेगा।", "title_ppf": "15 साल बाद आपका PPF", "title_ssy": "सुकन्या खाते की मैच्योरिटी", "title_fd": "FD पूरी होने पर", "title_rd": "RD पूरी होने पर", "title_mis": "आपकी पक्की मासिक आमदनी", "title_scss": "आपकी तिमाही पेंशन जैसी आमदनी"};
-        function calc() {
-            var P = Math.min(NG.val('amt'), 3000000), r = NG.val('rate'), q = P * r / 400;
-            NG.setText('q', NG.inr(q)); NG.setText('m', NG.inr(q / 3)); NG.setText('y', NG.inr(q * 4)); NG.setText('total', NG.inr(q * 20));
-            NG.setText('tds', q * 4 > 100000 ? T.scss_tds : T.scss_notds);
-        }
-        Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
-            b.addEventListener('click', function () {
-                var el = document.getElementById(b.dataset.for); el.value = b.dataset.pick;
-                el.dispatchEvent(new Event('input', { bubbles: true }));
-            });
-        });
-        NG.bind(calc);
-    </script>
     <script src="/app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 </body>
 </html>

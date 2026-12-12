@@ -297,7 +297,8 @@
     <link rel="alternate" href="https://nivesguru.in/80c-tax-saving-calculator" hreflang="en" />
     <link rel="alternate" href="https://nivesguru.in/hi/80c-tax-saving-calculator" hreflang="hi" />
     <link rel="alternate" href="https://nivesguru.in/80c-tax-saving-calculator" hreflang="x-default" />
-    <link rel="stylesheet" href="/assets/css/theme.css?v=2">
+    <link rel="stylesheet" href="/assets/css/theme.css?v=3">
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
 </head>
 <body>
     <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
@@ -625,6 +626,47 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+        function calc() {
+            var f = NG.inr, age = document.getElementById('age').value;
+            var raw80c = NG.val('epf') + NG.val('ppf') + NG.val('elss') + NG.val('lic') + NG.val('homep') + NG.val('fees') + NG.val('oth');
+            var c80 = Math.min(raw80c, 150000), room = 150000 - c80;
+            var nps = Math.min(NG.val('nps'), 50000);
+            var selfCap = age === 'normal' ? 25000 : 50000;
+            var parCap = document.getElementById('parSen').checked ? 50000 : 25000;
+            var d80 = Math.min(NG.val('hself'), selfCap) + Math.min(NG.val('hpar'), parCap);
+            var base = { gross: NG.val('sal'), salaried: true, ageGroup: age, ded80D: d80, nps1B: nps,
+                         hra: NG.val('hra'), homeLoan: NG.val('hint') };
+            var o = NG.computeTax('old', Object.assign({ ded80C: c80 }, base));
+            var full = NG.computeTax('old', Object.assign({ ded80C: 150000 }, base));
+            var n = NG.computeTax('new', base);
+            NG.setText('used', f(c80) + ' of ₹ 1,50,000');
+            document.getElementById('bUsed').style.width = (c80 / 150000 * 100) + '%';
+            NG.setText('room', room > 0 ? f(room) + ' of 80C room left' + (raw80c > 150000 ? '' : '.') :
+                (raw80c > 150000 ? 'Limit reached: ' + f(raw80c - 150000) + ' above the cap earns no extra deduction.' : 'Limit fully used.'));
+            NG.setText('newTax', f(n.total)); NG.setText('oldTax', f(o.total));
+            var best = n.total <= o.total ? 'new' : 'old';
+            document.getElementById('boxNew').classList.toggle('ng-best', best === 'new');
+            document.getElementById('boxOld').classList.toggle('ng-best', best === 'old');
+            var diff = Math.abs(n.total - o.total);
+            NG.setHTML('verdict', diff === 0 ? 'Both regimes give the same tax.' :
+                '<b>The ' + best + ' regime is cheaper by ' + f(diff) + '</b> a year.' +
+                (best === 'new' ? ' 80C, 80D and NPS 80CCD(1B) deductions do not count in the new regime, so invest for your goals, not just for tax.' : ''));
+            var save = o.total - full.total;
+            NG.setHTML('tip', room > 0 && save > 0 ?
+                'Investing the remaining <b>' + f(room) + '</b> in 80C would cut your old-regime tax by <b>' + f(save) + '</b>' +
+                (full.total < n.total ? ' — and make the old regime the better choice.' : (best === 'new' ? ', but the new regime would still be cheaper.' : '.')) :
+                (room > 0 ? 'Extra 80C investment would not reduce your tax further.' : ''));
+            function r(l, v) { return '<tr><td>' + l + '</td><td class="text-end">' + f(v) + '</td></tr>'; }
+            NG.setHTML('ded', r('Standard deduction', o.stdDeduction) + r('Section 80C', c80) + r('NPS 80CCD(1B)', nps) +
+                r('Section 80D', d80) + r('HRA + home-loan interest', NG.val('hra') + Math.min(NG.val('hint'), 200000)) +
+                '<tr><td><b>Taxable income (old)</b></td><td class="text-end"><b>' + f(o.taxable) + '</b></td></tr>');
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -987,46 +1029,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/calc-core.js"></script>
-    <script>
-        function calc() {
-            var f = NG.inr, age = document.getElementById('age').value;
-            var raw80c = NG.val('epf') + NG.val('ppf') + NG.val('elss') + NG.val('lic') + NG.val('homep') + NG.val('fees') + NG.val('oth');
-            var c80 = Math.min(raw80c, 150000), room = 150000 - c80;
-            var nps = Math.min(NG.val('nps'), 50000);
-            var selfCap = age === 'normal' ? 25000 : 50000;
-            var parCap = document.getElementById('parSen').checked ? 50000 : 25000;
-            var d80 = Math.min(NG.val('hself'), selfCap) + Math.min(NG.val('hpar'), parCap);
-            var base = { gross: NG.val('sal'), salaried: true, ageGroup: age, ded80D: d80, nps1B: nps,
-                         hra: NG.val('hra'), homeLoan: NG.val('hint') };
-            var o = NG.computeTax('old', Object.assign({ ded80C: c80 }, base));
-            var full = NG.computeTax('old', Object.assign({ ded80C: 150000 }, base));
-            var n = NG.computeTax('new', base);
-            NG.setText('used', f(c80) + ' of ₹ 1,50,000');
-            document.getElementById('bUsed').style.width = (c80 / 150000 * 100) + '%';
-            NG.setText('room', room > 0 ? f(room) + ' of 80C room left' + (raw80c > 150000 ? '' : '.') :
-                (raw80c > 150000 ? 'Limit reached: ' + f(raw80c - 150000) + ' above the cap earns no extra deduction.' : 'Limit fully used.'));
-            NG.setText('newTax', f(n.total)); NG.setText('oldTax', f(o.total));
-            var best = n.total <= o.total ? 'new' : 'old';
-            document.getElementById('boxNew').classList.toggle('ng-best', best === 'new');
-            document.getElementById('boxOld').classList.toggle('ng-best', best === 'old');
-            var diff = Math.abs(n.total - o.total);
-            NG.setHTML('verdict', diff === 0 ? 'Both regimes give the same tax.' :
-                '<b>The ' + best + ' regime is cheaper by ' + f(diff) + '</b> a year.' +
-                (best === 'new' ? ' 80C, 80D and NPS 80CCD(1B) deductions do not count in the new regime, so invest for your goals, not just for tax.' : ''));
-            var save = o.total - full.total;
-            NG.setHTML('tip', room > 0 && save > 0 ?
-                'Investing the remaining <b>' + f(room) + '</b> in 80C would cut your old-regime tax by <b>' + f(save) + '</b>' +
-                (full.total < n.total ? ' — and make the old regime the better choice.' : (best === 'new' ? ', but the new regime would still be cheaper.' : '.')) :
-                (room > 0 ? 'Extra 80C investment would not reduce your tax further.' : ''));
-            function r(l, v) { return '<tr><td>' + l + '</td><td class="text-end">' + f(v) + '</td></tr>'; }
-            NG.setHTML('ded', r('Standard deduction', o.stdDeduction) + r('Section 80C', c80) + r('NPS 80CCD(1B)', nps) +
-                r('Section 80D', d80) + r('HRA + home-loan interest', NG.val('hra') + Math.min(NG.val('hint'), 200000)) +
-                '<tr><td><b>Taxable income (old)</b></td><td class="text-end"><b>' + f(o.taxable) + '</b></td></tr>');
-        }
-        NG.bind(calc);
-    </script>
     <script src="/app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 </body>
 </html>

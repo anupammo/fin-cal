@@ -295,6 +295,48 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function r(label, y, bold) {
+            var f = NG.inr, a = f(y / 12), b = f(y);
+            if (bold) { label = '<b>' + label + '</b>'; a = '<b>' + a + '</b>'; b = '<b>' + b + '</b>'; }
+            return '<tr><td>' + label + '</td><td class="text-end">' + a + '</td><td class="text-end">' + b + '</td></tr>';
+        }
+        function calc() {
+            var ctc = NG.val('ctc'), basic = ctc * Math.min(NG.val('basic'), 100) / 100;
+            var pfWage = document.getElementById('pfOn').value === 'cap' ? Math.min(basic / 12, 15000) * 12 : basic;
+            var erPf = document.getElementById('pfIn').checked ? pfWage * 0.12 : 0;
+            var grat = document.getElementById('gratIn').checked ? basic * 0.0481 : 0;
+            var gross = Math.max(0, ctc - erPf - grat);
+            var eePf = Math.min(pfWage * 0.12, gross);
+            var pt = Math.min(NG.val('pt') * 12, 2500), oth = NG.val('othDed') * 12;
+            var regime = document.getElementById('regime').value;
+            var t = NG.computeTax(regime, { gross: gross, salaried: true, profTax: pt, ded80C: eePf + NG.val('old80') });
+            var inHand = Math.max(0, gross - eePf - pt - oth - t.total);
+            NG.setText('monthly', NG.inr(inHand / 12));
+            NG.setText('yearly', NG.inr(inHand));
+            NG.setText('taxY', NG.inr(t.total));
+            var tot = ctc || 1;
+            document.getElementById('bIn').style.width = inHand / tot * 100 + '%';
+            document.getElementById('bTax').style.width = t.total / tot * 100 + '%';
+            document.getElementById('bPf').style.width = (erPf + eePf + grat) / tot * 100 + '%';
+            document.getElementById('bOth').style.width = (pt + oth) / tot * 100 + '%';
+            NG.setHTML('brk',
+                r('CTC', ctc, true) +
+                r('Basic + DA', basic) +
+                r('Employer PF (12%)', erPf) +
+                r('Gratuity provision', grat) +
+                r('Gross salary', gross, true) +
+                r('Employee PF (12%)', eePf) +
+                r('Professional tax', pt) +
+                r('Other deductions', oth) +
+                r('Income tax (' + regime + ' regime, incl. cess)', t.total) +
+                r('In-hand salary', inHand, true));
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -639,46 +681,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="calc-core.js"></script>
-    <script>
-        function r(label, y, bold) {
-            var f = NG.inr, a = f(y / 12), b = f(y);
-            if (bold) { label = '<b>' + label + '</b>'; a = '<b>' + a + '</b>'; b = '<b>' + b + '</b>'; }
-            return '<tr><td>' + label + '</td><td class="text-end">' + a + '</td><td class="text-end">' + b + '</td></tr>';
-        }
-        function calc() {
-            var ctc = NG.val('ctc'), basic = ctc * Math.min(NG.val('basic'), 100) / 100;
-            var pfWage = document.getElementById('pfOn').value === 'cap' ? Math.min(basic / 12, 15000) * 12 : basic;
-            var erPf = document.getElementById('pfIn').checked ? pfWage * 0.12 : 0;
-            var grat = document.getElementById('gratIn').checked ? basic * 0.0481 : 0;
-            var gross = Math.max(0, ctc - erPf - grat);
-            var eePf = Math.min(pfWage * 0.12, gross);
-            var pt = Math.min(NG.val('pt') * 12, 2500), oth = NG.val('othDed') * 12;
-            var regime = document.getElementById('regime').value;
-            var t = NG.computeTax(regime, { gross: gross, salaried: true, profTax: pt, ded80C: eePf + NG.val('old80') });
-            var inHand = Math.max(0, gross - eePf - pt - oth - t.total);
-            NG.setText('monthly', NG.inr(inHand / 12));
-            NG.setText('yearly', NG.inr(inHand));
-            NG.setText('taxY', NG.inr(t.total));
-            var tot = ctc || 1;
-            document.getElementById('bIn').style.width = inHand / tot * 100 + '%';
-            document.getElementById('bTax').style.width = t.total / tot * 100 + '%';
-            document.getElementById('bPf').style.width = (erPf + eePf + grat) / tot * 100 + '%';
-            document.getElementById('bOth').style.width = (pt + oth) / tot * 100 + '%';
-            NG.setHTML('brk',
-                r('CTC', ctc, true) +
-                r('Basic + DA', basic) +
-                r('Employer PF (12%)', erPf) +
-                r('Gratuity provision', grat) +
-                r('Gross salary', gross, true) +
-                r('Employee PF (12%)', eePf) +
-                r('Professional tax', pt) +
-                r('Other deductions', oth) +
-                r('Income tax (' + regime + ' regime, incl. cess)', t.total) +
-                r('In-hand salary', inHand, true));
-        }
-        NG.bind(calc);
-    </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 {% endraw %}

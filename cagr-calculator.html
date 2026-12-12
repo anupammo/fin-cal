@@ -286,7 +286,8 @@
         }
     </style>
     <link rel="canonical" href="https://nivesguru.in/cagr-calculator">
-    <link rel="stylesheet" href="/assets/css/theme.css?v=2">
+    <link rel="stylesheet" href="/assets/css/theme.css?v=3">
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
 </head>
 <body>
     <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
@@ -547,6 +548,27 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function calc() {
+            var pv = NG.val('pv'), fv = NG.val('fv'), n = NG.val('yrs');
+            if (!pv || !n) { NG.setText('cagr', '–'); return; }
+            var c = Math.pow(fv / pv, 1 / n) - 1;
+            NG.setText('cagr', (c * 100).toFixed(2) + '%');
+            NG.setText('abs', ((fv / pv - 1) * 100).toFixed(2) + '%');
+            NG.setText('gain', NG.inr(fv - pv));
+            var rule = c > 0 ? 'At this rate money doubles in about ' + (Math.log(2) / Math.log(1 + c)).toFixed(1) + ' years.' : '';
+            NG.setText('msg', rule);
+            var rows = '';
+            for (var y = 1; y <= Math.min(Math.ceil(n), 40); y++) {
+                rows += '<tr><td>' + y + '</td><td class="text-end">' + NG.inr(pv * Math.pow(1 + c, Math.min(y, n))) + '</td></tr>';
+            }
+            NG.setHTML('yearRows', rows);
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -887,26 +909,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="calc-core.js"></script>
-    <script>
-        function calc() {
-            var pv = NG.val('pv'), fv = NG.val('fv'), n = NG.val('yrs');
-            if (!pv || !n) { NG.setText('cagr', '–'); return; }
-            var c = Math.pow(fv / pv, 1 / n) - 1;
-            NG.setText('cagr', (c * 100).toFixed(2) + '%');
-            NG.setText('abs', ((fv / pv - 1) * 100).toFixed(2) + '%');
-            NG.setText('gain', NG.inr(fv - pv));
-            var rule = c > 0 ? 'At this rate money doubles in about ' + (Math.log(2) / Math.log(1 + c)).toFixed(1) + ' years.' : '';
-            NG.setText('msg', rule);
-            var rows = '';
-            for (var y = 1; y <= Math.min(Math.ceil(n), 40); y++) {
-                rows += '<tr><td>' + y + '</td><td class="text-end">' + NG.inr(pv * Math.pow(1 + c, Math.min(y, n))) + '</td></tr>';
-            }
-            NG.setHTML('yearRows', rows);
-        }
-        NG.bind(calc);
-    </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 </body>
 </html>

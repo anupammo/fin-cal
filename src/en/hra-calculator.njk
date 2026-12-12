@@ -278,6 +278,26 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function calc() {
+            var m = Math.min(Math.max(Math.round(NG.val('months')), 1), 12);
+            var basic = NG.val('basic') * m, hra = NG.val('hra') * m, rent = NG.val('rent') * m;
+            var city = document.getElementById('city').value, fy = document.getElementById('fy').value;
+            var metro = city === 'm4' || (city === 'm8' && fy === '2627');
+            var pct = metro ? 50 : 40;
+            var a = hra, b = Math.max(0, rent - basic * 0.10), c = basic * pct / 100;
+            var ex = Math.min(a, b, c);
+            NG.setText('ex', NG.inr(ex)); NG.setText('tx', NG.inr(hra - ex));
+            function tr(t, v) { return '<tr' + (v === ex ? ' class="table-success"' : '') + '><td>' + t + '</td><td class="text-end">' + NG.inr(v) + '</td></tr>'; }
+            NG.setHTML('rules', tr('1. Actual HRA received', a) + tr('2. Rent paid − 10% of basic + DA', b) + tr('3. ' + pct + '% of basic + DA (' + (metro ? 'metro' : 'non-metro') + ')', c));
+            NG.setText('note', (city === 'm8' && fy === '2526') ? 'For FY 2025-26 these four cities still use the 40% limit. They move to 50% from FY 2026-27.' :
+                'HRA exemption is available only in the old tax regime.');
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -625,24 +645,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="calc-core.js"></script>
-    <script>
-        function calc() {
-            var m = Math.min(Math.max(Math.round(NG.val('months')), 1), 12);
-            var basic = NG.val('basic') * m, hra = NG.val('hra') * m, rent = NG.val('rent') * m;
-            var city = document.getElementById('city').value, fy = document.getElementById('fy').value;
-            var metro = city === 'm4' || (city === 'm8' && fy === '2627');
-            var pct = metro ? 50 : 40;
-            var a = hra, b = Math.max(0, rent - basic * 0.10), c = basic * pct / 100;
-            var ex = Math.min(a, b, c);
-            NG.setText('ex', NG.inr(ex)); NG.setText('tx', NG.inr(hra - ex));
-            function tr(t, v) { return '<tr' + (v === ex ? ' class="table-success"' : '') + '><td>' + t + '</td><td class="text-end">' + NG.inr(v) + '</td></tr>'; }
-            NG.setHTML('rules', tr('1. Actual HRA received', a) + tr('2. Rent paid − 10% of basic + DA', b) + tr('3. ' + pct + '% of basic + DA (' + (metro ? 'metro' : 'non-metro') + ')', c));
-            NG.setText('note', (city === 'm8' && fy === '2526') ? 'For FY 2025-26 these four cities still use the 40% limit. They move to 50% from FY 2026-27.' :
-                'HRA exemption is available only in the old tax regime.');
-        }
-        NG.bind(calc);
-    </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 {% endraw %}

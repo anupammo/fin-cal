@@ -286,7 +286,8 @@
         }
     </style>
     <link rel="canonical" href="https://nivesguru.in/step-up-sip-calculator">
-    <link rel="stylesheet" href="/assets/css/theme.css?v=2">
+    <link rel="stylesheet" href="/assets/css/theme.css?v=3">
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
 </head>
 <body>
     <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
@@ -557,6 +558,32 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function grow(sip, step, i, years, rows) {
+            var val = 0, inv = 0, html = '';
+            for (var y = 1; y <= years; y++) {
+                for (var m = 0; m < 12; m++) { val = (val + sip) * (1 + i); inv += sip; }
+                if (rows) html += '<tr><td>' + y + '</td><td class="text-end">' + NG.inr(sip) + '</td><td class="text-end">' + NG.inr(inv) + '</td><td class="text-end">' + NG.inr(val) + '</td></tr>';
+                sip *= 1 + step;
+            }
+            return { val: val, inv: inv, html: html };
+        }
+        function calc() {
+            var sip = NG.val('sip'), step = NG.val('step') / 100, i = NG.val('ret') / 1200, yrs = Math.round(NG.val('yrs'));
+            var s = grow(sip, step, i, yrs, true), flat = grow(sip, 0, i, yrs, false);
+            NG.setText('fv', NG.inr(s.val)); NG.setText('inv', NG.inr(s.inv)); NG.setText('gain', NG.inr(s.val - s.inv));
+            NG.setHTML('yearRows', s.html);
+            var t = Math.max(s.val, 1);
+            document.getElementById('b1').style.width = s.inv / t * 100 + '%';
+            document.getElementById('b2').style.width = (s.val - s.inv) / t * 100 + '%';
+            NG.setHTML('cmp', 'A regular SIP of ' + NG.inr(sip) + ' without step-up would grow to <b>' + NG.inr(flat.val) +
+                '</b>. Stepping up adds <b>' + NG.inr(s.val - flat.val) + '</b>.');
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -894,31 +921,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="calc-core.js"></script>
-    <script>
-        function grow(sip, step, i, years, rows) {
-            var val = 0, inv = 0, html = '';
-            for (var y = 1; y <= years; y++) {
-                for (var m = 0; m < 12; m++) { val = (val + sip) * (1 + i); inv += sip; }
-                if (rows) html += '<tr><td>' + y + '</td><td class="text-end">' + NG.inr(sip) + '</td><td class="text-end">' + NG.inr(inv) + '</td><td class="text-end">' + NG.inr(val) + '</td></tr>';
-                sip *= 1 + step;
-            }
-            return { val: val, inv: inv, html: html };
-        }
-        function calc() {
-            var sip = NG.val('sip'), step = NG.val('step') / 100, i = NG.val('ret') / 1200, yrs = Math.round(NG.val('yrs'));
-            var s = grow(sip, step, i, yrs, true), flat = grow(sip, 0, i, yrs, false);
-            NG.setText('fv', NG.inr(s.val)); NG.setText('inv', NG.inr(s.inv)); NG.setText('gain', NG.inr(s.val - s.inv));
-            NG.setHTML('yearRows', s.html);
-            var t = Math.max(s.val, 1);
-            document.getElementById('b1').style.width = s.inv / t * 100 + '%';
-            document.getElementById('b2').style.width = (s.val - s.inv) / t * 100 + '%';
-            NG.setHTML('cmp', 'A regular SIP of ' + NG.inr(sip) + ' without step-up would grow to <b>' + NG.inr(flat.val) +
-                '</b>. Stepping up adds <b>' + NG.inr(s.val - flat.val) + '</b>.');
-        }
-        NG.bind(calc);
-    </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 </body>
 </html>

@@ -289,6 +289,43 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function emiOf(p, i, n) { return i ? p * i * Math.pow(1 + i, n) / (Math.pow(1 + i, n) - 1) : p / n; }
+        function months(m) { var y = Math.floor(m / 12), r = m % 12; return y + ' yr' + (r ? ' ' + r + ' mo' : ''); }
+        function calc() {
+            var p = NG.val('amt'), i = NG.val('rate') / 1200, n = Math.round(NG.val('yrs') * 12);
+            if (!p || !n) return;
+            var extra = NG.val('extra'), lump = NG.val('lump'), lumpAt = Math.round(NG.val('lumpYr')) * 12;
+            var emi = emiOf(p, i, n), baseInt = emi * n - p;
+            var b = p, m = 0, tInt = 0, rows = '', yP = 0, yI = 0, yX = 0;
+            while (b > 0.5 && m < n) {
+                m++;
+                var interest = b * i, princ = Math.min(emi - interest, b);
+                b -= princ; tInt += interest; yP += princ; yI += interest;
+                var pre = Math.min(extra, b); b -= pre; yX += pre;
+                if (m === lumpAt && lump > 0) { var l = Math.min(lump, b); b -= l; yX += l; }
+                if (m % 12 === 0 || b <= 0.5 || m === n) {
+                    rows += '<tr><td>' + Math.ceil(m / 12) + '</td><td class="text-end">' + NG.inr(yP) + '</td><td class="text-end">' + NG.inr(yI) +
+                        '</td><td class="text-end">' + NG.inr(yX) + '</td><td class="text-end">' + NG.inr(Math.max(b, 0)) + '</td></tr>';
+                    yP = yI = yX = 0;
+                }
+            }
+            NG.setText('emi', NG.inr(emi));
+            NG.setText('int', NG.inr(tInt));
+            NG.setText('tot', NG.inr(p + tInt));
+            NG.setText('saved', NG.inr(Math.max(0, baseInt - tInt)));
+            NG.setText('tenure', months(m) + (m < n ? ' (−' + months(n - m) + ')' : ''));
+            document.getElementById('boxSave').classList.toggle('ng-best', baseInt - tInt > 1);
+            NG.setHTML('yearRows', rows);
+            var t = p + tInt;
+            document.getElementById('b1').style.width = p / t * 100 + '%';
+            document.getElementById('b2').style.width = tInt / t * 100 + '%';
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -639,41 +676,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="calc-core.js"></script>
-    <script>
-        function emiOf(p, i, n) { return i ? p * i * Math.pow(1 + i, n) / (Math.pow(1 + i, n) - 1) : p / n; }
-        function months(m) { var y = Math.floor(m / 12), r = m % 12; return y + ' yr' + (r ? ' ' + r + ' mo' : ''); }
-        function calc() {
-            var p = NG.val('amt'), i = NG.val('rate') / 1200, n = Math.round(NG.val('yrs') * 12);
-            if (!p || !n) return;
-            var extra = NG.val('extra'), lump = NG.val('lump'), lumpAt = Math.round(NG.val('lumpYr')) * 12;
-            var emi = emiOf(p, i, n), baseInt = emi * n - p;
-            var b = p, m = 0, tInt = 0, rows = '', yP = 0, yI = 0, yX = 0;
-            while (b > 0.5 && m < n) {
-                m++;
-                var interest = b * i, princ = Math.min(emi - interest, b);
-                b -= princ; tInt += interest; yP += princ; yI += interest;
-                var pre = Math.min(extra, b); b -= pre; yX += pre;
-                if (m === lumpAt && lump > 0) { var l = Math.min(lump, b); b -= l; yX += l; }
-                if (m % 12 === 0 || b <= 0.5 || m === n) {
-                    rows += '<tr><td>' + Math.ceil(m / 12) + '</td><td class="text-end">' + NG.inr(yP) + '</td><td class="text-end">' + NG.inr(yI) +
-                        '</td><td class="text-end">' + NG.inr(yX) + '</td><td class="text-end">' + NG.inr(Math.max(b, 0)) + '</td></tr>';
-                    yP = yI = yX = 0;
-                }
-            }
-            NG.setText('emi', NG.inr(emi));
-            NG.setText('int', NG.inr(tInt));
-            NG.setText('tot', NG.inr(p + tInt));
-            NG.setText('saved', NG.inr(Math.max(0, baseInt - tInt)));
-            NG.setText('tenure', months(m) + (m < n ? ' (−' + months(n - m) + ')' : ''));
-            document.getElementById('boxSave').classList.toggle('ng-best', baseInt - tInt > 1);
-            NG.setHTML('yearRows', rows);
-            var t = p + tInt;
-            document.getElementById('b1').style.width = p / t * 100 + '%';
-            document.getElementById('b2').style.width = tInt / t * 100 + '%';
-        }
-        NG.bind(calc);
-    </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 {% endraw %}

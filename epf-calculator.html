@@ -286,7 +286,8 @@
         }
     </style>
     <link rel="canonical" href="https://nivesguru.in/epf-calculator">
-    <link rel="stylesheet" href="/assets/css/theme.css?v=2">
+    <link rel="stylesheet" href="/assets/css/theme.css?v=3">
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
 </head>
 <body>
     <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
@@ -574,6 +575,40 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function calc() {
+            var basic = NG.val('basic'), age = Math.floor(NG.val('age')), ret = Math.floor(NG.val('ret'));
+            var bal = NG.val('bal'), inc = NG.val('inc') / 100, rate = NG.val('rate') / 100;
+            var eps = document.getElementById('eps').checked;
+            var tEe = 0, tEr = 0, tInt = 0, tEps = 0, rows = '';
+            for (var a = age; a < ret; a++) {
+                var interest = 0;
+                for (var m = 0; m < 12; m++) {
+                    var ee = basic * 0.12;
+                    var pension = eps ? Math.min(basic, 15000) * 0.0833 : 0;
+                    var er = basic * 0.12 - pension;
+                    bal += ee + er;
+                    interest += bal * rate / 12;  // interest on the monthly running balance
+                    tEe += ee; tEr += er; tEps += pension;
+                }
+                bal += interest; tInt += interest;  // credited once a year
+                rows += '<tr><td>' + (a + 1) + '</td><td class="text-end">' + NG.inr(basic) + '</td><td class="text-end">' + NG.inr(bal) + '</td></tr>';
+                basic *= 1 + inc;
+            }
+            NG.setText('corpus', NG.inr(bal));
+            NG.setText('ee', NG.inr(tEe)); NG.setText('er', NG.inr(tEr));
+            NG.setText('int', NG.inr(tInt)); NG.setText('epsT', NG.inr(tEps));
+            NG.setHTML('yrs', rows);
+            var start = bal - tEe - tEr - tInt, tot = Math.max(bal, 1);
+            document.getElementById('b1').style.width = (tEe + Math.max(start, 0)) / tot * 100 + '%';
+            document.getElementById('b2').style.width = tEr / tot * 100 + '%';
+            document.getElementById('b3').style.width = tInt / tot * 100 + '%';
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -923,39 +958,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="calc-core.js"></script>
-    <script>
-        function calc() {
-            var basic = NG.val('basic'), age = Math.floor(NG.val('age')), ret = Math.floor(NG.val('ret'));
-            var bal = NG.val('bal'), inc = NG.val('inc') / 100, rate = NG.val('rate') / 100;
-            var eps = document.getElementById('eps').checked;
-            var tEe = 0, tEr = 0, tInt = 0, tEps = 0, rows = '';
-            for (var a = age; a < ret; a++) {
-                var interest = 0;
-                for (var m = 0; m < 12; m++) {
-                    var ee = basic * 0.12;
-                    var pension = eps ? Math.min(basic, 15000) * 0.0833 : 0;
-                    var er = basic * 0.12 - pension;
-                    bal += ee + er;
-                    interest += bal * rate / 12;  // interest on the monthly running balance
-                    tEe += ee; tEr += er; tEps += pension;
-                }
-                bal += interest; tInt += interest;  // credited once a year
-                rows += '<tr><td>' + (a + 1) + '</td><td class="text-end">' + NG.inr(basic) + '</td><td class="text-end">' + NG.inr(bal) + '</td></tr>';
-                basic *= 1 + inc;
-            }
-            NG.setText('corpus', NG.inr(bal));
-            NG.setText('ee', NG.inr(tEe)); NG.setText('er', NG.inr(tEr));
-            NG.setText('int', NG.inr(tInt)); NG.setText('epsT', NG.inr(tEps));
-            NG.setHTML('yrs', rows);
-            var start = bal - tEe - tEr - tInt, tot = Math.max(bal, 1);
-            document.getElementById('b1').style.width = (tEe + Math.max(start, 0)) / tot * 100 + '%';
-            document.getElementById('b2').style.width = tEr / tot * 100 + '%';
-            document.getElementById('b3').style.width = tInt / tot * 100 + '%';
-        }
-        NG.bind(calc);
-    </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 </body>
 </html>

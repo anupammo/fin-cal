@@ -1,4 +1,4 @@
-/*! Nivesguru UI v2: theme toggle, calculator search, language switch, slider fill. No dependencies. */
+/*! Nivesguru UI v3: theme toggle, calculator search, language switch, slider fill. No dependencies. */
 (function () {
     'use strict';
     var doc = document, root = doc.documentElement;
@@ -184,6 +184,40 @@
         el.style.setProperty('--ng-fill', (max > min ? (v - min) / (max - min) * 100 : 0) + '%');
     }
 
+    /* ---------- Accessibility repairs for legacy markup ---------- */
+    function a11y() {
+        // Sliders whose visible label is not wired to them: borrow the nearest preceding .form-label text
+        var r = doc.querySelectorAll('input[type="range"], input.form-control, select.form-select');
+        for (var i = 0; i < r.length; i++) {
+            var el = r[i];
+            if (el.labels && el.labels.length || el.getAttribute('aria-label') || el.getAttribute('aria-labelledby') || el.closest('.ng-nav')) continue;
+            var box = el.closest('.mb-3, .mb-4, .col, .form-group, div'), lab = box && box.querySelector('.form-label, label');
+            var txt = lab && lab.textContent.replace(/\s+/g, ' ').trim();
+            if (txt) el.setAttribute('aria-label', txt);
+        }
+        // Scrollable tables must be reachable by keyboard
+        var t = doc.querySelectorAll('.table-responsive');
+        for (var j = 0; j < t.length; j++) {
+            if (t[j].hasAttribute('tabindex')) continue;
+            t[j].setAttribute('tabindex', '0'); t[j].setAttribute('role', 'region');
+            var cap = t[j].querySelector('caption, th');
+            t[j].setAttribute('aria-label', cap ? cap.textContent.trim().slice(0, 60) : 'Table');
+        }
+    }
+    /* ---------- Gentle reveal of content cards as they scroll in ---------- */
+    function reveal() {
+        if (!('IntersectionObserver' in window) || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+        var els = doc.querySelectorAll('main section .card, section.container .card, .ng-content h2');
+        var io = new IntersectionObserver(function (en) {
+            en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('ng-in'); io.unobserve(e.target); } });
+        }, { rootMargin: '0px 0px -6% 0px' });
+        var vh = window.innerHeight;
+        for (var i = 0; i < els.length; i++) {
+            if (els[i].getBoundingClientRect().top < vh) continue;   // already on screen: never animate, never shift
+            els[i].classList.add('ng-reveal'); io.observe(els[i]);
+        }
+    }
+
     /* ---------- Init ---------- */
     function init() {
         applyTheme(root.getAttribute('data-bs-theme') || 'light');
@@ -207,6 +241,8 @@
             else if (e.key === '/' && !typing) { e.preventDefault(); openPalette(''); }
         });
         buildLang();
+        a11y();
+        reveal();
         var ranges = doc.querySelectorAll('input[type="range"]');
         for (var j = 0; j < ranges.length; j++) {
             fill(ranges[j]);

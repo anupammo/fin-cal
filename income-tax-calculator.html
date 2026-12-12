@@ -305,7 +305,8 @@
     <link rel="alternate" href="https://nivesguru.in/income-tax-calculator" hreflang="en" />
     <link rel="alternate" href="https://nivesguru.in/hi/income-tax-calculator" hreflang="hi" />
     <link rel="alternate" href="https://nivesguru.in/income-tax-calculator" hreflang="x-default" />
-    <link rel="stylesheet" href="/assets/css/theme.css?v=2">
+    <link rel="stylesheet" href="/assets/css/theme.css?v=3">
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
 </head>
 <body>
     <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
@@ -616,6 +617,49 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+        function row(label, a, b) {
+            return '<tr><td>' + label + '</td><td class="text-end">' + a + '</td><td class="text-end">' + b + '</td></tr>';
+        }
+        function lakh(v) { return v === Infinity ? 'above' : '₹' + (v / 100000).toLocaleString('en-IN') + 'L'; }
+        function calc() {
+            var o = {
+                gross: NG.val('gross'), other: NG.val('other'), salaried: document.getElementById('salaried').checked,
+                ageGroup: document.getElementById('age').value, employerNps: NG.val('enps'),
+                ded80C: NG.val('d80c'), ded80D: NG.val('d80d'), hra: NG.val('hra'), homeLoan: NG.val('home'),
+                nps1B: NG.val('nps'), otherDed: NG.val('oth')
+            };
+            var n = NG.computeTax('new', o), d = NG.computeTax('old', o), f = NG.inr;
+            NG.setText('newTotal', f(n.total));
+            NG.setText('oldTotal', f(d.total));
+            var best = n.total <= d.total ? n : d;
+            document.getElementById('boxNew').classList.toggle('ng-best', best === n);
+            document.getElementById('boxOld').classList.toggle('ng-best', best === d);
+            var diff = Math.abs(n.total - d.total);
+            NG.setHTML('verdict', diff === 0 ? 'Both regimes give the same tax.' :
+                '<b>' + (best === n ? 'New' : 'Old') + ' regime saves you ' + f(diff) + '</b> a year (' + f(diff / 12) + ' a month).');
+            NG.setHTML('cmp',
+                row('Gross income', f(n.grossIncome), f(d.grossIncome)) +
+                row('Standard deduction', f(n.stdDeduction), f(d.stdDeduction)) +
+                row('Other deductions', f(n.deductions), f(d.deductions)) +
+                row('<b>Taxable income</b>', '<b>' + f(n.taxable) + '</b>', '<b>' + f(d.taxable) + '</b>') +
+                row('Tax as per slabs', f(n.slabTax), f(d.slabTax)) +
+                row('Rebate 87A / marginal relief', '− ' + f(n.rebate), '− ' + f(d.rebate)) +
+                row('Surcharge', f(n.surcharge), f(d.surcharge)) +
+                row('Health & education cess (4%)', f(n.cess), f(d.cess)) +
+                row('<b>Total tax</b>', '<b>' + f(n.total) + '</b>', '<b>' + f(d.total) + '</b>') +
+                row('Monthly tax (TDS)', f(n.total / 12), f(d.total / 12)) +
+                row('Effective tax rate', n.effectiveRate.toFixed(2) + '%', d.effectiveRate.toFixed(2) + '%'));
+            NG.setText('slabFor', best === n ? 'new' : 'old');
+            NG.setHTML('slabs', best.rows.map(function (r) {
+                return '<tr><td>' + lakh(r.from) + ' – ' + lakh(r.to) + '</td><td class="text-end">' + (r.rate * 100) + '%</td><td class="text-end">' + f(r.tax) + '</td></tr>';
+            }).join(''));
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -1007,48 +1051,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/calc-core.js"></script>
-    <script>
-        function row(label, a, b) {
-            return '<tr><td>' + label + '</td><td class="text-end">' + a + '</td><td class="text-end">' + b + '</td></tr>';
-        }
-        function lakh(v) { return v === Infinity ? 'above' : '₹' + (v / 100000).toLocaleString('en-IN') + 'L'; }
-        function calc() {
-            var o = {
-                gross: NG.val('gross'), other: NG.val('other'), salaried: document.getElementById('salaried').checked,
-                ageGroup: document.getElementById('age').value, employerNps: NG.val('enps'),
-                ded80C: NG.val('d80c'), ded80D: NG.val('d80d'), hra: NG.val('hra'), homeLoan: NG.val('home'),
-                nps1B: NG.val('nps'), otherDed: NG.val('oth')
-            };
-            var n = NG.computeTax('new', o), d = NG.computeTax('old', o), f = NG.inr;
-            NG.setText('newTotal', f(n.total));
-            NG.setText('oldTotal', f(d.total));
-            var best = n.total <= d.total ? n : d;
-            document.getElementById('boxNew').classList.toggle('ng-best', best === n);
-            document.getElementById('boxOld').classList.toggle('ng-best', best === d);
-            var diff = Math.abs(n.total - d.total);
-            NG.setHTML('verdict', diff === 0 ? 'Both regimes give the same tax.' :
-                '<b>' + (best === n ? 'New' : 'Old') + ' regime saves you ' + f(diff) + '</b> a year (' + f(diff / 12) + ' a month).');
-            NG.setHTML('cmp',
-                row('Gross income', f(n.grossIncome), f(d.grossIncome)) +
-                row('Standard deduction', f(n.stdDeduction), f(d.stdDeduction)) +
-                row('Other deductions', f(n.deductions), f(d.deductions)) +
-                row('<b>Taxable income</b>', '<b>' + f(n.taxable) + '</b>', '<b>' + f(d.taxable) + '</b>') +
-                row('Tax as per slabs', f(n.slabTax), f(d.slabTax)) +
-                row('Rebate 87A / marginal relief', '− ' + f(n.rebate), '− ' + f(d.rebate)) +
-                row('Surcharge', f(n.surcharge), f(d.surcharge)) +
-                row('Health & education cess (4%)', f(n.cess), f(d.cess)) +
-                row('<b>Total tax</b>', '<b>' + f(n.total) + '</b>', '<b>' + f(d.total) + '</b>') +
-                row('Monthly tax (TDS)', f(n.total / 12), f(d.total / 12)) +
-                row('Effective tax rate', n.effectiveRate.toFixed(2) + '%', d.effectiveRate.toFixed(2) + '%'));
-            NG.setText('slabFor', best === n ? 'new' : 'old');
-            NG.setHTML('slabs', best.rows.map(function (r) {
-                return '<tr><td>' + lakh(r.from) + ' – ' + lakh(r.to) + '</td><td class="text-end">' + (r.rate * 100) + '%</td><td class="text-end">' + f(r.tax) + '</td></tr>';
-            }).join(''));
-        }
-        NG.bind(calc);
-    </script>
     <script src="/app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 </body>
 </html>

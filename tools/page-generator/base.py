@@ -58,6 +58,7 @@ BOOTSTRAP_JS = '''    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/
         crossorigin="anonymous"></script>
 '''
 
+EXPECT = '    <link rel="expect" href="#ng-calc-ready" blocking="render">\n'  # first paint waits for the calculator, not the page
 EXTRA_CSS = ''  # component styles now live in /assets/css/theme.css
 
 
@@ -173,7 +174,7 @@ def page(p):
     <meta property="article:modified_time" content="{TODAY}T10:00:00+05:30">
     {P['STYLE'].strip()}
     <link rel="canonical" href="{url}">{alts}
-{p.get('extra_head', '')}{EXTRA_CSS}</head>
+{p.get('extra_head', '')}{EXTRA_CSS}{EXPECT if 'NG.bind(' in (p.get('script') or '') else ''}</head>
 '''
     share_text = esc(f"{p['app_name']} – {L['share_text']}: {url}")
     from urllib.parse import quote
@@ -248,6 +249,8 @@ def page(p):
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+{script_tags}{inline}    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -261,7 +264,7 @@ def page(p):
         </div>
     </section>
     {P['LINKS_FOOTER']}
-{BOOTSTRAP_JS}{script_tags}{inline}    <script src="/app.js"></script>
+{BOOTSTRAP_JS}    <script src="/app.js"></script>
 </body>
 </html>
 '''

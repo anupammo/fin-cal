@@ -270,6 +270,27 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        // Each instalment compounds quarterly for the months it stays invested (India Post method).
+        function value(p, r, paid, end) {
+            var v = 0;
+            for (var k = 1; k <= paid; k++) v += p * Math.pow(1 + r / 400, 4 * (end - k + 1) / 12);
+            return v;
+        }
+        function calc() {
+            var p = NG.val('dep'), r = NG.val('rate'), n = Math.round(NG.val('yrs')) * 12;
+            var mat = value(p, r, n, n), inv = p * n, rows = '';
+            for (var y = 1; y <= n / 12; y++) rows += '<tr><td>' + y + '</td><td class="text-end">' + NG.inr(p * y * 12) + '</td><td class="text-end">' + NG.inr(value(p, r, y * 12, y * 12)) + '</td></tr>';
+            NG.setText('mat', NG.inr(mat)); NG.setText('inv', NG.inr(inv)); NG.setText('int', NG.inr(mat - inv));
+            NG.setHTML('yearRows', rows);
+            document.getElementById('b1').style.width = inv / mat * 100 + '%';
+            document.getElementById('b2').style.width = (mat - inv) / mat * 100 + '%';
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -615,25 +636,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="calc-core.js"></script>
-    <script>
-        // Each instalment compounds quarterly for the months it stays invested (India Post method).
-        function value(p, r, paid, end) {
-            var v = 0;
-            for (var k = 1; k <= paid; k++) v += p * Math.pow(1 + r / 400, 4 * (end - k + 1) / 12);
-            return v;
-        }
-        function calc() {
-            var p = NG.val('dep'), r = NG.val('rate'), n = Math.round(NG.val('yrs')) * 12;
-            var mat = value(p, r, n, n), inv = p * n, rows = '';
-            for (var y = 1; y <= n / 12; y++) rows += '<tr><td>' + y + '</td><td class="text-end">' + NG.inr(p * y * 12) + '</td><td class="text-end">' + NG.inr(value(p, r, y * 12, y * 12)) + '</td></tr>';
-            NG.setText('mat', NG.inr(mat)); NG.setText('inv', NG.inr(inv)); NG.setText('int', NG.inr(mat - inv));
-            NG.setHTML('yearRows', rows);
-            document.getElementById('b1').style.width = inv / mat * 100 + '%';
-            document.getElementById('b2').style.width = (mat - inv) / mat * 100 + '%';
-        }
-        NG.bind(calc);
-    </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 {% endraw %}

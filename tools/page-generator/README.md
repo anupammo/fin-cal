@@ -11,6 +11,7 @@ python3 ../apply-theme.py && python3 fix_logo.py       # design system + logo
 python3 ../pwa-head.py && python3 ../inject-hub-nav.py # PWA tags + Money Hub nav link
 python3 inject_links_3.py && python3 inject_links_hi.py  # more related links + Hindi menu
 python3 ../localize-chrome.py                           # Hindi/Bengali menus, footer and dates on hi/ and bn/ pages
+python3 ../early-calc.py                               # run calculator scripts right after the calculator
 ```
 
 ### Hindi and Bengali pages

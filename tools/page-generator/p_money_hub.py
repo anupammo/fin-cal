@@ -1,4 +1,4 @@
-app_html = '''                        <link rel="stylesheet" href="/assets/css/money-hub.css?v=3">
+app_html = '''                        <link rel="stylesheet" href="/assets/css/money-hub.css?v=4">
                         <div id="hub" class="hub" aria-live="off">
                             <noscript><div class="card hub-card hub-noscript">The Money Hub needs JavaScript. Please enable it to build your family plan.</div></noscript>
                             <div class="hub-loading">Loading your Money Hub…</div>

@@ -251,6 +251,32 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+        var T = {"yrs": "বছর", "yr_after": "বছর শেষে", "deposited": "মোট জমা", "balance": "অ্যাকাউন্টে টাকা", "interest": "সুদ থেকে আয়", "mat": "ম্যাচিওরিটিতে পাবেন", "deposits": "আপনার জমা", "interest_leg": "সুদ", "rate": "সুদের হার (বার্ষিক)", "ppf_dep": "বছরে কত টাকা জমা করবেন", "ppf_yrs": "কত বছর (15 বছর + 5 বছর করে বাড়ানো যায়)", "ppf_help": "বছরে কমপক্ষে ₹500, সর্বোচ্চ ₹1.5 লাখ। অক্টোবর–ডিসেম্বর 2026-এর হার 7.1%।", "ssy_dep": "বছরে কত টাকা জমা করবেন", "ssy_age": "মেয়ের এখনকার বয়স", "ssy_help": "বছরে ₹250 থেকে ₹1.5 লাখ। টাকা জমা হয় শুধু প্রথম 15 বছর।", "ssy_age_opt": "{n} বছর", "ssy_age_0": "1 বছরের কম", "ssy_when": "অ্যাকাউন্ট ম্যাচিওর হবে {y} সালে — তখন মেয়ের বয়স হবে প্রায় {a} বছর।", "ssy_note": "16 থেকে 21 বছর কোনো জমা লাগে না, তবু সুদ যোগ হতে থাকে।", "fd_amt": "FD-র টাকা", "fd_yrs": "কত বছরের জন্য", "fd_senior": "আমার বয়স 60 বা তার বেশি (সাধারণত +0.5%)", "fd_help": "বেশিরভাগ ব্যাংক প্রতি তিন মাসে সুদ যোগ করে। আপনার ব্যাংকের আজকের হার বসান।", "fd_eff": "আসল বার্ষিক আয় (ত্রৈমাসিক চক্রবৃদ্ধি)", "rd_dep": "মাসে কত টাকা জমা করবেন", "rd_yrs": "কত বছর", "rd_help": "পোস্ট অফিস RD: 5 বছর, 6.7% (অক্টোবর–ডিসেম্বর 2026)। ব্যাংক RD হলে ব্যাংকের হার বসান।", "mis_amt": "এককালীন কত টাকা রাখবেন", "mis_joint": "জয়েন্ট অ্যাকাউন্ট (স্বামী-স্ত্রী বা 2-3 জন মিলে)", "mis_help": "সিঙ্গল অ্যাকাউন্টে সর্বোচ্চ ₹9 লাখ, জয়েন্টে ₹15 লাখ। হার 7.4% (অক্টোবর–ডিসেম্বর 2026)।", "mis_month": "প্রতি মাসে পাবেন", "mis_year": "বছরে মোট", "mis_total": "5 বছরে মোট সুদ", "mis_back": "5 বছর পরে পুরো টাকা ফেরত", "mis_over": "সিঙ্গল অ্যাকাউন্টের সীমা ₹9 লাখ — বেশি টাকা রাখতে জয়েন্ট অ্যাকাউন্ট বেছে নিন।", "mis_over_j": "জয়েন্ট অ্যাকাউন্টের সীমা ₹15 লাখ।", "scss_amt": "কত টাকা রাখবেন", "scss_help": "সর্বোচ্চ ₹30 লাখ (স্বামী-স্ত্রীর আলাদা অ্যাকাউন্টে মিলিয়ে ₹60 লাখ)। হার 8.2% (অক্টোবর–ডিসেম্বর 2026)।", "scss_q": "প্রতি তিন মাসে পাবেন", "scss_m": "মানে মাসে প্রায়", "scss_y": "বছরে মোট", "scss_total": "5 বছরে মোট সুদ", "scss_tds": "বছরের সুদ ₹1 লাখের বেশি, তাই TDS কাটতে পারে। আয় করযোগ্য সীমার নিচে হলে ব্যাংক/পোস্ট অফিসে ফর্ম 15H জমা দিন।", "scss_notds": "বছরের সুদ ₹1 লাখের কম, তাই প্রবীণ নাগরিকদের TDS কাটবে না।", "title_ppf": "মেয়াদ শেষে আপনার PPF", "title_ssy": "সুকন্যা অ্যাকাউন্টের ম্যাচিওরিটি", "title_fd": "FD-র মেয়াদ শেষে", "title_rd": "RD-র মেয়াদ শেষে", "title_mis": "আপনার নিশ্চিত মাসিক আয়", "title_scss": "আপনার ত্রৈমাসিক আয়"};
+        function show(mat, inv, rows) {
+            NG.setText('mat', NG.inr(mat)); NG.setText('inv', NG.inr(inv)); NG.setText('int', NG.inr(mat - inv));
+            NG.setHTML('yearRows', rows.map(function (r) { return '<tr><td>' + r[0] + '</td><td class="text-end">' + NG.inr(r[1]) + '</td><td class="text-end">' + NG.inr(r[2]) + '</td></tr>'; }).join(''));
+            document.getElementById('b1').style.width = (mat ? inv / mat * 100 : 0) + '%';
+            document.getElementById('b2').style.width = (mat ? (mat - inv) / mat * 100 : 0) + '%';
+        }
+        // Each monthly instalment earns quarterly-compounded interest for the months it stays deposited.
+        function value(p, r, months) { var v = 0; for (var k = 1; k <= months; k++) v += p * Math.pow(1 + r / 400, 4 * (months - k + 1) / 12); return v; }
+        function calc() {
+            var p = NG.val('dep'), r = NG.val('rate'), n = Math.round(NG.val('yrs')), rows = [];
+            for (var y = 1; y <= n; y++) rows.push([y, p * 12 * y, value(p, r, 12 * y)]);
+            show(value(p, r, 12 * n), p * 12 * n, rows);
+        }
+        Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
+            b.addEventListener('click', function () {
+                var el = document.getElementById(b.dataset.for); el.value = b.dataset.pick;
+                el.dispatchEvent(new Event('input', { bubbles: true }));
+            });
+        });
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -487,30 +513,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/calc-core.js"></script>
-    <script>
-        var T = {"yrs": "বছর", "yr_after": "বছর শেষে", "deposited": "মোট জমা", "balance": "অ্যাকাউন্টে টাকা", "interest": "সুদ থেকে আয়", "mat": "ম্যাচিওরিটিতে পাবেন", "deposits": "আপনার জমা", "interest_leg": "সুদ", "rate": "সুদের হার (বার্ষিক)", "ppf_dep": "বছরে কত টাকা জমা করবেন", "ppf_yrs": "কত বছর (15 বছর + 5 বছর করে বাড়ানো যায়)", "ppf_help": "বছরে কমপক্ষে ₹500, সর্বোচ্চ ₹1.5 লাখ। অক্টোবর–ডিসেম্বর 2026-এর হার 7.1%।", "ssy_dep": "বছরে কত টাকা জমা করবেন", "ssy_age": "মেয়ের এখনকার বয়স", "ssy_help": "বছরে ₹250 থেকে ₹1.5 লাখ। টাকা জমা হয় শুধু প্রথম 15 বছর।", "ssy_age_opt": "{n} বছর", "ssy_age_0": "1 বছরের কম", "ssy_when": "অ্যাকাউন্ট ম্যাচিওর হবে {y} সালে — তখন মেয়ের বয়স হবে প্রায় {a} বছর।", "ssy_note": "16 থেকে 21 বছর কোনো জমা লাগে না, তবু সুদ যোগ হতে থাকে।", "fd_amt": "FD-র টাকা", "fd_yrs": "কত বছরের জন্য", "fd_senior": "আমার বয়স 60 বা তার বেশি (সাধারণত +0.5%)", "fd_help": "বেশিরভাগ ব্যাংক প্রতি তিন মাসে সুদ যোগ করে। আপনার ব্যাংকের আজকের হার বসান।", "fd_eff": "আসল বার্ষিক আয় (ত্রৈমাসিক চক্রবৃদ্ধি)", "rd_dep": "মাসে কত টাকা জমা করবেন", "rd_yrs": "কত বছর", "rd_help": "পোস্ট অফিস RD: 5 বছর, 6.7% (অক্টোবর–ডিসেম্বর 2026)। ব্যাংক RD হলে ব্যাংকের হার বসান।", "mis_amt": "এককালীন কত টাকা রাখবেন", "mis_joint": "জয়েন্ট অ্যাকাউন্ট (স্বামী-স্ত্রী বা 2-3 জন মিলে)", "mis_help": "সিঙ্গল অ্যাকাউন্টে সর্বোচ্চ ₹9 লাখ, জয়েন্টে ₹15 লাখ। হার 7.4% (অক্টোবর–ডিসেম্বর 2026)।", "mis_month": "প্রতি মাসে পাবেন", "mis_year": "বছরে মোট", "mis_total": "5 বছরে মোট সুদ", "mis_back": "5 বছর পরে পুরো টাকা ফেরত", "mis_over": "সিঙ্গল অ্যাকাউন্টের সীমা ₹9 লাখ — বেশি টাকা রাখতে জয়েন্ট অ্যাকাউন্ট বেছে নিন।", "mis_over_j": "জয়েন্ট অ্যাকাউন্টের সীমা ₹15 লাখ।", "scss_amt": "কত টাকা রাখবেন", "scss_help": "সর্বোচ্চ ₹30 লাখ (স্বামী-স্ত্রীর আলাদা অ্যাকাউন্টে মিলিয়ে ₹60 লাখ)। হার 8.2% (অক্টোবর–ডিসেম্বর 2026)।", "scss_q": "প্রতি তিন মাসে পাবেন", "scss_m": "মানে মাসে প্রায়", "scss_y": "বছরে মোট", "scss_total": "5 বছরে মোট সুদ", "scss_tds": "বছরের সুদ ₹1 লাখের বেশি, তাই TDS কাটতে পারে। আয় করযোগ্য সীমার নিচে হলে ব্যাংক/পোস্ট অফিসে ফর্ম 15H জমা দিন।", "scss_notds": "বছরের সুদ ₹1 লাখের কম, তাই প্রবীণ নাগরিকদের TDS কাটবে না।", "title_ppf": "মেয়াদ শেষে আপনার PPF", "title_ssy": "সুকন্যা অ্যাকাউন্টের ম্যাচিওরিটি", "title_fd": "FD-র মেয়াদ শেষে", "title_rd": "RD-র মেয়াদ শেষে", "title_mis": "আপনার নিশ্চিত মাসিক আয়", "title_scss": "আপনার ত্রৈমাসিক আয়"};
-        function show(mat, inv, rows) {
-            NG.setText('mat', NG.inr(mat)); NG.setText('inv', NG.inr(inv)); NG.setText('int', NG.inr(mat - inv));
-            NG.setHTML('yearRows', rows.map(function (r) { return '<tr><td>' + r[0] + '</td><td class="text-end">' + NG.inr(r[1]) + '</td><td class="text-end">' + NG.inr(r[2]) + '</td></tr>'; }).join(''));
-            document.getElementById('b1').style.width = (mat ? inv / mat * 100 : 0) + '%';
-            document.getElementById('b2').style.width = (mat ? (mat - inv) / mat * 100 : 0) + '%';
-        }
-        // Each monthly instalment earns quarterly-compounded interest for the months it stays deposited.
-        function value(p, r, months) { var v = 0; for (var k = 1; k <= months; k++) v += p * Math.pow(1 + r / 400, 4 * (months - k + 1) / 12); return v; }
-        function calc() {
-            var p = NG.val('dep'), r = NG.val('rate'), n = Math.round(NG.val('yrs')), rows = [];
-            for (var y = 1; y <= n; y++) rows.push([y, p * 12 * y, value(p, r, 12 * y)]);
-            show(value(p, r, 12 * n), p * 12 * n, rows);
-        }
-        Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
-            b.addEventListener('click', function () {
-                var el = document.getElementById(b.dataset.for); el.value = b.dataset.pick;
-                el.dispatchEvent(new Event('input', { bubbles: true }));
-            });
-        });
-        NG.bind(calc);
-    </script>
     <script src="/app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=3" defer></script>
 {% endraw %}
