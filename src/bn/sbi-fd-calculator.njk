@@ -1,11 +1,11 @@
 ---json
 {
-  "title": "এসবিআই ফিক্সড ডিপোজিট / এফডি ক্যালকুলেটর | নিভেসগুরু",
-  "description": "ভারতের প্রমুখ পাবলিক ব্যাঙ্ক স্টেট ব্যাঙ্ক অফ ইন্ডিয়া নির্দিষ্ট আমানতের স্কিম অফার করে বিনিয়োগকারীদের জন্য।",
+  "title": "SBI FD ক্যালকুলেটর 2026: ফিক্সড ডিপোজিটে কত সুদ পাবেন? | Nivesguru",
+  "description": "স্টেট ব্যাংক অফ ইন্ডিয়া (SBI) FD ক্যালকুলেটর বাংলায়: টাকা, সুদের হার আর বছর বসান — দেখুন ম্যাচিওরিটির টাকা, মোট সুদ আর বছরে বছরে বৃদ্ধি। প্রবীণ নাগরিকদের বাড়তি সুদের অপশনসহ।",
   "translations": [
     "en",
-    "bn",
-    "hi"
+    "hi",
+    "bn"
   ],
   "ogImage": "https://nivesguru.in/nivesguru.png",
   "pageStyle": "styles/bn-sbi-fd-calculator.njk",
@@ -167,9 +167,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu" data-bs-popper="static">
-                                    <li><a class="dropdown-item" href="../sbi-fd-calculator">English</a></li>
-                                    <li><a class="dropdown-item" href="../hi/sbi-fd-calculator">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="sbi-fd-calculator">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/sbi-fd-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/sbi-fd-calculator">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/sbi-fd-calculator">বাংলা</a></li>
                                 </ul>
                             </li>
                         </ul>
@@ -177,344 +177,164 @@
                 </div>
             </nav>
     <span id="main"></span>
-    <header>
+    <header id="public-provident-fund-calculator">
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="./">হোম</a></li>
-                                            <li class="breadcrumb-item active" aria-current="sbi-fd-calculator">SBI FD
-                                                ক্যালকুলেটর</li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="lead fw-bold fs-3 mb-5 px-5">NivesGuru দ্বারা SBI ফিক্সড ডিপোজিট/FD
-                                    ইনভেস্টমেন্ট ক্যালকুলেটর</h1>
-                                <form class="px-5">
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="fd_toti" class="form-label">মোট জমা</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label fw-bold float-end" id="inv-disp">10000</label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1000" max="100000" step="500"
-                                            value="10000" id="fd_toti" onchange="dispInv()">
-                                        <div class="row">
-                                            <span class="col">1000</span>
-                                            <span class="text-end col">100000</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="fd_roi" class="form-label">সুদের হার</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label fw-bold float-end" id="age-disp">2</label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1" max="15" step=".1" value="2"
-                                            id="fd_roi" onchange="dispROI()">
-                                        <div class="row">
-                                            <span class="col">1</span>
-                                            <span class="text-end col">15</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="fd_idur" class="form-label">মেয়াদ</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label fw-bold float-end" id="dur-disp">5</label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1" max="25" step="1" value="5"
-                                            id="fd_idur" onchange="dispTime()">
-                                        <div class="row">
-                                            <span class="col">1</span>
-                                            <span class="text-end col">25</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <button class="btn btn-primary rounded-pill shadow-none px-5" type="button"
-                                            onclick="fdCalc();">হিসাব করুন</button>
-                                        <!-- <button type="button" onclick="fdCalc();"
-                                            class="btn btn-primary rounded-pill shadow-none px-5" data-bs-toggle="modal"
-                                            data-bs-target="#resultModal">Calculate</button> -->
-                                    </div>
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">হোম</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">SBI FD ক্যালকুলেটর</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">SBI FD ক্যালকুলেটর — আপনার ফিক্সড ডিপোজিট কতটা বাড়বে?</h1>
+                                <p class="text-muted small mb-4">ত্রৈমাসিক চক্রবৃদ্ধি · প্রবীণ নাগরিকের অপশন · বছরভিত্তিক টেবিল</p>
+                                <form class="ng-calc" onsubmit="return false">
+        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">চটজলদি বাছুন:</small><button type="button" class="ng-chip" data-for="amt" data-pick="50000">₹50,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="100000">₹1 লাখ</button><button type="button" class="ng-chip" data-for="amt" data-pick="200000">₹2 লাখ</button><button type="button" class="ng-chip" data-for="amt" data-pick="500000">₹5 লাখ</button></div>
+        <div class="mb-3">
+            <label class="form-label" for="amt">FD-র টাকা</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="amt" data-sync="amtR"
+                min="0" step="any" value="200000"></div>
+            <input type="range" class="form-range" id="amtR" data-sync="amt" min="10000" max="10000000" step="5000" value="200000" aria-label="FD-র টাকা slider">
+            <div class="form-text">SBI-এর আজকের FD হার তাদের ওয়েবসাইট, YONO SBI অ্যাপ বা শাখা থেকে দেখে বসান। 6.5% শুধু শুরুর আন্দাজ।</div>
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="rate">সুদের হার (বার্ষিক)</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="rate" data-sync="rateR"
+                min="0" step="any" value="6.5"><span class="input-group-text">%</span></div>
+            <input type="range" class="form-range" id="rateR" data-sync="rate" min="3" max="10" step="0.05" value="6.5" aria-label="সুদের হার (বার্ষিক) slider">
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="yrs">কত বছরের জন্য</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="yrs" data-sync="yrsR"
+                min="0" step="any" value="3"><span class="input-group-text"> বছর</span></div>
+            <input type="range" class="form-range" id="yrsR" data-sync="yrs" min="1" max="10" step="1" value="3" aria-label="কত বছরের জন্য slider">
+        </div>
+        <div class="form-check form-switch mb-3">
+            <input class="form-check-input" type="checkbox" role="switch" id="senior">
+            <label class="form-check-label" for="senior">আমার বয়স 60 বা তার বেশি (সাধারণত +0.5%)</label>
+        </div>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body py-0">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body pb-0">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div>
-                                    <canvas id="myChart"></canvas>
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">FD-র মেয়াদ শেষে</h2>
+                                <div class="ng-kpi mb-3"><small>ম্যাচিওরিটিতে পাবেন</small><span class="ng-big" id="mat">–</span></div>
+                                <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>মোট জমা</small><b id="inv">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>সুদ থেকে আয়</small><b id="int">–</b></div></div></div>
+                                <div class="ng-bar mb-1"><span id="b1" style="background:#2848d6"></span><span id="b2" style="background:#138808"></span></div>
+                                <div class="ng-legend small mb-3"><span style="background:#2848d6"></span>আপনার জমা &nbsp;<span style="background:#138808"></span>সুদ</div>
+                                <p class="small mb-3">আসল বার্ষিক আয় (ত্রৈমাসিক চক্রবৃদ্ধি): <b id="eff">–</b></p>
+                                <div class="table-responsive" style="max-height:330px"><table class="table table-sm ng-table">
+                                    <thead><tr><th>বছর শেষে</th><th class="text-end">মোট জমা</th><th class="text-end">অ্যাকাউন্টে টাকা</th></tr></thead>
+                                    <tbody id="yearRows"></tbody></table></div>
+                                <div class="ng-share mt-4 pt-3 border-top">
+                                    <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=SBI%20FD%20%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%95%E0%A7%81%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A6%B0%20%E2%80%93%20%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A7%87%2C%20%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A7%81%E0%A6%B2%20%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A6%BE%E0%A6%AC%3A%20https%3A//nivesguru.in/bn/sbi-fd-calculator" target="_blank" rel="noopener">WhatsApp-এ শেয়ার করুন</a>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">প্রিন্ট / PDF সেভ করুন</button>
                                 </div>
                             </div>
                         </div>
-                        <!-- <div class="p-5">
-                            <lottie-player src="https://assets4.lottiefiles.com/packages/lf20_06a6pf9i.json"
-                                background="transparent" speed="1" class="img-fluid" loop autoplay></lottie-player>
-                        </div> -->
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="card shadow border-0 my-3">
+                            <div class="card-body px-4 px-md-5 small">
+                                <time datetime="2026-12-12">আপডেট: 12 ডিসেম্বর 2026</time> · লেখক: <a
+                                    href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">অনুপম মণ্ডল</a>
+                                · SBI-এর হার আপনি নিজে বসাবেন; হিসেব ত্রৈমাসিক চক্রবৃদ্ধিতে
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </header>
-    <!-- <section class="g-adsense">
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+        var T = {"yrs": "বছর", "yr_after": "বছর শেষে", "deposited": "মোট জমা", "balance": "অ্যাকাউন্টে টাকা", "interest": "সুদ থেকে আয়", "mat": "ম্যাচিওরিটিতে পাবেন", "deposits": "আপনার জমা", "interest_leg": "সুদ", "rate": "সুদের হার (বার্ষিক)", "ppf_dep": "বছরে কত টাকা জমা করবেন", "ppf_yrs": "কত বছর (15 বছর + 5 বছর করে বাড়ানো যায়)", "ppf_help": "বছরে কমপক্ষে ₹500, সর্বোচ্চ ₹1.5 লাখ। অক্টোবর–ডিসেম্বর 2026-এর হার 7.1%।", "ssy_dep": "বছরে কত টাকা জমা করবেন", "ssy_age": "মেয়ের এখনকার বয়স", "ssy_help": "বছরে ₹250 থেকে ₹1.5 লাখ। টাকা জমা হয় শুধু প্রথম 15 বছর।", "ssy_age_opt": "{n} বছর", "ssy_age_0": "1 বছরের কম", "ssy_when": "অ্যাকাউন্ট ম্যাচিওর হবে {y} সালে — তখন মেয়ের বয়স হবে প্রায় {a} বছর।", "ssy_note": "16 থেকে 21 বছর কোনো জমা লাগে না, তবু সুদ যোগ হতে থাকে।", "fd_amt": "FD-র টাকা", "fd_yrs": "কত বছরের জন্য", "fd_senior": "আমার বয়স 60 বা তার বেশি (সাধারণত +0.5%)", "fd_help": "SBI-এর আজকের FD হার তাদের ওয়েবসাইট, YONO SBI অ্যাপ বা শাখা থেকে দেখে বসান। 6.5% শুধু শুরুর আন্দাজ।", "fd_eff": "আসল বার্ষিক আয় (ত্রৈমাসিক চক্রবৃদ্ধি)", "rd_dep": "মাসে কত টাকা জমা করবেন", "rd_yrs": "কত বছর", "rd_help": "SBI-এর আজকের FD হার তাদের ওয়েবসাইট, YONO SBI অ্যাপ বা শাখা থেকে দেখে বসান। 6.5% শুধু শুরুর আন্দাজ।", "mis_amt": "এককালীন কত টাকা রাখবেন", "mis_joint": "জয়েন্ট অ্যাকাউন্ট (স্বামী-স্ত্রী বা 2-3 জন মিলে)", "mis_help": "সিঙ্গল অ্যাকাউন্টে সর্বোচ্চ ₹9 লাখ, জয়েন্টে ₹15 লাখ। হার 7.4% (অক্টোবর–ডিসেম্বর 2026)।", "mis_month": "প্রতি মাসে পাবেন", "mis_year": "বছরে মোট", "mis_total": "5 বছরে মোট সুদ", "mis_back": "5 বছর পরে পুরো টাকা ফেরত", "mis_over": "সিঙ্গল অ্যাকাউন্টের সীমা ₹9 লাখ — বেশি টাকা রাখতে জয়েন্ট অ্যাকাউন্ট বেছে নিন।", "mis_over_j": "জয়েন্ট অ্যাকাউন্টের সীমা ₹15 লাখ।", "scss_amt": "কত টাকা রাখবেন", "scss_help": "সর্বোচ্চ ₹30 লাখ (স্বামী-স্ত্রীর আলাদা অ্যাকাউন্টে মিলিয়ে ₹60 লাখ)। হার 8.2% (অক্টোবর–ডিসেম্বর 2026)।", "scss_q": "প্রতি তিন মাসে পাবেন", "scss_m": "মানে মাসে প্রায়", "scss_y": "বছরে মোট", "scss_total": "5 বছরে মোট সুদ", "scss_tds": "বছরের সুদ ₹1 লাখের বেশি, তাই TDS কাটতে পারে। আয় করযোগ্য সীমার নিচে হলে ব্যাংক/পোস্ট অফিসে ফর্ম 15H জমা দিন।", "scss_notds": "বছরের সুদ ₹1 লাখের কম, তাই প্রবীণ নাগরিকদের TDS কাটবে না।", "title_ppf": "মেয়াদ শেষে আপনার PPF", "title_ssy": "সুকন্যা অ্যাকাউন্টের ম্যাচিওরিটি", "title_fd": "FD-র মেয়াদ শেষে", "title_rd": "RD-র মেয়াদ শেষে", "title_mis": "আপনার নিশ্চিত মাসিক আয়", "title_scss": "আপনার ত্রৈমাসিক আয়"};
+        function show(mat, inv, rows) {
+            NG.setText('mat', NG.inr(mat)); NG.setText('inv', NG.inr(inv)); NG.setText('int', NG.inr(mat - inv));
+            NG.setHTML('yearRows', rows.map(function (r) { return '<tr><td>' + r[0] + '</td><td class="text-end">' + NG.inr(r[1]) + '</td><td class="text-end">' + NG.inr(r[2]) + '</td></tr>'; }).join(''));
+            document.getElementById('b1').style.width = (mat ? inv / mat * 100 : 0) + '%';
+            document.getElementById('b2').style.width = (mat ? (mat - inv) / mat * 100 : 0) + '%';
+        }
+        function calc() {
+            var P = NG.val('amt'), r = (NG.val('rate') + (document.getElementById('senior').checked ? 0.5 : 0)) / 100, n = Math.round(NG.val('yrs')), rows = [];
+            for (var y = 1; y <= n; y++) rows.push([y, P, P * Math.pow(1 + r / 4, 4 * y)]);
+            NG.setText('eff', ((Math.pow(1 + r / 4, 4) - 1) * 100).toFixed(2) + '%');
+            show(P * Math.pow(1 + r / 4, 4 * n), P, rows);
+        }
+        Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
+            b.addEventListener('click', function () {
+                var el = document.getElementById(b.dataset.for); el.value = b.dataset.pick;
+                el.dispatchEvent(new Event('input', { bubbles: true }));
+            });
+        });
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
+    <section class="ng-content">
         <div class="container">
             <div class="row">
-                <div class="col-12">
-                    <div class="g-in-article-adsense">
-                        <ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article"
-                            data-ad-format="fluid" data-ad-client="ca-pub-1195438021979002"
-                            data-ad-slot="8059393466"></ins>
-                        <script>
-                            (adsbygoogle = window.adsbygoogle || []).push({});
-                        </script>
+                <div class="col-12 col-lg-10">
+                    <h2>SBI সম্পর্কে</h2>
+                    <p>SBI দেশের সবচেয়ে বড় ব্যাংক — সদর দফতর মুম্বইয়ে, আর দেশের প্রায় প্রতিটা জেলা, মফস্বল আর বহু গ্রাম পর্যন্ত শাখা। পেনশন, সরকারি মাইনে আর গ্রামের অ্যাকাউন্টের বড় অংশই SBI-তে।</p>
+                    <h2>SBI FD — মোটা কথা</h2>
+                    <div class="row g-2 my-3">
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>মেয়াদ</small><b>7 দিন থেকে 10 বছর</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>সুদ যোগ হয়</small><b>প্রতি তিন মাসে</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>প্রবীণ নাগরিক</small><b>সাধারণত +0.5%</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ট্যাক্স সেভার FD</small><b>5 বছর, 80C ছাড়</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>বিমা (DICGC)</small><b>প্রতি ব্যাংকে ₹5 লাখ পর্যন্ত</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>TDS</small><b>বছরে ₹50,000-এর বেশি সুদে</b></div></div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
-    <section class="mt-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-4 col-md-6 col-12">
-                    <h2 class="h4 mb-3">এসবিআই এফডি ক্যালকুলেটর</h2>
-                    <p class="lead fs-6">SBI, স্টেট ব্যাঙ্ক অফ ইন্ডিয়া নামেও পরিচিত, ভারতের সর্ববৃহৎ পাবলিক সেক্টর
-                        ব্যাঙ্কগুলির মধ্যে একটি, যা বিনিয়োগকারীদের জন্য নির্দিষ্ট আমানতের স্কিমগুলির একটি পরিসীমা অফার
-                        করে৷ SBI ফিক্সড ডিপোজিট স্কিমগুলি তাদের উচ্চ নিরাপত্তা, গ্যারান্টিযুক্ত রিটার্ন এবং নমনীয়
-                        মেয়াদের বিকল্পগুলির কারণে বিনিয়োগকারীদের মধ্যে জনপ্রিয়। বিনিয়োগকারীরা SBI এর ফিক্সড ডিপোজিট
-                        ইনভেস্টমেন্ট ক্যালকুলেটর ব্যবহার করে SBI-এর সাথে তাদের ফিক্সড ডিপোজিট বিনিয়োগের রিটার্ন গণনা
-                        করতে পারেন।
-                    </p>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card border-0 mb-3">
-                        <div class="card-body p-5">
-                            <ul class="list-group list-group-flush text-center">
-                                <li class="list-group-item">
-                                    <a href="bob-fd-calculator">
-                                        <img src="../bob-bank-of-baroda-nivesguru.webp"
-                                            alt="BOB | Bank of Baroda | Nivesguru" loading="lazy" width="32"
-                                            class="d-inline rounded-circle">
-                                        <div class="d-inline fs-5 px-2">BOB FD ক্যালকুলেটর</div>
-                                    </a>
-                                </li>
-                                <li class="list-group-item">
-                                    <a href="boi-fd-calculator">
-                                        <img src="../boi-bank-of-india-nivesguru.webp"
-                                            alt="BOI | Bank of India | Nivesguru" loading="lazy" width="32"
-                                            class="d-inline rounded-circle">
-                                        <div class="d-inline fs-5 px-2">BOI FD ক্যালকুলেটর</div>
-                                    </a>
-                                </li>
-                                <li class="list-group-item">
-                                    <a href="pnb-fd-calculator">
-                                        <img src="../pnb-punjab-national-bank-nivesguru.webp"
-                                            alt="PNB | Punjab National Bank | Nivesguru" loading="lazy" width="32"
-                                            class="d-inline rounded-circle">
-                                        <div class="d-inline fs-5 px-2">PNB FD ক্যালকুলেটর</div>
-                                    </a>
-                                </li>
-                            </ul>
-                        </div>
+                    <h2>উদাহরণ: 6.5%-এ কত হবে</h2>
+                    <p>নিচের হিসেব বছরে 6.5% ধরে, যাতে একটা আন্দাজ পান। আসল অঙ্কের জন্য ওপরের ক্যালকুলেটরে আপনার মেয়াদের আজকের হার বসান।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>জমা</th><th class="text-end">বছর</th><th class="text-end">ম্যাচিওরিটিতে</th><th class="text-end">সুদ</th></tr></thead><tbody><tr><td>₹1,00,000</td><td class="text-end">1</td><td class="text-end">₹1,06,660</td><td class="text-end">₹6,660</td></tr><tr><td>₹2,00,000</td><td class="text-end">3</td><td class="text-end">₹2,42,682</td><td class="text-end">₹42,682</td></tr><tr><td>₹5,00,000</td><td class="text-end">5</td><td class="text-end">₹6,90,210</td><td class="text-end">₹1,90,210</td></tr></tbody></table></div>
+                    <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
+                        <div class="card-body"><p class="fw-semibold mb-1">হার কোথায় দেখবেন</p><div class="mb-0">ব্যাংক মাঝেমধ্যেই FD-র হার বদলায়, আর আলাদা মেয়াদে আলাদা হার — অনেক সময় 1–3 বছরের মধ্যে কোনো বিশেষ মেয়াদে সবচেয়ে বেশি সুদ মেলে। SBI-এর ওয়েবসাইটে "Interest Rates" বা "Deposit Rates" পাতা, YONO SBI অ্যাপ, বা কাছের শাখা থেকে আজকের হার দেখুন। FD খোলার দিনের হারই পুরো মেয়াদ চলবে।</div></div>
                     </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card border-0 mb-3">
-                        <div class="card-body p-5">
-                            <ul class="list-group list-group-flush text-center">
-                                <li class="list-group-item">
-                                    <a href="ubi-fd-calculator">
-                                        <img src="../ubi-union-bank-of-india-nivesguru.webp"
-                                            alt="UBI | Union Bank of India | Nivesguru" loading="lazy" width="32"
-                                            class="d-inline rounded-circle">
-                                        <div class="d-inline fs-5 px-2">UBI FD ক্যালকুলেটর</div>
-                                    </a>
-                                </li>
-                                <li class="list-group-item">
-                                    <a href="fixed-deposit-fd-calculator">
-                                        <svg class="d-inline text-success" xmlns="http://www.w3.org/2000/svg" width="24"
-                                            height="24" fill="currentColor" class="bi bi-piggy-bank"
-                                            viewBox="0 0 16 16">
-                                            <path
-                                                d="M5 6.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0zm1.138-1.496A6.613 6.613 0 0 1 7.964 4.5c.666 0 1.303.097 1.893.273a.5.5 0 0 0 .286-.958A7.602 7.602 0 0 0 7.964 3.5c-.734 0-1.441.103-2.102.292a.5.5 0 1 0 .276.962z" />
-                                            <path fill-rule="evenodd"
-                                                d="M7.964 1.527c-2.977 0-5.571 1.704-6.32 4.125h-.55A1 1 0 0 0 .11 6.824l.254 1.46a1.5 1.5 0 0 0 1.478 1.243h.263c.3.513.688.978 1.145 1.382l-.729 2.477a.5.5 0 0 0 .48.641h2a.5.5 0 0 0 .471-.332l.482-1.351c.635.173 1.31.267 2.011.267.707 0 1.388-.095 2.028-.272l.543 1.372a.5.5 0 0 0 .465.316h2a.5.5 0 0 0 .478-.645l-.761-2.506C13.81 9.895 14.5 8.559 14.5 7.069c0-.145-.007-.29-.02-.431.261-.11.508-.266.705-.444.315.306.815.306.815-.417 0 .223-.5.223-.461-.026a.95.95 0 0 0 .09-.255.7.7 0 0 0-.202-.645.58.58 0 0 0-.707-.098.735.735 0 0 0-.375.562c-.024.243.082.48.32.654a2.112 2.112 0 0 1-.259.153c-.534-2.664-3.284-4.595-6.442-4.595zM2.516 6.26c.455-2.066 2.667-3.733 5.448-3.733 3.146 0 5.536 2.114 5.536 4.542 0 1.254-.624 2.41-1.67 3.248a.5.5 0 0 0-.165.535l.66 2.175h-.985l-.59-1.487a.5.5 0 0 0-.629-.288c-.661.23-1.39.359-2.157.359a6.558 6.558 0 0 1-2.157-.359.5.5 0 0 0-.635.304l-.525 1.471h-.979l.633-2.15a.5.5 0 0 0-.17-.534 4.649 4.649 0 0 1-1.284-1.541.5.5 0 0 0-.446-.275h-.56a.5.5 0 0 1-.492-.414l-.254-1.46h.933a.5.5 0 0 0 .488-.393zm12.621-.857a.565.565 0 0 1-.098.21.704.704 0 0 1-.044-.025c-.146-.09-.157-.175-.152-.223a.236.236 0 0 1 .117-.173c.049-.027.08-.021.113.012a.202.202 0 0 1 .064.199z" />
-                                        </svg>
-                                        <div class="d-inline fs-5 px-2">FD ক্যালকুলেটর</div>
-                                    </a>
-                                </li>
-                                <li class="list-group-item">
-                                    <a href="./">
-                                        <svg class="text-danger d-inline" xmlns="http://www.w3.org/2000/svg" width="24"
-                                            height="24" fill="currentColor" class="bi bi-grid-fill" viewBox="0 0 16 16">
-                                            <path
-                                                d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v3A1.5 1.5 0 0 1 5.5 7h-3A1.5 1.5 0 0 1 1 5.5v-3zm8 0A1.5 1.5 0 0 1 10.5 1h3A1.5 1.5 0 0 1 15 2.5v3A1.5 1.5 0 0 1 13.5 7h-3A1.5 1.5 0 0 1 9 5.5v-3zm-8 8A1.5 1.5 0 0 1 2.5 9h3A1.5 1.5 0 0 1 7 10.5v3A1.5 1.5 0 0 1 5.5 15h-3A1.5 1.5 0 0 1 1 13.5v-3zm8 0A1.5 1.5 0 0 1 10.5 9h3a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 13.5v-3z" />
-                                        </svg>
-                                        <div class="d-inline fs-5 px-2">আরও ক্যালকুলেটর</div>
-                                    </a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="mt-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-3 col-md-4 col-12">
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <!-- <li class="list-group-item border-0">
-                            <a href="fixed-deposit-fd-calculator"><span class="fs-5">🪙</span> FD ক্যালকুলেটর</a>
-                        </li> -->
-                        <li class="list-group-item border-0">
-                            <a href="sb-calculator"><span class="fs-5">🪙</span> SB
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="rd-calculator"><span class="fs-5">🪙</span> RD
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="sukanya-samriddhi-yojana-ssy-calculator"><span class="fs-5">🪙</span> SSY
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="ppf-calculator"><span class="fs-5">🪙</span> PPF
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="national-pension-system-nps-calculator"><span class="fs-5">🪙</span> NPS
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="apy-calculator"><span class="fs-5">🪙</span> APY
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator"><span
-                                    class="fs-5">🪙</span> PMJJBY
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="pradhan-mantri-suraksha-bima-yojana-pmsby-calculator"><span class="fs-5">🪙</span>
-                                PMSBY
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="kvp-calculator"><span class="fs-5">🪙</span> KVP
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="national-savings-certificate-nsc-calculator"><span class="fs-5">🪙</span> NSC
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="sgb-calculator"><span class="fs-5">🪙</span> SGB
-                                ক্যালকুলেটর</a>
-                        </li>
+                    <h2>FD খোলার সহজ উপায়</h2>
+                    <ol>
+                        <li><b>মোবাইল অ্যাপ:</b> YONO SBI-এ "Fixed Deposit" বা "Open Deposit" বাছুন, টাকা আর মেয়াদ দিন — সেভিংস অ্যাকাউন্ট থেকে টাকা কেটে FD হয়ে যায়।</li>
+                        <li><b>নেট ব্যাংকিং:</b> "Deposits" অংশ থেকে একই কাজ কম্পিউটারে।</li>
+                        <li><b>শাখায়:</b> FD ফর্ম, সেভিংস অ্যাকাউন্টের পাসবই বা চেক। প্রথমবার হলে আধার আর PAN সঙ্গে রাখুন।</li>
+                    </ol>
+                    <h2>কর আর TDS</h2>
+                    <ul>
+                        <li>FD-র সুদ আপনার আয়ের সঙ্গে যোগ হয় আর স্ল্যাব অনুযায়ী কর লাগে।</li>
+                        <li>এক ব্যাংকে বছরের সুদ ₹50,000 (প্রবীণ নাগরিকদের ₹1 লাখ)-এর বেশি হলে ব্যাংক 10% TDS কাটে; PAN না দিলে 20%।</li>
+                        <li>মোট আয় করের সীমার নিচে হলে প্রতি অর্থবছরের শুরুতে ফর্ম 15G (60-এর কম বয়স) বা 15H (60+) জমা দিন।</li>
+                        <li>5 বছরের ট্যাক্স সেভার FD পুরনো কর ব্যবস্থায় 80C ছাড় দেয়, তবে 5 বছরের আগে ভাঙানো যায় না।</li>
                     </ul>
-                </div>
-                <div class="col-lg-9 col-md-8 col-12">
-                    <h2 class="h4 my-3">এসবিআই ফিক্সড ডিপোজিট স্কিম</h2>
-                    <p class="lead fs-6">SBI বিনিয়োগকারীদের বিভিন্ন চাহিদা মেটাতে বেশ কিছু ফিক্সড ডিপোজিট স্কিম অফার
-                        করে। সবচেয়ে জনপ্রিয় SBI ফিক্সড ডিপোজিট স্কিমগুলির মধ্যে কয়েকটি হল: SBI নিয়মিত ফিক্সড
-                        ডিপোজিট: এই স্কিমটি সেই বিনিয়োগকারীদের জন্য উপযুক্ত যারা একটি নির্দিষ্ট সময়ের জন্য একমুঠো
-                        পরিমাণ বিনিয়োগ করতে চান৷ SBI নিয়মিত ফিক্সড ডিপোজিটের জন্য ন্যূনতম বিনিয়োগের পরিমাণ হল Rs.
-                        1,000, এবং মেয়াদের বিকল্পগুলি 7 দিন থেকে 10 বছর পর্যন্ত। এসবিআই ট্যাক্স সেভিং ফিক্সড ডিপোজিট:
-                        এই স্কিমটি সেই বিনিয়োগকারীদের জন্য আদর্শ যারা তাদের বিনিয়োগে একটি গ্যারান্টিযুক্ত রিটার্ন
-                        উপার্জন করার সময় ট্যাক্স সংরক্ষণ করতে চান। SBI ট্যাক্স সেভিং ফিক্সড ডিপোজিটের জন্য ন্যূনতম
-                        বিনিয়োগের পরিমাণ হল টাকা। 1,000, এবং মেয়াদ 5 বছর নির্ধারণ করা হয়েছে। এসবিআই ফ্লেক্সি ডিপোজিট
-                        স্কিম: এই স্কিমটি সেই বিনিয়োগকারীদের জন্য উপযুক্ত যারা ফিক্সড ডিপোজিট অ্যাকাউন্ট থেকে সম্পূর্ণ
-                        ডিপোজিট না করেই তাদের টাকা তোলার নমনীয়তা চান। এসবিআই ফ্লেক্সি ডিপোজিট স্কিমের জন্য ন্যূনতম
-                        বিনিয়োগের পরিমাণ হল টাকা। 5,000, এবং মেয়াদের বিকল্পগুলি 1 বছর থেকে 5 বছর পর্যন্ত। এসবিআই
-                        অ্যানুইটি ডিপোজিট স্কিম: এই স্কিমটি সেই বিনিয়োগকারীদের জন্য উপযুক্ত যারা তাদের স্থায়ী আমানত
-                        বিনিয়োগ থেকে নিয়মিত আয় করতে চান। এই স্কিমের অধীনে, বিনিয়োগকারী একটি একক আমানত করে এবং
-                        ব্যাঙ্ক বিনিয়োগকারীকে মাসিক কিস্তি হিসাবে অর্জিত সুদ প্রদান করে। এসবিআই অ্যানুইটি ডিপোজিট
-                        স্কিমের জন্য ন্যূনতম বিনিয়োগের পরিমাণ হল টাকা। 25,000, এবং মেয়াদের বিকল্পগুলি 3 বছর থেকে 10
-                        বছর পর্যন্ত।
+                    <h2>এই ক্যালকুলেটরগুলোও কাজে লাগবে</h2>
+                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/bn/sbi-rd-calculator">SBI RD ক্যালকুলেটর</a><a class="ng-chip" href="/bn/sbi-sb-calculator">SBI সেভিংস অ্যাকাউন্ট ক্যালকুলেটর</a><a class="ng-chip" href="/bn/fixed-deposit-fd-calculator">FD ক্যালকুলেটর</a><a class="ng-chip" href="/bn/post-office-time-deposit-td-calculator">পোস্ট অফিস TD ক্যালকুলেটর</a><a class="ng-chip" href="/bn/national-savings-certificate-nsc-calculator">NSC ক্যালকুলেটর</a><a class="ng-chip" href="/bn/senior-citizens-savings-scheme-scss-calculator">SCSS ক্যালকুলেটর</a><a class="ng-chip" href="/money-hub">ফ্যামিলি মানি হাব</a></div>
 
-
-                    </p>
+                    <h2 id="faq">সাধারণ প্রশ্নোত্তর</h2>
+                    <h3>SBI FD-তে সুদ কত পাওয়া যায়?</h3>
+                    <p>হার মেয়াদের উপর নির্ভর করে আর ব্যাংক মাঝেমধ্যে বদলায়। আজকের হার SBI-এর ওয়েবসাইট বা YONO SBI অ্যাপে দেখে ক্যালকুলেটরে বসান। আন্দাজের জন্য: 6.5%-এ ₹2 লাখের 3 বছরের FD প্রায় ₹2,42,682 হয়।</p>
+                    <h3>SBI-এ প্রবীণ নাগরিকেরা কত বেশি সুদ পান?</h3>
+                    <p>সরকারি ব্যাংক সাধারণত 60 বছরের বেশি বয়সের গ্রাহকদের সাধারণ হারের চেয়ে 0.5% বেশি দেয়; কিছু লম্বা মেয়াদে তারও বেশি। ক্যালকুলেটরে "60 বা তার বেশি" বাক্সটা বাছুন।</p>
+                    <h3>মেয়াদের আগে FD ভাঙালে কী হবে?</h3>
+                    <p>যতদিন FD চলেছে, সেই মেয়াদের হারে সুদ মেলে, আর তার উপর সাধারণত 0.5–1% জরিমানা কাটে। ট্যাক্স সেভার FD 5 বছরের আগে ভাঙে না।</p>
+                    <h3>FD-র সুদ কি প্রতি মাসে নেওয়া যায়?</h3>
+                    <p>হ্যাঁ, FD খোলার সময় মাসিক বা ত্রৈমাসিক সুদ বেছে নিতে পারেন — পেনশনের মতো কাজ করে। মাসিক নিলে সুদ একটু কম হয়, কারণ তাতে চক্রবৃদ্ধি হয় না।</p>
+                    <h3>FD-তে কি টাকা নিরাপদ?</h3>
+                    <p>হ্যাঁ। প্রতিটা ব্যাংকে একজনের মোট জমা (সেভিংস, FD, RD মিলিয়ে) ₹5 লাখ পর্যন্ত DICGC বিমায় সুরক্ষিত। বড় সরকারি ব্যাংকে ঝুঁকি খুবই কম ধরা হয়।</p>
+                    <p class="small text-muted mt-5">সতর্কতা: এখানে দেখানো ফল পরিকল্পনার জন্য আনুমানিক হিসাব। সুদের হার ও প্রকল্পের নিয়ম বদলায়; কোনো সিদ্ধান্ত নেওয়ার আগে পোস্ট অফিস, ব্যাংক বা যোগ্য পরামর্শদাতার কাছ থেকে মিলিয়ে নিন।</p>
                 </div>
             </div>
         </div>
     </section>
-    <section class="mt-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-9 col-md-9 col-12">
-                    <h2 class="h4 my-3">এসবিআই ফিক্সড ডিপোজিট ইনভেস্টমেন্ট ক্যালকুলেটর - কীভাবে ব্যবহার করবেন</h2>
-                    <p class="lead fs-6">SBI ফিক্সড ডিপোজিট ইনভেস্টমেন্ট ক্যালকুলেটর ব্যবহার করার জন্য, বিনিয়োগকারীদের
-                        SBI ওয়েবসাইট পরিদর্শন করতে হবে এবং নিম্নলিখিত পদক্ষেপগুলি অনুসরণ করতে হবে: SBI হোমপেজে 'ফিক্সড
-                        ডিপোজিট' ট্যাবে ক্লিক করুন।
-                        আপনি যে ধরনের ফিক্সড ডিপোজিট স্কিমে বিনিয়োগ করতে চান তা নির্বাচন করুন৷
-                        জমার পরিমাণ, মেয়াদ এবং সুদের হার ইনপুট করুন৷
-                        পরিপক্কতার মান এবং অর্জিত সুদ দেখতে 'গণনা করুন' বোতামে ক্লিক করুন।
-                    </p>
-                </div>
-                <!-- <div class="col-lg-3 col-md-3 col-12"></div> -->
-                <div class="col-lg-3 col-md-3 col-12">
-                    <div class="">
-                        <img loading="lazy" decoding="async" src="../nivesguru-investment-calculator-svg.webp" width="300" height="300"
-                            alt="nivesguru investment calculator fd">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="mb-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 mb-3">বিনামূল্যে এসবিআই এফডি ক্যালকুলেটর উপসংহার:</h2>
-                    <p class="lead fs-6">SBI ফিক্সড ডিপোজিট স্কিমগুলি হল একটি নিরাপদ এবং নির্ভরযোগ্য বিনিয়োগের বিকল্প
-                        যারা বিনিয়োগকারীদের জন্য তাদের বিনিয়োগে নিশ্চিত রিটার্ন অর্জন করতে চান। SBI ফিক্সড ডিপোজিট
-                        ইনভেস্টমেন্ট ক্যালকুলেটর হল বিনিয়োগকারীদের জন্য তাদের বিনিয়োগের রিটার্ন গণনা করতে এবং
-                        বিনিয়োগের সিদ্ধান্ত নেওয়ার জন্য একটি দরকারী টুল।
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- <section class="g-adsense">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="g-in-article-adsense">
-                        <ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article"
-                            data-ad-format="fluid" data-ad-client="ca-pub-1195438021979002"
-                            data-ad-slot="8059393466"></ins>
-                        <script>
-                            (adsbygoogle = window.adsbygoogle || []).push({});
-                        </script>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
     <footer class="bg-dark">
         <div class="container-fluid bg-duo">
             <div class="row">
@@ -678,65 +498,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
-    <script>
-        function dispInv() {
-            let invdisp = document.getElementById("fd_toti").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
-        }
-
-        function dispROI() {
-            let aged = document.getElementById("fd_roi").value;
-            document.getElementById("age-disp").innerHTML = aged;
-        }
-
-        function dispTime() {
-            let invdisp = document.getElementById("fd_idur").value;
-            document.getElementById("dur-disp").innerHTML = invdisp;
-        }
-
-        function fdCalc() {
-            // let tinv = 0;
-            let fdtoti = document.getElementById("fd_toti").value;
-            let fdroi = document.getElementById("fd_roi").value;
-            let fdidur = document.getElementById("fd_idur").value;
-            let toti = Math.round(fdtoti * (Math.pow(1 + fdroi / 400, 4 * fdidur) - 1)); // quarterly compounding, as banks do for cumulative FDs
-            let mamnt = (parseInt(toti) + parseInt(fdtoti));
-            let xtinv = (mamnt - toti);
-            // document.getElementById("inte").innerHTML = "interest earned : ₹" + toti;
-            // document.getElementById("mval").innerHTML = "Maturity Value : ₹" + mamnt;
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + xtinv + "</td></tr><tr><td>Total Interest</td><th class='text-end'>" + toti + "</td</tr><tr><td>Maturity Value</td><th class='text-end'>" + mamnt + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [xtinv, toti];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
-        }
-    </script>
-    <script src="../app.js"></script>
+    <script src="/app.js"></script>
     <script src="/assets/js/theme.js?v=3" defer></script>
 {% endraw %}

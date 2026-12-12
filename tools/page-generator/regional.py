@@ -100,8 +100,10 @@ GROWTH_JS = r'''
         }'''
 
 
-def build(calc, lang, picks=None):
-    L = S[lang]
+def build(calc, lang, picks=None, rate_default=None, help=None):
+    L = dict(S[lang])
+    if help:
+        L['fd_help'] = L['rd_help'] = help
     T = 'var T = ' + json.dumps(L, ensure_ascii=False) + ';'
     rate = lambda v, lo, hi, help='': field('rate', L['rate'], v, lo, hi, 0.05, prefix='', suffix='%', help=help)
     if calc == 'ppf':
@@ -131,7 +133,7 @@ def build(calc, lang, picks=None):
         }'''
     elif calc == 'fd':
         form = (field('amt', L['fd_amt'], 200000, 10000, 10000000, 5000, help=L['fd_help'])
-                + rate(7.0, 3, 10) + field('yrs', L['fd_yrs'], 3, 1, 10, 1, prefix='', suffix=' ' + L['yrs'])
+                + rate(rate_default or 7.0, 3, 10) + field('yrs', L['fd_yrs'], 3, 1, 10, 1, prefix='', suffix=' ' + L['yrs'])
                 + check('senior', L['fd_senior'], False))
         result = _kpis(L['title_fd'], 'mat', L['mat'], [('inv', L['deposited']), ('int', L['interest'])]) + _bar(L) + \
             f'\n                                <p class="small mb-3">{L["fd_eff"]}: <b id="eff">–</b></p>' + _table(L)
@@ -144,7 +146,7 @@ def build(calc, lang, picks=None):
         }'''
     elif calc == 'rd':
         form = (field('dep', L['rd_dep'], 3000, 100, 100000, 100, help=L['rd_help'])
-                + rate(6.7, 3, 10) + field('yrs', L['rd_yrs'], 5, 1, 10, 1, prefix='', suffix=' ' + L['yrs']))
+                + rate(rate_default or 6.7, 3, 10) + field('yrs', L['rd_yrs'], 5, 1, 10, 1, prefix='', suffix=' ' + L['yrs']))
         result = _kpis(L['title_rd'], 'mat', L['mat'], [('inv', L['deposited']), ('int', L['interest'])]) + _bar(L) + _table(L)
         script = GROWTH_JS + r'''
         // Each monthly instalment earns quarterly-compounded interest for the months it stays deposited.

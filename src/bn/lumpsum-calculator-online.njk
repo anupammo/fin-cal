@@ -1,11 +1,11 @@
 ---json
 {
-  "title": "লাম্পসাম ক্যালকুলেটর: সহজ বিনিয়োগ পরিকল্পনার জন্য",
-  "description": "আপনার আর্থিক পরিকল্পনা অপ্টিমাইজ করুন লাম্পসাম ক্যালকুলেটরের সাহায্যে। একমাস বিনিয়োগ সহজে গণনা করুন, ভবিষ্যৎ পরিকল্পনা করুন।",
+  "title": "লামসাম ক্যালকুলেটর: একসঙ্গে রাখা টাকা কত বাড়বে? | Nivesguru",
+  "description": "বাংলায় লামসাম (এককালীন) বিনিয়োগ ক্যালকুলেটর: টাকা, রিটার্ন আর বছর বসিয়ে দেখুন মিউচুয়াল ফান্ডে একবারে রাখা টাকা কত হবে, কত বছরে দ্বিগুণ হবে।",
   "translations": [
     "en",
-    "bn",
-    "hi"
+    "hi",
+    "bn"
   ],
   "ogImage": "https://nivesguru.in/res/meta/lumpsum-calculator-online.png",
   "pageStyle": "styles/bn-lumpsum-calculator-online.njk",
@@ -167,9 +167,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu" data-bs-popper="static">
-                                    <li><a class="dropdown-item" href="../lumpsum-calculator-online">English</a></li>
-                                    <li><a class="dropdown-item" href="../hi/lumpsum-calculator-online">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/lumpsum-calculator-online">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/lumpsum-calculator-online">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/lumpsum-calculator-online">বাংলা</a></li>
                                 </ul>
                             </li>
                         </ul>
@@ -177,98 +177,61 @@
                 </div>
             </nav>
     <span id="main"></span>
-    <header id="calculator">
+    <header id="public-provident-fund-calculator">
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="./">হোম</a></li>
-                                            <li class="breadcrumb-item active" aria-current="lumpsum-calculator">এককালীন বিনিয়োগ ক্যালকুলেটর</li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="lead fs-3 mb-5 px-5">লাম্পসাম ক্যালকুলেটর অনলাইন: আর্থিক পরিকল্পনার হাওয়া
-                                    তৈরি করা</h1>
-                                <form class="px-5 lead fs-6">
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label class="form-label">আসল টাকা </label>
-                                            </div>
-                                            <div class="col">
-                                                <label for="totinv" class="form-label float-end">₹
-                                                    <span class="fs-4" id="inv-disp">400000</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="0" max="1000000" step="50000"
-                                            value="400000" id="totinv" onchange="dispInv()">
-                                        <div class="row">
-                                            <span class="col">0</span>
-                                            <span class="text-end col">1000000</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="fd_toti" class="form-label">সুদের হার</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">
-                                                    <span id="roi-disp" class="fs-4">9</span>
-                                                    <span>%</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="5" max="15" step=".1" value="9"
-                                            id="emi-roi" onchange="dispROI()">
-                                        <div class="row">
-                                            <span class="col">5</span>
-                                            <span class="text-end col">15</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label class="form-label">মেয়াদ</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">
-                                                    <span class="fs-4" id="dur-disp">10</span>
-                                                    <span>Yr</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1" max="25" step="1" value="10"
-                                            id="dage" onchange="dispTime()">
-                                        <div class="row">
-                                            <span class="col">1</span>
-                                            <span class="text-end col">25</span>
-                                        </div>
-                                    </div>
-                                    <div class="my-4">
-                                        <button type="button" onclick="resultLumpsum();"
-                                            class="btn btn-primary rounded-pill shadow-none px-5">হিসাব করুন</button>
-                                    </div>
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">হোম</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">লামসাম ক্যালকুলেটর</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">লামসাম ক্যালকুলেটর — একবারে রাখা টাকা পরে কত হবে?</h1>
+                                <p class="text-muted small mb-4">এককালীন বিনিয়োগ · বার্ষিক চক্রবৃদ্ধি · দ্বিগুণ হওয়ার সময়</p>
+                                <form class="ng-calc" onsubmit="return false">
+        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">চটজলদি বাছুন:</small><button type="button" class="ng-chip" data-for="amt" data-pick="50000">₹50,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="100000">₹1 লাখ</button><button type="button" class="ng-chip" data-for="amt" data-pick="500000">₹5 লাখ</button><button type="button" class="ng-chip" data-for="amt" data-pick="1000000">₹10 লাখ</button></div>
+        <div class="mb-3">
+            <label class="form-label" for="amt">একবারে কত টাকা লাগাবেন</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="amt" data-sync="amtR"
+                min="0" step="any" value="100000"></div>
+            <input type="range" class="form-range" id="amtR" data-sync="amt" min="1000" max="10000000" step="1000" value="100000" aria-label="একবারে কত টাকা লাগাবেন slider">
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="ret">আনুমানিক রিটার্ন (বার্ষিক)</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="ret" data-sync="retR"
+                min="0" step="any" value="12"><span class="input-group-text">%</span></div>
+            <input type="range" class="form-range" id="retR" data-sync="ret" min="1" max="30" step="0.5" value="12" aria-label="আনুমানিক রিটার্ন (বার্ষিক) slider">
+            <div class="form-text">ডেট ফান্ড 6–7%, ব্যালান্সড 9–10%, ইকুইটি 11–12% — লম্বা সময়ের মোটামুটি আন্দাজ।</div>
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="yrs">কত বছর রাখবেন</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="yrs" data-sync="yrsR"
+                min="0" step="any" value="10"><span class="input-group-text"> বছর</span></div>
+            <input type="range" class="form-range" id="yrsR" data-sync="yrs" min="1" max="40" step="1" value="10" aria-label="কত বছর রাখবেন slider">
+        </div>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="p-5">
-                                    <div class="card border-0">
-                                        <div class="card-body pb-0">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div> <canvas id="myChart"></canvas>
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">আপনার টাকা কত বাড়বে</h2>
+                                <div class="ng-kpi mb-3"><small>শেষে আনুমানিক টাকা</small><span class="ng-big" id="fv">–</span></div>
+                                <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>আপনার লাগানো টাকা</small><b id="inv">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>লাভ (রিটার্ন)</small><b id="gain">–</b></div></div></div>
+                                <div class="ng-bar mb-1"><span id="b1" style="background:#0071e3"></span><span id="b2" style="background:#1d7a37"></span></div>
+                                <div class="ng-legend small mb-3"><span style="background:#0071e3"></span>আপনার লাগানো টাকা &nbsp;<span style="background:#1d7a37"></span>লাভ (রিটার্ন)</div>
+                                <p class="small mb-2" id="dbl"></p>
+                                <div class="table-responsive" style="max-height:330px"><table class="table table-sm ng-table">
+                                    <thead><tr><th>বছর</th><th class="text-end">আনুমানিক মূল্য</th><th class="text-end">সেই বছরের লাভ</th></tr></thead><tbody id="yearRows"></tbody></table></div>
+                                <div class="ng-share mt-4 pt-3 border-top">
+                                    <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A6%B8%E0%A6%BE%E0%A6%AE%20%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%95%E0%A7%81%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A6%B0%20%E2%80%93%20%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A7%87%2C%20%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A7%81%E0%A6%B2%20%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A6%BE%E0%A6%AC%3A%20https%3A//nivesguru.in/bn/lumpsum-calculator-online" target="_blank" rel="noopener">WhatsApp-এ শেয়ার করুন</a>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">প্রিন্ট / PDF সেভ করুন</button>
                                 </div>
                             </div>
                         </div>
@@ -277,18 +240,10 @@
                 <div class="row">
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item lead fs-6 py-1 px-0 border-0 lead fs-6">
-                                            <time pubdate="pubdate" datetime="2023-11-26">আপডেট: 26 নভেম্বর 2023</time>
-                                        </li>
-                                        <li class="list-group-item lead fs-6 pt-0 px-0">
-                                            লেখক : <a href="https://anupammondal.in" title="Posts by Anupam Mondal"
-                                                rel="author">অনুপম মণ্ডল</a>
-                                        </li>
-                                    </ul>
-                                </div>
+                            <div class="card-body px-4 px-md-5 small">
+                                <time datetime="2026-12-12">আপডেট: 12 ডিসেম্বর 2026</time> · লেখক: <a
+                                    href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">অনুপম মণ্ডল</a>
+                                · মিউচুয়াল ফান্ডে আনুমানিক রিটার্ন; আসল রিটার্ন বাজারের উপর নির্ভর করে
                             </div>
                         </div>
                     </div>
@@ -296,289 +251,89 @@
             </div>
         </div>
     </header>
-    <!-- <section class="g-adsense">
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+        var T = {"dbl": "এই হারে টাকা মোটামুটি {n} বছরে দ্বিগুণ হয়।"};
+        function bar(a, b) {
+            var s = a + b;
+            document.getElementById('b1').style.width = (s ? a / s * 100 : 0) + '%';
+            document.getElementById('b2').style.width = (s ? b / s * 100 : 0) + '%';
+        }
+        function rows(list) {
+            NG.setHTML('yearRows', list.map(function (r) {
+                return '<tr>' + r.map(function (c, i) { return '<td' + (i ? ' class="text-end"' : '') + '>' + c + '</td>'; }).join('') + '</tr>';
+            }).join(''));
+        }
+        function inr(v) { return NG.inr(Math.round(v)); }
+        function calc() {
+            var P = NG.val('amt'), r = NG.val('ret') / 100, n = Math.round(NG.val('yrs')), v = P, out = [];
+            for (var y = 1; y <= n; y++) { var prev = v; v = v * (1 + r); out.push([y, inr(v), inr(v - prev)]); }
+            NG.setText('fv', inr(v)); NG.setText('inv', inr(P)); NG.setText('gain', inr(v - P)); bar(P, v - P); rows(out);
+            NG.setText('dbl', r > 0 ? T.dbl.replace('{n}', (Math.log(2) / Math.log(1 + r)).toFixed(1)) : '');
+        }
+        Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
+            b.addEventListener('click', function () {
+                var el = document.getElementById(b.dataset.for); el.value = b.dataset.pick;
+                el.dispatchEvent(new Event('input', { bubbles: true }));
+            });
+        });
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
+    <section class="ng-content">
         <div class="container">
             <div class="row">
-                <div class="col-12">
-                    <div class="g-in-article-adsense"> <ins class="adsbygoogle"
-                            style="display:block; text-align:center;" data-ad-layout="in-article" data-ad-format="fluid"
-                            data-ad-client="ca-pub-1195438021979002" data-ad-slot="8059393466"></ins>
-                        <script>     (adsbygoogle = window.adsbygoogle || []).push({}); </script>
+                <div class="col-12 col-lg-10">
+                    <h2>লামসাম বিনিয়োগ মানে কী?</h2>
+                    <p>পুরো টাকাটা যখন একবারেই লাগান — যেমন পুজোর বোনাস, জমি বিক্রির টাকা, PF বা গ্র্যাচুইটি — তাকে বলে লামসাম বা
+                        এককালীন বিনিয়োগ। SIP-এ টাকা মাসে মাসে যায়, এখানে প্রথম দিন থেকেই পুরো টাকা কাজে লেগে যায়।</p>
+                    <div class="row g-2 my-3">
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>কখন সবচেয়ে ভালো</small><b>হাতে বড় অঙ্কের টাকা এলে</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ঝুঁকি</small><b>ভুল সময়ে ঢোকা</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>উপায়</small><b>STP দিয়ে 6–12 মাসে ভাগ করুন</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ইকুইটিতে আন্দাজ</small><b>বছরে 10–12%</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ডেট ফান্ডে আন্দাজ</small><b>বছরে 6–7%</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>72-এর নিয়ম</small><b>72 ÷ রিটার্ন = দ্বিগুণ হওয়ার বছর</b></div></div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
-    <section>
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <p class="lead fs-6">অর্থের দ্রুত গতির বিশ্বে, সঠিক এবং দক্ষ গণনা করা
-                        অত্যন্ত গুরুত্বপূর্ণ. আপনি অবসর নেওয়ার পরিকল্পনা করছেন, ঋণ পরিশোধের লক্ষ্যে আছেন বা বিবেচনা
-                        করছেন
-                        বিনিয়োগের বিকল্পগুলি, সুনির্দিষ্ট একমাস গণনার প্রয়োজনীয়তা বাড়াবাড়ি করা যাবে না।
-                        সৌভাগ্যবশত, প্রযুক্তির আবির্ভাবের সাথে, অনলাইন লাম্পসাম ক্যালকুলেটর হিসাবে আবির্ভূত হয়েছে
-                        আর্থিক স্বচ্ছতা খুঁজছেন ব্যক্তিদের জন্য অমূল্য সরঞ্জাম.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-5">একটি লাম্পসাম ক্যালকুলেটর কি?</h2>
-                    <p class="lead fs-6">একটি লাম্পসাম ক্যালকুলেটর হল একটি ডিজিটাল টুল যা ব্যবহারকারীদের দ্রুত প্রদান
-                        করার জন্য ডিজাইন করা হয়েছে
-                        এবং একক পরিমাণের সাথে সম্পর্কিত সঠিক গণনা। এই মত পরিস্থিতিতে অন্তর্ভুক্ত করতে পারে
-                        অবসর গ্রহণের জন্য প্রয়োজনীয় লম্পসাম নির্ধারণ করা, পরিশোধের জন্য প্রয়োজনীয় পরিমাণ গণনা করা a
-                        ঋণ, বা একটি সম্ভাব্য বিনিয়োগের উপর আয়ের অনুমান।</p>
-                    <h2 class="h4 my-5">অনলাইনে কীভাবে একটি লাম্পসাম ক্যালকুলেটর ব্যবহার করবেন</h2>
-                    <p class="lead fs-6">এই ক্যালকুলেটর ব্যবহার করা একটি হাওয়া. বেশিরভাগ প্ল্যাটফর্ম ব্যবহারকারী-বান্ধব
-                        বৈশিষ্ট্যযুক্ত
-                        ইন্টারফেস যেখানে আপনি প্রাসঙ্গিক বিবরণ যেমন মূল পরিমাণ, সুদের হার, এবং ইনপুট করেন
-                        সময় দিগন্ত. ক্যালকুলেটর তারপর এই তথ্য প্রক্রিয়া করে, আপনাকে একটি তাত্ক্ষণিক গলদ প্রদান করে
-                        সমষ্টি চিত্র। এই সরঞ্জামগুলির সুবিধা এবং গতি তাদের যে কারও জন্য একটি আকর্ষণীয় বিকল্প করে তোলে
-                        অবহিত আর্থিক সিদ্ধান্ত নিতে খুঁজছেন.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="px-5">
-                        <img loading="lazy" decoding="async" class="img-fluid" src="../lumpsum-calculator.svg" alt="Lumpsum ক্যালকুলেটর"
-                            title="Lumpsum ক্যালকুলেটর">
+
+                    <h2>₹1 লাখ কত হবে?</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>রিটার্ন</th><th class="text-end">10 বছর পরে</th><th class="text-end">20 বছর পরে</th></tr></thead><tbody><tr><td>7% (ডেট ফান্ড / FD-র মতো)</td><td class="text-end">₹1,96,715</td><td class="text-end">₹3,86,968</td></tr><tr><td>12% (ইকুইটি ফান্ডের আন্দাজ)</td><td class="text-end">₹3,10,585</td><td class="text-end"><b>₹9,64,629</b></td></tr></tbody></table></div>
+                    <p>12%-এ টাকা মোটামুটি প্রতি 6 বছরে দ্বিগুণ হয় (72 ÷ 12 = 6)। মানে 20 বছরে ₹1 লাখ শুধু দ্বিগুণ নয়, প্রায় সাড়ে
+                        ন’গুণ হতে পারে। তবে শর্ত একটাই — মাঝের পতনে ঘাবড়ে গিয়ে টাকা তুলে নেবেন না।</p>
+                    <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
+                        <div class="card-body"><p class="fw-semibold mb-1">একসঙ্গে বড় টাকা ইকুইটিতে ঢালতে ভয় লাগছে?</p><div class="mb-0">পুরো টাকা আগে কোনো লিকুইড বা আল্ট্রা-শর্ট ডেট ফান্ডে রাখুন, তারপর STP (সিস্টেমেটিক ট্রান্সফার প্ল্যান) দিয়ে 6–12 মাস ধরে ইকুইটি ফান্ডে পাঠান। এতে বাজারের ওঠানামার ঝুঁকি ভাগ হয়ে যায়, আবার টাকা বসেও থাকে না।</div></div>
                     </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-5">অনলাইন লাম্পসাম ক্যালকুলেটর ব্যবহার করার সুবিধা</h2>
-                    <p class="lead fs-6">অনলাইন লাম্পসাম ক্যালকুলেটর ব্যবহার করার প্রাথমিক সুবিধাগুলির মধ্যে একটি হল
-                        সময় বাঁচানোর দিক। ঐতিহ্যগতভাবে, ম্যানুয়াল গণনা সময়সাপেক্ষ এবং প্রবণ হতে পারে
-                        ত্রুটি এই অনলাইন সরঞ্জামগুলি সেই ঝুঁকি দূর করে, কিছু ক্ষেত্রে সঠিক ফলাফল প্রদান করে
-                        সেকেন্ড উপরন্তু, আপনার আরাম থেকে এই ক্যালকুলেটরগুলি অ্যাক্সেস করার সুবিধা
-                        বাড়িতে বা যেতে যেতে তাদের আবেদন যোগ করে।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-5">লাম্পসাম ক্যালকুলেটরের প্রকারভেদ</h2>
-                    <p class="lead fs-6">অনলাইন লাম্পসাম ক্যালকুলেটর বিভিন্ন ধরনের আসে, প্রতিটি নির্দিষ্ট অনুযায়ী তৈরি
-                        আর্থিক চাহিদা। অবসর লম্পসাম ক্যালকুলেটর ব্যক্তিদের তাদের ভবিষ্যত, ঋণের জন্য পরিকল্পনা করতে
-                        সাহায্য করে
-                        পরিশোধের ক্যালকুলেটরগুলি কার্যকর পে-অফ কৌশল এবং বিনিয়োগ বিকাশে সহায়তা করে
-                        ক্যালকুলেটর বিনিয়োগের সম্ভাব্য রিটার্নের পূর্বাভাস দিতে সাহায্য করে। এই সরঞ্জামগুলির বহুমুখিতা
-                        তাদের আর্থিক পরিস্থিতির বিস্তৃত পরিসরে মানিয়ে নিতে পারে।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-5">সঠিক লাম্পসাম গণনার গুরুত্ব</h2>
-                    <p class="lead fs-6">সঠিক লম্পসাম গণনার প্রভাব সুদূরপ্রসারী। থেকে
-                        আর্থিকভাবে স্থিতিশীল অবসর গ্রহণের পরিকল্পনা করার জন্য অবহিত বিনিয়োগ সিদ্ধান্ত নেওয়া,
-                        এই গণনার নির্ভুলতা উল্লেখযোগ্যভাবে একজনের আর্থিক মঙ্গলকে প্রভাবিত করতে পারে। এড়িয়ে যাওয়া
-                        সাধারণ সমস্যা, যেমন মুদ্রাস্ফীতিকে অবমূল্যায়ন করা বা সুদের হার ভুল গণনা করা, হয়ে যায়
-                        এই ক্যালকুলেটরের সাহায্যে সম্ভব।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-5">লম্পসাম গণনায় বিবেচিত বিষয়গুলি</h2>
-                    <p class="lead fs-6">লাম্পসাম গণনাকে প্রভাবিত করে এমন কারণগুলি বোঝা অত্যাবশ্যক৷
-                        সুদের হার, অর্থের সময় মূল্য এবং মুদ্রাস্ফীতি এই ক্যালকুলেটরগুলির মূল উপাদান
-                        গ্রাহ্য করা. এই কারণগুলির সাথে সম্পর্কিত সঠিক ডেটা ইনপুট করে, ব্যবহারকারীরা আরও বেশি পেতে পারেন
-                        সুনির্দিষ্ট এবং কর্মযোগ্য ফলাফল।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">জনপ্রিয় অনলাইন লাম্পসাম ক্যালকুলেটর টুল</h2>
-                    <p class="lead fs-6">বেশ কিছু অনলাইন টুল তাদের কার্যকারিতার জন্য জনপ্রিয়তা অর্জন করেছে এবং
-                        ব্যবহারকারী-বান্ধব ইন্টারফেস। ব্যবহারকারীর প্রশংসাপত্র প্রায়ই এই ইতিবাচক প্রভাব হাইলাইট
-                        ক্যালকুলেটর তাদের আর্থিক পরিকল্পনা যাত্রায় ছিল.</p>
-                    <!-- <p class="lead fs-6"> Some of the top-rated tools include [Tool A], [Tool B], and [Tool C].</p> -->
-                </div>
-                <div class="col-12">
-                    <h2 class="h4 my-5">কেস স্টাডিজ: বাস্তব জীবনের উদাহরণ</h2>
-                    <p class="lead fs-6">অনলাইন লাম্পসাম ক্যালকুলেটরগুলির ব্যবহারিকতা বোঝাতে, আসুন জেনে নেই
-                        বাস্তব জীবনের দৃশ্যকল্প একটি দম্পতি. দৃশ্যকল্প 1-এ, একজন ব্যবহারকারী অবসর গ্রহণের পরিকল্পনা একটি
-                        অনলাইন ব্যবহার করেছিলেন
-                        অবসর-পরবর্তী আরামদায়ক জীবনের জন্য প্রয়োজনীয় একলাগা নির্ধারণ করতে ক্যালকুলেটর। সঠিকতা
-                        ক্যালকুলেটরের অনুমান ব্যবহারকারীকে তাদের বিষয়ে অবগত সিদ্ধান্ত নিতে অনুমতি দেয়
-                        সঞ্চয় কৌশল।</p>
-                </div>
-                <div class="col-12">
-                    <p class="lead fs-6">দৃশ্যকল্প 2-এ, একজন ব্যক্তি একটি বন্ধকী পরিশোধ করার লক্ষ্যে একটি ঋণ পরিশোধ
-                        ব্যবহার করেছেন
-                        ক্যালকুলেটর বকেয়া ঋণের পরিমাণ এবং সুদের হার সম্পর্কে বিশদ ইনপুট করে, ব্যবহারকারী
-                        তাদের ঋণ দক্ষতার সাথে সাফ করার জন্য একটি নিয়মতান্ত্রিক পরিকল্পনা তৈরি করেছে।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-5">লাম্পসাম গণনার চ্যালেঞ্জ</h2>
-                    <p class="lead fs-6">যদিও অনলাইন লাম্পসাম ক্যালকুলেটরগুলি অসাধারণ সুবিধা প্রদান করে, এটি অপরিহার্য
-                        যে চ্যালেঞ্জগুলি আসতে পারে তা স্বীকার করুন। বাজারের অস্থিরতা এবং ক্রমাগত আর্থিক পরিবর্তন
-                        ল্যান্ডস্কেপ সঠিক গণনার জন্য চ্যালেঞ্জ তৈরি করতে পারে। ব্যবহারকারীদের সতর্ক থাকা উচিত এবং যখন
-                        প্রয়োজন, বর্তমান অর্থনৈতিক পরিবেশ প্রতিফলিত করতে তাদের ইনপুট ডেটা আপডেট করুন৷</p>
-                    <h2 class="h4 my-5">লম্পসাম গণনার ভবিষ্যৎ প্রবণতা</h2>
-                    <p class="lead fs-6">লম্পসাম গণনার ভবিষ্যত উত্তেজনাপূর্ণ, অগ্রগতির সাথে
-                        কৃত্রিম বুদ্ধিমত্তা এবং আর্থিক অ্যাপের সাথে একীকরণ। মানিয়ে নেওয়ার জন্য এই সরঞ্জামগুলির ক্ষমতা
-                        ব্যবহারকারীর পছন্দ এবং আরও ব্যক্তিগতকৃত অন্তর্দৃষ্টি প্রদান দিগন্তে রয়েছে৷ নজর রাখছে
-                        এই প্রবণতাগুলি ব্যক্তিদের তাদের আর্থিক পরিকল্পনার প্রচেষ্টায় এগিয়ে থাকতে সাহায্য করতে পারে৷
-                    </p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="my-5 px-5">
-                        <img loading="lazy" decoding="async" class="img-fluid" src="../lumpsum-calculator-online.svg" alt="Lumpsum ক্যালকুলেটর Online"
-                            title="Lumpsum ক্যালকুলেটর Online">
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-5">সঠিক লাম্পসাম ক্যালকুলেটর নির্বাচন করার জন্য টিপস</h2>
-                    <p class="lead fs-6">উপলব্ধ বিকল্পের আধিক্য সহ, সঠিক লাম্পসাম ক্যালকুলেটর নির্বাচন করা হয়
-                        অত্যন্ত গুরুত্বপূর্ণ. ব্যবহারকারী-বান্ধব ইন্টারফেস, ইনপুটগুলি কাস্টমাইজ করার ক্ষমতার মতো
-                        বৈশিষ্ট্যগুলি সন্ধান করুন,
-                        এবং সঠিক গণনার একটি ট্র্যাক রেকর্ড। ব্যবহারকারীর পর্যালোচনা এবং রেটিং মূল্যবান প্রদান করতে পারে
-                        একটি নির্দিষ্ট ক্যালকুলেটরের কার্যকারিতার অন্তর্দৃষ্টি।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-5">লাম্পসাম গণনার উপর শিক্ষাগত সম্পদ</h2>
-                    <p class="lead fs-6">যারা একমাস গণনা সম্পর্কে তাদের বোধগম্যতা বাড়াতে চান তাদের জন্য,
-                        বিভিন্ন শিক্ষামূলক সম্পদ উপলব্ধ। ব্লগ, ভিডিও এবং টিউটোরিয়ালগুলি গভীরভাবে অফার করে৷
-                        আর্থিক পরিকল্পনার জটিলতার অন্তর্দৃষ্টি। শিল্প আপডেট সম্পর্কে অবগত থাকা
-                        নিশ্চিত করে যে ব্যবহারকারীরা সঠিক আর্থিক সিদ্ধান্ত নিতে সর্বশেষ জ্ঞানে সজ্জিত।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">লাম্পসাম ক্যালকুলেটর সম্পর্কে সাধারণ ভুল ধারণা</h2>
-                    <p class="lead fs-6">অর্থের জগতে, ভুল ধারণা প্রচুর। পৌরাণিক কাহিনী বাদ দেওয়া অপরিহার্য
-                        আশেপাশের লাম্পসাম ক্যালকুলেটর। সাধারণ ভুল ধারণা, যেমন "ক্যালকুলেটর শুধুমাত্র জন্য
-                        বিশেষজ্ঞরা" বা "তারা নির্ভুল নয়," ব্যক্তিদের এই শক্তিশালী ব্যবহার থেকে বাধা দিতে পারে
-                        টুলস এই সন্দেহগুলি পরিষ্কার করে, ব্যবহারকারীরা আত্মবিশ্বাসের সাথে লাম্পসাম ক্যালকুলেটরগুলিকে
-                        অন্তর্ভুক্ত করতে পারে তাদের আর্থিক পরিকল্পনা অস্ত্রাগার।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">উপসংহার</h2>
-                    <p class="lead fs-6">উপসংহারে, অনলাইন লাম্পসাম ক্যালকুলেটররা উপায়ে বিপ্লব করেছে
-                        ব্যক্তি আর্থিক পরিকল্পনার কাছে যান। দ্রুত, নির্ভুল, এবং প্রদান করার তাদের ক্ষমতা
-                        ব্যক্তিগতকৃত গণনা ব্যবহারকারীদের তাদের অর্থ সম্পর্কে সচেতন সিদ্ধান্ত নেওয়ার ক্ষমতা দেয়। কিনা
-                        আপনি অবসর গ্রহণের পরিকল্পনা করছেন, ঋণ পরিশোধের লক্ষ্যে বা বিনিয়োগের কথা বিবেচনা করছেন
-                        ব্যক্তিগত ফাইন্যান্সের জটিল ল্যান্ডস্কেপ নেভিগেট করার জন্য ক্যালকুলেটরগুলি অপরিহার্য সরঞ্জাম।
-                    </p>
-                </div>
-                <div class="col-12">
-                    <p class="lead fs-6">সুবিধা গ্রহণ করে আপনার আর্থিক ভবিষ্যতের সম্ভাবনাকে আনলক করুন এবং
-                        অনলাইন লাম্পসাম ক্যালকুলেটর দ্বারা দেওয়া সঠিকতা। আপনার আর্থিক যাত্রার দায়িত্ব নিন এবং তৈরি
-                        করুন আপনার লক্ষ্য এবং আকাঙ্ক্ষার সাথে সারিবদ্ধ সিদ্ধান্ত।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <!-- # Outline
-                    1. **Introduction**
-                    - Brief explanation of lumpsum calculations
-                    - Importance of online lumpsum calculators
 
-                    2. **What is a Lumpsum ক্যালকুলেটর?**
-                    - Definition and purpose
-                    - Common scenarios where it's used
+                    <h2>লামসাম না SIP — কোনটা ভালো?</h2>
+                    <ul>
+                        <li><b>টাকা হাতে আছে</b> আর 7+ বছর লাগবে না → লামসাম (বা STP) ঠিক আছে, কারণ টাকা বেশি সময় ধরে বাড়ে।</li>
+                        <li><b>টাকা মাসে মাসে আসে</b> (মাইনে) → SIP-ই স্বাভাবিক পথ।</li>
+                        <li><b>3 বছরের মধ্যে দরকার</b> → ইকুইটি নয়; FD, ডেট ফান্ড বা পোস্ট অফিস প্রকল্প বাছুন।</li>
+                    </ul>
+                    <h2>কর</h2>
+                    <p>ইকুইটি ফান্ড 1 বছরের বেশি রেখে বিক্রি করলে বছরে ₹1.25 লাখ পর্যন্ত লাভ করমুক্ত, তার বেশি হলে 12.5%। 1 বছরের আগে বেচলে
+                        20%। এপ্রিল 2023-এর পরে কেনা ডেট ফান্ডের লাভ আপনার আয়ের সঙ্গে যোগ হয়ে স্ল্যাব অনুযায়ী কর হয়।</p>
+                    <h2>এই ক্যালকুলেটরগুলোও কাজে লাগবে</h2>
+                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/bn/systematic-investment-plan-sip-return-calculator">SIP ক্যালকুলেটর</a><a class="ng-chip" href="/bn/swp-calculator-online">SWP ক্যালকুলেটর</a><a class="ng-chip" href="/bn/fixed-deposit-fd-calculator">FD ক্যালকুলেটর</a><a class="ng-chip" href="/bn/compound-interest-calculator">চক্রবৃদ্ধি সুদ ক্যালকুলেটর</a><a class="ng-chip" href="/bn/inflation-calculator-india">মূল্যবৃদ্ধি ক্যালকুলেটর</a><a class="ng-chip" href="/bn/kvp-calculator">কিষাণ বিকাশ পত্র ক্যালকুলেটর</a><a class="ng-chip" href="/money-hub">ফ্যামিলি মানি হাব</a></div>
 
-                    3. **How to Use a Lumpsum ক্যালকুলেটর Online**
-                    - Step-by-step guide
-                    - User-friendly interfaces and features
-
-                    4. **Advantages of Using Online Lumpsum ক্যালকুলেটর**
-                    - Time-saving benefits
-                    - Accuracy and convenience
-
-                    5. **Types of Lumpsum ক্যালকুলেটর**
-                    - Retirement lumpsum calculators
-                    - Debt repayment calculators
-                    - Investment calculators
-
-                    6. **Factors Considered in Lumpsum Calculations**
-                    - Interest rates
-                    - Time value of money
-                    - Inflation
-
-                    7. **Importance of Accurate Lumpsum Calculations**
-                    - Financial planning implications
-                    - Avoiding common pitfalls
-
-                    8. **Popular Online Lumpsum ক্যালকুলেটর Tools**
-                    - Review of top-rated tools
-                    - User testimonials
-
-                    9. **Case Studies: Real-life Examples**
-                    - Illustrative scenarios
-                    - How accurate calculations impacted decisions
-
-                    10. **Challenges in Lumpsum Calculations**
-                    - Market volatility
-                    - Changing financial landscapes
-
-                    11. **Future Trends in Lumpsum Calculations**
-                    - Integration with financial apps
-                    - AI advancements
-
-                    12. **Tips for Choosing the Right Lumpsum ক্যালকুলেটর**
-                    - Features to look for
-                    - User reviews and ratings
-
-                    13. **Educational Resources on Lumpsum Calculations**
-                    - Blogs, videos, and tutorials
-                    - Keeping up with industry updates
-
-                    14. **Common Misconceptions about Lumpsum ক্যালকুলেটর**
-                    - Debunking myths
-                    - Clarifying doubts
-
-                    15. **Conclusion**
-                    - Recap of the significance of online lumpsum calculators
-                    - Encouragement for readers to explore and utilize these tools -->
+                    <h2 id="faq">সাধারণ প্রশ্নোত্তর</h2>
+                    <h3>একসঙ্গে ₹1 লাখ রাখলে 10 বছরে কত হবে?</h3>
+                    <p>বছরে 12% রিটার্নে প্রায় ₹3.1 লাখ, আর 7%-এ প্রায় ₹1.97 লাখ। ইকুইটির রিটার্ন নির্দিষ্ট নয়, তাই এটা আন্দাজ হিসেবেই দেখুন।</p>
+                    <h3>টাকা কত বছরে দ্বিগুণ হবে?</h3>
+                    <p>"72-এর নিয়ম" দিয়ে মোটামুটি হিসেব করুন: 72-কে বার্ষিক রিটার্ন দিয়ে ভাগ করুন। 12%-এ 6 বছর, 8%-এ 9 বছর, 6%-এ 12 বছর।</p>
+                    <h3>বাজার উঁচুতে থাকলে কি লামসাম রাখা উচিত?</h3>
+                    <p>লক্ষ্য যদি 7–10 বছর দূরে হয়, আজকের বাজার ততটা গুরুত্বপূর্ণ নয়। তবু মন না মানলে STP দিয়ে টাকা 6–12 মাসে ভাগ করে লাগান।</p>
+                    <h3>লামসাম বিনিয়োগে কর কীভাবে লাগে?</h3>
+                    <p>ইকুইটি ফান্ড: 1 বছর পরে বছরে ₹1.25 লাখের বেশি লাভে 12.5%, 1 বছরের আগে 20%। ডেট ফান্ড (এপ্রিল 2023-এর পরে কেনা): আপনার আয়করের স্ল্যাব অনুযায়ী।</p>
+                    <h3>বোনাস বা PF-এর টাকা কোথায় রাখব?</h3>
+                    <p>আগে দেখুন 6 মাসের জরুরি তহবিল আর হেলথ ইনসিওরেন্স আছে কিনা। তারপর কবে টাকা লাগবে সেই হিসেবে ভাগ করুন: 3 বছরের মধ্যে — FD/ডেট ফান্ড; 5 বছরের বেশি — STP দিয়ে ইকুইটি ফান্ডে।</p>
+                    <p class="small text-muted mt-5">সতর্কতা: এখানে দেখানো ফল পরিকল্পনার জন্য আনুমানিক হিসাব। সুদের হার ও প্রকল্পের নিয়ম বদলায়; কোনো সিদ্ধান্ত নেওয়ার আগে পোস্ট অফিস, ব্যাংক বা যোগ্য পরামর্শদাতার কাছ থেকে মিলিয়ে নিন।</p>
                 </div>
             </div>
         </div>
     </section>
-    <section id="faqs">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">প্রায়শই জিজ্ঞাসিত প্রশ্ন (প্রায়শই জিজ্ঞাসিত প্রশ্ন)</h2>
-
-                    <p>অনলাইন লাম্পসাম ক্যালকুলেটর কি সঠিক?</p>
-                    <p class="lead fs-6">হ্যাঁ, যখন সঠিক ইনপুট ডেটা ব্যবহার করা হয়, তখন অনলাইন লাম্পসাম ক্যালকুলেটর
-                        প্রদান করে
-                        অত্যন্ত নির্ভুল ফলাফল।</p>
-
-                    <p>এই ক্যালকুলেটরগুলি কি ব্যবসায়িক পরিকল্পনার জন্য ব্যবহার করা যেতে পারে?</p>
-                    <p class="lead fs-6">একেবারে। অনেক অনলাইন ক্যালকুলেটর ব্যবসা-সম্পর্কিত পরিস্থিতিতে সাহায্য করে
-                        কৌশলগত আর্থিক পরিকল্পনায়।</p>
-
-                    <p>কোন বিনামূল্যে অনলাইন লাম্পসাম ক্যালকুলেটর আছে?</p>
-                    <p class="lead fs-6">হ্যাঁ, বেশ কিছু স্বনামধন্য প্ল্যাটফর্ম মজবুত সহ বিনামূল্যের লাম্পসাম
-                        ক্যালকুলেটর অফার করে
-                        বৈশিষ্ট্য।</p>
-
-                    <p>সঠিক গণনার জন্য আমার কত ঘন ঘন ইনপুট ডেটা আপডেট করা উচিত?</p>
-                    <p class="lead fs-6">আপনার ডেটা নিয়মিত আপডেট করার পরামর্শ দেওয়া হয়, বিশেষ করে গতিশীল আর্থিক
-                        ক্ষেত্রে
-                        পরিবেশ।</p>
-
-                    <p>অনলাইন ক্যালকুলেটর কি বিনিয়োগের সিদ্ধান্তে সাহায্য করতে পারে?</p>
-                    <p class="lead fs-6">অবশ্যই. অনেক ক্যালকুলেটর সম্ভাবনার অন্তর্দৃষ্টি প্রদানে বিশেষজ্ঞ
-                        বিনিয়োগের উপর রিটার্ন।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- <section class="g-adsense">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="g-multiplex-adsense"> <ins class="adsbygoogle" style="display:block"
-                            data-ad-format="autorelaxed" data-ad-client="ca-pub-1195438021979002"
-                            data-ad-slot="2998638475"></ins>
-                        <script>     (adsbygoogle = window.adsbygoogle || []).push({}); </script>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
     <footer class="bg-dark">
         <div class="container-fluid bg-duo">
             <div class="row">
@@ -742,67 +497,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
-    <script>
-        function dispInv() {
-            let invdisp = document.getElementById("totinv").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
-        }
-
-        function dispROI() {
-            let aged = document.getElementById("emi-roi").value;
-            document.getElementById("roi-disp").innerHTML = aged;
-        }
-
-        function dispTime() {
-            let invdisp = document.getElementById("dage").value;
-            document.getElementById("dur-disp").innerHTML = invdisp;
-        }
-
-        function resultLumpsum() {
-            let principalAmount = document.getElementById("totinv").value;
-            let interestRatePercent = document.getElementById("emi-roi").value;
-            let timeInYears = document.getElementById("dage").value;
-
-            function calculateLumpsum(principal, interestRate, timePeriod) {
-                if (isNaN(principal) || isNaN(interestRate) || isNaN(timePeriod)) {
-                    return "Please enter valid numerical values.";
-                }
-                const decimalInterestRate = interestRate / 100;
-                const finalAmount = principal * Math.pow(1 + decimalInterestRate, timePeriod);
-                const roundedFinalAmount = Math.round(finalAmount * 100) / 100;
-                return roundedFinalAmount.toFixed(0);
-            }
-
-            let result = calculateLumpsum(principalAmount, interestRatePercent, timeInYears);
-            let totali = (result - principalAmount);
-
-            let tblVal = "<tbody><tr><td>Total Investment</td><td class='text-end'>₹ <span class='fs-5'>" + principalAmount + "</span></td></tr><tr><td>Total Interest</td><td class='text-end'>₹ <span class='fs-5'>" + totali + "</span></td</tr><tr><td>Matured Amount</td><td class='text-end'>₹ <span class='fs-5'>" + result + "</span></td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [principalAmount, totali];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors, data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-        }
-    </script>
-    <script src="../app.js"></script>
+    <script src="/app.js"></script>
     <script src="/assets/js/theme.js?v=3" defer></script>
 {% endraw %}

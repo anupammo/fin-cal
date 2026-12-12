@@ -803,3 +803,6 @@ footer .nav-link { min-height: 40px; display: inline-flex; align-items: center; 
     .ng-actions { gap: .2rem; }
     .ng-nav .container { padding-left: .5rem; padding-right: .5rem; }
 }
+
+/* Dark mode: outline primary buttons sit on a tinted fill, so lighten the label for 4.5:1 */
+[data-bs-theme="dark"] .btn-outline-primary { --bs-btn-color: #6cb6ff; }

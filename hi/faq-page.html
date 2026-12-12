@@ -46,52 +46,146 @@
         }
     </script>
     <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
         {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "What are the rules for FD?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "If the interest on your FD is less than the interest being received on the savings account, then you will keep getting the interest with FD. If the interest earned on FD is more than the interest earned on the savings account, then you will get the interest on the savings account after maturity."
-                }
-            }, {
-                "@type": "Question",
-                "name": "How many transactions are allowed in SB account?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The typical range of 3 to 5 transactions per month is the maximum allowed without incurring any fees (financial and non-financial). Every time the cash deposit limit in your savings account surpasses INR 50,000, you must supply your PAN card information."
-                }
-            }, {
-                "@type": "Question",
-                "name": "What are the rules for RD?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "RD allows you to earn fixed interests on the amount invested at frequent intervals until the investment matures or a predetermined term ends. The total amount (i.e., the capital invested and the interest accumulated) is disbursed to the investor after the maturity period completes."
-                }
-            }, {
-                "@type": "Question",
-                "name": "What are the new rules of SSY?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The SSY account shall be mandatorily operated by the girl child after she attains the age of 18 years. The minimum deposit amount for an SSY account is Rs.250 (this amount was previously Rs.1,000), thereafter in multiples of Rs.50, and the maximum is Rs.1,50,000 in every financial year, up to 15 years."
-                }
-            }, {
-                "@type": "Question",
-                "name": "What are the rules regarding PPF account?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "As a rule, one can fully withdraw the PPF account balance only upon maturity, i.e. after the completion of 15 years. Upon completion of 15 years, the entire amount standing to the credit of an account holder in the PPF account along with the accrued interest can be withdrawn freely and the account can be closed."
-                }
-            }]
+            "@type": "Question",
+            "name": "बचत खाते पर कितना ब्याज मिलता है?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "बड़े सरकारी बैंक आम तौर पर 2.5–3% सालाना देते हैं। ब्याज रोज़ के बैलेंस पर गिना जाता है और आम तौर पर हर तिमाही खाते में जमा होता है।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "FD का ब्याज कब टैक्सेबल होता है और TDS कब कटता है?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "FD का पूरा ब्याज टैक्सेबल है। एक बैंक में साल का ब्याज ₹50,000 (वरिष्ठ नागरिक ₹1 लाख) से ज़्यादा हो तो 10% TDS कटता है। आमदनी टैक्स सीमा से कम हो तो फ़ॉर्म 15G/15H जमा करें।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "FD समय से पहले तोड़ें तो क्या होता है?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "जितने दिन FD चली, उस मियाद की दर से ब्याज मिलता है, और आम तौर पर 0.5–1% जुर्माना कटता है। 5 साल की टैक्स सेवर FD पहले नहीं टूटती।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "RD की किस्त छूट जाए तो?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "बैंक छोटा जुर्माना लेता है; लगातार कई किस्तें छूटें तो RD बंद हो सकती है। किस्त की तारीख़ तनख़्वाह आने के 2–3 दिन बाद रखें।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "बैंक में जमा पैसा कितना सुरक्षित है?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "हर बैंक में एक व्यक्ति की कुल जमा ₹5 लाख तक DICGC बीमा से सुरक्षित है। डाकघर योजनाओं पर पूरी रकम की सरकारी गारंटी है।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "PPF से पैसा कब निकाल सकते हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "पूरा पैसा 15 साल बाद। 7वें साल से हर साल एक बार आंशिक निकासी हो सकती है, और तीसरे साल से PPF पर लोन भी मिलता है। 15 साल बाद 5-5 साल के लिए खाता बढ़ा सकते हैं।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "सुकन्या समृद्धि के नियम क्या हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "बेटी के 10 साल की होने से पहले खाता खुलता है। साल में कम से कम ₹250, ज़्यादा से ज़्यादा ₹1.5 लाख, 15 साल तक जमा। खाता 21 साल में पूरा होता है; 18 के बाद पढ़ाई या शादी के लिए निकासी हो सकती है। अभी ब्याज 8.2%।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "NSC मैच्योरिटी से पहले निकाल सकते हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "नहीं, सिर्फ़ खाताधारक की मृत्यु या कोर्ट के आदेश जैसे ख़ास हालात में। NSC 5 साल का है, अभी 7.7% ब्याज।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "पोस्ट ऑफ़िस की दरें कब बदलती हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "वित्त मंत्रालय हर तिमाही (जनवरी, अप्रैल, जुलाई, अक्टूबर से पहले) दरें घोषित करता है। अक्टूबर–दिसंबर 2026 की दरें पिछली तिमाही जैसी ही हैं।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "क्या 60 से पहले NPS से निकल सकते हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "हाँ, पर समय से पहले बाहर निकलने पर फ़ंड का बड़ा हिस्सा एन्युटी (पेंशन) में लगाना पड़ता है। खाता 3 साल पुराना होने पर पढ़ाई, शादी, घर या बीमारी के लिए अपने योगदान का एक हिस्सा आंशिक रूप से निकाल सकते हैं।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "60 पर NPS से कितना एक साथ मिलता है?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "दिसंबर 2025 के नियमों से ग़ैर-सरकारी सदस्य ₹12 लाख से बड़े फ़ंड का 80% तक एक साथ ले सकते हैं, कम से कम 20% की एन्युटी लेनी होती है। ₹8 लाख तक का पूरा फ़ंड एक साथ मिल सकता है।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "नौकरी छूट जाए तो NPS का क्या होगा?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "खाता चालू रहता है और पैसा बढ़ता रहता है। Tier-1 में साल में कम से कम ₹1,000 जमा करते रहें ताकि खाता फ़्रीज़ न हो।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "अटल पेंशन योजना में कौन नहीं जुड़ सकता?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "1 अक्टूबर 2022 से इनकम टैक्स भरने वाले नए खाते नहीं खोल सकते। जुड़ने की उम्र 18 से 40 साल है।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "क्या ये कैलकुलेटर मुफ़्त हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "हाँ, सभी कैलकुलेटर पूरी तरह मुफ़्त हैं, बिना साइन-अप। साइट विज्ञापनों से चलती है।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "क्या आप मेरी जानकारी सेव करते हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "नहीं। कैलकुलेटर आपके ब्राउज़र में चलते हैं। मनी हब का डेटा भी सिर्फ़ आपके फ़ोन/ब्राउज़र में रहता है। हम कभी खाता नंबर, OTP या पासवर्ड नहीं माँगते।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "क्या नतीजे बिल्कुल सही होते हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "हिसाब आधिकारिक फ़ॉर्मूलों से होता है, पर नतीजे अनुमान हैं — बैंक का गोल करने का तरीक़ा या तारीख़ अलग होने से कुछ रुपयों का फ़र्क़ आ सकता है। अंतिम रकम बैंक/डाकघर से पक्की करें।"
+            }
         }
+    ]
+}
     </script>
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
             "@type": "Organization",
-            "name": "अक्सर पूछे जाने वाले प्रश्न/एफएक्यू पेज निवेसगुरु कैलकुलेटर",
+            "name": "अक्सर पूछे जाने वाले सवाल — बचत, FD, PPF, NPS | Nivesguru",
             "url": "https://nivesguru.in/hi/faq-page",
             "logo": "https://nivesguru.in/maskable_icon_x192.png",
             "contactPoint": [{
@@ -114,26 +208,26 @@
         }
     </script>
     <!-- Primary Meta Tags -->
-    <title>अक्सर पूछे जाने वाले प्रश्न/एफएक्यू पेज निवेसगुरु कैलकुलेटर</title>
-    <meta name="title" content="अक्सर पूछे जाने वाले प्रश्न/एफएक्यू पेज निवेसगुरु कैलकुलेटर">
+    <title>अक्सर पूछे जाने वाले सवाल — बचत, FD, PPF, NPS | Nivesguru</title>
+    <meta name="title" content="अक्सर पूछे जाने वाले सवाल — बचत, FD, PPF, NPS | Nivesguru">
     <meta name="description"
-        content="निवेसगुरु FAQ पृष्ठ में आपका स्वागत है! यहां, हम आपके सवालों के उत्तर प्रदान करते हैं जैसे कि हमारी सेवाएं, कामकाज, और अन्य विवरण।">
+        content="बचत खाता, FD, RD, PPF, सुकन्या, NSC, NPS और अटल पेंशन से जुड़े आम सवालों के सीधे जवाब, आसान हिंदी में। अक्टूबर–दिसंबर 2026 की दरों और नियमों के साथ।">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://nivesguru.in/hi/faq-page">
-    <meta property="og:title" content="अक्सर पूछे जाने वाले प्रश्न/एफएक्यू पेज निवेसगुरु कैलकुलेटर">
+    <meta property="og:title" content="अक्सर पूछे जाने वाले सवाल — बचत, FD, PPF, NPS | Nivesguru">
     <meta property="og:description"
-        content="निवेसगुरु FAQ पृष्ठ में आपका स्वागत है! यहां, हम आपके सवालों के उत्तर प्रदान करते हैं जैसे कि हमारी सेवाएं, कामकाज, और अन्य विवरण।">
+        content="बचत खाता, FD, RD, PPF, सुकन्या, NSC, NPS और अटल पेंशन से जुड़े आम सवालों के सीधे जवाब, आसान हिंदी में। अक्टूबर–दिसंबर 2026 की दरों और नियमों के साथ।">
     <meta property="og:image" content="https://nivesguru.in/nivesguru.png">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@Nivesguru">
     <meta property="twitter:url" content="https://nivesguru.in/hi/faq-page">
-    <meta property="twitter:title" content="अक्सर पूछे जाने वाले प्रश्न/एफएक्यू पेज निवेसगुरु कैलकुलेटर">
+    <meta property="twitter:title" content="अक्सर पूछे जाने वाले सवाल — बचत, FD, PPF, NPS | Nivesguru">
     <meta property="twitter:description"
-        content="निवेसगुरु FAQ पृष्ठ में आपका स्वागत है! यहां, हम आपके सवालों के उत्तर प्रदान करते हैं जैसे कि हमारी सेवाएं, कामकाज, और अन्य विवरण।">
+        content="बचत खाता, FD, RD, PPF, सुकन्या, NSC, NPS और अटल पेंशन से जुड़े आम सवालों के सीधे जवाब, आसान हिंदी में। अक्टूबर–दिसंबर 2026 की दरों और नियमों के साथ।">
     <meta property="twitter:image" content="https://nivesguru.in/nivesguru.png">
     <!-- Favicon -->
     <link rel="apple-touch-icon" sizes="57x57" href="../apple-icon-57x57.png">
@@ -428,18 +522,9 @@
                                             <li class="breadcrumb-item active" aria-current="faq-page">सवाल-जवाब</li>
                                         </ol>
                                     </nav>
-                                    <h1 class="h3">अक्सर पूछे जाने वाले प्रश्न/एफएक्यू पेज निवेसगुरु कैलकुलेटर</h1>
+                                    <h1 class="h3">अक्सर पूछे जाने वाले सवाल</h1>
                                     <hr class="w-50">
-                                    <p class="lead fs-6">निवेसगुरु FAQ पृष्ठ में आपका स्वागत है! यहां, आपको उत्तर मिलेंगे
-                                        हमारी वेबसाइट के बारे में कुछ सबसे अक्सर पूछे जाने वाले प्रश्न, जिनमें हम क्या शामिल हैं
-                                        क्या करें, हम किस प्रकार की सामग्री प्रदान करते हैं, हमसे कैसे संपर्क करें, और भी बहुत कुछ। हमारा लक्ष्य है
-                                        आपको सूचित निवेश निर्णय लेने के लिए आवश्यक जानकारी प्रदान करता है
-                                        भारतीय वित्तीय बाज़ार में. हमारी सामग्री अनुभवी वित्तीय द्वारा लिखी गई है
-                                        विश्लेषकों और बाज़ार विशेषज्ञों, इसलिए आप हमारी साइट पर दी गई जानकारी पर भरोसा कर सकते हैं
-                                        सटीक और विश्वसनीय है. चाहे आप एक अनुभवी निवेशक हों या अभी निवेश कर रहे हों
-                                        आरंभ, हमारा FAQ पृष्ठ आपको उन उत्तरों को ढूंढने में सहायता कर सकता है जिन्हें आप ढूंढ रहे हैं। तो ले लो
-                                        चारों ओर एक नज़र डालें, और यदि आपके कोई अतिरिक्त प्रश्न हों, तो संकोच न करें
-                                        हमारी वेबसाइट पर दिए गए फॉर्म का उपयोग करके हमसे संपर्क करें।</p>
+                                    <p class="lead fs-6">बचत और निवेश के वे सवाल जो लोग हमसे सबसे ज़्यादा पूछते हैं — सीधे, छोटे जवाबों के साथ। हर जवाब के साथ उस विषय का कैलकुलेटर भी है।</p>
                                 </div>
                             </div>
                         </div>
@@ -468,112 +553,91 @@
             </div>
         </div>
     </header>
-    <section class="mt-5">
+    <section class="my-5" id="faq">
         <div class="container">
-            <div class="row">
-                <p class="h5 my-3">एसबी खाते में कितने लेनदेन की अनुमति है?</p>
-                <p class="lead fs-6">प्रति माह 3 से 5 लेन-देन की सामान्य सीमा बिना अनुमति की अधिकतम सीमा है
-                    कोई भी शुल्क लगाना
-                    (वित्तीय और गैर-वित्तीय). हर बार आपके बचत खाते में नकद जमा सीमा पार हो जाती है
-                    50,000 रुपये के लिए आपको अपना पैन देना होगा
-                    कार्ड की जानकारी.
-                </p>
-                <p class="h5 my-3">आरडी के नियम क्या हैं?</p>
-                <p class="lead fs-6">आरडी आपको लगातार अंतराल पर निवेश की गई राशि पर निश्चित ब्याज अर्जित करने की अनुमति देता है
-                    जब तक
-                    निवेश परिपक्व हो जाता है या पूर्व निर्धारित अवधि समाप्त हो जाती है। कुल राशि (अर्थात, निवेश की गई पूंजी और
-                    (संचित ब्याज) का भुगतान किया जाता है
-                    परिपक्वता अवधि पूरी होने के बाद निवेशक।
-                </p>
-                <p class="h5 my-3">क्या हैं SSY के नये नियम?</p>
-                <p class="lead fs-6">SSY खाता लड़की के जन्म लेने के बाद अनिवार्य रूप से संचालित किया जाएगा
-                    18 वर्ष की आयु
-                    साल। SSY खाते के लिए न्यूनतम जमा राशि 250 रुपये है (यह राशि पहले थी)।
-                    1,000 रुपये), उसके बाद 50 रुपये के गुणकों में, और
-                    15 वर्ष तक प्रत्येक वित्तीय वर्ष में अधिकतम 1,50,000 रुपये है।
-                </p>
-                <p class="h5 my-3">पीपीएफ खाते को लेकर क्या हैं नियम?
-                </p>
-                <p class="lead fs-6">एक नियम के रूप में, कोई व्यक्ति पीपीएफ खाते की शेष राशि केवल परिपक्वता पर ही निकाल सकता है, अर्थात।
-                    के बाद
-                    15 वर्ष पूरे। 15 वर्ष पूरे होने पर, पूरी राशि किसी के खाते में जमा हो जाएगी
-                    पीपीएफ खाते में खाताधारक के साथ
-                    अर्जित ब्याज को स्वतंत्र रूप से निकाला जा सकता है और खाता बंद किया जा सकता है।
-                </p>
-                <p class="h5 my-3">क्या मैं 60 साल से पहले एनपीएस से बाहर निकल सकता हूं?
-                </p>
-                <p class="lead fs-6">आप 60 वर्ष की आयु प्राप्त करने से पहले स्वेच्छा से एनपीएस से बाहर निकल सकते हैं
-                    सेवानिवृत्ति
-                    वार्षिकीकरण - संचित पेंशन धन का न्यूनतम 80% मासिक वार्षिकी के लिए उपयोग किया जाएगा
-                    पेंशन.
-                </p>
-                <p class="h5 my-3">APY के लिए कौन पात्र नहीं है?
-                </p>
-                <p class="lead fs-6">वित्त मंत्रालय ने इसे प्रदान करने के लिए अटल पेंशन योजना (एपीवाई) योजना में संशोधन किया
-                    आयकर दाता
-                    योजना में शामिल नहीं हो सकते. हालाँकि, योजना में शामिल होने के लिए 5 अक्टूबर 2022 की समय सीमा प्रदान की गई थी।
-                    जिन लोगों की कुल आय अधिक है
-                    रुपये से अधिक टैक्स फाइल करने और भुगतान करने के लिए 2.5 लाख रुपये की आवश्यकता होती है।
-                </p>
-                <p class="h5 my-3">FD के TDS पर कितनी ब्याज पर छूट?</p>
-                <p class="lead fs-6">एफडी में निवेश के नुकसानों के बारे में नीचे चर्चा की गई है। एफडी में रिटर्न हैं
-                    गारंटी है लेकिन अन्य बाजार से जुड़े निवेशों की तुलना में एफडी दरें कम हैं। अगर आप
-                    मैच्योरिटी डेट से पहले निकालें एफडी, देना होगा भुगतान
-                    एक दंड शुल्क.</p>
-                <p class="h5 my-3">FD का नुकसान क्या है?</p>
-                <p class="lead fs-6">एफडी में निवेश के नुकसानों के बारे में नीचे चर्चा की गई है। एफडी में रिटर्न हैं
-                    गारंटी है लेकिन अन्य बाजार से जुड़े निवेशों की तुलना में एफडी दरें कम हैं। अगर आप
-                    मैच्योरिटी डेट से पहले निकालें एफडी, देना होगा भुगतान
-                    एक दंड शुल्क.</p>
-                <p class="h5 my-3">अगर हम समय से पहले FD तोड़ दें तो क्या होगा?</p>
-                <p class="lead fs-6">उदाहरण के लिए, 4-वर्षीय FD के लिए ब्याज दर 7.60% हो सकती है, जबकि 1-वर्षीय FD पर ब्याज दर
-                    एफडी आपको 7.15% की पेशकश करेगी यदि आप समय से पहले अपनी एफडी वापस लेना चाहते हैं, तो आपसे शुल्क लिया जाएगा
-                    अपना खाता खोलने के दिन की दर के अनुसार ब्याज
-                    वह वास्तविक अवधि जब आपका खाता खुला था।</p>
-                <p class="h5 my-3">FD के नियम क्या हैं?</p>
-                <p class="lead fs-6">अगर आपकी FD पर ब्याज, उस पर मिलने वाले ब्याज से कम है
-                    बचत खाता, तो आपको एफडी के साथ ब्याज मिलता रहेगा। अगर एफडी पर ब्याज मिलता है
-                    तो यह बचत खाते पर अर्जित ब्याज से अधिक है
-                    सेविंग अकाउंट पर आपको मैच्योरिटी के बाद ब्याज मिलेगा।</p>
-                <p class="h5 my-3">एनएससी पोस्ट ऑफिस के लिए क्या हैं नियम?
-                </p>
-                <p class="lead fs-6"> एक व्यक्ति को अनिवासी भारतीय नागरिक नहीं होना चाहिए। के लिए कोई आयु सीमा नहीं
-                    एनएससी में निवेश करने के लिए व्यक्ति। एक निवेशक परिपक्वता अवधि के लिए भारतीय डाकघर से एनएससी खरीद सकता है
-                    5 वर्ष की अवधि. न्यूनतम निवेश रु. होना चाहिए
-                    100 और निवेश राशि पर कोई अधिकतम सीमा नहीं।
-                </p>
-                <p class="h5 my-3">क्या मैं परिपक्वता से पहले एनएससी निकाल सकता हूँ?
-                </p>
-                <p class="lead fs-6">नहीं, एनएससी को 5 वर्ष की समय सीमा से पहले बंद नहीं किया जा सकता है। जब तक कुछ न हो
-                    असाधारण मामले जैसे कि वैध कानून अदालत का आदेश या खाताधारक की मृत्यु। यदि एन.एस.सी
-                    एक वर्ष के भीतर समयपूर्व निकासी की गई तो कोई ब्याज देय नहीं होगा
-                    निवेश राशि के अलावा.
-                </p>
-                <p class="h5 my-3">मैच्योरिटी के बाद NSC पर कितना ब्याज?
-                </p>
-                <p class="lead fs-6">कार्यकाल पहले से ही पांच साल तय है। ऐसा इसलिए है क्योंकि एनएससी 5 में परिपक्व होती है
-                    साल। ब्याज 7% निर्धारित है. यह मंत्रालय द्वारा घोषित वर्तमान ब्याज दर है
-                    1 जनवरी, 2023 तक वित्त।
-                </p>
-                <p class="h5 my-3"> क्या मैं 60 साल से पहले एनपीएस से बाहर निकल सकता हूं?</p>
-                <p class="lead fs-6">आप 60 वर्ष की आयु प्राप्त करने से पहले स्वेच्छा से एनपीएस से बाहर निकल सकते हैं
-                    सेवानिवृत्ति वार्षिकीकरण - संचित पेंशन धन का न्यूनतम 80% उपयोग किया जाएगा
-                    मासिक वार्षिकी या पेंशन के लिए.
-                </p>
-                <p class="h5 my-3">एनपीएस के लिए लॉकिंग अवधि क्या है?</p>
-                <p class="lead fs-6"> एनपीएस के लिए लॉक-इन अवधि क्या है? एनपीएस में आपके द्वारा किया गया निवेश लॉक हो जाता है
-                    60 वर्ष की आयु तक। और जब आप 60 वर्ष की आयु तक पहुंच जाएंगे, तो आप अधिकतम 60% राशि निकाल सकते हैं।
-                    आपका कोष. शेष 40% का उपयोग खरीदने के लिए किया जाना चाहिए
-                    वार्षिकी
-                </p>
-                <p class="h5 my-3"> अगर मैं काम करना बंद कर दूं तो एनपीएस का क्या होगा?</p>
-                <p class="lead fs-6">यदि योगदान बंद कर दिया गया है और ग्राहक एनपीएस से बाहर निकलना चाहता है
-                    60 वर्ष की आयु प्राप्त करने से पहले, वह उस तक जमा की गई राशि का 20% तक निकाल सकता है
-                    इस समय पर। सब्सक्राइबर को बाकी रकम से एन्युटी खरीदनी होगी
-                    पीएफआरडीए के पैनल में शामिल वार्षिकी सेवा प्रदाताओं से प्राप्त धनराशि का.</p>
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-12">
+                    <h2>बैंक: बचत खाता, FD, RD</h2>
+                    <div class="accordion my-3" id="fq0">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq00" aria-expanded="false" aria-controls="fq00">बचत खाते पर कितना ब्याज मिलता है?</button></h3>
+                            <div id="fq00" class="accordion-collapse collapse" data-bs-parent="#fq0"><div class="accordion-body">बड़े सरकारी बैंक आम तौर पर 2.5–3% सालाना देते हैं। ब्याज रोज़ के बैलेंस पर गिना जाता है और आम तौर पर हर तिमाही खाते में जमा होता है।</div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq01" aria-expanded="false" aria-controls="fq01">FD का ब्याज कब टैक्सेबल होता है और TDS कब कटता है?</button></h3>
+                            <div id="fq01" class="accordion-collapse collapse" data-bs-parent="#fq0"><div class="accordion-body">FD का पूरा ब्याज टैक्सेबल है। एक बैंक में साल का ब्याज ₹50,000 (वरिष्ठ नागरिक ₹1 लाख) से ज़्यादा हो तो 10% TDS कटता है। आमदनी टैक्स सीमा से कम हो तो फ़ॉर्म 15G/15H जमा करें।</div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq02" aria-expanded="false" aria-controls="fq02">FD समय से पहले तोड़ें तो क्या होता है?</button></h3>
+                            <div id="fq02" class="accordion-collapse collapse" data-bs-parent="#fq0"><div class="accordion-body">जितने दिन FD चली, उस मियाद की दर से ब्याज मिलता है, और आम तौर पर 0.5–1% जुर्माना कटता है। 5 साल की टैक्स सेवर FD पहले नहीं टूटती।</div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq03" aria-expanded="false" aria-controls="fq03">RD की किस्त छूट जाए तो?</button></h3>
+                            <div id="fq03" class="accordion-collapse collapse" data-bs-parent="#fq0"><div class="accordion-body">बैंक छोटा जुर्माना लेता है; लगातार कई किस्तें छूटें तो RD बंद हो सकती है। किस्त की तारीख़ तनख़्वाह आने के 2–3 दिन बाद रखें।</div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq04" aria-expanded="false" aria-controls="fq04">बैंक में जमा पैसा कितना सुरक्षित है?</button></h3>
+                            <div id="fq04" class="accordion-collapse collapse" data-bs-parent="#fq0"><div class="accordion-body">हर बैंक में एक व्यक्ति की कुल जमा ₹5 लाख तक DICGC बीमा से सुरक्षित है। डाकघर योजनाओं पर पूरी रकम की सरकारी गारंटी है।</div></div>
+                        </div>
+                    </div>
+                    <h2>डाकघर और सरकारी योजनाएँ</h2>
+                    <div class="accordion my-3" id="fq1">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq10" aria-expanded="false" aria-controls="fq10">PPF से पैसा कब निकाल सकते हैं?</button></h3>
+                            <div id="fq10" class="accordion-collapse collapse" data-bs-parent="#fq1"><div class="accordion-body">पूरा पैसा 15 साल बाद। 7वें साल से हर साल एक बार आंशिक निकासी हो सकती है, और तीसरे साल से PPF पर लोन भी मिलता है। 15 साल बाद 5-5 साल के लिए खाता बढ़ा सकते हैं।</div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq11" aria-expanded="false" aria-controls="fq11">सुकन्या समृद्धि के नियम क्या हैं?</button></h3>
+                            <div id="fq11" class="accordion-collapse collapse" data-bs-parent="#fq1"><div class="accordion-body">बेटी के 10 साल की होने से पहले खाता खुलता है। साल में कम से कम ₹250, ज़्यादा से ज़्यादा ₹1.5 लाख, 15 साल तक जमा। खाता 21 साल में पूरा होता है; 18 के बाद पढ़ाई या शादी के लिए निकासी हो सकती है। अभी ब्याज 8.2%।</div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq12" aria-expanded="false" aria-controls="fq12">NSC मैच्योरिटी से पहले निकाल सकते हैं?</button></h3>
+                            <div id="fq12" class="accordion-collapse collapse" data-bs-parent="#fq1"><div class="accordion-body">नहीं, सिर्फ़ खाताधारक की मृत्यु या कोर्ट के आदेश जैसे ख़ास हालात में। NSC 5 साल का है, अभी 7.7% ब्याज।</div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq13" aria-expanded="false" aria-controls="fq13">पोस्ट ऑफ़िस की दरें कब बदलती हैं?</button></h3>
+                            <div id="fq13" class="accordion-collapse collapse" data-bs-parent="#fq1"><div class="accordion-body">वित्त मंत्रालय हर तिमाही (जनवरी, अप्रैल, जुलाई, अक्टूबर से पहले) दरें घोषित करता है। अक्टूबर–दिसंबर 2026 की दरें पिछली तिमाही जैसी ही हैं।</div></div>
+                        </div>
+                    </div>
+                    <h2>पेंशन: NPS और अटल पेंशन</h2>
+                    <div class="accordion my-3" id="fq2">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq20" aria-expanded="false" aria-controls="fq20">क्या 60 से पहले NPS से निकल सकते हैं?</button></h3>
+                            <div id="fq20" class="accordion-collapse collapse" data-bs-parent="#fq2"><div class="accordion-body">हाँ, पर समय से पहले बाहर निकलने पर फ़ंड का बड़ा हिस्सा एन्युटी (पेंशन) में लगाना पड़ता है। खाता 3 साल पुराना होने पर पढ़ाई, शादी, घर या बीमारी के लिए अपने योगदान का एक हिस्सा आंशिक रूप से निकाल सकते हैं।</div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq21" aria-expanded="false" aria-controls="fq21">60 पर NPS से कितना एक साथ मिलता है?</button></h3>
+                            <div id="fq21" class="accordion-collapse collapse" data-bs-parent="#fq2"><div class="accordion-body">दिसंबर 2025 के नियमों से ग़ैर-सरकारी सदस्य ₹12 लाख से बड़े फ़ंड का 80% तक एक साथ ले सकते हैं, कम से कम 20% की एन्युटी लेनी होती है। ₹8 लाख तक का पूरा फ़ंड एक साथ मिल सकता है।</div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq22" aria-expanded="false" aria-controls="fq22">नौकरी छूट जाए तो NPS का क्या होगा?</button></h3>
+                            <div id="fq22" class="accordion-collapse collapse" data-bs-parent="#fq2"><div class="accordion-body">खाता चालू रहता है और पैसा बढ़ता रहता है। Tier-1 में साल में कम से कम ₹1,000 जमा करते रहें ताकि खाता फ़्रीज़ न हो।</div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq23" aria-expanded="false" aria-controls="fq23">अटल पेंशन योजना में कौन नहीं जुड़ सकता?</button></h3>
+                            <div id="fq23" class="accordion-collapse collapse" data-bs-parent="#fq2"><div class="accordion-body">1 अक्टूबर 2022 से इनकम टैक्स भरने वाले नए खाते नहीं खोल सकते। जुड़ने की उम्र 18 से 40 साल है।</div></div>
+                        </div>
+                    </div>
+                    <h2>Nivesguru के बारे में</h2>
+                    <div class="accordion my-3" id="fq3">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq30" aria-expanded="false" aria-controls="fq30">क्या ये कैलकुलेटर मुफ़्त हैं?</button></h3>
+                            <div id="fq30" class="accordion-collapse collapse" data-bs-parent="#fq3"><div class="accordion-body">हाँ, सभी कैलकुलेटर पूरी तरह मुफ़्त हैं, बिना साइन-अप। साइट विज्ञापनों से चलती है।</div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq31" aria-expanded="false" aria-controls="fq31">क्या आप मेरी जानकारी सेव करते हैं?</button></h3>
+                            <div id="fq31" class="accordion-collapse collapse" data-bs-parent="#fq3"><div class="accordion-body">नहीं। कैलकुलेटर आपके ब्राउज़र में चलते हैं। मनी हब का डेटा भी सिर्फ़ आपके फ़ोन/ब्राउज़र में रहता है। हम कभी खाता नंबर, OTP या पासवर्ड नहीं माँगते।</div></div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq32" aria-expanded="false" aria-controls="fq32">क्या नतीजे बिल्कुल सही होते हैं?</button></h3>
+                            <div id="fq32" class="accordion-collapse collapse" data-bs-parent="#fq3"><div class="accordion-body">हिसाब आधिकारिक फ़ॉर्मूलों से होता है, पर नतीजे अनुमान हैं — बैंक का गोल करने का तरीक़ा या तारीख़ अलग होने से कुछ रुपयों का फ़र्क़ आ सकता है। अंतिम रकम बैंक/डाकघर से पक्की करें।</div></div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
+
     <footer class="bg-dark">
         <div class="container-fluid bg-duo">
             <div class="row">
