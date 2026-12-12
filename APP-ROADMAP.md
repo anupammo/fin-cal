@@ -115,7 +115,63 @@ while the browser can run (no server push). English-only UI.
 - **IRDAI:** insurance referrals only through licensed web aggregators or brokers, with disclosure.
 - **Accessibility:** WCAG 2.2 AA (keyboard, screen-reader labels, reduced motion, contrast in both themes).
 
-## 9. Immediate next steps
+## 9. Growth and feature backlog (added December 2026)
+
+Effort: S = a day or less, M = a few days, L = a week or more. Ranked by impact on the 8.5K-visits-a-day goal and on earnings.
+
+**Where we stand:** the big calculator sites (Groww, ET Money, ClearTax, BankBazaar, Moneycontrol) are English-first and
+often funnel to a product. Apps (INDmoney, CRED, trackers) are individual, not family. Our edges: Hindi and Bengali,
+no sign-up, nothing sold, and a family money habit. Our weak spot: about 45 calculators in English but about 30 in Hindi/Bengali.
+
+### A. Traffic
+| # | Item | Effort |
+|---|---|---|
+| 1 | Hindi/Bengali versions of English-only calculators: salary, HRA, EPF, gratuity, home loan EMI, retirement, step-up SIP, GST, TDS, capital gains, CAGR | S each |
+| 2 | Programmatic "₹X for Y years" answer pages with a prefilled calculator (₹5,000 SIP for 20 years, ₹10 lakh loan EMI, ₹1 lakh SBI FD for 5 years) | M |
+| 3 | Reverse goal calculators: SIP needed for ₹1 crore, child education fund, retirement corpus | S/M |
+| 4 | New calculators: loan prepayment, rent vs buy, personal/home loan eligibility, car loan, NPS vs PPF vs ELSS | S each |
+| 5 | Automated quarterly small-savings rate update + "new rates this quarter" page in 3 languages (roadmap agent) | S |
+| 6 | "Share on WhatsApp": result as an image plus link | S |
+
+### B. Better calculators
+| # | Item | Effort |
+|---|---|---|
+| 7 | Compare mode: two scenarios side by side (FD vs PPF, 15 vs 20-year loan) | M |
+| 8 | Monthly bank FD rate table (general and senior), with source and date | M |
+| 9 | After-tax / after-inflation "real return" toggle | S |
+| 10 | Save / print / PDF result summary | S |
+| 11 | Voice input in Hindi/Bengali ("पाँच हज़ार महीना, दस साल") | M |
+| 12 | Plain-language "what this means" card under each result | S |
+
+### C. Money Hub
+| # | Item | Effort |
+|---|---|---|
+| 13 | Hub UI in Hindi and Bengali | M |
+| 14 | Money calendar: EMIs, insurance renewals, PPF/SSY deposits, 31 March 80C, advance tax, ITR due date | M |
+| 15 | Family goal jars with SIP needed and progress | S/M |
+| 16 | Festival and season challenges (Diwali/Durga Puja sprint, March tax week, no-spend week) | S |
+| 17 | Monthly report card image (viral loop) | S |
+| 18 | Track family schemes on-device (PPF, SSY, FD, RD): maturities and net worth | M |
+| 19 | Elder mode: large text, vernacular default, one-tap pension/FD view | S |
+
+### D. Earnings
+| # | Item | Effort |
+|---|---|---|
+| 20 | Restore one in-content ad below each result and one in the FAQ area (many units are commented out) | S |
+| 21 | Disclosed affiliate links (term/health insurance via licensed aggregators, demat, cards) only where the plan shows a need | M |
+| 22 | Clearly labelled sponsored "best FD rates" slots | L |
+| 23 | Premium hub (sync, family sharing, PDF reports) | L |
+
+### E. Trust
+| # | Item | Effort |
+|---|---|---|
+| 24 | "Last checked" date and source link next to every rate | S |
+| 25 | Author and reviewer bylines with credentials on every calculator | S |
+| 26 | Fix the English NSC example (uses 7% instead of 7.7%) | S |
+
+**Next 4 weeks:** 1 → 3 and 6 → 20 → 13 → 5 and 26.
+
+## 10. Immediate next steps
 
 1. Watch Search Console and GA4 for `/money-hub` (indexing, onboarding funnel, returning users).
 2. Translate the hub UI into Hindi and Bengali, then add `hi/money-hub` and `bn/money-hub`.
