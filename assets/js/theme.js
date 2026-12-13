@@ -196,12 +196,14 @@
             if (txt) el.setAttribute('aria-label', txt);
         }
         // Scrollable tables must be reachable by keyboard
-        var t = doc.querySelectorAll('.table-responsive');
+        var t = doc.querySelectorAll('.table-responsive'), seen = {};
         for (var j = 0; j < t.length; j++) {
             if (t[j].hasAttribute('tabindex')) continue;
             t[j].setAttribute('tabindex', '0'); t[j].setAttribute('role', 'region');
             var cap = t[j].querySelector('caption, th');
-            t[j].setAttribute('aria-label', cap ? cap.textContent.trim().slice(0, 60) : 'Table');
+            var nm = cap ? cap.textContent.trim().slice(0, 60) : 'Table', base = nm, k = 2;
+            while (seen[nm]) nm = base + ' (' + (k++) + ')';
+            seen[nm] = 1; t[j].setAttribute('aria-label', nm);
         }
     }
     /* ---------- Gentle reveal of content cards as they scroll in ---------- */

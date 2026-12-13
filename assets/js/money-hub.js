@@ -64,6 +64,13 @@
         })(t0);
     }
 
+    /* ---------- analytics: counts and choices only, never amounts, names or answers ---------- */
+    function stepKind(id) {             // 'ssy-k3f9a2b' -> 'ssy': drop member/policy ids so nothing personal is sent
+        var ids = (s.members || []).concat(s.policies || []).map(function (x) { return x.id; }), p = id.split('-');
+        return p.length > 1 && ids.indexOf(p[p.length - 1]) >= 0 ? p.slice(0, -1).join('-') : id;
+    }
+    function track(name, params) { try { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); } catch (e) { } }
+
     /* ---------- state changes ---------- */
     function commit(opts) {
         var before = H.level(H.xpTotal(s)).n;
@@ -86,6 +93,12 @@
         s.checks[d][id] = on;
         var habit = H.HABITS.filter(function (h) { return h.id === id; })[0];
         if (on) H.award(s, 'habit:' + d + ':' + id, habit.xp); else H.revoke(s, 'habit:' + d + ':' + id);
+        if (on && H.checkedCount(s, d) === 1 && s.flags.gaCheckin !== d) {
+            s.flags.gaCheckin = d;
+            var st = H.streak(s);
+            track('hub_daily_checkin', { streak_days: st });
+            if ([3, 7, 14, 30, 60, 100].indexOf(st) >= 0) track('hub_streak_milestone', { streak_days: st });
+        }
         if (H.checkedCount(s, d) === H.HABITS.length && H.award(s, 'perfect:' + d, 50)) setTimeout(function () { toast('<b>Perfect day!</b> +50 bonus XP', 'trophy'); }, 150);
         if (!on && H.checkedCount(s, d) < H.HABITS.length) H.revoke(s, 'perfect:' + d);
     }
@@ -814,7 +827,7 @@
         var first = !s.members.length;
         ['family', 'members', 'expenses', 'emi', 'costlyDebt', 'liquid', 'investMonthly', 'assets', 'termCover', 'healthCover'].forEach(function (k) { s[k] = wiz.d[k]; });
         wiz = null;
-        if (first) { H.award(s, 'onboarded', 200); view = 'health'; history.replaceState(null, '', '#health'); }
+        if (first) { H.award(s, 'onboarded', 200); view = 'health'; history.replaceState(null, '', '#health'); track('hub_onboarding_complete', { family_members: s.members.length }); }
         commit({ celebrate: first });
         if (first) setTimeout(function () { toast('<b>Profile complete! +200 XP</b><br><small>Here is your family money health score.</small>', 'trophy'); }, 400);
         window.scrollTo({ top: root.offsetTop - 80, behavior: 'smooth' });
@@ -845,7 +858,7 @@
         if (b.dataset.step) {
             var id = b.dataset.step;
             if (s.done[id]) { delete s.done[id]; H.revoke(s, 'step:' + id); }
-            else { s.done[id] = H.today(); H.award(s, 'step:' + id, +b.dataset.xp); toggleHabit('goal', true); toast('<b>Step done! +' + b.dataset.xp + ' XP</b>', 'check'); }
+            else { s.done[id] = H.today(); H.award(s, 'step:' + id, +b.dataset.xp); toggleHabit('goal', true); toast('<b>Step done! +' + b.dataset.xp + ' XP</b>', 'check'); track('hub_plan_step_done', { step: stepKind(id), steps_done: Object.keys(s.done).length }); }
             commit({ celebrate: !!s.done[id] }); return;
         }
         if (b.dataset.add) { openEditor(b.dataset.add, null, b.dataset.kind); return; }
@@ -870,7 +883,7 @@
         else if (a === 'w-cancel') { wiz = null; render(); }
         else if (a === 'sheet-close') { edit = null; render(); }
         else if (a === 'item-delete' && confirm('Delete this item?')) { var ds = edit.sec, did = edit.item.id; s[ds] = (s[ds] || []).filter(function (x) { return x.id !== did; }); edit = null; commit(); }
-        else if (a === 'export') exportData();
+        else if (a === 'export') { exportData(); track('hub_backup_download'); }
         else if (a === 'notify-test') { var tn = myNudges()[0]; if ('Notification' in window && Notification.permission === 'granted') notify(tn ? tn.title : 'Nivesguru Money Hub', tn ? tn.body : 'Notifications are working.', tn ? tn.go : 'today'); else toast('Allow notifications in your browser first.', 'bell'); }
         else if (a === 'reset' && confirm('Delete all your Money Hub data from this device? This cannot be undone.')) { s = H.blank(); H.save(s); syncReminder(); view = 'today'; render(); }
     });
@@ -964,11 +977,13 @@
         if (on && 'Notification' in window && Notification.permission !== 'granted') {
             Notification.requestPermission().then(function (p) {
                 s.settings.reminder.enabled = p === 'granted'; H.save(s); syncReminder(); render();
+                track('hub_reminder_optin', { granted: p === 'granted' ? 'yes' : 'no' });
                 if (p === 'granted') { notify('Reminders are on', 'We\'ll nudge you daily to keep your money streak going.'); registerPeriodic(); }
             });
             return;
         }
         s.settings.reminder.enabled = !!on; H.save(s); syncReminder(); if (on) registerPeriodic(); render();
+        track(on ? 'hub_reminder_optin' : 'hub_reminder_off', on ? { granted: 'yes' } : {});
     }
     function notify(title, body, go) {
         if (!('serviceWorker' in navigator) || !('Notification' in window) || Notification.permission !== 'granted') return;

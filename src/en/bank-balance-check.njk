@@ -326,8 +326,8 @@
                         <div class="accordion-item" itemscope itemprop="mainEntity"
                             itemtype="https://schema.org/Question">
                             <h2 class="accordion-header" id="faq1">
-                                <button class="accordion-button shadow-none" type="button" data-bs-toggle="collapse"
-                                    data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1"
+                                <button class="accordion-button collapsed shadow-none" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1"
                                     itemprop="name">
                                     How can I check my bank balance using a missed call?
                                 </button>
@@ -647,7 +647,8 @@
             </div>
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>Nivesguru &copy <span id="currentYear"></span> | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>Nivesguru &copy <span id="currentYear"></span> | Co-sponsored by
                         <a class="text-white" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -725,6 +726,6 @@
         // Set the current year in the footer
         var cy = document.getElementById("currentYear"); if (cy) cy.textContent = new Date().getFullYear();
     </script>
-    <script src="/assets/js/theme.js?v=3" defer></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
     <script src="/app.js" defer></script>
 {% endraw %}

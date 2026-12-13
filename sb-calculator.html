@@ -240,7 +240,7 @@
             max-width: 340px
         }
     </style>
-    <link rel="stylesheet" href="/assets/css/theme.css?v=3">
+    <link rel="stylesheet" href="/assets/css/theme.css?v=4">
 </head>
 <body>
     <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
@@ -452,7 +452,7 @@
                                             </div>
                                             <div class="col">
                                                 <!-- <label class="form-label fw-bold float-end" id="inv-disp">10000</label> -->
-                                                <input type="number" class="fw-bold float-end" id="amt_ti" value="2000" min="1000" max="100000" oninput="scroll_ti.value=amt_ti.value">
+                                                <input type="number" class="fw-bold float-end" id="amt_ti" aria-label="Total investment (₹)" value="2000" min="1000" max="100000" oninput="scroll_ti.value=amt_ti.value">
                                             </div>
                                         </div>
                                         <!-- <input type="range" class="form-range" min="1000" max="100000" step="100"
@@ -470,7 +470,7 @@
                                             </div>
                                             <div class="col">
                                                 <!-- <label class="form-label fw-bold float-end" id="age-disp">2</label> -->
-                                                <input type="number" class="fw-bold float-end" id="amt_ri" value="2" min="1" max="15" oninput="scroll_ri.value=amt_ri.value">
+                                                <input type="number" class="fw-bold float-end" id="amt_ri" aria-label="Rate of interest (%)" value="2" min="1" max="15" oninput="scroll_ri.value=amt_ri.value">
                                             </div>
                                         </div>
                                         <!-- <input type="range" class="form-range" min="1" max="15" step=".1" value="2"
@@ -489,7 +489,7 @@
                                             </div>
                                             <div class="col">
                                                 <!-- <label class="form-label fw-bold float-end" id="dur-disp">5</label> -->
-                                                <input type="number" class="fw-bold float-end" id="amt_tm" value="1" min="1" max="25" oninput="scroll_tm.value=amt_tm.value">
+                                                <input type="number" class="fw-bold float-end" id="amt_tm" aria-label="Time period (years)" value="1" min="1" max="25" oninput="scroll_tm.value=amt_tm.value">
                                             </div>
                                         </div>
                                         <!-- <input type="range" class="form-range" min="1" max="25" step="1" value="5"
@@ -1036,7 +1036,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2026 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-sponsored by
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -1115,6 +1116,6 @@
         }
     </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=3" defer></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 </body>
 </html>
