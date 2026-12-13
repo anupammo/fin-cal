@@ -1,7 +1,7 @@
 """Page assembly for the rewritten Hindi/Bengali pages (calculators from regional/regional2, content per module)."""
 import os, re
 from base import REPO
-import regional, regional2
+import regional, regional2, regional3
 
 # key: (slug, hindi name, bengali name)
 REG = {
@@ -30,7 +30,19 @@ REG = {
     'scss': ('senior-citizens-savings-scheme-scss-calculator', 'SCSS कैलकुलेटर', 'SCSS ক্যালকুলেটর'),
     'tax': ('income-tax-calculator', 'इनकम टैक्स कैलकुलेटर', None),
     '80c': ('80c-tax-saving-calculator', '80C टैक्स बचत प्लानर', None),
+    'salary': ('salary-calculator', 'सैलरी (इन-हैंड) कैलकुलेटर', 'স্যালারি (ইন-হ্যান্ড) ক্যালকুলেটর'),
+    'hra': ('hra-calculator', 'HRA छूट कैलकुलेटर', 'HRA ছাড় ক্যালকুলেটর'),
+    'epf': ('epf-calculator', 'EPF (PF) कैलकुलेटर', 'EPF (PF) ক্যালকুলেটর'),
+    'gratuity': ('gratuity-calculator', 'ग्रेच्युटी कैलकुलेटर', 'গ্র্যাচুইটি ক্যালকুলেটর'),
+    'homeloan': ('home-loan-emi-calculator', 'होम लोन EMI कैलकुलेटर', 'হোম লোন EMI ক্যালকুলেটর'),
+    'retirement': ('retirement-calculator', 'रिटायरमेंट कैलकुलेटर', 'অবসর পরিকল্পনা ক্যালকুলেটর'),
+    'stepup': ('step-up-sip-calculator', 'स्टेप-अप SIP कैलकुलेटर', 'স্টেপ-আপ SIP ক্যালকুলেটর'),
+    'gst': ('gst-calculator', 'GST कैलकुलेटर', 'GST ক্যালকুলেটর'),
+    'tds': ('tds-calculator', 'TDS कैलकुलेटर', 'TDS ক্যালকুলেটর'),
+    'cg': ('capital-gain-tax-calculator', 'कैपिटल गेन टैक्स कैलकुलेटर', 'ক্যাপিটাল গেন ট্যাক্স ক্যালকুলেটর'),
+    'cagr': ('cagr-calculator', 'CAGR कैलकुलेटर', 'CAGR ক্যালকুলেটর'),
 }
+R3 = ('salary', 'hra', 'epf', 'gratuity', 'homeloan', 'retirement', 'stepup', 'gst', 'tds', 'cg', 'cagr')
 BANKS = {
     'sbi': ('SBI', 'SBI'), 'pnb': ('PNB', 'PNB'), 'bob': ('बैंक ऑफ़ बड़ौदा', 'ব্যাংক অফ বরোদা'),
     'boi': ('बैंक ऑफ़ इंडिया', 'ব্যাংক অফ ইন্ডিয়া'), 'ubi': ('यूनियन बैंक', 'ইউনিয়ন ব্যাংক'),
@@ -75,7 +87,9 @@ def make(key, lang, calc=None, content='', faqs=(), rel=(), picks=None, opt=None
     slug = REG[key][0]
     calc = calc or key.split('-')[-1]
     opt = opt or {}
-    if calc in ('fd', 'rd'):
+    if calc in R3:
+        form, result, script = regional3.build(calc, lang, picks, **opt)
+    elif calc in ('fd', 'rd'):
         form, result, script = regional.build(calc, lang, picks, rate_default=opt.get('rate'), help=opt.get('help'))
     else:
         form, result, script = regional2.build(calc, lang, picks, **opt)
