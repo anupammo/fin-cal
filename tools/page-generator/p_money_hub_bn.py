@@ -128,7 +128,8 @@ PAGE = dict(
     basis='আর্থিক পরিকল্পনার সাধারণ নিয়মের ভিত্তিতে পরামর্শ; সীমা FY 2026-27 অনুযায়ী',
     image=EN['image'],
     app_html=app_html,
-    scripts=['/assets/js/hub-i18n.js?v=1', '/assets/js/hub-i18n-bn.js?v=1'] + EN['scripts'],
+    scripts=['/assets/js/hub-i18n.js?v=1', '/assets/js/hub-i18n-bn.js?v=1'] + [x for x in EN['scripts'] if 'hub-i18n' not in x],
+    defer=True,   # let the article paint before the hub scripts run (keeps their order)
     script='',
     form='', result='', content=content, faqs=faqs,
 )

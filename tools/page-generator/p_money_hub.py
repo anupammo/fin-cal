@@ -129,6 +129,7 @@ PAGE = dict(
     image='https://nivesguru.in/res/meta/money-hub.png',
     app_html=app_html,
     scripts=['/assets/js/hub-icons.js?v=3', '/assets/js/hub-core.js?v=3', '/assets/js/hub-tools.js?v=3', '/assets/js/hub-i18n.js?v=1', '/assets/js/money-hub.js?v=5'],
+    defer=True,
     script='',
     form='', result='', content=content, faqs=faqs,
 )

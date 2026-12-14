@@ -226,7 +226,8 @@ def page(p):
                 </div>
 '''
     scripts = p.get('scripts') or ['/calc-core.js']
-    script_tags = ''.join(f'    <script src="{x}"></script>\n' for x in scripts)
+    dfr = ' defer' if p.get('defer') else ''
+    script_tags = ''.join(f'    <script src="{x}"{dfr}></script>\n' for x in scripts)
     inline = f"    <script>\n{p['script']}\n    </script>\n" if p.get('script') else ''
     # Language menu (shown on phones): point each language at this page, or that language's home page.
     alt = set(p.get('alternates', [])) | {lang}
