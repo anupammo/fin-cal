@@ -108,7 +108,7 @@
     function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
     function block(e) {
         var d = L.dicts[L.lang], key; if (!d || !d.blocks || e.__ngBlk) return false;
-        if (!(key = blockKey(e))) return false;
+        if (!(key = blockKey(e)) || /[\u0900-\u09FF]/.test(key)) return false;   // none, or already in Hindi/Bengali
         if (!d.__blk) d.__blk = d.blocks.map(function (p) { return [new RegExp('^' + p[0] + '$'), p[1]]; });
         for (var i = 0; i < d.__blk.length; i++) {
             var m = key.match(d.__blk[i][0]); if (!m) continue;

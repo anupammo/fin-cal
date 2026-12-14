@@ -2087,3 +2087,88 @@ to equity. Point new SIPs here first — no need to sell anything.
 ~ The {n}% raise rule:
 $1% इन्क्रीमेंट का नियम:
 $1% ইনক্রিমেন্টের নিয়ম:
+
+# Found by the Hindi/Bengali crawl, 14 Dec 2026
+% a year
+% सालाना
+% বার্ষিক
+
+~ {n} years
+$1 साल
+$1 বছর
+
+~ {n}:00 AM
+$1:00 AM
+$1:00 AM
+
+~ {n}:00 PM
+$1:00 PM
+$1:00 PM
+
+Added
+जुड़ गया
+যোগ হয়েছে
+
+EPF
+EPF
+EPF
+
+XP
+XP
+XP
+
+Now
+अभी
+এখন
+
+Satellite
+सैटेलाइट
+স্যাটেলাইট
+
+Money that comes without working
+बिना काम किए आने वाला पैसा
+কাজ না করেও যে টাকা আসে
+
+~ At {n},
+$1 की उम्र में,
+$1 বছর বয়সে,
+
+~ in {n} years
+$1 साल में
+$1 বছরে
+
+~ Needed {m}
+ज़रूरत $1
+প্রয়োজন $1
+
+~ Your rent/pension income \({m}/month by then\) is already counted\.
+आपकी किराया/पेंशन आय (तब तक $1/महीना) पहले ही जोड़ ली गई है।
+আপনার ভাড়া/পেনশনের আয় (ততদিনে $1/মাস) আগেই ধরা হয়েছে।
+
+~ Counts all your investments \({m}\) and current SIPs \({m}/month\)\. EPF, PPF and NPS are the safest base; equity index funds do the heavy lifting over 10\+ years\.
+इसमें आपका सारा निवेश ($1) और मौजूदा SIP ($2/महीना) गिने गए हैं। EPF, PPF और NPS सबसे सुरक्षित नींव हैं; 10+ साल में असली बढ़त इक्विटी इंडेक्स फ़ंड से आती है।
+এতে আপনার সব বিনিয়োগ ($1) আর এখনকার SIP ($2/মাস) ধরা হয়েছে। EPF, PPF আর NPS সবচেয়ে নিরাপদ ভিত; 10+ বছরে আসল বৃদ্ধি আসে ইক্যুইটি ইনডেক্স ফান্ড থেকে।
+
+Endowment and ULIP policies usually earn only 4–6%. Before stopping one, compare its surrender value with term cover plus an index fund.
+एंडोमेंट और ULIP पॉलिसियों में आम तौर पर सिर्फ़ 4–6% मिलता है। कोई पॉलिसी बंद करने से पहले उसकी सरेंडर वैल्यू की तुलना टर्म कवर और इंडेक्स फ़ंड से करें।
+এনডাওমেন্ট আর ULIP পলিসিতে সাধারণত মাত্র 4–6% মেলে। কোনো পলিসি বন্ধ করার আগে তার সারেন্ডার মূল্য টার্ম কভার আর ইনডেক্স ফান্ডের সঙ্গে তুলনা করুন।
+
+~ Add growth: equity is {n}% of investments \(guide ~{n}%\)
+बढ़त जोड़ें: निवेश में इक्विटी $1% है (सुझाव ~$2%)
+বৃদ্ধি যোগ করুন: বিনিয়োগে ইক্যুইটি $1% (পরামর্শ ~$2%)
+
+~ Lower risk: equity is {n}% of investments \(guide ~{n}%\)
+जोखिम घटाएँ: निवेश में इक्विटी $1% है (सुझाव ~$2%)
+ঝুঁকি কমান: বিনিয়োগে ইক্যুইটি $1% (পরামর্শ ~$2%)
+
+~ growth: equity is {n}% of investments \(guide ~{n}%\)
+बढ़त: निवेश में इक्विटी $1% है (सुझाव ~$2%)
+বৃদ্ধি: বিনিয়োগে ইক্যুইটি $1% (পরামর্শ ~$2%)
+
+~ risk: equity is {n}% of investments \(guide ~{n}%\)
+जोखिम: निवेश में इक्विटी $1% है (सुझाव ~$2%)
+ঝুঁকি: বিনিয়োগে ইক্যুইটি $1% (পরামর্শ ~$2%)
+
+~ {t} \(\+{n} XP\)
+$1 (+$2 XP)
+$1 (+$2 XP)
