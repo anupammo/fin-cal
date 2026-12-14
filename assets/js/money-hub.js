@@ -76,6 +76,7 @@
         var before = H.level(H.xpTotal(s)).n;
         var secs = s.members.length ? H.profile(s).sections.filter(function (x) { return x.done && H.award(s, 'profile:' + x.id, x.xp); }) : [];
         var fresh = H.evaluateBadges(s);
+        logScore();
         H.save(s);
         syncReminder();
         render();
@@ -212,7 +213,8 @@
         return '<section class="card hub-card hub-score"><div class="hub-score-ring">' + ring(sc.total / 100, 150, 14, scoreColor(sc.total), sc.total) + '</div>' +
             '<div><small class="hub-muted">Family money health score</small><h2 style="color:' + scoreColor(sc.total) + '">' + sc.label + '</h2>' +
             '<p class="hub-muted">Based on six pillars that financial planners check first. Improve the weakest one to gain the most points.</p>' +
-            '<button class="btn btn-outline-primary btn-sm rounded-pill" data-action="edit">Update my numbers</button></div></section>' +
+            '<div class="hub-step-actions"><button class="btn btn-outline-primary btn-sm rounded-pill" data-action="edit">Update my numbers</button>' +
+            '<button class="btn btn-primary btn-sm rounded-pill" data-action="report">Share monthly report card</button></div></div></section>' +
             '<div class="hub-grid">' +
             '<section class="card hub-card"><h2 class="h5">Six pillars</h2><ul class="hub-pillars">' + H.PILLARS.map(function (p) {
                 var v = sc.pillars[p.id];
@@ -675,7 +677,8 @@
                     '<h3 class="h6 mt-4">Family goals</h3>' +
                     (x.goals.length ? '<ul class="hub-goals">' + x.goals.map(function (g) {
                         return '<li><button class="hub-item" data-edit="goals:' + g.goal.id + '">' + I(g.k[2], 34) + '<span class="hub-item-t"><b>' + esc(g.goal.name || g.k[1]) + '</b><small>' + (g.years ? 'In ' + g.years + ' years · ' : 'This year · ') + lakh(g.future) + ' with inflation · ' + esc(g.where) + '</small>' + bar(g.pct, '#12a150') + '</span>' +
-                            '<span class="hub-item-a"><b>' + inr(g.sip) + '</b><small>' + (g.years ? '/month' : 'needed now') + '</small></span></button></li>';
+                            '<span class="hub-item-a"><b>' + inr(g.sip) + '</b><small>' + (g.years ? '/month' : 'needed now') + '</small></span></button>' +
+                            (g.years ? '<a class="hub-goal-calc small" href="/goal-sip-calculator?target=' + Math.round(H.num(g.goal.cost)) + '&years=' + g.years + '&infl=' + g.k[3] + '&ret=' + g.ret + '&have=' + Math.round(H.num(g.goal.saved)) + '&step=0">Try other numbers in the goal SIP calculator</a>' : '') + '</li>';
                     }).join('') + '</ul>' + (x.goalSip ? insight(x.goalSip <= Math.max(0, x.surplus - x.invest) ? 'check' : 'shield', 'All goals together need about <b>' + inr(x.goalSip) + '/month</b>. You have ' + inr(Math.max(0, x.surplus - x.invest)) + '/month left after current SIPs.' + (x.goalSip > Math.max(0, x.surplus - x.invest) ? ' Push a goal back a year or two, or trim the cost.' : ''), x.goalSip <= Math.max(0, x.surplus - x.invest) ? 'good' : 'warn') : '') :
                         '<p class="hub-muted">Add goals like your child\'s education, a home or a family trip to see the monthly SIP each one needs.</p>') +
                     '<div class="hub-step-actions"><button class="btn btn-primary btn-sm rounded-pill" data-add="goals">+ Add a goal</button></div>';
@@ -884,6 +887,7 @@
         else if (a === 'sheet-close') { edit = null; render(); }
         else if (a === 'item-delete' && confirm('Delete this item?')) { var ds = edit.sec, did = edit.item.id; s[ds] = (s[ds] || []).filter(function (x) { return x.id !== did; }); edit = null; commit(); }
         else if (a === 'export') { exportData(); track('hub_backup_download'); }
+        else if (a === 'report') shareReport();
         else if (a === 'notify-test') { var tn = myNudges()[0]; if ('Notification' in window && Notification.permission === 'granted') notify(tn ? tn.title : 'Nivesguru Money Hub', tn ? tn.body : 'Notifications are working.', tn ? tn.go : 'today'); else toast('Allow notifications in your browser first.', 'bell'); }
         else if (a === 'reset' && confirm('Delete all your Money Hub data from this device? This cannot be undone.')) { s = H.blank(); H.save(s); syncReminder(); view = 'today'; render(); }
     });
@@ -928,6 +932,77 @@
         if (e.target.id === 'hubHour') { s.settings.reminder.hour = +e.target.value; H.save(s); syncReminder(); }
         if (e.target.id === 'hubImport') importData(e.target.files[0]);
     });
+
+    /* ---------- monthly report card (an image to share on WhatsApp) ---------- */
+    /* Keep one score per month so the card can show the trend. Only the score is kept, no amounts. */
+    function logScore() {
+        if (!s.members.length) return;
+        var m = H.today().slice(0, 7), v = H.score(s).total; s.scoreLog = s.scoreLog || {};
+        if (s.scoreLog[m] !== v) { s.scoreLog[m] = v; H.save(s); }
+    }
+    function tx(t) { return window.HubL && HubL.lang !== 'en' ? HubL.tr(t) : t; }
+    function reportCard() {
+        var W = 1080, Hh = 1350, c = document.createElement('canvas'); c.width = W; c.height = Hh;
+        var g = c.getContext('2d'), sc = H.score(s), t = sc.t, lang = (window.HubL && HubL.lang) || 'en';
+        var font = function (w, px) { return w + ' ' + px + 'px "Inter", "Noto Sans Devanagari", "Noto Sans Bengali", system-ui, sans-serif'; };
+        var month = new Date().toLocaleDateString((lang === 'en' ? 'en' : lang) + '-IN-u-nu-latn', { month: 'long', year: 'numeric' });
+        var bg = g.createLinearGradient(0, 0, 0, Hh); bg.addColorStop(0, '#0b3d2e'); bg.addColorStop(1, '#0f5c45');
+        g.fillStyle = bg; g.fillRect(0, 0, W, Hh);
+        g.fillStyle = '#ffffff'; g.textBaseline = 'alphabetic';
+        g.font = font('600', 40); g.fillText('Nivesguru', 72, 110);
+        g.font = font('700', 58); g.fillText(tx('Family money report'), 72, 190);
+        g.font = font('400', 38); g.fillStyle = '#bfe8d6'; g.fillText(month, 72, 245);
+        // score ring
+        var cx = 250, cy = 470, R = 150, col = scoreColor(sc.total);
+        g.lineWidth = 30; g.strokeStyle = 'rgba(255,255,255,.15)'; g.beginPath(); g.arc(cx, cy, R, 0, Math.PI * 2); g.stroke();
+        g.strokeStyle = col; g.lineCap = 'round'; g.beginPath(); g.arc(cx, cy, R, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * sc.total / 100); g.stroke();
+        g.fillStyle = '#ffffff'; g.textAlign = 'center'; g.font = font('800', 110); g.fillText(String(sc.total), cx, cy + 30);
+        g.font = font('400', 30); g.fillText('/100', cx, cy + 80); g.textAlign = 'left';
+        g.font = font('400', 34); g.fillStyle = '#bfe8d6'; g.fillText(tx('Money health score'), 460, 400);
+        g.font = font('700', 64); g.fillStyle = '#ffffff'; g.fillText(tx(sc.label), 460, 475);
+        // trend: last six months
+        var log = s.scoreLog || {}, months = [], d = new Date();
+        for (var k = 5; k >= 0; k--) { var x = new Date(d.getFullYear(), d.getMonth() - k, 1); months.push([x.getFullYear() + '-' + String(x.getMonth() + 1).padStart(2, '0'), x]); }
+        g.font = font('600', 34); g.fillText(tx('Score trend'), 72, 720);
+        months.forEach(function (m, n) {
+            var v = log[m[0]], bx = 72 + n * 156, bh = v ? v * 2.2 : 6, by = 960 - bh;
+            g.fillStyle = v ? scoreColor(v) : 'rgba(255,255,255,.2)'; g.fillRect(bx, by, 110, bh);
+            g.fillStyle = '#ffffff'; g.font = font('700', 30); g.textAlign = 'center'; if (v) g.fillText(String(v), bx + 55, by - 12);
+            g.font = font('400', 26); g.fillStyle = '#bfe8d6';
+            g.fillText(m[1].toLocaleDateString((lang === 'en' ? 'en' : lang) + '-IN-u-nu-latn', { month: 'short' }), bx + 55, 1000); g.textAlign = 'left';
+        });
+        // spend vs budget, as a share (no rupee amounts on a card that gets shared)
+        var spent = H.spentMonth(s), pct = t.spend ? Math.round(spent / t.spend * 100) : 0;
+        g.font = font('600', 34); g.fillStyle = '#ffffff'; g.fillText(tx('Spent this month'), 72, 1080);
+        g.fillStyle = 'rgba(255,255,255,.15)'; g.fillRect(72, 1100, 936, 26);
+        g.fillStyle = pct > 100 ? '#ff8a80' : '#7be0a8'; g.fillRect(72, 1100, 936 * Math.min(1, pct / 100), 26);
+        g.font = font('400', 30); g.fillStyle = '#bfe8d6';
+        g.fillText(spent && t.spend ? tx(pct + '% of the monthly budget') : tx('No spends logged this month'), 72, 1170);
+        // streak, level, badges
+        var lv = H.level(H.xpTotal(s)), stats = [[String(H.streak(s)), tx('Day streak')], [tx(lv.name), tx('Level')], [String(Object.keys(s.badges || {}).length), tx('Badges')]];
+        stats.forEach(function (x, n) {
+            var sx = 72 + n * 330; g.fillStyle = '#ffffff'; g.font = font('700', 40); g.fillText(x[0], sx, 1240, 300);
+            g.font = font('400', 26); g.fillStyle = '#bfe8d6'; g.fillText(x[1], sx, 1278);
+        });
+        g.fillStyle = '#ffffff'; g.font = font('600', 26);
+        g.fillText(tx('Make your family\'s free money plan:') + ' nivesguru.in' + (lang === 'en' ? '' : '/' + lang) + '/money-hub', 72, 1325, 936);
+        return c;
+    }
+    function shareReport() {
+        logScore();
+        var c = reportCard(), name = 'nivesguru-report-' + H.today().slice(0, 7) + '.png', text = tx('My family money report card from Nivesguru');
+        c.toBlob(function (blob) {
+            if (!blob) return;
+            var file = typeof File === 'function' ? new File([blob], name, { type: 'image/png' }) : null;
+            if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
+                navigator.share({ files: [file], text: text }).then(function () { track('hub_report_share', { method: 'share' }); }).catch(function () { });
+                return;
+            }
+            var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click();
+            setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+            toast('Saved the image. Attach it in WhatsApp or any chat.', 'trophy'); track('hub_report_share', { method: 'download' });
+        }, 'image/png');
+    }
 
     /* ---------- backup ---------- */
     function exportData() {

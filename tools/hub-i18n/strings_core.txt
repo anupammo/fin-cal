@@ -1,0 +1,1889 @@
+# Family Money Hub: interface wording in Hindi and Bengali.
+# Each entry is three lines: English, Hindi, Bengali. Entries are separated by a blank line.
+# A line starting with "~ " is a pattern. In the English line, {n} is a number, {m} an amount like ₹12,000 or ₹1.2 L,
+# {t} text that is translated again, {r} text copied as it is (a name). In the translations, $1, $2… refer to them in order.
+# Bengali uses Western digits, as on the rest of the site.
+
+# ---- header, tabs, common buttons ----
+Today
+आज
+আজ
+
+Plan
+प्लान
+প্ল্যান
+
+Tools
+टूल्स
+টুলস
+
+Health
+सेहत
+স্বাস্থ্য
+
+Profile
+प्रोफ़ाइल
+প্রোফাইল
+
+Rewards
+इनाम
+পুরস্কার
+
+Namaste
+नमस्ते
+নমস্কার
+
+~ Namaste, {r} family
+नमस्ते, $1 परिवार
+নমস্কার, $1 পরিবার
+
+alerts
+सूचनाएँ
+বার্তা
+
+day streak
+दिन लगातार
+দিন টানা
+
+health
+सेहत
+স্বাস্থ্য
+
+~ Level {n}
+लेवल $1
+লেভেল $1
+
+~ {n} XP
+$1 XP
+$1 XP
+
+~ Notifications, {n} new
+सूचनाएँ, $1 नई
+বার্তা, $1টি নতুন
+
+~ Streak {n} days
+लगातार $1 दिन
+টানা $1 দিন
+
+~ Money health score {n}
+मनी हेल्थ स्कोर $1
+মানি হেলথ স্কোর $1
+
+Money Hub sections
+मनी हब के हिस्से
+মানি হাবের বিভাগ
+
+Loading your Money Hub…
+आपका मनी हब खुल रहा है…
+আপনার মানি হাব খুলছে…
+
+Back
+पीछे
+পিছনে
+
+Next
+आगे
+পরের ধাপ
+
+Save
+सेव करें
+সেভ করুন
+
+Cancel
+रद्द करें
+বাতিল
+
+Close
+बंद करें
+বন্ধ করুন
+
+Delete
+हटाएँ
+মুছুন
+
+Done
+हो गया
+হয়ে গেছে
+
+Add
+जोड़ें
+যোগ করুন
+
++ Add
++ जोड़ें
++ যোগ করুন
+
+Undo
+वापस लें
+ফিরিয়ে নিন
+
+Choose
+चुनें
+বেছে নিন
+
+Add now
+अभी जोड़ें
+এখনই যোগ করুন
+
+See my score
+मेरा स्कोर देखें
+আমার স্কোর দেখুন
+
+Update my numbers
+मेरे आँकड़े बदलें
+আমার হিসেব আপডেট করুন
+
+~ See how \(\+{n} XP\)
+कैसे करें, देखें (+$1 XP)
+কীভাবে, দেখুন (+$1 XP)
+
+~ Mark done · \+{n} XP
+हो गया · +$1 XP
+হয়ে গেছে · +$1 XP
+
+~ \+{n} XP
++$1 XP
++$1 XP
+
+~ \+{n} bonus XP
++$1 बोनस XP
++$1 বোনাস XP
+
+~ · \+{n} XP
+· +$1 XP
+· +$1 XP
+
+~ Got it \(\+{n} XP\)
+समझ गया (+$1 XP)
+বুঝেছি (+$1 XP)
+
+~ NEW · \+{n} XP
+नया · +$1 XP
+নতুন · +$1 XP
+
+~ {n} XP to Level {n}
+लेवल $2 तक $1 XP बाकी
+লেভেল $2 পর্যন্ত আর $1 XP
+
+~ {n} XP · {n} XP to level {n}
+$1 XP · लेवल $3 तक $2 XP बाकी
+$1 XP · লেভেল $3 পর্যন্ত আর $2 XP
+
+~ Level up! You are now a {t}
+लेवल बढ़ा! अब आप हैं: $1
+লেভেল বাড়ল! এখন আপনি: $1
+
+~ Badge unlocked: {t}
+नया बैज मिला: $1
+নতুন ব্যাজ পেলেন: $1
+
+~ Profile section complete: {t}
+प्रोफ़ाइल का हिस्सा पूरा: $1
+প্রোফাইলের অংশ সম্পূর্ণ: $1
+
+~ Profile complete! \+{n} XP
+प्रोफ़ाइल पूरी! +$1 XP
+প্রোফাইল সম্পূর্ণ! +$1 XP
+
+Here is your family money health score.
+यह रहा आपके परिवार का मनी हेल्थ स्कोर।
+এই হলো আপনার পরিবারের মানি হেলথ স্কোর।
+
+~ Step done! \+{n} XP
+कदम पूरा! +$1 XP
+ধাপ সম্পূর্ণ! +$1 XP
+
+Perfect day!
+परफ़ेक्ट दिन!
+পারফেক্ট দিন!
+
+~ New tool explored! \+{n} XP
+नया टूल देखा! +$1 XP
+নতুন টুল দেখলেন! +$1 XP
+
+· your score and plan are updated
+· आपका स्कोर और प्लान अपडेट हो गए
+· আপনার স্কোর আর প্ল্যান আপডেট হয়েছে
+
+Delete this item?
+यह एंट्री हटा दें?
+এই এন্ট্রিটি মুছে দেবেন?
+
+Delete all your Money Hub data from this device? This cannot be undone.
+इस डिवाइस से मनी हब का सारा डेटा हटा दें? यह वापस नहीं आएगा।
+এই ডিভাইস থেকে মানি হাবের সব তথ্য মুছে দেবেন? এটা আর ফেরানো যাবে না।
+
+Backup restored
+बैकअप वापस आ गया
+ব্যাকআপ ফিরে এসেছে
+
+That file is not a Money Hub backup.
+यह फ़ाइल मनी हब का बैकअप नहीं है।
+এই ফাইলটি মানি হাবের ব্যাকআপ নয়।
+
+# ---- welcome wizard ----
+Welcome
+शुरुआत
+শুরু
+
+Family
+परिवार
+পরিবার
+
+Spending
+ख़र्च
+খরচ
+
+Savings
+बचत
+সঞ্চয়
+
+Protection
+सुरक्षा
+সুরক্ষা
+
+Your Family Money Hub
+आपका फ़ैमिली मनी हब
+আপনার ফ্যামিলি মানি হাব
+
+~ Answer a few questions \(about {n} minutes\) to get your family's money health score, a step-by-step plan and daily habits with rewards.
+कुछ सवालों के जवाब दें (करीब $1 मिनट) और पाएँ अपने परिवार का मनी हेल्थ स्कोर, कदम-दर-कदम प्लान और इनाम वाली रोज़ की आदतें।
+কয়েকটা প্রশ্নের উত্তর দিন (মোটামুটি $1 মিনিট), পেয়ে যাবেন পরিবারের মানি হেলথ স্কোর, ধাপে ধাপে প্ল্যান আর পুরস্কার-সহ রোজের অভ্যাস।
+
+Private: stays on this device
+प्राइवेट: सब इसी डिवाइस पर रहता है
+ব্যক্তিগত: সব এই ডিভাইসেই থাকে
+
+Personal step-by-step plan
+आपके लिए कदम-दर-कदम प्लान
+আপনার জন্য ধাপে ধাপে প্ল্যান
+
+Daily habits, streaks & badges
+रोज़ की आदतें, स्ट्रीक और बैज
+রোজের অভ্যাস, স্ট্রিক আর ব্যাজ
+
+Family name (optional)
+परिवार का नाम (चाहें तो)
+পরিবারের নাম (ইচ্ছে হলে)
+
+e.g. Sharma
+जैसे शर्मा
+যেমন দাস
+
+Who is in your family?
+आपके परिवार में कौन-कौन है?
+আপনার পরিবারে কে কে আছেন?
+
+~ Add everyone you plan for\. Income = monthly take-home pay \(leave {n} for non-earners\)\.
+जिनके लिए आप प्लान करते हैं, सबको जोड़ें। आय = हर महीने हाथ में आने वाली सैलरी (जो कमाते नहीं, उनके लिए $1 छोड़ दें)।
+যাঁদের জন্য পরিকল্পনা করেন, সবাইকে যোগ করুন। আয় = প্রতি মাসে হাতে আসা বেতন (যাঁরা রোজগার করেন না, তাঁদের জন্য $1 রাখুন)।
+
+Name
+नाम
+নাম
+
+Relation
+रिश्ता
+সম্পর্ক
+
+Age
+उम्र
+বয়স
+
+Income/month
+आय/महीना
+আয়/মাস
+
+Monthly income
+मासिक आय
+মাসিক আয়
+
+Remove member
+सदस्य हटाएँ
+সদস্য সরান
+
++ Add member
++ सदस्य जोड़ें
++ সদস্য যোগ করুন
+
+Self
+ख़ुद
+নিজে
+
+Spouse
+पति/पत्नी
+স্বামী/স্ত্রী
+
+Son
+बेटा
+ছেলে
+
+Daughter
+बेटी
+মেয়ে
+
+Father
+पिता
+বাবা
+
+Mother
+माँ
+মা
+
+Other
+अन्य
+অন্যান্য
+
+Monthly spending
+हर महीने का ख़र्च
+মাসিক খরচ
+
+Rough numbers are fine — you can refine them later.
+मोटा अंदाज़ा काफ़ी है — बाद में ठीक कर सकते हैं।
+মোটামুটি হিসেব দিলেই চলবে — পরে ঠিক করে নিতে পারবেন।
+
+Rent / home
+किराया / घर
+ভাড়া / বাড়ি
+
+Food & groceries
+खाना और राशन
+খাবার ও মুদি
+
+Transport
+आना-जाना
+যাতায়াত
+
+Bills & utilities
+बिल (बिजली, फ़ोन आदि)
+বিল (বিদ্যুৎ, ফোন ইত্যাদি)
+
+Education
+पढ़ाई
+পড়াশোনা
+
+Shopping
+शॉपिंग
+কেনাকাটা
+
+Entertainment
+मनोरंजन
+বিনোদন
+
+Total loan EMIs
+सभी लोन की कुल EMI
+সব লোনের মোট EMI
+
+Home, car, personal loans
+होम, कार, पर्सनल लोन
+হোম, গাড়ি, পার্সোনাল লোন
+
+Credit card / personal loan outstanding
+क्रेडिट कार्ड / पर्सनल लोन का बकाया
+ক্রেডিট কার্ড / পার্সোনাল লোনের বকেয়া
+
+High-interest debt still to repay
+ऊँचे ब्याज वाला कर्ज़ जो चुकाना बाकी है
+বেশি সুদের ধার যা এখনও শোধ বাকি
+
+Savings & investments
+बचत और निवेश
+সঞ্চয় ও বিনিয়োগ
+
+Easy-access savings
+तुरंत निकाली जा सकने वाली बचत
+সহজে তোলা যায় এমন সঞ্চয়
+
+Savings account, sweep FD, liquid fund
+सेविंग्स खाता, स्वीप FD, लिक्विड फ़ंड
+সেভিংস অ্যাকাউন্ট, সুইপ FD, লিকুইড ফান্ড
+
+Invested every month
+हर महीने निवेश
+প্রতি মাসে বিনিয়োগ
+
+SIPs, PPF, RD, VPF
+SIP, PPF, RD, VPF
+SIP, PPF, RD, VPF
+
+EPF / VPF
+EPF / VPF
+EPF / VPF
+
+PPF / SSY
+PPF / SSY
+PPF / SSY
+
+Mutual funds & stocks
+म्यूचुअल फ़ंड और शेयर
+মিউচুয়াল ফান্ড ও শেয়ার
+
+FDs & RDs (locked)
+FD और RD (लॉक)
+FD ও RD (লক করা)
+
+Gold & SGB
+सोना और SGB
+সোনা ও SGB
+
+Other investments
+अन्य निवेश
+অন্যান্য বিনিয়োগ
+
+~ {t} \(current value\)
+$1 (आज की क़ीमत)
+$1 (এখনকার মূল্য)
+
+Tip: add each account and investment in the Profile tab for a detailed breakdown and better recommendations.
+सुझाव: हर खाता और निवेश प्रोफ़ाइल टैब में जोड़ें — पूरा ब्योरा और बेहतर सलाह मिलेगी।
+পরামর্শ: প্রতিটি অ্যাকাউন্ট আর বিনিয়োগ প্রোফাইল ট্যাবে যোগ করুন — বিস্তারিত হিসেব আর আরও ভালো পরামর্শ পাবেন।
+
+Insurance keeps one bad event from undoing your plan.
+बीमा यह पक्का करता है कि एक बुरी घटना पूरा प्लान न बिगाड़ दे।
+বিমা নিশ্চিত করে যে একটা খারাপ ঘটনায় পুরো পরিকল্পনা ভেস্তে না যায়।
+
+Total term life cover
+कुल टर्म लाइफ़ कवर
+মোট টার্ম লাইফ কভার
+
+Sum assured of pure term plans (not LIC endowment value)
+सिर्फ़ टर्म प्लान का सम-एश्योर्ड (LIC एंडोमेंट की वैल्यू नहीं)
+শুধু টার্ম প্ল্যানের সাম অ্যাসিওর্ড (LIC এনডাওমেন্টের মূল্য নয়)
+
+Family health insurance cover
+परिवार का हेल्थ इंश्योरेंस कवर
+পরিবারের হেলথ ইনসিওরেন্স কভার
+
+Base + top-up, excluding employer cover if you might change jobs
+बेस + टॉप-अप; नौकरी बदल सकते हैं तो कंपनी वाला कवर न जोड़ें
+বেস + টপ-আপ; চাকরি বদলাতে পারেন তাই অফিসের কভার বাদ দিন
+
+Tip: add each policy with its premium and renewal date in the Profile tab to get renewal reminders.
+सुझाव: हर पॉलिसी उसके प्रीमियम और रिन्यूअल तारीख़ के साथ प्रोफ़ाइल टैब में जोड़ें, रिन्यूअल की याद दिलाई जाएगी।
+পরামর্শ: প্রতিটি পলিসি প্রিমিয়াম আর রিনিউয়ালের তারিখ-সহ প্রোফাইল ট্যাবে যোগ করুন, রিনিউয়ালের সময় মনে করিয়ে দেওয়া হবে।
+
+Loans and EMIs
+लोन और EMI
+লোন ও EMI
+
+~ {t} come from your Profile
+$1 आपकी प्रोफ़ाइल से लिए गए हैं
+$1 আপনার প্রোফাইল থেকে নেওয়া
+
+~ {m} EMI a month
+हर महीने $1 EMI
+প্রতি মাসে $1 EMI
+
+~ {m} emergency fund · edit them in the Profile tab
+$1 इमरजेंसी फ़ंड · प्रोफ़ाइल टैब में बदलें
+$1 ইমার্জেন্সি ফান্ড · প্রোফাইল ট্যাবে বদলান
+
+~ {m} invested · edit them in the Profile tab
+$1 निवेश · प्रोफ़ाइल टैब में बदलें
+$1 বিনিয়োগ · প্রোফাইল ট্যাবে বদলান
+
+~ {m} life cover · {m} health cover · edit them in the Profile tab
+$1 लाइफ़ कवर · $2 हेल्थ कवर · प्रोफ़ाइल टैब में बदलें
+$1 লাইফ কভার · $2 হেলথ কভার · প্রোফাইল ট্যাবে বদলান
+
+# ---- today ----
+Today's money habits
+आज की पैसों वाली आदतें
+আজকের টাকার অভ্যাস
+
+Tick them off for XP. Keep your streak alive!
+टिक करें और XP पाएँ। अपनी स्ट्रीक टूटने न दें!
+টিক দিন আর XP পান। স্ট্রিক যেন না ভাঙে!
+
+Log today's spending
+आज का ख़र्च लिखें
+আজকের খরচ লিখুন
+
+Stay within today's budget
+आज के बजट में रहें
+আজকের বাজেটের মধ্যে থাকুন
+
+No impulse buys today
+आज बिना सोचे कुछ न ख़रीदें
+আজ হুট করে কিছু কিনবেন না
+
+Read today's money tip
+आज का मनी टिप पढ़ें
+আজকের টাকার টিপ পড়ুন
+
+Move one plan step forward
+प्लान का एक कदम आगे बढ़ाएँ
+প্ল্যানের এক ধাপ এগোন
+
+Talk money with the family (5 min)
+परिवार के साथ पैसों पर बात करें (5 मिनट)
+পরিবারের সঙ্গে টাকা নিয়ে কথা বলুন (5 মিনিট)
+
+Spending today
+आज का ख़र्च
+আজকের খরচ
+
+Spent today
+आज ख़र्च हुआ
+আজ খরচ হয়েছে
+
+~ of {m} budget
+$1 के बजट में से
+$1 বাজেটের মধ্যে
+
+At most, per day
+रोज़ ज़्यादा से ज़्यादा
+দিনে বড়জোর
+
+Amount
+रक़म
+টাকার অঙ্ক
+
+Category
+श्रेणी
+খাত
+
+Note
+नोट
+নোট
+
+Note (optional)
+नोट (चाहें तो)
+নোট (ইচ্ছে হলে)
+
+Who spent
+किसने ख़र्च किया
+কে খরচ করলেন
+
+Delete entry
+एंट्री हटाएँ
+এন্ট্রি মুছুন
+
+You can spend about
+आज आप लगभग इतना ख़र्च कर सकते हैं:
+আজ মোটামুটি এতটা খরচ করতে পারেন:
+
+today to stay on budget.
+— बजट में रहने के लिए।
+— বাজেটের মধ্যে থাকতে।
+
+~ Over today's budget by {m}
+आज के बजट से $1 ज़्यादा
+আজকের বাজেটের চেয়ে $1 বেশি
+
+over today's budget.
+आज के बजट से ज़्यादा।
+আজকের বাজেটের চেয়ে বেশি।
+
+Money tip of the day
+आज का मनी टिप
+আজকের টাকার টিপ
+
+Today's money tip
+आज का मनी टिप
+আজকের টাকার টিপ
+
+~ ✓ Read today · {n} tips so far
+✓ आज पढ़ लिया · अब तक $1 टिप
+✓ আজ পড়া হয়েছে · এ পর্যন্ত $1টি টিপ
+
+For you today
+आज आपके लिए
+আজ আপনার জন্য
+
+Picked from your profile, goals and due dates
+आपकी प्रोफ़ाइल, लक्ष्य और ड्यू डेट देखकर चुना गया
+আপনার প্রোফাইল, লক্ষ্য আর জমার তারিখ দেখে বাছাই করা
+
+Coming up
+आने वाले भुगतान
+সামনে যা আসছে
+
+~ Premiums, EMIs and maturities in the next {n} days
+अगले $1 दिनों में प्रीमियम, EMI और मैच्योरिटी
+পরের $1 দিনে প্রিমিয়াম, EMI আর ম্যাচিওরিটি
+
+~ In {n} days · {r}
+$1 दिन में · $2
+$1 দিনে · $2
+
+Paid
+भुगतान हुआ
+দেওয়া হয়েছে
+
+Received
+मिल गया
+পাওয়া গেছে
+
+Your next step
+आपका अगला कदम
+আপনার পরের ধাপ
+
+Complete your profile
+प्रोफ़ाइल पूरी करें
+প্রোফাইল সম্পূর্ণ করুন
+
+~ Add your {t}
+अपना/अपनी $1 जोड़ें
+আপনার $1 যোগ করুন
+
+~ Add your {t} \(\+{n} XP\)
+$1 जोड़ें (+$2 XP)
+$1 যোগ করুন (+$2 XP)
+
+It sharpens your recommendations and health score.
+इससे आपकी सलाह और हेल्थ स्कोर और सटीक होंगे।
+এতে পরামর্শ আর হেলথ স্কোর আরও নিখুঁত হবে।
+
+~ Unlocks personalised recommendations · \+{n} XP
+आपके हिसाब से सलाह खुलेगी · +$1 XP
+আপনার মতো করে পরামর্শ খুলে যাবে · +$1 XP
+
+Tick today's habits and log what you spent.
+आज की आदतें टिक करें और ख़र्च लिखें।
+আজকের অভ্যাসে টিক দিন আর খরচ লিখুন।
+
+~ Tick today's habits and log what you spent to make it {n} days\.
+आज की आदतें टिक करें और ख़र्च लिखें — स्ट्रीक $1 दिन की हो जाएगी।
+আজকের অভ্যাসে টিক দিন আর খরচ লিখুন — স্ট্রিক হবে $1 দিনের।
+
+Tick two habits and you'll level up today.
+दो आदतें टिक करें और आज ही लेवल बढ़ जाएगा।
+দুটো অভ্যাসে টিক দিন, আজই লেভেল বাড়বে।
+
+# ---- money tips ----
+Pay yourself first: move savings out on salary day, then spend what is left.
+पहले ख़ुद को दें: सैलरी वाले दिन ही बचत अलग करें, फिर बचा हुआ ख़र्च करें।
+আগে নিজেকে দিন: বেতনের দিনেই সঞ্চয় সরিয়ে রাখুন, তারপর বাকিটা খরচ করুন।
+
+Keep 6 months of expenses in an easy-access account before investing aggressively.
+ज़्यादा जोखिम वाला निवेश करने से पहले 6 महीने का ख़र्च आसानी से निकलने वाले खाते में रखें।
+ঝুঁকির বিনিয়োগে যাওয়ার আগে 6 মাসের খরচ সহজে তোলা যায় এমন অ্যাকাউন্টে রাখুন।
+
+Buy term insurance for protection and invest separately — avoid mixing the two.
+सुरक्षा के लिए टर्म इंश्योरेंस लें और निवेश अलग करें — दोनों को मिलाएँ नहीं।
+সুরক্ষার জন্য টার্ম ইনসিওরেন্স নিন, বিনিয়োগ আলাদা করুন — দুটো মেশাবেন না।
+
+A ₹5,000 monthly SIP at 12% grows to about ₹50 lakh in 20 years.
+12% रिटर्न पर ₹5,000 की मासिक SIP 20 साल में करीब ₹50 लाख बन जाती है।
+12% রিটার্নে মাসে ₹5,000-এর SIP 20 বছরে প্রায় ₹50 লাখ হয়।
+
+Credit card interest is 36–42% a year. Always pay the full bill, not the minimum.
+क्रेडिट कार्ड पर ब्याज 36–42% सालाना है। हमेशा पूरा बिल भरें, सिर्फ़ मिनिमम नहीं।
+ক্রেডিট কার্ডে সুদ বছরে 36–42%। সবসময় পুরো বিল মেটান, শুধু মিনিমাম নয়।
+
+Check your free credit report once a year and fix errors early.
+साल में एक बार अपनी मुफ़्त क्रेडिट रिपोर्ट देखें और ग़लतियाँ जल्दी ठीक कराएँ।
+বছরে একবার বিনামূল্যের ক্রেডিট রিপোর্ট দেখুন, ভুল থাকলে তাড়াতাড়ি ঠিক করান।
+
+Step up your SIP by 10% every year — it can raise your final corpus by 70% or more.
+हर साल SIP 10% बढ़ाएँ — इससे आख़िरी रक़म 70% या उससे ज़्यादा बढ़ सकती है।
+প্রতি বছর SIP 10% বাড়ান — শেষে জমা টাকা 70% বা তার বেশি বাড়তে পারে।
+
+Health insurance with no room-rent cap saves big on hospital bills.
+रूम-रेंट की सीमा के बिना हेल्थ इंश्योरेंस अस्पताल के बिल में बड़ी बचत कराता है।
+রুম-ভাড়ার সীমা ছাড়া হেলথ ইনসিওরেন্স হাসপাতালের বিলে অনেক বাঁচায়।
+
+Review old vs new tax regime every year; most salaried people save more in the new one.
+हर साल पुरानी और नई टैक्स व्यवस्था की तुलना करें; ज़्यादातर नौकरीपेशा लोगों की बचत नई में ज़्यादा होती है।
+প্রতি বছর পুরনো আর নতুন কর ব্যবস্থা মিলিয়ে দেখুন; বেশিরভাগ চাকরিজীবীর নতুনটায় বেশি বাঁচে।
+
+Use the 50-30-20 rule as a start: needs, wants, savings.
+शुरुआत 50-30-20 नियम से करें: ज़रूरतें, इच्छाएँ, बचत।
+শুরু করুন 50-30-20 নিয়মে: প্রয়োজন, শখ, সঞ্চয়।
+
+Name a nominee on every bank account, FD, demat and insurance policy.
+हर बैंक खाते, FD, डीमैट और बीमा पॉलिसी में नॉमिनी ज़रूर जोड़ें।
+প্রতিটি ব্যাংক অ্যাকাউন্ট, FD, ডিম্যাট আর বিমা পলিসিতে নমিনি রাখুন।
+
+Inflation of 6% halves the value of money in about 12 years.
+6% महँगाई से करीब 12 साल में पैसे की क़ीमत आधी हो जाती है।
+6% মূল্যবৃদ্ধিতে প্রায় 12 বছরে টাকার দাম অর্ধেক হয়ে যায়।
+
+Teach kids with three jars: spend, save, share.
+बच्चों को तीन डिब्बों से सिखाएँ: ख़र्च, बचत, दान।
+বাচ্চাদের তিনটে কৌটো দিয়ে শেখান: খরচ, সঞ্চয়, দান।
+
+Index funds have low costs and beat most active funds over the long run.
+इंडेक्स फ़ंड का ख़र्च कम होता है और लंबे समय में ये ज़्यादातर एक्टिव फ़ंड से आगे रहते हैं।
+ইনডেক্স ফান্ডে খরচ কম, আর দীর্ঘ মেয়াদে বেশিরভাগ অ্যাক্টিভ ফান্ডকে ছাড়িয়ে যায়।
+
+Do not stop SIPs when markets fall — you buy more units cheaply.
+बाज़ार गिरे तो SIP बंद न करें — सस्ते में ज़्यादा यूनिट मिलती हैं।
+বাজার পড়লে SIP বন্ধ করবেন না — সস্তায় বেশি ইউনিট পাবেন।
+
+Keep financial documents in one shared family folder, physical and digital.
+पैसों से जुड़े सारे काग़ज़ एक साझा फ़ैमिली फ़ोल्डर में रखें — काग़ज़ी भी और डिजिटल भी।
+টাকাপয়সার সব কাগজ এক জায়গায় পরিবারের ফোল্ডারে রাখুন — কাগজে আর ডিজিটালে।
+
+Prepaying a home loan early in its tenure saves the most interest.
+होम लोन शुरुआती सालों में प्रीपे करने से सबसे ज़्यादा ब्याज बचता है।
+হোম লোন গোড়ার দিকে আগাম শোধ করলে সবচেয়ে বেশি সুদ বাঁচে।
+
+PPF earns 7.1% tax-free and is ideal for safe long-term savings.
+PPF पर 7.1% टैक्स-फ़्री ब्याज मिलता है — लंबी, सुरक्षित बचत के लिए बढ़िया।
+PPF-এ 7.1% করমুক্ত সুদ — দীর্ঘ মেয়াদের নিরাপদ সঞ্চয়ের জন্য দারুণ।
+
+Senior citizens can get 8.2% quarterly income from SCSS.
+वरिष्ठ नागरिक SCSS से 8.2% की तिमाही आय पा सकते हैं।
+প্রবীণ নাগরিকেরা SCSS থেকে 8.2% হারে ত্রৈমাসিক আয় পেতে পারেন।
+
+A no-spend day each week builds awareness of small leaks.
+हफ़्ते में एक दिन कुछ न ख़र्चें — छोटे-छोटे फ़ालतू ख़र्च दिखने लगते हैं।
+সপ্তাহে একদিন কিছু খরচ করবেন না — ছোট ছোট বাজে খরচ চোখে পড়বে।
+
+Automate bill payments to avoid late fees.
+लेट फ़ीस से बचने के लिए बिल ऑटो-पे पर लगाएँ।
+লেট ফি এড়াতে বিল অটো-পে করে রাখুন।
+
+Write down 3 money goals with a date and amount — it doubles follow-through.
+पैसों के 3 लक्ष्य तारीख़ और रक़म के साथ लिखें — पूरा होने की संभावना दोगुनी हो जाती है।
+তারিখ আর টাকার অঙ্ক-সহ 3টি লক্ষ্য লিখে ফেলুন — পূরণ হওয়ার সম্ভাবনা দ্বিগুণ হয়।
+
+Gold is a hedge, not a growth engine: keep it to 5–10% of investments.
+सोना सुरक्षा देता है, तेज़ बढ़त नहीं: इसे निवेश का 5–10% रखें।
+সোনা সুরক্ষা দেয়, দ্রুত বৃদ্ধি নয়: বিনিয়োগের 5–10% রাখুন।
+
+Never share OTPs or click payment links from unknown messages.
+कभी OTP न बताएँ, अनजान मैसेज के पेमेंट लिंक पर क्लिक न करें।
+কখনও OTP বলবেন না, অচেনা মেসেজের পেমেন্ট লিঙ্কে ক্লিক করবেন না।
+
+Track net worth every quarter, not daily market swings.
+हर दिन बाज़ार का उतार-चढ़ाव नहीं, हर तिमाही अपनी नेट वर्थ देखें।
+রোজকার বাজারের ওঠানামা নয়, প্রতি ত্রৈমাসিকে নেট ওয়ার্থ দেখুন।
+
+Employer NPS contribution reduces tax even in the new regime.
+कंपनी का NPS योगदान नई टैक्स व्यवस्था में भी टैक्स घटाता है।
+অফিসের NPS অবদান নতুন কর ব্যবস্থাতেও কর কমায়।
+
+Before any big purchase, wait 48 hours to beat impulse.
+कोई बड़ी ख़रीदारी करने से पहले 48 घंटे रुकें — जल्दबाज़ी नहीं होगी।
+বড় কেনাকাটার আগে 48 ঘণ্টা অপেক্ষা করুন — হুটহাট কেনা আটকাবে।
+
+Insure parents early — health premiums rise steeply after 60.
+माता-पिता का बीमा जल्दी कराएँ — 60 के बाद हेल्थ प्रीमियम तेज़ी से बढ़ता है।
+বাবা-মায়ের বিমা তাড়াতাড়ি করান — 60-এর পর হেলথ প্রিমিয়াম অনেক বাড়ে।
+
+Your EPF earns 8.25%; check your passbook on the EPFO portal.
+आपके EPF पर 8.25% ब्याज मिलता है; EPFO पोर्टल पर पासबुक देखें।
+আপনার EPF-এ 8.25% সুদ; EPFO পোর্টালে পাসবুক দেখে নিন।
+
+Small daily savings of ₹100 become ₹36,500 a year.
+रोज़ ₹100 की छोटी बचत साल में ₹36,500 बन जाती है।
+রোজ ₹100 করে বাঁচালে বছরে হয় ₹36,500।
+
+# ---- plan ----
+Your step-by-step plan
+आपका कदम-दर-कदम प्लान
+আপনার ধাপে ধাপে প্ল্যান
+
+~ {n} of {n} steps done\. Each step earns XP and moves your health score\.
+$2 में से $1 कदम पूरे। हर कदम पर XP मिलता है और हेल्थ स्कोर बढ़ता है।
+$2টি ধাপের মধ্যে $1টি সম্পূর্ণ। প্রতিটি ধাপে XP মেলে, হেলথ স্কোরও বাড়ে।
+
+Educational guidance only — not personalised investment advice. Check product details before you invest.
+यह सिर्फ़ जानकारी के लिए है — निजी निवेश सलाह नहीं। निवेश से पहले प्रोडक्ट की पूरी जानकारी देखें।
+এটি শুধু শেখার জন্য — ব্যক্তিগত বিনিয়োগ পরামর্শ নয়। বিনিয়োগের আগে প্রোডাক্টের খুঁটিনাটি দেখে নিন।
+
+~ Build a {n}-month emergency fund \({m} lakh\)
+$1 महीने का इमरजेंसी फ़ंड बनाएँ ($2 लाख)
+$1 মাসের ইমার্জেন্সি ফান্ড গড়ুন ($2 লাখ)
+
+It keeps a job loss or medical bill from turning into debt.
+नौकरी छूटने या अस्पताल के बिल पर कर्ज़ नहीं लेना पड़ता।
+চাকরি গেলে বা হাসপাতালের বিল এলে ধার করতে হয় না।
+
+Keep it in a savings account, sweep FD or liquid fund
+इसे सेविंग्स खाते, स्वीप FD या लिक्विड फ़ंड में रखें
+এটা রাখুন সেভিংস অ্যাকাউন্ট, সুইপ FD বা লিকুইড ফান্ডে
+
+~ Set an automatic transfer of {m} on salary day
+सैलरी वाले दिन $1 का ऑटोमैटिक ट्रांसफ़र लगाएँ
+বেতনের দিনে $1-এর অটোমেটিক ট্রান্সফার চালু করুন
+
+Count EPF, PPF and NPS towards it
+EPF, PPF और NPS को भी इसमें गिनें
+EPF, PPF আর NPS-ও এর মধ্যে ধরুন
+
+~ Clear credit card / personal loan debt \({m}\)
+क्रेडिट कार्ड / पर्सनल लोन का कर्ज़ चुकाएँ ($1)
+ক্রেডিট কার্ড / পার্সোনাল লোনের ধার শোধ করুন ($1)
+
+~ Card debt costs {n}–{n}% a year — no investment beats paying it off\.
+कार्ड का कर्ज़ $1–$2% सालाना पड़ता है — इसे चुकाने से बेहतर कोई निवेश नहीं।
+কার্ডের ধারে বছরে $1–$2% সুদ — এটা শোধ করার চেয়ে ভালো বিনিয়োগ নেই।
+
+Pay the costliest debt first, minimums on the rest
+सबसे महँगा कर्ज़ पहले चुकाएँ, बाकी पर सिर्फ़ मिनिमम भरें
+সবচেয়ে দামি ধার আগে শোধ করুন, বাকিগুলোয় শুধু মিনিমাম দিন
+
+Consider a cheaper loan to repay card dues
+कार्ड का बकाया चुकाने के लिए सस्ता लोन लेने पर विचार करें
+কার্ডের বকেয়া মেটাতে সস্তা লোনের কথা ভাবুন
+
+Pause new card spends until it is cleared
+चुकने तक कार्ड से नया ख़र्च रोक दें
+শোধ না হওয়া পর্যন্ত কার্ডে নতুন খরচ বন্ধ রাখুন
+
+~ Get family health insurance of at least {m}–{n} lakh
+कम से कम $1–$2 लाख का फ़ैमिली हेल्थ इंश्योरेंस लें
+অন্তত $1–$2 লাখের ফ্যামিলি হেলথ ইনসিওরেন্স নিন
+
+One hospital stay can wipe out years of savings. Premiums also qualify for Section 80D (old regime).
+अस्पताल में एक बार भर्ती होना सालों की बचत ख़त्म कर सकता है। प्रीमियम पर धारा 80D की छूट भी मिलती है (पुरानी व्यवस्था)।
+একবার হাসপাতালে ভর্তি হলেই বছরের সঞ্চয় শেষ হতে পারে। প্রিমিয়ামে ধারা 80D-র ছাড়ও মেলে (পুরনো ব্যবস্থা)।
+
+Compare family floater plans with no room-rent cap
+बिना रूम-रेंट सीमा वाले फ़ैमिली फ़्लोटर प्लान की तुलना करें
+রুম-ভাড়ার সীমা নেই এমন ফ্যামিলি ফ্লোটার প্ল্যান মিলিয়ে দেখুন
+
+~ Cover parents separately if they are {n}\+
+माता-पिता $1+ के हों तो उनका कवर अलग लें
+বাবা-মায়ের বয়স $1+ হলে তাঁদের আলাদা কভার নিন
+
+Check waiting periods for existing illnesses
+पुरानी बीमारियों के वेटिंग पीरियड ज़रूर देखें
+আগের অসুখের ওয়েটিং পিরিয়ড দেখে নিন
+
+~ Add a {m}–{n} lakh super top-up for low extra cost
+कम अतिरिक्त ख़र्च में $1–$2 लाख का सुपर टॉप-अप जोड़ें
+অল্প বাড়তি খরচে $1–$2 লাখের সুপার টপ-আপ নিন
+
+~ Take term life cover of about {m} lakh
+लगभग $1 लाख का टर्म लाइफ़ कवर लें
+প্রায় $1 লাখের টার্ম লাইফ কভার নিন
+
+~ Raise life cover to about {m} crore
+लाइफ़ कवर बढ़ाकर लगभग $1 करोड़ करें
+লাইফ কভার বাড়িয়ে প্রায় $1 কোটি করুন
+
+~ Take term life cover of about {m} crore
+लगभग $1 करोड़ का टर्म लाइफ़ कवर लें
+প্রায় $1 কোটির টার্ম লাইফ কভার নিন
+
+~ Raise life cover to about {m} lakh
+लाइफ़ कवर बढ़ाकर लगभग $1 लाख करें
+লাইফ কভার বাড়িয়ে প্রায় $1 লাখ করুন
+
+If an earning member is gone, the family should be able to live on the payout.
+कमाने वाला न रहे, तो परिवार बीमे की रक़म से गुज़ारा कर सके।
+রোজগেরে সদস্য না থাকলে পরিবার যেন বিমার টাকায় চলতে পারে।
+
+Choose pure term insurance, not investment-linked plans
+सिर्फ़ टर्म इंश्योरेंस लें, निवेश से जुड़े प्लान नहीं
+শুধু টার্ম ইনসিওরেন্স নিন, বিনিয়োগ-যুক্ত প্ল্যান নয়
+
+~ Cover until the earner turns {n}–{n}
+कवर तब तक रखें जब तक कमाने वाले की उम्र $1–$2 न हो जाए
+রোজগেরের বয়স $1–$2 হওয়া পর্যন্ত কভার রাখুন
+
+Disclose health details honestly so claims are paid
+सेहत की पूरी जानकारी सच-सच दें, ताकि क्लेम मिले
+স্বাস্থ্যের তথ্য সত্যি করে জানান, যাতে ক্লেম পান
+
+~ Invest {n}% of income every month \({m}\)
+हर महीने आय का $1% निवेश करें ($2)
+প্রতি মাসে আয়ের $1% বিনিয়োগ করুন ($2)
+
+Regular investing in diversified funds is how long-term wealth is built.
+अलग-अलग तरह के फ़ंड में नियमित निवेश से ही लंबे समय में दौलत बनती है।
+নানা ধরনের ফান্ডে নিয়মিত বিনিয়োগেই দীর্ঘ মেয়াদে সম্পদ গড়ে ওঠে।
+
+Start or raise a SIP in a low-cost index fund
+कम ख़र्च वाले इंडेक्स फ़ंड में SIP शुरू करें या बढ़ाएँ
+কম খরচের ইনডেক্স ফান্ডে SIP শুরু করুন বা বাড়ান
+
+~ Step it up {n}% every year with your salary
+सैलरी बढ़ने के साथ हर साल इसे $1% बढ़ाएँ
+বেতনের সঙ্গে প্রতি বছর $1% বাড়ান
+
+~ Keep goals under {n} years in safer options \(RD, PPF, debt funds\)
+$1 साल से कम के लक्ष्यों का पैसा सुरक्षित जगह रखें (RD, PPF, डेट फ़ंड)
+$1 বছরের কম সময়ের লক্ষ্যের টাকা নিরাপদ জায়গায় রাখুন (RD, PPF, ডেট ফান্ড)
+
+~ Raise your savings rate to {n}%
+अपनी बचत दर बढ़ाकर $1% करें
+সঞ্চয়ের হার বাড়িয়ে $1% করুন
+
+~ Your biggest spend is {t} \({m} a month\) — trim {n}% there first
+सबसे बड़ा ख़र्च $1 है ($2 महीना) — पहले वहीं $3% घटाएँ
+সবচেয়ে বড় খরচ $1 ($2 মাসে) — আগে ওখানেই $3% কমান
+
+rent / home
+किराया / घर
+ভাড়া / বাড়ি
+
+food & groceries
+खाना और राशन
+খাবার ও মুদি
+
+transport
+आना-जाना
+যাতায়াত
+
+bills & utilities
+बिल
+বিল
+
+education
+पढ़ाई
+পড়াশোনা
+
+health
+सेहत
+স্বাস্থ্য
+
+shopping
+शॉपिंग
+কেনাকাটা
+
+entertainment
+मनोरंजन
+বিনোদন
+
+other
+अन्य
+অন্যান্য
+
+~ Log daily spends here for {n} days to find leaks
+$1 दिन तक रोज़ का ख़र्च यहाँ लिखें, फ़ालतू ख़र्च पकड़ में आएगा
+$1 দিন রোজের খরচ এখানে লিখুন, বাজে খরচ ধরা পড়বে
+
+Save first: move money out on salary day, spend the rest
+पहले बचाएँ: सैलरी के दिन पैसा अलग करें, बाकी ख़र्च करें
+আগে বাঁচান: বেতনের দিন টাকা সরিয়ে রাখুন, বাকিটা খরচ করুন
+
+~ Put {m} of idle cash to work
+पड़े हुए $1 को काम पर लगाएँ
+অলস পড়ে থাকা $1 কাজে লাগান
+
+~ You hold {n} months of expenses in easy-access money\. Above {n} months, inflation eats it\.
+आपके पास $1 महीने का ख़र्च आसानी से निकलने वाली जगह पड़ा है। $2 महीने से ज़्यादा रखेंगे तो महँगाई उसे खा जाएगी।
+সহজে তোলা যায় এমন জায়গায় $1 মাসের খরচ পড়ে আছে। $2 মাসের বেশি রাখলে মূল্যবৃদ্ধি সেটা খেয়ে ফেলবে।
+
+~ Keep the {n}-month emergency fund where it is
+$1 महीने का इमरजेंसी फ़ंड जहाँ है वहीं रहने दें
+$1 মাসের ইমার্জেন্সি ফান্ড যেখানে আছে থাকুক
+
+~ Goals within {n}–{n} years: FD ladder or short-term debt fund
+$1–$2 साल के लक्ष्य: FD लैडर या शॉर्ट-टर्म डेट फ़ंड
+$1–$2 বছরের লক্ষ্য: FD ল্যাডার বা শর্ট-টার্ম ডেট ফান্ড
+
+~ Goals {n}\+ years away: equity SIP or index fund
+$1+ साल दूर के लक्ष्य: इक्विटी SIP या इंडेक्स फ़ंड
+$1+ বছর দূরের লক্ষ্য: ইক্যুইটি SIP বা ইনডেক্স ফান্ড
+
+~ Open Sukanya Samriddhi for {r}
+$1 के लिए सुकन्या समृद्धि खाता खोलें
+$1-এর জন্য সুকন্যা সমৃদ্ধি অ্যাকাউন্ট খুলুন
+
+~ {n}% tax-free, for girls under {n} — great for education and marriage goals\.
+$1% टैक्स-फ़्री, $2 साल से छोटी बेटियों के लिए — पढ़ाई और शादी के लक्ष्य के लिए बढ़िया।
+$1% করমুক্ত, $2 বছরের কম বয়সী মেয়েদের জন্য — পড়াশোনা আর বিয়ের লক্ষ্যে দারুণ।
+
+Open at a post office or bank with her birth certificate
+बेटी के जन्म प्रमाणपत्र के साथ डाकघर या बैंक में खोलें
+মেয়ের জন্ম শংসাপত্র নিয়ে পোস্ট অফিস বা ব্যাংকে খুলুন
+
+~ Deposit {m} to {m} lakh a year for {n} years
+$3 साल तक हर साल $1 से $2 लाख तक जमा करें
+$3 বছর ধরে বছরে $1 থেকে $2 লাখ জমা করুন
+
+~ Matures when she turns {n}
+बेटी के $1 साल की होने पर मैच्योर होता है
+মেয়ের বয়স $1 হলে ম্যাচিওর হয়
+
+~ Start an education fund for {r}
+$1 की पढ़ाई के लिए फ़ंड शुरू करें
+$1-এর পড়াশোনার জন্য ফান্ড শুরু করুন
+
+College costs rise faster than general inflation.
+कॉलेज का ख़र्च आम महँगाई से तेज़ बढ़ता है।
+কলেজের খরচ সাধারণ মূল্যবৃদ্ধির চেয়ে দ্রুত বাড়ে।
+
+~ Estimate the cost in today's money and inflate it at {n}–{n}%
+आज के हिसाब से ख़र्च आँकें और उसमें $1–$2% सालाना महँगाई जोड़ें
+আজকের হিসেবে খরচ ধরুন, তাতে বছরে $1–$2% মূল্যবৃদ্ধি যোগ করুন
+
+~ Use an equity SIP if the goal is {n}\+ years away
+लक्ष्य $1+ साल दूर हो तो इक्विटी SIP चुनें
+লক্ষ্য $1+ বছর দূরে হলে ইক্যুইটি SIP নিন
+
+~ Shift to safer funds {n} years before
+$1 साल पहले पैसा सुरक्षित फ़ंड में ले जाएँ
+$1 বছর আগে টাকা নিরাপদ ফান্ডে সরান
+
+~ Add health cover for {r}
+$1 के लिए हेल्थ कवर जोड़ें
+$1-এর জন্য হেলথ কভার যোগ করুন
+
+~ {r} is not covered by any health policy you added\.
+$1 आपकी जोड़ी किसी भी हेल्थ पॉलिसी में कवर नहीं हैं।
+আপনার যোগ করা কোনো হেলথ পলিসিতে $1 কভার পাচ্ছেন না।
+
+~ {r} is not covered by any health policy you added\. Premiums rise steeply with age, so act soon\.
+$1 आपकी जोड़ी किसी भी हेल्थ पॉलिसी में कवर नहीं हैं। उम्र के साथ प्रीमियम तेज़ी से बढ़ता है, इसलिए जल्दी करें।
+আপনার যোগ করা কোনো হেলথ পলিসিতে $1 কভার পাচ্ছেন না। বয়সের সঙ্গে প্রিমিয়াম দ্রুত বাড়ে, তাই দেরি করবেন না।
+
+Adding them to a family floater is usually cheapest
+फ़ैमिली फ़्लोटर में जोड़ना आमतौर पर सबसे सस्ता पड़ता है
+ফ্যামিলি ফ্লোটারে যোগ করাই সাধারণত সবচেয়ে সস্তা
+
+Look at senior-citizen plans with low co-pay and short waiting periods
+कम को-पे और छोटे वेटिंग पीरियड वाले सीनियर-सिटिज़न प्लान देखें
+কম কো-পে আর ছোট ওয়েটিং পিরিয়ডের সিনিয়র সিটিজেন প্ল্যান দেখুন
+
+~ Secure regular income for {r}
+$1 के लिए नियमित आय का इंतज़ाम करें
+$1-এর জন্য নিয়মিত আয়ের ব্যবস্থা করুন
+
+~ Consider SCSS \(up to {m} lakh\) and POMIS for monthly income
+मासिक आय के लिए SCSS ($1 लाख तक) और POMIS पर विचार करें
+মাসিক আয়ের জন্য SCSS ($1 লাখ পর্যন্ত) আর POMIS ভাবুন
+
+~ Use Form 15H to avoid TDS if income is below taxable limit
+आय टैक्स-सीमा से कम हो तो TDS से बचने के लिए फ़ॉर्म 15H दें
+আয় করযোগ্য সীমার নিচে হলে TDS এড়াতে ফর্ম 15H দিন
+
+Make sure they have their own health cover
+पक्का करें कि उनका अपना हेल्थ कवर हो
+নিশ্চিত করুন ওঁদের নিজস্ব হেলথ কভার আছে
+
+~ Check old vs new tax regime before {n} March
+$1 मार्च से पहले पुरानी और नई टैक्स व्यवस्था की तुलना करें
+$1 মার্চের আগে পুরনো আর নতুন কর ব্যবস্থা মিলিয়ে দেখুন
+
+Most salaried families save more in the new regime — but big HRA or home-loan deductions can flip it.
+ज़्यादातर नौकरीपेशा परिवार नई व्यवस्था में ज़्यादा बचाते हैं — पर बड़ी HRA या होम-लोन छूट से तस्वीर बदल सकती है।
+বেশিরভাগ চাকরিজীবী পরিবার নতুন ব্যবস্থায় বেশি বাঁচান — তবে বড় HRA বা হোম লোনের ছাড় থাকলে হিসেব উল্টে যেতে পারে।
+
+Run your numbers in the income tax calculator
+इनकम टैक्स कैलकुलेटर में अपना हिसाब लगाएँ
+ইনকাম ট্যাক্স ক্যালকুলেটরে নিজের হিসেব কষে নিন
+
+Only invest in 80C if it actually saves tax
+80C में तभी निवेश करें जब सच में टैक्स बचे
+80C-তে তখনই বিনিয়োগ করুন যখন সত্যিই কর বাঁচে
+
+Submit proofs to your employer in Jan–Feb
+जनवरी–फ़रवरी में अपनी कंपनी को निवेश के सबूत जमा करें
+জানুয়ারি–ফেব্রুয়ারিতে অফিসে বিনিয়োগের প্রমাণ জমা দিন
+
+~ Insurance premiums are {n}% of income — review them
+बीमा प्रीमियम आय का $1% है — इन्हें दोबारा देखें
+বিমার প্রিমিয়াম আয়ের $1% — একবার খতিয়ে দেখুন
+
+~ Over {n}% of income on premiums usually means expensive investment-linked policies\.
+आय का $1% से ज़्यादा प्रीमियम में जाना अक्सर महँगी निवेश-वाली पॉलिसियों का संकेत है।
+আয়ের $1%-এর বেশি প্রিমিয়ামে গেলে সাধারণত দামি বিনিয়োগ-যুক্ত পলিসি থাকে।
+
+List each policy's cover versus premium
+हर पॉलिसी का कवर और प्रीमियम साथ रखकर लिखें
+প্রতিটি পলিসির কভার আর প্রিমিয়াম পাশাপাশি লিখুন
+
+Keep term + health; question the rest
+टर्म और हेल्थ रखें; बाकी पर सवाल करें
+টার্ম আর হেলথ রাখুন; বাকিগুলো নিয়ে প্রশ্ন করুন
+
+Buy adequate term cover before changing anything
+कुछ भी बदलने से पहले पर्याप्त टर्म कवर ले लें
+কিছু বদলানোর আগে যথেষ্ট টার্ম কভার নিন
+
+~ Review low-cover policy: {m} a year for {m} lakh cover
+कम कवर वाली पॉलिसी पर दोबारा सोचें: $2 लाख कवर के लिए सालाना $1
+কম কভারের পলিসি নিয়ে ভাবুন: $2 লাখ কভারের জন্য বছরে $1
+
+~ Investment-cum-insurance plans give little cover and usually {n}–{n}% returns\. A term plan gives far more cover for the same premium\.
+निवेश-और-बीमा वाले प्लान में कवर कम और रिटर्न आमतौर पर $1–$2% होता है। उतने ही प्रीमियम में टर्म प्लान कहीं ज़्यादा कवर देता है।
+বিনিয়োগ-আর-বিমা প্ল্যানে কভার কম, রিটার্ন সাধারণত $1–$2%। একই প্রিমিয়ামে টার্ম প্ল্যান অনেক বেশি কভার দেয়।
+
+Check the surrender and paid-up value with the insurer first — do not stop paying in a hurry
+पहले बीमा कंपनी से सरेंडर और पेड-अप वैल्यू पूछें — जल्दबाज़ी में प्रीमियम बंद न करें
+আগে বিমা কোম্পানির কাছে সারেন্ডার আর পেড-আপ মূল্য জেনে নিন — তাড়াহুড়ো করে প্রিমিয়াম বন্ধ করবেন না
+
+If the policy is near maturity, it may be best to continue
+अगर पॉलिसी मैच्योरिटी के क़रीब है, तो जारी रखना ही बेहतर हो सकता है
+পলিসি ম্যাচিওরিটির কাছাকাছি হলে চালিয়ে যাওয়াই ভালো হতে পারে
+
+~ ULIPs have a {n}-year lock-in; review charges after it ends
+ULIP में $1 साल का लॉक-इन होता है; उसके बाद चार्ज दोबारा देखें
+ULIP-এ $1 বছরের লক-ইন; তারপর চার্জ খতিয়ে দেখুন
+
+Keep the policy document in the family folder
+पॉलिसी के काग़ज़ फ़ैमिली फ़ोल्डर में रखें
+পলিসির কাগজ পরিবারের ফোল্ডারে রাখুন
+
+Review once a year
+साल में एक बार दोबारा देखें
+বছরে একবার খতিয়ে দেখুন
+
+Set a retirement target
+रिटायरमेंट का लक्ष्य तय करें
+অবসরের লক্ষ্য ঠিক করুন
+
+Knowing your number makes every SIP feel purposeful.
+अपनी ज़रूरी रक़म पता हो तो हर SIP का मक़सद साफ़ रहता है।
+নিজের দরকারি অঙ্কটা জানা থাকলে প্রতিটি SIP-এর উদ্দেশ্য স্পষ্ট হয়।
+
+Work out your corpus in the retirement calculator
+रिटायरमेंट कैलकुलेटर में अपनी ज़रूरी रक़म निकालें
+অবসর ক্যালকুলেটরে দরকারি অঙ্কটা বের করুন
+
+~ Step up {n}% a year \+ invest half of every raise
+हर साल $1% बढ़ाएँ + हर इन्क्रीमेंट का आधा निवेश करें
+বছরে $1% বাড়ান + প্রতিটি ইনক্রিমেন্টের অর্ধেক বিনিয়োগ করুন
+
+Redirect savings into PPF or SIPs
+बचत को PPF या SIP में लगाएँ
+সঞ্চয় PPF বা SIP-এ সরান
+
+# ---- health score ----
+Family money health score
+परिवार का मनी हेल्थ स्कोर
+পরিবারের মানি হেলথ স্কোর
+
+Six pillars
+छह स्तंभ
+ছয়টি স্তম্ভ
+
+Based on six pillars that financial planners check first. Improve the weakest one to gain the most points.
+उन छह बातों पर आधारित जिन्हें फ़ाइनेंशियल प्लानर सबसे पहले देखते हैं। सबसे कमज़ोर को सुधारें, सबसे ज़्यादा अंक मिलेंगे।
+ফাইনান্সিয়াল প্ল্যানাররা প্রথমে যে ছয়টি বিষয় দেখেন, তার উপর ভিত্তি করে। সবচেয়ে দুর্বলটা ঠিক করলে সবচেয়ে বেশি নম্বর বাড়বে।
+
+Savings rate
+बचत दर
+সঞ্চয়ের হার
+
+Emergency fund
+इमरजेंसी फ़ंड
+ইমার্জেন্সি ফান্ড
+
+Debt load
+कर्ज़ का बोझ
+ধারের বোঝা
+
+Life cover
+लाइफ़ कवर
+লাইফ কভার
+
+Health cover
+हेल्थ कवर
+হেলথ কভার
+
+Investing habit
+निवेश की आदत
+বিনিয়োগের অভ্যাস
+
+Excellent
+बहुत बढ़िया
+দারুণ
+
+Good
+अच्छा
+ভালো
+
+Needs care
+ध्यान चाहिए
+যত্ন দরকার
+
+Tight
+तंग
+টানাটানি
+
+~ {n}% of income left after spending and EMIs · target {n}–{n}%
+ख़र्च और EMI के बाद आय का $1% बचता है · लक्ष्य $2–$3%
+খরচ আর EMI-র পরে আয়ের $1% থাকে · লক্ষ্য $2–$3%
+
+~ -{n}% of income left after spending and EMIs · target {n}–{n}%
+ख़र्च और EMI के बाद आय का -$1% बचता है · लक्ष्य $2–$3%
+খরচ আর EMI-র পরে আয়ের -$1% থাকে · লক্ষ্য $2–$3%
+
+~ {n} months of expenses in easy-access savings · target {n} months
+आसानी से निकलने वाली बचत में $1 महीने का ख़र्च · लक्ष्य $2 महीने
+সহজে তোলা যায় এমন সঞ্চয়ে $1 মাসের খরচ · লক্ষ্য $2 মাস
+
+~ {n}% of income goes to EMIs · target under {n}%, no card debt
+आय का $1% EMI में जाता है · लक्ष्य $2% से कम, कार्ड का कोई कर्ज़ नहीं
+আয়ের $1% EMI-তে যায় · লক্ষ্য $2%-এর কম, কার্ডের কোনো ধার নয়
+
+~ {n}% of income goes to EMIs · costly debt outstanding · target under {n}%, no card debt
+आय का $1% EMI में जाता है · महँगा कर्ज़ बाकी है · लक्ष्य $2% से कम, कार्ड का कोई कर्ज़ नहीं
+আয়ের $1% EMI-তে যায় · দামি ধার বাকি · লক্ষ্য $2%-এর কম, কার্ডের কোনো ধার নয়
+
+~ Life cover is {n}% of {n}× family income · target {n}× yearly income
+लाइफ़ कवर परिवार की आय के $2 गुना का $1% है · लक्ष्य सालाना आय का $3 गुना
+লাইফ কভার পরিবারের আয়ের $2 গুণের $1% · লক্ষ্য বার্ষিক আয়ের $3 গুণ
+
+~ No dependants listed · target {n}× yearly income
+कोई आश्रित नहीं जोड़ा · लक्ष्य सालाना आय का $1 गुना
+কোনো নির্ভরশীল যোগ করা নেই · লক্ষ্য বার্ষিক আয়ের $1 গুণ
+
+~ Family health cover of {m} lakh · target {m} lakh\+ of your own
+परिवार का हेल्थ कवर $1 लाख · लक्ष्य अपना $2 लाख+
+পরিবারের হেলথ কভার $1 লাখ · লক্ষ্য নিজস্ব $2 লাখ+
+
+~ Family health cover of {m} lakh \({m} lakh from employer, counted at half\) · target {m} lakh\+ of your own
+परिवार का हेल्थ कवर $1 लाख ($2 लाख कंपनी से, आधा गिना गया) · लक्ष्य अपना $3 लाख+
+পরিবারের হেলথ কভার $1 লাখ ($2 লাখ অফিস থেকে, অর্ধেক ধরা হয়েছে) · লক্ষ্য নিজস্ব $3 লাখ+
+
+~ {n}% of income invested every month · target {n}–{n}%
+हर महीने आय का $1% निवेश · लक्ष्य $2–$3%
+প্রতি মাসে আয়ের $1% বিনিয়োগ · লক্ষ্য $2–$3%
+
+Monthly picture
+महीने की तस्वीर
+মাসের ছবি
+
+Family income
+परिवार की आय
+পরিবারের আয়
+
+Spending + EMIs
+ख़र्च + EMI
+খরচ + EMI
+
+Left over
+बचा
+বাকি থাকে
+
+Spending by category
+श्रेणी के हिसाब से ख़र्च
+খাত অনুযায়ী খরচ
+
+~ Spending {m}/mo vs income {m}/mo
+ख़र्च $1/माह, आय $2/माह
+খরচ $1/মাস, আয় $2/মাস
+
+~ Spending {m}/mo vs income {m}/mo and EMIs {m}
+ख़र्च $1/माह, आय $2/माह और EMI $3
+খরচ $1/মাস, আয় $2/মাস আর EMI $3
+
+Add your monthly spending to see the breakdown.
+ब्योरा देखने के लिए अपना मासिक ख़र्च जोड़ें।
+হিসেবের ভাগ দেখতে মাসিক খরচ যোগ করুন।
+
+Add your monthly budget in the Health tab to get a daily limit.
+रोज़ की सीमा पाने के लिए सेहत टैब में अपना मासिक बजट जोड़ें।
+দৈনিক সীমা পেতে স্বাস্থ্য ট্যাবে মাসিক বাজেট যোগ করুন।
+
+# ---- rewards ----
+Current streak
+मौजूदा स्ट्रीक
+এখনকার স্ট্রিক
+
+Best streak
+सबसे लंबी स्ट्रीक
+সবচেয়ে বড় স্ট্রিক
+
+~ {n} day
+$1 दिन
+$1 দিন
+
+~ {n} days
+$1 दिन
+$1 দিন
+
+~ Badges · {n}/{n}
+बैज · $1/$2
+ব্যাজ · $1/$2
+
+~ Earned {r}
+$1 को मिला
+$1-এ পেয়েছেন
+
+Milestones
+पड़ाव
+মাইলফলক
+
+Your data, your device
+आपका डेटा, आपका डिवाइस
+আপনার তথ্য, আপনার ডিভাইস
+
+Everything you enter is stored only in this browser. Nothing is sent to Nivesguru.
+आप जो भी भरते हैं, वह सिर्फ़ इसी ब्राउज़र में रहता है। Nivesguru को कुछ नहीं भेजा जाता।
+আপনি যা লেখেন সব শুধু এই ব্রাউজারেই থাকে। Nivesguru-তে কিছুই পাঠানো হয় না।
+
+Download backup
+बैकअप डाउनलोड करें
+ব্যাকআপ ডাউনলোড করুন
+
+Restore backup
+बैकअप वापस लाएँ
+ব্যাকআপ ফিরিয়ে আনুন
+
+Delete all data
+सारा डेटा हटाएँ
+সব তথ্য মুছুন
+
+# levels
+Saver Seed
+बचत का बीज
+সঞ্চয়ের বীজ
+
+Smart Saver
+समझदार बचतकर्ता
+বুদ্ধিমান সঞ্চয়ী
+
+Budget Boss
+बजट बॉस
+বাজেট বস
+
+Planner Pro
+प्लानर प्रो
+প্ল্যানার প্রো
+
+Investor
+निवेशक
+বিনিয়োগকারী
+
+Wealth Builder
+दौलत बनाने वाले
+সম্পদ গড়ার কারিগর
+
+Money Guru
+मनी गुरु
+মানি গুরু
+
+Legend
+लीजेंड
+কিংবদন্তি
+
+# badges
+First step
+पहला कदम
+প্রথম ধাপ
+
+Completed your family money profile
+परिवार की मनी प्रोफ़ाइल पूरी की
+পরিবারের মানি প্রোফাইল সম্পূর্ণ করেছেন
+
+Family team
+फ़ैमिली टीम
+ফ্যামিলি টিম
+
+~ Added {n} or more family members
+परिवार के $1 या ज़्यादा सदस्य जोड़े
+পরিবারের $1 বা তার বেশি সদস্য যোগ করেছেন
+
+Checked in
+चेक-इन किया
+চেক-ইন করেছেন
+
+Ticked your first daily habit
+रोज़ की पहली आदत टिक की
+রোজের প্রথম অভ্যাসে টিক দিয়েছেন
+
+Perfect day
+परफ़ेक्ट दिन
+পারফেক্ট দিন
+
+Completed every habit in a day
+एक दिन में सारी आदतें पूरी कीं
+এক দিনে সব অভ্যাস পূরণ করেছেন
+
+On fire
+जोश में
+জোরকদমে
+
+Week warrior
+हफ़्ते का योद्धा
+সপ্তাহের যোদ্ধা
+
+Habit hero
+आदतों का हीरो
+অভ্যাসের নায়ক
+
+~ {n}-day check-in streak
+$1 दिन लगातार चेक-इन
+টানা $1 দিন চেক-ইন
+
+Penny tracker
+पाई-पाई का हिसाब
+পাই-পয়সার হিসেব
+
+~ Logged {n} expenses
+$1 ख़र्च लिखे
+$1টি খরচ লিখেছেন
+
+Planner
+प्लानर
+প্ল্যানার
+
+Completed your first plan step
+प्लान का पहला कदम पूरा किया
+প্ল্যানের প্রথম ধাপ সম্পূর্ণ করেছেন
+
+Goal getter
+लक्ष्य पाने वाले
+লক্ষ্যভেদী
+
+~ Completed {n} plan steps
+प्लान के $1 कदम पूरे किए
+প্ল্যানের $1টি ধাপ সম্পূর্ণ করেছেন
+
+Safety net
+सुरक्षा जाल
+নিরাপত্তার জাল
+
+~ {n} months of emergency savings
+$1 महीने की इमरजेंसी बचत
+$1 মাসের ইমার্জেন্সি সঞ্চয়
+
+Protected family
+सुरक्षित परिवार
+সুরক্ষিত পরিবার
+
+Health and life cover in place
+हेल्थ और लाइफ़ कवर दोनों मौजूद
+হেলথ আর লাইফ কভার দুটোই আছে
+
+Healthy finances
+सेहतमंद वित्त
+সুস্থ আর্থিক অবস্থা
+
+Excellent finances
+बेहतरीन वित्त
+চমৎকার আর্থিক অবস্থা
+
+~ Money health score of {n}\+
+मनी हेल्थ स्कोर $1+
+মানি হেলথ স্কোর $1+
+
+Curious mind
+जिज्ञासु मन
+কৌতূহলী মন
+
+~ Read {n} money tips
+$1 मनी टिप पढ़े
+$1টি টাকার টিপ পড়েছেন
+
+Investor rank
+निवेशक रैंक
+বিনিয়োগকারীর পদ
+
+~ Reached level {n}
+लेवल $1 तक पहुँचे
+লেভেল $1-এ পৌঁছেছেন
+
+Open book
+खुली किताब
+খোলা বই
+
+Completed every section of your profile
+प्रोफ़ाइल के सारे हिस्से पूरे किए
+প্রোফাইলের সব অংশ সম্পূর্ণ করেছেন
+
+Family safeguard
+परिवार की ढाल
+পরিবারের রক্ষাকবচ
+
+Nominees on every account and policy
+हर खाते और पॉलिसी में नॉमिनी
+প্রতিটি অ্যাকাউন্ট আর পলিসিতে নমিনি
+
+Costly-debt free
+महँगे कर्ज़ से आज़ाद
+দামি ধার থেকে মুক্ত
+
+No credit card or personal loan debt
+क्रेडिट कार्ड या पर्सनल लोन का कोई कर्ज़ नहीं
+ক্রেডিট কার্ড বা পার্সোনাল লোনের কোনো ধার নেই
+
+Policy pro
+पॉलिसी प्रो
+পলিসি প্রো
+
+Every policy has its renewal date
+हर पॉलिसी की रिन्यूअल तारीख़ दर्ज
+প্রতিটি পলিসির রিনিউয়ালের তারিখ দেওয়া আছে
+
+Diversified
+पैसा कई जगह
+বিভিন্ন জায়গায় বিনিয়োগ
+
+~ Investments in {n} or more asset types
+$1 या ज़्यादा तरह के निवेश
+$1 বা তার বেশি ধরনের বিনিয়োগ
+
+Toolkit explorer
+टूलकिट एक्सप्लोरर
+টুলকিট এক্সপ্লোরার
+
+~ Opened all {n} planning tools
+सभी $1 प्लानिंग टूल खोले
+সব $1টি প্ল্যানিং টুল খুলেছেন
+
+Know yourself
+ख़ुद को जानें
+নিজেকে জানুন
+
+Finished the money personality quiz
+मनी पर्सनैलिटी क्विज़ पूरा किया
+মানি পার্সোনালিটি কুইজ শেষ করেছেন
+
+Goal setter
+लक्ष्य तय करने वाले
+লক্ষ্য স্থির করেছেন
+
+~ Added {n} family goals
+परिवार के $1 लक्ष्य जोड़े
+পরিবারের $1টি লক্ষ্য যোগ করেছেন
+
+Strong base
+मज़बूत नींव
+মজবুত ভিত
+
+~ Bottom {n} layers of the pyramid complete
+पिरामिड की नीचे की $1 परतें पूरी
+পিরামিডের নিচের $1টি স্তর সম্পূর্ণ
+
+Pyramid master
+पिरामिड मास्टर
+পিরামিড মাস্টার
+
+Every core layer of the investment pyramid in place
+निवेश पिरामिड की सारी ज़रूरी परतें मौजूद
+বিনিয়োগ পিরামিডের সব মূল স্তর তৈরি
+
+Retirement on track
+रिटायरमेंट सही राह पर
+অবসরের প্রস্তুতি ঠিক পথে
+
+Projected corpus covers your retirement need
+अनुमानित रक़म रिटायरमेंट की ज़रूरत पूरी करती है
+আনুমানিক জমা অবসরের প্রয়োজন মেটায়
+
+Second income
+दूसरी आय
+দ্বিতীয় আয়
+
+A regular income besides salary
+सैलरी के अलावा एक नियमित आय
+বেতনের বাইরে একটা নিয়মিত আয়
+
+# ---- notifications (also used by the service worker) ----
+Notifications
+सूचनाएँ
+বার্তা
+
+Mark all read
+सब पढ़ा हुआ करें
+সব পড়া হয়েছে
+
+All caught up
+सब देख लिया
+সব দেখা হয়ে গেছে
+
+Nothing new. Come back this evening for your check-in.
+कुछ नया नहीं। शाम को चेक-इन के लिए लौटें।
+নতুন কিছু নেই। সন্ধ্যায় চেক-ইনের জন্য ফিরে আসুন।
+
+Notification settings
+सूचना सेटिंग
+বার্তার সেটিং
+
+Smart notifications
+स्मार्ट सूचनाएँ
+স্মার্ট বার্তা
+
+A few helpful nudges through the day — due dates, your streak, budget, rewards within reach and advice from your profile.
+दिन भर में कुछ काम की याद-दिहानियाँ — ड्यू डेट, आपकी स्ट्रीक, बजट, क़रीब के इनाम और प्रोफ़ाइल के हिसाब से सलाह।
+সারাদিনে কয়েকটা কাজের কথা মনে করানো — জমার তারিখ, স্ট্রিক, বাজেট, হাতের কাছের পুরস্কার আর প্রোফাইল-ভিত্তিক পরামর্শ।
+
+Turn on notifications
+सूचनाएँ चालू करें
+বার্তা চালু করুন
+
+Send a test notification
+टेस्ट सूचना भेजें
+পরীক্ষামূলক বার্তা পাঠান
+
+Notify me about
+इनकी सूचना दें
+এগুলোর বার্তা দিন
+
+Evening check-in at
+शाम का चेक-इन
+সন্ধ্যার চেক-ইন
+
+Quiet from
+शांत समय शुरू
+চুপ থাকার সময় শুরু
+
+Quiet until
+शांत समय ख़त्म
+চুপ থাকার সময় শেষ
+
+Due dates (premiums, EMIs, maturities)
+ड्यू डेट (प्रीमियम, EMI, मैच्योरिटी)
+জমার তারিখ (প্রিমিয়াম, EMI, ম্যাচিওরিটি)
+
+Daily check-in & streak
+रोज़ का चेक-इन और स्ट्रीक
+রোজের চেক-ইন আর স্ট্রিক
+
+Spending & budget
+ख़र्च और बजट
+খরচ আর বাজেট
+
+Achievements & rewards
+उपलब्धियाँ और इनाम
+সাফল্য আর পুরস্কার
+
+Recommendations from your profile
+आपकी प्रोफ़ाइल से सलाह
+আপনার প্রোফাইল থেকে পরামর্শ
+
+Profile tips (earn XP)
+प्रोफ़ाइल सुझाव (XP कमाएँ)
+প্রোফাইলের পরামর্শ (XP পান)
+
+Morning money tip
+सुबह का मनी टिप
+সকালের টাকার টিপ
+
+Notifications are blocked for this site. Allow them in your browser settings to get reminders.
+इस साइट की सूचनाएँ बंद हैं। याद-दिहानी पाने के लिए ब्राउज़र सेटिंग में इन्हें चालू करें।
+এই সাইটের বার্তা বন্ধ আছে। মনে করানোর বার্তা পেতে ব্রাউজারের সেটিংয়ে চালু করুন।
+
+Notifications are not supported in this browser.
+इस ब्राउज़र में सूचनाएँ काम नहीं करतीं।
+এই ব্রাউজারে বার্তা চলে না।
+
+Allow notifications in your browser first.
+पहले अपने ब्राउज़र में सूचनाओं की अनुमति दें।
+আগে ব্রাউজারে বার্তার অনুমতি দিন।
+
+Notifications are working.
+सूचनाएँ काम कर रही हैं।
+বার্তা ঠিকঠাক কাজ করছে।
+
+Reminders are on
+याद-दिहानी चालू है
+মনে করানো চালু আছে
+
+We'll nudge you daily to keep your money streak going.
+आपकी स्ट्रीक बनी रहे, इसके लिए हम रोज़ याद दिलाएँगे।
+স্ট্রিক যাতে না ভাঙে, আমরা রোজ মনে করিয়ে দেব।
+
+Nivesguru Money Hub
+Nivesguru मनी हब
+Nivesguru মানি হাব
+
+Your daily money check-in
+आपका रोज़ का मनी चेक-इन
+আপনার রোজের মানি চেক-ইন
+
+~ Keep your {n}-day streak!
+अपनी $1 दिन की स्ट्रीक बनाए रखें!
+টানা $1 দিনের স্ট্রিক ধরে রাখুন!
+
+Tick today's habits and log your spends — it takes a minute.
+आज की आदतें टिक करें और ख़र्च लिखें — बस एक मिनट लगेगा।
+আজকের অভ্যাসে টিক দিন আর খরচ লিখুন — এক মিনিটের কাজ।
+
+~ Due today: {r}
+आज देय: $1
+আজ জমার দিন: $1
+
+~ Due tomorrow: {r}
+कल देय: $1
+কাল জমার দিন: $1
+
+~ In {n} days: {r}
+$1 दिन में: $2
+$1 দিনে: $2
+
+~ {m} is coming back to you\. Plan where to put it\.
+$1 आपके पास वापस आ रहे हैं। सोच लें कि कहाँ लगाना है।
+$1 আপনার কাছে ফিরে আসছে। কোথায় রাখবেন, ভেবে নিন।
+
+~ {m} — keep the balance ready to avoid penalties\.
+$1 — पेनल्टी से बचने के लिए खाते में पैसा तैयार रखें।
+$1 — জরিমানা এড়াতে অ্যাকাউন্টে টাকা তৈরি রাখুন।
+
+~ Don't lose your {n}-day streak 🔥
+अपनी $1 दिन की स्ट्रीक मत तोड़िए 🔥
+টানা $1 দিনের স্ট্রিক ভাঙবেন না 🔥
+
+~ Your {n}-minute money check-in
+आपका $1 मिनट का मनी चेक-इन
+আপনার $1 মিনিটের মানি চেক-ইন
+
+So close to a perfect day
+परफ़ेक्ट दिन बस थोड़ी दूर
+পারফেক্ট দিন একদম কাছে
+
+~ {n} habits left today for a \+{n} XP bonus\.
+आज $1 आदतें बाकी हैं, पूरी करें और +$2 XP बोनस पाएँ।
+আজ আর $1টি অভ্যাস বাকি, শেষ করলে +$2 XP বোনাস।
+
+Try a no-spend evening to get back on track.
+पटरी पर लौटने के लिए आज शाम कुछ ख़र्च न करें।
+ঠিক পথে ফিরতে আজ সন্ধ্যায় কিছু খরচ করবেন না।
+
+~ You can spend {m} more today
+आज आप $1 और ख़र्च कर सकते हैं
+আজ আরও $1 খরচ করতে পারেন
+
+~ That keeps this month within your {m} budget\.
+इससे इस महीने का ख़र्च $1 के बजट में रहेगा।
+তাতে এ মাসের খরচ $1 বাজেটের মধ্যে থাকবে।
+
+~ This month's budget is {n}% used
+इस महीने का $1% बजट ख़र्च हो चुका
+এ মাসের বাজেটের $1% খরচ হয়ে গেছে
+
+Ten days to go — hold back on wants until the 1st.
+दस दिन बाकी हैं — 1 तारीख़ तक शौक़ के ख़र्च रोकें।
+আর দশ দিন — 1 তারিখ পর্যন্ত শখের খরচ থামান।
+
+Salary week: pay yourself first
+सैलरी का हफ़्ता: पहले ख़ुद को दें
+বেতনের সপ্তাহ: আগে নিজেকে দিন
+
+~ Move {m} to savings and SIPs before spending\.
+ख़र्च करने से पहले $1 बचत और SIP में डालें।
+খরচের আগে $1 সঞ্চয় আর SIP-এ সরান।
+
+~ {n} more spends to unlock "Penny tracker"
+"पाई-पाई का हिसाब" बैज के लिए $1 ख़र्च और लिखें
+"পাই-পয়সার হিসেব" ব্যাজের জন্য আরও $1টি খরচ লিখুন
+
+Log today's spends to earn the badge and +50 XP.
+बैज और +50 XP के लिए आज के ख़र्च लिखें।
+ব্যাজ আর +50 XP পেতে আজকের খরচ লিখুন।
+
+One day from a new streak badge
+नए स्ट्रीक बैज से बस एक दिन दूर
+নতুন স্ট্রিক ব্যাজ থেকে মাত্র এক দিন দূরে
+
+~ Check in today to hit {n} days in a row\.
+आज चेक-इन करें और $1 दिन लगातार पूरे करें।
+আজ চেক-ইন করুন, টানা $1 দিন পূর্ণ হবে।
+
+Try another planning tool
+कोई और प्लानिंग टूल आज़माएँ
+আরেকটা প্ল্যানিং টুল চেষ্টা করুন
+
+~ {n} tools left to earn the "Toolkit explorer" badge\.
+"टूलकिट एक्सप्लोरर" बैज के लिए $1 टूल बाकी हैं।
+"টুলকিট এক্সপ্লোরার" ব্যাজের জন্য আর $1টি টুল বাকি।
+
+~ {t}: your next money layer
+$1: आपकी अगली परत
+$1: আপনার পরের স্তর
+
+~ Emergency fund: {n}% done
+इमरजेंसी फ़ंड: $1% पूरा
+ইমার্জেন্সি ফান্ড: $1% সম্পূর্ণ
+
+~ Saving {m} a month fills it in {n} months\.
+हर महीने $1 बचाने पर यह $2 महीने में भर जाएगा।
+মাসে $1 করে বাঁচালে $2 মাসে ভরে যাবে।
+
+~ Retirement: {n}% on track
+रिटायरमेंट: $1% सही राह पर
+অবসর: $1% ঠিক পথে
+
+~ An extra SIP of {m} \(raised 10% a year\) closes the gap\.
+$1 की अतिरिक्त SIP (हर साल 10% बढ़ाकर) से कमी पूरी हो जाएगी।
+$1-এর বাড়তি SIP (বছরে 10% বাড়িয়ে) ঘাটতি মিটিয়ে দেবে।
+
+~ {t} in {n} years
+$2 साल में $1
+$2 বছরে $1
+
+~ Needs about {m} a month in {t}\.
+इसके लिए हर महीने करीब $1 चाहिए, $2 में।
+এর জন্য মাসে প্রায় $1 লাগবে, $2-এ।
+
+Your portfolio has drifted
+आपका पोर्टफ़ोलियो संतुलन से हट गया है
+আপনার পোর্টফোলিও ভারসাম্য হারিয়েছে
+
+~ {t} is {n}% vs {n}% target\. Steer new SIPs to rebalance\.
+$1 $2% है, लक्ष्य $3% है। नई SIP से संतुलन ठीक करें।
+$1 এখন $2%, লক্ষ্য $3%। নতুন SIP দিয়ে ভারসাম্য ফেরান।
+
+Sunday money review
+रविवार का मनी रिव्यू
+রবিবারের টাকার হিসেব
+
+~ Check this week's spending and update any balances — {n} minutes, \+XP\.
+इस हफ़्ते का ख़र्च देखें और बैलेंस अपडेट करें — $1 मिनट, +XP।
+এ সপ্তাহের খরচ দেখুন, ব্যালান্স আপডেট করুন — $1 মিনিট, +XP।
+
+Equity
+इक्विटी
+ইক্যুইটি
+
+Debt
+डेट
+ডেট
+
+Gold
+सोना
+সোনা
+
+Property
+प्रॉपर्टी
+সম্পত্তি
+
+# Goal list link to the goal SIP calculator (p7)
+Try other numbers in the goal SIP calculator
+गोल SIP कैलकुलेटर में दूसरे आँकड़े आज़माएँ
+গোল SIP ক্যালকুলেটরে অন্য সংখ্যা দিয়ে দেখুন
+
+# Monthly report card (p6)
+Share monthly report card
+मासिक रिपोर्ट कार्ड शेयर करें
+মাসিক রিপোর্ট কার্ড শেয়ার করুন
+
+Family money report
+परिवार की मनी रिपोर्ट
+পরিবারের মানি রিপোর্ট
+
+Money health score
+मनी हेल्थ स्कोर
+মানি হেলথ স্কোর
+
+Score trend
+स्कोर का रुझान
+স্কোরের গতিপথ
+
+Spent this month
+इस महीने का ख़र्च
+এই মাসের খরচ
+
+~ {n}% of the monthly budget
+मासिक बजट का $1%
+মাসিক বাজেটের $1%
+
+No spends logged this month
+इस महीने कोई ख़र्च नहीं लिखा गया
+এই মাসে কোনো খরচ লেখা হয়নি
+
+Day streak
+दिन लगातार
+দিন টানা
+
+Level
+लेवल
+লেভেল
+
+Badges
+बैज
+ব্যাজ
+
+Make your family's free money plan:
+अपने परिवार का मुफ़्त मनी प्लान बनाएँ:
+পরিবারের বিনামূল্যের মানি প্ল্যান বানান:
+
+My family money report card from Nivesguru
+Nivesguru से मेरे परिवार का मनी रिपोर्ट कार्ड
+Nivesguru থেকে আমার পরিবারের মানি রিপোর্ট কার্ড
+
+Saved the image. Attach it in WhatsApp or any chat.
+तस्वीर सेव हो गई। इसे WhatsApp या किसी भी चैट में भेजें।
+ছবি সেভ হয়েছে। WhatsApp বা যেকোনো চ্যাটে পাঠান।

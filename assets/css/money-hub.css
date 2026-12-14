@@ -348,3 +348,4 @@ html.hub-sheet-open { overflow: hidden; }
 .hub-insight.bad { background: rgba(255, 59, 48, .10); }
 [data-bs-theme="dark"] .hub-insight.warn { background: rgba(255, 159, 10, .16); }
 [data-bs-theme="dark"] .hub-insight.bad { background: rgba(255, 69, 58, .16); }
+.hub-goal-calc { display: inline-block; margin: .3rem 0 0 .25rem; color: var(--bs-link-color); text-decoration: underline; text-underline-offset: 2px; }

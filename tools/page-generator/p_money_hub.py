@@ -1,4 +1,4 @@
-app_html = '''                        <link rel="stylesheet" href="/assets/css/money-hub.css?v=4">
+app_html = '''                        <link rel="stylesheet" href="/assets/css/money-hub.css?v=5">
                         <div id="hub" class="hub" aria-live="off">
                             <noscript><div class="card hub-card hub-noscript">The Money Hub needs JavaScript. Please enable it to build your family plan.</div></noscript>
                             <div class="hub-loading">Loading your Money Hub…</div>
@@ -117,6 +117,7 @@ faqs = [
 ]
 
 PAGE = dict(
+    alternates=['en', 'hi', 'bn'],
     slug='money-hub',
     title='Family Money Hub: Free Money Health Score & Daily Plan | Nivesguru',
     description='Get your family money health score, a step-by-step savings and insurance plan, and daily money habits with streaks and rewards. Free, private, no sign-up.',
@@ -127,7 +128,7 @@ PAGE = dict(
     basis='Guidance based on common financial-planning rules; limits as applicable for FY 2026-27',
     image='https://nivesguru.in/res/meta/money-hub.png',
     app_html=app_html,
-    scripts=['/assets/js/hub-icons.js?v=3', '/assets/js/hub-core.js?v=3', '/assets/js/hub-tools.js?v=3', '/assets/js/money-hub.js?v=3'],
+    scripts=['/assets/js/hub-icons.js?v=3', '/assets/js/hub-core.js?v=3', '/assets/js/hub-tools.js?v=3', '/assets/js/hub-i18n.js?v=1', '/assets/js/money-hub.js?v=5'],
     script='',
     form='', result='', content=content, faqs=faqs,
 )

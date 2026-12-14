@@ -5,14 +5,14 @@
  * - Money Hub: smart notifications via Periodic Background Sync (where supported) and notification clicks.
  * Bump VERSION whenever cached assets change in a way that must reach users at once.
  */
-const VERSION = 'ng-v3-2026-12-13b';
+const VERSION = 'ng-v3-2026-12-14a';
 const STATIC = VERSION + '-static';
 const PAGES = VERSION + '-pages';
 const CORE = [
     '/',
     '/offline.html',
-    '/assets/css/theme.css?v=3',
-    '/assets/js/theme.js?v=3',
+    '/assets/css/theme.css?v=4',
+    '/assets/js/theme.js?v=4',
     '/assets/vendor/bootstrap.min.css',
     '/assets/vendor/bootstrap.bundle.min.js',
     '/assets/fonts/inter-var.woff2',
@@ -96,6 +96,10 @@ function localDate(d) {
 }
 /* Smart nudges: the page stores a snapshot of the hub in IndexedDB; the same planning code picks the message here. */
 try { importScripts('/assets/js/hub-core.js?v=3', '/assets/js/hub-tools.js?v=3'); } catch (e) { }
+/* Notifications in the language of the hub page the family last used (Hindi and Bengali wording). */
+try { importScripts('/assets/js/hub-i18n.js?v=1', '/assets/js/hub-i18n-hi.js?v=1', '/assets/js/hub-i18n-bn.js?v=1'); } catch (e) { }
+function say(text, lang) { return self.HubL && lang !== 'en' ? self.HubL.tr(text, lang) : text; }
+function hubUrl(lang, hash) { return (lang === 'hi' || lang === 'bn' ? '/' + lang : '') + '/money-hub#' + hash; }
 function idbGet(key) {
     return new Promise((resolve) => {
         const rq = indexedDB.open('ng-hub', 1);
@@ -123,6 +127,7 @@ function idbPut(key, value) {
 async function dailyNudge() {
     const now = new Date(), today = localDate(now);
     const state = await idbGet('state');
+    const lang = (await idbGet('lang')) || 'en';
     if (state && self.HubCore && self.HubTools && state.members && state.members.length) {
         const s = Object.assign(self.HubCore.blank(), state);
         const sent = await idbGet('sent');
@@ -132,8 +137,8 @@ async function dailyNudge() {
         list.push(n.id + '|' + n.slot);
         await idbPut('sent', { date: today, list: list });
         try {
-            await self.registration.showNotification(n.title, {
-                body: n.body, icon: '/android-icon-192x192.png', badge: '/maskable_icon_x96.png', tag: 'ng-nudge', data: { url: '/money-hub#' + (n.go || 'today') }
+            await self.registration.showNotification(say(n.title, lang), {
+                body: say(n.body, lang), icon: '/android-icon-192x192.png', badge: '/maskable_icon_x96.png', tag: 'ng-nudge', data: { url: hubUrl(lang, n.go || 'today') }
             });
         } catch (e) { /* permission withdrawn: the nudge still shows under the bell in the app */ }
         return;
@@ -142,9 +147,9 @@ async function dailyNudge() {
     if (!r || !r.enabled || now.getHours() < r.hour || r.checkedToday === today) return;
     const shown = await self.registration.getNotifications({ tag: 'ng-daily' });
     if (shown.length) return;
-    await self.registration.showNotification(r.streak ? 'Keep your ' + r.streak + '-day streak!' : 'Your daily money check-in', {
-        body: 'Tick today\'s habits and log your spends \u2014 it takes a minute.',
-        icon: '/android-icon-192x192.png', badge: '/maskable_icon_x96.png', tag: 'ng-daily', data: { url: '/money-hub#today' }
+    await self.registration.showNotification(say(r.streak ? 'Keep your ' + r.streak + '-day streak!' : 'Your daily money check-in', lang), {
+        body: say('Tick today\'s habits and log your spends \u2014 it takes a minute.', lang),
+        icon: '/android-icon-192x192.png', badge: '/maskable_icon_x96.png', tag: 'ng-daily', data: { url: hubUrl(lang, 'today') }
     });
 }
 self.addEventListener('periodicsync', (event) => {
@@ -155,7 +160,7 @@ self.addEventListener('notificationclick', (event) => {
     const target = new URL((event.notification.data && event.notification.data.url) || '/money-hub', self.location.origin).href;
     event.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((list) => {
         for (const c of list) {
-            if (new URL(c.url).pathname.replace(/\.html$/, '') === '/money-hub' && 'focus' in c) {
+            if (/^\/((hi|bn)\/)?money-hub$/.test(new URL(c.url).pathname.replace(/\.html$/, '')) && 'focus' in c) {
                 return c.focus().then((w) => (w && w.navigate ? w.navigate(target) : w)).catch(() => c);
             }
         }

@@ -9,11 +9,15 @@ NG_DATE=2026-11-12 python3 build.py p_xirr        # writes ../../xirr-calculator
 python3 inject_links.py && python3 inject_links_2.py   # menu + related links
 python3 ../apply-theme.py && python3 fix_logo.py       # design system + logo
 python3 ../pwa-head.py && python3 ../inject-hub-nav.py # PWA tags + Money Hub nav link
-python3 inject_links_3.py && python3 inject_links_hi.py  # more related links + Hindi menu
+python3 inject_links_3.py && python3 inject_links_4.py  # 80C planner + goal SIP calculator in the menus
+python3 inject_links_hi.py                             # Hindi menu
 python3 ../localize-chrome.py                           # Hindi/Bengali menus, footer and dates on hi/ and bn/ pages
 python3 ../early-calc.py                               # run calculator scripts right after the calculator
 python3 inject_links_r3.py                             # Loans & Tax menu + salary/tax cards on hi/bn home
 python3 ../add-disclaimer.py                           # 'education only, not advice' line above every footer
+python3 ../add-rate-check.py                           # 'current rate, last checked, source' line on small-savings pages (edit each quarter)
+python3 ../fix-lang-menu.py                            # English/हिंदी/বাংলা menu points at the same page in that language
+python3 ../hub-i18n/build.py                           # after adding hi/bn pages or hub strings: rebuild the hub's Hindi/Bengali wording
 ```
 
 ### Hindi and Bengali pages
@@ -33,3 +37,11 @@ python3 ../add-disclaimer.py                           # 'education only, not ad
 - Each `p_*.py` defines `PAGE` with: slug, title, description, h1, form, result, script, content, faqs.
 - Give result elements ids that do not end in `R` next to a field id: sliders get the id `<field>R`.
 - After building, check every number quoted in the article text against the calculator's output.
+
+### Money Hub in Hindi and Bengali
+
+The hub app is written once, in English. `assets/js/hub-i18n.js` swaps its text on `/hi/money-hub` and
+`/bn/money-hub` using the wording in `tools/hub-i18n/strings_*.txt` (three lines per entry: English,
+Hindi, Bengali; `~` lines are patterns, `=` lines are whole sentences with «bold» parts). After changing
+the hub's English text, add the new wording there and run `python3 tools/hub-i18n/build.py`. To find
+missing wording, open the page with `window.HubL = { debug: true }` set first and read `HubL.missing`.

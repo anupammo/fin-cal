@@ -269,6 +269,8 @@ def page(p):
 </html>
 '''
     out = head + body
+    # The old template's link-block titles are h4 straight after h2s; keep the heading order valid.
+    out = re.sub(r'<h4 class="fs-6 ps-3 mt-3">(.*?)</h4>', r'<h2 class="fs-6 ps-3 mt-3">\1</h2>', out)
     with open(f"{REPO}/{prefix}{p['slug']}.html", 'w', encoding='utf-8') as f:
         f.write(out)
     return out
