@@ -143,6 +143,8 @@ Use a made-up family (for example the Sharma family in the test data) for every 
 | 22–27 s | Share report card to WhatsApp | "Share progress with family — never your amounts." |
 | 27–30 s | Logo, "Free · Private · हिंदी · বাংলা" | "Nivesguru. Free and private." |
 
+**Done:** silent 26-second demo videos with burned-in captions, 1080 × 1920, in `docs/video/demo-{en,hi,bn}.mp4`, recorded from the real hub with a made-up family. Play Store takes the promo video as a YouTube link, so upload them to YouTube (unlisted is fine). Add the voice-over from `docs/LAUNCH-COMMS.md` if wanted. To remake them after a UI change, serve the site locally (`npx serve -l 8098 -n .`) and run `node scripts/play-video.cjs`.
+
 ### Keywords to use naturally in the description
 
 family budget, money manager, expense tracker, savings plan, SIP calculator, income tax calculator, PPF calculator,
