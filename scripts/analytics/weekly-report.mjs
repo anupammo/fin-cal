@@ -1,8 +1,9 @@
 #!/usr/bin/env node
 // Weekly growth data for nivesguru.in: pulls Google Analytics 4 and Search Console, writes a report and a KPI row.
 //
-// Runs in GitHub Actions (.github/workflows/analytics.yml) every Monday. The data goes to a PRIVATE repo, never to
-// this public one, and nothing but counts is printed to the (public) Actions log.
+// The weekly automatic run is the Google Apps Script version in tools/analytics-apps-script/ (no GitHub Actions needed;
+// see docs/ANALYTICS-AUTOMATION.md). This Node version gives the same report from any computer with a service-account
+// key. Never commit its output to fin-cal: the repo is public. It prints only counts.
 //
 // Environment:
 //   GOOGLE_SA_KEY    service-account JSON key (Viewer on the GA4 property, user on the Search Console property)
