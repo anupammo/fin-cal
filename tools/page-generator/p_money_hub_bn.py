@@ -1,7 +1,7 @@
 """Family Money Hub in Bengali. The app itself is the same as the English page; hub-i18n.js shows it in Bengali."""
 from p_money_hub import PAGE as EN
 
-app_html = '''                        <link rel="stylesheet" href="/assets/css/money-hub.css?v=5">
+app_html = '''                        <link rel="stylesheet" href="/assets/css/money-hub.css?v=6">
                         <div id="hub" class="hub" aria-live="off">
                             <noscript><div class="card hub-card hub-noscript">মানি হাব চালাতে JavaScript চালু থাকতে হবে। পরিবারের প্ল্যান বানাতে এটি চালু করুন।</div></noscript>
                             <div class="hub-loading">আপনার মানি হাব খুলছে…</div>
@@ -128,7 +128,7 @@ PAGE = dict(
     basis='আর্থিক পরিকল্পনার সাধারণ নিয়মের ভিত্তিতে পরামর্শ; সীমা FY 2026-27 অনুযায়ী',
     image=EN['image'],
     app_html=app_html,
-    scripts=['/assets/js/hub-i18n.js?v=1', '/assets/js/hub-i18n-bn.js?v=1'] + [x for x in EN['scripts'] if 'hub-i18n' not in x],
+    scripts=['/assets/js/hub-i18n.js?v=2', '/assets/js/hub-i18n-bn.js?v=1'] + [x for x in EN['scripts'] if 'hub-i18n' not in x],
     defer=True,   # let the article paint before the hub scripts run (keeps their order)
     script='',
     form='', result='', content=content, faqs=faqs,

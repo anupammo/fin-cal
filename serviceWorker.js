@@ -5,7 +5,7 @@
  * - Money Hub: smart notifications via Periodic Background Sync (where supported) and notification clicks.
  * Bump VERSION whenever cached assets change in a way that must reach users at once.
  */
-const VERSION = 'ng-v3-2026-12-14a';
+const VERSION = 'ng-v3-2026-12-17a';
 const STATIC = VERSION + '-static';
 const PAGES = VERSION + '-pages';
 const CORE = [
@@ -95,9 +95,9 @@ function localDate(d) {
     return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 }
 /* Smart nudges: the page stores a snapshot of the hub in IndexedDB; the same planning code picks the message here. */
-try { importScripts('/assets/js/hub-core.js?v=3', '/assets/js/hub-tools.js?v=3'); } catch (e) { }
+try { importScripts('/assets/js/hub-core.js?v=4', '/assets/js/hub-tools.js?v=4'); } catch (e) { }
 /* Notifications in the language of the hub page the family last used (Hindi and Bengali wording). */
-try { importScripts('/assets/js/hub-i18n.js?v=1', '/assets/js/hub-i18n-hi.js?v=1', '/assets/js/hub-i18n-bn.js?v=1'); } catch (e) { }
+try { importScripts('/assets/js/hub-i18n.js?v=2', '/assets/js/hub-i18n-hi.js?v=1', '/assets/js/hub-i18n-bn.js?v=1'); } catch (e) { }
 function say(text, lang) { return self.HubL && lang !== 'en' ? self.HubL.tr(text, lang) : text; }
 function hubUrl(lang, hash) { return (lang === 'hi' || lang === 'bn' ? '/' + lang : '') + '/money-hub#' + hash; }
 function idbGet(key) {

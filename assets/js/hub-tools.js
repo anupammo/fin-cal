@@ -7,7 +7,9 @@
     var H = root.HubCore || (typeof require !== 'undefined' ? require('./hub-core.js') : null);
     var num = H.num, clamp = H.clamp, kind = H.kind;
 
-    function inr(v) { return (v < 0 ? '−' : '') + '₹' + Math.round(Math.abs(v || 0)).toLocaleString('en-IN'); }
+    var NF_IN = typeof Intl !== 'undefined' && Intl.NumberFormat ? new Intl.NumberFormat('en-IN') : null; // one formatter, reused (toLocaleString builds a new one per call)
+    function grp(n) { return NF_IN ? NF_IN.format(n) : String(n); }
+    function inr(v) { return (v < 0 ? '−' : '') + '₹' + grp(Math.round(Math.abs(v || 0))); }
     function lakh(v) {
         v = v || 0; if (v < 0) return '−' + lakh(-v);
         return v >= 1e7 ? '₹' + (v / 1e7).toFixed(2) + ' crore' : v >= 1e5 ? '₹' + (v / 1e5).toFixed(1) + ' lakh' : inr(v);

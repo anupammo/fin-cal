@@ -18,7 +18,7 @@
     background: linear-gradient(160deg, #2997ff 0%, #0071e3 45%, #0050a8 100%); box-shadow: var(--ng-shadow); }
 .hub-head-main { display: flex; gap: .9rem; align-items: center; flex: 1 1 260px; min-width: 0; }
 .hub-head-main > div:last-child { flex: 1; min-width: 0; }
-.hub-avatar { background: rgba(255,255,255,.16); border-radius: 18px; padding: 6px; display: grid; place-items: center; backdrop-filter: blur(6px); }
+.hub-avatar { background: rgba(255,255,255,.16); border-radius: 18px; padding: 6px; display: grid; place-items: center; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
 .hub-hello { font-weight: 750; font-size: 1.15rem; letter-spacing: -.01em; }
 .hub-sub { font-size: .85rem; opacity: .9; margin-bottom: .4rem; }
 .hub-head .hub-bar { background: rgba(255,255,255,.22); max-width: 320px; }
@@ -40,7 +40,7 @@
 .hub-tab.active { background: var(--ng-surface); color: var(--ng-primary); box-shadow: var(--ng-shadow-sm); }
 @media (max-width: 640px) {
     .hub-tabs { position: fixed; left: .5rem; right: .5rem; bottom: calc(.5rem + env(safe-area-inset-bottom)); top: auto; margin: 0; border-radius: 22px;
-        background: color-mix(in srgb, var(--ng-surface) 88%, transparent); backdrop-filter: saturate(1.6) blur(14px); -webkit-backdrop-filter: saturate(1.6) blur(14px); box-shadow: var(--ng-shadow-lg); }
+        background: var(--ng-surface); background: color-mix(in srgb, var(--ng-surface) 88%, transparent); backdrop-filter: saturate(1.6) blur(14px); -webkit-backdrop-filter: saturate(1.6) blur(14px); box-shadow: var(--ng-shadow-lg); }
     .hub-tab { flex-direction: column; gap: .1rem; font-size: .68rem; padding: .35rem .1rem; border-radius: 16px; }
     .hub-view { padding-bottom: 5.5rem; margin-top: var(--hub-gap); }
     .hub-head-stats { width: 100%; }
@@ -158,7 +158,7 @@
 
 /* toasts + confetti */
 .hub-toasts { position: fixed; z-index: 1080; left: 50%; transform: translateX(-50%); top: 1rem; display: grid; gap: .5rem; width: min(92vw, 380px); pointer-events: none; }
-.hub-toast { display: flex; align-items: center; gap: .7rem; padding: .7rem .9rem; border-radius: 18px; background: color-mix(in srgb, var(--ng-surface) 92%, transparent);
+.hub-toast { display: flex; align-items: center; gap: .7rem; padding: .7rem .9rem; border-radius: 18px; background: var(--ng-surface); background: color-mix(in srgb, var(--ng-surface) 92%, transparent);
     backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid var(--ng-border); box-shadow: var(--ng-shadow-lg); color: var(--ng-text); font-size: .9rem;
     animation: hub-in .35s var(--ng-ease); transition: opacity .4s, transform .4s; }
 .hub-toast.out { opacity: 0; transform: translateY(-10px); }
@@ -226,7 +226,7 @@
 /* bottom sheet editor */
 html.hub-sheet-open { overflow: hidden; }
 .hub-sheet { position: fixed; inset: 0; z-index: 1070; display: flex; align-items: flex-end; justify-content: center; }
-.hub-sheet-bg { position: absolute; inset: 0; background: rgba(8, 12, 30, .45); backdrop-filter: blur(3px); animation: hub-fade .2s; }
+.hub-sheet-bg { position: absolute; inset: 0; background: rgba(8, 12, 30, .45); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); animation: hub-fade .2s; }
 .hub-sheet-card { position: relative; width: min(100%, 640px); max-height: 92vh; overflow-y: auto; background: var(--ng-surface); border-radius: 26px 26px 0 0; padding: 1.25rem 1.25rem calc(1.25rem + env(safe-area-inset-bottom)); box-shadow: var(--ng-shadow-lg); animation: hub-up .28s var(--ng-ease); }
 .hub-sheet-card h2 { font-size: 1.2rem; margin: 0; color: var(--ng-heading); font-weight: 750; }
 @media (min-width: 700px) { .hub-sheet { align-items: center; } .hub-sheet-card { border-radius: 26px; } }
@@ -331,7 +331,7 @@ html.hub-sheet-open { overflow: hidden; }
 .hub-head.card { border-radius: 22px !important; box-shadow: 0 10px 30px rgba(0, 113, 227, .22); }
 .hub-stat { border: 0; background: rgba(255,255,255,.18); min-height: 44px; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
 .hub-stat:active { transform: scale(.96); }
-.hub-tabs { background: color-mix(in srgb, var(--ng-surface) 72%, transparent); border: .5px solid var(--ng-separator, var(--ng-border));
+.hub-tabs { background: var(--ng-surface); background: color-mix(in srgb, var(--ng-surface) 72%, transparent); border: .5px solid var(--ng-separator, var(--ng-border));
     -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); border-radius: 14px; padding: 3px; box-shadow: var(--ng-shadow-sm); }
 .hub-tab { border-radius: 11px; min-height: 44px; font-weight: 500; letter-spacing: -.01em; }
 .hub-tab.active { background: var(--ng-fill-1, var(--ng-surface-2)); color: var(--ng-primary); box-shadow: none; font-weight: 600; }

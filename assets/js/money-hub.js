@@ -21,8 +21,10 @@
     }
 
     /* ---------- helpers ---------- */
+    var NF_IN = typeof Intl !== 'undefined' && Intl.NumberFormat ? new Intl.NumberFormat('en-IN') : null; // one formatter, reused (toLocaleString builds a new one per call)
+    function grp(n) { return NF_IN ? NF_IN.format(n) : String(n); }
     function esc(t) { return String(t == null ? '' : t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-    function inr(v) { return '₹' + Math.round(v || 0).toLocaleString('en-IN'); }
+    function inr(v) { return '₹' + grp(Math.round(v || 0)); }
     function lakh(v) { v = v || 0; if (v < 0) return '−' + lakh(-v); return v >= 1e7 ? '₹' + (v / 1e7).toFixed(2) + ' Cr' : v >= 1e5 ? '₹' + (v / 1e5).toFixed(1) + ' L' : inr(v); }
     function pct(x) { return Math.round(Math.max(0, Math.min(1, x)) * 100); }
     function bar(p, color) { return '<div class="hub-bar"><span style="width:' + pct(p) + '%;' + (color ? 'background:' + color : '') + '"></span></div>'; }
@@ -52,10 +54,14 @@
     }
     function confetti() {
         if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        setTimeout(burst, 60);          // let the tapped screen paint first; the celebration follows
+    }
+    function burst() {
+        var low = (navigator.deviceMemory && navigator.deviceMemory <= 2) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 4);
         var cv = document.createElement('canvas'), ctx = cv.getContext('2d'), W = cv.width = innerWidth, Hh = cv.height = innerHeight;
         cv.className = 'hub-confetti'; document.body.appendChild(cv);
         var cols = ['#2848d6', '#ff8c1a', '#12a150', '#e5397a', '#f2a50c', '#7d97ff'], ps = [];
-        for (var i = 0; i < 140; i++) ps.push({ x: W / 2, y: Hh * 0.35, vx: (Math.random() - 0.5) * 14, vy: Math.random() * -14 - 4, s: 4 + Math.random() * 6, c: cols[i % cols.length], r: Math.random() * 6, vr: (Math.random() - 0.5) * 0.4 });
+        for (var i = 0, n = low ? 60 : 140; i < n; i++) ps.push({ x: W / 2, y: Hh * 0.35, vx: (Math.random() - 0.5) * 14, vy: Math.random() * -14 - 4, s: 4 + Math.random() * 6, c: cols[i % cols.length], r: Math.random() * 6, vr: (Math.random() - 0.5) * 0.4 });
         var t0 = performance.now();
         (function frame(t) {
             ctx.clearRect(0, 0, W, Hh);

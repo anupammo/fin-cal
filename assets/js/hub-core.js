@@ -3,6 +3,8 @@
 (function (root) {
     'use strict';
 
+    var NF_IN = typeof Intl !== 'undefined' && Intl.NumberFormat ? new Intl.NumberFormat('en-IN') : null; // one formatter, reused (toLocaleString builds a new one per call)
+    function grp(n) { return NF_IN ? NF_IN.format(n) : String(n); }
     var KEY = 'ng-hub-v1';
     var EXPENSE_CATS = [
         ['housing', 'Rent / home', 'home'], ['food', 'Food & groceries', 'gift'], ['transport', 'Transport', 'rocket'],
@@ -186,8 +188,8 @@
     function plan(s) {
         var t = totals(s), steps = [];
         var monthlyNeed = t.spend + t.emi;
-        var lakh = function (v) { return v >= 1e7 ? '₹' + (Math.round(v / 1e5) / 100).toLocaleString('en-IN') + ' crore' : '₹' + (Math.round(v / 10000) / 10).toLocaleString('en-IN') + ' lakh'; };
-        var inr = function (v) { return '₹' + Math.round(v).toLocaleString('en-IN'); };
+        var lakh = function (v) { return v >= 1e7 ? '₹' + grp(Math.round(v / 1e5) / 100) + ' crore' : '₹' + grp(Math.round(v / 10000) / 10) + ' lakh'; };
+        var inr = function (v) { return '₹' + grp(Math.round(v)); };
         if (t.healthCover < 500000) steps.push({ id: 'health-cover', icon: 'heart', xp: 200, title: 'Get family health insurance of at least ₹5–10 lakh',
             why: 'One hospital stay can wipe out years of savings. Premiums also qualify for Section 80D (old regime).',
             how: ['Compare family floater plans with no room-rent cap', 'Add a ₹10–25 lakh super top-up for low extra cost', 'Cover parents separately if they are 60+'],

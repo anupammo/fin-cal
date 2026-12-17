@@ -28,10 +28,24 @@
     }
     /* Translate one string. Exact phrase first, then patterns whose %1..%9 are translated again
      * (so "Covers %1" can reuse the word for "Whole family") and $1..$9 are copied as they are. */
+    /* Screens re-render often and repeat the same strings, so finished translations are remembered. */
+    var memo = {}, memoN = 0;
     function tr(text, lang, depth) {
         lang = lang || L.lang;
         if (lang === 'en' || text == null) return text;
         var d = L.dicts[lang]; if (!d) return text;
+        if (!depth) {
+            var mk = lang + '\u0001' + text, mv = memo[mk];
+            if (mv !== undefined) return mv;
+            mv = trOnce(text, lang, 0);
+            if (++memoN > 5000) { memo = {}; memoN = 1; }   // amounts change, so keep the cache bounded
+            memo[mk] = mv;
+            return mv;
+        }
+        return trOnce(text, lang, depth);
+    }
+    function trOnce(text, lang, depth) {
+        var d = L.dicts[lang];
         var s = String(text), lead = s.match(/^\s*/)[0], tail = s.match(/\s*$/)[0], core = s.trim();
         if (!core || !/[A-Za-z]/.test(core)) return s;
         var hit = d.exact[core];

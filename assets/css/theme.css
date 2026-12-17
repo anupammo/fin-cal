@@ -649,7 +649,7 @@ p.lead { font-size: 1.1875rem; line-height: 1.55; }
 .ng-nav .ng-lang { font-size: 1rem; font-weight: 500; }
 .ng-nav .navbar-toggler { min-width: var(--ng-tap); min-height: var(--ng-tap); border: 0; }
 .ng-nav .dropdown-menu, .ng-cmdk-box {
-    background: color-mix(in srgb, var(--ng-surface) 86%, transparent);
+    background: var(--ng-surface); background: color-mix(in srgb, var(--ng-surface) 86%, transparent);
     -webkit-backdrop-filter: var(--ng-material); backdrop-filter: var(--ng-material);
     border: .5px solid var(--ng-separator); border-radius: 16px;
 }
