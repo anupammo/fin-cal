@@ -225,6 +225,9 @@ SCRIPT = r'''        var TX = %(tx)s;
             for (var y = 0; y < years; y++) { for (var k = 0; k < 12; k++) v = v * (1 + i) + m; m *= 1 + step; }
             return v;
         }
+        function big(v) {   // the two small boxes are narrow on phones: ₹1.25 crore, not ₹1,25,00,000
+            return v >= 1e7 ? '₹' + (v / 1e7).toFixed(2) + ' ' + TX.cr : v >= 1e5 ? '₹' + (v / 1e5).toFixed(2) + ' ' + TX.lakh : NG.inr(v);
+        }
         function fill(s, o) { return s.replace(/\{(\w+)\}/g, function (x, k) { return o[k]; }); }
         function calc() {
             var target = NG.val('target'), yrs = Math.max(1, Math.round(NG.val('years'))), infl = NG.val('infl') / 100,
@@ -233,7 +236,7 @@ SCRIPT = r'''        var TX = %(tx)s;
             var flat = gap / fv(1, i, yrs, 0), up = gap / fv(1, i, yrs, step);
             var r100 = function (v) { return Math.ceil(v / 100) * 100; };   // rounded up to ₹100, as the Money Hub does
             NG.setText('sip', NG.inr(r100(flat))); NG.setText('sipstep', NG.inr(r100(up)));
-            NG.setText('fut', NG.inr(goal)); NG.setText('lump', NG.inr(gap / Math.pow(1 + i, yrs * 12)));
+            NG.setText('fut', big(goal)); NG.setText('lump', big(gap / Math.pow(1 + i, yrs * 12)));
             NG.setText('cov', Math.round(goal ? Math.min(1, haveF / goal) * 100 : 0) + '%%');
             document.getElementById('bar1').style.width = (goal ? Math.min(1, haveF / goal) * 100 : 0) + '%%';
             var o = { ret: r, sip: '<b>' + NG.inr(r100(flat)) + '</b>', yrs: yrs, fv: NG.inr(gap), step: Math.round(step * 100), sipstep: '<b>' + NG.inr(r100(up)) + '</b>' };
@@ -285,7 +288,8 @@ def make(lang):
                                         <thead><tr>{th}</tr></thead>
                                         <tbody id="rows"></tbody></table></div>
                                 </details>'''
-    tx = json.dumps({'note': t['note'], 'step': t['note_step'], 'ok': t['note_ok']}, ensure_ascii=False)
+    units = {'en': ('lakh', 'crore'), 'hi': ('लाख', 'करोड़'), 'bn': ('লাখ', 'কোটি')}[lang]
+    tx = json.dumps({'note': t['note'], 'step': t['note_step'], 'ok': t['note_ok'], 'lakh': units[0], 'cr': units[1]}, ensure_ascii=False)
     page = dict(slug='goal-sip-calculator', form=form, result=result, script=SCRIPT % {'tx': tx},
                 content=CONTENT[lang], faqs=FAQS[lang], alternates=['en', 'hi', 'bn'], **META[lang])
     if lang != 'en':

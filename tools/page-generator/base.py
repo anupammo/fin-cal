@@ -21,6 +21,7 @@ def _pieces(lang):
     style = re.sub(r'\s*<!-- Multilingual[^>]*-->', '', style)
     nav_end = tpl.index('</nav>', tpl.index('<nav class="navbar')) + len('</nav>')
     nav = tpl[tpl.index('<body>'):tpl.index('<div class="container', nav_end)]
+    nav = nav.replace('<header id="public-provident-fund-calculator">', '<header id="calculator">')  # bn template kept its PPF anchor
     start = tpl.index('<section class="internal-links') if '<section class="internal-links' in tpl else tpl.index('<footer')
     links_footer = tpl[start:tpl.index('</footer>') + len('</footer>')]
     links_footer = re.sub(r'(&copy;?|©)(\s*)20\d\d', lambda m: m.group(1) + m.group(2) + TODAY[:4], links_footer)

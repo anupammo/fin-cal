@@ -125,10 +125,12 @@ Limits: title 30 characters, short description 80, full description 4,000.
 4. Tools → Lifestyle & goals with two goals. Caption: "The SIP every family goal needs"
 5. Today tab: habits, streak and daily budget. Caption: "Small daily habits, real rewards"
 6. The monthly report card image. Caption: "Share your progress, not your numbers"
-7. Income tax calculator result. Caption: "New vs old tax regime in seconds"
+7. Income tax calculator result. Caption: "New vs old tax regime in seconds" (Bengali has no income tax page, so bn slide 7 shows the PPF calculator: "PPF, FD, SSY: সব হিসাব বাংলায়")
 8. Goal SIP calculator with the ₹1 crore preset. Caption: "How much SIP for ₹1 crore?"
 
 Use a made-up family (for example the Sharma family in the test data) for every screenshot. No real names or amounts.
+
+**Done:** all 24 screenshots (8 slides × en/hi/bn, 1080 × 1920 JPEG) are in `docs/screenshots/play/`. To regenerate after a UI change, serve the site locally (`npx serve -l 8098 -n .`) and run `node scripts/play-screenshots.cjs`.
 
 ### 30-second video (storyboard)
 

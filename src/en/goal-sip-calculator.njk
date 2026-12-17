@@ -300,7 +300,7 @@
     <!-- ng-early-calc -->
     <script src="/calc-core.js"></script>
     <script>
-        var TX = {"note": "At {ret}% a year, {sip} a month for {yrs} years grows to about {fv}.", "step": " If you raise the SIP by {step}% each year, you can start at {sipstep} instead.", "ok": "Your savings already cover this goal. Keep them invested and review once a year."};
+        var TX = {"note": "At {ret}% a year, {sip} a month for {yrs} years grows to about {fv}.", "step": " If you raise the SIP by {step}% each year, you can start at {sipstep} instead.", "ok": "Your savings already cover this goal. Keep them invested and review once a year.", "lakh": "lakh", "cr": "crore"};
         var PRE = { p1: [10000000, 15, 0, 12, 0, 10], p2: [2500000, 15, 8, 12, 0, 10], p3: [20000000, 25, 6, 12, 0, 10], p4: [2000000, 5, 6, 9, 0, 0] };
         function setv(id, v) { var a = document.getElementById(id), b = document.getElementById(id + 'R'); if (a) a.value = v; if (b) b.value = v; }
         (function () {   // ?target=&years=&infl=&ret=&have=&step= (from the Money Hub)
@@ -312,6 +312,9 @@
             for (var y = 0; y < years; y++) { for (var k = 0; k < 12; k++) v = v * (1 + i) + m; m *= 1 + step; }
             return v;
         }
+        function big(v) {   // the two small boxes are narrow on phones: ₹1.25 crore, not ₹1,25,00,000
+            return v >= 1e7 ? '₹' + (v / 1e7).toFixed(2) + ' ' + TX.cr : v >= 1e5 ? '₹' + (v / 1e5).toFixed(2) + ' ' + TX.lakh : NG.inr(v);
+        }
         function fill(s, o) { return s.replace(/\{(\w+)\}/g, function (x, k) { return o[k]; }); }
         function calc() {
             var target = NG.val('target'), yrs = Math.max(1, Math.round(NG.val('years'))), infl = NG.val('infl') / 100,
@@ -320,7 +323,7 @@
             var flat = gap / fv(1, i, yrs, 0), up = gap / fv(1, i, yrs, step);
             var r100 = function (v) { return Math.ceil(v / 100) * 100; };   // rounded up to ₹100, as the Money Hub does
             NG.setText('sip', NG.inr(r100(flat))); NG.setText('sipstep', NG.inr(r100(up)));
-            NG.setText('fut', NG.inr(goal)); NG.setText('lump', NG.inr(gap / Math.pow(1 + i, yrs * 12)));
+            NG.setText('fut', big(goal)); NG.setText('lump', big(gap / Math.pow(1 + i, yrs * 12)));
             NG.setText('cov', Math.round(goal ? Math.min(1, haveF / goal) * 100 : 0) + '%');
             document.getElementById('bar1').style.width = (goal ? Math.min(1, haveF / goal) * 100 : 0) + '%';
             var o = { ret: r, sip: '<b>' + NG.inr(r100(flat)) + '</b>', yrs: yrs, fv: NG.inr(gap), step: Math.round(step * 100), sipstep: '<b>' + NG.inr(r100(up)) + '</b>' };

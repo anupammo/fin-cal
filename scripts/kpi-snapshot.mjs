@@ -6,13 +6,16 @@
 // vs prior-7-day KPIs and APPENDS a dated row to docs/kpi-log.csv so you build
 // a trend line over time.
 //
-//   node scripts/kpi-snapshot.mjs <path-to-Chart.csv>
+//   node scripts/kpi-snapshot.mjs <path-to-Chart.csv> [--visits 812] [--adsense 145] [--note "WhatsApp launch post"]
 //
-// Tracks: clicks/day, impressions/day, CTR, avg position, and WoW deltas.
+// Tracks: clicks/day, impressions/day, CTR, avg position, and WoW deltas. Optional, typed in by hand from
+// GA4 and AdSense for the same 7 days: visits/day (GA4 sessions ÷ 7), AdSense earnings in ₹ for the week, a note.
 
 import { readFileSync, existsSync, appendFileSync, writeFileSync } from "node:fs";
 
 const csvPath = process.argv[2];
+const flag = (k) => { const i = process.argv.indexOf("--" + k); return i > 0 ? process.argv[i + 1] : ""; };
+const extra = [flag("visits"), flag("adsense"), JSON.stringify(flag("note")).replace(/^""$/, "")];
 if (!csvPath || !existsSync(csvPath)) {
   console.error("Usage: node scripts/kpi-snapshot.mjs <path-to-Chart.csv>");
   process.exit(1);
@@ -46,8 +49,8 @@ console.log(`  CTR:             ${last7.ctr.toFixed(2)}%`);
 console.log(`  Avg position:    ${last7.pos.toFixed(1)}   (prev ${prev7.pos.toFixed(1)})`);
 
 const logPath = new URL("../docs/kpi-log.csv", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1");
-const header = "week_ending,clicks_per_day,impr_per_day,ctr_pct,avg_position\n";
+const header = "week_ending,clicks_per_day,impr_per_day,ctr_pct,avg_position,visits_per_day,adsense_inr_week,notes\n";
 if (!existsSync(logPath)) writeFileSync(logPath, header);
-const line = `${asOf},${last7.clicksDay.toFixed(2)},${last7.imprDay.toFixed(0)},${last7.ctr.toFixed(2)},${last7.pos.toFixed(1)}\n`;
+const line = `${asOf},${last7.clicksDay.toFixed(2)},${last7.imprDay.toFixed(0)},${last7.ctr.toFixed(2)},${last7.pos.toFixed(1)},${extra.join(",")}\n`;
 appendFileSync(logPath, line);
 console.log(`\n  → appended to docs/kpi-log.csv`);
