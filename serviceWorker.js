@@ -1,5 +1,5 @@
 /* Nivesguru service worker v2
- * - Pages: network first (always fresh), cached copy when offline, offline.html as last resort.
+ * - Pages: network first (always fresh), cached copy when offline, the offline page as last resort.
  * - Static files (CSS, JS, fonts, images): served from cache, refreshed in the background.
  * - Third-party requests (ads, analytics) are never touched.
  * - Money Hub: smart notifications via Periodic Background Sync (where supported) and notification clicks.
@@ -10,7 +10,7 @@ const STATIC = VERSION + '-static';
 const PAGES = VERSION + '-pages';
 const CORE = [
     '/',
-    '/offline.html',
+    '/offline',
     '/assets/css/theme.css?v=4',
     '/assets/js/theme.js?v=4',
     '/assets/vendor/bootstrap.min.css',
@@ -56,7 +56,7 @@ self.addEventListener('fetch', (event) => {
                     }
                     return res;
                 })
-                .catch(() => caches.match(req).then((hit) => hit || caches.match('/offline.html')))
+                .catch(() => caches.match(req).then((hit) => hit || caches.match('/offline')))
         );
         return;
     }
