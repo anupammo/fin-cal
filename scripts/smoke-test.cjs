@@ -30,7 +30,11 @@ async function head(url, opts) {
   const nf = await head(BASE + '/no-such-page-' + Date.now());
   ok('Unknown URL gives the 404 page', nf.status === 404 && /404/.test(nf.text), String(nf.status));
   const htm = await head(BASE + '/ppf-calculator.html');
-  ok('/ppf-calculator.html redirects to the clean URL', [301, 308].includes(htm.status) && /\/ppf-calculator$/.test(htm.loc || ''), htm.status + ' → ' + htm.loc);
+  // Vercel redirects .html to the clean URL; GitHub Pages serves the page, whose canonical tag names the clean URL.
+  ok('/ppf-calculator.html points to the clean URL',
+    ([301, 308].includes(htm.status) && /\/ppf-calculator$/.test(htm.loc || '')) ||
+    (htm.status === 200 && /<link rel="canonical" href="https:\/\/nivesguru\.in\/ppf-calculator">/.test(htm.text)),
+    htm.status + (htm.loc ? ' → ' + htm.loc : ' (canonical checked)'));
   if (live) {
     const www = await head('https://www.nivesguru.in/ppf-calculator');
     ok('www redirects to nivesguru.in', [301, 307, 308].includes(www.status) && /^https:\/\/nivesguru\.in\/ppf-calculator/.test(www.loc || ''), www.status + ' → ' + www.loc);
@@ -46,7 +50,9 @@ async function head(url, opts) {
   ok('sitemap.xml lists the site', sm.status === 200 && n >= 180, n + ' URLs');
   const sw = await head(BASE + '/serviceWorker.js');
   const swVersion = (sw.text.match(/const VERSION = '([^']+)'/) || [])[1];
-  ok('serviceWorker.js is never cached', sw.status === 200 && (!live || /no-cache|max-age=0/.test(sw.cc)), (swVersion || '?') + ', cache-control: ' + (sw.cc || 'none (fine on a local server)'));
+  // GitHub Pages sends max-age=600 for every file; browsers fetch the service worker script past the HTTP cache anyway.
+  const swMaxAge = Number((sw.cc.match(/max-age=(\d+)/) || [])[1] || 0);
+  ok('serviceWorker.js is cached for 10 minutes at most', sw.status === 200 && (!live || /no-cache/.test(sw.cc) || swMaxAge <= 600), (swVersion || '?') + ', cache-control: ' + (sw.cc || 'none (fine on a local server)'));
   const mf = await head(BASE + '/manifest.json');
   ok('manifest.json is served as JSON', mf.status === 200 && (() => { try { return JSON.parse(mf.text).start_url === '/'; } catch (e) { return false; } })());
 

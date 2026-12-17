@@ -1,14 +1,22 @@
-# Build, verify, and deploy the Eleventy site to GitHub Pages.
+# Publish nivesguru.in on GitHub Pages.
 #
-# CUTOVER NOTE: deployment activates when (a) this lands on `main` and
-# (b) repo Settings → Pages → Source is switched to "GitHub Actions".
-# Until then, pushes to other branches still run the build + URL-contract check.
+# The live site is the committed static files at the repo root (English pages, hi/, bn/, assets…).
+# scripts/build-pages.sh copies only those public files into _site/ (no src/, tools/, scripts/, docs/,
+# notes or config), adds CNAME and .nojekyll, and scripts/check-pages.py checks every internal link,
+# the required files and the service worker's pre-cache list before anything is deployed.
+#
+# GitHub Pages serves clean URLs itself (/ppf-calculator -> ppf-calculator.html), serves 404.html
+# with a 404 status, and redirects www.nivesguru.in to nivesguru.in once both are set up.
+#
+# One-time setup: Settings -> Pages -> Build and deployment -> Source: "GitHub Actions",
+# Custom domain: nivesguru.in, Enforce HTTPS on.
 name: build-deploy
 
 on:
   push:
-    branches: [main, v2026]
+    branches: [main]
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -24,31 +32,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0 # full history — sitemap lastmods come from git
 
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-          cache: npm
+      - name: Assemble public files
+        run: ./scripts/build-pages.sh _site
 
-      - run: npm ci
-
-      - name: Build site
-        run: npm run build
-
-      - name: URL-freeze contract (all 148 URLs, no extras)
-        run: node scripts/assert-urls.mjs --complete
-
-      - name: JSON-LD validity scan (source pages)
-        run: node scripts/scan-jsonld.mjs
+      - name: Check links, required files and service worker
+        run: python3 -I scripts/check-pages.py _site
 
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
 
   deploy:
-    if: github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     environment:
@@ -57,3 +53,21 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # The Eleventy rebuild in src/ is still checked on every push, but it no longer
+  # decides what goes live, so a failure here never blocks a deploy.
+  eleventy-check:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: node scripts/assert-urls.mjs --complete
+      - run: node scripts/scan-jsonld.mjs
