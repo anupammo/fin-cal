@@ -1,0 +1,59 @@
+# Weekly growth data: GA4 + Search Console -> the PRIVATE repo anupammo/nivesguru-data.
+# This repo is public, so its Actions logs are public: the script prints only counts, and all data goes to the private repo.
+#
+# One-time setup (see docs/ANALYTICS-AUTOMATION.md):
+#   Secrets: GOOGLE_SA_KEY (service-account JSON), GA4_PROPERTY_ID (numeric), DATA_REPO_TOKEN (fine-grained token,
+#            Contents: read and write on nivesguru-data only)
+#   Optional variables: GSC_SITE (default sc-domain:nivesguru.in), DATA_REPO (default anupammo/nivesguru-data)
+name: weekly-analytics
+
+on:
+  schedule:
+    - cron: '17 1 * * 1' # Mondays 01:17 UTC (06:47 IST)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: weekly-analytics
+  cancel-in-progress: false
+
+jobs:
+  report:
+    # Never on forks: they have no secrets and must not write anywhere.
+    if: github.repository == 'anupammo/fin-cal'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/analytics
+
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.DATA_REPO || 'anupammo/nivesguru-data' }}
+          token: ${{ secrets.DATA_REPO_TOKEN }}
+          path: analytics-data
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Pull GA4 and Search Console
+        env:
+          GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+          GSC_SITE: ${{ vars.GSC_SITE || 'sc-domain:nivesguru.in' }}
+          DATA_DIR: analytics-data
+        run: node scripts/analytics/weekly-report.mjs
+
+      - name: Save to the private data repo
+        working-directory: analytics-data
+        run: |
+          git config user.name "nivesguru-analytics"
+          git config user.email "nivesguru-analytics@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git commit -q -m "Weekly analytics $(date -u +%F)"
+          git push -q
