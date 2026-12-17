@@ -1,0 +1,2174 @@
+# Family Money Hub: tools, quiz, profile and editors. Same format as strings_core.txt.
+# A line starting with "= " is a whole sentence with bold parts: «…» marks each bold part, in English and in the translations.
+
+# ---- tools list ----
+Planning tools
+प्लानिंग टूल्स
+প্ল্যানিং টুলস
+
+Tools use the details in your profile. The more you add, the sharper they get.
+टूल्स आपकी प्रोफ़ाइल की जानकारी इस्तेमाल करते हैं। जितना ज़्यादा जोड़ेंगे, नतीजे उतने सटीक होंगे।
+টুলগুলো আপনার প্রোফাইলের তথ্য ব্যবহার করে। যত বেশি যোগ করবেন, ফল তত নিখুঁত হবে।
+
+Estimates for planning and learning — not personalised investment advice. Returns are not guaranteed.
+ये अनुमान प्लानिंग और सीखने के लिए हैं — निजी निवेश सलाह नहीं। रिटर्न की कोई गारंटी नहीं।
+এগুলো পরিকল্পনা আর শেখার জন্য আনুমানিক হিসেব — ব্যক্তিগত বিনিয়োগ পরামর্শ নয়। রিটার্নের নিশ্চয়তা নেই।
+
+← All tools
+← सभी टूल्स
+← সব টুল
+
+Recurring income
+नियमित आय
+নিয়মিত আয়
+
+Retirement planner
+रिटायरमेंट प्लानर
+অবসর পরিকল্পনা
+
+Portfolio check
+पोर्टफ़ोलियो जाँच
+পোর্টফোলিও যাচাই
+
+Investment pyramid
+निवेश पिरामिड
+বিনিয়োগ পিরামিড
+
+Lifestyle & goals
+लाइफ़स्टाइल और लक्ष्य
+জীবনযাত্রা ও লক্ষ্য
+
+How big should your safety net be, and how fast can you build it?
+आपका सुरक्षा कवच कितना बड़ा हो, और उसे कितनी जल्दी बना सकते हैं?
+আপনার সুরক্ষার জাল কত বড় হওয়া উচিত, আর কত তাড়াতাড়ি গড়তে পারবেন?
+
+Your income streams and how close you are to money that works for you.
+आपकी आय के ज़रिए, और आप उस पैसे से कितना दूर हैं जो आपके लिए कमाए।
+আপনার আয়ের উৎস, আর এমন টাকা থেকে কত দূরে যা আপনার হয়ে রোজগার করে।
+
+The corpus you need, where you are headed, and the SIP that closes the gap.
+आपको कितनी रक़म चाहिए, आप कहाँ पहुँच रहे हैं, और कमी पूरी करने वाली SIP।
+কত টাকা দরকার, আপনি কোথায় পৌঁছচ্ছেন, আর ঘাটতি মেটানোর SIP।
+
+Your equity–debt–gold mix against the right mix for your age and risk.
+आपका इक्विटी–डेट–सोने का मिश्रण बनाम आपकी उम्र और जोखिम के हिसाब से सही मिश्रण।
+আপনার ইক্যুইটি–ডেট–সোনার মিশ্রণ বনাম বয়স আর ঝুঁকি অনুযায়ী সঠিক মিশ্রণ।
+
+See which layers of a strong money pyramid you have, and which are missing.
+देखें कि मज़बूत मनी पिरामिड की कौन-सी परतें आपके पास हैं और कौन-सी नहीं।
+দেখুন মজবুত টাকার পিরামিডের কোন স্তরগুলো আছে আর কোনগুলো নেই।
+
+Can you upgrade your lifestyle and still reach every family goal?
+क्या आप लाइफ़स्टाइल बेहतर करके भी परिवार के सारे लक्ष्य पूरे कर सकते हैं?
+জীবনযাত্রা উন্নত করেও কি পরিবারের সব লক্ষ্য পূরণ করতে পারবেন?
+
+~ {n}% there
+$1% पूरा
+$1% হয়ে গেছে
+
+~ {n}% on track
+$1% सही राह पर
+$1% ঠিক পথে
+
+~ {n}% on track for age {n}
+$2 की उम्र के लिए $1% सही राह पर
+$2 বছর বয়সের জন্য $1% ঠিক পথে
+
+~ Mix score {n}/{n}
+मिश्रण स्कोर $1/$2
+মিশ্রণ স্কোর $1/$2
+
+~ {n}/{n} layers · {t}
+$1/$2 परतें · $3
+$1/$2 স্তর · $3
+
+~ Financially free · {n}% passive
+आर्थिक आज़ादी · $1% बिना काम की आय
+আর্থিক স্বাধীনতা · $1% কাজ ছাড়া আয়
+
+~ Just starting · {n}% passive
+अभी शुरुआत · $1% बिना काम की आय
+সবে শুরু · $1% কাজ ছাড়া আয়
+
+~ {t} · {n}% passive
+$1 · $2% बिना काम की आय
+$1 · $2% কাজ ছাড়া আয়
+
+~ Investment pyramid: {n} of {n} layers complete
+निवेश पिरामिड: $2 में से $1 परतें पूरी
+বিনিয়োগ পিরামিড: $2টির মধ্যে $1টি স্তর সম্পূর্ণ
+
+# ---- emergency fund tool ----
+Where to keep it
+इसे कहाँ रखें
+কোথায় রাখবেন
+
+I can set aside
+मैं अलग रख सकता/सकती हूँ
+আমি আলাদা রাখতে পারি
+
+per month
+हर महीने
+প্রতি মাসে
+
+~ Target: {m} · {n} months
+लक्ष्य: $1 · $2 महीने
+লক্ষ্য: $1 · $2 মাস
+
+~ {n} months of expenses \({m}/month incl\. EMIs and premiums\)
+$1 महीने का ख़र्च ($2/माह, EMI और प्रीमियम मिलाकर)
+$1 মাসের খরচ ($2/মাস, EMI আর প্রিমিয়াম ধরে)
+
+Six months covers a job change or a medical emergency for most salaried families.
+ज़्यादातर नौकरीपेशा परिवारों के लिए छह महीने का फ़ंड नौकरी बदलने या मेडिकल इमरजेंसी में काफ़ी है।
+বেশিরভাগ চাকরিজীবী পরিবারের জন্য ছয় মাসের ফান্ড চাকরি বদল বা চিকিৎসার জরুরি অবস্থায় যথেষ্ট।
+
+~ Your job is very secure, so {n} months is enough\.
+आपकी नौकरी बहुत सुरक्षित है, इसलिए $1 महीने काफ़ी हैं।
+আপনার চাকরি খুব নিরাপদ, তাই $1 মাসই যথেষ্ট।
+
+~ Your income can vary, so keep a bigger cushion of {n} months\.
+आपकी आय ऊपर-नीचे हो सकती है, इसलिए $1 महीने का बड़ा कुशन रखें।
+আপনার আয় ওঠানামা করতে পারে, তাই $1 মাসের বড় কুশন রাখুন।
+
+Retired? Keep a full year of expenses within easy reach.
+रिटायर हैं? पूरे साल का ख़र्च आसानी से निकलने वाली जगह रखें।
+অবসরপ্রাপ্ত? পুরো বছরের খরচ হাতের কাছে রাখুন।
+
+Set an amount above to see when your fund will be ready.
+ऊपर रक़म चुनें, पता चलेगा कि फ़ंड कब तैयार होगा।
+উপরে টাকার অঙ্ক বাছুন, দেখবেন ফান্ড কবে তৈরি হবে।
+
+Your safety net is complete.
+आपका सुरक्षा कवच तैयार है।
+আপনার সুরক্ষার জাল তৈরি।
+
+Top it up whenever your expenses go up.
+ख़र्च बढ़े तो इसे भी बढ़ाते रहें।
+খরচ বাড়লে এটাও বাড়িয়ে নিন।
+
+= «Your safety net is complete\.» Top it up whenever your expenses go up\.
+«आपका सुरक्षा कवच तैयार है।» ख़र्च बढ़े तो इसे भी बढ़ाते रहें।
+«আপনার সুরক্ষার জাল তৈরি।» খরচ বাড়লে এটাও বাড়িয়ে নিন।
+
+= Saving «{m}/month» closes the {m} gap in «{n} months» — by {r}\.
+हर महीने «$1» बचाने पर $2 की कमी «$3 महीने» में पूरी होगी — $4 तक।
+মাসে «$1» বাঁচালে $2 ঘাটতি মিটবে «$3 মাসে» — $4-এর মধ্যে।
+
+= Saving «{m}/month» closes the {m} gap in «{n} month» — by {r}\.
+हर महीने «$1» बचाने पर $2 की कमी «$3 महीने» में पूरी होगी — $4 तक।
+মাসে «$1» বাঁচালে $2 ঘাটতি মিটবে «$3 মাসে» — $4-এর মধ্যে।
+
+Savings account (instant)
+सेविंग्स खाता (तुरंत)
+সেভিংস অ্যাকাউন্ট (সঙ্গে সঙ্গে)
+
+Sweep-in FD (same day)
+स्वीप-इन FD (उसी दिन)
+সুইপ-ইন FD (সেদিনই)
+
+~ Liquid mutual fund \({n} day\)
+लिक्विड म्यूचुअल फ़ंड ($1 दिन)
+লিকুইড মিউচুয়াল ফান্ড ($1 দিন)
+
+~ {n} month
+$1 महीना
+$1 মাস
+
+~ {n} months
+$1 महीने
+$1 মাস
+
+~ · {n} months
+· $1 महीने
+· $1 মাস
+
+~ {n}% · {n} of {n} months
+$1% · $3 में से $2 महीने
+$1% · $3 মাসের মধ্যে $2
+
+~ Add {m} lakh to reach {n} months
+$2 महीने तक पहुँचने के लिए $1 लाख और जोड़ें
+$2 মাসে পৌঁছতে আরও $1 লাখ যোগ করুন
+
+~ Add {m} lakh to reach {n} months\.
+$2 महीने तक पहुँचने के लिए $1 लाख और जोड़ें।
+$2 মাসে পৌঁছতে আরও $1 লাখ যোগ করুন।
+
+~ Add {m} lakh to reach {n} months →
+$2 महीने तक पहुँचने के लिए $1 लाख और जोड़ें →
+$2 মাসে পৌঁছতে আরও $1 লাখ যোগ করুন →
+
+~ Add {m} to reach {n} months
+$2 महीने तक पहुँचने के लिए $1 और जोड़ें
+$2 মাসে পৌঁছতে আরও $1 যোগ করুন
+
+~ Add {m} to reach {n} months →
+$2 महीने तक पहुँचने के लिए $1 और जोड़ें →
+$2 মাসে পৌঁছতে আরও $1 যোগ করুন →
+
+Done — keep it topped up
+हो गया — इसे भरा रखें
+হয়ে গেছে — ভরা রাখুন
+
+~ {n} months of expenses you can use within a day\.
+$1 महीने का ख़र्च जो एक दिन में निकाल सकें।
+$1 মাসের খরচ যা এক দিনের মধ্যে তুলতে পারেন।
+
+# ---- recurring income tool ----
+~ Your income streams · {m}/month
+आपकी आय के ज़रिए · $1/माह
+আপনার আয়ের উৎস · $1/মাস
+
+~ covers {n}% of your {m} monthly needs
+आपकी $2 की मासिक ज़रूरत का $1% पूरा करती है
+আপনার $2 মাসিক প্রয়োজনের $1% মেটায়
+
+Just starting
+अभी शुरुआत
+সবে শুরু
+
+Side income
+थोड़ी अतिरिक्त आय
+বাড়তি আয়
+
+Quarter way
+एक-चौथाई रास्ता
+সিকি পথ
+
+Half way to freedom
+आज़ादी का आधा रास्ता
+স্বাধীনতার অর্ধেক পথ
+
+Almost free
+लगभग आज़ाद
+প্রায় স্বাধীন
+
+Financially free
+आर्थिक रूप से आज़ाद
+আর্থিকভাবে স্বাধীন
+
+passive
+बिना काम की आय
+কাজ ছাড়া আয়
+
+Passive
+बिना काम की आय
+কাজ ছাড়া আয়
+
+~ {r}'s income
+$1 की आय
+$1-এর আয়
+
+Add family members' income to see your streams.
+आय के ज़रिए देखने के लिए परिवार के सदस्यों की आय जोड़ें।
+আয়ের উৎস দেখতে পরিবারের সদস্যদের আয় যোগ করুন।
+
+One income pays for everything.
+एक ही आय से सारा ख़र्च चलता है।
+একটা আয়েই সব খরচ চলে।
+
+= «One income pays for everything\.» A second stream — rent, interest from SCSS/MIS, or freelance work — protects the family if that income stops\.
+«एक ही आय से सारा ख़र्च चलता है।» दूसरा ज़रिया — किराया, SCSS/MIS का ब्याज या फ़्रीलांस काम — उस आय के रुकने पर परिवार को बचाता है।
+«একটা আয়েই সব খরচ চলে।» দ্বিতীয় উৎস — ভাড়া, SCSS/MIS-এর সুদ বা ফ্রিল্যান্স কাজ — সেই আয় বন্ধ হলে পরিবারকে বাঁচায়।
+
+A second stream — rent, interest from SCSS/MIS, or freelance work — protects the family if that income stops.
+दूसरा ज़रिया — किराया, SCSS/MIS का ब्याज या फ़्रीलांस काम — उस आय के रुकने पर परिवार को बचाता है।
+দ্বিতীয় উৎস — ভাড়া, SCSS/MIS-এর সুদ বা ফ্রিল্যান্স কাজ — সেই আয় বন্ধ হলে পরিবারকে বাঁচায়।
+
+~ One source brings in {n}% of income\. Grow the others to spread the risk\.
+एक ही ज़रिए से $1% आय आती है। जोखिम बाँटने के लिए बाकी ज़रिए बढ़ाएँ।
+একটা উৎস থেকেই $1% আয় আসে। ঝুঁকি ভাগ করতে বাকিগুলো বাড়ান।
+
+= Your investments of {m} could pay about «{m}/month» at a cautious 4% withdrawal rate\.
+4% की सावधान निकासी दर पर आपके $1 के निवेश से हर महीने करीब «$2» मिल सकते हैं।
+4% সাবধানী তোলার হারে আপনার $1 বিনিয়োগ থেকে মাসে প্রায় «$2» পাওয়া যেতে পারে।
+
+= To cover all expenses from investments you would need about «{m}» \(today's money\)\. Every SIP moves this meter\.
+सारा ख़र्च निवेश से चलाने के लिए करीब «$1» चाहिए (आज के हिसाब से)। हर SIP इस मीटर को आगे बढ़ाती है।
+সব খরচ বিনিয়োগ থেকে চালাতে প্রায় «$1» দরকার (আজকের হিসেবে)। প্রতিটি SIP এই মিটার এগিয়ে দেয়।
+
++ Add rent, pension or other income
++ किराया, पेंशन या कोई और आय जोड़ें
++ ভাড়া, পেনশন বা অন্য আয় যোগ করুন
+
+MIS income calculator
+MIS आय कैलकुलेटर
+MIS আয় ক্যালকুলেটর
+
+SCSS pays 8.2% every quarter for senior citizens.
+SCSS वरिष्ठ नागरिकों को हर तिमाही 8.2% देता है।
+SCSS প্রবীণ নাগরিকদের প্রতি ত্রৈমাসিকে 8.2% দেয়।
+
+~ SCSS pays {n}% every quarter for senior citizens\.
+SCSS वरिष्ठ नागरिकों को हर तिमाही $1% देता है।
+SCSS প্রবীণ নাগরিকদের প্রতি ত্রৈমাসিকে $1% দেয়।
+
+# ---- retirement tool ----
+Retire at age
+रिटायरमेंट की उम्र
+অবসরের বয়স
+
+Retirement age
+रिटायरमेंट की उम्र
+অবসরের বয়স
+
+Plan money until age
+इस उम्र तक का प्लान
+এই বয়স পর্যন্ত পরিকল্পনা
+
+Return before retirement
+रिटायरमेंट से पहले रिटर्न
+অবসরের আগে রিটার্ন
+
+Inflation
+महँगाई
+মূল্যবৃদ্ধি
+
+Assumptions
+अनुमान
+অনুমান
+
+~ At {n}, in {n} years
+$1 की उम्र में, $2 साल बाद
+$1 বছর বয়সে, $2 বছর পরে
+
+You are retired
+आप रिटायर हैं
+আপনি অবসর নিয়েছেন
+
+= projected vs «{m}» needed
+अनुमान, जबकि ज़रूरत «$1» की है
+আনুমানিক, যেখানে দরকার «$1»
+
+projected vs
+अनुमान, ज़रूरत
+আনুমানিক, দরকার
+
+needed
+की
+এর
+
+Money lasts until
+पैसा चलेगा
+টাকা চলবে
+
+~ Age {n}\+
+$1+ की उम्र तक
+$1+ বছর পর্যন্ত
+
+~ Age {n}
+$1 की उम्र तक
+$1 বছর পর্যন্ত
+
+~ at {n}% after retiring
+रिटायरमेंट के बाद $1% पर
+অবসরের পরে $1% হারে
+
+~ Expenses at {n}
+$1 की उम्र में ख़र्च
+$1 বছর বয়সে খরচ
+
+~ {m} today, {n}% inflation
+आज $1, $2% महँगाई
+আজ $1, $2% মূল্যবৃদ্ধি
+
+= Close the gap with an extra SIP of «{m}/month» — or start with «{m}» and raise it 10% every year\.
+«$1» की अतिरिक्त SIP से कमी पूरी करें — या «$2» से शुरू करें और हर साल 10% बढ़ाएँ।
+মাসে «$1» বাড়তি SIP দিয়ে ঘাটতি মেটান — বা «$2» দিয়ে শুরু করে প্রতি বছর 10% বাড়ান।
+
+Your path
+आपकी राह
+আপনার পথ
+
+With the extra SIP
+अतिरिक्त SIP के साथ
+বাড়তি SIP-সহ
+
+Retirement corpus projection
+रिटायरमेंट रक़म का अनुमान
+অবসরের তহবিলের অনুমান
+
+Tell us your job type
+अपनी नौकरी का प्रकार बताएँ
+আপনার কাজের ধরন জানান
+
+for a sharper target.
+— लक्ष्य और सटीक होगा।
+— লক্ষ্য আরও নিখুঁত হবে।
+
+Detailed retirement calculator
+विस्तृत रिटायरमेंट कैलकुलेटर
+বিস্তারিত অবসর ক্যালকুলেটর
+
+Step-up SIP calculator
+स्टेप-अप SIP कैलकुलेटर
+স্টেপ-আপ SIP ক্যালকুলেটর
+
+Retirement calculator
+रिटायरमेंट कैलकुलेटर
+অবসর ক্যালকুলেটর
+
+Monthly expenses (today's money)
+मासिक ख़र्च (आज के हिसाब से)
+মাসিক খরচ (আজকের হিসেবে)
+
+# ---- portfolio tool ----
+Mix score
+मिश्रण स्कोर
+মিশ্রণ স্কোর
+
+~ in financial investments \+ {m} property
+वित्तीय निवेश में + $1 प्रॉपर्टी
+আর্থিক বিনিয়োগে + $1 সম্পত্তি
+
+in financial investments
+वित्तीय निवेश में
+আর্থিক বিনিয়োগে
+
+~ Risk profile: {t}
+जोखिम प्रोफ़ाइल: $1
+ঝুঁকির ধরন: $1
+
+Take the risk quiz →
+जोखिम क्विज़ दें →
+ঝুঁকির কুইজ দিন →
+
+Now vs the right mix for you
+अभी बनाम आपके लिए सही मिश्रण
+এখন বনাম আপনার জন্য সঠিক মিশ্রণ
+
+Debt / fixed income
+डेट / फ़िक्स्ड इनकम
+ডেট / স্থির আয়
+
+~ Equity {n}%
+इक्विटी $1%
+ইক্যুইটি $1%
+
+~ Debt / fixed income {n}%
+डेट / फ़िक्स्ड इनकम $1%
+ডেট / স্থির আয় $1%
+
+~ Gold {n}%
+सोना $1%
+সোনা $1%
+
+~ Property {n}%
+प्रॉपर्टी $1%
+সম্পত্তি $1%
+
+~ Target {n}%
+लक्ष्य $1%
+লক্ষ্য $1%
+
+~ target {n}%
+लक्ष्य $1%
+লক্ষ্য $1%
+
+= Add about «{m}» to equity\. Point new SIPs here first — no need to sell anything\.
+इक्विटी में करीब «$1» और लगाएँ। नई SIP पहले यहीं करें — कुछ बेचने की ज़रूरत नहीं।
+ইক্যুইটিতে আরও প্রায় «$1» দিন। নতুন SIP আগে এখানেই — কিছু বেচার দরকার নেই।
+
+= Add about «{m}» to gold\. Point new SIPs here first — no need to sell anything\.
+सोने में करीब «$1» और लगाएँ। नई SIP पहले यहीं करें — कुछ बेचने की ज़रूरत नहीं।
+সোনায় আরও প্রায় «$1» দিন। নতুন SIP আগে এখানেই — কিছু বেচার দরকার নেই।
+
+= Add about «{m}» to debt / fixed income\. Point new SIPs here first — no need to sell anything\.
+डेट / फ़िक्स्ड इनकम में करीब «$1» और लगाएँ। नई SIP पहले यहीं करें — कुछ बेचने की ज़रूरत नहीं।
+ডেট / স্থির আয়ে আরও প্রায় «$1» দিন। নতুন SIP আগে এখানেই — কিছু বেচার দরকার নেই।
+
+= You have about «{m}» more than needed in debt / fixed income\. Pause new money here and let other parts catch up\.
+डेट / फ़िक्स्ड इनकम में ज़रूरत से करीब «$1» ज़्यादा है। यहाँ नया पैसा रोकें, बाकी हिस्सों को बराबर आने दें।
+ডেট / স্থির আয়ে দরকারের চেয়ে প্রায় «$1» বেশি আছে। এখানে নতুন টাকা থামান, বাকিগুলোকে ধরতে দিন।
+
+= You have about «{m}» more than needed in equity\. Pause new money here and let other parts catch up\.
+इक्विटी में ज़रूरत से करीब «$1» ज़्यादा है। यहाँ नया पैसा रोकें, बाकी हिस्सों को बराबर आने दें।
+ইক্যুইটিতে দরকারের চেয়ে প্রায় «$1» বেশি আছে। এখানে নতুন টাকা থামান, বাকিগুলোকে ধরতে দিন।
+
+= You have about «{m}» more than needed in gold\. Pause new money here and let other parts catch up\.
+सोने में ज़रूरत से करीब «$1» ज़्यादा है। यहाँ नया पैसा रोकें, बाकी हिस्सों को बराबर आने दें।
+সোনায় দরকারের চেয়ে প্রায় «$1» বেশি আছে। এখানে নতুন টাকা থামান, বাকিগুলোকে ধরতে দিন।
+
+Expected return now
+अभी अनुमानित रिटर्न
+এখন আনুমানিক রিটার্ন
+
+With the target mix
+लक्ष्य वाले मिश्रण से
+লক্ষ্যের মিশ্রণে
+
+a year, long term
+सालाना, लंबी अवधि में
+বছরে, দীর্ঘ মেয়াদে
+
+~ Target: equity {n}% \(age and risk based\), gold 10%, rest in debt \(EPF, PPF, FDs, debt funds\)\. Rebalance once a year, not every month\.
+लक्ष्य: इक्विटी $1% (उम्र और जोखिम के हिसाब से), सोना 10%, बाकी डेट में (EPF, PPF, FD, डेट फ़ंड)। साल में एक बार संतुलन ठीक करें, हर महीने नहीं।
+লক্ষ্য: ইক্যুইটি $1% (বয়স আর ঝুঁকি অনুযায়ী), সোনা 10%, বাকিটা ডেটে (EPF, PPF, FD, ডেট ফান্ড)। বছরে একবার ভারসাম্য ঠিক করুন, প্রতি মাসে নয়।
+
+~ Crypto is {n}% of your investments\. Keep it under {n}%\.
+क्रिप्टो आपके निवेश का $1% है। इसे $2% से कम रखें।
+ক্রিপ্টো আপনার বিনিয়োগের $1%। এটা $2%-এর নিচে রাখুন।
+
+Most of your wealth is in property, which is hard to sell quickly. Build your financial investments too.
+आपकी ज़्यादातर दौलत प्रॉपर्टी में है, जिसे जल्दी बेचना मुश्किल है। वित्तीय निवेश भी बढ़ाएँ।
+আপনার বেশিরভাগ সম্পদ সম্পত্তিতে, যা তাড়াতাড়ি বেচা কঠিন। আর্থিক বিনিয়োগও বাড়ান।
+
+Satellite bets are over 25% of your investments. Keep them to 10–15%.
+जोखिम वाले दाँव आपके निवेश के 25% से ज़्यादा हैं। इन्हें 10–15% तक रखें।
+ঝুঁকির বাজি আপনার বিনিয়োগের 25%-এর বেশি। এগুলো 10–15%-এ রাখুন।
+
+Add your investments (mutual funds, EPF, PPF, gold…) in your profile to check your mix.
+मिश्रण जाँचने के लिए प्रोफ़ाइल में अपने निवेश जोड़ें (म्यूचुअल फ़ंड, EPF, PPF, सोना…)।
+মিশ্রণ যাচাই করতে প্রোফাইলে বিনিয়োগ যোগ করুন (মিউচুয়াল ফান্ড, EPF, PPF, সোনা…)।
+
+Add investments to check
+जाँचने के लिए निवेश जोड़ें
+যাচাই করতে বিনিয়োগ যোগ করুন
+
+A market fall of 30–40% would hit your plan hard, especially near a goal.
+बाज़ार में 30–40% की गिरावट आपके प्लान को बड़ा झटका देगी, ख़ासकर लक्ष्य के क़रीब।
+বাজার 30–40% পড়লে পরিকল্পনায় বড় ধাক্কা লাগবে, বিশেষ করে লক্ষ্যের কাছাকাছি।
+
+For long goals, too little equity means your money may not beat inflation.
+लंबे लक्ष्यों के लिए बहुत कम इक्विटी का मतलब — पैसा महँगाई से पीछे रह सकता है।
+দীর্ঘ লক্ষ্যে খুব কম ইক্যুইটি মানে টাকা মূল্যবৃদ্ধির সঙ্গে পাল্লা দিতে না-ও পারে।
+
+Gold protects in a crisis but grows slower than equity over the long run.
+संकट में सोना बचाता है, पर लंबे समय में इक्विटी से धीरे बढ़ता है।
+সংকটে সোনা বাঁচায়, তবে দীর্ঘ মেয়াদে ইক্যুইটির চেয়ে ধীরে বাড়ে।
+
+Increase equity gradually, not in one go
+इक्विटी धीरे-धीरे बढ़ाएँ, एक साथ नहीं
+ইক্যুইটি ধীরে ধীরে বাড়ান, একবারে নয়
+
+Put new SIPs into a Nifty 50 or flexi-cap index fund
+नई SIP निफ़्टी 50 या फ़्लेक्सी-कैप इंडेक्स फ़ंड में करें
+নতুন SIP নিফটি 50 বা ফ্লেক্সি-ক্যাপ ইনডেক্স ফান্ডে করুন
+
+~ Put new SIPs into a Nifty {n} or flexi-cap index fund
+नई SIP निफ़्टी $1 या फ़्लेक्सी-कैप इंडेक्स फ़ंड में करें
+নতুন SIP নিফটি $1 বা ফ্লেক্সি-ক্যাপ ইনডেক্স ফান্ডে করুন
+
+~ Keep FDs/PPF for goals under {n} years
+$1 साल से कम के लक्ष्यों के लिए FD/PPF रखें
+$1 বছরের কম লক্ষ্যের জন্য FD/PPF রাখুন
+
+Move money for goals within 3 years out of equity
+3 साल के अंदर के लक्ष्यों का पैसा इक्विटी से निकालें
+3 বছরের মধ্যের লক্ষ্যের টাকা ইক্যুইটি থেকে সরান
+
+Direct new money to PPF, EPF/VPF or debt funds
+नया पैसा PPF, EPF/VPF या डेट फ़ंड में लगाएँ
+নতুন টাকা PPF, EPF/VPF বা ডেট ফান্ডে দিন
+
+Pause new gold buying
+नया सोना ख़रीदना रोकें
+নতুন সোনা কেনা থামান
+
+Prefer gold ETFs or gold funds over jewellery for investing
+निवेश के लिए गहनों की जगह गोल्ड ETF या गोल्ड फ़ंड चुनें
+বিনিয়োগে গয়নার বদলে গোল্ড ETF বা গোল্ড ফান্ড নিন
+
+~ Lower risk: equity is {n}% of investments — keep it near 10%
+जोखिम घटाएँ: इक्विटी निवेश का $1% है — इसे 10% के आसपास रखें
+ঝুঁকি কমান: ইক্যুইটি বিনিয়োগের $1% — 10%-এর কাছাকাছি রাখুন
+
+~ Gold is {n}% of investments — keep it near 10%
+सोना निवेश का $1% है — इसे 10% के आसपास रखें
+সোনা বিনিয়োগের $1% — 10%-এর কাছাকাছি রাখুন
+
+# ---- pyramid tool ----
+Build from the bottom up: each layer protects the ones above it. Satellite bets are optional — many wealthy families never need them.
+नीचे से ऊपर बनाएँ: हर परत ऊपर वाली को बचाती है। जोखिम वाले दाँव ज़रूरी नहीं — कई अमीर परिवारों को इनकी कभी ज़रूरत नहीं पड़ती।
+নিচ থেকে উপরে গড়ুন: প্রতিটি স্তর উপরেরটাকে রক্ষা করে। ঝুঁকির বাজি ঐচ্ছিক — অনেক ধনী পরিবারের কখনও দরকার হয় না।
+
+~ {n} of {n} core layers in place
+$2 में से $1 ज़रूरी परतें मौजूद
+$2টির মধ্যে $1টি মূল স্তর তৈরি
+
+Foundation builder
+नींव बनाने वाले
+ভিত গড়ার কারিগর
+
+Protector
+रक्षक
+রক্ষক
+
+Steady saver
+नियमित बचत करने वाले
+নিয়মিত সঞ্চয়ী
+
+Wealth grower
+दौलत बढ़ाने वाले
+সম্পদ বাড়ানোর কারিগর
+
+Your investor stage
+निवेशक के रूप में आपका पड़ाव
+বিনিয়োগকারী হিসেবে আপনার ধাপ
+
+Health insurance
+हेल्थ इंश्योरेंस
+হেলথ ইনসিওরেন্স
+
+Term life cover
+टर्म लाइफ़ कवर
+টার্ম লাইফ কভার
+
+No costly debt
+कोई महँगा कर्ज़ नहीं
+দামি ধার নেই
+
+Safe long-term savings
+सुरक्षित लंबी बचत
+নিরাপদ দীর্ঘমেয়াদি সঞ্চয়
+
+Core growth (equity funds)
+मुख्य बढ़त (इक्विटी फ़ंड)
+মূল বৃদ্ধি (ইক্যুইটি ফান্ড)
+
+Gold as a cushion
+कुशन के रूप में सोना
+কুশন হিসেবে সোনা
+
+Satellite bets (optional)
+जोखिम वाले दाँव (वैकल्पिक)
+ঝুঁকির বাজি (ঐচ্ছিক)
+
+Missing
+नहीं है
+নেই
+
+At least ₹10 lakh of family cover of your own, not only from the employer.
+कम से कम ₹10 लाख का अपना फ़ैमिली कवर, सिर्फ़ कंपनी वाला नहीं।
+অন্তত ₹10 লাখের নিজস্ব ফ্যামিলি কভার, শুধু অফিসেরটা নয়।
+
+~ At least {m} lakh of family cover of your own, not only from the employer\.
+कम से कम $1 लाख का अपना फ़ैमिली कवर, सिर्फ़ कंपनी वाला नहीं।
+অন্তত $1 লাখের নিজস্ব ফ্যামিলি কভার, শুধু অফিসেরটা নয়।
+
+~ {n}× yearly income, so the family is safe if an earner is gone\.
+सालाना आय का $1 गुना, ताकि कमाने वाले के न रहने पर परिवार सुरक्षित रहे।
+বার্ষিক আয়ের $1 গুণ, যাতে রোজগেরে না থাকলেও পরিবার নিরাপদ থাকে।
+
+No one depends on your income, so not needed now.
+आपकी आय पर कोई निर्भर नहीं, इसलिए अभी ज़रूरी नहीं।
+আপনার আয়ের উপর কেউ নির্ভর করেন না, তাই এখন দরকার নেই।
+
+~ No credit card dues, personal loans or BNPL\. Clearing {n}% interest beats any investment\.
+क्रेडिट कार्ड बकाया, पर्सनल लोन या BNPL नहीं। $1% ब्याज वाला कर्ज़ चुकाना किसी भी निवेश से बेहतर है।
+ক্রেডিট কার্ডের বকেয়া, পার্সোনাল লোন বা BNPL নেই। $1% সুদের ধার শোধ করা যেকোনো বিনিয়োগের চেয়ে ভালো।
+
+EPF, PPF, NPS and Sukanya: tax-friendly, guaranteed or low-risk building blocks.
+EPF, PPF, NPS और सुकन्या: टैक्स बचाने वाली, गारंटी या कम जोखिम वाली ईंटें।
+EPF, PPF, NPS আর সুকন্যা: কর-বান্ধব, নিশ্চিত বা কম ঝুঁকির ইট।
+
+~ Index or flexi-cap fund SIPs: around {n}% of investments at your age and comfort with risk\.
+इंडेक्स या फ़्लेक्सी-कैप फ़ंड की SIP: आपकी उम्र और जोखिम सहने की क्षमता पर निवेश का करीब $1%।
+ইনডেক্স বা ফ্লেক্সি-ক্যাপ ফান্ডের SIP: আপনার বয়স আর ঝুঁকি নেওয়ার ক্ষমতায় বিনিয়োগের প্রায় $1%।
+
+~ {n}–{n}% in gold ETFs or gold funds protects you when markets fall\.
+गोल्ड ETF या गोल्ड फ़ंड में $1–$2% रखना बाज़ार गिरने पर बचाता है।
+গোল্ড ETF বা গোল্ড ফান্ডে $1–$2% রাখলে বাজার পড়লে রক্ষা পান।
+
+~ Direct stocks, property investing or crypto\. Only after the layers below are solid, and under {n}–{n}%\.
+सीधे शेयर, प्रॉपर्टी में निवेश या क्रिप्टो। तभी, जब नीचे की परतें मज़बूत हों, और $1–$2% से कम।
+সরাসরি শেয়ার, সম্পত্তিতে বিনিয়োগ বা ক্রিপ্টো। শুধু নিচের স্তরগুলো মজবুত হলে, আর $1–$2%-এর নিচে।
+
+~ Start PPF or VPF, or open NPS for extra tax savings →
+PPF या VPF शुरू करें, या अतिरिक्त टैक्स बचत के लिए NPS खोलें →
+PPF বা VPF শুরু করুন, বা বাড়তি কর বাঁচাতে NPS খুলুন →
+
+Start PPF or VPF, or open NPS for extra tax savings.
+PPF या VPF शुरू करें, या अतिरिक्त टैक्स बचत के लिए NPS खोलें।
+PPF বা VPF শুরু করুন, বা বাড়তি কর বাঁচাতে NPS খুলুন।
+
+Start or raise a monthly index-fund SIP →
+इंडेक्स फ़ंड की मासिक SIP शुरू करें या बढ़ाएँ →
+ইনডেক্স ফান্ডের মাসিক SIP শুরু করুন বা বাড়ান →
+
+Add a gold ETF or gold fund SIP →
+गोल्ड ETF या गोल्ड फ़ंड की SIP जोड़ें →
+গোল্ড ETF বা গোল্ড ফান্ডের SIP যোগ করুন →
+
+Buy or top up a family floater (a super top-up is cheap) →
+फ़ैमिली फ़्लोटर लें या बढ़ाएँ (सुपर टॉप-अप सस्ता पड़ता है) →
+ফ্যামিলি ফ্লোটার নিন বা বাড়ান (সুপার টপ-আপ সস্তা) →
+
+Buy or top up a family floater (a super top-up is cheap).
+फ़ैमिली फ़्लोटर लें या बढ़ाएँ (सुपर टॉप-अप सस्ता पड़ता है)।
+ফ্যামিলি ফ্লোটার নিন বা বাড়ান (সুপার টপ-আপ সস্তা)।
+
+~ Get term cover of about {m} lakh →
+करीब $1 लाख का टर्म कवर लें →
+প্রায় $1 লাখের টার্ম কভার নিন →
+
+~ Get term cover of about {m} crore →
+करीब $1 करोड़ का टर्म कवर लें →
+প্রায় $1 কোটির টার্ম কভার নিন →
+
+~ Get term cover of about {m} lakh\.
+करीब $1 लाख का टर्म कवर लें।
+প্রায় $1 লাখের টার্ম কভার নিন।
+
+~ Get term cover of about {m} crore\.
+करीब $1 करोड़ का टर्म कवर लें।
+প্রায় $1 কোটির টার্ম কভার নিন।
+
+~ Clear {m} of costly debt first →
+पहले $1 का महँगा कर्ज़ चुकाएँ →
+আগে $1 দামি ধার শোধ করুন →
+
+~ Clear {m} of costly debt first\.
+पहले $1 का महँगा कर्ज़ चुकाएँ।
+আগে $1 দামি ধার শোধ করুন।
+
+= «Upside-down pyramid:» you have market investments but the safety layers at the bottom are missing\. One emergency could force you to sell at a loss — build the base first\.
+«उल्टा पिरामिड:» आपके पास बाज़ार वाले निवेश हैं, पर नीचे की सुरक्षा परतें नहीं। एक इमरजेंसी में घाटे पर बेचना पड़ सकता है — पहले नींव बनाएँ।
+«উল্টো পিরামিড:» বাজারের বিনিয়োগ আছে, কিন্তু নিচের সুরক্ষার স্তর নেই। একটা জরুরি অবস্থায় লোকসানে বেচতে হতে পারে — আগে ভিত গড়ুন।
+
+# ---- lifestyle & goals tool ----
+Upgrade my lifestyle by
+मेरी लाइफ़स्टाइल इतनी बेहतर करें
+জীবনযাত্রা এতটা উন্নত করব
+
+Expected yearly income growth
+आय में सालाना अनुमानित बढ़त
+আয়ের আনুমানিক বার্ষিক বৃদ্ধি
+
+Raise my SIP every year by
+हर साल मेरी SIP इतनी बढ़ाएँ
+প্রতি বছর SIP এতটা বাড়াব
+
+= You can afford a «{n}% better lifestyle» and still save {n}% of income\. You could go up to about «{n}%» while keeping a 20% savings rate\.
+आप «$1% बेहतर लाइफ़स्टाइल» अपना सकते हैं और फिर भी आय का $2% बचा सकते हैं। 20% बचत दर रखते हुए करीब «$3%» तक जा सकते हैं।
+আপনি «$1% উন্নত জীবনযাত্রা» বেছে নিয়েও আয়ের $2% বাঁচাতে পারবেন। 20% সঞ্চয়ের হার রেখে প্রায় «$3%» পর্যন্ত যেতে পারেন।
+
+= This upgrade would leave only {n}% for savings\. Keep it to about «{n}%» to protect a 20% savings rate\.
+इस बदलाव से बचत के लिए सिर्फ़ $1% बचेगा। 20% बचत दर बचाने के लिए इसे करीब «$2%» तक रखें।
+এই বদলে সঞ্চয়ের জন্য থাকবে মাত্র $1%। 20% সঞ্চয়ের হার বাঁচাতে এটা প্রায় «$2%»-এ রাখুন।
+
+~ Loans with EMIs of {m}/month end within this time — that money can fund the upgrade or your SIPs\.
+$1/माह की EMI वाले लोन इस दौरान ख़त्म हो जाएँगे — वह पैसा बदलाव या SIP में लग सकता है।
+$1/মাস EMI-র লোন এই সময়ের মধ্যে শেষ হবে — সেই টাকা বদলে বা SIP-এ লাগাতে পারেন।
+
+Plan upgrades and goals
+बदलाव और लक्ष्यों का प्लान
+বদল আর লক্ষ্যের পরিকল্পনা
+
+Keep SIPs as they are
+SIP जैसी हैं वैसी रखें
+SIP যেমন আছে রাখুন
+
+~ Step up {n}% a year \+ invest half of every raise
+हर साल $1% बढ़ाएँ + हर इन्क्रीमेंट का आधा निवेश करें
+বছরে $1% বাড়ান + প্রতিটি ইনক্রিমেন্টের অর্ধেক বিনিয়োগ করুন
+
+Net worth projection
+नेट वर्थ का अनुमान
+নেট ওয়ার্থের অনুমান
+
+~ Net worth in {n} years
+$1 साल बाद नेट वर्थ
+$1 বছর পরে নেট ওয়ার্থ
+
+~ In {n} years
+$1 साल में
+$1 বছরে
+
+~ vs {m}
+बनाम $1
+বনাম $1
+
+= «The 50% raise rule:» every time income goes up, put half the raise into SIPs and enjoy the other half\. Your lifestyle still improves — and wealth grows {r} faster\.
+«50% इन्क्रीमेंट का नियम:» जब भी आय बढ़े, बढ़ोतरी का आधा SIP में डालें और आधे का मज़ा लें। लाइफ़स्टाइल भी सुधरेगी — और दौलत $1 तेज़ी से बढ़ेगी।
+«50% ইনক্রিমেন্টের নিয়ম:» যখনই আয় বাড়বে, বাড়তি অংশের অর্ধেক SIP-এ দিন, বাকি অর্ধেক উপভোগ করুন। জীবনযাত্রাও ভালো হবে — আর সম্পদ বাড়বে $1 দ্রুত।
+
+Family goals
+परिवार के लक्ष्य
+পরিবারের লক্ষ্য
+
++ Add a goal
++ लक्ष्य जोड़ें
++ লক্ষ্য যোগ করুন
+
+Add goals like your child's education, a home or a family trip to see the monthly SIP each one needs.
+बच्चे की पढ़ाई, घर या फ़ैमिली ट्रिप जैसे लक्ष्य जोड़ें और देखें कि हर एक के लिए कितनी मासिक SIP चाहिए।
+বাচ্চার পড়াশোনা, বাড়ি বা পারিবারিক ভ্রমণের মতো লক্ষ্য যোগ করুন, দেখুন প্রতিটির জন্য মাসে কত SIP লাগবে।
+
+~ In {n} years · {m} with inflation · {t}
+$1 साल में · महँगाई जोड़कर $2 · $3
+$1 বছরে · মূল্যবৃদ্ধি ধরে $2 · $3
+
+~ This year · {m} with inflation · {t}
+इस साल · महँगाई जोड़कर $1 · $2
+এই বছরে · মূল্যবৃদ্ধি ধরে $1 · $2
+
+needed now
+अभी चाहिए
+এখনই দরকার
+
+= All goals together need about «{m}/month»\. You have {m}/month left after current SIPs\.
+सारे लक्ष्यों के लिए कुल करीब «$1» चाहिए। मौजूदा SIP के बाद आपके पास $2/माह बचते हैं।
+সব লক্ষ্য মিলিয়ে মাসে প্রায় «$1» দরকার। এখনকার SIP-এর পরে হাতে থাকে $2/মাস।
+
+= All goals together need about «{m}/month»\. You have {m}/month left after current SIPs\. Push a goal back a year or two, or trim the cost\.
+सारे लक्ष्यों के लिए कुल करीब «$1» चाहिए। मौजूदा SIP के बाद आपके पास $2/माह बचते हैं। किसी लक्ष्य को एक-दो साल आगे बढ़ाएँ या ख़र्च घटाएँ।
+সব লক্ষ্য মিলিয়ে মাসে প্রায় «$1» দরকার। এখনকার SIP-এর পরে হাতে থাকে $2/মাস। কোনো লক্ষ্য এক-দু বছর পিছিয়ে দিন বা খরচ কমান।
+
+RD / FD or a short-term debt fund
+RD / FD या शॉर्ट-टर्म डेट फ़ंड
+RD / FD বা শর্ট-টার্ম ডেট ফান্ড
+
+Hybrid fund + PPF/RD
+हाइब्रिड फ़ंड + PPF/RD
+হাইব্রিড ফান্ড + PPF/RD
+
+Equity index fund SIP
+इक्विटी इंडेक्स फ़ंड SIP
+ইক্যুইটি ইনডেক্স ফান্ড SIP
+
+Equity SIPs
+इक्विटी SIP
+ইক্যুইটি SIP
+
+Affordable ✓
+बजट में ✓
+সাধ্যের মধ্যে ✓
+
+Not affordable
+बजट से बाहर
+সাধ্যের বাইরে
+
+# ---- money personality quiz ----
+Money personality
+मनी पर्सनैलिटी
+মানি পার্সোনালিটি
+
+Your money personality
+आपकी मनी पर्सनैलिटी
+আপনার মানি পার্সোনালিটি
+
+What kind of investor are you?
+आप किस तरह के निवेशक हैं?
+আপনি কেমন বিনিয়োগকারী?
+
+~ Answer {n} quick questions so every tool and notification fits your family\.
+$1 छोटे सवालों के जवाब दें, ताकि हर टूल और सूचना आपके परिवार के हिसाब से हो।
+$1টি ছোট প্রশ্নের উত্তর দিন, যাতে প্রতিটি টুল আর বার্তা আপনার পরিবারের মতো হয়।
+
+No right or wrong answers. This only changes the advice you see.
+कोई सही या ग़लत जवाब नहीं। इससे सिर्फ़ आपको दिखने वाली सलाह बदलती है।
+কোনো উত্তর ঠিক বা ভুল নয়। এতে শুধু আপনার দেখা পরামর্শ বদলায়।
+
+Start the quiz
+क्विज़ शुरू करें
+কুইজ শুরু করুন
+
+Retake quiz
+क्विज़ दोबारा दें
+আবার কুইজ দিন
+
+~ {n} minutes · \+{n} XP
+$1 मिनट · +$2 XP
+$1 মিনিট · +$2 XP
+
+You are a
+आप हैं
+আপনি
+
+~ {n}\. What best describes your work\?
+$1. आपका काम किस तरह का है?
+$1. আপনার কাজ কেমন?
+
+~ {n}\. At what age would you like to stop working\?
+$1. आप किस उम्र में काम बंद करना चाहेंगे?
+$1. কোন বয়সে কাজ ছাড়তে চান?
+
+~ {n}\. If your investments fell {n}% in a month, you would…
+$1. अगर एक महीने में आपके निवेश $2% गिर जाएँ, तो आप…
+$1. এক মাসে বিনিয়োগ $2% পড়ে গেলে আপনি…
+
+~ {n}\. When will you need most of this money\?
+$1. इस पैसे का ज़्यादातर हिस्सा आपको कब चाहिए होगा?
+$1. এই টাকার বেশিরভাগ কবে লাগবে?
+
+~ {n}\. Which matters more to you\?
+$1. आपके लिए क्या ज़्यादा ज़रूरी है?
+$1. আপনার কাছে কোনটা বেশি জরুরি?
+
+~ {n}\. How much have you invested in mutual funds or shares before\?
+$1. आपने पहले म्यूचुअल फ़ंड या शेयर में कितना निवेश किया है?
+$1. আগে মিউচুয়াল ফান্ড বা শেয়ারে কতটা বিনিয়োগ করেছেন?
+
+~ {n}\. How secure is your family's income\?
+$1. आपके परिवार की आय कितनी पक्की है?
+$1. আপনার পরিবারের আয় কতটা নিশ্চিত?
+
+Government / PSU job
+सरकारी / PSU नौकरी
+সরকারি / PSU চাকরি
+
+Private-sector salary
+प्राइवेट नौकरी
+বেসরকারি চাকরি
+
+Self-employed / professional
+स्व-रोज़गार / प्रोफ़ेशनल
+স্বনিযুক্ত / পেশাদার
+
+Own business
+अपना कारोबार
+নিজের ব্যবসা
+
+Retired
+रिटायर
+অবসরপ্রাপ্ত
+
+Not earning right now
+अभी कमाई नहीं
+এখন রোজগার নেই
+
+Sell everything to stop the loss
+घाटा रोकने के लिए सब बेच दूँगा/दूँगी
+লোকসান থামাতে সব বেচে দেব
+
+Sell some and wait
+कुछ बेचकर इंतज़ार करूँगा/करूँगी
+কিছুটা বেচে অপেক্ষা করব
+
+Do nothing and wait
+कुछ नहीं करूँगा/करूँगी, इंतज़ार करूँगा/करूँगी
+কিছু করব না, অপেক্ষা করব
+
+Invest more while prices are low
+भाव कम हैं, और निवेश करूँगा/करूँगी
+দাম কম, আরও বিনিয়োগ করব
+
+~ Within {n} years
+$1 साल के अंदर
+$1 বছরের মধ্যে
+
+~ In {n}–{n} years
+$1–$2 साल में
+$1–$2 বছরে
+
+~ After {n}\+ years
+$1+ साल बाद
+$1+ বছর পরে
+
+Never losing money
+पैसा कभी न डूबे
+টাকা যেন কখনও না হারায়
+
+Steady, FD-like growth
+FD जैसी स्थिर बढ़त
+FD-র মতো স্থির বৃদ্ধি
+
+A balance of growth and safety
+बढ़त और सुरक्षा का संतुलन
+বৃদ্ধি আর নিরাপত্তার ভারসাম্য
+
+Highest growth, even with ups and downs
+सबसे ज़्यादा बढ़त, उतार-चढ़ाव के साथ भी
+সবচেয়ে বেশি বৃদ্ধি, ওঠানামা সত্ত্বেও
+
+Never
+कभी नहीं
+কখনও না
+
+A little, through SIPs
+थोड़ा, SIP से
+একটু, SIP-এর মাধ্যমে
+
+For a few years
+कुछ सालों से
+কয়েক বছর ধরে
+
+Many years, through ups and downs
+कई सालों से, उतार-चढ़ाव देखे हैं
+অনেক বছর, ওঠানামা দেখেছি
+
+Uncertain
+अनिश्चित
+অনিশ্চিত
+
+Varies month to month
+हर महीने अलग
+মাসে মাসে আলাদা
+
+Stable
+स्थिर
+স্থির
+
+Very stable with more than one earner
+बहुत स्थिर, एक से ज़्यादा कमाने वाले
+খুব স্থির, একাধিক রোজগেরে
+
+Safety first
+सुरक्षा पहले
+নিরাপত্তা আগে
+
+Balanced
+संतुलित
+ভারসাম্যপূর্ণ
+
+Growth seeker
+बढ़त चाहने वाले
+বৃদ্ধির খোঁজে
+
+Bold investor
+साहसी निवेशक
+সাহসী বিনিয়োগকারী
+
+You value safety. Keep most money in PPF, FDs and debt funds, with a small equity share for growth.
+आपको सुरक्षा प्यारी है। ज़्यादातर पैसा PPF, FD और डेट फ़ंड में रखें, बढ़त के लिए थोड़ा इक्विटी में।
+আপনি নিরাপত্তা চান। বেশিরভাগ টাকা PPF, FD আর ডেট ফান্ডে রাখুন, বৃদ্ধির জন্য অল্প ইক্যুইটিতে।
+
+You want growth without sleepless nights. A mix of index funds and safe schemes suits you.
+आप बढ़त चाहते हैं, पर बेचैनी के बिना। इंडेक्स फ़ंड और सुरक्षित योजनाओं का मेल आपके लिए सही है।
+আপনি বৃদ্ধি চান, কিন্তু রাতের ঘুম নষ্ট না করে। ইনডেক্স ফান্ড আর নিরাপদ প্রকল্পের মিশ্রণ আপনার জন্য ঠিক।
+
+You can ride out market falls for long-term growth. Equity can be the core of your portfolio.
+लंबी बढ़त के लिए आप बाज़ार की गिरावट झेल सकते हैं। इक्विटी आपके पोर्टफ़ोलियो का मुख्य हिस्सा हो सकती है।
+দীর্ঘ মেয়াদের বৃদ্ধির জন্য বাজারের পতন সামলাতে পারেন। ইক্যুইটি আপনার পোর্টফোলিওর মূল অংশ হতে পারে।
+
+You are comfortable with big swings. Keep discipline: diversify and avoid tips and trading.
+बड़े उतार-चढ़ाव से आपको डर नहीं। अनुशासन रखें: पैसा कई जगह लगाएँ, टिप्स और ट्रेडिंग से बचें।
+বড় ওঠানামায় আপনি স্বচ্ছন্দ। শৃঙ্খলা রাখুন: নানা জায়গায় ছড়িয়ে দিন, টিপস আর ট্রেডিং এড়িয়ে চলুন।
+
+# ---- profile ----
+Your family money profile
+परिवार की मनी प्रोफ़ाइल
+পরিবারের মানি প্রোফাইল
+
+Complete each section to earn XP and unlock personalised recommendations.
+हर हिस्सा पूरा करें, XP पाएँ और अपने हिसाब की सलाह खोलें।
+প্রতিটি অংশ সম্পূর্ণ করুন, XP পান আর নিজের মতো পরামর্শ খুলুন।
+
+Profile complete! Keep it updated when anything changes.
+प्रोफ़ाइल पूरी! कुछ भी बदले तो इसे अपडेट करते रहें।
+প্রোফাইল সম্পূর্ণ! কিছু বদলালে আপডেট করে নিন।
+
+Next:
+अगला:
+পরের ধাপ:
+
+Family members
+परिवार के सदस्य
+পরিবারের সদস্য
+
+Monthly budget
+मासिक बजट
+মাসিক বাজেট
+
+Nominees
+नॉमिनी
+নমিনি
+
+Other income
+दूसरी आय
+অন্য আয়
+
+Economic snapshot
+आर्थिक झलक
+আর্থিক এক নজরে
+
+Savings & deposits
+बचत और जमा
+সঞ্চয় ও জমা
+
+Investments
+निवेश
+বিনিয়োগ
+
+Loans to repay
+चुकाने वाले लोन
+শোধ বাকি লোন
+
+Net worth
+नेट वर्थ
+নেট ওয়ার্থ
+
+Premiums
+प्रीमियम
+প্রিমিয়াম
+
+EMIs
+EMI
+EMI
+
+Your home
+आपका घर
+আপনার বাড়ি
+
+a year
+सालाना
+বছরে
+
+a month
+महीना
+মাসে
+
+~ a month · {n}% of income
+महीना · आय का $1%
+মাসে · আয়ের $1%
+
+~ {m} employer
+$1 कंपनी से
+$1 অফিস থেকে
+
+Investment mix
+निवेश का मिश्रण
+বিনিয়োগের মিশ্রণ
+
+You have a home loan:
+आपका होम लोन है:
+আপনার হোম লোন আছে:
+
+add your home's value
+अपने घर की क़ीमत जोड़ें
+বাড়ির মূল্য যোগ করুন
+
+to see your true net worth.
+ताकि असली नेट वर्थ दिखे।
+তাহলে আসল নেট ওয়ার্থ দেখা যাবে।
+
+Stay safe
+सावधान रहें
+সাবধান থাকুন
+
+Never enter account numbers, policy numbers, card numbers, passwords, PINs or OTPs. Bank names and amounts are all the Money Hub needs, and they stay on this device.
+कभी भी खाता नंबर, पॉलिसी नंबर, कार्ड नंबर, पासवर्ड, PIN या OTP न डालें। मनी हब को सिर्फ़ बैंक का नाम और रक़म चाहिए, और वे इसी डिवाइस पर रहते हैं।
+কখনও অ্যাকাউন্ট নম্বর, পলিসি নম্বর, কার্ড নম্বর, পাসওয়ার্ড, PIN বা OTP দেবেন না। মানি হাবের শুধু ব্যাংকের নাম আর টাকার অঙ্ক লাগে, সেগুলোও এই ডিভাইসেই থাকে।
+
++ Add or edit family members
++ परिवार के सदस्य जोड़ें या बदलें
++ পরিবারের সদস্য যোগ বা বদল করুন
+
+Money details
+पैसों का ब्योरा
+টাকার খুঁটিনাটি
+
+~ {n} yrs
+$1 साल
+$1 বছর
+
+~ earns {m}/month
+कमाई $1/माह
+রোজগার $1/মাস
+
+Health cover ✓
+हेल्थ कवर ✓
+হেলথ কভার ✓
+
+No health cover
+हेल्थ कवर नहीं
+হেলথ কভার নেই
+
+~ Life cover {m}
+लाइफ़ कवर $1
+লাইফ কভার $1
+
+No life cover
+लाइफ़ कवर नहीं
+লাইফ কভার নেই
+
+~ Savings {m}
+बचत $1
+সঞ্চয় $1
+
+~ Loans {m}
+लोन $1
+লোন $1
+
+~ ✓ {t}
+✓ $1
+✓ $1
+
+~ → {t}
+→ $1
+→ $1
+
+~ {n} added · {m}
+$1 जोड़े · $2
+$1টি যোগ হয়েছে · $2
+
+Bank & savings
+बैंक और बचत
+ব্যাংক ও সঞ্চয়
+
+Insurance
+बीमा
+বিমা
+
+Loans & EMIs
+लोन और EMI
+লোন ও EMI
+
+Other regular income
+दूसरी नियमित आय
+অন্য নিয়মিত আয়
+
+Savings and salary accounts, FDs, RDs and cash. Bank name and balance are enough.
+सेविंग्स और सैलरी खाते, FD, RD और नक़द। बैंक का नाम और बैलेंस काफ़ी है।
+সেভিংস আর স্যালারি অ্যাকাউন্ট, FD, RD আর নগদ। ব্যাংকের নাম আর ব্যালান্সই যথেষ্ট।
+
+Health, term life, LIC/endowment, ULIP and other policies, with premiums and renewal dates.
+हेल्थ, टर्म लाइफ़, LIC/एंडोमेंट, ULIP और बाकी पॉलिसियाँ, प्रीमियम और रिन्यूअल तारीख़ के साथ।
+হেলথ, টার্ম লাইফ, LIC/এনডাওমেন্ট, ULIP আর অন্য পলিসি, প্রিমিয়াম আর রিনিউয়ালের তারিখ-সহ।
+
+Home, car, personal and education loans, credit card dues and BNPL.
+होम, कार, पर्सनल और एजुकेशन लोन, क्रेडिट कार्ड बकाया और BNPL।
+হোম, গাড়ি, পার্সোনাল আর এডুকেশন লোন, ক্রেডিট কার্ডের বকেয়া আর BNPL।
+
+Mutual funds, stocks, EPF, PPF, NPS, gold, post office schemes and property.
+म्यूचुअल फ़ंड, शेयर, EPF, PPF, NPS, सोना, डाकघर योजनाएँ और प्रॉपर्टी।
+মিউচুয়াল ফান্ড, শেয়ার, EPF, PPF, NPS, সোনা, পোস্ট অফিস প্রকল্প আর সম্পত্তি।
+
+Rent, pension, interest payouts, dividends or side work — anything not in the take-home pay above.
+किराया, पेंशन, ब्याज, डिविडेंड या साइड काम — जो ऊपर की सैलरी में शामिल नहीं।
+ভাড়া, পেনশন, সুদ, ডিভিডেন্ড বা বাড়তি কাজ — উপরের বেতনে যা ধরা নেই।
+
+Education, a home, a car, a wedding or a family trip — with a year and today's cost.
+पढ़ाई, घर, कार, शादी या फ़ैमिली ट्रिप — साल और आज की लागत के साथ।
+পড়াশোনা, বাড়ি, গাড়ি, বিয়ে বা পারিবারিক ভ্রমণ — বছর আর আজকের খরচ-সহ।
+
+We have no insurance
+हमारा कोई बीमा नहीं है
+আমাদের কোনো বিমা নেই
+
+We have no loans
+हमारा कोई लोन नहीं है
+আমাদের কোনো লোন নেই
+
+We have no investments yet
+अभी हमारा कोई निवेश नहीं है
+এখনও আমাদের কোনো বিনিয়োগ নেই
+
+No other income
+कोई और आय नहीं
+অন্য কোনো আয় নেই
+
+~ ✓ Marked as none\.
+✓ "कोई नहीं" चुना गया।
+✓ "নেই" বেছে নেওয়া হয়েছে।
+
++ Add a savings account
++ सेविंग्स खाता जोड़ें
++ সেভিংস অ্যাকাউন্ট যোগ করুন
+
++ Add a sweep-in FD
++ स्वीप-इन FD जोड़ें
++ সুইপ-ইন FD যোগ করুন
+
++ Add an investment
++ निवेश जोड़ें
++ বিনিয়োগ যোগ করুন
+
+# item metadata
+balance
+बैलेंस
+ব্যালান্স
+
+cover
+कवर
+কভার
+
+to repay
+चुकाना बाकी
+শোধ বাকি
+
+value
+क़ीमत
+মূল্য
+
+today's cost
+आज की लागत
+আজকের খরচ
+
+~ Covers {t}
+कवर: $1
+কভার: $1
+
+~ {m}/month
+$1/माह
+$1/মাস
+
+~ {m}/mo
+$1/माह
+$1/মাস
+
+~ {m}/year
+$1/साल
+$1/বছর
+
+~ {m}/quarter
+$1/तिमाही
+$1/ত্রৈমাসিক
+
+~ {m}/half-year
+$1/छमाही
+$1/ষাণ্মাসিক
+
+/month
+/माह
+/মাস
+
+~ matures {r}
+मैच्योरिटी $1
+ম্যাচিওরিটি $1
+
+~ next {r}
+अगली $1
+পরের $1
+
+Employer
+कंपनी से
+অফিস থেকে
+
+~ EMI {m}
+EMI $1
+EMI $1
+
+~ {n} months left
+$1 महीने बाकी
+আর $1 মাস
+
+Costly
+महँगा
+দামি
+
+~ SIP {m}/month
+SIP $1/माह
+SIP $1/মাস
+
+~ by {n}
+$1 तक
+$1-এর মধ্যে
+
+~ {m} saved
+$1 जमा
+$1 জমা
+
+~ Needs {m}/mo
+चाहिए $1/माह
+দরকার $1/মাস
+
+Nominee ✓
+नॉमिनी ✓
+নমিনি ✓
+
+No nominee
+नॉमिनी नहीं
+নমিনি নেই
+
+# ---- item editor ----
+~ Add {t}
+$1 जोड़ें
+$1 যোগ করুন
+
+~ Edit {t}
+$1 बदलें
+$1 বদলান
+
+~ {t} · earns XP when the section is complete
+$1 · हिस्सा पूरा होने पर XP मिलेगा
+$1 · অংশটি সম্পূর্ণ হলে XP পাবেন
+
+account or deposit
+खाता या जमा
+অ্যাকাউন্ট বা জমা
+
+policy
+पॉलिसी
+পলিসি
+
+loan
+लोन
+লোন
+
+investment
+निवेश
+বিনিয়োগ
+
+income
+आय
+আয়
+
+goal
+लक्ष्य
+লক্ষ্য
+
+Do not enter account, policy or card numbers.
+खाता, पॉलिसी या कार्ड नंबर न डालें।
+অ্যাকাউন্ট, পলিসি বা কার্ড নম্বর দেবেন না।
+
+Type
+प्रकार
+ধরন
+
+Whose account
+किसका खाता
+কার অ্যাকাউন্ট
+
+Bank / post office
+बैंक / डाकघर
+ব্যাংক / পোস্ট অফিস
+
+e.g. SBI
+जैसे SBI
+যেমন SBI
+
+e.g. HDFC Bank
+जैसे HDFC बैंक
+যেমন HDFC ব্যাংক
+
+Balance / amount today
+आज का बैलेंस / रक़म
+আজকের ব্যালান্স / অঙ্ক
+
+Interest rate
+ब्याज दर
+সুদের হার
+
+Maturity date
+मैच्योरिटी की तारीख़
+ম্যাচিওরিটির তারিখ
+
+Monthly deposit
+मासिक जमा
+মাসিক জমা
+
+Count this as emergency fund (I can use it within a day)
+इसे इमरजेंसी फ़ंड में गिनें (एक दिन में निकाल सकता/सकती हूँ)
+এটা ইমার্জেন্সি ফান্ডে ধরুন (এক দিনের মধ্যে তুলতে পারি)
+
+Count this as emergency fund (liquid fund)
+इसे इमरजेंसी फ़ंड में गिनें (लिक्विड फ़ंड)
+এটা ইমার্জেন্সি ফান্ডে ধরুন (লিকুইড ফান্ড)
+
+Nominee added
+नॉमिनी जोड़ा गया है
+নমিনি যোগ করা আছে
+
+Who is covered
+किसका कवर है
+কে কভার পাচ্ছেন
+
+Whole family (floater)
+पूरा परिवार (फ़्लोटर)
+পুরো পরিবার (ফ্লোটার)
+
+Insurer
+बीमा कंपनी
+বিমা কোম্পানি
+
+e.g. LIC, Star Health
+जैसे LIC, स्टार हेल्थ
+যেমন LIC, স্টার হেলথ
+
+Cover / sum assured
+कवर / सम-एश्योर्ड
+কভার / সাম অ্যাসিওর্ড
+
+Premium amount
+प्रीमियम की रक़म
+প্রিমিয়ামের অঙ্ক
+
+Monthly
+मासिक
+মাসিক
+
+Quarterly
+तिमाही
+ত্রৈমাসিক
+
+Half-yearly
+छमाही
+ষাণ্মাসিক
+
+Yearly
+सालाना
+বার্ষিক
+
+Next premium / renewal date
+अगला प्रीमियम / रिन्यूअल की तारीख़
+পরের প্রিমিয়াম / রিনিউয়ালের তারিখ
+
+Provided by my employer
+मेरी कंपनी की ओर से
+অফিস থেকে দেওয়া
+
+Lender
+लोन देने वाला
+ঋণদাতা
+
+Amount still to repay
+चुकाने को बाकी रक़म
+শোধ বাকি অঙ্ক
+
+EMI / monthly payment
+EMI / मासिक भुगतान
+EMI / মাসিক কিস্তি
+
+Months left
+बाकी महीने
+বাকি মাস
+
+EMI date (day of month)
+EMI की तारीख़ (महीने का दिन)
+EMI-র তারিখ (মাসের কোন দিন)
+
+Whose investment
+किसका निवेश
+কার বিনিয়োগ
+
+Fund / scheme name (optional)
+फ़ंड / योजना का नाम (चाहें तो)
+ফান্ড / প্রকল্পের নাম (ইচ্ছে হলে)
+
+e.g. Nifty 50 index fund
+जैसे निफ़्टी 50 इंडेक्स फ़ंड
+যেমন নিফটি 50 ইনডেক্স ফান্ড
+
+Current value
+आज की क़ीमत
+এখনকার মূল্য
+
+Monthly SIP / contribution
+मासिक SIP / योगदान
+মাসিক SIP / অবদান
+
+Who receives it
+किसे मिलती है
+কে পান
+
+Source (optional)
+स्रोत (चाहें तो)
+উৎস (ইচ্ছে হলে)
+
+e.g. Flat in Pune, SCSS
+जैसे पुणे का फ़्लैट, SCSS
+যেমন কলকাতার ফ্ল্যাট, SCSS
+
+Goal
+लक्ष्य
+লক্ষ্য
+
+Name it (optional)
+नाम दें (चाहें तो)
+নাম দিন (ইচ্ছে হলে)
+
+e.g. Anu's engineering
+जैसे अनु की इंजीनियरिंग
+যেমন অনুর ইঞ্জিনিয়ারিং
+
+Cost in today's money
+आज के हिसाब से लागत
+আজকের হিসেবে খরচ
+
+Target year
+लक्ष्य का साल
+লক্ষ্যের বছর
+
+Already saved for it
+इसके लिए अब तक जमा
+এর জন্য এ পর্যন্ত জমা
+
+Monthly SIP / saving towards it
+इसके लिए मासिक SIP / बचत
+এর জন্য মাসিক SIP / সঞ্চয়
+
+# kinds
+Savings account
+सेविंग्स खाता
+সেভিংস অ্যাকাউন্ট
+
+Salary account
+सैलरी खाता
+স্যালারি অ্যাকাউন্ট
+
+Current account
+करंट खाता
+কারেন্ট অ্যাকাউন্ট
+
+Sweep-in / auto FD
+स्वीप-इन / ऑटो FD
+সুইপ-ইন / অটো FD
+
+Fixed deposit
+फ़िक्स्ड डिपॉज़िट (FD)
+ফিক্সড ডিপোজিট (FD)
+
+Recurring deposit
+रेकरिंग डिपॉज़िट (RD)
+রেকারিং ডিপোজিট (RD)
+
+Cash at home
+घर में नक़द
+বাড়িতে নগদ
+
+Wallet / UPI balance
+वॉलेट / UPI बैलेंस
+ওয়ালেট / UPI ব্যালান্স
+
+Super top-up (health)
+सुपर टॉप-अप (हेल्थ)
+সুপার টপ-আপ (হেলথ)
+
+Term life insurance
+टर्म लाइफ़ इंश्योरेंस
+টার্ম লাইফ ইনসিওরেন্স
+
+Endowment / money-back
+एंडोमेंट / मनी-बैक
+এনডাওমেন্ট / মানি-ব্যাক
+
+ULIP
+ULIP
+ULIP
+
+Personal accident
+पर्सनल एक्सीडेंट
+পার্সোনাল অ্যাক্সিডেন্ট
+
+Critical illness
+गंभीर बीमारी
+গুরুতর অসুখ
+
+Vehicle insurance
+वाहन बीमा
+গাড়ির বিমা
+
+Home insurance
+घर का बीमा
+বাড়ির বিমা
+
+~ {t} premium
+$1 प्रीमियम
+$1 প্রিমিয়াম
+
+Home loan
+होम लोन
+হোম লোন
+
+Car / two-wheeler loan
+कार / दोपहिया लोन
+গাড়ি / টু-হুইলার লোন
+
+Education loan
+एजुकेशन लोन
+এডুকেশন লোন
+
+Personal loan
+पर्सनल लोन
+পার্সোনাল লোন
+
+Credit card dues
+क्रेडिट कार्ड बकाया
+ক্রেডিট কার্ডের বকেয়া
+
+Gold loan
+गोल्ड लोन
+গোল্ড লোন
+
+Business loan
+बिज़नेस लोन
+ব্যবসার লোন
+
+Buy now, pay later
+अभी ख़रीदें, बाद में भरें
+এখন কিনুন, পরে দিন
+
+Other loan
+अन्य लोन
+অন্য লোন
+
+Equity mutual fund / SIP
+इक्विटी म्यूचुअल फ़ंड / SIP
+ইক্যুইটি মিউচুয়াল ফান্ড / SIP
+
+Debt / liquid fund
+डेट / लिक्विड फ़ंड
+ডেট / লিকুইড ফান্ড
+
+Direct stocks
+सीधे शेयर
+সরাসরি শেয়ার
+
+PPF
+PPF
+PPF
+
+Sukanya Samriddhi
+सुकन्या समृद्धि
+সুকন্যা সমৃদ্ধি
+
+NPS
+NPS
+NPS
+
+Gold / SGB / gold ETF
+सोना / SGB / गोल्ड ETF
+সোনা / SGB / গোল্ড ETF
+
+Post office scheme (NSC, KVP, SCSS, MIS)
+डाकघर योजना (NSC, KVP, SCSS, MIS)
+পোস্ট অফিস প্রকল্প (NSC, KVP, SCSS, MIS)
+
+Bonds
+बॉन्ड
+বন্ড
+
+Property (other than your home)
+प्रॉपर्टी (अपने घर के अलावा)
+সম্পত্তি (নিজের বাড়ি ছাড়া)
+
+Your own home (market value)
+आपका अपना घर (बाज़ार भाव)
+নিজের বাড়ি (বাজারদর)
+
+Crypto
+क्रिप्टो
+ক্রিপ্টো
+
+Other investment
+अन्य निवेश
+অন্য বিনিয়োগ
+
+Rent from property
+प्रॉपर्टी का किराया
+সম্পত্তির ভাড়া
+
+Pension / annuity
+पेंशन / एन्युटी
+পেনশন / অ্যানুইটি
+
+Interest payouts (FD, MIS, SCSS)
+ब्याज की आय (FD, MIS, SCSS)
+সুদের আয় (FD, MIS, SCSS)
+
+Dividends / SWP
+डिविडेंड / SWP
+ডিভিডেন্ড / SWP
+
+Business income
+कारोबार की आय
+ব্যবসার আয়
+
+Freelance / side work
+फ़्रीलांस / साइड काम
+ফ্রিল্যান্স / বাড়তি কাজ
+
+Child's education
+बच्चे की पढ़ाई
+বাচ্চার পড়াশোনা
+
+Wedding
+शादी
+বিয়ে
+
+Buy a home
+घर ख़रीदना
+বাড়ি কেনা
+
+Car / bike
+कार / बाइक
+গাড়ি / বাইক
+
+Family trip
+फ़ैमिली ट्रिप
+পারিবারিক ভ্রমণ
+
+Big medical reserve
+बड़ा मेडिकल रिज़र्व
+বড় চিকিৎসা তহবিল
+
+Retire early
+जल्दी रिटायरमेंट
+তাড়াতাড়ি অবসর
+
+Other goal
+अन्य लक्ष्य
+অন্য লক্ষ্য
+
+Add account or deposit
+खाता या जमा जोड़ें
+অ্যাকাউন্ট বা জমা যোগ করুন
+
+Add policy
+पॉलिसी जोड़ें
+পলিসি যোগ করুন
+
+Add loan
+लोन जोड़ें
+লোন যোগ করুন
+
+Add investment
+निवेश जोड़ें
+বিনিয়োগ যোগ করুন
+
+Add income
+आय जोड़ें
+আয় যোগ করুন
+
+Add goal
+लक्ष्य जोड़ें
+লক্ষ্য যোগ করুন
+
+Edit account or deposit
+खाता या जमा बदलें
+অ্যাকাউন্ট বা জমা বদলান
+
+Add your bank & savings
+अपना बैंक और बचत जोड़ें
+আপনার ব্যাংক ও সঞ্চয় যোগ করুন
+
+Add your loans & emis
+अपने लोन और EMI जोड़ें
+আপনার লোন ও EMI যোগ করুন
+
+# nominee nudge
+Without a nominee, your family may need court papers and months of work to claim the money.
+नॉमिनी न हो तो परिवार को पैसा पाने के लिए कोर्ट के काग़ज़ और महीनों की भागदौड़ करनी पड़ सकती है।
+নমিনি না থাকলে টাকা পেতে পরিবারকে আদালতের কাগজ আর মাসের পর মাস দৌড়ঝাঁপ করতে হতে পারে।
+
+~ Add a nominee: {r}
+नॉमिनी जोड़ें: $1
+নমিনি যোগ করুন: $1
+
+~ Add nominees to {n} items
+$1 एंट्री में नॉमिनी जोड़ें
+$1টি এন্ট্রিতে নমিনি যোগ করুন
+
+Then tick "Nominee added" in your Profile
+फिर प्रोफ़ाइल में "नॉमिनी जोड़ा गया है" टिक करें
+তারপর প্রোফাইলে "নমিনি যোগ করা আছে"-তে টিক দিন
+
+Update the account in EPF, insurance and tax records
+EPF, बीमा और टैक्स रिकॉर्ड में खाता अपडेट करें
+EPF, বিমা আর করের রেকর্ডে অ্যাকাউন্ট আপডেট করুন
+
+Move standing instructions before closing
+बंद करने से पहले स्टैंडिंग इंस्ट्रक्शन दूसरे खाते में लगाएँ
+বন্ধ করার আগে স্ট্যান্ডিং ইনস্ট্রাকশন অন্য অ্যাকাউন্টে সরান
+
+Keep one salary account, one for savings, and a joint account if needed
+एक सैलरी खाता, एक बचत के लिए, और ज़रूरत हो तो एक जॉइंट खाता रखें
+একটা স্যালারি অ্যাকাউন্ট, একটা সঞ্চয়ের, দরকারে একটা জয়েন্ট অ্যাকাউন্ট রাখুন
+
+Unused accounts charge minimum-balance fees and are easy to forget in a crisis.
+बेकार पड़े खातों पर मिनिमम-बैलेंस का चार्ज लगता है, और मुश्किल वक़्त में वे याद भी नहीं रहते।
+অব্যবহৃত অ্যাকাউন্টে মিনিমাম ব্যালান্সের চার্জ লাগে, আর বিপদের সময় মনেও থাকে না।
+
+Buy a health policy of your own, not only the employer cover
+सिर्फ़ कंपनी के कवर के भरोसे न रहें, अपनी हेल्थ पॉलिसी लें
+শুধু অফিসের কভারে ভরসা না করে নিজের হেলথ পলিসি নিন
+
+Employer cover ends when you change or lose your job — exactly when you can least afford a gap.
+नौकरी बदलते या छूटते ही कंपनी का कवर ख़त्म हो जाता है — ठीक तब, जब कमी सबसे भारी पड़ती है।
+চাকরি বদলালে বা গেলে অফিসের কভার শেষ — ঠিক যখন ঘাটতি সবচেয়ে ভারী পড়ে।
+
+Add a super top-up above the employer cover
+कंपनी के कवर के ऊपर सुपर टॉप-अप जोड़ें
+অফিসের কভারের উপরে সুপার টপ-আপ নিন
+
+~ Buy a ₹5–10 lakh family floater while you are healthy
+सेहत ठीक रहते ही ₹5–10 लाख का फ़ैमिली फ़्लोटर ले लें
+সুস্থ থাকতেই ₹5–10 লাখের ফ্যামিলি ফ্লোটার নিয়ে নিন
+
+High EMIs leave no room for savings and make lenders refuse new credit.
+ज़्यादा EMI से बचत की जगह नहीं बचती और बैंक नया लोन देने से मना कर देते हैं।
+বেশি EMI-তে সঞ্চয়ের জায়গা থাকে না, ব্যাংকও নতুন লোন দিতে চায় না।
+
+Take no new loans or BNPL until the ratio falls
+अनुपात घटने तक कोई नया लोन या BNPL न लें
+অনুপাত না কমা পর্যন্ত নতুন লোন বা BNPL নেবেন না
+
+Close the smallest loan first for quick relief
+जल्दी राहत के लिए सबसे छोटा लोन पहले चुकाएँ
+তাড়াতাড়ি স্বস্তির জন্য সবচেয়ে ছোট লোন আগে শোধ করুন
+
+Ask your bank about lowering the rate or balance transfer on your home loan
+होम लोन की दर घटाने या बैलेंस ट्रांसफ़र के बारे में बैंक से बात करें
+হোম লোনের সুদ কমানো বা ব্যালান্স ট্রান্সফার নিয়ে ব্যাংকের সঙ্গে কথা বলুন
+
+Pay minimum EMIs on the others and put every spare rupee into #1
+बाकी लोन पर सिर्फ़ EMI भरें और हर बचा रुपया पहले नंबर वाले में लगाएँ
+বাকি লোনে শুধু EMI দিন, বাড়তি প্রতিটি টাকা এক নম্বরে দিন
+
+~ Prepay your {t}
+अपना $1 जल्दी चुकाएँ
+আপনার $1 আগাম শোধ করুন
+
+Prepayment calculator
+प्रीपेमेंट कैलकुलेटर
+প্রিপেমেন্ট ক্যালকুলেটর
+
+Loan prepayment calculator
+लोन प्रीपेमेंट कैलकुलेटर
+লোন প্রিপেমেন্ট ক্যালকুলেটর
+
+# calculator links
+SIP calculator
+SIP कैलकुलेटर
+SIP ক্যালকুলেটর
+
+SSY calculator
+SSY कैलकुलेटर
+SSY ক্যালকুলেটর
+
+SCSS calculator
+SCSS कैलकुलेटर
+SCSS ক্যালকুলেটর
+
+FD calculator
+FD कैलकुलेटर
+FD ক্যালকুলেটর
+
+RD calculator
+RD कैलकुलेटर
+RD ক্যালকুলেটর
+
+80C tax-saving planner
+80C टैक्स बचत प्लानर
+80C কর-সাশ্রয় প্ল্যানার
+
+80C & 80D planner
+80C और 80D प्लानर
+80C ও 80D প্ল্যানার
+
+# misc chart and label bits
+Savings rate in 20 years
+20 साल में बचत दर
+20 বছরে সঞ্চয়ের হার
+
+~ Savings rate in {n} years
+$1 साल में बचत दर
+$1 বছরে সঞ্চয়ের হার
+
+Target
+लक्ष्य
+লক্ষ্য
+
+Target:
+लक्ष्य:
+লক্ষ্য:
+
+Monthly
+मासिक
+মাসিক
+
+Saving
+बचत
+সঞ্চয়
+
+Borrower
+उधार लेने वाला
+ঋণগ্রহীতা
+
+This month
+इस महीने
+এই মাসে
+
+On track
+सही राह पर
+ঠিক পথে
+
+In
+में
+-এ
+
+~ {n} for today
+आज के लिए $1
+আজকের জন্য $1
+
+You have
+आपके पास
+আপনার আছে
+
+You have about
+आपके पास लगभग
+আপনার আছে প্রায়
+
+Add about
+लगभग इतना जोड़ें:
+প্রায় এতটা যোগ করুন:
+
+and raise it 10% every year.
+और हर साल 10% बढ़ाएँ।
+আর প্রতি বছর 10% বাড়ান।
+
+~ and raise it {n}% every year\.
+और हर साल $1% बढ़ाएँ।
+আর প্রতি বছর $1% বাড়ান।
+
+— or start with
+— या इससे शुरू करें:
+— বা এখান থেকে শুরু করুন:
+
+Close the gap with an extra SIP of
+इतनी अतिरिक्त SIP से कमी पूरी करें:
+এতটা বাড়তি SIP দিয়ে ঘাটতি মেটান:
+
+To cover all expenses from investments you would need about
+सारा ख़र्च निवेश से चलाने के लिए करीब इतना चाहिए:
+সব খরচ বিনিয়োগ থেকে চালাতে প্রায় এতটা দরকার:
+
+(today's money). Every SIP moves this meter.
+(आज के हिसाब से)। हर SIP इस मीटर को आगे बढ़ाती है।
+(আজকের হিসেবে)। প্রতিটি SIP এই মিটার এগিয়ে দেয়।
+
+~ at a cautious {n}% withdrawal rate\.
+— $1% की सावधान निकासी दर पर।
+— $1% সাবধানী তোলার হারে।
+
+~ Your investments of {m} could pay about
+आपके $1 के निवेश से हर महीने करीब इतना मिल सकता है:
+আপনার $1 বিনিয়োগ থেকে মাসে প্রায় এতটা পাওয়া যেতে পারে:
+
+You can afford a
+आप अपना सकते हैं:
+আপনি বেছে নিতে পারেন:
+
+~ and still save {n}% of income\. You could go up to about
+और फिर भी आय का $1% बचा सकते हैं। आप करीब इतना तक जा सकते हैं:
+আর তবুও আয়ের $1% বাঁচাবেন। প্রায় এতটা পর্যন্ত যেতে পারেন:
+
+~ while keeping a {n}% savings rate\.
+— $1% बचत दर रखते हुए।
+— $1% সঞ্চয়ের হার রেখে।
+
+~ This upgrade would leave only {n}% for savings\. Keep it to about
+इस बदलाव से बचत के लिए सिर्फ़ $1% बचेगा। इसे करीब इतना रखें:
+এই বদলে সঞ্চয়ের জন্য থাকবে মাত্র $1%। এটা প্রায় এতটা রাখুন:
+
+~ to protect a {n}% savings rate\.
+— ताकि $1% बचत दर बनी रहे।
+— যাতে $1% সঞ্চয়ের হার থাকে।
+
+~ You keep {n}% of income today\. {n}% is a healthy baseline for Indian families\.
+आज आप आय का $1% बचाते हैं। भारतीय परिवारों के लिए $2% अच्छा आधार है।
+আজ আপনি আয়ের $1% রাখেন। ভারতীয় পরিবারের জন্য $2% ভালো ভিত্তি।
+
+~ You need {m} more — about {n} months at that pace
+$1 और चाहिए — इस रफ़्तार से करीब $2 महीने
+আরও $1 দরকার — এই গতিতে প্রায় $2 মাস
+
+~ — by {r}\.
+— $1 तक।
+— $1-এর মধ্যে।
+
+~ closes the {m} gap in
+से $1 की कमी पूरी होगी, इतने में:
+দিয়ে $1 ঘাটতি মিটবে, এতদিনে:
+
+~ ₹{r}
+₹$1
+₹$1
+
+~ {n}% better lifestyle
+$1% बेहतर लाइफ़स्टाइल
+$1% উন্নত জীবনযাত্রা
+
+more than needed in debt / fixed income. Pause new money here and let other parts catch up.
+— डेट / फ़िक्स्ड इनकम में ज़रूरत से ज़्यादा। यहाँ नया पैसा रोकें, बाकी हिस्सों को बराबर आने दें।
+— ডেট / স্থির আয়ে দরকারের চেয়ে বেশি। এখানে নতুন টাকা থামান, বাকিগুলোকে ধরতে দিন।
+
+to equity. Point new SIPs here first — no need to sell anything.
+— इक्विटी में। नई SIP पहले यहीं करें — कुछ बेचने की ज़रूरत नहीं।
+— ইক্যুইটিতে। নতুন SIP আগে এখানেই — কিছু বেচার দরকার নেই।
+
+~ every time income goes up, put half the raise into SIPs and enjoy the other half\. Your lifestyle still improves — and wealth grows {r} faster\.
+जब भी आय बढ़े, बढ़ोतरी का आधा SIP में डालें और आधे का मज़ा लें। लाइफ़स्टाइल भी सुधरेगी — और दौलत $1 तेज़ी से बढ़ेगी।
+যখনই আয় বাড়বে, বাড়তি অংশের অর্ধেক SIP-এ দিন, বাকিটা উপভোগ করুন। জীবনযাত্রাও ভালো হবে — আর সম্পদ বাড়বে $1 দ্রুত।
+
+~ The {n}% raise rule:
+$1% इन्क्रीमेंट का नियम:
+$1% ইনক্রিমেন্টের নিয়ম:
+
+# Found by the Hindi/Bengali crawl, 14 Dec 2026
+% a year
+% सालाना
+% বার্ষিক
+
+~ {n} years
+$1 साल
+$1 বছর
+
+~ {n}:00 AM
+$1:00 AM
+$1:00 AM
+
+~ {n}:00 PM
+$1:00 PM
+$1:00 PM
+
+Added
+जुड़ गया
+যোগ হয়েছে
+
+EPF
+EPF
+EPF
+
+XP
+XP
+XP
+
+Now
+अभी
+এখন
+
+Satellite
+सैटेलाइट
+স্যাটেলাইট
+
+Money that comes without working
+बिना काम किए आने वाला पैसा
+কাজ না করেও যে টাকা আসে
+
+~ At {n},
+$1 की उम्र में,
+$1 বছর বয়সে,
+
+~ in {n} years
+$1 साल में
+$1 বছরে
+
+~ Needed {m}
+ज़रूरत $1
+প্রয়োজন $1
+
+~ Your rent/pension income \({m}/month by then\) is already counted\.
+आपकी किराया/पेंशन आय (तब तक $1/महीना) पहले ही जोड़ ली गई है।
+আপনার ভাড়া/পেনশনের আয় (ততদিনে $1/মাস) আগেই ধরা হয়েছে।
+
+~ Counts all your investments \({m}\) and current SIPs \({m}/month\)\. EPF, PPF and NPS are the safest base; equity index funds do the heavy lifting over 10\+ years\.
+इसमें आपका सारा निवेश ($1) और मौजूदा SIP ($2/महीना) गिने गए हैं। EPF, PPF और NPS सबसे सुरक्षित नींव हैं; 10+ साल में असली बढ़त इक्विटी इंडेक्स फ़ंड से आती है।
+এতে আপনার সব বিনিয়োগ ($1) আর এখনকার SIP ($2/মাস) ধরা হয়েছে। EPF, PPF আর NPS সবচেয়ে নিরাপদ ভিত; 10+ বছরে আসল বৃদ্ধি আসে ইক্যুইটি ইনডেক্স ফান্ড থেকে।
+
+Endowment and ULIP policies usually earn only 4–6%. Before stopping one, compare its surrender value with term cover plus an index fund.
+एंडोमेंट और ULIP पॉलिसियों में आम तौर पर सिर्फ़ 4–6% मिलता है। कोई पॉलिसी बंद करने से पहले उसकी सरेंडर वैल्यू की तुलना टर्म कवर और इंडेक्स फ़ंड से करें।
+এনডাওমেন্ট আর ULIP পলিসিতে সাধারণত মাত্র 4–6% মেলে। কোনো পলিসি বন্ধ করার আগে তার সারেন্ডার মূল্য টার্ম কভার আর ইনডেক্স ফান্ডের সঙ্গে তুলনা করুন।
+
+~ Add growth: equity is {n}% of investments \(guide ~{n}%\)
+बढ़त जोड़ें: निवेश में इक्विटी $1% है (सुझाव ~$2%)
+বৃদ্ধি যোগ করুন: বিনিয়োগে ইক্যুইটি $1% (পরামর্শ ~$2%)
+
+~ Lower risk: equity is {n}% of investments \(guide ~{n}%\)
+जोखिम घटाएँ: निवेश में इक्विटी $1% है (सुझाव ~$2%)
+ঝুঁকি কমান: বিনিয়োগে ইক্যুইটি $1% (পরামর্শ ~$2%)
+
+~ growth: equity is {n}% of investments \(guide ~{n}%\)
+बढ़त: निवेश में इक्विटी $1% है (सुझाव ~$2%)
+বৃদ্ধি: বিনিয়োগে ইক্যুইটি $1% (পরামর্শ ~$2%)
+
+~ risk: equity is {n}% of investments \(guide ~{n}%\)
+जोखिम: निवेश में इक्विटी $1% है (सुझाव ~$2%)
+ঝুঁকি: বিনিয়োগে ইক্যুইটি $1% (পরামর্শ ~$2%)
+
+~ {t} \(\+{n} XP\)
+$1 (+$2 XP)
+$1 (+$2 XP)

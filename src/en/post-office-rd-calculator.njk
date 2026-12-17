@@ -36,6 +36,7 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>Money Hub</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
@@ -118,11 +119,13 @@
                                     <li><a class="dropdown-item" href="hra-calculator">HRA Calculator</a></li>
                                     <li><a class="dropdown-item" href="gratuity-calculator">Gratuity Calculator</a></li>
                                     <li><a class="dropdown-item" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                     <li><a class="dropdown-item" href="cagr-calculator">CAGR Calculator</a></li>
                                     <li><a class="dropdown-item" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                     <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
                                     <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
                                     <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -180,9 +183,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu" data-bs-popper="static">
-                                    <li><a class="dropdown-item" href="./">English</a></li>
-                                    <li><a class="dropdown-item" href="./hi/boi-sb-calculator">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="./bn/boi-sb-calculator">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/post-office-rd-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/">বাংলা</a></li>
                                 </ul>
                             </li> -->
                         </ul>
@@ -205,6 +208,7 @@
                                     </ol>
                                 </nav>
                                 <h1 class="lead fs-3 mb-2">Post Office RD Calculator (Recurring Deposit)</h1>
+<p class="ng-ratecheck small text-muted mb-3 mx-auto" style="max-width:48rem">Current rate: <b>6.7% a year (5-year RD)</b> for October–December 2026. Last checked 13 December 2026 against the Ministry of Finance notification · Source: <a href="https://www.nsiindia.gov.in/" rel="noopener" target="_blank">National Savings Institute</a> · Next review 1 January 2027.</p>
                                 <p class="text-muted small mb-4">6.7% compounded quarterly · 5-year term · year-by-year value</p>
                                 <form class="ng-calc" onsubmit="return false">
         <div class="mb-3">
@@ -268,6 +272,27 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        // Each instalment compounds quarterly for the months it stays invested (India Post method).
+        function value(p, r, paid, end) {
+            var v = 0;
+            for (var k = 1; k <= paid; k++) v += p * Math.pow(1 + r / 400, 4 * (end - k + 1) / 12);
+            return v;
+        }
+        function calc() {
+            var p = NG.val('dep'), r = NG.val('rate'), n = Math.round(NG.val('yrs')) * 12;
+            var mat = value(p, r, n, n), inv = p * n, rows = '';
+            for (var y = 1; y <= n / 12; y++) rows += '<tr><td>' + y + '</td><td class="text-end">' + NG.inr(p * y * 12) + '</td><td class="text-end">' + NG.inr(value(p, r, y * 12, y * 12)) + '</td></tr>';
+            NG.setText('mat', NG.inr(mat)); NG.setText('inv', NG.inr(inv)); NG.setText('int', NG.inr(mat - inv));
+            NG.setHTML('yearRows', rows);
+            document.getElementById('b1').style.width = inv / mat * 100 + '%';
+            document.getElementById('b2').style.width = (mat - inv) / mat * 100 + '%';
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -342,11 +367,13 @@
                                 <li class="nav-item"><a class="nav-link" href="gratuity-calculator">Gratuity Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="gst-calculator">GST Calculator (GST 2.0)</a></li>
                                 <li class="nav-item"><a class="nav-link" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="cagr-calculator">CAGR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                             </ul>
                         </div>
                     </div>
@@ -356,7 +383,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card lead fs-6 my-4">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Few more Tax Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Few more Tax Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -385,7 +412,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card bg-light lead fs-6 my-2">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Our Finance Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Our Finance Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -418,7 +445,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card lead fs-6 my-4">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Some Savings Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Some Savings Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -601,7 +628,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-sponsored by
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -612,25 +640,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="calc-core.js"></script>
-    <script>
-        // Each instalment compounds quarterly for the months it stays invested (India Post method).
-        function value(p, r, paid, end) {
-            var v = 0;
-            for (var k = 1; k <= paid; k++) v += p * Math.pow(1 + r / 400, 4 * (end - k + 1) / 12);
-            return v;
-        }
-        function calc() {
-            var p = NG.val('dep'), r = NG.val('rate'), n = Math.round(NG.val('yrs')) * 12;
-            var mat = value(p, r, n, n), inv = p * n, rows = '';
-            for (var y = 1; y <= n / 12; y++) rows += '<tr><td>' + y + '</td><td class="text-end">' + NG.inr(p * y * 12) + '</td><td class="text-end">' + NG.inr(value(p, r, y * 12, y * 12)) + '</td></tr>';
-            NG.setText('mat', NG.inr(mat)); NG.setText('inv', NG.inr(inv)); NG.setText('int', NG.inr(mat - inv));
-            NG.setHTML('yearRows', rows);
-            document.getElementById('b1').style.width = inv / mat * 100 + '%';
-            document.getElementById('b2').style.width = (mat - inv) / mat * 100 + '%';
-        }
-        NG.bind(calc);
-    </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 {% endraw %}

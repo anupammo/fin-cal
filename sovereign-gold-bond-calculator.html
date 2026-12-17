@@ -8,6 +8,12 @@
     <meta name="color-scheme" content="light dark">
     <script>(function(){var t;try{t=localStorage.getItem("ng-theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-bs-theme",t)})();</script>
     <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- ng-pwa -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="NivesGuru">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="application-name" content="NivesGuru">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YHX88MXWW4"></script>
     <script>
@@ -39,7 +45,7 @@
                 "https://nivesguru.in/nivesguru-investment-calculator-sgb.svg"
             ],
             "datePublished": "2023-03-23T10:00:00+05:30",
-            "dateModified": "2026-11-12T10:00:00+05:30",
+            "dateModified": "2026-12-10T10:00:00+05:30",
             "author": {
                 "@type": "Person",
                 "name": "Anupam Mondal",
@@ -111,7 +117,7 @@
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
-            "@type": "Website",
+            "@type": "WebPage",
             "name": "Sovereign Gold Bond Calculator: SGB Investment & Returns",
             "url": "https://nivesguru.in/sovereign-gold-bond-calculator",
             "image": [
@@ -338,7 +344,7 @@
             }
         }
     </style>
-    <link rel="stylesheet" href="/assets/css/theme.css?v=2">
+    <link rel="stylesheet" href="/assets/css/theme.css?v=4">
 </head>
 
 <body onload="sgbCalc()">
@@ -369,6 +375,7 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>Money Hub</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
@@ -451,11 +458,13 @@
                                     <li><a class="dropdown-item" href="hra-calculator">HRA Calculator</a></li>
                                     <li><a class="dropdown-item" href="gratuity-calculator">Gratuity Calculator</a></li>
                                     <li><a class="dropdown-item" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                     <li><a class="dropdown-item" href="cagr-calculator">CAGR Calculator</a></li>
                                     <li><a class="dropdown-item" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                     <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
                                     <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
                                     <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -513,9 +522,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu" data-bs-popper="static">
-                                    <li><a class="dropdown-item" href="./">English</a></li>
-                                    <li><a class="dropdown-item" href="./hi/boi-sb-calculator">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="./bn/boi-sb-calculator">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/sovereign-gold-bond-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/sgb-calculator">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/sgb-calculator">বাংলা</a></li>
                                 </ul>
                             </li>
                         </ul>
@@ -561,7 +570,7 @@
                                             <div class="col">
                                                 <div class="d-block float-end">
                                                     <input class="text-end d-inline-block fs-5 border-0" type="number"
-                                                        value="6263" style="width: 70px;" id="disp-goldp"
+                                                        value="6263" style="width: 70px;" id="disp-goldp" aria-label="Gold bond price per gram (₹)"
                                                         onchange="goldpChange()">
                                                     <span class="text-end d-inline-block">₹</span>
                                                 </div>
@@ -582,7 +591,7 @@
                                             <div class="col">
                                                 <div class="d-block float-end">
                                                     <input class="text-end d-inline-block fs-5 border-0" type="number"
-                                                        value="1" style="width: 70px;" id="disp-qgold"
+                                                        value="1" style="width: 70px;" id="disp-qgold" aria-label="Quantity of gold (grams)"
                                                         onchange="goldqChange()">
                                                     <span class="text-end d-inline-block">g</span>
                                                 </div>
@@ -682,7 +691,7 @@
                                     </tr>
                                     <tr>
                                         <td class="lead fs-6 py-1 border-0">
-                                            <a href="#sgb-tax-benifit">Tax Benifits of SGB Gold Bond</a>
+                                            <a href="#sgb-tax-benifit">Tax Rules for SGB Gold Bond</a>
                                         </td>
                                     </tr>
                                     <tr>
@@ -1448,7 +1457,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-12">
-                    <h5 class="text-danger my-3">Try other Investment Calculators for Retirement</h5>
+                    <h2 class="h5 text-danger my-3">Try other Investment Calculators for Retirement</h2>
                 </div>
                 <div class="col-md-4 col-12">
                     <div class="card mb-4 p-3">
@@ -1517,12 +1526,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12">
-                    <h2 class="h4 my-5">Tax Benifits of SGB / Sovereign Gold Bond Calculator</h2>
-                    <p class="lead fs-6">Fully tax exemption for income tax on <strong>SGB / Sovereign Gold
-                            Bond</strong> after maturity. After maturity there are no scope for deduction on
-                        <strong>Long-term Capital Gains (LTCG)</strong> or <strong>Short-term Capital Gain
-                            (STCG)</strong>.
-                    </p>
+                    <h2 class="h4 my-5">Tax Rules for SGB / Sovereign Gold Bond Calculator</h2>
+                    <p class="lead fs-6">Capital gains on <strong>SGB / Sovereign Gold Bond</strong> redemption at maturity (8 years) are tax-free only if you bought the bond in the original RBI issue and held it until maturity. From 1 April 2026 (Budget 2026), bonds bought on the stock exchange are taxed on their gains even at maturity, and early redemption after 5 years is taxed as long-term capital gains at 12.5%. The 2.5% yearly interest is always taxable at your slab rate.</p>
                     <div class="fb-page" data-href="https://www.facebook.com/nivesguru/" data-tabs="timeline"
                         data-width="320" data-height="130" data-small-header="false" data-adapt-container-width="true"
                         data-hide-cover="false" data-show-facepile="true">
@@ -1610,10 +1615,7 @@
                     <p class="lead fs-6"><strong>Comparing Different Investment Options: </strong>Investors can use
                         an SGB calculator for Investment to compare the returns offered by different investment options
                         and choose the one that best fits their financial goals.</p>
-                    <p class="lead fs-6"><strong>Taking Advantage of Tax Benefits: </strong>SGB offers tax benefits
-                        under Section 80C of the Income Tax Act, which allows investors to claim deductions on their
-                        investments. By using an SGB calculator for Investment, investors can ensure that they take full
-                        advantage of these tax benefits</p>
+                    <p class="lead fs-6"><strong>Know the tax rules: </strong>SGB investments do not qualify for any Section 80C deduction. The tax advantage is limited to tax-free capital gains at maturity for original-issue subscribers, so use the calculator to compare post-tax returns with gold ETFs and other options.</p>
                 </div>
             </div>
         </div>
@@ -1623,14 +1625,11 @@
             <div class="row">
                 <div class="col-lg-9 col-md-6 col-12">
                     <h2 class="h4 my-3">SGB Return Calculator : Maturity Value & Formula</h2>
-                    <p class="lead fs-6">Maturity Value = (Investment Amount x Prevailing Price of Gold x (1 + Rate
-                        of Interest/100))/100
-                        <br> Where:
-                        <br> Maturity value = the total value of the investment at maturity
-                        <br> Investment amount = the amount invested initially
-                        <br> Prevailing price of gold = the price of gold at the time of investment
-                        <br> Rate of interest = the interest rate offered by the scheme
-                        <br> Duration of investment = the number of years the investment is held
+                    <p class="lead fs-6">Maturity value = Number of grams × Gold price at redemption
+                        <br> Interest = Number of grams × Issue price × 2.5% a year, paid every six months
+                        <br> Where: <br> Gold price at redemption = average IBJA closing price of 999 gold for the three business days before the redemption date
+                        <br> Issue price = price per gram when the bond was issued
+                        <br> Example: 10 grams of 2023-24 Series I (issued at ₹5,926) earn about ₹1,482 interest a year, and at a redemption price of ₹14,167 they are worth ₹1,41,670.
                     </p>
                     <div class="my-4">
                         <a href="#calculator" title="Sovereign Gold Bond investment (SGB) Calculator"
@@ -1648,7 +1647,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-12">
-                    <h5 class="text-danger my-3">Try some popular Investment Calculators</h5>
+                    <h2 class="h5 text-danger my-3">Try some popular Investment Calculators</h2>
                 </div>
                 <div class="col-md-4 col-12">
                     <div class="card mb-4 p-3">
@@ -1767,12 +1766,10 @@
             <div class="row">
                 <div class="col-12">
                     <h2 class="h4 mb-3">SGB | Sovereign Gold Bond Calculator - FAQs</h2>
-                    <h3 class="fs-6">What is the SGB price for Feb 2024?</h3>
-                    <p class="lead fs-6"><strong>SGB price</strong> for <strong>Feb, 2024</strong> is
-                        <strong>₹6,263</strong> per gram of gold, calculated from the average closing prices by IBJA
-                        for
-                        999 purity gold over the last three working days before the subscription period.
-                    </p>
+                    <h3 class="fs-6">How can I buy SGB now?</h3>
+                    <p class="lead fs-6">Only on the secondary market. No new tranche has been issued since February 2024. Listed SGB series trade on NSE and BSE and can be bought through a demat account, usually at a small discount or premium to the market price of gold.</p>
+                    <h3 class="fs-6">What is the SGB premature redemption price?</h3>
+                    <p class="lead fs-6">RBI sets it as the simple average of IBJA closing prices of 999-purity gold for the three business days before the redemption date. For example, SGB 2021-22 Series VII was redeemed on 2 November 2026 at ₹14,167 per unit (one gram).</p>
                     <h3 class="fs-6">Is it mandatory to redeem SGB after 8 years?</h3>
                     <p class="lead fs-6">Though the tenor of the bond is 8 years, early encashment/redemption of the
                         bond is allowed after fifth year from the date of issue on coupon payment dates. The bond
@@ -1782,13 +1779,8 @@
                         redeemed prematurely on coupon payment dates after the 5th year from the date of issue. A
                         charge
                         of ₹150 + 18% GST will be imposed for rematerialisation or redemption.</p>
-                    <h3 class="fs-6">Can I buy SGB multiple times in a year?</h3>
-                    <p class="lead fs-6">An investor/trust can buy 4 Kg/20 Kg worth of gold every year as the
-                        ceiling
-                        has been fixed on a fiscal year (April-March) basis.</p>
-                    <h3 class="fs-6">When can I buy SGB in 2024?</h3>
-                    <p class="lead fs-6">SGB (Sovereign Gold Bond) 2023-24 scheme Series IV subscription will be
-                        start from 12th - 16th February, 2024. Date of Issuance - 21st February, 2024.</p>
+                    <h3 class="fs-6">Is there a limit on how much SGB I can hold?</h3>
+                    <p class="lead fs-6">When new bonds were issued, each person could subscribe up to 4 kg a financial year (20 kg for trusts). That limit applied to subscriptions from RBI; bonds bought on the stock exchange count towards it for the year you buy them.</p>
                 </div>
             </div>
         </div>
@@ -1809,11 +1801,13 @@
                                 <li class="nav-item"><a class="nav-link" href="gratuity-calculator">Gratuity Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="gst-calculator">GST Calculator (GST 2.0)</a></li>
                                 <li class="nav-item"><a class="nav-link" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="cagr-calculator">CAGR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                             </ul>
                         </div>
                     </div>
@@ -1823,7 +1817,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card lead fs-6 my-4">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Few more Tax Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Few more Tax Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -1852,7 +1846,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card bg-light lead fs-6 my-2">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Our Finance Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Our Finance Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -1885,7 +1879,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card lead fs-6 my-4">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Some Savings Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Some Savings Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -2143,7 +2137,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-sponsored by
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -2154,7 +2149,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
+    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
 
     <script>
         let sgbprice = parseInt(document.getElementById("goldp").value);
@@ -2231,7 +2226,7 @@
         }
     </script>
     <!-- <script src="app.js"></script> -->
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 </body>
 
 </html>

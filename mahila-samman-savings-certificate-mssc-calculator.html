@@ -8,6 +8,12 @@
     <meta name="color-scheme" content="light dark">
     <script>(function(){var t;try{t=localStorage.getItem("ng-theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-bs-theme",t)})();</script>
     <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- ng-pwa -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="NivesGuru">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="application-name" content="NivesGuru">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YHX88MXWW4"></script>
     <script>
@@ -38,7 +44,7 @@
                 "https://nivesguru.in/mahila-samman-savings-certificate-calculator.svg"
             ],
             "datePublished": "2023-09-12T10:00:00+05:30",
-            "dateModified": "2026-11-12T10:00:00+05:30",
+            "dateModified": "2026-12-10T10:00:00+05:30",
             "author": {
                 "@type": "Person",
                 "name": "Anupam Mondal",
@@ -340,7 +346,7 @@
                     #fff 100%);
         }
     </style>
-    <link rel="stylesheet" href="/assets/css/theme.css?v=2">
+    <link rel="stylesheet" href="/assets/css/theme.css?v=4">
 </head>
 
 <body onload="msscCalculator()">
@@ -371,6 +377,7 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>Money Hub</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
@@ -454,11 +461,13 @@
                                     <li><a class="dropdown-item" href="hra-calculator">HRA Calculator</a></li>
                                     <li><a class="dropdown-item" href="gratuity-calculator">Gratuity Calculator</a></li>
                                     <li><a class="dropdown-item" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                     <li><a class="dropdown-item" href="cagr-calculator">CAGR Calculator</a></li>
                                     <li><a class="dropdown-item" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                     <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
                                     <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
                                     <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -553,6 +562,7 @@
                                 </div>
                                 <h1 class="lead fs-3 mb-5 px-5">MSSC: Mahila Samman Savings Certificate Calculator
                                     online</h1>
+<p class="ng-ratecheck small text-muted mb-3 mx-auto" style="max-width:48rem">Current rate: <b>7.5% a year on existing certificates (closed to new deposits since 31 March 2025)</b> for October–December 2026. Last checked 13 December 2026 against the Ministry of Finance notification · Source: <a href="https://www.nsiindia.gov.in/" rel="noopener" target="_blank">National Savings Institute</a> · Next review 1 January 2027.</p>
 <div class="alert alert-warning ng-closed-note my-3" role="note"><strong>Scheme closed to new deposits.</strong> Mahila Samman Savings Certificate was available only for deposits made up to <strong>31 March 2025</strong>. Existing certificates run their full 2-year term at 7.5%. Use this calculator to check maturity on an existing account; for new savings, compare the <a href="/post-office-time-deposit-td-calculator">Post Office TD</a>, <a href="/national-savings-certificate-nsc-calculator">NSC</a> or <a href="/sukanya-samriddhi-yojana-ssy-calculator">SSY</a> calculators.</div>
                                 <form class="lead px-5">
                                     <div class="mb-3">
@@ -876,6 +886,8 @@
             </div>
             <div class="row">
                 <div class="col-md-6 col-12">
+                    <p>Can I still open a Mahila Samman Savings Certificate?</p>
+                    <p class="lead fs-6">No. The scheme accepted new deposits only until 31 March 2025 (Department of Posts SB Order 03/2025). Accounts opened before that date continue for their 2-year term at 7.5% and are paid out on maturity.</p>
                     <p>Can a non-resident Indian (NRI) invest in the Mahila Samman Savings Certificate?</p>
                     <p class="lead fs-6">No, any NRI are not eligible for Mahila Samman Savings Certificate investment
                         and this scheme only available for Indian citizens / women / girls resides in India</p>
@@ -922,9 +934,7 @@
                 </div> -->
                 <div class="col-md-6 col-12">
                     <p>Is there any last date for MSSC?</p>
-                    <p class="lead fs-6">Yes, the last date of opening a Mahila Samman Savings Certifacate is 31st Mar,
-                        2025. MSSC investment started in 2023 and can able to utilise the benifit to get good return of
-                        interest on your savings upto Mar, 2025. </p>
+                    <p class="lead fs-6">Yes. New accounts could be opened only until 31 March 2025. The scheme started in April 2023; accounts already open keep earning 7.5% until their 2-year term ends.</p>
                 </div>
                 <div class="col-md-6 col-12">
                     <p>Is there any Income Tax benifits for MSSC?</p>
@@ -966,11 +976,13 @@
                                 <li class="nav-item"><a class="nav-link" href="gratuity-calculator">Gratuity Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="gst-calculator">GST Calculator (GST 2.0)</a></li>
                                 <li class="nav-item"><a class="nav-link" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="cagr-calculator">CAGR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                             </ul>
                         </div>
                     </div>
@@ -980,7 +992,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card lead fs-6 my-4">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Few more Tax Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Few more Tax Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -1009,7 +1021,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card bg-light lead fs-6 my-2">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Our Finance Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Our Finance Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -1042,7 +1054,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card lead fs-6 my-4">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Some Savings Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Some Savings Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -1300,7 +1312,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-sponsored by
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -1311,7 +1324,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
+    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
         function dispInv() {
             let invdisp = document.getElementById("fd_toti").value;
@@ -1334,7 +1347,7 @@
             let fdtoti = document.getElementById("fd_toti").value;
             let fdroi = document.getElementById("fd_roi").value;
             let fdidur = document.getElementById("fd_idur").value;
-            let toti = ((fdtoti * fdroi * fdidur) / 100);
+            let toti = Math.round(fdtoti * (Math.pow(1 + fdroi / 400, 4 * fdidur) - 1)); // quarterly compounding, as banks do for cumulative FDs
             let mamnt = (parseInt(toti) + parseInt(fdtoti));
             let xtinv = (mamnt - toti);
             // document.getElementById("inte").innerHTML = "interest earned : ₹" + toti;
@@ -1372,7 +1385,7 @@
         }
     </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 </body>
 
 </html>

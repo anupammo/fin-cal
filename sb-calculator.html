@@ -7,6 +7,12 @@
     <meta name="color-scheme" content="light dark">
     <script>(function(){var t;try{t=localStorage.getItem("ng-theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-bs-theme",t)})();</script>
     <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- ng-pwa -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="NivesGuru">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="application-name" content="NivesGuru">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YHX88MXWW4"></script>
     <script>
@@ -38,7 +44,7 @@
                 "https://nivesguru.in/nivesguru-investment-calculator-sb.svg"
             ],
             "datePublished": "2023-05-23T10:00:00+05:30",
-            "dateModified": "2023-11-30T02:20:00+05:30",
+            "dateModified": "2026-12-10T10:00:00+05:30",
             "author": {
                 "@type": "Person",
                 "name": "Anupam Mondal",
@@ -68,25 +74,44 @@
         }
     </script>
     <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": [{
-            "@type": "Question",
-            "name": "Is a simple interest calculator suitable for complex financial scenarios?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, a good calculator can handle a variety of financial scenarios, offering accurate results for complex calculations."
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "How do I get a SB / Savings Account?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Any Indian citizen have the voting rights can open a savings A/c through Pradhan Mantri Jan-Dhan Yojana (PMJDY) from any SEBI regulated private or public banks, from nearest Indain Post Offices. Also you can open a Savings Account through online without visiting the branch and get benifited by different oppertunities from Governmnet."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How many transactions are allowed in SB account?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The typical range of 3 to 5 transactions per month is the maximum allowed without incurring any fees (financial and non-financial). Every time the cash deposit limit in your savings account surpasses INR 50,000, you must supply your PAN card information."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Who Cannot open an SB account?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Political parties These Institutions / Organisations are specifically excluded from opening SB Accounts with Banks and earn interest thereon and hence branches are prohibited from opening such Accounts."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What are the rules of savings account?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The customer has to maintain minimum balance in the account as maybe prescribed by the Bank from time to time. Failure to maintain such minimum balance in the account will attract penalty as may be levied by the Bank. Account holder needs to submit their AADHAAR and PAN details to verify their identity. Also if required 15G/15H to preventing deduction of TDS."
+                }
             }
-          }, {
-            "@type": "Question",
-            "name": "Can I use a simple interest calculator for international currencies?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "While general calculators work with any currency, using a Rupee-specific calculator provides more context for users in India."
-            }
-          }]
-        }
+        ]
+    }
     </script>
     <script type="application/ld+json">
         {
@@ -234,7 +259,7 @@
             max-width: 340px
         }
     </style>
-    <link rel="stylesheet" href="/assets/css/theme.css?v=2">
+    <link rel="stylesheet" href="/assets/css/theme.css?v=4">
 </head>
 <body>
     <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
@@ -264,6 +289,7 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>Money Hub</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
@@ -346,11 +372,13 @@
                                     <li><a class="dropdown-item" href="hra-calculator">HRA Calculator</a></li>
                                     <li><a class="dropdown-item" href="gratuity-calculator">Gratuity Calculator</a></li>
                                     <li><a class="dropdown-item" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                     <li><a class="dropdown-item" href="cagr-calculator">CAGR Calculator</a></li>
                                     <li><a class="dropdown-item" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                     <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
                                     <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
                                     <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -408,9 +436,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu" data-bs-popper="static">
-                                    <li><a class="dropdown-item" href="./">English</a></li>
-                                    <li><a class="dropdown-item" href="./hi/boi-sb-calculator">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="./bn/boi-sb-calculator">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/sb-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/sb-calculator">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/sb-calculator">বাংলা</a></li>
                                 </ul>
                             </li>
                         </ul>
@@ -444,7 +472,7 @@
                                             </div>
                                             <div class="col">
                                                 <!-- <label class="form-label fw-bold float-end" id="inv-disp">10000</label> -->
-                                                <input type="number" class="fw-bold float-end" id="amt_ti" value="2000" min="1000" max="100000" oninput="scroll_ti.value=amt_ti.value">
+                                                <input type="number" class="fw-bold float-end" id="amt_ti" aria-label="Total investment (₹)" value="2000" min="1000" max="100000" oninput="scroll_ti.value=amt_ti.value">
                                             </div>
                                         </div>
                                         <!-- <input type="range" class="form-range" min="1000" max="100000" step="100"
@@ -462,7 +490,7 @@
                                             </div>
                                             <div class="col">
                                                 <!-- <label class="form-label fw-bold float-end" id="age-disp">2</label> -->
-                                                <input type="number" class="fw-bold float-end" id="amt_ri" value="2" min="1" max="15" oninput="scroll_ri.value=amt_ri.value">
+                                                <input type="number" class="fw-bold float-end" id="amt_ri" aria-label="Rate of interest (%)" value="2" min="1" max="15" oninput="scroll_ri.value=amt_ri.value">
                                             </div>
                                         </div>
                                         <!-- <input type="range" class="form-range" min="1" max="15" step=".1" value="2"
@@ -481,7 +509,7 @@
                                             </div>
                                             <div class="col">
                                                 <!-- <label class="form-label fw-bold float-end" id="dur-disp">5</label> -->
-                                                <input type="number" class="fw-bold float-end" id="amt_tm" value="1" min="1" max="25" oninput="scroll_tm.value=amt_tm.value">
+                                                <input type="number" class="fw-bold float-end" id="amt_tm" aria-label="Time period (years)" value="1" min="1" max="25" oninput="scroll_tm.value=amt_tm.value">
                                             </div>
                                         </div>
                                         <!-- <input type="range" class="form-range" min="1" max="25" step="1" value="5"
@@ -863,11 +891,13 @@
                                 <li class="nav-item"><a class="nav-link" href="gratuity-calculator">Gratuity Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="gst-calculator">GST Calculator (GST 2.0)</a></li>
                                 <li class="nav-item"><a class="nav-link" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="cagr-calculator">CAGR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                             </ul>
                         </div>
                     </div>
@@ -1027,7 +1057,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-sponsored by
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -1038,7 +1069,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
+    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
         function dispInv() {
             let invdisp = document.getElementById("fd_toti").value;
@@ -1065,7 +1096,7 @@
             let fdroi = document.getElementById("scroll_ri").value;
             let fdidur = document.getElementById("scroll_tm").value;
 
-            let toti = ((fdtoti * fdroi * fdidur) / 100);
+            let toti = Math.round(fdtoti * (Math.pow(1 + fdroi / 400, 4 * fdidur) - 1)); // quarterly compounding, as banks do for cumulative FDs
             let mamnt = (parseInt(toti) + parseInt(fdtoti));
             // document.getElementById("inte").innerHTML = toti;
             // document.getElementById("mval").innerHTML = mamnt;
@@ -1106,6 +1137,6 @@
         }
     </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 </body>
 </html>

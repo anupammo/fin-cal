@@ -1,7 +1,7 @@
 ---json
 {
-  "title": "हमारे बारे में | निवेश कैलकुलेटर - वित्तीय योजना भविष्य",
-  "description": "भारत सरकार ने डिजिटल इंडिया पहल शुरू की और भारतीय स्वतंत्रता की 75वीं वर्षगांठ पर टीम निवेशगुरु आजादी का अमृत महोत्सव मना रही है",
+  "title": "हमारे बारे में — Nivesguru की टीम और काम करने का तरीक़ा",
+  "description": "Nivesguru कोलकाता की एक छोटी टीम है जो भारतीय परिवारों के लिए बचत, निवेश, पेंशन और टैक्स के मुफ़्त कैलकुलेटर हिंदी, बांग्ला और अंग्रेज़ी में बनाती है। जानिए हम कौन हैं और हिसाब कैसे करते हैं।",
   "translations": [
     "en",
     "hi",
@@ -13,7 +13,7 @@
 }
 ---
 {% raw %}
-    <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
+    <a class="visually-hidden-focusable ng-skip" href="#main">मुख्य जानकारी पर जाएँ</a>
     <nav class="navbar ng-nav navbar-expand-lg" aria-label="Main">
                 <div class="container">
                     <a class="navbar-brand fw-bold" href="./" title="Nivesguru">
@@ -24,7 +24,7 @@
                     </a>
                     <div class="ng-actions d-flex align-items-center order-lg-last ms-auto ms-lg-2">
                         <span id="ngLang" class="d-none d-sm-inline-flex"></span>
-                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">Search</span><kbd class="d-none d-xl-inline">/</kbd></button>
+                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">खोजें</span><kbd class="d-none d-xl-inline">/</kbd></button>
                         <button type="button" class="ng-icon-btn ng-theme-btn" id="ngTheme" aria-label="Toggle dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
                     </div>
                     <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
@@ -40,10 +40,11 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/hi/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>मनी हब</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Investment कैलकुलेटर
+                                    निवेश योजनाएँ
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li>
@@ -88,25 +89,41 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Finance कैलकुलेटर
+                                    लोन और टैक्स
                                 </a>
                                 <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="income-tax-calculator">इनकम टैक्स कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C टैक्स बचत प्लानर</a></li>
                                     <li><a class="dropdown-item" href="emi-calculator-online">EMI कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item"
                                             href="systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="swp-calculator-online">SWP कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="compound-interest-calculator">Compound Interest
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="simple-interest-calculator">Simple Interest
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="inflation-calculator-india">Inflation कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">Lumpsum कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="simple-interest-calculator">साधारण ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="inflation-calculator-india">महँगाई कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">एकमुश्त निवेश कैलकुलेटर</a></li>
+                                
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="salary-calculator">सैलरी (इन-हैंड) कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="hra-calculator">HRA छूट कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="epf-calculator">EPF (PF) कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="gratuity-calculator">ग्रेच्युटी कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="tds-calculator">TDS कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="gst-calculator">GST कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="home-loan-emi-calculator">होम लोन EMI कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="retirement-calculator">रिटायरमेंट कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="step-up-sip-calculator">स्टेप-अप SIP कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">गोल SIP कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="cagr-calculator">CAGR कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Savings कैलकुलेटर
+                                    बैंक बचत
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
@@ -139,12 +156,12 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    About
+                                    जानकारी
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="about-us">About Us</a></li>
-                                    <li><a class="dropdown-item" href="contact-us">Contact Us</a></li>
-                                    <li><a class="dropdown-item" href="faq-page">FAQ</a></li>
+                                    <li><a class="dropdown-item" href="about-us">हमारे बारे में</a></li>
+                                    <li><a class="dropdown-item" href="contact-us">संपर्क करें</a></li>
+                                    <li><a class="dropdown-item" href="faq-page">सवाल-जवाब</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -161,9 +178,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="../about-us">English</a></li>
-                                    <li><a class="dropdown-item" href="about-us">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="../bn/about-us">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/about-us">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/about-us">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/about-us">বাংলা</a></li>
                                 </ul>
                             </li>
                         </ul>
@@ -187,25 +204,8 @@
                                             </li>
                                         </ol>
                                     </nav>
-                                    <h1 class="h2">हमारे बारे में | निवेश कैलकुलेटर - वित्तीय योजना भविष्य</h1>
-                                    <p class="lead fs-6"><strong>भारत सरकार</strong> शुरू कर दिया <strong>Digital
-                                            India</strong> पहल और पर <strong>भारतीय की 75वीं वर्षगांठ
-                                            आजादी</strong>, टीम निवेशगुरु जश्न मना रही है <strong>आज़ादी का अमृत
-                                            महोत्सव</strong> इस निःशुल्क निवेश कैलकुलेटर के माध्यम से। निवेसगुरु है
-                                        निवेश के बारे में अपडेट और अच्छी सेवानिवृत्ति सुनिश्चित करने के लिए भारत के लिए
-                                        समर्पित
-                                        हर भारतीय के लिए काल। हम उपलब्ध करा रहे हैं <strong>मुफ़्त निवेश
-                                            कैलकुलेटर</strong> और विभिन्न प्रकार के निवेशों के बारे में जानकारी
-                                        कम निवेश पर सर्वोत्तम लाभ देता है। निवेसगुरु हर व्यक्ति तक पहुंचने का प्रयास
-                                        करेगा
-                                        जो भारतीय अपना भविष्य सुरक्षित करना चाहते हैं लेकिन कैसे करें इसकी पर्याप्त
-                                        जानकारी नहीं है
-                                        दुर्घटना से बचाने के लिए उनके जीवन का बीमा कराना और हमसे लाभान्वित होना। थे
-                                        सरकार द्वारा उपलब्ध सभी प्रकार की वित्तीय योजना/सहायता को भी बढ़ावा देना
-                                        भारत की। पसंद <strong>बीमा योजना</strong>, लड़कियों के लिए योजना,
-                                        <strong>Pension
-                                            Plan</strong>, <strong>सरकारी बांड</strong>और बहुत दूसरे।
-                                    </p>
+                                    <h1 class="h2">हमारे बारे में</h1>
+                                    <p class="lead fs-6">Nivesguru की शुरुआत एक सीधे सवाल से हुई: आम परिवार को PPF, FD या पेंशन का हिसाब समझने के लिए अंग्रेज़ी के भारी-भरकम पन्ने क्यों पढ़ने पड़ें? हम कोलकाता की एक छोटी टीम हैं, और हमारा काम है पैसे के ज़रूरी हिसाब को आसान भाषा और आसान कैलकुलेटर में आप तक पहुँचाना — मुफ़्त।</p>
                                 </div>
                             </div>
                         </div>
@@ -224,257 +224,26 @@
             </div>
         </div>
     </header>
-    <section class="mt-5" id="welcome">
+    <section class="my-5" id="about">
         <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <div class="">
-                        <h2 class="text-start">निवेसगुरु में आपका <br> <span
-                                class="display-3 text-primary fw-bold">स्वागत है</span>
-                        </h2>
-                        <p class="lead fs-6 text-start">व्यक्तियों और व्यवसायों के लिए विशेषज्ञ वित्तीय सलाह और संसाधन
-                            प्रदान करने के लिए समर्पित एक वेबसाइट। अनुभवी वित्तीय पेशेवरों की हमारी टीम व्यक्तिगत और
-                            समग्र दृष्टिकोण के माध्यम से आपके वित्तीय लक्ष्यों को प्राप्त करने में आपकी सहायता करने के
-                            लिए प्रतिबद्ध है। निवेसगुरु में, हम समझते हैं कि प्रत्येक व्यक्ति की वित्तीय स्थिति अद्वितीय
-                            होती है। यही कारण है कि हम वित्तीय योजना, निवेश प्रबंधन, कर योजना और सेवानिवृत्ति योजना सहित
-                            कई प्रकार की सेवाएं प्रदान करते हैं। हमारी टीम एक अनुकूलित वित्तीय योजना विकसित करने के लिए
-                            प्रत्येक ग्राहक के साथ मिलकर काम करती है जो उनके अद्वितीय लक्ष्यों, जोखिम सहनशीलता और
-                            वित्तीय स्थिति को ध्यान में रखती है।</p>
-                    </div>
-                </div>
-                <div class="col-md-2 col-12">
-                </div>
-                <div class="col-md-4 col-12 float-end">
-                    <img loading="lazy" decoding="async" src="../nivesguru-investment-calculator-about-us-1st.svg" width="400" height="400"
-                        alt="Nives Guru About Us svg">
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="mt-5" id="mission-vission">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h2 mb-5 text-center">मिशन | निवेशगुरु का दर्शन</h2>
-                    <p class="lead fs-6 mb-5">हम सशक्त परिवार के साथ सशक्त भारत को बदलने के लिए प्रतिबद्ध हैं
-                        एक मिशन के रूप में अर्थव्यवस्था और एक मिशन के रूप में हर घर खुशहाली का विज़न। हमें पहुंचने के
-                        लिए सहारे की जरूरत है
-                        प्रत्येक व्यक्ति
-                        जिनके पास इंटरनेट कनेक्शन वाला स्मार्ट फोन है। हम अपने वेब ऐप को प्रगतिशील वेब में अपग्रेड कर
-                        रहे हैं
-                        ऐप (पीडब्ल्यूए) ताकि हमारा उपयोगकर्ता बिना इंटरनेट के भी टूल तक पहुंच सके और जल्द ही हमारा
-                        मोबाइल लॉन्च होगा
-                        बेहतर उपयोगकर्ता अनुभव के लिए ऐप। हमारी आधी से ज्यादा आबादी तक पहुंचने की योजना है
-                        अगले कुछ साल. साथ ही आत्मनिर्भर भारत अभियान या आत्मनिर्भर भारत के लिए हमारा दृष्टिकोण। टीम
-                        निवेसगुरु के पास भारत में योगदान दे रहे उद्यमियों, स्टार्टअप की मदद करने की भी क्षमता है
-                        नई ऊंचाईयां पाने के लिए. हम मदद करने या विस्तारित समर्थन प्रदान करने में सक्षम होने में वास्तव
-                        में खुश हैं
-                        वेबसाइट डिज़ाइन, वेब विकास, खोज इंजन अनुकूलन[एसईओ], डिजिटल मार्केटिंग, एसएएएस आधारित
-                        एप्लिकेशन, वेबसाइट प्रबंधन, अनुकूलन, सुरक्षा और यदि आवश्यक हो तो परामर्श भी। यहाँ
-                        हमारी कुछ सेवाएँ हैं जहाँ हमारी टीम ने कौशल बढ़ाया है और दुनिया भर में सेवा प्रदान की है
-                        7 साल। कृपया हमें बताएं ताकि हम आप तक पहुंच सकें और यथाशीघ्र चीजों का समाधान कर सकें। </p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-4 col-md-4 col-12">
-                    <div class="card shadow-sm border-0 mb-3">
-                        <div class="text-center text-primary ico-flip mt-4">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" fill="currentColor"
-                                class="bi bi-calculator" viewBox="0 0 16 16">
-                                <path
-                                    d="M12 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1h8zM4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4z" />
-                                <path
-                                    d="M4 2.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5h-7a.5.5 0 0 1-.5-.5v-2zm0 4a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1zm3-6a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1zm3-6a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-1zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-4z" />
-                            </svg>
-                        </div>
-                        <div class="card-body">
-                            <p class="h5 mb-3">मुक्त <br /><span class="text-primary h2">कैलकुलेटर</span></p>
-                            <p class="lead fs-6">भारत के लिए मुफ़्त कैलकुलेटर, निवेश और रिटर्न को दर्शाता है
-                                बहुत ही सरल तरीके से. सभी लोगों को प्रोत्साहित करना, शिक्षित करना और अपडेट करना ऐसा नहीं
-                                है
-                                नई निवेश योजनाओं में बहुत रुचि रखते हैं और योजनाएं लाभदायक होने के साथ-साथ बहुत अच्छी भी
-                                होती हैं
-                                रिटर्न.</p>
-                            <a href="#section3" class="stretched-link">सब पता करो</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-4 col-12">
-                    <div class="card bg-dark shadow-sm border-0 mb-3">
-                        <div class="text-center text-white ico-flip mt-4">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" fill="currentColor"
-                                class="bi bi-people-fill" viewBox="0 0 16 16">
-                                <path
-                                    d="M7 14s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1H7Zm4-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-5.784 6A2.238 2.238 0 0 1 5 13c0-1.355.68-2.75 1.936-3.72A6.325 6.325 0 0 0 5 9c-4 0-5 3-5 4s1 1 1 1h4.216ZM4.5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" />
-                            </svg>
-                        </div>
-                        <div class="card-body">
-                            <p class="text-white h5 mb-3">हमारा <br /><span class="text-warning h2">कुशल टीम</span>
-                            </p>
-                            <p class="text-white lead fs-6">टीम निवेसगुरु के पास इसे संभालने का व्यापक अनुभव है
-                                अंतर्राष्ट्रीय ग्राहक
-                                और परियोजनाएं. हमेशा सर्वोत्तम परिणाम प्रदान किया और 5 आरंभ रेटिंग और समीक्षाएँ अर्जित
-                                कीं
-                                संयुक्त राज्य अमेरिका, यूरोपीय संघ, एशिया, अफ्रीका और खाड़ी देशों से भी।</p>
-                            <a href="#section2" class="stretched-link text-warning">टीम के सदस्य</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-4 col-12">
-                    <div class="card shadow-sm border-0 mb-3">
-                        <div class="text-center text-primary ico-flip mt-4">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" fill="currentColor"
-                                class="bi bi-headset" viewBox="0 0 16 16">
-                                <path
-                                    d="M8 1a5 5 0 0 0-5 5v1h1a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a6 6 0 1 1 12 0v6a2.5 2.5 0 0 1-2.5 2.5H9.366a1 1 0 0 1-.866.5h-1a1 1 0 1 1 0-2h1a1 1 0 0 1 .866.5H11.5A1.5 1.5 0 0 0 13 12h-1a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h1V6a5 5 0 0 0-5-5z" />
-                            </svg>
-                        </div>
-                        <div class="card-body">
-                            <p class="h5 mb-3">श्रेष्ठ <br /><span class="text-primary h2">24x7 समर्थन</span></p>
-                            <!-- <p class="card-title text-center h2">Support</p> -->
-                            <p class="card-text lead fs-6">हमारे पास पेशेवर और समर्पित सहायता टीम 24x7 उपलब्ध है
-                                आपके प्रश्नों के लिए. हम संपूर्ण भारत और दुनिया भर में अंतर्राष्ट्रीय ग्राहकों को सेवा
-                                प्रदान कर रहे हैं। हमारा
-                                विशेषज्ञ पैनल हमेशा आपके बहुमूल्य प्रोजेक्ट के बारे में आपसे सुनने के लिए उत्सुक रहता
-                                है।</p>
-                            <a href="contact-us" class="stretched-link">अब जोड़ो</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="mt-5" id="we-provide">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <img src="../nivesguru-investment-calculator-about-us-2nd.svg" class="my-5" width="400" height="400"
-                        loading="lazy" alt="About us - Nivesguru | Investment Calculator"
-                        title="About us - Nivesguru | Investment Calculator">
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="">
-                        <h2 class="text-end">क्या हैं<br> <span class="display-3 text-primary fw-bold">हम प्रदान
-                                ?</span>
-                        </h2>
-                        <p class="lead text-end fs-6">टीम निवेसगुरु के पास कुशल पेशेवरों की एक विस्तृत टीम है
-                            वेब/ग्राफिक्स डिज़ाइन, वेबसाइट/एसएएएस आधारित एप्लिकेशन विकास जैसी सेवाएं प्रदान करें,
-                            सर्च इंजन ऑप्टिमाइजेशन (एसईओ), डिजिटल मार्केटिंग/सोशल मीडिया मार्केटिंग (एसएमएम) और हैं
-                            यदि आवश्यक हुआ तो अपतटीय आउटसोर्सिंग भी प्रदान करने में सक्षम है। हमारी वेब विकास सेवाएँ हैं
-                            उन व्यवसायों की जरूरतों को पूरा करने के लिए तैयार किया गया है जो अपनी ऑनलाइन स्थापना या
-                            वृद्धि करना चाहते हैं
-                            उपस्थिति। अनुभवी डेवलपर्स की हमारी टीम नवीनतम और सर्वोत्तम तकनीकों के साथ काम करती है
-                            उच्च-प्रदर्शन, प्रतिक्रियाशील और उपयोगकर्ता-अनुकूल वेबसाइटें बनाने की प्रथाएँ जो आकर्षित
-                            करती हैं
-                            और आगंतुकों को शामिल करें। सर्च इंजन ऑप्टिमाइजेशन (एसईओ) किसी की भी सफलता के लिए महत्वपूर्ण
-                            है
-                            ऑनलाइन कारोबार। हमारी एसईओ सेवाएँ व्यवसायों को ऑनलाइन सुधार करने में मदद करने के लिए डिज़ाइन
-                            की गई हैं
-                            दृश्यता और खोज इंजन रैंकिंग, जिसके परिणामस्वरूप वेबसाइट ट्रैफ़िक और राजस्व में वृद्धि हुई।
-                            हमारी डिजिटल मार्केटिंग सेवाएँ व्यवसायों को उनके लक्षित दर्शकों तक पहुँचने में मदद करने के
-                            लिए डिज़ाइन की गई हैं
-                            और विभिन्न ऑनलाइन चैनलों के माध्यम से अपने मार्केटिंग लक्ष्यों को प्राप्त करें।</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="section3" class="mt-5" id="कैलकुलेटर">
-        <div class="container">
-            <div class="row">
-                <div class="col-12 mb-3">
-                    <h2 class="text-center mb-3">निवेशगुरु कैलकुलेटर</h2>
-                    <p class="lead fs-6">निवेश के रूप में हमारा मुफ़्त, अनुकूलित और उपयोगकर्ता के अनुकूल सिमुलेशन वेब
-                        टूल
-                        कैलकुलेटर निवेश और उसके लाभों के प्रति जागरूकता ला सकता है। इससे आप आसानी से अंदाजा लगा सकते हैं
-                        आपके संभावित रिटर्न और आपके पैसे को निवेश करने के तरीके के बारे में निर्णय लेने में सक्षम। यह
-                        निवेश अवधि के बाद अपनी निवेश राशि को उसके परिपक्व मूल्य के साथ दिखाएं
-                        संख्याएँ, चार्ट और ग्राफ़। यहां बैंक, पोस्ट के माध्यम से किए गए निवेश की कुछ श्रेणियां देखें
-                        कार्यालय, बीमा, पेंशन योजनाएं और सरकारी बांड, डिजिटल गोल्ड निवेश और अन्य।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-3 col-md-4 col-12">
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="fixed-deposit-fd-calculator"><span class="fs-5">🪙</span> FD
-                                कैलकुलेटर</a>
-                        </li>
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-12">
+                    <h2>हम क्या करते हैं</h2>
+                    <ul>
+                        <li><b>40 से ज़्यादा मुफ़्त कैलकुलेटर:</b> डाकघर योजनाएँ, बैंक FD/RD, PPF, सुकन्या, NPS, अटल पेंशन, SIP, EMI और इनकम टैक्स।</li>
+                        <li><b>तीन भाषाएँ:</b> हिंदी, बांग्ला और अंग्रेज़ी — ताकि घर के बड़े-बुज़ुर्ग भी ख़ुद हिसाब देख सकें।</li>
+                        <li><b>फ़ैमिली मनी हब:</b> परिवार के लक्ष्य, बीमा और किस्तों का हिसाब एक जगह, जो सिर्फ़ आपके फ़ोन में सेव रहता है।</li>
                     </ul>
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="sb-calculator"><span class="fs-5">🪙</span> SB
-                                कैलकुलेटर</a>
-                        </li>
+                    <h2>हिसाब कहाँ से आता है</h2>
+                    <p>डाकघर योजनाओं की ब्याज दरें वित्त मंत्रालय की तिमाही घोषणा से, पेंशन के नियम PFRDA से और टैक्स के नियम आयकर विभाग से लिए जाते हैं। हर तिमाही दरें बदलने पर हम पेज अपडेट करते हैं। बैंकों की दरें बार-बार बदलती हैं, इसलिए बैंक वाले कैलकुलेटर में हम आपको अपने बैंक की आज की दर डालने को कहते हैं।</p>
+                    <h2>हमारा वादा</h2>
+                    <ul>
+                        <li>हम कोई निवेश उत्पाद नहीं बेचते और किसी योजना के एजेंट नहीं हैं।</li>
+                        <li>कैलकुलेटर आपके ब्राउज़र में चलते हैं — आपकी रकम या कोई निजी जानकारी हमारे सर्वर पर नहीं जाती।</li>
+                        <li>हम कभी खाता नंबर, OTP, PIN या पासवर्ड नहीं माँगते। Nivesguru के नाम से कोई ऐसा माँगे तो वह धोखा है।</li>
+                        <li>साइट विज्ञापनों से चलती है; विज्ञापन हमारी सलाह या हिसाब पर असर नहीं डालते।</li>
                     </ul>
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="rd-calculator"><span class="fs-5">🪙</span> RD
-                                कैलकुलेटर</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-lg-3 col-md-4 col-12">
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="sukanya-samriddhi-yojana-ssy-calculator"><span class="fs-5">🪙</span> SSY
-                                कैलकुलेटर</a>
-                        </li>
-                    </ul>
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="ppf-calculator"><span class="fs-5">🪙</span> PPF
-                                कैलकुलेटर</a>
-                        </li>
-                    </ul>
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="national-pension-system-nps-calculator"><span class="fs-5">🪙</span> NPS
-                                कैलकुलेटर</a>
-                        </li>
-                    </ul>
-
-                </div>
-                <div class="col-lg-3 col-md-4 col-12">
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="apy-calculator"><span class="fs-5">🪙</span> APY कैलकुलेटर</a>
-                        </li>
-                    </ul>
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator"><span
-                                    class="fs-5">🪙</span> PMJJBY
-                                कैलकुलेटर</a>
-                        </li>
-                    </ul>
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="pradhan-mantri-suraksha-bima-yojana-pmsby-calculator"><span class="fs-5">🪙</span>
-                                PMSBY
-                                कैलकुलेटर</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-lg-3 col-md-4 col-12">
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="kvp-calculator"><span class="fs-5">🪙</span> KVP
-                                कैलकुलेटर</a>
-                        </li>
-                    </ul>
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="national-savings-certificate-nsc-calculator"><span class="fs-5">🪙</span> NSC
-                                कैलकुलेटर</a>
-                        </li>
-                    </ul>
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="sgb-calculator"><span class="fs-5">🪙</span> SGB
-                                कैलकुलेटर</a>
-                        </li>
-                    </ul>
+                    <p><small class="text-body-secondary">यहाँ दिए हिसाब शिक्षा और अनुमान के लिए हैं, निवेश सलाह नहीं। बड़ा फ़ैसला लेने से पहले आधिकारिक दर और शर्तें ज़रूर देखें।</small></p>
                 </div>
             </div>
         </div>
@@ -483,8 +252,8 @@
         <div class="container my-5">
             <div class="row">
                 <div class="col-12">
-                    <h2 class="text-center mb-3">टीम निवेसगुरु</h2>
-                    <p class="lead fs-6">अनुभवी डेवलपर्स की हमारी टीम नवीनतम और सर्वोत्तम तकनीकों के साथ काम करती है उच्च-प्रदर्शन, प्रतिक्रियाशील और उपयोगकर्ता-अनुकूल वेबसाइट/वेब एप्लिकेशन बनाने की प्रथाएँ या एसएएएस आधारित ऑनलाइन टूल जो आपके व्यवसाय/संगठन के प्रबंधन, विकास के लिए आवश्यक है आउटरीच या किसी कस्टम आवश्यकता के लिए। जो आकर्षित करता है और आगंतुकों को शामिल करें. हमारी वेब विकास सेवाएँ व्यवसायों की आवश्यकताओं को पूरा करने के लिए तैयार की गई हैं अपनी ऑनलाइन उपस्थिति स्थापित करने या बढ़ाने का प्रयास कर रहे हैं। उपलब्ध कराने के लिए समर्पित एचआर टीम भी है यदि आप सहायता चाहते हैं तो आपकी आवश्यकताओं के लिए यह सर्वोत्तम संसाधन है, हमें इसका समर्थन करने में खुशी होगी भर्ती, आउटसोर्सिंग, ऑफशोर सगाई की प्रक्रिया। पेशेवरों का अनुभवी समूह मौजूद है डिजिटल मार्केटिंग, सर्च इंजन ऑप्टिमाइजेशन के लिए आपकी आवश्यकताओं पर प्रतिक्रिया की प्रतीक्षा कर रहा हूं।</p>
+                    <h2 class="text-center mb-3">टीम Nivesguru</h2>
+                    <p class="lead fs-6">डेवलपर, डिज़ाइनर और वित्त के जानकार — छोटी टीम, पर हर पेज को ख़ुद जाँचकर लिखते हैं।</p>
                 </div>
             </div>
             <div class="row">
@@ -496,7 +265,7 @@
                         <div class="card-body">
                             <p class="text-center">
                                 <a href="https://bhritick.github.io/site" target="_blank"
-                                    class="text-center text-dark h4">रितिक बी</a>
+                                    class="text-center text-dark h4">हृतिक बी</a>
                             </p>
                             <p class="card-text text-center mb-2">सह-संस्थापक | डेवलपर</p>
                             <ul class="nav nav-fill mt-3">
@@ -520,6 +289,44 @@
                                                 d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z" />
                                         </svg>
                                         <small class="mt-1">लिंक्डइन</small>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-4 col-12">
+                    <div class="card border-0">
+                        <img src="/nivesguru-team-amrita-r.webp" width="200" height="200"
+                            class="img-fluid rounded-circle d-block mx-auto mt-4" loading="lazy"
+                            alt="amrita-ray-business-development-manager-nivesguru"
+                            title="Amrita Ray - BDM, Nivesguru">
+                        <div class="card-body">
+                            <p class="text-center">
+                                <a href="#" class="text-center text-dark h4">अमृता आर</a>
+                            </p>
+                            <p class="card-text text-center mb-2">बिज़नेस डेवलपमेंट मैनेजर</p>
+                            <ul class="nav nav-fill mt-3">
+                                <li class="nav-item float-start">
+                                    <a class="nav-link text-dark fs-3 px-2"
+                                        href="https://www.facebook.com/Nivesguru-118950734466440/" target="_blank">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+                                            <path
+                                                d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z" />
+                                        </svg>
+                                        <small class="mt-1">Facebook</small>
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link text-dark fs-3 px-2"
+                                        href="https://www.linkedin.com/company/nivesguru/" target="_blank">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                                            fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
+                                            <path
+                                                d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z" />
+                                        </svg>
+                                        <small class="mt-1">Linkedin</small>
                                     </a>
                                 </li>
                             </ul>
@@ -612,7 +419,7 @@
                                 <a href="https://anupammo.github.io/rahulc" target="_blank"
                                     class="text-center text-dark h4">राहुल सी</a>
                             </p>
-                            <p class="card-text text-center mb-2">सह-संस्थापक | यूआई/यूएक्स | मिडिया</p>
+                            <p class="card-text text-center mb-2">सह-संस्थापक | UI/UX | मीडिया</p>
                             <ul class="nav nav-fill mt-3">
                                 <li class="nav-item float-start">
                                     <a class="nav-link text-dark fs-3 px-2"
@@ -650,7 +457,7 @@
                                 <a href="https://anupammo.github.io/rahulc" target="_blank"
                                     class="text-center text-dark h4">प्रियंकर जी</a>
                             </p>
-                            <p class="card-text text-center mb-2">हिसाब | कर | एचआरएम | वित्त सलाहकार</p>
+                            <p class="card-text text-center mb-2">अकाउंट्स | टैक्स | HR | वित्त सलाहकार</p>
                             <ul class="nav nav-fill mt-3">
                                 <li class="nav-item float-start">
                                     <a class="nav-link text-dark fs-3 px-2"
@@ -688,7 +495,7 @@
                                 <a href="#" target="_blank" class="text-center text-dark h4">शुभांकर
                                     डी</a>
                             </p>
-                            <p class="card-text text-center mb-2">सलाहकार | ब्रांड एडवोकेट | बजे</p>
+                            <p class="card-text text-center mb-2">सलाहकार | ब्रांड एडवोकेट | PM</p>
                             <ul class="nav nav-fill mt-3">
                                 <li class="nav-item float-start">
                                     <a class="nav-link text-dark fs-3 px-2"
@@ -726,7 +533,7 @@
                                 <a href="https://anupammondal.in" target="_blank" class="text-center text-dark h4">अनुपम
                                     एम</a>
                             </p>
-                            <p class="card-text text-center text-dark mb-2">संस्थापक | पीएम | डेवलपर</p>
+                            <p class="card-text text-center text-dark mb-2">संस्थापक | PM | डेवलपर</p>
                             <ul class="nav nav-fill mt-3">
                                 <li class="nav-item float-start">
                                     <a class="nav-link text-dark fs-3 px-2"
@@ -768,6 +575,7 @@
             </div>
         </div>
     </section>
+
     <footer class="bg-dark">
         <div class="container-fluid bg-duo">
             <div class="row">
@@ -837,22 +645,22 @@
                 <div class="col-lg-3 col-md-6 col-12">
                     <ul class="nav flex-column text-center mt-4">
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="./">Homepage</a>
+                            <a class="nav-link text-white" href="./">होम पेज</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="about-us">About us</a>
+                            <a class="nav-link text-white" href="about-us">हमारे बारे में</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="contact-us">Contact us</a>
+                            <a class="nav-link text-white" href="contact-us">संपर्क करें</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="faq-page">FAQ page</a>
+                            <a class="nav-link text-white" href="faq-page">सवाल-जवाब</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../privacy-policy">Privacy policy</a>
+                            <a class="nav-link text-white" href="../privacy-policy">प्राइवेसी पॉलिसी</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../terms-and-conditions">Terms & condition</a>
+                            <a class="nav-link text-white" href="../terms-and-conditions">नियम और शर्तें</a>
                         </li>
                     </ul>
                 </div>
@@ -911,20 +719,21 @@
                     <img src="../maskable_icon_x192.png" width="130" height="130"
                         class="rounded-circle mx-auto mt-3 d-block" loading="lazy"
                         alt="Investment make easy with Nivesguru" title="Investment make easy with Nivesguru">
-                    <p class="h5 text-white text-center mt-3">Investment make<br>easy with Nivesguru</p>
-                    <p class="text-center text-white"><a class="text-white" href="../sitemap.html">HTML Sitemap</a> | <a
-                            class="text-white" href="../sitemap.xml">XML Sitemap</a></p>
+                    <p class="h5 text-white text-center mt-3">निवेश हुआ आसान<br>Nivesguru के साथ</p>
+                    <p class="text-center text-white"><a class="text-white" href="../sitemap.html">HTML साइटमैप</a> | <a
+                            class="text-white" href="../sitemap.xml">XML साइटमैप</a></p>
                 </div>
             </div>
         </div>
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru के कैलकुलेटर और लेख सिर्फ़ जानकारी के लिए हैं — यह निवेश, टैक्स या क़ानूनी सलाह नहीं है। नतीजे अनुमान हैं; फ़ैसला लेने से पहले ताज़ा दरें और नियम जाँच लें, या SEBI में पंजीकृत सलाहकार से पूछें।</p>
+                    <p>🇮🇳 Nivesguru &copy; 2026 | सह-प्रायोजक -
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
-                        Designed & Developed by : Team
-                        <a class="text-warning" href="https://anupammondal.in" target="_blank">Anupam Mondal</a>
+                        डिज़ाइन और डेवलपमेंट: टीम
+                        <a class="text-warning" href="https://anupammondal.in" target="_blank">अनुपम मंडल</a>
                     </p>
                 </div>
             </div>
@@ -932,5 +741,5 @@
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
     <script src="../app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 {% endraw %}

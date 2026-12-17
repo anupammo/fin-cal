@@ -8,6 +8,12 @@
     <meta name="color-scheme" content="light dark">
     <script>(function(){var t;try{t=localStorage.getItem("ng-theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-bs-theme",t)})();</script>
     <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- ng-pwa -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="NivesGuru">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="application-name" content="NivesGuru">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YHX88MXWW4"></script>
     <script>
@@ -38,7 +44,7 @@
                 "https://nivesguru.in/nivesguru-investment-calculator-pmjjby.svg"
             ],
             "datePublished": "2023-11-26T10:00:00+05:30",
-            "dateModified": "2023-11-29T14:20:00+05:30",
+            "dateModified": "2026-12-10T10:00:00+05:30",
             "author": {
                 "@type": "Person",
                 "name": "Anupam Mondal",
@@ -249,7 +255,7 @@
             max-width: 340px
         }
     </style>
-    <link rel="stylesheet" href="/assets/css/theme.css?v=2">
+    <link rel="stylesheet" href="/assets/css/theme.css?v=4">
 </head>
 
 <body>
@@ -280,6 +286,7 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>Money Hub</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
@@ -363,11 +370,13 @@
                                     <li><a class="dropdown-item" href="hra-calculator">HRA Calculator</a></li>
                                     <li><a class="dropdown-item" href="gratuity-calculator">Gratuity Calculator</a></li>
                                     <li><a class="dropdown-item" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                     <li><a class="dropdown-item" href="cagr-calculator">CAGR Calculator</a></li>
                                     <li><a class="dropdown-item" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                     <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
                                     <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
                                     <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -644,7 +653,7 @@
             <div class="row">
                 <div class="col-12">
                     <h2 class="h4 my-5">Pradhan Mantri Jeevan Jyoti Bima Yojana benifits on Tax</h2>
-                    <p class="lead fs-6">As of my last update in September 2023, the premium paid for Pradhan Mantri
+                    <p class="lead fs-6">The premium paid for Pradhan Mantri
                         Jeevan Jyoti Bima Yojana (PMJJBY) is eligible for tax benefits under Section 80C of the Income
                         Tax Act, 1961 for individuals.</p>
                 </div>
@@ -689,8 +698,8 @@
                     <h2 class="h4 my-5">Who is Eligible for PMSBY?</h2>
                 </div>
                 <div class="col-md-6 col-12">
-                    <p class="lead fs-6">As of my last update in September 2021, the eligibility criteria for Pradhan
-                        Mantri Jeevan Jyoti Bima Yojana (PMJJBY) in India were as follows:</p>
+                    <p class="lead fs-6">The eligibility criteria for Pradhan
+                        Mantri Jeevan Jyoti Bima Yojana (PMJJBY) in India are as follows:</p>
                     <p class="lead fs-6"><strong>1. Age : </strong>The minimum age to be eligible for PMJJBY is 18
                         years, and the maximum age is 50 years. However, these age limits may vary, so it's essential to
                         check the latest information, as government policies and eligibility criteria can change.</p>
@@ -756,9 +765,7 @@
                         requirements may vary slightly depending on the insurance company and the bank involved, so it's
                         important to follow their instructions and provide all the necessary documents promptly.</p>
 
-                    <p class="lead fs-6">Additionally, please note that the details and procedures may have changed
-                        since my last update in September 2021, so it's advisable to check with the relevant authorities
-                        or the official website for the most current information regarding the PMJJBY claim process.</p> -->
+                    <p class="lead fs-6">Procedures can change, so check with your bank or the official Jan Suraksha portal (jansuraksha.gov.in) for the latest PMJJBY claim process.</p> -->
                 </div>
             </div>
         </div>
@@ -856,14 +863,10 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-9 col-md-6 col-12">
-                    <h2 class="h4 my-5">The maturity amount of a PMJJBY investment is calculated using the following
-                        formula:
-                    </h2>
-                    <p class="lead fs-6">Premium = (Sum assured * Mortality rate) / 1000
-                        <br> Where:
-                        <br> Premium = the premium amount to be paid
-                        <br> Sum assured = the amount of life insurance coverage chosen by the investor
-                        <br> Mortality rate = the rate of death among the population of the investor's age group
+                    <h2 class="h4 my-5">How the PMJJBY premium works</h2>
+                    <p class="lead fs-6">There is no formula: the government fixes the premium at ₹436 a year for life cover of ₹2 lakh for death from any cause. It is auto-debited
+                        from your bank or post office savings account every year, and there is no maturity amount — the
+                        cover is pure insurance, paid to your nominee (or to you, for disability) if a claim arises.
                     </p>
                     <div class="my-5">
                         <a href="#calculator" title="Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) Calculator"
@@ -976,11 +979,13 @@
                                 <li class="nav-item"><a class="nav-link" href="gratuity-calculator">Gratuity Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="gst-calculator">GST Calculator (GST 2.0)</a></li>
                                 <li class="nav-item"><a class="nav-link" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="cagr-calculator">CAGR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                             </ul>
                         </div>
                     </div>
@@ -1140,7 +1145,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-sponsored by
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -1151,7 +1157,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
+    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
         function dispRate() {
             let mnthRate = document.getElementById("mnths").value;
@@ -1205,7 +1211,7 @@
         }
     </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 </body>
 
 </html>

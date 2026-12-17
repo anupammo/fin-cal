@@ -1,7 +1,7 @@
 ---json
 {
-  "title": "मुफ़्त ऑनलाइन मुद्रास्फीति कैलकुलेटर भारत निवेश निवेशगुरु",
-  "description": "भारत में मुद्रास्फीति कैलकुलेटर के महत्व का अन्वेषण करें। मुद्रास्फीति दरों की गणना करना, रुपये के मूल्य को ट्रैक करना और इसके प्रभाव को समझना सीखें",
+  "title": "महँगाई कैलकुलेटर (Inflation Calculator India) — भविष्य में कितना ख़र्च लगेगा? | Nivesguru",
+  "description": "महँगाई कैलकुलेटर हिंदी में: आज का ख़र्च, महँगाई दर और साल डालें — देखें 10 या 20 साल बाद उसी चीज़ के लिए कितने पैसे लगेंगे और आज के पैसे की ताक़त कितनी घटेगी।",
   "translations": [
     "en",
     "hi",
@@ -13,7 +13,7 @@
 }
 ---
 {% raw %}
-    <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
+    <a class="visually-hidden-focusable ng-skip" href="#main">मुख्य जानकारी पर जाएँ</a>
     <nav class="navbar ng-nav navbar-expand-lg" aria-label="Main">
                 <div class="container">
                     <a class="navbar-brand fw-bold" href="./" title="Nivesguru">
@@ -24,7 +24,7 @@
                     </a>
                     <div class="ng-actions d-flex align-items-center order-lg-last ms-auto ms-lg-2">
                         <span id="ngLang" class="d-none d-sm-inline-flex"></span>
-                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">Search</span><kbd class="d-none d-xl-inline">/</kbd></button>
+                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">खोजें</span><kbd class="d-none d-xl-inline">/</kbd></button>
                         <button type="button" class="ng-icon-btn ng-theme-btn" id="ngTheme" aria-label="Toggle dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
                     </div>
                     <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
@@ -40,10 +40,11 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/hi/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>मनी हब</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Investment कैलकुलेटर
+                                    निवेश योजनाएँ
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li>
@@ -91,28 +92,42 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Finance कैलकुलेटर
+                                    लोन और टैक्स
                                 </a>
                                 <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="income-tax-calculator">इनकम टैक्स कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C टैक्स बचत प्लानर</a></li>
                                     <li><a class="dropdown-item" href="emi-calculator-online">EMI कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item"
                                             href="systematic-investment-plan-sip-return-calculator">SIP
                                             कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="swp-calculator-online">SWP कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="compound-interest-calculator">Compound Interest
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="simple-interest-calculator">Simple Interest
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="inflation-calculator-india">Inflation
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">Lumpsum
-                                            कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="simple-interest-calculator">साधारण ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="inflation-calculator-india">महँगाई कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">एकमुश्त निवेश कैलकुलेटर</a></li>
+                                
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="salary-calculator">सैलरी (इन-हैंड) कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="hra-calculator">HRA छूट कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="epf-calculator">EPF (PF) कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="gratuity-calculator">ग्रेच्युटी कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="tds-calculator">TDS कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="gst-calculator">GST कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="home-loan-emi-calculator">होम लोन EMI कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="retirement-calculator">रिटायरमेंट कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="step-up-sip-calculator">स्टेप-अप SIP कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">गोल SIP कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="cagr-calculator">CAGR कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Savings कैलकुलेटर
+                                    बैंक बचत
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
@@ -145,12 +160,12 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    About
+                                    जानकारी
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="about-us">About Us</a></li>
-                                    <li><a class="dropdown-item" href="contact-us">Contact Us</a></li>
-                                    <li><a class="dropdown-item" href="faq-page">FAQ</a></li>
+                                    <li><a class="dropdown-item" href="about-us">हमारे बारे में</a></li>
+                                    <li><a class="dropdown-item" href="contact-us">संपर्क करें</a></li>
+                                    <li><a class="dropdown-item" href="faq-page">सवाल-जवाब</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -167,9 +182,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="../inflation-calculator-india">English</a></li>
-                                    <li><a class="dropdown-item" href="inflation-calculator-india">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="../bn/inflation-calculator-india">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/inflation-calculator-india">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/inflation-calculator-india">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/inflation-calculator-india">বাংলা</a></li>
                                 </ul>
                             </li>
                         </ul>
@@ -181,89 +196,54 @@
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
-                        <div class="card shadow h-100 border-0 mb-3">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a title="Home" href="./">🏠 Home</a></li>
-                                            <li class="breadcrumb-item active" aria-current="inflation-calculator">
-                                                Inflation कैलकुलेटर</li>
-                                        </ol>
-                                    </nav>
-                                    <h1 class="lead fw-bold mb-5 fs-3">मुफ़्त ऑनलाइन मुद्रास्फीति कैलकुलेटर भारत निवेश निवेशगुरु</h1>
-                                    <form>
-                                        <div class="mb-3">
-                                            <div class="row">
-                                                <div class="col">
-                                                    <label for="fd_toti" class="form-label">Current Amount</label>
-                                                </div>
-                                                <div class="col">
-                                                    <label class="form-label fw-bold float-end"
-                                                        id="inv-disp">100000</label>
-                                                </div>
-                                            </div>
-                                            <input type="range" class="form-range" min="0" max="5000000" step="50000"
-                                                value="100000" id="fd_toti" onchange="dispInv()">
-                                            <div class="row">
-                                                <span class="col">0</span>
-                                                <span class="text-end col">5000000</span>
-                                            </div>
-                                        </div>
-                                        <div class="mb-3">
-                                            <div class="row">
-                                                <div class="col">
-                                                    <label for="fd_roi" class="form-label">Inflation Rate (Year)</label>
-                                                </div>
-                                                <div class="col">
-                                                    <label class="form-label fw-bold float-end" id="age-disp">6</label>
-                                                </div>
-                                            </div>
-                                            <input type="range" class="form-range" min="1" max="15" step=".1" value="6"
-                                                id="fd_roi" onchange="dispROI()">
-                                            <div class="row">
-                                                <span class="col">1</span>
-                                                <span class="text-end col">15</span>
-                                            </div>
-                                        </div>
-                                        <div class="mb-3">
-                                            <div class="row">
-                                                <div class="col">
-                                                    <label for="fd_idur" class="form-label">Time (Duration)</label>
-                                                </div>
-                                                <div class="col">
-                                                    <label class="form-label fw-bold float-end" id="dur-disp">5</label>
-                                                </div>
-                                            </div>
-                                            <input type="range" class="form-range" min="1" max="25" step="1" value="5"
-                                                id="fd_idur" onchange="dispTime()">
-                                            <div class="row">
-                                                <span class="col">1</span>
-                                                <span class="text-end col">25</span>
-                                            </div>
-                                        </div>
-                                        <div class="mb-3">
-                                            <button class="btn btn-primary rounded-pill shadow-none px-5" type="button"
-                                                onclick="fdCalc();">Calculate</button>
-                                        </div>
-                                    </form>
-                                </div>
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">होम</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">महँगाई कैलकुलेटर</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">महँगाई कैलकुलेटर — आज का ₹1 लाख कल कितने का रह जाएगा?</h1>
+                                <p class="text-muted small mb-4">भविष्य का ख़र्च · पैसे की घटती ताक़त · साल-दर-साल टेबल</p>
+                                <form class="ng-calc" onsubmit="return false">
+        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">झटपट चुनें:</small><button type="button" class="ng-chip" data-for="inf" data-pick="5">5%</button><button type="button" class="ng-chip" data-for="inf" data-pick="6">6%</button><button type="button" class="ng-chip" data-for="inf" data-pick="8">8% (पढ़ाई/इलाज)</button><button type="button" class="ng-chip" data-for="inf" data-pick="10">10%</button></div>
+        <div class="mb-3">
+            <label class="form-label" for="amt">आज का ख़र्च / चीज़ की क़ीमत</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="amt" data-sync="amtR"
+                min="0" step="any" value="100000"></div>
+            <input type="range" class="form-range" id="amtR" data-sync="amt" min="100" max="100000000" step="1000" value="100000" aria-label="आज का ख़र्च / चीज़ की क़ीमत slider">
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="inf">महँगाई दर (सालाना)</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="inf" data-sync="infR"
+                min="0" step="any" value="6"><span class="input-group-text">%</span></div>
+            <input type="range" class="form-range" id="infR" data-sync="inf" min="1" max="15" step="0.1" value="6" aria-label="महँगाई दर (सालाना) slider">
+            <div class="form-text">भारत में खुदरा महँगाई पिछले 10 साल में औसतन 5–6% रही है; पढ़ाई और इलाज का ख़र्च इससे तेज़ बढ़ता है।</div>
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="yrs">कितने साल बाद</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="yrs" data-sync="yrsR"
+                min="0" step="any" value="10"><span class="input-group-text"> साल</span></div>
+            <input type="range" class="form-range" id="yrsR" data-sync="yrs" min="1" max="50" step="1" value="10" aria-label="कितने साल बाद slider">
+        </div>
+                                </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
-                        <div class="card shadow h-100 border-0 mb-3">
-                            <div class="card-body py-0">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body pb-0">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mt-5 mb-0">
-                                            </table>
-                                        </div>
-                                    </div>
-                                    <canvas id="myChart"></canvas>
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">महँगाई का असर</h2>
+                                <div class="ng-kpi mb-3"><small>तब इतने पैसे लगेंगे</small><span class="ng-big" id="fv">–</span></div>
+                                <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>आज के पैसे की तब क़ीमत</small><b id="pv">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>क़ीमत कितनी बढ़ी</small><b id="up">–</b></div></div></div>
+                                <div class="table-responsive" style="max-height:330px"><table class="table table-sm ng-table">
+                                    <thead><tr><th>साल</th><th class="text-end">तब की क़ीमत</th><th class="text-end">आज के ₹ की ताक़त</th></tr></thead><tbody id="yearRows"></tbody></table></div>
+                                <div class="ng-share mt-4 pt-3 border-top">
+                                    <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=%E0%A4%AE%E0%A4%B9%E0%A4%81%E0%A4%97%E0%A4%BE%E0%A4%88%20%E0%A4%95%E0%A5%88%E0%A4%B2%E0%A4%95%E0%A5%81%E0%A4%B2%E0%A5%87%E0%A4%9F%E0%A4%B0%20%E2%80%93%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%9F%E0%A5%80%E0%A4%95%3A%20https%3A//nivesguru.in/hi/inflation-calculator-india" target="_blank" rel="noopener">WhatsApp पर शेयर करें</a>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">प्रिंट / PDF सेव करें</button>
                                 </div>
                             </div>
                         </div>
@@ -272,19 +252,10 @@
                 <div class="row">
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item lead fs-6 py-1 px-0 border-0 lead fs-6">
-                                            <time pubdate="pubdate" datetime="2023-09-10">Updated on : Sep 10,
-                                                2023</time>
-                                        </li>
-                                        <li class="list-group-item lead fs-6 pt-0 px-0">
-                                            Author : <a href="https://anupammondal.in" title="Posts by Anupam Mondal"
-                                                rel="author">Anupam Mondal</a>
-                                        </li>
-                                    </ul>
-                                </div>
+                            <div class="card-body px-4 px-md-5 small">
+                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                    href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
+                                · महँगाई का अनुमान; असली महँगाई साल-दर-साल बदलती है
                             </div>
                         </div>
                     </div>
@@ -292,515 +263,84 @@
             </div>
         </div>
     </header>
-    <!-- <section id="toc" class="mb-5">
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+        var T = {};
+        function bar(a, b) {
+            var s = a + b;
+            document.getElementById('b1').style.width = (s ? a / s * 100 : 0) + '%';
+            document.getElementById('b2').style.width = (s ? b / s * 100 : 0) + '%';
+        }
+        function rows(list) {
+            NG.setHTML('yearRows', list.map(function (r) {
+                return '<tr>' + r.map(function (c, i) { return '<td' + (i ? ' class="text-end"' : '') + '>' + c + '</td>'; }).join('') + '</tr>';
+            }).join(''));
+        }
+        function inr(v) { return NG.inr(Math.round(v)); }
+        function calc() {
+            var P = NG.val('amt'), r = NG.val('inf') / 100, n = Math.round(NG.val('yrs')), out = [];
+            for (var y = 1; y <= n; y++) out.push([y, inr(P * Math.pow(1 + r, y)), inr(P / Math.pow(1 + r, y))]);
+            var f = P * Math.pow(1 + r, n);
+            NG.setText('fv', inr(f)); NG.setText('pv', inr(P / Math.pow(1 + r, n))); NG.setText('up', ((f / P - 1) * 100).toFixed(0) + '%'); rows(out);
+        }
+        Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
+            b.addEventListener('click', function () {
+                var el = document.getElementById(b.dataset.for); el.value = b.dataset.pick;
+                el.dispatchEvent(new Event('input', { bubbles: true }));
+            });
+        });
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
+    <section class="ng-content">
         <div class="container">
             <div class="row">
-                <div class="col-12">
-                    <h2 class="text-center my-5">Table of Contents [TOC]</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-4 col-12">
-                    <ul class="lead fs-6">
-                        <li>1. Introduction</li>
-                        <li>2. What is Inflation?</li>
-                        <li>3. The Importance of Measuring Inflation</li>
-                        <li>4. Introducing Inflation कैलकुलेटर</li>
-                        <li>5. How Do Inflation कैलकुलेटर Work?</li>
-                        <li>6. Calculating Inflation Rate: A Step-by-Step Guide</li>
+                <div class="col-12 col-lg-10">
+                    <h2>महँगाई चुपचाप आपकी जेब काटती है</h2>
+                    <p>दस साल पहले जो सामान ₹1,000 में आता था, आज उसके लिए लगभग ₹1,800 लगते हैं। यही महँगाई है — पैसे की ताक़त
+                        हर साल थोड़ी घटती जाती है। अगर आपकी बचत महँगाई से कम रफ़्तार से बढ़ रही है, तो कागज़ पर पैसा बढ़ते हुए भी असल में
+                        आप ग़रीब हो रहे हैं।</p>
+                    <div class="row g-2 my-3">
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>भारत की औसत महँगाई</small><b>लगभग 5–6% सालाना</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>पढ़ाई का ख़र्च</small><b>8–10% सालाना</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>इलाज का ख़र्च</small><b>10–14% सालाना</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>6% पर क़ीमत दोगुनी</small><b>लगभग 12 साल में</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>बचत खाते का ब्याज</small><b>2.5–3% (महँगाई से कम)</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>लक्ष्य</small><b>महँगाई से 3–4% ज़्यादा रिटर्न</b></div></div>
+                    </div>
+
+                    <h2>कुछ उदाहरण, 6% महँगाई पर</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>आज</th><th class="text-end">कितने साल बाद</th><th class="text-end">तब कितना लगेगा</th></tr></thead><tbody><tr><td>घर का ख़र्च ₹50,000 महीना</td><td class="text-end">20 साल</td><td class="text-end"><b>₹1,60,357 महीना</b></td></tr><tr><td>₹1 लाख का सामान</td><td class="text-end">10 साल</td><td class="text-end">₹1,79,085</td></tr><tr><td>बच्चे की पढ़ाई ₹10 लाख (10% बढ़त)</td><td class="text-end">15 साल</td><td class="text-end">₹41,77,248</td></tr></tbody></table></div>
+                    <p>और उल्टा देखें: आज के ₹1 लाख की ख़रीदने की ताक़त 10 साल बाद सिर्फ़ ₹55,839 जितनी रह जाएगी। यानी तिजोरी या
+                        बचत खाते में पड़ा पैसा धीरे-धीरे पिघल रहा है।</p>
+                    <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
+                        <div class="card-body"><p class="fw-semibold mb-1">रिटायरमेंट की योजना में यह सबसे बड़ी भूल होती है</p><div class="mb-0">लोग आज के ख़र्च से रिटायरमेंट का हिसाब लगाते हैं। अगर आज ₹50,000 महीना लगता है और रिटायरमेंट 20 साल दूर है, तो पहले महीने के लिए ही ₹1.6 लाख की ज़रूरत होगी। NPS या SIP कैलकुलेटर में लक्ष्य डालते समय यह रकम इस्तेमाल करें।</div></div>
+                    </div>
+
+                    <h2>महँगाई को कैसे हराएँ?</h2>
+                    <ul>
+                        <li><b>लंबे लक्ष्य (7+ साल):</b> इक्विटी म्यूचुअल फ़ंड SIP — ऐतिहासिक रूप से महँगाई से 4–6% ज़्यादा।</li>
+                        <li><b>सुरक्षित हिस्सा:</b> PPF (7.1% टैक्स-फ़्री), सुकन्या (8.2%) महँगाई से आगे रहते हैं।</li>
+                        <li><b>बचत खाते में सिर्फ़ ज़रूरत भर:</b> बाक़ी इमरजेंसी फ़ंड लिक्विड फ़ंड या स्वीप FD में।</li>
+                        <li><b>हर साल निवेश बढ़ाएँ:</b> तनख़्वाह बढ़ने पर SIP भी 10% बढ़ाएँ।</li>
                     </ul>
-                </div>
-                <div class="col-md-4 col-12">
-                    <ul class="lead fs-6">
-                        <li>7. Inflation कैलकुलेटर in India: Tailored for the Rupee</li>
-                        <li>8. Benefits of Using an Inflation कैलकुलेटर</li>
-                        <li>9. Making Informed Financial Decisions</li>
-                        <li>10. The Future of Inflation and Economic Outlook</li>
-                        <li>11. Conclusion</li>
-                        <li>12. FAQs</li>
-                    </ul>
-                </div>
-                <div class="col-md-4 col-12">
-                    <ul class="lead fs-6">
-                        <li>1. How accurate are inflation कैलकुलेटर?</li>
-                        <li>2. Can I use an inflation कैलकुलेटर for long-term financial planning?</li>
-                        <li>3. Are inflation कैलकुलेटर user-friendly?</li>
-                        <li>4. Is historical inflation data easily accessible?</li>
-                        <li>5. Are inflation rates consistent across different countries?</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section> -->
-    <section class="parallax">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="py-5">
-                        <h2 class="text-center my-4">एक व्यापक मार्गदर्शिका <span class="d-block h4 mt-2">महंगाई को
-                            भारत में कैलकुलेटर</span></h2>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="py-5" id="introduction">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h3 class="mb-4">परिचय: मुद्रास्फीति कैलकुलेटर</h3>
-                    <p class="lead fs-6">आज के गतिशील आर्थिक परिदृश्य में, मुद्रास्फीति और उसके प्रभाव को समझना
-                        व्यक्तियों और व्यवसायों दोनों के लिए महत्वपूर्ण है। एक शक्तिशाली उपकरण जो हमें समझने में मदद करता है
-                        मुद्रास्फीति का प्रभाव एक मुद्रास्फीति कैलकुलेटर है। इस लेख में, हम इस अवधारणा पर गहराई से विचार करेंगे
-                        मुद्रास्फीति के बारे में, भारत में मुद्रास्फीति कैलकुलेटर के महत्व का पता लगाएं और अंतर्दृष्टि प्रदान करें
-                        वे कैसे काम करते हैं और उनके लाभ क्या हैं।</p>
-                </div>
-                <div class="col-lg-8 col-md-6 col-12">
-                    <p class="lead fs-6">ऐसी दुनिया में जहां अर्थव्यवस्थाएं लगातार विकसित हो रही हैं, इसे समझना महत्वपूर्ण है
-                        मुद्रास्फीति का प्रभाव, विशेषकर भारत जैसे गतिशील देश में। समझने के लिए
-                        रुपये के मूल्य में उतार-चढ़ाव और इसके व्यापक प्रभाव के बीच एक उपकरण अमूल्य साबित होता है:
-                        मुद्रास्फीति कैलकुलेटर. यह लेख मुद्रास्फीति की दुनिया पर प्रकाश डालता है और कैसे पर अंतर्दृष्टि प्रदान करता है
-                        मुद्रास्फीति कैलकुलेटर का उपयोग करना, इसके लाभ और भारतीय अर्थव्यवस्था के लिए इसका महत्व।</p>
-                    <h3 class="mb-4">इसके महत्व को समझना</h3>
-                    <p class="lead fs-6">मुद्रास्फीति, एक मौलिक आर्थिक अवधारणा, में लगातार वृद्धि को संदर्भित करती है
-                        किसी समयावधि में वस्तुओं और सेवाओं का सामान्य मूल्य स्तर। यह घटना नष्ट कर देती है
-                        पैसे की क्रय शक्ति और व्यक्तिगत वित्त, बचत, पर महत्वपूर्ण प्रभाव पड़ सकता है
-                        निवेश, और आर्थिक नीतियां।</p>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <img loading="lazy" decoding="async" src="../inflation-calculator-india-nivesguru.svg" class="img-fluid rounded mb-3"
-                        alt="Inflation कैलकुलेटर of India by Nivesguru">
-                </div>
-                <div class="col-12">
-                    <p class="lead fs-6">एक <strong>मुद्रास्फीति कैलकुलेटर</strong> मापने के लिए एक शक्तिशाली उपकरण के रूप में कार्य करता है
-                        समय के साथ पैसे की क्रय शक्ति में बदलाव। वस्तुओं और सेवाओं की बढ़ती लागत के साथ,
-                        सूचित वित्तीय निर्णय लेने के लिए मुद्रास्फीति को समझना महत्वपूर्ण हो जाता है। फैक्टरिंग करके
-                        मुद्रास्फीति, व्यक्ति, व्यवसाय और नीति निर्माता भविष्य के लिए प्रभावी ढंग से योजना बना सकते हैं।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="py-5" id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 mb-4">मुद्रास्फीति क्या है?</h2>
-                    <p class="lead fs-6">मुद्रास्फीति विभिन्न आर्थिक कारकों का परिणाम है, जैसे बढ़ी हुई मांग,
-                        आपूर्ति की कमी, और उत्पादन लागत में परिवर्तन। जब मुद्रास्फीति की दरें मध्यम होती हैं, तो वे ऐसा कर सकते हैं
-                        आर्थिक विकास को प्रोत्साहित करें, लेकिन अत्यधिक मुद्रास्फीति आर्थिक अस्थिरता का कारण बन सकती है।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 mb-4">मुद्रास्फीति को मापने का महत्व</h2>
-                    <p class="lead fs-6">मुद्रास्फीति को सही ढंग से मापना सरकारों, केंद्रीय बैंकों के लिए आवश्यक है।
-                        व्यवसाय, और व्यक्ति। यह किसी अर्थव्यवस्था के स्वास्थ्य का आकलन करने, तैयार करने में मदद करता है
-                        मौद्रिक नीतियाँ, और सोच-समझकर वित्तीय निर्णय लेना।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 mb-4">मुद्रास्फीति कैलकुलेटर का परिचय</h2>
-                    <p class="lead fs-6">मुद्रास्फीति कैलकुलेटर एक मूल्यवान ऑनलाइन उपकरण है जो आपको समझने की अनुमति देता है
-                        मुद्रा की क्रय शक्ति पर मुद्रास्फीति का प्रभाव। यह आपको वस्तुओं की लागत की तुलना करने में मदद करता है
-                        और विभिन्न समयावधियों में सेवाएँ।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 mb-4">मुद्रास्फीति कैलकुलेटर कैसे काम करते हैं?</h2>
-                    <p class="lead fs-6">मुद्रास्फीति कैलकुलेटर समायोजित करने के लिए ऐतिहासिक मूल्य डेटा और मुद्रास्फीति दरों का उपयोग करते हैं
-                        समय के साथ पैसे का मूल्य. वे उपभोक्ता मूल्य सूचकांक (सीपीआई) जैसे कारकों पर विचार करते हैं
-                        सटीक परिणाम प्रदान करें.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-4">मुद्रास्फीति दर की गणना: एक चरण-दर-चरण मार्गदर्शिका</h2>
-                    <p class="lead fs-6">मुद्रास्फीति दरों की गणना करने के लिए, किसी विशिष्ट वस्तु या ए की कीमत पर डेटा इकट्ठा करें
-                        दो अलग-अलग समयावधियों में माल की टोकरी। बाद की कीमत को पहले की कीमत से विभाजित करें,
-                        मुद्रास्फीति दर प्राप्त करने के लिए एक घटाएँ और 100 से गुणा करें।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="parallax">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="py-5">
-                        <h2 class="text-center h5 my-4">भारत में मुद्रास्फीति कैलकुलेटर: <span
-                                class="d-block mt-2 h3">रुपये के लिए तैयार किया गया</span></h2>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="py-5" id="inflation">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <p class="lead fs-6">भारत में, मुद्रास्फीति कैलकुलेटर भारतीयों को समायोजित करने के लिए विशिष्ट रूप से डिज़ाइन किए गए हैं
-                        रुपया (INR). वे भारत की विशिष्ट मुद्रास्फीति दरों और उपभोक्ता खरीदारी पैटर्न पर विचार करते हैं।
-                    </p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-8 col-md-6 col-12">
-                    <h3 class="mb-4">मुद्रास्फीति कैलकुलेटर का उपयोग करने के लाभ</h3>
-                    <p class="lead fs-6 mb-4">
-                        <strong>सूचित वित्तीय योजना:</strong>यह समझकर कि मुद्रास्फीति आपको कैसे प्रभावित करती है
-                        पैसे का मूल्य, आप सेवानिवृत्ति, शिक्षा और प्रमुख खर्चों के लिए अधिक प्रभावी ढंग से योजना बना सकते हैं।
-                    </p>
-                    <p class="lead fs-6 mb-4">
-                        <strong>यथार्थवादी लक्ष्य निर्धारण:</strong>मुद्रास्फीति कैलकुलेटर यथार्थवादी वित्तीय निर्धारण में मदद करते हैं
-                        जीवनयापन की बदलती लागत को ध्यान में रखते हुए लक्ष्य।
-                    </p>
-                    <p class="lead fs-6 mb-4">
-                        <strong>निवेश निर्णय:</strong>फैक्टिंग द्वारा निवेश के अवसरों का बेहतर मूल्यांकन करें
-                        रिटर्न पर मुद्रास्फीति के प्रभाव में.
-                    </p>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <img loading="lazy" decoding="async" src="https://images.pexels.com/photos/7136068/pexels-photo-7136068.jpeg?auto=compress&cs=tinysrgb&w=600"
-                        class="img-fluid rounded my-2" alt="Benefits of Inflation कैलकुलेटर - Nivesguru">
-                </div>
-                <div class="col-12">
-                    <h3 class="h4 mb-4">सोच-समझकर वित्तीय निर्णय लेना</h3>
-                    <p class="lead fs-6">मुद्रास्फीति कैलकुलेटर व्यक्तियों को सुविज्ञ वित्तीय बनाने के लिए सशक्त बनाते हैं
-                        विकल्प. वे सटीक बजट, बुद्धिमान निवेश रणनीतियों और दीर्घकालिक योजना की अनुमति देते हैं।
-                    </p>
-                    <h3 class="h4 mb-4">मुद्रास्फीति का भविष्य और आर्थिक आउटलुक</h3>
-                    <p class="lead fs-6">जैसे-जैसे अर्थव्यवस्थाएं विकसित होती हैं, वैसे-वैसे मुद्रास्फीति भी बढ़ती है। मुद्रास्फीति के रुझान पर नजर रख रहे हैं
-                        हमें भविष्य की आर्थिक स्थितियों का अनुमान लगाने और उसके अनुसार अपनी वित्तीय रणनीतियों को अनुकूलित करने में मदद करता है।
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="parallax">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="py-5">
-                        <h2 class="text-center my-4">मुद्रास्फीति की गणना: एक नज़दीकी नज़र</h2>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="calculating">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h3 class="h4 my-4">मुद्रास्फीति दर कैलकुलेटर का उपयोग करना</h3>
-                    <p class="lead fs-6"><strong>मुद्रास्फीति दर कैलकुलेटर</strong> मापने के लिए एक आवश्यक उपकरण है
-                        क्रय शक्ति पर मुद्रास्फीति का प्रभाव. यह सामान्य में प्रतिशत वृद्धि पर विचार करता है
-                        एक विशिष्ट अवधि में वस्तुओं और सेवाओं का मूल्य स्तर। यह उपकरण आमतौर पर एक टोकरी का उपयोग करता है
-                        जीवन यापन की लागत में परिवर्तन का अनुमान लगाने के लिए उपभोग की गई वस्तुएं।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h4 my-4">कैलकुलेटर के पीछे का सूत्र</h3>
-                    <p class="lead fs-6">मुद्रास्फीति की गणना के लिए, आप सूत्र का उपयोग कर सकते हैं:</p>
+                    <h2>ये कैलकुलेटर भी काम आएँगे</h2>
+                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/national-pension-system-nps-calculator">NPS कैलकुलेटर</a><a class="ng-chip" href="/hi/ppf-calculator">PPF कैलकुलेटर</a><a class="ng-chip" href="/hi/lumpsum-calculator-online">लमसम कैलकुलेटर</a><a class="ng-chip" href="/hi/swp-calculator-online">SWP कैलकुलेटर</a><a class="ng-chip" href="/hi/compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
 
-                    <code>मुद्रास्फीति दर = ((वर्तमान सीपीआई - पिछला सीपीआई) / पिछला सीपीआई) * 100</code>
-
-                    <p class="lead fs-6">जहां सीपीआई का मतलब उपभोक्ता मूल्य सूचकांक है।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="dynamics">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h3 class="h4 my-4">भारत में मुद्रास्फीति कैलकुलेटर: रुपये के मूल्य पर प्रभाव</h3>
-                    <p class="lead fs-6"><strong>रुपया मुद्रास्फीति कैलकुलेटर</strong> इसमें सहायक है
-                        यह समझना कि मुद्रास्फीति भारतीय रुपये के मूल्य को कैसे प्रभावित करती है। जैसे-जैसे महंगाई बढ़ती है
-                        रुपये की क्रय शक्ति कम हो जाती है, जिससे इसके वास्तविक मूल्य में कमी आती है। यह विशेष रूप से है
-                        अंतर्राष्ट्रीय व्यापार और निवेश के लिए महत्वपूर्ण है, क्योंकि कमजोर रुपया आयात और निर्यात को प्रभावित करता है
-                        गतिशीलता.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h4 my-4">भारत मुद्रास्फीति कैलकुलेटर: आर्थिक रुझानों को नेविगेट करना</h3>
-                    <p class="lead fs-6"><strong>भारत मुद्रास्फीति कैलकुलेटर</strong> एक शक्तिशाली उपकरण है
-                        देश में ऐतिहासिक मुद्रास्फीति प्रवृत्तियों का विश्लेषण। विभिन्न अवधियों से डेटा इनपुट करके,
-                        उपयोगकर्ता बदलते आर्थिक परिदृश्य की कल्पना कर सकते हैं। यह उपकरण अर्थशास्त्रियों, शोधकर्ताओं,
-                        और नीति निर्माता मुद्रास्फीति को प्रभावी ढंग से प्रबंधित करने के लिए पैटर्न की पहचान करते हैं और रणनीति तैयार करते हैं।
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="understanding">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h3 mt-5 mb-4">मुद्रास्फीति कैलकुलेटर आईएनआर: <br />अपने निवेश पर नज़र रखना</h2>
-                    <h3 class="h4 mb-3">दीर्घकालिक निवेश का प्रबंधन</h3>
-                    <p class="lead fs-6"><strong>मुद्रास्फीति कैलकुलेटर INR</strong> निवेशकों को मूल्यांकन करने का अधिकार देता है
-                        उनके निवेश पर वास्तविक रिटर्न। हालाँकि एक निवेश से सकारात्मक नाममात्र रिटर्न मिल सकता है,
-                        मुद्रास्फीति को ध्यान में रखने से अधिक सटीक तस्वीर सामने आती है। यह टूल निवेशकों को निर्णय लेने में मदद करता है
-                        क्या उनका निवेश वास्तव में बढ़ रहा है या महज़ मुद्रास्फीति के साथ तालमेल बिठा रहा है।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h3 mt-5 mb-4">मुद्रास्फीति दर कैलकुलेटर भारत: <br />भविष्य के रुझान की भविष्यवाणी</h2>
-                    <h3 class="h4 mb-3">वित्तीय योजना को आकार देना</h3>
-                    <p class="lead fs-6"><strong>मुद्रास्फीति दर कैलकुलेटर भारत</strong> के लिए अपरिहार्य है
-                        वित्तीय योजना। ऐतिहासिक डेटा का विश्लेषण करके, व्यक्ति और व्यवसाय बना सकते हैं
-                        भविष्य के लिए अनुमान. यह सक्रिय दृष्टिकोण उन्हें बजट, बचत को समायोजित करने में सक्षम बनाता है
-                        मुद्रास्फीति के प्रभावों का प्रतिकार करने के लिए लक्ष्य और निवेश रणनीतियाँ।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="py-5" id="role">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="text-center my-4">केंद्रीय बैंकों की भूमिका</h2>
-                    <p class="lead fs-6">केंद्रीय बैंक मुद्रास्फीति के प्रबंधन और उसे स्थिर करने में महत्वपूर्ण भूमिका निभाते हैं
-                        अर्थव्यवस्था। ब्याज दरों और खुले बाज़ार जैसे विभिन्न मौद्रिक नीति उपकरणों का उपयोग करके
-                        परिचालन, केंद्रीय बैंकों का लक्ष्य मुद्रास्फीति को नियंत्रित करना और आर्थिक उथल-पुथल को रोकना है।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h3 my-4">उपलब्ध उपकरणों की खोज: भारत में सर्वश्रेष्ठ मुद्रास्फीति कैलकुलेटर</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-8 col-md-6 col-12">
-                    <h3 class="h4 my-4">1. आरबीआई का मुद्रास्फीति कैलकुलेटर</h3>
-                    <p class="lead fs-6">भारतीय रिज़र्व बैंक एक आधिकारिक<strong>मुद्रास्फीति की पेशकश करता है
-                        कैलकुलेटर</strong>अपनी वेबसाइट पर। यह उपकरण उपयोगकर्ताओं को के मूल्य की गणना करने की अनुमति देता है
-                    विभिन्न वर्षों में रुपया, मुद्रास्फीति के प्रभाव में बहुमूल्य अंतर्दृष्टि प्रदान करता है।</p>
-                    <h3 class="h4 my-4">2. ऑनलाइन वित्तीय प्लेटफार्म</h3>
-                    <p class="lead fs-6">कई ऑनलाइन प्लेटफ़ॉर्म <strong>मुद्रास्फीति दर कैलकुलेटर</strong> प्रदान करते हैं
-                        उपकरण जो उपयोगकर्ता के अनुकूल और सटीक हैं। ये प्लेटफ़ॉर्म अक्सर अतिरिक्त सुविधाएँ प्रदान करते हैं जैसे
-                        मुद्रास्फीति के रुझानों का दृश्य और विभिन्न अवधियों के बीच तुलना।</p>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <img loading="lazy" decoding="async" src="https://images.pexels.com/photos/6347720/pexels-photo-6347720.jpeg?auto=compress&cs=tinysrgb&w=600"
-                        class="img-fluid rounded my-3" alt="Best Inflation कैलकुलेटर of India">
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="parallax">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="py-5">
-                        <h2 class="text-center h3 my-4">मुद्रास्फीति को समझना<span class="d-block mt-2 h4">और इसके
-                            निवेश पर प्रभाव</span></h2>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="mt-5" id="understanding">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <p class="lead fs-6">मुद्रास्फीति और इसके प्रभावों पर हमारी व्यापक मार्गदर्शिका में आपका स्वागत है
-                        निवेश. इस लेख में, हम मुद्रास्फीति की जटिलताओं, आप पर इसके प्रभावों के बारे में विस्तार से जानेंगे
-                        पैसे की क्रय शक्ति, और आप इसके विरुद्ध अपने निवेश को रणनीतिक रूप से कैसे सुरक्षित रख सकते हैं
-                        क्षरणकारी प्रभाव.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h3 class="h4 my-3">मुद्रास्फीति क्या है?</h3>
-                    <p class="lead fs-6">मुद्रास्फीति वस्तुओं के सामान्य मूल्य स्तर में लगातार वृद्धि है
-                        समय के साथ एक अर्थव्यवस्था के भीतर सेवाएँ। इस घटना को उपभोक्ता मूल्य सूचकांक का उपयोग करके मापा जाता है
-                        (सीपीआई), जो आवश्यक वस्तुओं की एक टोकरी की औसत कीमतों में बदलाव को ट्रैक करता है
-                        सेवाएँ। जब मुद्रास्फीति होती है, तो मुद्रा की प्रत्येक इकाई अंततः कम सामान और सेवाएँ खरीदती है
-                        जिससे क्रय शक्ति में कमी आ रही है।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h4 my-3">निवेश पर मुद्रास्फीति का प्रभाव</h3>
-                    <p class="lead fs-6">मुद्रास्फीति आपके निवेश पर काफी प्रभाव डाल सकती है। जीवन यापन की लागत के रूप में
-                        बढ़ता है, बचत खातों और बांड जैसे पारंपरिक निवेश साधनों पर रिटर्न बढ़ सकता है
-                        गति बनाए रखने के लिए संघर्ष करें. उदाहरण के लिए, यदि आपका बचत खाता एक निश्चित ब्याज दर प्रदान करता है
-                        2%, लेकिन मुद्रास्फीति 3% पर है, आपकी क्रय शक्ति प्रभावी रूप से हर साल 1% कम हो जाती है।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="safeguarding">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h3 class="text-center my-4">मुद्रास्फीति के विरुद्ध अपने निवेश की सुरक्षा करना</h3>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-4 col-12">
-                    <h4 class="h6 my-4">1. स्टॉक और रियल एस्टेट में निवेश करें</h4>
-                    <p class="lead fs-6">ऐतिहासिक रूप से, स्टॉक और रियल एस्टेट ने आगे बढ़ने की क्षमता दिखाई है
-                        लंबी अवधि में मुद्रास्फीति. स्टॉक उन कंपनियों में स्वामित्व प्रदान करते हैं जो कीमतों को समायोजित कर सकती हैं
-                        मुद्रास्फीति को प्रतिबिंबित करते हैं, जबकि रियल एस्टेट मूल्यों में मुद्रास्फीति के साथ वृद्धि होती है।</p>
-                </div>
-                <div class="col-md-4 col-12">
-                    <h4 class="h6 my-4">2. ट्रेजरी मुद्रास्फीति-संरक्षित प्रतिभूतियों (टिप्स) पर विचार करें</h4>
-                    <p class="lead fs-6">टिप्स सरकार समर्थित बांड हैं जिन्हें सुरक्षा प्रदान करने के लिए डिज़ाइन किया गया है
-                        मुद्रा स्फ़ीति। इन बांडों का मूल मूल्य सीपीआई में परिवर्तन के साथ समायोजित होता है, यह सुनिश्चित करता है
-                        आपका निवेश बढ़ती कीमतों के साथ तालमेल बनाए रखता है।</p>
-                </div>
-                <div class="col-md-4 col-12">
-                    <h4 class="h6 my-4">3. अपने पोर्टफोलियो में विविधता लाएं</h4>
-                    <p class="lead fs-6">एक अच्छी तरह से विविध पोर्टफोलियो मुद्रास्फीति के खिलाफ बफर प्रदान कर सकता है। द्वारा
-                        अपने निवेश को स्टॉक, बॉन्ड, रियल एस्टेट आदि जैसे विभिन्न परिसंपत्ति वर्गों में फैलाना
-                        वस्तुओं, आप एक क्षेत्र के असमान रूप से प्रभावित होने के जोखिम को कम कर सकते हैं
-                        महंगाई.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="mb-5" id="compounding">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h3 class="h4 my-4">मुद्रास्फीति से निपटने में संयोजन की भूमिका</h3>
-                    <p class="lead fs-6">मुद्रास्फीति के प्रभावों का मुकाबला करने के लिए चक्रवृद्धि ब्याज एक शक्तिशाली उपकरण हो सकता है।
-                        जब आपका निवेश रिटर्न उत्पन्न करता है, तो वे रिटर्न स्वयं अतिरिक्त रिटर्न उत्पन्न करते हैं।
-                        समय के साथ, यह चक्रवृद्धि प्रभाव आपके निवेश पोर्टफोलियो को दर की तुलना में तेज़ी से बढ़ने में मदद कर सकता है
-                        महंगाई का.</p>
-                </div>
-                <div class="col-12">
-                    <h3 class="h4 my-4">मुद्रास्फीति और ब्याज दरों के बीच संबंध को समझना</h3>
-                    <p class="lead fs-6">मुद्रास्फीति और ब्याज दरों में अक्सर विपरीत संबंध होता है। केंद्रीय बैंक
-                        मुद्रास्फीति पर अंकुश लगाने के लिए ब्याज दरें बढ़ा सकती है। ऊंची ब्याज दरें उधार लेने को और अधिक बढ़ा सकती हैं
-                        महंगा, जिसके परिणामस्वरूप उपभोक्ता खर्च कम हो सकता है और आर्थिक विकास धीमा हो सकता है।</p>
-                </div>
-            </div>
-            <!-- <div class="row">
-                <div class="col-12">
-                    <h3 class="h4 my-4">Mermaid Diagram: Inflation and Investment Returns</h3>
-                    <code>mermaid
-                    graph TD
-                    A[Time] -- Increasing Inflation - -> B{Purchasing Power Erosion}
-                    A -- Decreasing Inflation - -> C{Maintained Purchasing Power}
-                    A -- Volatile Inflation - -> D{Varied Purchasing Power}
-                    B -- Impact on Fixed-Income Investments - -> E{Decreased Returns}
-                    B -- Impact on Stocks & Real Estate - -> F{Potential for Higher Returns}
-                    C -- Investment Strategies - -> F
-                    D -- Complex Investment Strategies - -> F
-                    F -- Long-Term Focus - -> G{Potential for Wealth Accumulation}
-                    G -- Compound Interest - -> H{Growing Investment Portfolio}
-                    </code>
-                </div>
-            </div> -->
-        </div>
-    </section>
-    <section class="parallax">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="py-5">
-                        <h2 class="text-center my-4">पूछे जाने वाले प्रश्न <span class="d-block mt-2 h4">मुद्रास्फीति और उसके बारे में
-                            कैलकुलेटर</span></h2>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="py-5" id="faqs">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <p>1. मुद्रास्फीति का कारण क्या है?</p>
-                    <p class="lead fs-6">मुद्रास्फीति मुख्य रूप से धन की आपूर्ति में वृद्धि के कारण होती है
-                        के सापेक्ष
-                        उपलब्ध वस्तुएँ और सेवाएँ। इस अतिरिक्त धन आपूर्ति से कीमतें बढ़ती हैं।</p>
-
-                    <p>2. मुद्रास्फीति का औसत नागरिक पर क्या प्रभाव पड़ता है?</p>
-                    <p class="lead fs-6">मुद्रास्फीति पैसे की क्रय शक्ति को नष्ट कर देती है। जैसे-जैसे कीमतें बढ़ती हैं, वैसे ही
-                        मात्रा
-                        पैसे से कम सामान और सेवाएँ खरीदी जाती हैं, जिससे लोगों का जीवन स्तर प्रभावित होता है।</p>
-
-                    <p>3. क्या मुद्रास्फीति फायदेमंद हो सकती है?</p>
-                    <p class="lead fs-6">मध्यम मुद्रास्फीति खर्च और निवेश को प्रोत्साहित कर सकती है, जैसा कि लोग कर रहे हैं
-                        कम
-                        धन संचय करने की संभावना है। यह केंद्रीय बैंकों को ब्याज दरों को प्रभावी ढंग से समायोजित करने की भी अनुमति देता है।
-                    </p>
-
-                    <p>4.मैं अपनी बचत को मुद्रास्फीति से कैसे बचा सकता हूँ?</p>
-                    <p class="lead fs-6">उन परिसंपत्तियों में निवेश करना जो मुद्रास्फीति को मात देने की प्रवृत्ति रखती हैं, जैसे स्टॉक, वास्तविक
-                        संपत्ति, और वस्तुएं, आपकी बचत को सुरक्षित रखने में मदद कर सकती हैं।</p>
-
-                    <p>5. क्या अपस्फीति मुद्रास्फीति से बेहतर है?</p>
-                    <p class="lead fs-6">अपस्फीति, या कीमतों में निरंतर कमी, उपभोक्ता को कम कर सकती है
-                        खर्च और आर्थिक ठहराव, इसे आम तौर पर मध्यम से कम वांछनीय बनाता है
-                        मुद्रा स्फ़ीति।
-                    </p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p>6. आदर्श मुद्रास्फीति दर क्या है?</p>
-                    <p class="lead fs-6">एक आदर्श मुद्रास्फीति दर देश और आर्थिक स्थितियों के अनुसार भिन्न-भिन्न होती है। केंद्रीय
-                        आर्थिक विकास और मूल्य स्थिरता को संतुलित करने के लिए बैंक अक्सर लगभग 2% मुद्रास्फीति का लक्ष्य रखते हैं।</p>
-
-                    <p>7. मुद्रास्फीति कैलकुलेटर कितने सटीक हैं?</p>
-                    <p class="lead fs-6">मुद्रास्फीति कैलकुलेटर अत्यधिक सटीक होते हैं क्योंकि वे ऐतिहासिक डेटा का उपयोग करते हैं
-                        सटीक अनुमान प्रदान करने के लिए विश्वसनीय मुद्रास्फीति दरें।</p>
-
-                    <p>8. क्या मैं दीर्घकालिक वित्तीय योजना के लिए मुद्रास्फीति कैलकुलेटर का उपयोग कर सकता हूँ?</p>
-                    <p class="lead fs-6">बिल्कुल! मुद्रास्फीति कैलकुलेटर विभिन्न समय-सीमाओं के लिए डिज़ाइन किए गए हैं,
-                        निर्माण
-                        ये दीर्घकालिक वित्तीय नियोजन के लिए बिल्कुल उपयुक्त हैं।</p>
-
-                    <p>9. क्या मुद्रास्फीति कैलकुलेटर उपयोगकर्ता के अनुकूल हैं?</p>
-                    <p class="lead fs-6">हां, अधिकांश मुद्रास्फीति कैलकुलेटर उपयोगकर्ता के अनुकूल हैं और उन्हें बुनियादी इनपुट की आवश्यकता होती है
-                        को
-                        मूल्यवान आउटपुट उत्पन्न करें।</p>
-
-                    <p>10. क्या ऐतिहासिक मुद्रास्फीति डेटा आसानी से उपलब्ध है?</p>
-                    <p class="lead fs-6">हां, ऐतिहासिक मुद्रास्फीति डेटा सरकार के माध्यम से आसानी से उपलब्ध है
-                        रिपोर्ट,
-                        वित्तीय संस्थान, और ऑनलाइन संसाधन।</p>
-
-                    <p>11. क्या विभिन्न देशों में मुद्रास्फीति की दरें एक समान हैं?</p>
-                    <p class="lead fs-6">नहीं, अलग-अलग आर्थिक परिस्थितियों के कारण मुद्रास्फीति की दरें अलग-अलग देशों में अलग-अलग होती हैं
-                        शर्तें और नीतियां।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="parallax">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="py-5">
-                        <h2 class="text-center my-4">निष्कर्ष</h2>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="my-5" id="conclusion">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6">मुद्रास्फीति एक महत्वपूर्ण कारक है जो आपके पैसे के मूल्य को कम कर सकती है
-                        आपके निवेश पर प्रभाव। इसके प्रभावों को समझकर विवेकपूर्ण निवेश अपनाएं
-                        रणनीतियों, आप अपने वित्तीय भविष्य को सुरक्षित कर सकते हैं। अपने पोर्टफोलियो में विविधता लाने पर विचार करें,
-                        उन परिसंपत्तियों में निवेश करना जो ऐतिहासिक रूप से मुद्रास्फीति से बेहतर प्रदर्शन करती हैं, और की शक्ति का उपयोग करना
-                        चक्रवृद्धि ब्याज। याद रखें, लड़ाई में तैयारी और ज्ञान आपके सबसे अच्छे सहयोगी हैं
-                        मुद्रास्फीति के कारण धन के मौन क्षरण के विरुद्ध.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6">आज के आर्थिक परिदृश्य में मुद्रास्फीति कैलकुलेटर अपरिहार्य उपकरण हैं।
-                        वे हमें पैसे के बदलते मूल्य के बारे में अंतर्दृष्टि प्रदान करते हैं, जिससे हम सक्रिय हो पाते हैं
-                        वित्तीय निर्णय लें और हमारे वित्तीय भविष्य को सुरक्षित करें।</p>
-                    <p class="lead fs-6">एक समृद्ध कल सुरक्षित करने के लिए आज ही अपनी वित्तीय यात्रा की जिम्मेदारी लें।
-                    </p>
-                </div>
-                <div class="col-12">
-                    <p class="lead fs-6">मुद्रास्फीति एक जटिल आर्थिक घटना है जो महत्वपूर्ण रूप से प्रभावित करती है
-                        व्यक्ति, व्यवसाय और समग्र रूप से अर्थव्यवस्थाएँ। मुद्रास्फीति कैलकुलेटर का उपयोग, जैसे कि
-                        <strong>मुद्रास्फीति कैलकुलेटर भारत</strong> या <strong>रुपया मुद्रास्फीति कैलकुलेटर</strong>,
-                        हमें मुद्रास्फीति की जटिलताओं से निपटने, सूचित निर्णय लेने और इसके लिए योजना बनाने का अधिकार देता है
-                        आर्थिक रूप से सुरक्षित भविष्य.
-                    </p>
-                    <p class="lead fs-6">चाहे आप अपनी संपत्ति की सुरक्षा चाहने वाले निवेशक हों या नीति निर्माता
-                        आर्थिक स्थिरता के लिए रणनीति बनाना, मुद्रास्फीति कैलकुलेटर को समझना और प्रभावी ढंग से उपयोग करना
-                        यह कुंजी है। इन उपकरणों को अपनाकर, हम गतिशील रूप से फलने-फूलने के लिए सूचना की शक्ति का उपयोग कर सकते हैं
-                        आर्थिक परिदृश्य.</p>
+                    <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
+                    <h3>6% महँगाई पर 20 साल बाद ₹50,000 का ख़र्च कितना होगा?</h3>
+                    <p>लगभग ₹1.6 लाख महीना। सूत्र: भविष्य का ख़र्च = आज का ख़र्च × (1 + महँगाई)^साल = 50,000 × 1.06^20।</p>
+                    <h3>भारत में महँगाई दर कितनी मानें?</h3>
+                    <p>लंबी योजना के लिए 6% मानना सुरक्षित है। पढ़ाई के लिए 8–10% और इलाज के लिए 10% या ज़्यादा मानें, क्योंकि ये ख़र्च आम महँगाई से तेज़ बढ़ते हैं।</p>
+                    <h3>पैसे की असली क़ीमत (purchasing power) कैसे निकालें?</h3>
+                    <p>आज की रकम ÷ (1 + महँगाई)^साल। 6% पर 10 साल बाद आज के ₹1 लाख की ताक़त ₹1 लाख ÷ 1.79 = लगभग ₹55,839 रह जाएगी।</p>
+                    <h3>असली (real) रिटर्न क्या होता है?</h3>
+                    <p>रिटर्न में से महँगाई घटाकर जो बचे, वही असली कमाई। FD 7% और महँगाई 6% हो तो असली रिटर्न सिर्फ़ ~1% — और टैक्स के बाद शायद शून्य।</p>
+                    <h3>महँगाई से बचत को कैसे बचाएँ?</h3>
+                    <p>लंबे लक्ष्यों के लिए इक्विटी SIP, सुरक्षित हिस्से के लिए PPF/सुकन्या, और बचत खाते में सिर्फ़ 1–2 महीने का ख़र्च रखें।</p>
+                    <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>
         </div>
@@ -874,22 +414,22 @@
                 <div class="col-lg-3 col-md-6 col-12">
                     <ul class="nav flex-column text-center mt-4">
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="./">Homepage</a>
+                            <a class="nav-link text-white" href="./">होम पेज</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="about-us">About us</a>
+                            <a class="nav-link text-white" href="about-us">हमारे बारे में</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="contact-us">Contact us</a>
+                            <a class="nav-link text-white" href="contact-us">संपर्क करें</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="faq-page">FAQ page</a>
+                            <a class="nav-link text-white" href="faq-page">सवाल-जवाब</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../privacy-policy">Privacy policy</a>
+                            <a class="nav-link text-white" href="../privacy-policy">प्राइवेसी पॉलिसी</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../terms-and-conditions">Terms & condition</a>
+                            <a class="nav-link text-white" href="../terms-and-conditions">नियम और शर्तें</a>
                         </li>
                     </ul>
                 </div>
@@ -948,96 +488,27 @@
                     <img src="../maskable_icon_x192.png" width="130" height="130"
                         class="rounded-circle mx-auto mt-3 d-block" loading="lazy"
                         alt="Investment make easy with Nivesguru" title="Investment make easy with Nivesguru">
-                    <p class="h5 text-white text-center mt-3">Investment make<br>easy with Nivesguru</p>
-                    <p class="text-center text-white"><a class="text-white" href="../sitemap.html">HTML Sitemap</a> | <a
-                            class="text-white" href="../sitemap.xml">XML Sitemap</a></p>
+                    <p class="h5 text-white text-center mt-3">निवेश हुआ आसान<br>Nivesguru के साथ</p>
+                    <p class="text-center text-white"><a class="text-white" href="../sitemap.html">HTML साइटमैप</a> | <a
+                            class="text-white" href="../sitemap.xml">XML साइटमैप</a></p>
                 </div>
             </div>
         </div>
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru के कैलकुलेटर और लेख सिर्फ़ जानकारी के लिए हैं — यह निवेश, टैक्स या क़ानूनी सलाह नहीं है। नतीजे अनुमान हैं; फ़ैसला लेने से पहले ताज़ा दरें और नियम जाँच लें, या SEBI में पंजीकृत सलाहकार से पूछें।</p>
+                    <p>🇮🇳 Nivesguru &copy; 2026 | सह-प्रायोजक -
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
-                        Designed & Developed by : Team
-                        <a class="text-warning" href="https://anupammondal.in" target="_blank">Anupam Mondal</a>
+                        डिज़ाइन और डेवलपमेंट: टीम
+                        <a class="text-warning" href="https://anupammondal.in" target="_blank">अनुपम मंडल</a>
                     </p>
                 </div>
             </div>
         </div>
     </footer>
-    <!-- Option 1: Bootstrap Bundle with Popper -->
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
-    <!-- Optional JavaScript; choose one of the two! -->
-    <script>
-        function dispInv() {
-            let invdisp = document.getElementById("fd_toti").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
-        }
-
-        function dispROI() {
-            let aged = document.getElementById("fd_roi").value;
-            document.getElementById("age-disp").innerHTML = aged;
-        }
-
-        function dispTime() {
-            let invdisp = document.getElementById("fd_idur").value;
-            document.getElementById("dur-disp").innerHTML = invdisp;
-        }
-
-
-        function fdCalc() {
-
-            let fdtoti = parseInt(document.getElementById("fd_toti").value);
-            let fdroi = parseFloat(document.getElementById("fd_roi").value) / 100;
-            let fdidur = parseInt(document.getElementById("fd_idur").value);
-
-            const futureValue = inflationVal(fdtoti, fdidur, fdroi);
-
-            console.log(fdtoti, fdroi, fdidur, futureValue.toFixed(2));
-
-            function inflationVal(fdtoti, fdidur, fdroi) {
-                const adjustedValue = fdtoti * Math.pow(1 - fdroi, fdidur);
-                return adjustedValue;
-            }
-
-            let xtinv = futureValue.toFixed(0);
-            let mamnt = (fdtoti - futureValue.toFixed(0));
-
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Current Amount</td><th class='text-end'>" + fdtoti + "</td></tr><tr><td>Impacted Value</td><th class='text-end'>" + mamnt + "</td</tr><tr><td>Future Value</td><th class='text-end'>" + futureValue.toFixed(0) + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Future Value", "Inflation Impact"];
-            var yValues = [xtinv, mamnt];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
-        }
-    </script>
-    <script src="../app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/app.js"></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 {% endraw %}

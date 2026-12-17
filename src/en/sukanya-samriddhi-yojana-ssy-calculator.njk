@@ -40,6 +40,7 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>Money Hub</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
@@ -122,11 +123,13 @@
                                     <li><a class="dropdown-item" href="hra-calculator">HRA Calculator</a></li>
                                     <li><a class="dropdown-item" href="gratuity-calculator">Gratuity Calculator</a></li>
                                     <li><a class="dropdown-item" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                     <li><a class="dropdown-item" href="cagr-calculator">CAGR Calculator</a></li>
                                     <li><a class="dropdown-item" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                     <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
                                     <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
                                     <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -184,9 +187,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu" data-bs-popper="static">
-                                    <li><a class="dropdown-item" href="./sukanya-samriddhi-yojana-ssy-calculator">English</a></li>
-                                    <li><a class="dropdown-item" href="./hi/sukanya-samriddhi-yojana-ssy-calculator">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="./bn/sukanya-samriddhi-yojana-ssy-calculator">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/sukanya-samriddhi-yojana-ssy-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/sukanya-samriddhi-yojana-ssy-calculator">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/sukanya-samriddhi-yojana-ssy-calculator">বাংলা</a></li>
                                 </ul>
                             </li>
                         </ul>
@@ -214,6 +217,7 @@
                                 </div>
                                 <h1 class="px-5 mb-5 lead fw-bold fs-3">Free Sukanya Samriddhi Yojana / SSY Calculator
                                     by Nivesguru</h1>
+<p class="ng-ratecheck small text-muted mb-3 mx-auto" style="max-width:48rem">Current rate: <b>8.2% a year</b> for October–December 2026. Last checked 13 December 2026 against the Ministry of Finance notification · Source: <a href="https://www.nsiindia.gov.in/" rel="noopener" target="_blank">National Savings Institute</a> · Next review 1 January 2027.</p>
                                 <form class="px-5">
                                     <div class="mb-3">
                                         <label for="totinv" class="form-label">Amount of Investment / Year : <strong
@@ -380,14 +384,14 @@
                     <h3 class="h4 my-3">Investment Scenario</h3>
 
                     <p class="lead fs-6">Let's consider an example:</p>
-                    <p class="lead fs-6">- Initial deposit: Rs. 50,000</p>
-                    <p class="lead fs-6">- Annual contribution: Rs. 24,000 for 15 years</p>
+                    <p class="lead fs-6">- Deposit: ₹24,000 a year (₹2,000 a month)</p>
+                    <p class="lead fs-6">- Deposits made for 15 years (₹3,60,000 in total); the account matures 21 years after opening</p>
 
                     <h3 class="h4 my-3">Current Yearly Interest Rate</h3>
-                    <p class="lead fs-6">As of 2023, the SSY interest rate is 7.6%.</p>
+                    <p class="lead fs-6">The SSY interest rate is 8.2% a year for October–December 2026, compounded annually.</p>
 
                     <h3 class="h4 my-3">Corpus and Maturity Value</h3>
-                    <p class="lead fs-6">At maturity, the corpus would be approximately Rs. 9,61,513.</p>
+                    <p class="lead fs-6">At maturity, the corpus would be approximately ₹11,49,139.</p>
                 </div>
                 <div class="col-md-4 col-12">
                     <img loading="lazy" decoding="async" src="sukanya-samriddhi-yojana-ssy-calculator.svg"
@@ -532,11 +536,11 @@
             <div class="row">
                 <div class="col-lg-9 col-md-6 col-12">
                     <h2 class="h4 my-3">The formula used by the calculator is:</h2>
-                    <p class="lead fs-6">M = P x (1 + r/4)^4n
-                        <br> Where: <br> A = maturity amount <br> P = principal amount (investment amount) <br> r =
-                        interest rate (in decimal) <br> n = compounding frequency (annually, semi-annually, quarterly,
-                        or monthly)
-                        <br> t = tenure of the investment (in years)
+                    <p class="lead fs-6">M = P × [((1 + r)<sup>15</sup> − 1) ÷ r] × (1 + r) × (1 + r)<sup>6</sup>
+                        <br> Where: <br> M = maturity amount, 21 years after the account is opened
+                        <br> P = amount deposited every year (₹250 to ₹1,50,000)
+                        <br> r = interest rate ÷ 100 (8.2% → 0.082), compounded yearly
+                        <br> Deposits are made for the first 15 years; the balance keeps earning interest until maturity.
                     </p>
                     <div class="my-4">
                         <a href="#calculator" title="SSY Calculator"
@@ -662,11 +666,13 @@
                                 <li class="nav-item"><a class="nav-link" href="gratuity-calculator">Gratuity Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="gst-calculator">GST Calculator (GST 2.0)</a></li>
                                 <li class="nav-item"><a class="nav-link" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="cagr-calculator">CAGR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                             </ul>
                         </div>
                     </div>
@@ -826,7 +832,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-sponsored by
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -837,7 +844,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
+    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
         function dispInv() {
             let invdisp = document.getElementById("totinv").value;
@@ -907,5 +914,5 @@
         }
     </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 {% endraw %}

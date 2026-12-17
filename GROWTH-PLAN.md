@@ -49,6 +49,20 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 - [x] Fixed a bug where year-by-year tables on Step-up SIP and CAGR stayed empty.
 - [x] Page generator saved in `tools/page-generator/` so new calculators can be built the same way.
 
+### Batch 3 — 10 Dec 2026 (quality clean-up + tax season)
+- [x] **Wrong calculator results fixed:** all FD calculators (6 pages × 3 languages) used simple interest; banks compound quarterly (₹1 lakh, 7%, 5 yrs: ₹41,478 interest, not ₹35,000). SBI RD calculator applied simple interest to one instalment. Savings-account and MSSC calculators now compound quarterly too (MSSC matches India Post's ₹2,32,044).
+- [x] **Wrong formulas rewritten** (EN/HI/BN): RD, simple interest, SSY, PPF, NPS, APY, PMJJBY, PMSBY, SGB. Hindi pages had transliterated variables ("एम = पी"); the Hindi APY page called itself "ओपियम (opium) कैलकुलेटर".
+- [x] **Wrong facts fixed:** SCSS "interest is tax-free" (it is taxable; TDS threshold ₹1 lakh), RD "80TTA ₹10,000" (savings accounts only), SCSS 8.3% on hi/bn pages (8.2%), SSY 7.6% example, "As of 2023" and leftover "[X%]" placeholders.
+- [x] **Removed pasted AI-assistant text** ("As of my last update in September 2021…") from the PMJJBY pages in 3 languages.
+- [x] Footer "© 2024" → 2026 on 151 pages; dateModified/lastmod refreshed on 88 edited pages.
+- [x] **Layout bug:** results overflowed their card on salary, EPF, home loan, XIRR (desktop and phone). Fixed in theme.css.
+- [x] **New: 80C Tax-Saving Planner** for the Jan–Mar rush (80C/80D/NPS, old vs new regime, what the remaining room really saves).
+
+### Batch 4 — 10 Dec 2026 (Hindi)
+- [x] Hindi income tax calculator (`/hi/income-tax-calculator`) and Hindi 80C planner (`/hi/80c-tax-saving-calculator`), written in natural Hindi, linked both ways with the English pages (hreflang + language switcher), added to all Hindi menus, the Hindi homepage, sitemaps and search.
+- [x] Page generator supports Hindi (`lang='hi'`); "Lower tax" badge localized.
+- [x] Scheduled: small-savings rate update on 1 Jan 2027, Budget update on 1 Feb 2027.
+
 ### Still to fix
 - Hindi/Bengali versions of the 10 new calculators and the rebuilt income tax/GST pages.
 

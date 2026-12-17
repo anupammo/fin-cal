@@ -3,7 +3,7 @@ import re, glob, os, sys
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 os.chdir(ROOT)
-VER = '2'
+VER = '3'
 SKIP = {'google843786092a7f748f.html', 'hdu16dvs7z7j2wf1um4dj8md16j4v0.html'}
 
 THEME_INIT = ('<script>(function(){var t;try{t=localStorage.getItem("ng-theme")}catch(e){}'

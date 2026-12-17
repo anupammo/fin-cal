@@ -1,19 +1,19 @@
 ---json
 {
-  "title": "केवीपी कैलकुलेटर - निवेशगुरु द्वारा किसान विकास पत्र मुफ्त वेब ऐप",
-  "description": "किसान विकास पत्र पर 7.5% ब्याज दर में 115 महीनों और 10 वर्ष से भी कम समय में में निवेश दोगुना हो जाता है। केवीपी कैलकुलेटर से अपने निवेश की गणना करें।",
+  "title": "किसान विकास पत्र कैलकुलेटर 2026: पैसा कब दोगुना होगा? | Nivesguru",
+  "description": "किसान विकास पत्र (KVP) कैलकुलेटर: रकम डालें और देखें 7.5% ब्याज पर पैसा 115 महीने में कब दोगुना होगा, मैच्योरिटी की तारीख़ के साथ। नियम, टैक्स और समय से पहले निकासी हिंदी में।",
   "translations": [
     "en",
     "hi",
     "bn"
   ],
-  "ogImage": "https://nivesguru.in/res/meta/res/meta/kisan-vikas-patra-calculator.png",
+  "ogImage": "https://nivesguru.in/res/meta/kisan-vikas-patra-calculator.png",
   "pageStyle": "styles/hi-kvp-calculator.njk",
   "pageSchema": "schema/hi-kvp-calculator.njk"
 }
 ---
 {% raw %}
-    <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
+    <a class="visually-hidden-focusable ng-skip" href="#main">मुख्य जानकारी पर जाएँ</a>
     <nav class="navbar ng-nav navbar-expand-lg" aria-label="Main">
                 <div class="container">
                     <a class="navbar-brand fw-bold" href="./" title="Nivesguru">
@@ -24,7 +24,7 @@
                     </a>
                     <div class="ng-actions d-flex align-items-center order-lg-last ms-auto ms-lg-2">
                         <span id="ngLang" class="d-none d-sm-inline-flex"></span>
-                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">Search</span><kbd class="d-none d-xl-inline">/</kbd></button>
+                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">खोजें</span><kbd class="d-none d-xl-inline">/</kbd></button>
                         <button type="button" class="ng-icon-btn ng-theme-btn" id="ngTheme" aria-label="Toggle dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
                     </div>
                     <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
@@ -40,10 +40,11 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/hi/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>मनी हब</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Investment कैलकुलेटर
+                                    निवेश योजनाएँ
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li>
@@ -91,28 +92,42 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Finance कैलकुलेटर
+                                    लोन और टैक्स
                                 </a>
                                 <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="income-tax-calculator">इनकम टैक्स कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C टैक्स बचत प्लानर</a></li>
                                     <li><a class="dropdown-item" href="emi-calculator-online">EMI कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item"
                                             href="systematic-investment-plan-sip-return-calculator">SIP
                                             कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="swp-calculator-online">SWP कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="compound-interest-calculator">Compound Interest
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="simple-interest-calculator">Simple Interest
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="inflation-calculator-india">Inflation
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">Lumpsum
-                                            कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="simple-interest-calculator">साधारण ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="inflation-calculator-india">महँगाई कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">एकमुश्त निवेश कैलकुलेटर</a></li>
+                                
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="salary-calculator">सैलरी (इन-हैंड) कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="hra-calculator">HRA छूट कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="epf-calculator">EPF (PF) कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="gratuity-calculator">ग्रेच्युटी कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="tds-calculator">TDS कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="gst-calculator">GST कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="home-loan-emi-calculator">होम लोन EMI कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="retirement-calculator">रिटायरमेंट कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="step-up-sip-calculator">स्टेप-अप SIP कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">गोल SIP कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="cagr-calculator">CAGR कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Savings कैलकुलेटर
+                                    बैंक बचत
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
@@ -145,12 +160,12 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    About
+                                    जानकारी
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="about-us">About Us</a></li>
-                                    <li><a class="dropdown-item" href="contact-us">Contact Us</a></li>
-                                    <li><a class="dropdown-item" href="faq-page">FAQ</a></li>
+                                    <li><a class="dropdown-item" href="about-us">हमारे बारे में</a></li>
+                                    <li><a class="dropdown-item" href="contact-us">संपर्क करें</a></li>
+                                    <li><a class="dropdown-item" href="faq-page">सवाल-जवाब</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -167,9 +182,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="../kvp-calculator">English</a></li>
-                                    <li><a class="dropdown-item" href="kvp-calculator">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="../bn/kvp-calculator">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/kvp-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/kvp-calculator">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/kvp-calculator">বাংলা</a></li>
                                 </ul>
                             </li>
                         </ul>
@@ -181,83 +196,63 @@
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="./">Home</a></li>
-                                            <li class="breadcrumb-item active" aria-current="kvp-calculator">KVP
-                                                कैलकुलेटर</li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="lead fw-bold fs-3 mb-5 px-5">केवीपी कैलकुलेटर - निवेशगुरु द्वारा किसान विकास पत्र मुफ्त वेब ऐप</h1>
-                                <form class="px-5 lead fs-6">
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label class="form-label">Amount of Investment </label>
-                                            </div>
-                                            <div class="col">
-                                                <label for="totinv" class="form-label float-end">
-                                                    ₹<strong class="fs-4" id="inv-disp">10000</strong>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1000" max="50000" step="1000"
-                                            value="10000" id="totinv" onchange="dispInv()">
-                                        <div class="row">
-                                            <span class="col">₹1000</span>
-                                            <span class="text-end col">₹50000</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label class="form-label">Interest Rate </label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end"><strong
-                                                        class="fs-4">7.5</strong>%</label>
-                                            </div>
-                                        </div>
-                                        <input type="hidden" class="form-control" id="ssyroi" value="7.5">
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label class="form-label">Tenure </label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">
-                                                    <strong class="fs-4" id="age-disp">115</strong> months
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="hidden" class="form-control" id="dage" value="10.25">
-                                    </div>
-                                    <div class="my-4">
-                                        <button type="button" onclick="kvpCalc();"
-                                            class="btn btn-primary rounded-pill shadow-none px-5">Calculate</button>
-                                    </div>
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">होम</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">किसान विकास पत्र कैलकुलेटर</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">किसान विकास पत्र कैलकुलेटर — पैसा पक्का दोगुना, कब?</h1>
+<p class="ng-ratecheck small text-muted mb-3 mx-auto" style="max-width:48rem">मौजूदा ब्याज दर: <b>7.5% सालाना (पैसा 115 महीने में दोगुना)</b> (अक्टूबर–दिसंबर 2026 तिमाही)। वित्त मंत्रालय की अधिसूचना से 13 दिसंबर 2026 को जाँची गई · स्रोत: <a href="https://www.nsiindia.gov.in/" rel="noopener" target="_blank">नेशनल सेविंग्स इंस्टीट्यूट</a> · अगली समीक्षा 1 जनवरी 2027।</p>
+                                <p class="text-muted small mb-4">7.5% सालाना · 115 महीने में दोगुना · सरकारी गारंटी</p>
+                                <form class="ng-calc" onsubmit="return false">
+        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">झटपट चुनें:</small><button type="button" class="ng-chip" data-for="amt" data-pick="10000">₹10,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="50000">₹50,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="100000">₹1 लाख</button><button type="button" class="ng-chip" data-for="amt" data-pick="500000">₹5 लाख</button></div>
+        <div class="mb-3">
+            <label class="form-label" for="amt">कितना पैसा लगाएँगे</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="amt" data-sync="amtR"
+                min="0" step="any" value="100000"></div>
+            <input type="range" class="form-range" id="amtR" data-sync="amt" min="1000" max="10000000" step="100" value="100000" aria-label="कितना पैसा लगाएँगे slider">
+            <div class="form-text">कम से कम ₹1,000, फिर ₹100 के गुणक में; ऊपर कोई सीमा नहीं।</div>
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="rate">ब्याज दर (सालाना)</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="rate" data-sync="rateR"
+                min="0" step="any" value="7.5"><span class="input-group-text">%</span></div>
+            <input type="range" class="form-range" id="rateR" data-sync="rate" min="5" max="10" step="0.1" value="7.5" aria-label="ब्याज दर (सालाना) slider">
+            <div class="form-text">अक्टूबर–दिसंबर 2026: 7.5% सालाना, पैसा 115 महीने में दोगुना।</div>
+        </div>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body pb-0">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div>
-                                    <canvas id="myChart"></canvas>
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">आपका किसान विकास पत्र</h2>
+                                <div class="ng-kpi mb-3"><small>मैच्योरिटी पर मिलेंगे</small><span class="ng-big" id="mat">–</span></div>
+                                <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>ब्याज की कमाई</small><b id="int">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>पैसा दोगुना होने में</small><b id="dur">–</b></div></div></div>
+                                <div class="ng-bar mb-1"><span id="b1" style="background:#0071e3"></span><span id="b2" style="background:#1d7a37"></span></div>
+                                <div class="ng-legend small mb-3"><span style="background:#0071e3"></span>आपकी जमा &nbsp;<span style="background:#1d7a37"></span>ब्याज</div>
+                                <p class="small mb-2" id="when"></p>
+                                <div class="ng-share mt-4 pt-3 border-top">
+                                    <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=%E0%A4%95%E0%A4%BF%E0%A4%B8%E0%A4%BE%E0%A4%A8%20%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8%20%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%95%E0%A5%88%E0%A4%B2%E0%A4%95%E0%A5%81%E0%A4%B2%E0%A5%87%E0%A4%9F%E0%A4%B0%20%E2%80%93%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%9F%E0%A5%80%E0%A4%95%3A%20https%3A//nivesguru.in/hi/kvp-calculator" target="_blank" rel="noopener">WhatsApp पर शेयर करें</a>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">प्रिंट / PDF सेव करें</button>
                                 </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="card shadow border-0 my-3">
+                            <div class="card-body px-4 px-md-5 small">
+                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                    href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
+                                · अक्टूबर–दिसंबर 2026 की पोस्ट ऑफ़िस दर
                             </div>
                         </div>
                     </div>
@@ -265,608 +260,92 @@
             </div>
         </div>
     </header>
-    <!-- <section class="g-adsense">
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+        var T = {"when": "आज लगाएँ तो पैसा लगभग {d} में दोगुना होकर मिलेगा।", "mo": ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"], "ym": "{y} साल {m} महीने"};
+        function bar(a, b) {
+            var s = a + b;
+            document.getElementById('b1').style.width = (s ? a / s * 100 : 0) + '%';
+            document.getElementById('b2').style.width = (s ? b / s * 100 : 0) + '%';
+        }
+        function rows(list) {
+            NG.setHTML('yearRows', list.map(function (r) {
+                return '<tr>' + r.map(function (c, i) { return '<td' + (i ? ' class="text-end"' : '') + '>' + c + '</td>'; }).join('') + '</tr>';
+            }).join(''));
+        }
+        function inr(v) { return NG.inr(Math.round(v)); }
+        function calc() {
+            var P = NG.val('amt'), r = NG.val('rate') / 100, months = r ? Math.ceil(Math.log(2) / Math.log(1 + r) * 12) : 0;
+            if (Math.abs(r - 0.075) < 1e-9) months = 115;   // the notified term for the current rate
+            var d = new Date(); d.setMonth(d.getMonth() + months);
+            NG.setText('mat', inr(P * 2)); NG.setText('int', inr(P)); bar(P, P);
+            NG.setText('dur', T.ym.replace('{y}', Math.floor(months / 12)).replace('{m}', months % 12));
+            NG.setText('when', T.when.replace('{d}', T.mo[d.getMonth()] + ' ' + d.getFullYear()));
+        }
+        Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
+            b.addEventListener('click', function () {
+                var el = document.getElementById(b.dataset.for); el.value = b.dataset.pick;
+                el.dispatchEvent(new Event('input', { bubbles: true }));
+            });
+        });
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
+    <section class="ng-content">
         <div class="container">
             <div class="row">
-                <div class="col-12">
-                    <div class="g-in-article-adsense">
-                        <ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article"
-                            data-ad-format="fluid" data-ad-client="ca-pub-1195438021979002"
-                            data-ad-slot="8059393466"></ins>
-                        <script>
-                            (adsbygoogle = window.adsbygoogle || []).push({});
-                        </script>
+                <div class="col-12 col-lg-10">
+                    <h2>किसान विकास पत्र — नाम किसान का, फ़ायदा सबका</h2>
+                    <p>किसान विकास पत्र (KVP) पोस्ट ऑफ़िस की वह योजना है जिसमें एक बात पहले से तय होती है: आपका पैसा तय महीनों में <b>दोगुना</b> होकर लौटेगा। नाम में "किसान" है, पर इसे कोई भी भारतीय ख़रीद सकता है — नौकरीपेशा, गृहिणी, रिटायर्ड, सब।</p>
+                    <p>अभी (अक्टूबर–दिसंबर 2026) ब्याज 7.5% सालाना है, और इस दर पर पैसा <b>115 महीने यानी 9 साल 7 महीने</b> में दोगुना होता है। ₹1 लाख लगाइए, 115 महीने बाद ₹2 लाख। बीच में न बाज़ार की चिंता, न ब्याज दर घटने का डर — ख़रीदते समय की दर पूरी मियाद चलती है।</p>
+                    <div class="row g-2 my-3">
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ब्याज दर</small><b>7.5% सालाना</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>दोगुना</small><b>115 महीने में</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>कम से कम</small><b>₹1,000 (फिर ₹100 के गुणक)</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ऊपरी सीमा</small><b>कोई नहीं</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>80C छूट</small><b>नहीं</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>जल्दी निकासी</small><b>2½ साल बाद</b></div></div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
-    <section id="intro">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <ul class="list-group list-group-flush">
-                        <li class="list-group-item lead text-secondary py-1 px-0 border-0">
-                            <time pubdate="pubdate" datetime="2023-05-23">प्रकाशित: 23 मई, 2023</time>
-                        </li>
+                    <h2>कितना लगाएँ, कितना पाएँ</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>आज लगाया</th><th class="text-end">115 महीने बाद</th><th class="text-end">ब्याज की कमाई</th></tr></thead><tbody><tr><td>₹10,000</td><td class="text-end">₹20,000</td><td class="text-end">₹10,000</td></tr><tr><td>₹50,000</td><td class="text-end">₹1,00,000</td><td class="text-end">₹50,000</td></tr><tr><td>₹1,00,000</td><td class="text-end">₹2,00,000</td><td class="text-end">₹1,00,000</td></tr><tr><td>₹5,00,000</td><td class="text-end">₹10,00,000</td><td class="text-end">₹5,00,000</td></tr></tbody></table></div>
+                    <h2>किनके लिए ठीक है</h2>
+                    <ul>
+                        <li>जिन्हें बाज़ार का जोखिम बिल्कुल नहीं चाहिए और 10 साल तक पैसे की ज़रूरत नहीं।</li>
+                        <li>बच्चे के जन्म पर कुछ रकम अलग रखनी हो — बच्चा 10 साल का होगा तब तक रकम दोगुनी।</li>
+                        <li>गाँव-कस्बे में जहाँ पोस्ट ऑफ़िस पास है और बैंक दूर, वहाँ के लिए भरोसेमंद विकल्प।</li>
+                        <li>KVP गिरवी रखकर बैंक से लोन भी लिया जा सकता है।</li>
                     </ul>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 mb-5">परिचय : किसान विकास पत्र (KVP)</h2>
-                    <p class="lead fs-6"><strong>किसान विकास पत्र (KVP)</strong>एक सरकार समर्थित बचत योजना है
-                        इसका उद्देश्य ग्रामीण क्षेत्रों में किसानों और अन्य व्यक्तियों के बीच दीर्घकालिक बचत को प्रोत्साहित करना है। 
-                        यह योजना निवेश पर गारंटीशुदा रिटर्न प्रदान करती है, जो इसे जोखिम से बचने वालों के बीच एक लोकप्रिय विकल्प बनाती है
-                        निवेशक. केवीपी के लिए एक निवेश कैलकुलेटर निवेशकों को परिपक्वता मूल्य का अनुमान लगाने में मदद कर सकता है
-                        उनके निवेश और तदनुसार उनके वित्त की योजना बनाएं।
-                    </p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6">किसान विकास पत्र, जिसे अक्सर केवीपी के रूप में संक्षिप्त किया जाता है, एक विश्वसनीय निवेश रहा है
-                        दशकों से लाखों भारतीयों के लिए विकल्प। यह सरकार समर्थित बचत योजना ऑफर करती है
-                        सुरक्षा, प्रतिस्पर्धी ब्याज दरें, और डाकघरों के माध्यम से आसान पहुंच
-                        देश। इस व्यापक गाइड में, हम<strong>किसान विकास के सभी पहलुओं का पता लगाएंगे
-                            पात्रा</strong>,
-                        <strong>2023</strong> में इसकी <strong>ब्याज दर</strong> सहित, केवीपी का उपयोग कैसे करें
-                        कैलकुलेटर, योजना विवरण, और बहुत कुछ।
-                        निवेश संबंधी निर्णय लेने के लिए इस वित्तीय यात्रा में हमसे जुड़ें।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6">निवेश विकल्पों से भरी दुनिया में, किसान विकास पत्र (KVP) एक के रूप में खड़ा है
-                        सुरक्षित और स्थिर रिटर्न चाहने वालों के लिए विश्वसनीय विकल्प। यह सरकार समर्थित बचत है
-                        यह योजना लाखों भारतीयों की वित्तीय योजना में आधारशिला रही है। इस में
-                        व्यापक मार्गदर्शिका में, हम किसान विकास पत्र सहित इसके विभिन्न पहलुओं पर विस्तार से चर्चा करेंगे
-                        ब्याज दरें, लाभ, और केवीपी कैलकुलेटर का उपयोग करके रिटर्न की गणना कैसे करें।</p>
+                    <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-warning) !important">
+                        <div class="card-body"><p class="fw-semibold mb-1">टैक्स का ध्यान रखें</p><div class="mb-0">KVP में लगाए पैसे पर 80C की छूट नहीं है, और ब्याज पर आपके स्लैब के हिसाब से टैक्स लगता है। ब्याज हर साल के हिसाब से (accrual) दिखाएँ या मैच्योरिटी पर एक साथ — एक बार जो तरीक़ा चुनें, उसी पर टिके रहें। 30% स्लैब वालों के लिए टैक्स के बाद असली कमाई लगभग 5.2% रह जाती है।</div></div>
+                    </div>
+                    <h2>ख़रीदना और भुनाना</h2>
+                    <ol>
+                        <li>किसी भी पोस्ट ऑफ़िस (या कुछ सरकारी बैंकों) में फ़ॉर्म, आधार, PAN और फ़ोटो लेकर जाएँ। ₹50,000 से ज़्यादा पर PAN ज़रूरी, ₹10 लाख से ऊपर आमदनी का प्रमाण।</li>
+                        <li>अकेले, या तीन बड़ों तक के नाम संयुक्त खाता; नाबालिग के नाम पर अभिभावक ख़रीद सकते हैं।</li>
+                        <li>पैसा चाहिए तो 2 साल 6 महीने बाद तोड़ सकते हैं — उस समय तक का ब्याज मिलेगा, दोगुना नहीं।</li>
+                        <li>मैच्योरिटी पर पासबुक लेकर पोस्ट ऑफ़िस जाएँ; पैसा सीधे बचत खाते में आ जाता है।</li>
+                    </ol>
+                    <h2>ये कैलकुलेटर भी काम आएँगे</h2>
+                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/national-savings-certificate-nsc-calculator">NSC कैलकुलेटर</a><a class="ng-chip" href="/hi/post-office-time-deposit-td-calculator">पोस्ट ऑफ़िस TD कैलकुलेटर</a><a class="ng-chip" href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a><a class="ng-chip" href="/hi/ppf-calculator">PPF कैलकुलेटर</a><a class="ng-chip" href="/hi/post-office-monthly-income-scheme-mis-calculator">पोस्ट ऑफ़िस MIS कैलकुलेटर</a><a class="ng-chip" href="/hi/lumpsum-calculator-online">लमसम कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
+
+                    <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
+                    <h3>किसान विकास पत्र में पैसा कितने दिन में दोगुना होता है?</h3>
+                    <p>अक्टूबर–दिसंबर 2026 की 7.5% दर पर 115 महीने, यानी 9 साल 7 महीने में। जिस दिन आप KVP ख़रीदते हैं, उसी दिन की दर पूरी मियाद लागू रहती है।</p>
+                    <h3>KVP में कम से कम और ज़्यादा से ज़्यादा कितना लगा सकते हैं?</h3>
+                    <p>कम से कम ₹1,000, उसके बाद ₹100 के गुणक में। ऊपर कोई सीमा नहीं, पर ₹50,000 से ऊपर PAN और ₹10 लाख से ऊपर आमदनी का प्रमाण देना होता है।</p>
+                    <h3>क्या KVP पर टैक्स लगता है?</h3>
+                    <p>हाँ, ब्याज पूरी तरह टैक्सेबल है और 80C की छूट भी नहीं मिलती। TDS नहीं कटता, इसलिए ब्याज अपने रिटर्न में ख़ुद दिखाना होता है।</p>
+                    <h3>KVP समय से पहले तोड़ सकते हैं?</h3>
+                    <p>ख़रीदने के 2 साल 6 महीने बाद तोड़ सकते हैं। खाताधारक की मृत्यु या कोर्ट के आदेश पर उससे पहले भी।</p>
+                    <h3>KVP बेहतर है या FD?</h3>
+                    <p>KVP में 7.5% की दर लंबे समय के लिए लॉक हो जाती है और सरकारी गारंटी है। बड़ी बैंकों की 5 साल की FD आम तौर पर इससे कम देती है। पर FD में मियाद अपनी पसंद की चुन सकते हैं; KVP में लगभग 10 साल रुकना पड़ता है।</p>
+                    <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>
         </div>
     </section>
-    <section id="about">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">किसान विकास पत्र/केवीपी योजना | ब्याज दर</h2>
-                    <h3 class="h5 mb-3">किसान विकास पत्र क्या है?</h3>
-                    <p class="lead fs-6">किसान विकास पत्र, जिसे अक्सर केवीपी भी कहा जाता है, एक बचत योजना है
-                        भारत सरकार ग्रामीण और अर्ध-शहरी आबादी के बीच वित्तीय समावेशन को बढ़ावा देगी। यह
-                        निवेश पर सुरक्षित और गारंटीशुदा रिटर्न प्रदान करता है, जिससे यह एक आकर्षक विकल्प बन जाता है
-                        जोखिम से बचने वाले निवेशक।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">किसान विकास पत्र योजना</h3>
-                    <p class="lead fs-6"><strong>किसान विकास पत्र योजना</strong> को प्रोत्साहित करने के लिए बनाया गया है
-                        के बीच दीर्घकालिक बचत
-                        व्यक्तियों. इस योजना के तहत निवेशक एकमुश्त राशि जमा करते हैं और निवेश परिपक्व हो जाता है
-                        एक विशिष्ट अवधि के बाद, मूल राशि दोगुनी हो गई। योजना डाक पर उपलब्ध है
-                        देश भर में कार्यालय, इसे निवेशकों की एक विस्तृत श्रृंखला के लिए सुलभ बनाते हैं।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">किसान विकास पत्र ब्याज दर</h3>
-                    <p class="lead fs-6"><strong>किसान विकास पत्र की ब्याज दर</strong>के अधीन हैं
-                        परिवर्तन, सरकार समय-समय पर उन्हें संशोधित करती रहती है। 2023 तक,<strong>ब्याज
-                            केवीपी के लिए दर</strong><strong>7.5%</strong>है। नवीनतम जानकारी से अपडेट रहना आवश्यक है
-                        ब्याज दरें, क्योंकि वे सीधे आपके निवेश पर रिटर्न को प्रभावित करती हैं।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="benefits">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">किसान विकास पत्र के लाभ</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">सुरक्षा और विश्वसनीयता</h3>
-                    <p class="lead fs-6">केवीपी के प्रमुख लाभों में से एक इसका सरकारी समर्थन है, जो सुनिश्चित करता है
-                        आपके निवेश की सुरक्षा. बाजार से जुड़े निवेशों के विपरीत, केवीपी एक निश्चित रिटर्न प्रदान करता है,
-                        निवेशकों को मानसिक शांति प्रदान करना।</p>
-                    <h3 class="h5 mb-3">लचीलापन</h3>
-                    <p class="lead fs-6">किसान विकास पत्र निवेश राशि के मामले में लचीलापन प्रदान करता है
-                        अधिकतम सीमा. यह इसे छोटे और बड़े दोनों निवेशकों के लिए उपयुक्त बनाता है।</p>
-                    <h3 class="h5 mb-3"> कर लाभ</h3>
-                    <p class="lead fs-6">केवीपी में किया गया निवेश<strong>के तहत कर कटौती के लिए पात्र नहीं है
-                        <strong>आयकर अधिनियम</strong>की धारा 80सी</strong>. हालाँकि, अर्जित ब्याज है
-                    कर योग्य, इसे कर-कुशल निवेश विकल्प बनाता है।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <!-- <h2 class="h4 mb-3">Tax Benifits from your KVP / Kisan Vikas Patra</h2> -->
-                    <p class="lead fs-6">केवीपी/किसान विकास पत्र योजना में छूट का कोई लाभ नहीं है
-                        <strong>हिंदू अविभाजित परिवार (एचयूएफ)</strong> के लिए आयकर। रिटर्न राशि कर योग्य है लेकिन
-                        की राशि पर परिपक्वता अवधि के बाद टीडीएस/स्रोत पर कर कटौती से छूट उपलब्ध है
-                        वापस करना। केवल यहीं आपको <strong>फिक्स्ड डिपॉजिट (एफडी)</strong> पर अच्छी ब्याज दर मिल सकती है
-                        / <strong>आवर्ती जमा (आरडी)</strong> या <strong>बचत खाते (एसबी)</strong> से।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="documents">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">किसान विकास पत्र के लिए आवश्यक दस्तावेज</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-8 col-12">
-                    <p class="lead fs-6"><strong>1. पहचान प्रमाण: </strong>आधार कार्ड / पासपोर्ट / मतदाता पहचान पत्र /
-                        ड्राइविंग लाइसेंस/सरकार द्वारा जारी पहचान पत्र</p>
-                    <p class="lead fs-6"><strong>2.पते का प्रमाण:</strong>आधार कार्ड / पासपोर्ट / मतदाता पहचान पत्र / उपयोगिता
-                        बिल (बिजली, पानी, या गैस) / राशन कार्ड / बैंक स्टेटमेंट / किराया समझौता</p>
-
-                    <p class="lead fs-6"><strong>3. तस्वीरें:</strong>आपको पासपोर्ट आकार की तस्वीरों की आवश्यकता होगी
-                        अपने आप.</p>
-
-                    <p class="lead fs-6"><strong>4.पैन (स्थायी खाता संख्या) कार्ड:</strong>आपको इसकी आवश्यकता हो सकती है
-                        केवीपी निवेश के लिए अपना पैन कार्ड विवरण प्रदान करने के लिए। यदि आपकी निवेश राशि है तो यह अनिवार्य है
-                        एक निर्दिष्ट सीमा से ऊपर है.</p>
-
-                    <p class="lead fs-6"><strong>5. आयु प्रमाण पत्र :</strong>यदि आपके दूसरे पर आपकी उम्र का उल्लेख नहीं है
-                        दस्तावेज़, आपको जन्म प्रमाण पत्र या सत्यापित करने वाला कोई आधिकारिक दस्तावेज़ प्रदान करने की आवश्यकता हो सकती है
-                        आपकी उम्र.</p>
-
-                    <p class="lead fs-6"><strong>6.नामांकन प्रपत्र :</strong>आपको नामांकन भरने की आवश्यकता हो सकती है
-                        फॉर्म, उस व्यक्ति को इंगित करता है जिसे आपकी मृत्यु के मामले में परिपक्वता राशि प्राप्त होगी।</p>
-
-                    <p class="lead fs-6"><strong>7. केवाईसी (अपने ग्राहक को जानें):</strong>आपको पूरा करना होगा
-                        जारीकर्ता बैंक या डाकघर द्वारा निर्धारित दिशानिर्देशों के अनुसार केवाईसी प्रक्रिया। इसमें शामिल हो सकता है
-                        केवाईसी फॉर्म भरना और प्रासंगिक दस्तावेज प्रदान करना।</p>
-
-                    <p class="lead fs-6"><strong>8. नकद या चेक :</strong>आपको आवश्यक जमा करना होगा
-                        निवेश राशि नकद या चेक द्वारा।</p>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card">
-                        <div class="card-body">
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">
-                                    <strong>किसान विकास पत्र प्रमुख बैंकों में उपलब्ध:</strong>
-                                </li>
-                                <li class="list-group-item">भारतीय स्टेट बैंक (एसबीआई)</li>
-                                <li class="list-group-item">पंजाब नेशनल बैंक (पीएनबी)</li>
-                                <li class="list-group-item">एचडीएफसी बैंक</li>
-                                <li class="list-group-item">आईसीआईसीआई बैंक</li>
-                                <li class="list-group-item">कोटक महिंद्रा बैंक</li>
-                                <li class="list-group-item">ऐक्सिस बैंक</li>
-                                <li class="list-group-item">यूनियन बैंक ऑफ इंडिया</li>
-                                <li class="list-group-item">बैंक ऑफ बड़ौदा</li>
-                                <li class="list-group-item">केनरा बैंक</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="formula">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-5">केवीपी निवेश की परिपक्वता राशि की गणना निम्नलिखित का उपयोग करके की जाती है
-                        सूत्र:</h2>
-                    <p class="lead fs-6 my-5">परिपक्वता मूल्य = मूल राशि * (1 + आर/100)एन
-                        <br> कहां:
-                        <br> परिपक्वता मूल्य = परिपक्वता पर निवेश का कुल मूल्य
-                        <br> मूल राशि = प्रारंभ में निवेश की गई राशि
-                        <br> r = योजना द्वारा दी जाने वाली ब्याज दर
-                        <br> n = निवेश कितने वर्षों तक रखा गया है
-                    </p>
-                    <div class="my-4">
-                        <a href="#calculator" title="Kisan Vikas Patra KVP कैलकुलेटर"
-                            class="btn btn-outline-primary rounded-pill shadow-none px-5">केवीपी कैलकुलेटर</a>
-                    </div>
-                </div>
-                <div class="col-md-6 col-12">
-                    <img loading="lazy" decoding="async" src="../nivesguru-investment-calculator-kvp.svg"
-                        alt="KVP कैलकुलेटर / Kisan Vikas Patra - Nivesguru"
-                        title="KVP कैलकुलेटर / Kisan Vikas Patra - Nivesguru" class="p-5">
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h5 class="text-danger my-3">सेवानिवृत्ति के लिए अन्य निवेश कैलकुलेटर आज़माएं</h5>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/pension-plan.webp" class="img-fluid d-block mx-auto"
-                                    alt="Atal Pension Yojana / APY कैलकुलेटर"
-                                    title="Atal Pension Yojana / APY कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">एपीवाई कैलकुलेटर</h3>
-                                    <a href="apy-calculator" class="stretched-link shadow-none lead fs-6">अटल पेंशन योजना</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-scss.webp" class="img-fluid d-block mx-auto"
-                                    alt="Senior Citizens Savings Scheme / SCSS कैलकुलेटर"
-                                    title="Senior Citizens Savings Scheme / SCSS कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 mb-0">एससीएसएस कैलकुलेटर</h3>
-                                    <a href="senior-citizens-savings-scheme-scss-calculator"
-                                        class="stretched-link shadow-none lead fs-6"
-                                        title="Senior Citizens Savings Scheme / SCSS कैलकुलेटर">वरिष्ठ नागरिकों
-                                        बचत योजना</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/pension-plan.webp" class="img-fluid d-block mx-auto"
-                                    alt="National Pension System / NPS कैलकुलेटर"
-                                    title="National Pension System / NPS कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">एनपीएस कैलकुलेटर</h3>
-                                    <a href="national-pension-system-nps-calculator"
-                                        class="stretched-link shadow-none lead fs-6">राष्ट्रीय पेंशन प्रणाली</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-3">किसान विकास पत्र कैलकुलेटर का उपयोग करना</h2>
-                    <p class="lead fs-6">अपने किसान विकास पत्र निवेश की परिपक्वता राशि की गणना करने के लिए, आप
-                        ऑनलाइन उपलब्ध केवीपी कैलकुलेटर का उपयोग कर सकते हैं। बस मूल राशि और वर्तमान इनपुट करें
-                        ब्याज दर, और कैलकुलेटर आपको परिपक्वता राशि का अनुमान प्रदान करेगा।
-                    </p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-3">किसान विकास पत्र/केवीपी कैलकुलेटर कैसे काम करता है?</h2>
-                    <p class="lead fs-6">केवीपी/<strong>किसान विकास पत्र कैलकुलेटर</strong> एक निवेश उपकरण है
-                        जो अंदर ले जाता है
-                        निवेश की गई मूल राशि और निवेश की अवधि का लेखा-जोखा रखें। इन इनपुट के आधार पर,
-                        कैलकुलेटर निवेश की परिपक्वता मूल्य का अनुमान लगाता है।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="text-center h4 my-5">केवीपी निवेश कैलकुलेटर का उपयोग क्यों करें?</h2>
-                </div>
-                <!-- <div class="col-lg-3 col-md-4 col-12">
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="sb-calculator"><span class="fs-5">🪙</span> SB
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="rd-calculator"><span class="fs-5">🪙</span> RD
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="sukanya-samriddhi-yojana-ssy-calculator"><span class="fs-5">🪙</span> SSY
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="ppf-calculator"><span class="fs-5">🪙</span> PPF
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="national-pension-system-nps-calculator"><span class="fs-5">🪙</span> NPS
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="apy-calculator"><span class="fs-5">🪙</span> APY
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator"><span
-                                    class="fs-5">🪙</span> PMJJBY
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="pradhan-mantri-suraksha-bima-yojana-pmsby-calculator"><span class="fs-5">🪙</span>
-                                PMSBY
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="kvp-calculator"><span class="fs-5">🪙</span> KVP
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="national-savings-certificate-nsc-calculator"><span class="fs-5">🪙</span> NSC
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="sgb-calculator"><span class="fs-5">🪙</span> SGB
-                                कैलकुलेटर</a>
-                        </li>
-                    </ul>
-                </div> -->
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6"><strong>परिपक्वता मूल्य का अनुमान लगाना:</strong>केवीपी निवेश का उपयोग करके
-                        कैलकुलेटर, निवेशक अपने निवेश के परिपक्वता मूल्य का अनुमान लगा सकते हैं और अपनी योजना बना सकते हैं
-                        तदनुसार वित्त.</p>
-                    <p class="lead fs-6"><strong>भविष्य के लिए योजना:</strong>केवीपी निवेश कैलकुलेटर का उपयोग करके,
-                        निवेशक अपने भविष्य के लिए योजना बना सकते हैं और यह सुनिश्चित कर सकते हैं कि उनके पास अपनी जरूरतों को पूरा करने के लिए पर्याप्त बचत है
-                        वित्तीय लक्ष्य.</p>
-                    <p class="lead fs-6"><strong>विभिन्न निवेश विकल्पों की तुलना: </strong>निवेशक इसका उपयोग कर सकते हैं
-                        विभिन्न निवेश विकल्पों द्वारा दिए गए रिटर्न की तुलना करने के लिए केवीपी निवेश कैलकुलेटर
-                        वह चुनें जो उनके वित्तीय लक्ष्यों के लिए सबसे उपयुक्त हो।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6"><strong>ब्याज दरों के प्रभाव को समझना: </strong>की दर
-                        केवीपी द्वारा दिया जाने वाला ब्याज निवेश की परिपक्वता मूल्य पर महत्वपूर्ण प्रभाव डाल सकता है।
-                        केवीपी निवेश कैलकुलेटर का उपयोग करके, निवेशक विभिन्न ब्याज के प्रभाव को निर्धारित कर सकते हैं
-                        उनके निवेश रिटर्न पर दरें।</p>
-                    <hr class="my-4">
-                    <p class="lead fs-6"><strong>कर लाभ का लाभ लेना: </strong>केवीपी कर लाभ प्रदान करता है
-                        आयकर अधिनियम की धारा 80 सी के तहत, जो निवेशकों को उनकी कटौती का दावा करने की अनुमति देता है
-                        निवेश. केवीपी निवेश कैलकुलेटर का उपयोग करके, निवेशक यह सुनिश्चित कर सकते हैं कि वे पूरा पैसा लें
-                        इन कर लाभों का लाभ.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="post-office">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="text-center h4 my-5">डाकघरों में किसान विकास पत्र</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h3 class="h5 mb-3">डाकघर में किसान विकास पत्र में निवेश कैसे करें</h3>
-                    <p class="lead fs-6">केवीपी में निवेश करना एक सीधी प्रक्रिया है। अपने नजदीकी डाकघर पर जाएँ
-                        और आवश्यक फॉर्म भरें। आपको अपने केवाईसी दस्तावेज और वांछित दस्तावेज उपलब्ध कराने होंगे
-                        निवेश राशि। डाकघर आपको एक केवीपी प्रमाणपत्र जारी करेगा, जो प्रमाण के रूप में काम करेगा
-                        आपका निवेश.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6">केवीपी में निवेश करना एक सीधी प्रक्रिया है। यहां चरण-दर-चरण मार्गदर्शिका दी गई है:</p>
-                    <div class="card mb-3">
-                        <div class="card-body">
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">1. अपने नजदीकी डाकघर पर जाएँ।</li>
-                                <li class="list-group-item">2. किसान विकास पत्र के लिए आवश्यक फॉर्म भरें।</li>
-                                <li class="list-group-item">3. अपने केवाईसी दस्तावेज़ और वांछित निवेश प्रदान करें
-                                    मात्रा।
-                                </li>
-                                <li class="list-group-item">4. डाकघर आपको एक केवीपी प्रमाणपत्र जारी करेगा, जो
-                                    आपके निवेश के प्रमाण के रूप में कार्य करता है।</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="card border-0 my-3">
-                        <div class="card-body px-5 mx-5">
-                            <img loading="lazy" decoding="async" src="../kisan-vikas-patra-kvp-calculator-post-office-scheme-nivesguru.svg"
-                                class="img-fluid" alt="Kisan Vikas Patra | KVP कैलकुलेटर - Nivesguru"
-                                title="Kisan Vikas Patra | KVP कैलकुलेटर - Nivesguru">
-                        </div>
-                    </div>
-                </div>
-                <div class="col-12">
-                    <p class="lead fs-6">समझदारी से निवेश करें और किसान विकास पत्र के साथ अपना वित्तीय भविष्य सुरक्षित करें! के लिए
-                        केवीपी और इसकी ब्याज दरों पर नवीनतम जानकारी के लिए आधिकारिक सरकारी वेबसाइट पर जाएँ
-                        या किसी वित्तीय सलाहकार से परामर्श लें।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h5 class="text-danger my-3">कुछ लोकप्रिय निवेश कैलकुलेटर आज़माएँ</h5>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-mssc.webp" class="img-fluid d-block mx-auto"
-                                    alt="Mahila Samman Savings Certificate / MSSC"
-                                    title="Mahila Samman Savings Certificate / MSSC" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">एमएसएससी कैलकुलेटर</h3>
-                                    <a href="mahila-samman-savings-certificate-mssc-calculator"
-                                        title="Mahila Samman Savings Certificate / MSSC कैलकुलेटर"
-                                        class="stretched-link shadow-none lead fs-6">महिला सम्मान बचत
-                                        प्रमाण पत्र</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-mis.webp" class="img-fluid d-block mx-auto"
-                                    alt="Post Office Monthly Income Scheme / MIS"
-                                    title="Post Office Monthly Income Scheme / MIS" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">एमआईएस कैलकुलेटर</h3>
-                                    <a href="post-office-monthly-income-scheme-mis-calculator"
-                                        class="stretched-link shadow-none lead fs-6"
-                                        title="Post Office Monthly Income Scheme / MIS कैलकुलेटर">डाकघर मासिक
-                                        आय योजना</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-td.webp" class="img-fluid d-block mx-auto"
-                                    alt="Post Office Time Deposit / TD" title="Post Office Time Deposit / TD"
-                                    width="105" height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">टीडी कैलकुलेटर</h3>
-                                    <!-- <p class="card-text mb-2">Post Office Time Deposit</p> -->
-                                    <a href="post-office-time-deposit-td-calculator"
-                                        class="stretched-link shadow-none lead fs-6"
-                                        title="Post Office Time Deposit / TD कैलकुलेटर">डाकघर समय जमा
-                                        स्कीम</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="conclusion">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="text-center text-uppercase h4 my-5">निष्कर्ष</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <p class="lead fs-6">योजना बनाने के इच्छुक निवेशकों के लिए केवीपी निवेश कैलकुलेटर एक उपयोगी उपकरण है
-                        उनके वित्त और उनके भविष्य के लिए बचत। केवीपी निवेश कैलकुलेटर का उपयोग करके, निवेशक ऐसा कर सकते हैं
-                        उनके निवेश के परिपक्वता मूल्य का अनुमान लगाएं, अलग-अलग तुलना करें
-                        निवेश विकल्प, और तदनुसार अपने वित्त की योजना बनाएं। चाहे आप किसान हो या कोई और
-                        यदि आप केवीपी में निवेश करना चाहते हैं, तो केवीपी निवेश कैलकुलेटर आपके वित्तीय लक्ष्यों को प्राप्त करने में आपकी मदद कर सकता है।
-                        इसलिए, यदि आप अपने भविष्य में निवेश शुरू करने और दिए गए लाभों का लाभ उठाने के लिए तैयार हैं
-                        केवीपी द्वारा, आज ही केवीपी निवेश कैलकुलेटर का उपयोग शुरू करें!</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6">किसान विकास पत्र एक समय-परीक्षणित बचत योजना है जो सुरक्षा प्रदान करती है,
-                        विश्वसनीयता, और गारंटीकृत रिटर्न। अपनी प्रतिस्पर्धी ब्याज दरों और पहुंच के साथ
-                        डाकघरों के माध्यम से यह निवेशकों के बीच एक लोकप्रिय विकल्प बना हुआ है। एक सूचित बनाने के लिए
-                        निवेश निर्णय, मौजूदा ब्याज दरों पर नज़र रखें और केवीपी का उपयोग करने पर विचार करें
-                        आपके रिटर्न का सटीक अनुमान लगाने के लिए कैलकुलेटर।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6">सुरक्षा चाहने वाले निवेशकों के लिए किसान विकास पत्र एक भरोसेमंद विकल्प बना हुआ है।
-                        विश्वसनीयता, और गारंटीकृत रिटर्न। इसकी प्रतिस्पर्धी ब्याज दरें, आसान पहुंच के साथ जुड़ी हुई हैं
-                        डाकघरों के माध्यम से इसे एक पसंदीदा निवेश विकल्प बनाएं। यह सुनिश्चित करने के लिए कि आपका निवेश
-                        निर्णय अच्छी तरह से सूचित होते हैं, हमेशा मौजूदा ब्याज दरों पर नज़र रखें और उपयोग करने पर विचार करें
-                        आपके रिटर्न को सटीक रूप से दर्शाने के लिए एक केवीपी कैलकुलेटर।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <p class="lead fs-6">समझदारी से निवेश करें और किसान विकास पत्र के साथ अपना वित्तीय भविष्य सुरक्षित करें! के लिए
-                        केवीपी और इसकी ब्याज दरों पर नवीनतम जानकारी के लिए आधिकारिक सरकार पर जाएँ
-                        वेबसाइट या किसी वित्तीय सलाहकार से परामर्श लें।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="faqs">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="text-center h4 my-5">अक्सर पूछे जाने वाले प्रश्न - अक्सर पूछे जाने वाले प्रश्न</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <p>क्या मैं परिपक्वता से पहले केवीपी निकाल सकता हूँ?</p>
-                    <p class="lead fs-6">किसान विकास पत्र योजना को आप मैच्योरिटी से पहले बंद कर सकते हैं. प्रिंसिपल साथ में
-                        ब्याज सहित निकाला जा सकता है। से 2 वर्ष और 6 महीने की अवधि (लॉक-इन अवधि) के बाद
-                        जारी करने की तारीख, केवीपी की समय से पहले निकासी संभव है।</p>
-                    <!-- <p>What are the rules of KVP in post office?</p>
-                    <p class="lead fs-6">The applicant must be above the age of 18 years. The applicant must be a
-                        citizen of India. KVP cannot be purchase by a minor. However, an individual above the age of 18
-                        years can purchase KVP certificates on behalf of a minor.</p> -->
-                    <h4 class="fs-6">किसान विकास पत्र कितने महीने में डबल हो जाता है?</h4>
-                    <p class="lead fs-6">9 साल और कुछ महीने /<strong>115 महीने : </strong>किसान विकास पत्र
-                        9-10 साल की अवधि में एकल निवेश दोगुना हो जाता है। जैसे, यदि आप केवीपी के लिए निवेश करते हैं
-                        परिपक्वता के बाद ₹10,000 की राशि ₹20,000 वापस कर दी जाएगी।</p>
-                    <p>मृत्यु के बाद केवीपी का क्या होता है?</p>
-                    <p class="lead fs-6">नामांकन - प्रमाणपत्र का क्रेता, एकल या संयुक्त धारक कर सकता है
-                        किसी ऐसे व्यक्ति को नामांकित करें जो प्रमाणपत्र धारक की मृत्यु की स्थिति में इसका हकदार होगा
-                        प्रमाण पत्र पकड़ो. केवीपी की परिपक्वता राशि योजना के बाद नामांकित व्यक्ति को वितरित की जाएगी
-                        परिपक्व.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p>क्या किसान विकास पत्र एक सुरक्षित निवेश है?</p>
-                    <p class="lead fs-6">हां, किसान विकास पत्र एक सुरक्षित और सरकार समर्थित बचत योजना है
-                        निवेश पर गारंटीशुदा रिटर्न प्रदान करता है।</p>
-
-                    <p>केवीपी के लिए न्यूनतम और अधिकतम निवेश राशि क्या है?</p>
-                    <p class="lead fs-6">केवीपी के लिए कोई न्यूनतम निवेश राशि नहीं है, जिससे यह सभी के लिए सुलभ हो सके।
-                        हालाँकि, निवेश राशि की कोई अधिकतम सीमा नहीं है, जिससे आप अपने अनुसार निवेश कर सकते हैं
-                        आपके वित्तीय लक्ष्य.</p>
-
-                    <p>क्या केवीपी के लिए ब्याज दरें तय हैं?</p>
-                    <p class="lead fs-6">नहीं, किसान विकास पत्र की ब्याज दरें बदल सकती हैं, और यह आवश्यक है
-                        निवेश करने से पहले नवीनतम दरों पर अपडेट रहें।</p>
-
-                    <p>क्या केवीपी पर अर्जित ब्याज कर योग्य है?</p>
-                    <p class="lead fs-6">हां, किसान विकास पत्र से अर्जित ब्याज राशि कर योग्य है। हालांकि यह
-                        कई व्यक्तियों के लिए कर-कुशल निवेश विकल्प बना हुआ है।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <hr>
-                    <ul class="list-group list-group-flush">
-                        <li class="list-group-item lead fs-6 border-0 py-1 px-0">
-                            <time pubdate="pubdate" datetime="2023-10-27">Modified : Oct 27, 2023</time>
-                        </li>
-                        <li class="list-group-item lead pt-0 px-0">
-                            Author : <a href="https://anupammondal.in" title="Posts by Anupam Mondal"
-                                rel="author">Anupam Mondal</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- <section class="g-adsense">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="g-multiplex-adsense">
-                        <ins class="adsbygoogle" style="display:block" data-ad-format="autorelaxed"
-                            data-ad-client="ca-pub-1195438021979002" data-ad-slot="2998638475"></ins>
-                        <script>
-                            (adsbygoogle = window.adsbygoogle || []).push({});
-                        </script>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
     <footer class="bg-dark">
         <div class="container-fluid bg-duo">
             <div class="row">
@@ -936,22 +415,22 @@
                 <div class="col-lg-3 col-md-6 col-12">
                     <ul class="nav flex-column text-center mt-4">
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="./">Homepage</a>
+                            <a class="nav-link text-white" href="./">होम पेज</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="about-us">About us</a>
+                            <a class="nav-link text-white" href="about-us">हमारे बारे में</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="contact-us">Contact us</a>
+                            <a class="nav-link text-white" href="contact-us">संपर्क करें</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="faq-page">FAQ page</a>
+                            <a class="nav-link text-white" href="faq-page">सवाल-जवाब</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../privacy-policy">Privacy policy</a>
+                            <a class="nav-link text-white" href="../privacy-policy">प्राइवेसी पॉलिसी</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../terms-and-conditions">Terms & condition</a>
+                            <a class="nav-link text-white" href="../terms-and-conditions">नियम और शर्तें</a>
                         </li>
                     </ul>
                 </div>
@@ -1010,92 +489,27 @@
                     <img src="../maskable_icon_x192.png" width="130" height="130"
                         class="rounded-circle mx-auto mt-3 d-block" loading="lazy"
                         alt="Investment make easy with Nivesguru" title="Investment make easy with Nivesguru">
-                    <p class="h5 text-white text-center mt-3">Investment make<br>easy with Nivesguru</p>
-                    <p class="text-center text-white"><a class="text-white" href="../sitemap.html">HTML Sitemap</a> | <a
-                            class="text-white" href="../sitemap.xml">XML Sitemap</a></p>
+                    <p class="h5 text-white text-center mt-3">निवेश हुआ आसान<br>Nivesguru के साथ</p>
+                    <p class="text-center text-white"><a class="text-white" href="../sitemap.html">HTML साइटमैप</a> | <a
+                            class="text-white" href="../sitemap.xml">XML साइटमैप</a></p>
                 </div>
             </div>
         </div>
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru के कैलकुलेटर और लेख सिर्फ़ जानकारी के लिए हैं — यह निवेश, टैक्स या क़ानूनी सलाह नहीं है। नतीजे अनुमान हैं; फ़ैसला लेने से पहले ताज़ा दरें और नियम जाँच लें, या SEBI में पंजीकृत सलाहकार से पूछें।</p>
+                    <p>🇮🇳 Nivesguru &copy; 2026 | सह-प्रायोजक -
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
-                        Designed & Developed by : Team
-                        <a class="text-warning" href="https://anupammondal.in" target="_blank">Anupam Mondal</a>
+                        डिज़ाइन और डेवलपमेंट: टीम
+                        <a class="text-warning" href="https://anupammondal.in" target="_blank">अनुपम मंडल</a>
                     </p>
                 </div>
             </div>
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
-    <script>
-        function dispInv() {
-            let invdisp = document.getElementById("totinv").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
-        }
-
-        function dispAge() {
-            let aged = document.getElementById("dage").value;
-            document.getElementById("age-disp").innerHTML = aged;
-        }
-
-        function kvpCalc() {
-
-            let p = parseInt(document.getElementById("totinv").value);
-            let r = parseFloat(document.getElementById("ssyroi").value).toFixed(2);
-            let y = parseFloat(document.getElementById("dage").value).toFixed(2);
-
-            let a = parseInt(p * (Math.pow((1 + r / 100), y)));
-            let ci = parseInt(a - p);
-
-            let date = new Date().getFullYear();
-            let mdate = (parseInt(date) + parseInt(y))
-            // document.getElementById("invfrom").innerHTML = date;
-            // document.getElementById("invto").innerHTML = (date);
-            // document.getElementById("myear").innerHTML = (mdate);
-            // document.getElementById("totalInvestment").innerHTML = p;
-            // document.getElementById("totalInterest").innerHTML = p;
-            // document.getElementById("maturityValue").innerHTML = parseFloat(p * 2).toFixed(0);
-
-            // console.log("Maturity value : " + parseFloat(totali).toFixed(0));
-            // console.log(date);
-            // console.log(p, r, y, ci, a, (date + y));
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + p + "</td></tr><tr><td>Total Interest</td><th class='text-end'>" + ci + "</td</tr><tr><td>Maturity Value</td><th class='text-end'>" + a + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [p, ci];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
-
-        }
-    </script>
-    <script src="../app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/app.js"></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 {% endraw %}

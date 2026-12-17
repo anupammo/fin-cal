@@ -173,6 +173,7 @@ faqs = [
 ]
 
 PAGE = dict(
+    alternates=['en', 'hi'],
     slug='income-tax-calculator',
     title='Income Tax Calculator FY 2026-27: New vs Old Regime | Nivesguru',
     description='Free income tax calculator for FY 2026-27 & FY 2025-26. Compare new vs old regime with ₹75,000 standard deduction, ₹12 lakh rebate, surcharge and cess.',

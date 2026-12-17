@@ -1,7 +1,7 @@
 ---json
 {
-  "title": "मुफ़्त ऑनलाइन चक्रवृद्धि ब्याज कैलकुलेटर, सूत्र निवेशगुरु",
-  "description": "अपने धन को अधिकतम करने के लिए चक्रवृद्धि ब्याज गणना, चक्रवृद्धि सूत्रों और चक्रवृद्धि ब्याज कैलकुलेटर का उपयोग करने के तरीके के बारे में जानें",
+  "title": "चक्रवृद्धि ब्याज कैलकुलेटर (Compound Interest) — हिंदी में | Nivesguru",
+  "description": "चक्रवृद्धि ब्याज कैलकुलेटर: मूल रकम, दर, साल और ब्याज जुड़ने का तरीक़ा (सालाना, तिमाही, मासिक) चुनें। देखें कुल रकम, ब्याज और साधारण ब्याज से कितना ज़्यादा मिलता है।",
   "translations": [
     "en",
     "hi",
@@ -13,7 +13,7 @@
 }
 ---
 {% raw %}
-    <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
+    <a class="visually-hidden-focusable ng-skip" href="#main">मुख्य जानकारी पर जाएँ</a>
     <nav class="navbar ng-nav navbar-expand-lg" aria-label="Main">
                 <div class="container">
                     <a class="navbar-brand fw-bold" href="./" title="Nivesguru">
@@ -24,7 +24,7 @@
                     </a>
                     <div class="ng-actions d-flex align-items-center order-lg-last ms-auto ms-lg-2">
                         <span id="ngLang" class="d-none d-sm-inline-flex"></span>
-                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">Search</span><kbd class="d-none d-xl-inline">/</kbd></button>
+                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">खोजें</span><kbd class="d-none d-xl-inline">/</kbd></button>
                         <button type="button" class="ng-icon-btn ng-theme-btn" id="ngTheme" aria-label="Toggle dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
                     </div>
                     <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
@@ -40,10 +40,11 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/hi/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>मनी हब</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Investment कैलकुलेटर
+                                    निवेश योजनाएँ
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li>
@@ -91,28 +92,42 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Finance कैलकुलेटर
+                                    लोन और टैक्स
                                 </a>
                                 <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="income-tax-calculator">इनकम टैक्स कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C टैक्स बचत प्लानर</a></li>
                                     <li><a class="dropdown-item" href="emi-calculator-online">EMI कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item"
                                             href="systematic-investment-plan-sip-return-calculator">SIP
                                             कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="swp-calculator-online">SWP कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="compound-interest-calculator">Compound Interest
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="simple-interest-calculator">Simple Interest
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="inflation-calculator-india">Inflation
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">Lumpsum
-                                            कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="simple-interest-calculator">साधारण ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="inflation-calculator-india">महँगाई कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">एकमुश्त निवेश कैलकुलेटर</a></li>
+                                
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="salary-calculator">सैलरी (इन-हैंड) कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="hra-calculator">HRA छूट कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="epf-calculator">EPF (PF) कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="gratuity-calculator">ग्रेच्युटी कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="tds-calculator">TDS कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="gst-calculator">GST कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="home-loan-emi-calculator">होम लोन EMI कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="retirement-calculator">रिटायरमेंट कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="step-up-sip-calculator">स्टेप-अप SIP कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">गोल SIP कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="cagr-calculator">CAGR कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Savings कैलकुलेटर
+                                    बैंक बचत
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
@@ -145,12 +160,12 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    About
+                                    जानकारी
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="about-us">About Us</a></li>
-                                    <li><a class="dropdown-item" href="contact-us">Contact Us</a></li>
-                                    <li><a class="dropdown-item" href="faq-page">FAQ</a></li>
+                                    <li><a class="dropdown-item" href="about-us">हमारे बारे में</a></li>
+                                    <li><a class="dropdown-item" href="contact-us">संपर्क करें</a></li>
+                                    <li><a class="dropdown-item" href="faq-page">सवाल-जवाब</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -167,9 +182,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="../compound-interest-calculator">English</a></li>
-                                    <li><a class="dropdown-item" href="compound-interest-calculator">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="../bn/compound-interest-calculator">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/compound-interest-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/compound-interest-calculator">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/compound-interest-calculator">বাংলা</a></li>
                                 </ul>
                             </li>
                         </ul>
@@ -180,125 +195,60 @@
     <header id="calculator">
         <div class="wave1">
             
-            <div class="container pt-5">
-                <div class="row">
+            <div class="container py-5">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
-                        <div class="card shadow h-100 border-0 mb-3">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a title="Home" href="./">🏠 Home</a>
-                                            </li>
-                                            <li class="breadcrumb-item active"
-                                                aria-current="compund-interest-calculator">
-                                                Compund Interest कैलकुलेटर</li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="px-5 mb-5 lead fw-bold fs-3">मुफ़्त ऑनलाइन चक्रवृद्धि ब्याज कैलकुलेटर, सूत्र निवेशगुरु</h1>
-                                <form class="px-5">
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="p" class="form-label">Total Investment</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end bg-warning rounded-pill fs-5 px-2">₹
-                                                    <span id="inv-disp">100000</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="0" max="500000" step="10000"
-                                            value="100000" id="p" onchange="dispP()">
-                                        <div class="row">
-                                            <small class="col">0</small>
-                                            <small class="text-end col">500000</small>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="i" class="form-label">Interest Rate</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end bg-warning rounded-pill fs-5 px-2">
-                                                    <span id="age-disp">5</span>%
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="0" max="15" step="1" value="5"
-                                            id="i" onchange="dispI()">
-                                        <div class="row">
-                                            <small class="col">0</small>
-                                            <small class="text-end col">15</small>
-                                        </div>
-                                    </div>
-                                    <div class="row">
-                                        <div class="col-md-6 col-12">
-                                            <div class="mb-3">
-                                                <div class="row">
-                                                    <div class="col">
-                                                        <label for="fd_idur" class="form-label">Time</label>
-                                                    </div>
-                                                    <div class="col">
-                                                        <label
-                                                            class="form-label float-end bg-warning rounded-pill px-2">
-                                                            <small id="dur-disp">2</small> year(s)
-                                                        </label>
-                                                    </div>
-                                                </div>
-                                                <input type="range" class="form-range" min="1" max="15" step="1"
-                                                    value="2" id="t" onchange="dispT()">
-                                                <div class="row">
-                                                    <small class="col">2</small>
-                                                    <small class="text-end col">15</small>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col-md-6 col-12">
-                                            <div class="mb-3">
-                                                <div class="row">
-                                                    <div class="col">
-                                                        <label for="fd_idur" class="form-label">Frequency</label>
-                                                    </div>
-                                                    <div class="col">
-                                                        <label
-                                                            class="form-label float-end bg-warning rounded-pill px-2">
-                                                            <span id="freq-disp">1</span>
-                                                        </label>
-                                                    </div>
-                                                </div>
-                                                <select
-                                                    class="form-select shadow-none rounded-pill border-warning bg-warning"
-                                                    id="f" onchange="dispF()">
-                                                    <option value="1" selected>Yearly</option>
-                                                    <option value="2">Half Yearly</option>
-                                                    <option value="3">Quaterly</option>
-                                                    <option value="12">Monthly</option>
-                                                </select>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <button class="btn btn-primary rounded-pill shadow-none px-5" type="button"
-                                            onclick="vDisp();">Calculate</button>
-                                    </div>
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">होम</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">चक्रवृद्धि ब्याज कैलकुलेटर</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">चक्रवृद्धि ब्याज कैलकुलेटर — ब्याज पर ब्याज का पूरा हिसाब</h1>
+                                <p class="text-muted small mb-4">सालाना / छमाही / तिमाही / मासिक · इफ़ेक्टिव रेट · साल-दर-साल</p>
+                                <form class="ng-calc" onsubmit="return false">
+        <div class="mb-3">
+            <label class="form-label" for="amt">मूल रकम</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="amt" data-sync="amtR"
+                min="0" step="any" value="100000"></div>
+            <input type="range" class="form-range" id="amtR" data-sync="amt" min="1000" max="50000000" step="1000" value="100000" aria-label="मूल रकम slider">
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="rate">ब्याज दर (सालाना)</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="rate" data-sync="rateR"
+                min="0" step="any" value="8"><span class="input-group-text">%</span></div>
+            <input type="range" class="form-range" id="rateR" data-sync="rate" min="1" max="30" step="0.05" value="8" aria-label="ब्याज दर (सालाना) slider">
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="yrs">कितने साल</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="yrs" data-sync="yrsR"
+                min="0" step="any" value="5"><span class="input-group-text"> साल</span></div>
+            <input type="range" class="form-range" id="yrsR" data-sync="yrs" min="1" max="50" step="1" value="5" aria-label="कितने साल slider">
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="f">ब्याज कितनी बार जुड़ता है</label>
+            <select class="form-select" id="f"><option value="1">साल में एक बार</option><option value="2">हर छह महीने</option><option value="4" selected>हर तिमाही (बैंक FD)</option><option value="12">हर महीने</option></select>
+        </div>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
-                        <div class="card shadow h-100 border-0 mb-3">
-                            <div class="card-body py-0">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body pb-0">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mt-5 mb-0">
-                                            </table>
-                                        </div>
-                                    </div>
-                                    <canvas id="myChart"></canvas>
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">चक्रवृद्धि ब्याज का हिसाब</h2>
+                                <div class="ng-kpi mb-3"><small>अवधि के अंत में रकम</small><span class="ng-big" id="fv">–</span></div>
+                                <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>कुल ब्याज</small><b id="ci">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>साधारण ब्याज होता तो</small><b id="si">–</b></div></div></div>
+                                <div class="ng-bar mb-1"><span id="b1" style="background:#0071e3"></span><span id="b2" style="background:#1d7a37"></span></div>
+                                <div class="ng-legend small mb-3"><span style="background:#0071e3"></span>मूलधन &nbsp;<span style="background:#1d7a37"></span>ब्याज</div>
+                                <p class="small mb-2" id="eff"></p>
+                                <div class="table-responsive" style="max-height:330px"><table class="table table-sm ng-table">
+                                    <thead><tr><th>साल</th><th class="text-end">उस साल का ब्याज</th><th class="text-end">साल के अंत में रकम</th></tr></thead><tbody id="yearRows"></tbody></table></div>
+                                <div class="ng-share mt-4 pt-3 border-top">
+                                    <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=%E0%A4%9A%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%83%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%20%E0%A4%AC%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%9C%20%E0%A4%95%E0%A5%88%E0%A4%B2%E0%A4%95%E0%A5%81%E0%A4%B2%E0%A5%87%E0%A4%9F%E0%A4%B0%20%E2%80%93%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%9F%E0%A5%80%E0%A4%95%3A%20https%3A//nivesguru.in/hi/compound-interest-calculator" target="_blank" rel="noopener">WhatsApp पर शेयर करें</a>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">प्रिंट / PDF सेव करें</button>
                                 </div>
                             </div>
                         </div>
@@ -307,19 +257,10 @@
                 <div class="row">
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item lead fs-6 py-1 px-0 border-0 lead fs-6">
-                                            <time pubdate="pubdate" datetime="2023-09-10">Updated on : Sep 10,
-                                                2023</time>
-                                        </li>
-                                        <li class="list-group-item lead fs-6 pt-0 px-0">
-                                            Author : <a href="https://anupammondal.in" title="Posts by Anupam Mondal"
-                                                rel="author">Anupam Mondal</a>
-                                        </li>
-                                    </ul>
-                                </div>
+                            <div class="card-body px-4 px-md-5 small">
+                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                    href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
+                                · मानक चक्रवृद्धि ब्याज सूत्र
                             </div>
                         </div>
                     </div>
@@ -327,472 +268,73 @@
             </div>
         </div>
     </header>
-    <section class="py-5" id="toc">
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+        var T = {"eff": "असल सालाना कमाई (इफ़ेक्टिव रेट): {e}%"};
+        function bar(a, b) {
+            var s = a + b;
+            document.getElementById('b1').style.width = (s ? a / s * 100 : 0) + '%';
+            document.getElementById('b2').style.width = (s ? b / s * 100 : 0) + '%';
+        }
+        function rows(list) {
+            NG.setHTML('yearRows', list.map(function (r) {
+                return '<tr>' + r.map(function (c, i) { return '<td' + (i ? ' class="text-end"' : '') + '>' + c + '</td>'; }).join('') + '</tr>';
+            }).join(''));
+        }
+        function inr(v) { return NG.inr(Math.round(v)); }
+        function calc() {
+            var P = NG.val('amt'), r = NG.val('rate') / 100, n = Math.round(NG.val('yrs')), f = +document.getElementById('f').value, out = [], v = P;
+            for (var y = 1; y <= n; y++) { var prev = v; v = P * Math.pow(1 + r / f, f * y); out.push([y, inr(v - prev), inr(v)]); }
+            NG.setText('fv', inr(v)); NG.setText('ci', inr(v - P)); NG.setText('si', inr(P * r * n));
+            NG.setText('eff', T.eff.replace('{e}', ((Math.pow(1 + r / f, f) - 1) * 100).toFixed(2)));
+            bar(P, v - P); rows(out);
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
+    <section class="ng-content">
         <div class="container">
             <div class="row">
-                <div class="col-12">
-                    <h2 class="text-center h3 my-4">विषयसूची</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <ul class="lead fs-6">
-                        <li>
-                            <a href="#">1. चक्रवृद्धि ब्याज का परिचय</a>
-                        </li>
-                        <li>
-                            <a href="#">2. चक्रवृद्धि ब्याज गणना की मूल बातें</a>
-                        </li>
-                        <li>
-                            <a href="#">3. चक्रवृद्धि ब्याज फॉर्मूला को समझना</a>
-                        </li>
-                        <li>
-                            <a href="#">4. चक्रवृद्धि ब्याज में आवृत्ति और समय की भूमिका</a>
-                        </li>
-                        <li>
-                            <a href="#">5. ऑनलाइन टूल का लाभ उठाना: कीवर्ड "चक्रवृद्धि ब्याज कैलकुलेटर"</a>
-                        </li>
-                        <li>
-                            <a href="#">6.चक्रवृद्धि ब्याज साधारण ब्याज से किस प्रकार भिन्न है?</a>
-                        </li>
-                        <li>
-                            <a href="#">7. चक्रवृद्धि ब्याज के वास्तविक दुनिया के उदाहरणों की खोज</a>
-                        </li>
-                        <li>
-                            <a href="#">8. निवेश पर चक्रवृद्धि प्रभाव</a>
-                        </li>
+                <div class="col-12 col-lg-10">
+                    <h2>चक्रवृद्धि ब्याज आसान भाषा में</h2>
+                    <p>साधारण ब्याज में हर साल ब्याज सिर्फ़ मूल रकम पर मिलता है। चक्रवृद्धि में पिछले साल का ब्याज भी मूल रकम में जुड़ जाता है,
+                        और अगले साल उस पर भी ब्याज मिलता है। यानी <b>ब्याज पर ब्याज</b>। शुरू में फ़र्क़ छोटा लगता है, पर जितने ज़्यादा साल,
+                        उतना बड़ा फ़र्क़।</p>
+                    <div class="ng-formula">A = P × (1 + r/n)<sup>n × t</sup></div>
+                    <p class="small text-muted">P = मूल रकम, r = सालाना दर (8% = 0.08), n = साल में कितनी बार ब्याज जुड़ता है, t = साल।</p>
+
+                    <h2>उदाहरण: ₹1 लाख, 8% पर 5 साल</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>ब्याज कैसे जुड़ा</th><th class="text-end">5 साल बाद रकम</th><th class="text-end">कुल ब्याज</th></tr></thead><tbody><tr><td>साधारण ब्याज (जुड़ता नहीं)</td><td class="text-end">₹1,40,000</td><td class="text-end">₹40,000</td></tr><tr><td>सालाना चक्रवृद्धि</td><td class="text-end">₹1,46,933</td><td class="text-end">₹46,933</td></tr><tr><td>तिमाही चक्रवृद्धि (बैंक FD)</td><td class="text-end">₹1,48,595</td><td class="text-end">₹48,595</td></tr><tr><td>मासिक चक्रवृद्धि</td><td class="text-end">₹1,48,985</td><td class="text-end">₹48,985</td></tr></tbody></table></div>
+                    <p>दर वही 8% है, पर ब्याज जितनी जल्दी-जल्दी जुड़ता है, कमाई उतनी बढ़ती है। 10 साल रखें तो तिमाही चक्रवृद्धि पर यही
+                        ₹1 लाख ₹2.2 लाख से ज़्यादा हो जाता है।</p>
+                    <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
+                        <div class="card-body"><p class="fw-semibold mb-1">यही नियम क़र्ज़ पर उल्टा चलता है</p><div class="mb-0">क्रेडिट कार्ड का बकाया हर महीने 3–3.5% ब्याज पर चक्रवृद्धि होता है — साल में 40% से भी ज़्यादा। जो चीज़ बचत को बढ़ाती है, वही क़र्ज़ को तेज़ी से फुलाती है। इसलिए पहले महँगा क़र्ज़ चुकाएँ, फिर निवेश।</div></div>
+                    </div>
+
+                    <h2>चक्रवृद्धि कहाँ-कहाँ मिलती है?</h2>
+                    <ul>
+                        <li><b>बैंक FD और पोस्ट ऑफ़िस TD:</b> हर तिमाही।</li>
+                        <li><b>PPF, सुकन्या समृद्धि:</b> सालाना (ब्याज हर महीने गिना जाता है, साल के अंत में जुड़ता है)।</li>
+                        <li><b>NSC, KVP:</b> सालाना; पैसा मियाद पूरी होने पर एक साथ।</li>
+                        <li><b>म्यूचुअल फ़ंड:</b> तय ब्याज नहीं, पर ग्रोथ प्लान में कमाई दोबारा लगती रहती है — असर चक्रवृद्धि जैसा।</li>
                     </ul>
-                </div>
-                <div class="col-md-6 col-12">
-                    <ul class="lead fs-6">
-                        <li>
-                            <a href="#">9. यौगिक वृद्धि को अधिकतम करने की रणनीतियाँ</a>
-                        </li>
-                        <li>
-                            <a href="#">10. चक्रवृद्धि ब्याज के बारे में आम गलत धारणाओं पर काबू पाना</a>
-                        </li>
-                        <li>
-                            <a href="#">11. चक्रवृद्धि ब्याज बनाम मुद्रास्फीति: एक संतुलन अधिनियम</a>
-                        </li>
-                        <li>
-                            <a href="#">12. वित्तीय साक्षरता सिखाना: छात्रों को चक्रवृद्धि ब्याज का परिचय देना</a>
-                        </li>
-                        <li>
-                            <a href="#">13. चक्रवृद्धि ब्याज के साथ दीर्घकालिक लक्ष्यों के लिए योजना बनाना</a>
-                        </li>
-                        <li>
-                            <a href="#">14. गहराई तक जाना: विभिन्न वित्तीय साधनों में चक्रवृद्धि ब्याज</a>
-                        </li>
-                        <li>
-                            <a href="#">15. निष्कर्ष: अनंत संभावनाओं की दुनिया</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="parallax">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="py-5">
-                        <h2 class="text-center h3 my-4">चक्रवृद्धि ब्याज का परिचय</h2>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="py-5" id="intro">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">चक्रवृद्धि ब्याज गणना</h2>
-                    <p class="lead fs-6">एक ऐसे परिदृश्य की कल्पना करें जहां आपका पैसा न केवल प्रारंभिक पर ब्याज अर्जित करता है
-                        राशि बल्कि समय के साथ संचित ब्याज पर भी। यह चक्रवृद्धि ब्याज का जादू है।
-                        यह एक वित्तीय अवधारणा है जो एक मामूली राशि को बड़ी संपत्ति में बदलने की क्षमता रखती है।
-                    </p>
-                    <p class="lead fs-6">चक्रवृद्धि ब्याज वह वित्तीय घटना है जो आपके पैसे कमाने की अनुमति देती है
-                        ब्याज न केवल निवेश की गई आरंभिक राशि पर बल्कि समय के साथ संचित ब्याज पर भी।
-                        सरल शब्दों में कहें तो यह ब्याज कमाने जैसा है। इस मिश्रित प्रभाव की क्षमता है
-                        लंबी अवधि में आपकी बचत और निवेश को उल्लेखनीय रूप से बढ़ावा देने के लिए।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="card border-0">
-                        <div class="card-body">
-                            <img loading="lazy" decoding="async" src="https://images.pexels.com/photos/53621/calculator-calculation-insurance-finance-53621.jpeg?auto=compress&cs=tinysrgb&w=600"
-                                class="img-fluid rounded my-3" alt="Free Online Compound Interest कैलकुलेटर">
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h3 mb-4"><span class="h4 d-block mt-3">विकास की शक्ति का अनावरण</span></h2>
-                    <p class="lead fs-6">क्या आपने कभी सोचा है कि समय के साथ आपका पैसा तेजी से कैसे बढ़ सकता है? वह है
-                        जहां चक्रवृद्धि ब्याज चलन में आता है। इस लेख में, हम यौगिक की दुनिया में उतरेंगे
-                        ब्याज, इसकी गणना की खोज, "चक्रवृद्धि ब्याज" जैसे कीवर्ड का महत्व
-                        कैलकुलेटर" और "चक्रवृद्धि ब्याज फार्मूला", और आप अपना निर्माण करने के लिए इसकी क्षमता का उपयोग कैसे कर सकते हैं
-                        संपत्ति।</p>
-                </div>
-                <div class="col-md 4 col-12"></div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-4">चक्रवृद्धि ब्याज गणना की मूल बातें</h2>
-                    <p class="lead fs-6">इसके मूल में, चक्रवृद्धि ब्याज अर्जित ब्याज को पुनः निवेश करने के बारे में है। भिन्न
-                        साधारण ब्याज, जहां केवल मूल राशि पर ब्याज मिलता है, चक्रवृद्धि ब्याज दोनों की अनुमति देता है
-                        अधिक कमाई उत्पन्न करने के लिए मूलधन और पहले अर्जित ब्याज।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">चक्रवृद्धि ब्याज गणना: एक नज़दीकी नज़र</h2>
-                    <h3 class="h5">चक्रवृद्धि ब्याज फॉर्मूला और उसके घटक</h3>
-                    <p class="lead fs-6">चक्रवृद्धि ब्याज का मूल सूत्र है: <br />चक्रवृद्धि की गणना करना
-                        रुचि, आप सूत्र का उपयोग कर सकते हैं:</p>
-                    <code>
-                    A = P * (1 + r/n)^(nt)
-                    </code>
-                    <p class="lead fs-6">Where:</p>
-                    <ul class="lead fs-6">
-                        <li>- A = ब्याज के बाद कुल राशि</li>
-                         <li>- P = मूल राशि (प्रारंभिक निवेश)</li>
-                         <li>- r = वार्षिक ब्याज दर (दशमलव)</li>
-                         <li>- n = प्रति वर्ष ब्याज चक्रवृद्धि की संख्या</li>
-                         <li>- t = वर्षों की संख्या</li>
-                    </ul>
-                    <p class="lead fs-6">सफल चक्रवृद्धि ब्याज गणना की कुंजी इन्हें समझने में निहित है
-                        घटक और उनकी अंतःक्रियाएँ। आइए इसे और अधिक विस्तार से बताएं:</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="card border-0 mt-4">
-                        <img loading="lazy" decoding="async" src="../compound-interest-calculator.svg" class="img-fluid rounded my-3"
-                            alt="Compound Interest Calculation with Nivesguru">
-                        <div class="card-body px-0">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="parallax">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="py-5">
-                        <h2 class="text-center h5 my-4">चक्रवृद्धि ब्याज गणना <span class="d-block mt-2 h3">A
-                            करीब से देखो</span></h2>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="py-5" id="closer-look">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">चक्रवृद्धि ब्याज में आवृत्ति और समय की भूमिका</h2>
-                    <p class="lead fs-6">कंपाउंडिंग की आवृत्ति आपके विकास पर महत्वपूर्ण प्रभाव डालती है
-                        निवेश. जितनी अधिक बार ब्याज चक्रवृद्धि होती है, आपका पैसा उतनी ही तेजी से बढ़ता है। समय भी
-                        एक महत्वपूर्ण भूमिका निभाता है. आपका पैसा जितने लंबे समय तक निवेशित रहेगा, प्रभाव उतना ही अधिक होगा
-                        समझौता.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">ऑनलाइन टूल: चक्रवृद्धि ब्याज कैलकुलेटर</h2>
-                    <p class="lead fs-6">डिजिटल युग में, चक्रवृद्धि ब्याज की गणना करना पहले से कहीं अधिक आसान है। एक साधारण
-                        "चक्रवृद्धि ब्याज कैलकुलेटर" की ऑनलाइन खोज से अनेक उपयोगकर्ता-अनुकूल टूल का पता चलता है
-                        अपने लिए गणित करो. ये कैलकुलेटर आपको विभिन्न चरों के साथ प्रयोग करने की अनुमति देते हैं
-                        संभावित परिणामों को देखने के लिए निवेश परिदृश्य।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">चक्रवृद्धि ब्याज साधारण ब्याज से किस प्रकार भिन्न है?</h2>
-                    <p class="lead fs-6">चक्रवृद्धि ब्याज के विपरीत, जहां ब्याज ब्याज उत्पन्न करता है, साधारण ब्याज है
-                        केवल मूल राशि पर गणना की गई। यह मूलभूत अंतर महत्वपूर्ण परिणाम दे सकता है
-                        समय के साथ कमाई में बदलाव।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">चक्रवृद्धि ब्याज के वास्तविक दुनिया के उदाहरणों की खोज</h2>
-                    <p class="lead fs-6">आइए वास्तविक दुनिया के उदाहरण पर विचार करें: सारा एक बचत खाते में $10,000 का निवेश करती है
-                        5% वार्षिक ब्याज दर के साथ, जो वार्षिक रूप से संयोजित होती है। 10 साल बाद उनका निवेश बढ़ेगा
-                        लगभग $16,386.92। साधारण ब्याज के साथ समान परिदृश्य में केवल $15,000 प्राप्त होंगे।
-                    </p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">निवेश पर चक्रवृद्धि प्रभाव</h2>
-                    <p class="lead fs-6">चक्रवृद्धि ब्याज बचत खातों तक ही सीमित नहीं है; यह निवेश पर लागू होता है
-                        भी। स्टॉक, बॉन्ड और म्यूचुअल फंड में लाभांश और ब्याज का पुनर्निवेश नेतृत्व कर सकता है
-                        पर्याप्त दीर्घकालिक लाभ के लिए।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">यौगिक वृद्धि को अधिकतम करने की रणनीतियाँ</h2>
-                    <p class="lead fs-6">चक्रवृद्धि ब्याज का अधिकतम लाभ उठाने के लिए, इन रणनीतियों पर विचार करें:</p>
-                    <ul class="lead fs-6">
-                        <li>कंपाउंडिंग के लिए समय देने के लिए जल्दी शुरुआत करें</li>
-                        <li>नियमित रूप से अपने निवेश में योगदान दें</li>
-                        <li>उच्च चक्रवृद्धि आवृत्तियों वाला निवेश चुनें</li>
-                        <li>लाभांश और ब्याज का पुनर्निवेश</li>
-                    </ul>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">चक्रवृद्धि ब्याज के बारे में सामान्य ग़लतफ़हमियाँ</h2>
-                    <p class="lead fs-6">चक्रवृद्धि ब्याज के बारे में भ्रांतियाँ बहुत अधिक हैं। एक आम धारणा यह है कि यह है
-                        केवल अमीरों के लिए प्रासंगिक। वास्तव में, कोई भी शुरुआत करके चक्रवृद्धि ब्याज से लाभ उठा सकता है
-                        जल्दी और लगातार योगदान दे रहे हैं।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">चक्रवृद्धि ब्याज बनाम मुद्रास्फीति: एक संतुलन अधिनियम</h2>
-                    <p class="lead fs-6">जबकि चक्रवृद्धि ब्याज आपके पैसे को बढ़ने में मदद करता है, मुद्रास्फीति इसकी खरीदारी को नष्ट कर देती है
-                        शक्ति। मुद्रास्फीति के प्रभावों से निपटने के लिए, ऐसे निवेश का लक्ष्य रखें जो मुद्रास्फीति दर से अधिक हो।
-                    </p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">चक्रवृद्धि ब्याज गणना के लिए वित्तीय साक्षरता</h2>
-                    <p class="lead fs-6">युवा पीढ़ी को चक्रवृद्धि ब्याज के बारे में शिक्षित करना आवश्यक है
-                        वित्तीय साक्षरता को बढ़ावा देना। उन्हें कंपाउंडिंग के "जादू" जैसी अवधारणाओं से परिचित कराया जा सकता है
-                        तय करना
-                        वे स्मार्ट वित्तीय निर्णयों की राह पर हैं।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">चक्रवृद्धि ब्याज के साथ दीर्घकालिक लक्ष्यों के लिए योजना बनाना</h2>
-                    <p class="lead fs-6">दीर्घकालिक वित्तीय लक्ष्यों को प्राप्त करने के लिए चक्रवृद्धि ब्याज एक शक्तिशाली उपकरण है,
-                        जैसे कि सेवानिवृत्ति योजना, घर खरीदना, या शिक्षा का वित्तपोषण। जितनी जल्दी आप शुरू करेंगे,
-                        आपके निवेश को बढ़ने में अधिक समय लगेगा।</p>
-                </div>
-                <div class="col-12">
-                    <h2 class="h4 my-4">विभिन्न वित्तीय साधनों में चक्रवृद्धि ब्याज</h2>
-                    <p class="lead fs-6">चक्रवृद्धि ब्याज विभिन्न वित्तीय साधनों में संचालित होता है, जिनमें शामिल हैं
-                        बांड, जमा प्रमाणपत्र और यहां तक कि ऋण भी। प्रत्येक संदर्भ में इसके निहितार्थ को समझना
-                        आपको सूचित वित्तीय निर्णय लेने में मदद मिल सकती है।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="parallax">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="py-5">
-                        <h2 class="text-center h3 my-4">चक्रवृद्धि ब्याज <span class="d-block mt-2 h4">का जादू
-                            बढ़ती हुई संपत्ति</span></h2>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="pt-5" id="growing">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <!-- <h2 class="h4 my-3">Compound Interest: Unraveling the Magic of Growing Wealth</h2> -->
-                    <p class="lead fs-6">कल्पना करें कि आपका पैसा ऑटोपायलट पर बढ़ रहा है, जितना आपने सोचा था उससे कहीं अधिक तेजी से बढ़ रहा है
-                        संभव। यह वित्तीय जादू चक्रवृद्धि ब्याज की शक्ति के माध्यम से हासिल किया जाता है। इस में
-                        व्यापक मार्गदर्शिका, हम चक्रवृद्धि ब्याज गणना की दुनिया में गहराई से उतरेंगे, अन्वेषण करेंगे
-                        चक्रवृद्धि ब्याज फ़ॉर्मूले की पेचीदगियाँ, और आपको विशेषज्ञ अंतर्दृष्टि प्रदान करते हैं कि कैसे
-                        अपनी वित्तीय यात्रा में चक्रवृद्धि ब्याज का अधिकतम लाभ उठाएँ।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 my-2">मूल राशि (पी)</h3>
-                    <p class="lead fs-6">आपके द्वारा निवेश या जमा की गई प्रारंभिक राशि को मूलधन के रूप में जाना जाता है। यह
-                        आपकी ब्याज आय के लिए आधार के रूप में कार्य करता है।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 my-2">वार्षिक ब्याज दर (आर)</h3>
-                    <p class="lead fs-6">जिस दर से आपका निवेश सालाना बढ़ता है वह वार्षिक ब्याज है
-                        दर। सटीक गणना के लिए दर का दशमलव रूप में उपयोग करना महत्वपूर्ण है।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 my-2">कंपाउंडिंग आवृत्ति (एन)</h3>
-                    <p class="lead fs-6">ब्याज कितनी बार चक्रवृद्धि होता है इसका आप पर महत्वपूर्ण प्रभाव पड़ सकता है
-                        अंतिम राशि। सामान्य कंपाउंडिंग आवृत्तियों में वार्षिक, अर्ध-वार्षिक, त्रैमासिक और शामिल हैं
-                        महीने के।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 my-2">समय (टी)</h3>
-                    <p class="lead fs-6">आप अपने निवेश को कितने वर्षों तक बढ़ने देते हैं इसका सीधा असर पड़ता है
-                        नतीजा। जितना अधिक समय होगा, यौगिक प्रभाव उतना ही अधिक स्पष्ट होगा।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="py-5" id="exploring">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-4">चक्रवृद्धि ब्याज कैलकुलेटर उपकरण की खोज</h2>
-                    <p class="lead fs-6">जटिल गणनाओं को सरल बनाने के लिए, चक्रवृद्धि ब्याज कैलकुलेटर आते हैं
-                        बचाव। ये उपयोगी उपकरण आपको मूलधन, ब्याज दर, चक्रवृद्धि इनपुट करने की अनुमति देते हैं
-                        आवृत्ति, और समय, और वे तेजी से आपको अंत में आपके पास मौजूद कुल राशि प्रदान करते हैं
-                        निवेश अवधि का.
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-7 col-md-6 col-12">
-                    <div class="card border-0">
-                        <div class="card-body">
-                            <h3 class="h4 my-4">चक्रवृद्धि ब्याज कैलकुलेटर का उपयोग करने के लाभ</h3>
-                            <p class='lead fs-6'><strong>समय की बचत: </strong>मैन्युअल गणना की जा सकती है
-                                समय लेने वाली और त्रुटि-प्रवण। कैलकुलेटर त्वरित परिणाम प्रदान करते हैं।</p>
-                            <p class='lead fs-6'><strong>सटीकता: </strong>मानवीय त्रुटियों के जोखिम को खत्म करें
-                                जटिल गणनाएँ, सटीक परिणाम सुनिश्चित करती हैं।</p>
-                            <p class='lead fs-6'><strong>परिदृश्य विश्लेषण: </strong>विभिन्न इनपुट के साथ प्रयोग
-                                विभिन्न निवेश परिदृश्यों के प्रभाव की कल्पना करें।</p>
-                            <p class='lead fs-6'><strong>सूचनापूर्ण निर्णय : </strong>अच्छी तरह सोच-समझकर वित्तीय निर्णय लें
-                                सटीक अनुमानों पर आधारित निर्णय.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-5 col-md-6 col-12">
-                    <div class="card border-0">
-                        <div class="card-body">
-                            <img loading="lazy" decoding="async" src="https://images.pexels.com/photos/4968631/pexels-photo-4968631.jpeg?auto=compress&cs=tinysrgb&w=600"
-                                class="img-fluid rounded my-4" alt="Compound Interest कैलकुलेटर - Free Online Tool">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="parallax">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="py-5">
-                        <h2 class="text-center h3 my-4">
-                            अक्सर पूछे जाने वाले प्रश्नों
-                            <span class="d-block h2">(सामान्य प्रश्न)</span>
-                        </h2>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="py-5" id="faqs">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <p>1. चक्रवृद्धि ब्याज क्या है?</p>
-                     <p class='lead fs-6'>चक्रवृद्धि ब्याज दोनों प्रारंभिक राशि पर अर्जित ब्याज है
-                         (मूलधन) और संचित ब्याज।</p>
+                    <h2>ये कैलकुलेटर भी काम आएँगे</h2>
+                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/simple-interest-calculator">साधारण ब्याज कैलकुलेटर</a><a class="ng-chip" href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a><a class="ng-chip" href="/hi/lumpsum-calculator-online">लमसम कैलकुलेटर</a><a class="ng-chip" href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/rd-calculator">RD कैलकुलेटर</a><a class="ng-chip" href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
 
-                     <p>2. कंपाउंडिंग फ़्रीक्वेंसी विकास को कैसे प्रभावित करती है?</p>
-                     <p class='lead fs-6'>उच्च कंपाउंडिंग आवृत्ति के कारण अधिक तेजी से विकास होता है
-                         पुनर्निवेश.</p>
-
-                     <p>3. क्या चक्रवृद्धि ब्याज मुद्रास्फीति को मात दे सकता है?</p>
-                     <p class='lead fs-6'>हां, चक्रवृद्धि ब्याज वाला निवेश संभावित रूप से प्रभावों को दूर कर सकता है
-                         महंगाई का.</p>
-
-                     <p>4. क्या चक्रवृद्धि ब्याज केवल अमीरों के लिए है?</p>
-                     <p class='lead fs-6'>नहीं, जल्दी शुरुआत करके कोई भी व्यक्ति चक्रवृद्धि ब्याज से लाभ उठा सकता है
-                         सुसंगत.</p>
-
-                     <p>5. बच्चों को चक्रवृद्धि ब्याज से परिचित कराने का सबसे अच्छा तरीका क्या है?</p>
-                     <p class='lead fs-6'>पैसा बढ़ने की अवधारणा को समझाने के लिए संबंधित उदाहरणों और दृश्यों का उपयोग करें
-                         समय के साथ.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p>प्रश्न: चक्रवृद्धि ब्याज साधारण ब्याज से किस प्रकार भिन्न है?</p>
-                    <p class='lead fs-6'>चक्रवृद्धि ब्याज प्रारंभिक निवेश और दोनों को ध्यान में रखता है
-                        संचित ब्याज, जिसके परिणामस्वरूप साधारण ब्याज की तुलना में अधिक कमाई होती है, जो केवल
-                        प्रिंसिपल पर लागू होता है.</p>
-
-                    <p>प्रश्न: क्या मैं बिना किसी फॉर्मूले के चक्रवृद्धि ब्याज की गणना कर सकता हूं?</p>
-                    <p class='lead fs-6'>बिल्कुल! चक्रवृद्धि ब्याज कैलकुलेटर प्रक्रिया को स्वचालित करते हैं और प्रदान करते हैं
-                        न्यूनतम प्रयास के साथ सटीक परिणाम।</p>
-
-                    <p>प्रश्न: क्या चक्रवृद्धि ब्याज केवल बचत खातों पर लागू होता है?</p>
-                    <p class='lead fs-6'>नहीं, चक्रवृद्धि ब्याज को विभिन्न वित्तीय साधनों पर लागू किया जा सकता है
-                        निवेश, ऋण और क्रेडिट कार्ड।</p>
-
-                    <p>प्रश्न: कंपाउंडिंग आवृत्ति अंतिम राशि को कैसे प्रभावित करती है?</p>
-                    <p class='lead fs-6'>जितनी अधिक बार कंपाउंडिंग होगी, संभावित कमाई उतनी ही अधिक होगी
-                        बढ़ते हुए शेष पर ब्याज अधिक बार लगाया जाता है।</p>
-
-                    <p>प्रश्न: क्या चक्रवृद्धि ब्याज जोखिम-मुक्त है?</p>
-                    <p class='lead fs-6'>हालाँकि चक्रवृद्धि ब्याज स्वयं जोखिम भरा नहीं है, अंतर्निहित निवेश वहन करता है
-                        इसके अपने जोखिम हैं. निवेश का चयन सोच-समझकर करना जरूरी है।</p>
-                </div>
-                <div class="col-12">
-                    <p>प्रश्न: क्या मैं ऋण को तेजी से चुकाने के लिए चक्रवृद्धि ब्याज का उपयोग कर सकता हूँ?</p>
-                    <p class="lead fs-6">हां, इस अवधारणा को ऋणों पर लागू किया जा सकता है, जिससे आपको ब्याज की गणना करने में मदद मिलेगी
-                        और भुगतान अनुकूलित करें।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="parallax">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="py-5">
-                        <h2 class="text-center h4 my-4">
-                            चक्रवृद्धि ब्याज का लाभ उठाना
-                            <span class="d-block h2">धन संचय</span>
-                        </h2>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="pt-5" id="leveraging">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 my-2">जल्दी शुरुआत करने की शक्ति</h3>
-                    <p class='lead fs-6'>चक्रवृद्धि ब्याज को अधिकतम करने के लिए सबसे मूल्यवान रणनीतियों में से एक है
-                        जल्दी शुरू करें। यहां तक कि छोटे योगदान से भी समय के साथ महत्वपूर्ण लाभ हो सकते हैं
-                        कंपाउंडिंग की विस्तारित अवधि.</p>
-                </div>
-                <div class='col-md-6 col-12'>
-                    <h3 class="h5 my-2">निरंतर योगदान</h3>
-                    <p class=”lead fs-6”>नियमित रूप से आपके निवेश में योगदान करने से धन का निरंतर प्रवाह बढ़ता है
-                        कंपाउंडिंग प्रभाव का लाभ उठाया जा सकता है। यह दृष्टिकोण दीर्घावधि में विशेष रूप से प्रभावी है
-                        निवेश.</p>
-                </div>
-                <div class='col-md-6 col-12'>
-                    <h3 class="h5 my-2">पुनर्निवेश ब्याज</h3>
-                    <p class=”lead fs-6”>ब्याज आय को वापस लेने के बजाय, उन्हें इसमें पुनः निवेश करने पर विचार करें
-                        निवेश. इससे चक्रवृद्धि प्रक्रिया में तेजी आती है, क्योंकि पुनर्निवेशित ब्याज स्वयं अर्जित होता है
-                        रुचि.</p>
-                </div>
-                <div class='col-md-6 col-12'>
-                    <h3 class="h5 my-2">विविधीकरण</h3>
-                    <p class='lead fs-6'>अपने निवेश में विविधता लाने से जोखिम फैलने और संभावित रिटर्न बढ़ाने में मदद मिलती है।
-                        स्टॉक, बॉन्ड, म्यूचुअल फंड और रियल जैसे विभिन्न निवेश साधनों का पता लगाने की सलाह दी जाती है
-                        संपत्ति.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="pb-5" id="conclusion">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="text-center my-4">निष्कर्ष</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 my-4">अनंत संभावनाओं की दुनिया</h3>
-                    <p class="lead fs-6">ऐसी दुनिया में जहां समय आपकी सबसे बड़ी संपत्ति हो सकता है, चक्रवृद्धि ब्याज एक के रूप में चमकता है
-                        वित्तीय विकास का प्रतीक. अपनी क्षमता का दोहन करके, सोच-समझकर निवेश निर्णय लेना,
-                        और संयोजन की शक्ति को अपनाकर, आप अनंत से भरे भविष्य को आकार दे सकते हैं
-                        संभावनाएं.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 my-4">चक्रवृद्धि ब्याज की क्षमता को उजागर करें</h3>
-                    <p class="lead fs-6">ऐसी दुनिया में जहां समय ही पैसा है, चक्रवृद्धि ब्याज अविश्वसनीय ऑफर करता है
-                        निरंतर प्रयास के बिना अपना धन बढ़ाने का अवसर। चक्रवृद्धि ब्याज को समझकर
-                        फॉर्मूला, कैलकुलेटर का लाभ उठाना और स्मार्ट निवेश रणनीतियों को अपनाकर, आप खुद को सेट कर सकते हैं
-                        वित्तीय समृद्धि की राह पर.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <p class="lead fs-6">तो, इंतज़ार क्यों करें? आज ही चक्रवृद्धि ब्याज की शक्ति का उपयोग करना शुरू करें और देखें
-                        आपका पैसा एक उज्जवल वित्तीय भविष्य सुरक्षित करने के लिए अथक प्रयास करता है।</p>
+                    <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
+                    <h3>चक्रवृद्धि ब्याज कैसे निकालते हैं?</h3>
+                    <p>सूत्र है A = P × (1 + r/n)^(n×t)। जैसे ₹1 लाख, 8%, सालाना चक्रवृद्धि, 5 साल: 1,00,000 × 1.08^5 = ₹1,46,933। ब्याज = A − P = ₹46,933।</p>
+                    <h3>साधारण और चक्रवृद्धि ब्याज में क्या फ़र्क़ है?</h3>
+                    <p>साधारण ब्याज हर बार सिर्फ़ मूल रकम पर मिलता है; चक्रवृद्धि में पिछला ब्याज भी मूल में जुड़ता है। ₹1 लाख पर 8% से 5 साल में साधारण ब्याज ₹40,000, चक्रवृद्धि (सालाना) ₹46,933।</p>
+                    <h3>इफ़ेक्टिव रेट क्या होता है?</h3>
+                    <p>साल भर में असल कितनी कमाई हुई, उसकी दर। 8% पर तिमाही चक्रवृद्धि का इफ़ेक्टिव रेट 8.24% है — यानी दर 8% लिखी है पर कमाई 8.24% जैसी।</p>
+                    <h3>बैंक FD में ब्याज कितनी बार जुड़ता है?</h3>
+                    <p>ज़्यादातर बैंकों में हर तिमाही। इसलिए FD कैलकुलेशन में "तिमाही" चुनें। अगर ब्याज हर महीने या तिमाही निकाल लेते हैं (पे-आउट), तो चक्रवृद्धि का फ़ायदा नहीं मिलता।</p>
+                    <h3>पैसा दोगुना कितने साल में होगा?</h3>
+                    <p>नियम 72: 72 ÷ ब्याज दर। 8% पर लगभग 9 साल, 7.5% पर लगभग 9.6 साल (किसान विकास पत्र 115 महीने में दोगुना करता है)।</p>
+                    <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>
         </div>
@@ -866,22 +408,22 @@
                 <div class="col-lg-3 col-md-6 col-12">
                     <ul class="nav flex-column text-center mt-4">
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="./">Homepage</a>
+                            <a class="nav-link text-white" href="./">होम पेज</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="about-us">About us</a>
+                            <a class="nav-link text-white" href="about-us">हमारे बारे में</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="contact-us">Contact us</a>
+                            <a class="nav-link text-white" href="contact-us">संपर्क करें</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="faq-page">FAQ page</a>
+                            <a class="nav-link text-white" href="faq-page">सवाल-जवाब</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../privacy-policy">Privacy policy</a>
+                            <a class="nav-link text-white" href="../privacy-policy">प्राइवेसी पॉलिसी</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../terms-and-conditions">Terms & condition</a>
+                            <a class="nav-link text-white" href="../terms-and-conditions">नियम और शर्तें</a>
                         </li>
                     </ul>
                 </div>
@@ -940,88 +482,27 @@
                     <img src="../maskable_icon_x192.png" width="130" height="130"
                         class="rounded-circle mx-auto mt-3 d-block" loading="lazy"
                         alt="Investment make easy with Nivesguru" title="Investment make easy with Nivesguru">
-                    <p class="h5 text-white text-center mt-3">Investment make<br>easy with Nivesguru</p>
-                    <p class="text-center text-white"><a class="text-white" href="../sitemap.html">HTML Sitemap</a> | <a
-                            class="text-white" href="../sitemap.xml">XML Sitemap</a></p>
+                    <p class="h5 text-white text-center mt-3">निवेश हुआ आसान<br>Nivesguru के साथ</p>
+                    <p class="text-center text-white"><a class="text-white" href="../sitemap.html">HTML साइटमैप</a> | <a
+                            class="text-white" href="../sitemap.xml">XML साइटमैप</a></p>
                 </div>
             </div>
         </div>
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru के कैलकुलेटर और लेख सिर्फ़ जानकारी के लिए हैं — यह निवेश, टैक्स या क़ानूनी सलाह नहीं है। नतीजे अनुमान हैं; फ़ैसला लेने से पहले ताज़ा दरें और नियम जाँच लें, या SEBI में पंजीकृत सलाहकार से पूछें।</p>
+                    <p>🇮🇳 Nivesguru &copy; 2026 | सह-प्रायोजक -
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
-                        Designed & Developed by : Team
-                        <a class="text-warning" href="https://anupammondal.in" target="_blank">Anupam Mondal</a>
+                        डिज़ाइन और डेवलपमेंट: टीम
+                        <a class="text-warning" href="https://anupammondal.in" target="_blank">अनुपम मंडल</a>
                     </p>
                 </div>
             </div>
         </div>
     </footer>
-    <!-- Option 1: Bootstrap Bundle with Popper -->
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
-    <!-- Optional JavaScript; choose one of the two! -->
-    <script>
-        function dispP() {
-            let pValue = parseInt(document.getElementById("p").value);
-            document.getElementById("inv-disp").innerHTML = pValue;
-        }
-        function dispI() {
-            let iValue = parseInt(document.getElementById("i").value);
-            document.getElementById("age-disp").innerHTML = iValue;
-        }
-        function dispT() {
-            let tValue = parseInt(document.getElementById("t").value);
-            document.getElementById("dur-disp").innerHTML = tValue;
-        }
-        function dispF() {
-            let fValue = parseInt(document.getElementById("f").value);
-            document.getElementById("freq-disp").innerHTML = fValue;
-        }
-        function vDisp() {
-            const varp = parseInt(document.getElementById("p").value);
-            const vari = parseFloat(document.getElementById("i").value) / 100;
-            const vart = parseInt(document.getElementById("t").value);
-            const n = parseInt(document.getElementById("f").value);
-
-            // const n = varf === "annually" ? 1 : varf === "semiannually" ? 2 : varf === "quarterly" ? 4 : varf === "monthly" ? 12 : 1;
-
-            const amount = (varp * Math.pow(1 + (vari / n), n * vart)).toFixed(0);
-            const interest = (amount - varp).toFixed(0);
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + varp + "</td></tr><tr><td>Total Interest</td><th class='text-end'>" + interest + "</td</tr><tr><td>Maturity Value</td><th class='text-end'>" + amount + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [varp, interest];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
-        }
-    </script>
-    <script src="../app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/app.js"></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 {% endraw %}

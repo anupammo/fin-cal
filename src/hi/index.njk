@@ -1,7 +1,7 @@
 ---json
 {
-  "title": "निवेश कैलकुलेटर - वित्तीय भविष्य की योजना बनाएं | निवेसगुरु",
-  "description": "निवेसगुरु निवेश के लिए एक ऑनलाइन गणना उपकरण बिल्कुल मुफ्त है। भारतीयों को अपने वित्त संबंधी निवेश के लिए प्रेरित करने की एक पहल",
+  "title": "निवेश कैलकुलेटर हिंदी में: PPF, SIP, FD, NPS, टैक्स | Nivesguru",
+  "description": "Nivesguru पर आसान हिंदी में मुफ़्त कैलकुलेटर: PPF, सुकन्या, SIP, FD, RD, NPS, अटल पेंशन, पोस्ट ऑफ़िस योजनाएँ और इनकम टैक्स। अक्टूबर–दिसंबर 2026 की सरकारी दरों के साथ, बिना साइन-अप।",
   "translations": [
     "en",
     "hi",
@@ -9,12 +9,11 @@
   ],
   "ogImage": "https://nivesguru.in/res/meta/diwali/diwali-wish-hindi.png",
   "canonical": "/hi/",
-  "pageStyle": "styles/hi-index.njk",
-  "pageSchema": "schema/hi-index.njk"
+  "pageStyle": "styles/hi-index.njk"
 }
 ---
 {% raw %}
-    <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
+    <a class="visually-hidden-focusable ng-skip" href="#main">मुख्य जानकारी पर जाएँ</a>
     <nav class="navbar ng-nav navbar-expand-lg" aria-label="Main">
                 <div class="container">
                     <a class="navbar-brand fw-bold" href="./" title="Nivesguru">
@@ -25,7 +24,7 @@
                     </a>
                     <div class="ng-actions d-flex align-items-center order-lg-last ms-auto ms-lg-2">
                         <span id="ngLang" class="d-none d-sm-inline-flex"></span>
-                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">Search</span><kbd class="d-none d-xl-inline">/</kbd></button>
+                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">खोजें</span><kbd class="d-none d-xl-inline">/</kbd></button>
                         <button type="button" class="ng-icon-btn ng-theme-btn" id="ngTheme" aria-label="Toggle dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
                     </div>
                     <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
@@ -41,10 +40,11 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/hi/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>मनी हब</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Investment कैलकुलेटर
+                                    निवेश योजनाएँ
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li>
@@ -92,28 +92,42 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Finance कैलकुलेटर
+                                    लोन और टैक्स
                                 </a>
                                 <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="income-tax-calculator">इनकम टैक्स कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C टैक्स बचत प्लानर</a></li>
                                     <li><a class="dropdown-item" href="emi-calculator-online">EMI कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item"
                                             href="systematic-investment-plan-sip-return-calculator">SIP
                                             कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="swp-calculator-online">SWP कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="compound-interest-calculator">Compound Interest
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="simple-interest-calculator">Simple Interest
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="inflation-calculator-india">Inflation
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">Lumpsum
-                                            कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="simple-interest-calculator">साधारण ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="inflation-calculator-india">महँगाई कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">एकमुश्त निवेश कैलकुलेटर</a></li>
+                                
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="salary-calculator">सैलरी (इन-हैंड) कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="hra-calculator">HRA छूट कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="epf-calculator">EPF (PF) कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="gratuity-calculator">ग्रेच्युटी कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="tds-calculator">TDS कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="gst-calculator">GST कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="home-loan-emi-calculator">होम लोन EMI कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="retirement-calculator">रिटायरमेंट कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="step-up-sip-calculator">स्टेप-अप SIP कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">गोल SIP कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="cagr-calculator">CAGR कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Savings कैलकुलेटर
+                                    बैंक बचत
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
@@ -146,12 +160,12 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    About
+                                    जानकारी
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="about-us">About Us</a></li>
-                                    <li><a class="dropdown-item" href="contact-us">Contact Us</a></li>
-                                    <li><a class="dropdown-item" href="faq-page">FAQ</a></li>
+                                    <li><a class="dropdown-item" href="about-us">हमारे बारे में</a></li>
+                                    <li><a class="dropdown-item" href="contact-us">संपर्क करें</a></li>
+                                    <li><a class="dropdown-item" href="faq-page">सवाल-जवाब</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -168,9 +182,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="../">English</a></li>
-                                    <li><a class="dropdown-item" href="../hi/">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="../bn/">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/">বাংলা</a></li>
                                 </ul>
                             </li>
                         </ul>
@@ -189,24 +203,12 @@
                                 <div class="p-5">
                                     <nav aria-label="breadcrumb">
                                         <ol class="breadcrumb">
-                                            <li class="breadcrumb-item active" aria-current="homepage">Home</li>
+                                            <li class="breadcrumb-item active" aria-current="homepage">होम</li>
                                         </ol>
                                     </nav>
-                                    <h1 class="lead fw-bold fs-3">निवेश कैलकुलेटर - वित्तीय भविष्य की योजना बनाएं | निवेसगुरु</h1>
+                                    <h1 class="lead fw-bold fs-3">बचत और निवेश का हिसाब — आसान हिंदी में</h1>
                                     <hr class="w-50">
-                                    <p class="lead fs-6"> निवेशगुरु निवेश के लिए एक ऑनलाइन गणना उपकरण है
-                                        बिल्कुल निःशुल्क. भारतीयों को निवेश के लिए प्रेरित करने की एक पहल
-                                        टूल सेट के साथ वास्तविक समय आउटपुट के साथ उनके वित्त संबंधी प्रश्न
-                                        कैलकुलेटर.
-                                        आप हमारे माध्यम से अपने निवेश और उसकी परिपक्वता राशि की गणना कर सकते हैं
-                                        बचत/सावधि/आवर्ती जमा जैसे कैलकुलेटर। सरकारी बांड जैसे
-                                        किसान विकास पत्र, राष्ट्रीय सुरक्षा प्रमाण पत्र। पेंशन और परिवार
-                                        निवेश के लिए पीपीएफ, एनपीएस, एपीवाई, पीएमजेजेबीवाई, पीएमएसबीवाई, एसएसवाई जैसी
-                                        योजना। निवेसगुरु एक है
-                                        निवेश के लिए ऑनलाइन गणना उपकरण बिल्कुल निःशुल्क। एक पहल
-                                        भारतीयों को अपने वित्त संबंधी निवेश के लिए प्रेरित करना
-                                        कैलकुलेटर के टूल सेट के साथ वास्तविक समय आउटपुट के साथ प्रश्न।
-                                    </p>
+                                    <p class="lead fs-6">PPF में कितना जमा होगा, FD पर कितना ब्याज मिलेगा, SIP से 20 साल में कितना बनेगा, NPS से कितनी पेंशन — यहाँ हर सवाल का जवाब एक छोटे कैलकुलेटर में है। रकम डालिए, नतीजा तुरंत देखिए। न साइन-अप, न कोई फ़ीस, और आपकी कोई जानकारी हमारे पास नहीं जाती।</p>
                                 </div>
                             </div>
                         </div>
@@ -217,11 +219,11 @@
                                 <div class="p-5">
                                     <div class="card mx-auto mb-4 border-0">
                                         <div class="card-body py-2">
-                                            <a href="../bn/bank-balance-check" class="stretched-link">
+                                            <a href="/hi/bank-balance-check" class="stretched-link">
                                                 <img src="../res/icon/bank-balance-check.webp" width="80" height="80"
                                                     loading="lazy" class="d-inline-block mx-auto"
                                                     alt="Bank Balance Check with Nivesguru">
-                                                <h3 class="d-inline-block h4 my-4 px-5">बैंक बैलेंस चेक</h3>
+                                                <h2 class="d-inline-block h4 my-4 px-5">बैंक बैलेंस चेक</h2>
                                             </a>
                                         </div>
                                     </div>
@@ -235,7 +237,7 @@
                                                         class="d-inline-block mx-auto" alt="Wheelguru logo">
                                                 </div>
                                                 <div class="d-inline-block">
-                                                    <h3 class="h4 my-4 px-3">Wheelguru</h3>
+                                                    <h2 class="h4 my-4 px-3">Wheelguru</h2>
                                                 </div>
                                             </a>
                                         </div>
@@ -250,7 +252,7 @@
                                                         alt="Sundarban Tour logo">
                                                 </div>
                                                 <div class="d-inline-block">
-                                                    <h3 class="h4 my-4 px-3">Sundarban Tour</h3>
+                                                    <h2 class="h4 my-4 px-3">Sundarban Tour</h2>
                                                 </div>
                                             </a>
                                         </div>
@@ -266,7 +268,7 @@
                                                         class="d-inline-block mx-auto" alt="Zodiac logo">
                                                 </div>
                                                 <div class="d-inline-block">
-                                                    <h3 class="h4 my-4 px-5">Zodiac</h3>
+                                                    <h2 class="h4 my-4 px-5">Zodiac</h2>
                                                 </div>
                                             </a>
                                         </div>
@@ -279,746 +281,164 @@
             </div>
         </div>
     </header>
-    <section id="post-office">
+    <section class="my-5" id="new-calculators">
         <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="my-4 py-4">डाकघर योजनाएं</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-8 col-12">
-                    <p class="lead fs-6 pb-4">डाकघर लंबे समय से वित्तीय मामलों में एक विश्वसनीय संस्थान रहा है लेन-देन
-                        और निवेश. डाकघर योजनाएं सुरक्षित और सुलभ तरीके प्रदान करती हैं व्यक्तियों को अपनी बचत बढ़ाने के
-                        लिए। इस लेख में, हम विभिन्न पर गहराई से नज़र डालेंगे डाकघर योजनाएं, ब्याज दरों में हालिया बदलाव
-                        और वरिष्ठों के लिए विशेष लाभ नागरिक. चाहे आप एक अनुभवी निवेशक हों या एक सेवानिवृत्त व्यक्ति जो
-                        सुरक्षित निवेश विकल्प तलाश रहे हों, यह लेख सूचित निर्णय लेने के लिए बहुमूल्य अंतर्दृष्टि प्रदान
-                        करेगा।</p>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-scss.webp" class="img-fluid d-block mx-auto"
-                                    alt="Senior Citizens Savings Scheme / SCSS कैलकुलेटर"
-                                    title="Senior Citizens Savings Scheme / SCSS कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">SCSS कैलकुलेटर</h3>
-                                    <a href="senior-citizens-savings-scheme-scss-calculator"
-                                        class="stretched-link shadow-none lead fs-6"
-                                        title="Senior Citizens Savings Scheme / SCSS कैलकुलेटर">वरिष्ठ नागरिकों
-                                        बचत योजना</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-mssc.webp" class="img-fluid d-block mx-auto"
-                                    alt="Mahila Samman Savings Certificate / MSSC"
-                                    title="Mahila Samman Savings Certificate / MSSC" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">MSSC कैलकुलेटर</h3>
-                                    <a href="mahila-samman-savings-certificate-mssc-calculator"
-                                        title="Mahila Samman Savings Certificate / MSSC कैलकुलेटर"
-                                        class="stretched-link shadow-none lead fs-6">महिला सम्मान बचत
-                                        प्रमाण पत्र</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-mis.webp" class="img-fluid d-block mx-auto"
-                                    alt="Post Office Monthly Income Scheme / MIS"
-                                    title="Post Office Monthly Income Scheme / MIS" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">MIS कैलकुलेटर</h3>
-                                    <a href="post-office-monthly-income-scheme-mis-calculator"
-                                        class="stretched-link shadow-none lead fs-6"
-                                        title="Post Office Monthly Income Scheme / MIS कैलकुलेटर">डाकघर मासिक
-                                        आय योजना</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-td.webp" class="img-fluid d-block mx-auto"
-                                    alt="Post Office Time Deposit / TD" title="Post Office Time Deposit / TD"
-                                    width="105" height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">TD कैलकुलेटर</h3>
-                                    <a href="post-office-time-deposit-td-calculator"
-                                        class="stretched-link shadow-none lead fs-6"
-                                        title="Post Office Time Deposit / TD कैलकुलेटर">डाकघर सावधि जमा
-                                        स्कीम</a>
-                                </div>
-                            </div>
-                        </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-12">
+                    <h2>टैक्स का हिसाब (FY 2026-27)</h2>
+                    <p>नई और पुरानी टैक्स व्यवस्था में कितना टैक्स बनेगा, और 31 मार्च से पहले कहाँ निवेश करें।</p>
+                    <div class="row g-3 mb-2">
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/income-tax-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">इनकम टैक्स कैलकुलेटर</h3><p class="small text-body-secondary mb-0">नई या पुरानी व्यवस्था — किसमें कम टैक्स, एक क्लिक में।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/80c-tax-saving-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">80C टैक्स बचत प्लानर</h3><p class="small text-body-secondary mb-0">₹1.5 लाख की सीमा कैसे भरें, कौन-सा विकल्प सही।</p></div></a></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <section id="pension-bima">
+    <section class="my-5" id="salary-tax">
         <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="text-center my-4 py-4">पेंशन/बीमा योजना</h2>
-                    <p class="lead fs-6 pb-4">पेंशन योजनाएं आपके भविष्य को सुरक्षित करने के लिए बुनियादी कदम हैं। यदि
-                        आपके पास है
-                        निवेश शुरू किया और निवेश के लिए विभिन्न विकल्पों की तलाश की और कोई पेंशन योजना शुरू नहीं की
-                        फिर आप <strong>राष्ट्रीय पेंशन योजना</strong> जैसे उपलब्ध विकल्पों की जांच कर सकते हैं
-                        (एनपीएस), <strong>सार्वजनिक भविष्य निधि</strong> (पीपीएफ), <strong>अटल पेंशन योजना</strong>
-                        (एपीवाई),
-                        <strong>प्रधानमंत्री जीवन ज्योति बीमा योजना</strong> (PMJJBY), <strong>प्रधानमंत्री
-                            सुरक्षा बीमा योजना</strong>(PMSBY) या<strong>सुकन्या के साथ अपनी लड़कियों का भविष्य सुरक्षित
-                            करें
-                            समृद्धि योजना</strong>(SSY). यहां कुछ सर्वोत्तम बीमा योजना/बीमा योजना दी गई हैं
-                        भारत सरकार यह सुनिश्चित करेगी कि उसके नागरिकों को आकस्मिक हानि/मृत्यु लाभ से सुरक्षा मिले। भी
-                        आपकी सेवानिवृत्ति सुरक्षित करने के लिए कुछ अन्य पेंशन योजनाएं उपलब्ध हैं। वे सर्वोत्तम विकल्प
-                        हैं
-                        जहां आपको न्यूनतम प्रीमियम और अधिकतम रिटर्न या कवरेज के रूप में लाभ मिलेगा। आप
-                        निवेश और उसके रिटर्न के लिए कैलकुलेटर की जांच बिल्कुल मुफ्त कर सकते हैं।
-                    </p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/pension-plan.webp" class="img-fluid d-block mx-auto"
-                                    alt="Atal Pension Yojana / APY कैलकुलेटर"
-                                    title="Atal Pension Yojana / APY कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">APY कैलकुलेटर</h3>
-                                    <a href="apy-calculator" class="stretched-link shadow-none lead fs-6">अटल
-                                        पेंशन योजना</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/pension-plan.webp" class="img-fluid d-block mx-auto"
-                                    alt="National Pension System / NPS कैलकुलेटर"
-                                    title="National Pension System / NPS कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">NPS कैलकुलेटर</h3>
-                                    <a href="national-pension-system-nps-calculator"
-                                        class="stretched-link shadow-none lead fs-6">राष्ट्रीय पेंशन प्रणाली</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/pension-plan.webp" class="img-fluid d-block mx-auto"
-                                    alt="Public Provident Fund Deposit / PPF कैलकुलेटर"
-                                    title="Public Provident Fund Deposit / PPF कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">PPF कैलकुलेटर</h3>
-                                    <a href="ppf-calculator" class="stretched-link shadow-none lead fs-6">जनता
-                                        भविष्य निधि</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/bima-yojana.webp" class="img-fluid d-block mx-auto"
-                                    alt="Pradhan Mantri Jeevan Jyoti Bima / PMJJBY कैलकुलेटर"
-                                    title="Pradhan Mantri Jeevan Jyoti Bima / PMJJBY कैलकुलेटर" width="105"
-                                    height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">PMJJBY कैलकुलेटर</h3>
-                                    <a href="pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator"
-                                        class="stretched-link shadow-none lead fs-6">प्रधानमंत्री जीवन ज्योति
-                                        बीमा</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/bima-yojana.webp" class="img-fluid d-block mx-auto"
-                                    alt="Pradhan Mantri Suraksha Bima Yojana / PMSBY कैलकुलेटर"
-                                    title="Pradhan Mantri Suraksha Bima Yojana / PMSBY कैलकुलेटर" width="105"
-                                    height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">PMSBY कैलकुलेटर</h3>
-                                    <a href="pradhan-mantri-suraksha-bima-yojana-pmsby-calculator"
-                                        class="stretched-link shadow-none lead fs-6">प्रधानमंत्री सुरक्षा बीमा
-                                        योजना</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/ssy.webp" class="img-fluid d-block mx-auto img-fluid"
-                                    alt="Sukanya Samriddhi Yojana Deposit / SSY कैलकुलेटर"
-                                    title="Sukanya Samriddhi Yojana Deposit / SSY कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">SSY कैलकुलेटर</h3>
-                                    <a href="sukanya-samriddhi-yojana-ssy-calculator"
-                                        class="stretched-link shadow-none lead fs-6">सुकन्या समृद्धि योजना</a>
-                                </div>
-                            </div>
-                        </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-12">
+                    <h2>सैलरी, टैक्स और प्लानिंग</h2>
+                    <p>तनख़्वाह का हिसाब, टैक्स की छूट और लंबी योजना — सब अपनी भाषा में।</p>
+                    <div class="row g-3 mb-2">
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/salary-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">सैलरी (इन-हैंड) कैलकुलेटर</h3><p class="small text-body-secondary mb-0">CTC से हर महीने हाथ में कितना आएगा।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/hra-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">HRA छूट कैलकुलेटर</h3><p class="small text-body-secondary mb-0">किराए पर कितना HRA टैक्स-फ़्री।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/epf-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">EPF (PF) कैलकुलेटर</h3><p class="small text-body-secondary mb-0">रिटायरमेंट तक PF में कितना बनेगा।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/gratuity-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">ग्रेच्युटी कैलकुलेटर</h3><p class="small text-body-secondary mb-0">नौकरी छोड़ने पर कितनी ग्रेच्युटी।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/tds-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">TDS कैलकुलेटर</h3><p class="small text-body-secondary mb-0">FD ब्याज, किराया, फ़ीस पर कितना TDS।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/capital-gain-tax-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">कैपिटल गेन टैक्स कैलकुलेटर</h3><p class="small text-body-secondary mb-0">शेयर, फ़ंड, प्रॉपर्टी बेचने पर टैक्स।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/gst-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">GST कैलकुलेटर</h3><p class="small text-body-secondary mb-0">क़ीमत में GST जोड़ें या निकालें।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/home-loan-emi-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">होम लोन EMI कैलकुलेटर</h3><p class="small text-body-secondary mb-0">EMI और प्रीपेमेंट से ब्याज की बचत।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/retirement-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">रिटायरमेंट कैलकुलेटर</h3><p class="small text-body-secondary mb-0">कितना फ़ंड चाहिए, आज से कितनी SIP।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/step-up-sip-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">स्टेप-अप SIP कैलकुलेटर</h3><p class="small text-body-secondary mb-0">हर साल SIP बढ़ाने का असर।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/cagr-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">CAGR कैलकुलेटर</h3><p class="small text-body-secondary mb-0">निवेश हर साल औसतन कितना बढ़ा।</p></div></a></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <section id="bonds">
+    <section class="my-5" id="post-office">
         <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="text-center my-4 py-4">सरकारी बांड</h2>
-                    <p class="lead fs-6 pb-4">भारतीय नागरिकों/निवेशकों के लिए एक और वैकल्पिक निवेश
-                        पैसा सुरक्षित और जोखिम मुक्त। कुछ अच्छा ब्याज भी प्राप्त करें जो उनके लिए मुद्रास्फीति को मात दे
-                        सके
-                        पैसा निवेश किया. <strong>किसान विकास पत्र</strong> (केवीपी), <strong>राष्ट्रीय बचत
-                            सरकार की तरह सर्टिफिकेट</strong> (NSC) या <strong>सॉवरेन गोल्ड बॉन्ड</strong> (SGB)।
-                        बांड/प्रमाण पत्र भारत सरकार द्वारा प्रदान किये जाने वाले अवसर हैं। वहाँ कुछ हैं
-                        उन विकल्पों के लिए लॉकिंग अवधि और उनमें से कुछ के पास आंशिक/पूर्ण तक प्रारंभिक पहुंच है
-                        न्यूनतम जुर्माने के साथ निकासी की सुविधा उपलब्ध है। जहां आप आपातकाल से बच सकते हैं
-                        परिस्थितियाँ या वित्तीय संस्थानों को गिरवी रखकर उनसे ऋण उधार ले सकते हैं। आप उधार ले सकते हैं
-                        आपके बांड मूल्य का 50-90% तक ऋण राशि।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-4 col-12">
-                    <div class="card border border-warning shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/gold-bonds.webp" class="img-fluid d-block mx-auto"
-                                    alt="Sovereign Gold Bond / SGB कैलकुलेटर"
-                                    title="Sovereign Gold Bond / SGB कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">एसजीबी कैलकुलेटर</h3>
-                                    <a href="sgb-calculator" class="stretched-link shadow-none lead fs-6">संप्रभु सोना
-                                        बंधन</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/govt-bonds.webp" class="img-fluid d-block mx-auto"
-                                    alt="National Savings Certificate / NSC कैलकुलेटर"
-                                    title="National Savings Certificate / NSC कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 mb-0">एनएससी कैलकुलेटर</h3>
-                                    <a href="national-savings-certificate-nsc-calculator"
-                                        class="stretched-link shadow-none lead fs-6">राष्ट्रीय बचत प्रमाणपत्र</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/govt-bonds.webp" class="img-fluid d-block mx-auto"
-                                    alt="Kisan Vikas Patra / KVP कैलकुलेटर" title="Kisan Vikas Patra / KVP कैलकुलेटर"
-                                    width="105" height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">केवीपी कैलकुलेटर</h3>
-                                    <a href="kvp-calculator" class="stretched-link shadow-none lead fs-6">किसान
-                                        विकास पत्र</a>
-                                </div>
-                            </div>
-                        </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-12">
+                    <h2>डाकघर की बचत योजनाएँ</h2>
+                    <p>सरकारी गारंटी, पक्का ब्याज — गाँव से शहर तक सबसे भरोसेमंद बचत। दरें अक्टूबर–दिसंबर 2026 की।</p>
+                    <div class="row g-3 mb-2">
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/ppf-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">PPF कैलकुलेटर</h3><p class="small text-body-secondary mb-0">15 साल, 7.1% टैक्स-फ़्री ब्याज — कितना जमा होगा।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/sukanya-samriddhi-yojana-ssy-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">सुकन्या समृद्धि कैलकुलेटर</h3><p class="small text-body-secondary mb-0">बेटी की पढ़ाई और शादी के लिए 8.2% वाली योजना।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/senior-citizens-savings-scheme-scss-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">SCSS कैलकुलेटर</h3><p class="small text-body-secondary mb-0">वरिष्ठ नागरिकों के लिए 8.2%, हर तिमाही ब्याज।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/post-office-monthly-income-scheme-mis-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">पोस्ट ऑफ़िस MIS कैलकुलेटर</h3><p class="small text-body-secondary mb-0">एक बार जमा, हर महीने पक्की आमदनी (7.4%)।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/post-office-time-deposit-td-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">पोस्ट ऑफ़िस TD कैलकुलेटर</h3><p class="small text-body-secondary mb-0">डाकघर की FD: 1, 2, 3 या 5 साल।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/national-savings-certificate-nsc-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">NSC कैलकुलेटर</h3><p class="small text-body-secondary mb-0">5 साल, 7.7% और 80C में छूट।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/kvp-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">किसान विकास पत्र कैलकुलेटर</h3><p class="small text-body-secondary mb-0">पैसा 115 महीने में पक्का दोगुना।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/rd-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">RD कैलकुलेटर</h3><p class="small text-body-secondary mb-0">हर महीने थोड़ा जमा — बैंक या डाकघर RD।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/mahila-samman-savings-certificate-mssc-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">महिला सम्मान बचत पत्र कैलकुलेटर</h3><p class="small text-body-secondary mb-0">पुराने खातों की 2 साल बाद की रकम।</p></div></a></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <section id="calculators">
+    <section class="my-5" id="pension-bima">
         <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="text-center my-4 py-4">वित्तीय | कर कैलकुलेटर</h2>
-                    <p class="lead fs-6 pb-4">वित्तीय कैलकुलेटर, मुफ़्त ऑनलाइन जैसे मुफ़्त ऑनलाइन टूल के लिए धन्यवाद
-                        कैलकुलेटर, एसआईपी कैलकुलेटर, एससीएसएस कैलकुलेटर, और चक्रवृद्धि ब्याज कैलकुलेटर, आप बना सकते हैं
-                        सहजता से सूचित वित्तीय निर्णय। <strong>वित्तीय कैलकुलेटर</strong>: एक बहुमुखी
-                        विभिन्न वित्तीय गणनाओं के लिए उपकरण। अपने निवेश की योजना बनाएं, ऋण भुगतान का अनुमान लगाएं, और
-                        अपना वित्तीय भविष्य सुरक्षित करें। <strong>मुफ़्त ऑनलाइन कैलकुलेटर</strong>: सुविधाजनक और
-                        सुलभ, यह जटिल गणनाओं को सरल बनाता है। बंधक भुगतान, बचत वृद्धि, आदि की गणना करें
-                        कर देनदारियां ऑनलाइन। <strong>SIP कैलकुलेटर</strong>: अपने सिस्टमेटिक पर नियंत्रण रखें
-                        निवेश योजना। निवेश वृद्धि की कल्पना करें, चरों को समायोजित करें और अपनी वित्तीय स्थिति के साथ
-                        संरेखित करें
-                        लक्ष्य। <strong>एससीएसएस कैलकुलेटर</strong>: वरिष्ठ नागरिकों के लिए आदर्श। के साथ अधिकतम रिटर्न
-                        प्राप्त करें
-                        वरिष्ठ नागरिक बचत योजना. सुरक्षित सेवानिवृत्ति के लिए आसानी से रिटर्न की गणना करें।
-                        <strong>चक्रवृद्धि ब्याज कैलकुलेटर</strong>: चक्रवृद्धि की शक्ति का उपयोग करें। अपना पैसा देखें
-                        पुनर्निवेश होने पर बढ़ें। इस आवश्यक उपकरण के साथ वित्तीय लक्ष्य प्राप्त करें। इन्हें शामिल करना
-                        आपकी वित्तीय योजना में कैलकुलेटर एक स्मार्ट कदम है। सोच-समझकर विकल्प चुनें, अपना सुरक्षित करें
-                        भविष्य, और अपने वित्तीय सपनों को हकीकत बनते देखें। आज ही इन उपकरणों का अन्वेषण करें और एक लें
-                        वित्तीय सफलता की ओर कदम.
-                    </p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/sip-calculator.webp" class="img-fluid d-block mx-auto"
-                                    alt="Systematic Investments Plan Return कैलकुलेटर" title="Systematic Investments Plan Return
-                                    कैलकुलेटर" width="105" height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-1">SIP कैलकुलेटर</h3>
-                                    <a href="systematic-investment-plan-sip-return-calculator"
-                                        class="stretched-link shadow-none lead fs-6">व्यवस्थित निवेश योजना रिटर्न
-                                        कैलकुलेटर</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/sip-calculator.webp" class="img-fluid d-block mx-auto"
-                                    alt="SWP कैलकुलेटर Online" title="SWP कैलकुलेटर Online" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-1">SWP कैलकुलेटर</h3>
-                                    <a class="stretched-link shadow-none lead fs-6"
-                                        href="swp-calculator-online">व्यवस्थित निकासी योजना/एसडब्ल्यूपी कैलकुलेटर</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/inflation-calculator.webp" class="img-fluid d-block mx-auto"
-                                    alt="Inflation कैलकुलेटर for India by Nivesguru"
-                                    title="Inflation कैलकुलेटर for India by Nivesguru" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 mb-2">मुद्रास्फीति कैलकुलेटर</h3>
-                                    <a href="inflation-calculator-india"
-                                        class="stretched-link shadow-none lead fs-6">भारत के लिए मुद्रास्फीति
-                                        कैलकुलेटर</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/inflation-calculator.webp" class="img-fluid d-block mx-auto"
-                                    alt="Lumpsum कैलकुलेटर Online for India"
-                                    title="Lumpsum कैलकुलेटर Online for India" width="105" height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body pe-0">
-                                    <h3 class="card-title h5 mb-2">एकमुश्त कैलकुलेटर</h3>
-                                    <a href="lumpsum-calculator-online"
-                                        class="stretched-link shadow-none lead fs-6">एकमुश्त कैलकुलेटर ऑनलाइन के लिए
-                                        भारत</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/compound-interest-calculator.webp"
-                                    class="img-fluid d-block mx-auto"
-                                    alt="Compound Interest कैलकुलेटर Investment कैलकुलेटर"
-                                    title="Compound Interest कैलकुलेटर Financial कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">ब्याज कैलक्यूलेटर</h3>
-                                    <a href="compound-interest-calculator"
-                                        class="stretched-link shadow-none lead fs-6">चक्रवृद्धि ब्याज कैलकुलेटर</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/compound-interest-calculator.webp"
-                                    class="img-fluid d-block mx-auto" alt="Simple Interest कैलकुलेटर in Rupees"
-                                    title="Simple Interest कैलकुलेटर in Rupees" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">ब्याज कैलक्यूलेटर</h3>
-                                    <a href="simple-interest-calculator"
-                                        class="stretched-link shadow-none lead fs-6">साधारण ब्याज कैलकुलेटर</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/inflation-calculator.webp" class="img-fluid d-block mx-auto"
-                                    alt="Inflation कैलकुलेटर for India by Nivesguru"
-                                    title="Inflation कैलकुलेटर for India by Nivesguru" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 mb-2">ईएमआई कैलकुलेटर</h3>
-                                    <a href="emi-calculator-online" class="stretched-link shadow-none lead fs-6">महीने
-                                        के
-                                        किस्त ईएमआई कैलकुलेटर ऑनलाइन</a>
-                                </div>
-                            </div>
-                        </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-12">
+                    <h2>पेंशन और बीमा</h2>
+                    <p>बुढ़ापे की आमदनी और परिवार की सुरक्षा — कम ख़र्च में सरकारी योजनाएँ।</p>
+                    <div class="row g-3 mb-2">
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/national-pension-system-nps-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">NPS कैलकुलेटर</h3><p class="small text-body-secondary mb-0">60 पर कितना फ़ंड, कितनी पेंशन — नए नियमों के साथ।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/apy-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">अटल पेंशन योजना कैलकुलेटर</h3><p class="small text-body-secondary mb-0">₹1,000–₹5,000 पक्की पेंशन के लिए मासिक किस्त।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">PMJJBY कैलकुलेटर</h3><p class="small text-body-secondary mb-0">₹436 में ₹2 लाख का जीवन बीमा।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">PMSBY कैलकुलेटर</h3><p class="small text-body-secondary mb-0">₹20 में ₹2 लाख का दुर्घटना बीमा।</p></div></a></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <section id="bank-deposit">
+    <section class="my-5" id="calculators">
         <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="text-center my-4 py-4">बैंक के जमा</h2>
-                    <p class="lead fs-6 pb-4">बैंक जमा भारतीयों के लिए जाना जाने वाला सबसे अच्छा निवेश है और विश्वास का
-                        स्तर है
-                        यहाँ बहुत ऊँचा. भारत के अधिकांश नागरिक/निवेशक भारतीय अर्थव्यवस्था के साथ बैंकों से जुड़े हुए हैं
-                        बचत खाता, आवर्ती जमा और सावधि जमा योजनाएं। में ब्याज अधिक है
-                        निवेशकों के लिए बचत खातों के बजाय आवर्ती जमा (आरडी) या सावधि जमा (एफडी)
-                        खाताधारक। लेकिन बचत योजनाओं में बिना किसी लॉकिंग के तरलता का अवसर होता है
-                        जल्दी निकासी के लिए अवधि या जुर्माना। कोई भी व्यक्ति अपने खाते से पैसे निकाल सकता है।
-                        साथ ही अब प्रधानमंत्री<strong>जन-धन योजना</strong>में जीरो खोलने का भी मौका है
-                        आसानी से बैंक खाता बैलेंस करें और ऐसे अवसरों का लाभ उठाएं। इस युग में
-                        <strong>डिजिटल इंडिया</strong> की शुरुआत हमारे आदरणीय प्रधान मंत्री जी ने की
-                        भारत</strong>. बैंक क्षेत्र डोर स्टेप सर्विस और ऑनलाइन गतिविधियों के मामले में बहुत लचीले हैं
-                        जैसे <strong>UPI भुगतान</strong> अब दुनिया भर में सबसे लोकप्रिय ढांचा है। निवेसगुरु
-                        आपको सुरक्षित करने के लिए कुछ महत्वपूर्ण अपडेट और गतिविधियों के बारे में सूचित करने या याद
-                        दिलाने का प्रयास कर रहा है
-                        उन्हें समझने के एक उदाहरणात्मक तरीके के रूप में कुछ निःशुल्क टूल/कैलकुलेटर के साथ वित्तीय भविष्य
-                        जो दैनिक कार्य-जीवन संतुलन के दौरान उन चीज़ों के बारे में नहीं जानते या छोड़ देते हैं।
-                    </p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-4 col-12">
-                    <div class="card shadow p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/bank-deposit.webp" width="105" height="105" loading="lazy"
-                                    class="img-fluid d-block mx-auto" alt="Fixed Deposit | FD कैलकुलेटर - Nivesguru"
-                                    title="Fixed Deposit | FD कैलकुलेटर - Nivesguru">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">FD कैलकुलेटर</h3>
-                                    <a href="fixed-deposit-fd-calculator"
-                                        class="stretched-link shadow-none lead fs-6">सावधि जमा के लिए</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card shadow my-4">
-                        <div class="card-body px-0">
-                            <ul class="nav justify-content-center">
-                                <li class="nav-item">
-                                    <a class="nav-link" href="bob-fd-calculator">
-                                        <img src="../bob-bank-of-baroda-nivesguru.webp" width="32" height="32"
-                                            class="d-inline rounded-circle" alt="BOB | Bank of Baroda FD कैलकुलेटर"
-                                            title="BOB | Bank of Baroda FD कैलकुलेटर" loading="lazy">
-                                        <small class="d-block text-center">BOB FD</small>
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="boi-fd-calculator">
-                                        <img src="../boi-bank-of-india-nivesguru.webp" width="32" height="32"
-                                            class="d-inline rounded-circle" alt="BOI | Bank of India FD कैलकुलेटर"
-                                            title="BOI | Bank of India FD कैलकुलेटर" loading="lazy">
-                                        <small class="d-block text-center">BOI FD</small>
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="pnb-fd-calculator"><img
-                                            src="../pnb-punjab-national-bank-nivesguru.webp" width="32" height="32"
-                                            class="d-inline rounded-circle"
-                                            alt="PNB | Punjab National Bank FD कैलकुलेटर"
-                                            title="PNB | Punjab National Bank FD कैलकुलेटर" loading="lazy">
-                                        <small class="d-block text-center">PNB FD</small></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="sbi-fd-calculator"><img
-                                            src="../sbi-state-bank-of-india-nivesguru.webp" width="32" height="32"
-                                            class="d-inline" alt="SBI | Satate Bank of India FD कैलकुलेटर"
-                                            title="SBI | Satate Bank of India FD कैलकुलेटर" loading="lazy">
-                                        <small class="d-block text-center">SBI FD</small></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="ubi-fd-calculator"><img
-                                            src="../ubi-union-bank-of-india-nivesguru.webp" width="32" height="32"
-                                            class="d-inline rounded-circle"
-                                            alt="UBI | Union Bank of India FD कैलकुलेटर"
-                                            title="UBI | Union Bank of India FD कैलकुलेटर" loading="lazy">
-                                        <small class="d-block text-center">UBI FD</small></a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/deposits.webp" class="img-fluid d-block mx-auto" width="105"
-                                    height="105" loading="lazy" alt="Savings Deposit | SD कैलकुलेटर - Nivesguru"
-                                    title="Savings Deposit | SD कैलकुलेटर - Nivesguru">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">SB कैलकुलेटर</h3>
-                                    <a href="sb-calculator" class="stretched-link shadow-none lead fs-6">बचत के लिए
-                                        खाता</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card shadow my-4">
-                        <div class="card-body px-0">
-                            <ul class="nav justify-content-center">
-                                <li class="nav-item">
-                                    <a class="nav-link" href="bob-sb-calculator">
-                                        <img src="../bob-bank-of-baroda-nivesguru.webp" width="32" height="32"
-                                            loading="lazy" class="d-inline rounded-circle"
-                                            alt="BOB | Bank of Baroda SB कैलकुलेटर | Nivesguru"
-                                            title="BOB | Bank of Baroda SB कैलकुलेटर | Nivesguru">
-                                        <small class="d-block text-center">BOB SB</small>
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="boi-sb-calculator">
-                                        <img src="../boi-bank-of-india-nivesguru.webp" width="32" height="32"
-                                            class="d-inline rounded-circle"
-                                            alt="BOI | Bank of India SB कैलकुलेटर | Nivesguru"
-                                            title="BOI | Bank of India SB कैलकुलेटर | Nivesguru" loading="lazy">
-                                        <small class="d-block text-center">BOI SB</small>
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="pnb-sb-calculator"><img
-                                            src="../pnb-punjab-national-bank-nivesguru.webp" width="32" height="32"
-                                            class="d-inline rounded-circle"
-                                            alt="PNB | Punjab National Bank SB कैलकुलेटर | Nivesguru"
-                                            title="PNB | Punjab National Bank SB कैलकुलेटर | Nivesguru" loading="lazy">
-                                        <small class="d-block text-center">PNB SB</small>
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="sbi-sb-calculator"><img
-                                            src="../sbi-state-bank-of-india-nivesguru.webp" width="32" height="32"
-                                            class="d-inline" alt="SBI | State Bank of India SB कैलकुलेटर | Nivesguru"
-                                            title="SBI | State Bank of India SB कैलकुलेटर | Nivesguru" loading="lazy">
-                                        <small class="d-block text-center">SBI SB</small>
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="ubi-sb-calculator"><img
-                                            src="../ubi-union-bank-of-india-nivesguru.webp" width="32" height="32"
-                                            class="d-inline rounded-circle"
-                                            alt="UBI | Union Bank of India SB कैलकुलेटर | Nivesguru"
-                                            title="UBI | Union Bank of India SB कैलकुलेटर | Nivesguru" loading="lazy">
-                                        <small class="d-block text-center">UBI SB</small>
-                                    </a>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card shadow p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/bank-deposit.webp" class="img-fluid d-block mx-auto" width="105"
-                                    height="105" loading="lazy" alt="Recurring Deposit / RD कैलकुलेटर - Nivesguru"
-                                    title="Recurring Deposit / RD कैलकुलेटर - Nivesguru">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">RD कैलकुलेटर</h3>
-                                    <a href="rd-calculator" class="stretched-link shadow-none lead fs-6">आवर्ती के लिए
-                                        जमा</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="card shadow my-4">
-                        <div class="card-body px-0">
-                            <ul class="nav justify-content-center">
-                                <li class="nav-item">
-                                    <a class="nav-link" href="bob-rd-calculator">
-                                        <img src="../bob-bank-of-baroda-nivesguru.webp" width="32" height="32"
-                                            class="d-inline rounded-circle"
-                                            alt="BOB | Bank of Baroda RD कैलकुलेटर | Nivesguru"
-                                            title="BOB | Bank of Baroda RD कैलकुलेटर | Nivesguru" loading="lazy">
-                                        <small class="d-block text-center">BOB RD</small>
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="boi-rd-calculator">
-                                        <img src="../boi-bank-of-india-nivesguru.webp" width="32" height="32"
-                                            class="d-inline rounded-circle"
-                                            alt="BOI | Bank of India RD कैलकुलेटर | Nivesguru"
-                                            title="BOI | Bank of India RD कैलकुलेटर | Nivesguru" loading="lazy">
-                                        <small class="d-block text-center">BOI RD</small>
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="pnb-rd-calculator"><img
-                                            src="../pnb-punjab-national-bank-nivesguru.webp" width="32" height="32"
-                                            class="d-inline rounded-circle"
-                                            alt="PNB | Punjab national Bank RD कैलकुलेटर | Nivesguru"
-                                            title="PNB | Punjab national Bank RD कैलकुलेटर | Nivesguru" loading="lazy">
-                                        <small class="d-block text-center">PNB RD</small>
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="sbi-rd-calculator"><img
-                                            src="../sbi-state-bank-of-india-nivesguru.webp" width="32" height="32"
-                                            class="d-inline" alt="SBI | State Bank of India RD कैलकुलेटर | Nivesguru"
-                                            title="SBI | State Bank of India RD कैलकुलेटर | Nivesguru" loading="lazy">
-                                        <small class="d-block text-center">SBI RD</small>
-                                    </a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="ubi-rd-calculator"><img
-                                            src="../ubi-union-bank-of-india-nivesguru.webp" width="32" height="32"
-                                            class="d-inline rounded-circle"
-                                            alt="UBI | Union Bank of India RD कैलकुलेटर | Nivesguru"
-                                            title="UBI | Union Bank of India RD कैलकुलेटर | Nivesguru" loading="lazy">
-                                        <small class="d-block text-center">UBI RD</small>
-                                    </a>
-                                </li>
-                            </ul>
-                        </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-12">
+                    <h2>म्यूचुअल फ़ंड, लोन और ब्याज</h2>
+                    <p>SIP से लेकर EMI तक — पैसे बढ़ने और कर्ज़ चुकाने का पूरा हिसाब।</p>
+                    <div class="row g-3 mb-2">
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/systematic-investment-plan-sip-return-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">SIP कैलकुलेटर</h3><p class="small text-body-secondary mb-0">हर महीने की SIP से 10–30 साल में कितना।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/lumpsum-calculator-online">
+                            <div class="card-body"><h3 class="h6 mb-1">लमसम कैलकुलेटर</h3><p class="small text-body-secondary mb-0">एक साथ लगाया पैसा कितना बढ़ेगा।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/swp-calculator-online">
+                            <div class="card-body"><h3 class="h6 mb-1">SWP कैलकुलेटर</h3><p class="small text-body-secondary mb-0">जमा फ़ंड से हर महीने पैसा निकालें — कितने दिन चलेगा।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/emi-calculator-online">
+                            <div class="card-body"><h3 class="h6 mb-1">EMI कैलकुलेटर</h3><p class="small text-body-secondary mb-0">होम, कार, पर्सनल लोन की किस्त और कुल ब्याज।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/compound-interest-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">चक्रवृद्धि ब्याज कैलकुलेटर</h3><p class="small text-body-secondary mb-0">सालाना, तिमाही, मासिक चक्रवृद्धि का फ़र्क़।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/simple-interest-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">साधारण ब्याज कैलकुलेटर</h3><p class="small text-body-secondary mb-0">उधार-लेनदेन का सीधा ब्याज।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/inflation-calculator-india">
+                            <div class="card-body"><h3 class="h6 mb-1">महँगाई कैलकुलेटर</h3><p class="small text-body-secondary mb-0">आज का ₹1 लाख 10–20 साल बाद कितने का।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/sgb-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">सॉवरेन गोल्ड बॉन्ड कैलकुलेटर</h3><p class="small text-body-secondary mb-0">पुराने गोल्ड बॉन्ड भुनाने पर कितना मिलेगा।</p></div></a></div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <section class="right-dark-strip-bg my-5 py-5">
+    <section class="my-5" id="bank-deposit">
         <div class="container">
-            <div class="row">
-                <div class="col-md-4 col-12">
-                    <img src="../nivesguru-investment-calculator-1st.svg" width="300" height="300" loading="lazy"
-                        alt="nivesguru investment कैलकुलेटर home page"
-                        title="nivesguru investment कैलकुलेटर home page">
-                </div>
-                <div class="col-md-2 col-12">
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="bg-white rounded p-3">
-                        <h2 class="text-end">निवेश का प्रयोग करें<br> <span
-                                class="display-3 text-primary fw-bold">कैलकुलेटर</span>
-                        </h2>
-                        <p class="lead fs-6 text-end"> अपनी क्षमता की आसानी से गणना करने के लिए हमारे निवेश कैलकुलेटर का
-                            उपयोग करें
-                            रिटर्न और सोच-समझकर निवेश संबंधी निर्णय लें। हमारे साथ अपने वित्तीय भविष्य की योजना बनाएं
-                            निवेश रिटर्न कैलकुलेटर जो आपके आधार पर आपके लाभ का अनुमान लगाने में आपकी सहायता करता है
-                            निवेश लक्ष्य और जोखिम प्रोफ़ाइल। हमारा निवेश कैलकुलेटर आपको अपनी गणना करने की अनुमति देता है
-                            विभिन्न निवेश परिदृश्यों के आधार पर संभावित लाभ, आपको सूचित निर्णय लेने में मदद करते हैं
-                            अपना पैसा कहां निवेश करें इसके बारे में। हमारा मुफ़्त
-                            निवेश कैलकुलेटर एक शक्तिशाली उपकरण है जो आपको बुद्धिमानी से अपने निवेश की योजना बनाने में
-                            मदद करता है
-                            अपने वित्तीय लक्ष्य हासिल करें।</p>
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-12">
+                    <h2>बैंक जमा: FD, RD और बचत खाता</h2>
+                    <p>सामान्य कैलकुलेटर या अपने बैंक का पेज चुनें। हर बैंक की आज की दर डालकर सही रकम देखें।</p>
+                    <div class="row g-3 mb-2">
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/fixed-deposit-fd-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">FD कैलकुलेटर</h3><p class="small text-body-secondary mb-0">किसी भी बैंक की FD पर मैच्योरिटी रकम।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/rd-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">RD कैलकुलेटर</h3><p class="small text-body-secondary mb-0">हर महीने थोड़ा जमा — बैंक या डाकघर RD।</p></div></a></div>
+                        <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/sb-calculator">
+                            <div class="card-body"><h3 class="h6 mb-1">बचत खाता ब्याज कैलकुलेटर</h3><p class="small text-body-secondary mb-0">बचत खाते का ब्याज और FD से तुलना।</p></div></a></div>
+                    </div>
+                    <div class="row g-3 mb-2">
+                        <div class="col-6 col-md-4 col-lg"><div class="card h-100 border-0 shadow-sm"><div class="card-body">
+                            <h3 class="h6 mb-2">SBI</h3><div class="d-flex flex-wrap gap-1">
+                            <a class="ng-chip" href="/hi/sbi-fd-calculator">FD</a><a class="ng-chip" href="/hi/sbi-rd-calculator">RD</a><a class="ng-chip" href="/hi/sbi-sb-calculator">बचत खाता</a></div></div></div></div>
+                        <div class="col-6 col-md-4 col-lg"><div class="card h-100 border-0 shadow-sm"><div class="card-body">
+                            <h3 class="h6 mb-2">PNB</h3><div class="d-flex flex-wrap gap-1">
+                            <a class="ng-chip" href="/hi/pnb-fd-calculator">FD</a><a class="ng-chip" href="/hi/pnb-rd-calculator">RD</a><a class="ng-chip" href="/hi/pnb-sb-calculator">बचत खाता</a></div></div></div></div>
+                        <div class="col-6 col-md-4 col-lg"><div class="card h-100 border-0 shadow-sm"><div class="card-body">
+                            <h3 class="h6 mb-2">बैंक ऑफ़ बड़ौदा</h3><div class="d-flex flex-wrap gap-1">
+                            <a class="ng-chip" href="/hi/bob-fd-calculator">FD</a><a class="ng-chip" href="/hi/bob-rd-calculator">RD</a><a class="ng-chip" href="/hi/bob-sb-calculator">बचत खाता</a></div></div></div></div>
+                        <div class="col-6 col-md-4 col-lg"><div class="card h-100 border-0 shadow-sm"><div class="card-body">
+                            <h3 class="h6 mb-2">बैंक ऑफ़ इंडिया</h3><div class="d-flex flex-wrap gap-1">
+                            <a class="ng-chip" href="/hi/boi-fd-calculator">FD</a><a class="ng-chip" href="/hi/boi-rd-calculator">RD</a><a class="ng-chip" href="/hi/boi-sb-calculator">बचत खाता</a></div></div></div></div>
+                        <div class="col-6 col-md-4 col-lg"><div class="card h-100 border-0 shadow-sm"><div class="card-body">
+                            <h3 class="h6 mb-2">यूनियन बैंक</h3><div class="d-flex flex-wrap gap-1">
+                            <a class="ng-chip" href="/hi/ubi-fd-calculator">FD</a><a class="ng-chip" href="/hi/ubi-rd-calculator">RD</a><a class="ng-chip" href="/hi/ubi-sb-calculator">बचत खाता</a></div></div></div></div>
                     </div>
                 </div>
             </div>
@@ -1026,70 +446,33 @@
     </section>
     <section class="my-5">
         <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <div class="">
-                        <h2 class="text-start">अपना सरलीकरण करें<br> <span
-                                class="display-3 text-primary fw-bold">investment</span>
-                        </h2>
-                        <p class="lead fs-6 text-start">हमारे निवेश कैलकुलेटर के साथ योजना बनाना, जो इसे आसान बनाता है
-                            अपने रिटर्न का अनुमान लगाएं और एक विविध पोर्टफोलियो बनाएं जो आपकी आवश्यकताओं को पूरा करता
-                            हो। हमारा
-                            निवेश कैलकुलेटर आपको संभावनाओं का अनुमान लगाकर भविष्य की योजना बनाने में मदद करता है
-                            आपके निवेश पर रिटर्न. बस कुछ सरल इनपुट के साथ, आप अपने लाभ की गणना कर सकते हैं
-                            अपने वित्तीय भविष्य के बारे में सोच-समझकर निर्णय लें। अपनी योजना बनाने का तरीका खोज रहे हैं
-                            अधिक समझदारी से निवेश करें?</p>
-                    </div>
-                </div>
-                <div class="col-md-2 col-12"></div>
-                <div class="col-md-4 col-12">
-                    <img src="../nivesguru-investment-calculator-home-page-svg.webp" width="300" height="300"
-                        loading="lazy" alt="Nivesguru free investment कैलकुलेटर for India"
-                        title="Nivesguru free investment कैलकुलेटर for India">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-12">
+                    <div class="card border-0 shadow-sm"><div class="card-body p-4">
+                        <h2 class="h4">परिवार का पूरा हिसाब एक जगह</h2><p>फ़ैमिली मनी हब में घर के लक्ष्य, बीमा, किस्तें और बचत एक साथ रखें — सब कुछ सिर्फ़ आपके फ़ोन में सेव रहता है।</p>
+                        <div class="d-flex flex-wrap gap-2"><a class="btn btn-primary" href="/hi/money-hub">मनी हब खोलें</a><a class="btn btn-outline-primary" href="/hi/bank-balance-check">बैंक बैलेंस चेक: मिस्ड कॉल नंबर</a></div>
+                    </div></div>
                 </div>
             </div>
         </div>
     </section>
-    <section id="why">
-        <div class="wave1">
-            <div class="container py-3">
-                <div class="row">
-                    <div class="col-12">
-                        <div class="card border-0">
-                            <div class="card-body">
-                                <div class="">
-                                    <h2>निवेसगुरु क्यों?</h2>
-                                    <p class="lead fs-6"> हमारा निवेश कैलकुलेटर मदद कर सकता है। इससे आप आसानी से कर सकते
-                                        हैं
-                                        अपने संभावित रिटर्न का अनुमान लगाएं और निवेश कैसे करें, इसके बारे में सोच-समझकर
-                                        निर्णय लें
-                                        तुम्हारे पैसे। क्या आप जानना चाहते हैं कि भविष्य में आपके निवेश का मूल्य कितना
-                                        हो सकता है?
-                                        हमारा निवेश कैलकुलेटर आपके रिटर्न का अनुमान लगाना और उसके लिए योजना बनाना आसान
-                                        बनाता है
-                                        भविष्य। हमारा निवेश कैलकुलेटर आपकी योजना बनाने में अनुमान लगाने से रोकता है
-                                        वित्तीय भविष्य. इससे आप आसानी से अपना अंदाजा लगा सकते हैं
-                                        रिटर्न प्राप्त करें और अपना पैसा कैसे निवेश करें, इसके बारे में सोच-समझकर निर्णय
-                                        लें। चाहे
-                                        आप एक अनुभवी निवेशक हैं या अभी शुरुआत कर रहे हैं, हमारा निवेश कैलकुलेटर
-                                        आपको अपने निवेश की अधिक समझदारी से योजना बनाने में मदद मिल सकती है। सटीक के साथ
-                                        संभावित रिटर्न का अनुमान लगाकर, आप अपने बारे में सोच-समझकर निर्णय ले सकते हैं
-                                        वित्तीय भविष्य. हमारे उपयोग में आसान के साथ सूचित निवेश निर्णय लें
-                                        निवेश कैलकुलेटर. बस अपना प्रारंभिक निवेश इनपुट करें, अपेक्षित
-                                        अपनी संभावित कमाई का अनुमान प्राप्त करने के लिए वापसी, और समय सीमा। हमारा
-                                        कैलकुलेटर आपको भविष्य की योजना बनाने, विभिन्न निवेश विकल्पों की तुलना करने में
-                                        मदद करता है,
-                                        और अपने पोर्टफोलियो को अनुकूलित करें। अपने रिटर्न को अधिकतम करना शुरू करें
-                                        आज हमारे निवेश कैलकुलेटर के साथ।
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+    <section class="my-5" id="why">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 col-12">
+                    <h2>Nivesguru पर भरोसा क्यों?</h2>
+                    <ul>
+                        <li><b>सरकारी दरें, हर तिमाही अपडेट:</b> डाकघर योजनाओं की दरें वित्त मंत्रालय की तिमाही घोषणा से ली जाती हैं।</li>
+                        <li><b>बोलचाल की भाषा:</b> हर पेज पर उदाहरण, टेबल और आम सवालों के जवाब — जैसे कोई जानकार दोस्त समझा रहा हो।</li>
+                        <li><b>आपकी जानकारी आपके पास:</b> कैलकुलेटर आपके ब्राउज़र में चलते हैं; हम कभी खाता नंबर, OTP या पासवर्ड नहीं माँगते।</li>
+                        <li><b>फ़ोन पर भी तेज़:</b> धीमे नेटवर्क पर भी पेज जल्दी खुलता है, और ऐप की तरह होम स्क्रीन पर जोड़ सकते हैं।</li>
+                    </ul>
+                    <p><small class="text-body-secondary">यहाँ दिए हिसाब अनुमान हैं, निवेश सलाह नहीं। बड़ा फ़ैसला लेने से पहले बैंक/डाकघर की आधिकारिक दर देख लें।</small></p>
                 </div>
             </div>
         </div>
     </section>
+
     <footer class="bg-dark">
         <div class="container-fluid bg-duo">
             <div class="row">
@@ -1159,22 +542,22 @@
                 <div class="col-lg-3 col-md-6 col-12">
                     <ul class="nav flex-column text-center mt-4">
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="./">Homepage</a>
+                            <a class="nav-link text-white" href="./">होम पेज</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="about-us">About us</a>
+                            <a class="nav-link text-white" href="about-us">हमारे बारे में</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="contact-us">Contact us</a>
+                            <a class="nav-link text-white" href="contact-us">संपर्क करें</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="faq-page">FAQ page</a>
+                            <a class="nav-link text-white" href="faq-page">सवाल-जवाब</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../privacy-policy">Privacy policy</a>
+                            <a class="nav-link text-white" href="../privacy-policy">प्राइवेसी पॉलिसी</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../terms-and-conditions">Terms & condition</a>
+                            <a class="nav-link text-white" href="../terms-and-conditions">नियम और शर्तें</a>
                         </li>
                     </ul>
                 </div>
@@ -1233,20 +616,21 @@
                     <img src="../maskable_icon_x192.png" width="130" height="130"
                         class="rounded-circle mx-auto mt-3 d-block" loading="lazy"
                         alt="Investment make easy with Nivesguru" title="Investment make easy with Nivesguru">
-                    <p class="h5 text-white text-center mt-3">Investment make<br>easy with Nivesguru</p>
-                    <p class="text-center text-white"><a class="text-white" href="../sitemap.html">HTML Sitemap</a> | <a
-                            class="text-white" href="../sitemap.xml">XML Sitemap</a></p>
+                    <p class="h5 text-white text-center mt-3">निवेश हुआ आसान<br>Nivesguru के साथ</p>
+                    <p class="text-center text-white"><a class="text-white" href="../sitemap.html">HTML साइटमैप</a> | <a
+                            class="text-white" href="../sitemap.xml">XML साइटमैप</a></p>
                 </div>
             </div>
         </div>
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru के कैलकुलेटर और लेख सिर्फ़ जानकारी के लिए हैं — यह निवेश, टैक्स या क़ानूनी सलाह नहीं है। नतीजे अनुमान हैं; फ़ैसला लेने से पहले ताज़ा दरें और नियम जाँच लें, या SEBI में पंजीकृत सलाहकार से पूछें।</p>
+                    <p>🇮🇳 Nivesguru &copy; 2026 | सह-प्रायोजक -
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
-                        Designed & Developed by : Team
-                        <a class="text-warning" href="https://anupammondal.in" target="_blank">Anupam Mondal</a>
+                        डिज़ाइन और डेवलपमेंट: टीम
+                        <a class="text-warning" href="https://anupammondal.in" target="_blank">अनुपम मंडल</a>
                     </p>
                 </div>
             </div>
@@ -1254,5 +638,5 @@
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
     <script src="../app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 {% endraw %}

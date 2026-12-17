@@ -2,6 +2,11 @@
 {
   "title": "Capital Gain Tax Calculator: Your Ultimate Guide",
   "description": "Explore the world of capital gain tax calculation, from long-term to short-term scenarios. Our comprehensive guide covers property, India-specific taxes, shares",
+  "translations": [
+    "en",
+    "bn",
+    "hi"
+  ],
   "ogImage": "https://nivesguru.in/res/meta/capital-gain-tax-calculator.png",
   "pageStyle": "styles/en-capital-gain-tax-calculator.njk",
   "pageSchema": "schema/en-capital-gain-tax-calculator.njk"
@@ -35,6 +40,7 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>Money Hub</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
@@ -117,11 +123,13 @@
                                     <li><a class="dropdown-item" href="hra-calculator">HRA Calculator</a></li>
                                     <li><a class="dropdown-item" href="gratuity-calculator">Gratuity Calculator</a></li>
                                     <li><a class="dropdown-item" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                     <li><a class="dropdown-item" href="cagr-calculator">CAGR Calculator</a></li>
                                     <li><a class="dropdown-item" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                     <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
                                     <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
                                     <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -179,9 +187,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu" data-bs-popper="static">
-                                    <li><a class="dropdown-item" href="./">English</a></li>
-                                    <li><a class="dropdown-item" href="./hi/boi-sb-calculator">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="./bn/boi-sb-calculator">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/capital-gain-tax-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/capital-gain-tax-calculator">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/capital-gain-tax-calculator">বাংলা</a></li>
                                 </ul>
                             </li> -->
                         </ul>
@@ -499,11 +507,13 @@
                                 <li class="nav-item"><a class="nav-link" href="gratuity-calculator">Gratuity Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="gst-calculator">GST Calculator (GST 2.0)</a></li>
                                 <li class="nav-item"><a class="nav-link" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="cagr-calculator">CAGR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                             </ul>
                         </div>
                     </div>
@@ -513,7 +523,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card lead fs-6 my-4">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Few more Tax Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Few more Tax Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -542,7 +552,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card bg-light lead fs-6 my-2">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Our Finance Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Our Finance Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -575,7 +585,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card lead fs-6 my-4">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Some Savings Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Some Savings Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -771,7 +781,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-sponsored by
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -782,7 +793,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
+    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
         function dispInv() {
             let invdisp = document.getElementById("purchasePrice").value;
@@ -881,5 +892,5 @@
         }
     </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 {% endraw %}

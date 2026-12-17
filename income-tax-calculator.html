@@ -8,6 +8,12 @@
     <meta name="color-scheme" content="light dark">
     <script>(function(){var t;try{t=localStorage.getItem("ng-theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-bs-theme",t)})();</script>
     <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- ng-pwa -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="NivesGuru">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="application-name" content="NivesGuru">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YHX88MXWW4"></script>
     <script>
@@ -296,7 +302,11 @@
         }
     </style>
     <link rel="canonical" href="https://nivesguru.in/income-tax-calculator">
-    <link rel="stylesheet" href="/assets/css/theme.css?v=2">
+    <link rel="alternate" href="https://nivesguru.in/income-tax-calculator" hreflang="en" />
+    <link rel="alternate" href="https://nivesguru.in/hi/income-tax-calculator" hreflang="hi" />
+    <link rel="alternate" href="https://nivesguru.in/income-tax-calculator" hreflang="x-default" />
+    <link rel="stylesheet" href="/assets/css/theme.css?v=4">
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
 </head>
 <body>
     <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
@@ -327,6 +337,7 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>Money Hub</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
@@ -409,11 +420,13 @@
                                     <li><a class="dropdown-item" href="hra-calculator">HRA Calculator</a></li>
                                     <li><a class="dropdown-item" href="gratuity-calculator">Gratuity Calculator</a></li>
                                     <li><a class="dropdown-item" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                     <li><a class="dropdown-item" href="cagr-calculator">CAGR Calculator</a></li>
                                     <li><a class="dropdown-item" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                     <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
                                     <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
                                     <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -471,9 +484,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu" data-bs-popper="static">
-                                    <li><a class="dropdown-item" href="./">English</a></li>
-                                    <li><a class="dropdown-item" href="./hi/boi-sb-calculator">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="./bn/boi-sb-calculator">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/income-tax-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/income-tax-calculator">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/">বাংলা</a></li>
                                 </ul>
                             </li> -->
                         </ul>
@@ -605,6 +618,49 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+        function row(label, a, b) {
+            return '<tr><td>' + label + '</td><td class="text-end">' + a + '</td><td class="text-end">' + b + '</td></tr>';
+        }
+        function lakh(v) { return v === Infinity ? 'above' : '₹' + (v / 100000).toLocaleString('en-IN') + 'L'; }
+        function calc() {
+            var o = {
+                gross: NG.val('gross'), other: NG.val('other'), salaried: document.getElementById('salaried').checked,
+                ageGroup: document.getElementById('age').value, employerNps: NG.val('enps'),
+                ded80C: NG.val('d80c'), ded80D: NG.val('d80d'), hra: NG.val('hra'), homeLoan: NG.val('home'),
+                nps1B: NG.val('nps'), otherDed: NG.val('oth')
+            };
+            var n = NG.computeTax('new', o), d = NG.computeTax('old', o), f = NG.inr;
+            NG.setText('newTotal', f(n.total));
+            NG.setText('oldTotal', f(d.total));
+            var best = n.total <= d.total ? n : d;
+            document.getElementById('boxNew').classList.toggle('ng-best', best === n);
+            document.getElementById('boxOld').classList.toggle('ng-best', best === d);
+            var diff = Math.abs(n.total - d.total);
+            NG.setHTML('verdict', diff === 0 ? 'Both regimes give the same tax.' :
+                '<b>' + (best === n ? 'New' : 'Old') + ' regime saves you ' + f(diff) + '</b> a year (' + f(diff / 12) + ' a month).');
+            NG.setHTML('cmp',
+                row('Gross income', f(n.grossIncome), f(d.grossIncome)) +
+                row('Standard deduction', f(n.stdDeduction), f(d.stdDeduction)) +
+                row('Other deductions', f(n.deductions), f(d.deductions)) +
+                row('<b>Taxable income</b>', '<b>' + f(n.taxable) + '</b>', '<b>' + f(d.taxable) + '</b>') +
+                row('Tax as per slabs', f(n.slabTax), f(d.slabTax)) +
+                row('Rebate 87A / marginal relief', '− ' + f(n.rebate), '− ' + f(d.rebate)) +
+                row('Surcharge', f(n.surcharge), f(d.surcharge)) +
+                row('Health & education cess (4%)', f(n.cess), f(d.cess)) +
+                row('<b>Total tax</b>', '<b>' + f(n.total) + '</b>', '<b>' + f(d.total) + '</b>') +
+                row('Monthly tax (TDS)', f(n.total / 12), f(d.total / 12)) +
+                row('Effective tax rate', n.effectiveRate.toFixed(2) + '%', d.effectiveRate.toFixed(2) + '%'));
+            NG.setText('slabFor', best === n ? 'new' : 'old');
+            NG.setHTML('slabs', best.rows.map(function (r) {
+                return '<tr><td>' + lakh(r.from) + ' – ' + lakh(r.to) + '</td><td class="text-end">' + (r.rate * 100) + '%</td><td class="text-end">' + f(r.tax) + '</td></tr>';
+            }).join(''));
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -704,8 +760,7 @@
                     <p>Yes. Salaried employees and pensioners get ₹75,000 in the new regime and ₹50,000 in the old regime.</p>
                     <h3>Did Budget 2026 change the income tax slabs?</h3>
                     <p>No. The slabs, the ₹75,000 standard deduction and the ₹12 lakh rebate limit introduced in Budget 2025 continue for FY 2026-27. The new Income-tax Act, 2025 renumbers sections but keeps these amounts.</p>
-                    <p class="small text-muted mt-5">Disclaimer: Results are estimates for planning. Tax and scheme rules
-                        change; confirm with official sources or a qualified advisor before acting.</p>
+                    <p class="small text-muted mt-5">Disclaimer: Results are estimates for planning. Tax and scheme rules change; confirm with official sources or a qualified advisor before acting.</p>
                 </div>
             </div>
         </div>
@@ -726,11 +781,13 @@
                                 <li class="nav-item"><a class="nav-link" href="gratuity-calculator">Gratuity Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="gst-calculator">GST Calculator (GST 2.0)</a></li>
                                 <li class="nav-item"><a class="nav-link" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="cagr-calculator">CAGR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                             </ul>
                         </div>
                     </div>
@@ -740,7 +797,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card lead fs-6 my-4">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Few more Tax Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Few more Tax Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -769,7 +826,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card bg-light lead fs-6 my-2">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Our Finance Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Our Finance Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -802,7 +859,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card lead fs-6 my-4">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Some Savings Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Some Savings Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -985,7 +1042,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-sponsored by
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -996,48 +1054,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="calc-core.js"></script>
-    <script>
-        function row(label, a, b) {
-            return '<tr><td>' + label + '</td><td class="text-end">' + a + '</td><td class="text-end">' + b + '</td></tr>';
-        }
-        function lakh(v) { return v === Infinity ? 'above' : '₹' + (v / 100000).toLocaleString('en-IN') + 'L'; }
-        function calc() {
-            var o = {
-                gross: NG.val('gross'), other: NG.val('other'), salaried: document.getElementById('salaried').checked,
-                ageGroup: document.getElementById('age').value, employerNps: NG.val('enps'),
-                ded80C: NG.val('d80c'), ded80D: NG.val('d80d'), hra: NG.val('hra'), homeLoan: NG.val('home'),
-                nps1B: NG.val('nps'), otherDed: NG.val('oth')
-            };
-            var n = NG.computeTax('new', o), d = NG.computeTax('old', o), f = NG.inr;
-            NG.setText('newTotal', f(n.total));
-            NG.setText('oldTotal', f(d.total));
-            var best = n.total <= d.total ? n : d;
-            document.getElementById('boxNew').classList.toggle('ng-best', best === n);
-            document.getElementById('boxOld').classList.toggle('ng-best', best === d);
-            var diff = Math.abs(n.total - d.total);
-            NG.setHTML('verdict', diff === 0 ? 'Both regimes give the same tax.' :
-                '<b>' + (best === n ? 'New' : 'Old') + ' regime saves you ' + f(diff) + '</b> a year (' + f(diff / 12) + ' a month).');
-            NG.setHTML('cmp',
-                row('Gross income', f(n.grossIncome), f(d.grossIncome)) +
-                row('Standard deduction', f(n.stdDeduction), f(d.stdDeduction)) +
-                row('Other deductions', f(n.deductions), f(d.deductions)) +
-                row('<b>Taxable income</b>', '<b>' + f(n.taxable) + '</b>', '<b>' + f(d.taxable) + '</b>') +
-                row('Tax as per slabs', f(n.slabTax), f(d.slabTax)) +
-                row('Rebate 87A / marginal relief', '− ' + f(n.rebate), '− ' + f(d.rebate)) +
-                row('Surcharge', f(n.surcharge), f(d.surcharge)) +
-                row('Health & education cess (4%)', f(n.cess), f(d.cess)) +
-                row('<b>Total tax</b>', '<b>' + f(n.total) + '</b>', '<b>' + f(d.total) + '</b>') +
-                row('Monthly tax (TDS)', f(n.total / 12), f(d.total / 12)) +
-                row('Effective tax rate', n.effectiveRate.toFixed(2) + '%', d.effectiveRate.toFixed(2) + '%'));
-            NG.setText('slabFor', best === n ? 'new' : 'old');
-            NG.setHTML('slabs', best.rows.map(function (r) {
-                return '<tr><td>' + lakh(r.from) + ' – ' + lakh(r.to) + '</td><td class="text-end">' + (r.rate * 100) + '%</td><td class="text-end">' + f(r.tax) + '</td></tr>';
-            }).join(''));
-        }
-        NG.bind(calc);
-    </script>
-    <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/app.js"></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 </body>
 </html>

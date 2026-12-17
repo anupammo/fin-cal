@@ -7,6 +7,12 @@
     <meta name="color-scheme" content="light dark">
     <script>(function(){var t;try{t=localStorage.getItem("ng-theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-bs-theme",t)})();</script>
     <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- ng-pwa -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="NivesGuru">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="application-name" content="NivesGuru">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YHX88MXWW4"></script>
     <script>
@@ -29,127 +35,153 @@
     <!-- Google Adsense -->
     <!-- JSON-LD markup -->
     <script type="application/ld+json">
-        {
-            "@context": "http://schema.org",
-            "@type": "Article",
-            "headline": "एनपीएस कैलकुलेटर राष्ट्रीय पेंशन प्रणाली के लिए",
-            "author": {
-                "@type": "Person",
-                "name": "Anupam Mondal",
-                "url": "https://anupammondal.in"
-            },
-            "datePublished": "2023-05-23T10:00:00+05:30",
-            "dateModified": "2023-11-30T14:03:00+05:30",
-            "image": [
-                "https://nivesguru.in/hi/national-pension-system-nps-calculator.svg",
-                "https://nivesguru.in/national-pension-system-calculator-nivesguru.svg",
-                "https://nivesguru.in/nivesguru-investment-calculator-nps.svg"
-            ],
-            "url": "https://nivesguru.in/hi/national-pension-system-nps-calculator",
-            "publisher": {
-                "@type": "Organization",
-                "name": "Nivesguru"
-            }
-        }
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "NPS कैलकुलेटर",
+  "url": "https://nivesguru.in/hi/national-pension-system-nps-calculator",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "hi-IN",
+  "description": "NPS कैलकुलेटर हिंदी में: हर महीने की जमा, उम्र और रिटर्न डालें — देखें 60 की उम्र पर कुल फ़ंड, एक साथ मिलने वाली रकम और मासिक पेंशन। दिसंबर 2025 के नए निकासी नियमों के साथ।",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Nivesguru",
+    "url": "https://nivesguru.in/"
+  }
+}
     </script>
     <script type="application/ld+json">
-        {
-          "@context": "http://schema.org",
-          "@type": "BreadcrumbList",
-          "itemListElement": [{
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://nivesguru.in"
-          },{
-            "@type": "ListItem",
-            "position": 2,
-            "name": "एनपीएस कैलकुलेटर राष्ट्रीय पेंशन प्रणाली के लिए",
-            "item": "https://nivesguru.in/hi/national-pension-system-nps-calculator"
-          }]
-        }
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "NPS कैलकुलेटर — 60 की उम्र पर कितना फ़ंड, कितनी पेंशन?",
+  "url": "https://nivesguru.in/hi/national-pension-system-nps-calculator",
+  "image": [
+    "https://nivesguru.in/res/meta/national-pension-system-calculator.png"
+  ],
+  "datePublished": "2023-05-23T10:00:00+05:30",
+  "dateModified": "2026-12-12T10:00:00+05:30",
+  "author": {
+    "@type": "Person",
+    "name": "अनुपम मंडल",
+    "url": "https://anupammondal.in"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Nivesguru",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://nivesguru.in/android-icon-192x192.png"
+    }
+  }
+}
     </script>
     <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": [{
-            "@type": "Question",
-            "name": "Can I exit from NPS before 60 years?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "You can voluntarily exit from NPS before attaining the age of 60 years or superannuation. Annuitization - Minimum of 80% of accumulated pension wealth will be utilized for monthly annuity or pension."
-            }
-          }, {
-            "@type": "Question",
-            "name": "What is the locking period for NPS?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "What is the lock-in period for NPS? The investments you make in NPS are locked in until the age of 60. And when you reach the age of 60, you can withdraw a maximum of 60% of your corpus. The remaining 40% must be used to purchase an annuity."
-            }
-          }, {
-            "@type": "Question",
-            "name": "What happens to NPS if I stop working?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "If contribution is discontinued and the subscriber wishes to exit from NPS before attaining the age of 60, he/she can withdraw upto 20% of the sum accumulated till that point of time. The subscriber has to buy annuity with the rest of the money from PFRDA empanelled Annuity Service Providers."
-            }
-          }]
-        }
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://nivesguru.in/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "NPS कैलकुलेटर",
+      "item": "https://nivesguru.in/hi/national-pension-system-nps-calculator"
+    }
+  ]
+}
     </script>
     <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            "name": "एनपीएस कैलकुलेटर राष्ट्रीय पेंशन प्रणाली के लिए",
-            "url": "https://nivesguru.in/hi/national-pension-system-nps-calculator",
-            "logo": "https://nivesguru.in/maskable_icon_x192.png",
-            "contactPoint": [{
-                "@type": "ContactPoint",
-                "telephone": "+91-938-239-9893",
-                "contactType": "customer service",
-                "areaServed": "IN"
-            }],
-            "image": [
-                "https://nivesguru.in/hi/national-pension-system-nps-calculator.svg",
-                "https://nivesguru.in/national-pension-system-calculator-nivesguru.svg",
-                "https://nivesguru.in/nivesguru-investment-calculator-nps.svg"
-            ],
-            "sameAs": [
-                "https://nivesguru.in",
-                "https://www.facebook.com/nivesguru",
-                "https://instagram.com/niveshguru_official",
-                "https://youtube.com/@nivesguru_official",
-                "https://twitter.com/Nivesguru",
-                "https://www.linkedin.com/company/nivesguru"
-            ]
-        }
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "₹5,000 महीने NPS में डालूँ तो 60 पर कितना मिलेगा?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "30 की उम्र से शुरू करें और 10% सालाना रिटर्न मानें तो 60 पर लगभग ₹1.14 करोड़ का फ़ंड बनता है। 40% एन्युटी लें तो लगभग ₹68 लाख एक साथ और ₹22,800 के आसपास मासिक पेंशन।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "नए नियमों में NPS से कितना पैसा एक साथ निकाल सकते हैं?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "दिसंबर 2025 से ग़ैर-सरकारी सदस्य ₹12 लाख से बड़े फ़ंड का 80% तक एक साथ ले सकते हैं, कम से कम 20% से एन्युटी लेनी होती है। ₹8 लाख तक का पूरा फ़ंड एक साथ, और ₹8–12 लाख के फ़ंड पर ₹6 लाख तक एक साथ मिलता है।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "क्या 60 से पहले NPS से पैसा निकाल सकते हैं?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "खाता 3 साल पुराना हो जाए तो बच्चों की पढ़ाई, शादी, घर ख़रीदने या गंभीर बीमारी जैसे कामों के लिए अपने योगदान का एक हिस्सा (आम तौर पर 25% तक) आंशिक रूप से निकाल सकते हैं। पूरी तरह समय से पहले बाहर निकलने पर फ़ंड का बड़ा हिस्सा एन्युटी में लगाना पड़ता है।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "NPS में रिटर्न कितना मिलता है?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "रिटर्न तय नहीं है, यह आपकी स्कीम पर निर्भर है। इक्विटी और बॉन्ड मिलाकर लंबे समय में NPS का औसत 9–11% के आसपास रहा है। कैलकुलेटर में 9–10% मानकर चलना समझदारी है।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "NPS बेहतर है या PPF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PPF में ब्याज पक्का (अभी 7.1%) और पूरी रकम टैक्स-फ़्री है, पर हर साल ₹1.5 लाख की सीमा है। NPS में रिटर्न बाज़ार से जुड़ा और आम तौर पर ज़्यादा है, ऊपर से ₹50,000 की अलग छूट मिलती है, पर पैसा 60 तक बंद रहता है और पेंशन पर टैक्स है। बहुत से लोग दोनों रखते हैं।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "NPS खाता कैसे खोलें?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "eNPS वेबसाइट या बैंक की नेट बैंकिंग से PAN और आधार के साथ 15–20 मिनट में खाता खुल जाता है। बैंक शाखा या पोस्ट ऑफ़िस में फ़ॉर्म भरकर भी खोल सकते हैं।"
+      }
+    }
+  ]
+}
     </script>
     <!-- Primary Meta Tags -->
-    <title>एनपीएस कैलकुलेटर राष्ट्रीय पेंशन प्रणाली के लिए</title>
-    <meta name="title" content="एनपीएस कैलकुलेटर राष्ट्रीय पेंशन प्रणाली के लिए">
-    <meta name="description"
-        content="राष्ट्रीय पेंशन प्रणाली (एनपीएस) भारत में सरकार समर्थित सेवानिवृत्ति बचत योजना है। यह एक स्वैच्छिक योजना है जो व्यक्तियों को अपने लिए बचत करने की अनुमति देती है">
-    <meta name="robots" content="index, follow">
+    <title>NPS कैलकुलेटर 2026: रिटायरमेंट पर कितना फ़ंड और कितनी पेंशन? | Nivesguru</title>
+    <meta name="title" content="NPS कैलकुलेटर 2026: रिटायरमेंट पर कितना फ़ंड और कितनी पेंशन? | Nivesguru">
+    <meta name="description" content="NPS कैलकुलेटर हिंदी में: हर महीने की जमा, उम्र और रिटर्न डालें — देखें 60 की उम्र पर कुल फ़ंड, एक साथ मिलने वाली रकम और मासिक पेंशन। दिसंबर 2025 के नए निकासी नियमों के साथ।">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nivesguru">
+    <meta property="og:locale" content="hi_IN">
     <meta property="og:url" content="https://nivesguru.in/hi/national-pension-system-nps-calculator">
-    <meta property="og:title" content="एनपीएस कैलकुलेटर राष्ट्रीय पेंशन प्रणाली के लिए">
-    <meta property="og:description"
-        content="राष्ट्रीय पेंशन प्रणाली (एनपीएस) भारत में सरकार समर्थित सेवानिवृत्ति बचत योजना है। यह एक स्वैच्छिक योजना है जो व्यक्तियों को अपने लिए बचत करने की अनुमति देती है">
+    <meta property="og:title" content="NPS कैलकुलेटर 2026: रिटायरमेंट पर कितना फ़ंड और कितनी पेंशन? | Nivesguru">
+    <meta property="og:description" content="NPS कैलकुलेटर हिंदी में: हर महीने की जमा, उम्र और रिटर्न डालें — देखें 60 की उम्र पर कुल फ़ंड, एक साथ मिलने वाली रकम और मासिक पेंशन। दिसंबर 2025 के नए निकासी नियमों के साथ।">
     <meta property="og:image" content="https://nivesguru.in/res/meta/national-pension-system-calculator.png">
-
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@Nivesguru">
-    <meta property="twitter:url" content="https://nivesguru.in/hi/national-pension-system-nps-calculator">
-    <meta property="twitter:title" content="एनपीएस कैलकुलेटर राष्ट्रीय पेंशन प्रणाली के लिए">
-    <meta property="twitter:description"
-        content="राष्ट्रीय पेंशन प्रणाली (एनपीएस) भारत में सरकार समर्थित सेवानिवृत्ति बचत योजना है। यह एक स्वैच्छिक योजना है जो व्यक्तियों को अपने लिए बचत करने की अनुमति देती है">
-    <meta property="twitter:image" content="https://nivesguru.in/res/meta/national-pension-system-calculator.png">
-    <!-- Primary Meta Tags -->
+    <meta name="twitter:title" content="NPS कैलकुलेटर 2026: रिटायरमेंट पर कितना फ़ंड और कितनी पेंशन? | Nivesguru">
+    <meta name="twitter:description" content="NPS कैलकुलेटर हिंदी में: हर महीने की जमा, उम्र और रिटर्न डालें — देखें 60 की उम्र पर कुल फ़ंड, एक साथ मिलने वाली रकम और मासिक पेंशन। दिसंबर 2025 के नए निकासी नियमों के साथ।">
+    <meta name="twitter:image" content="https://nivesguru.in/res/meta/national-pension-system-calculator.png">
+    <meta property="article:modified_time" content="2026-12-12T10:00:00+05:30">
     <meta name="msapplication-TileColor" content="#ffffff">
-    <meta name="msapplication-TileImage" content="ms-icon-144x144.png">
+    <meta name="msapplication-TileImage" content="../ms-icon-144x144.png">
     <meta name="theme-color" content="#ffffff">
     <!-- Favicon -->
     <link rel="apple-touch-icon" sizes="57x57" href="../apple-icon-57x57.png">
@@ -168,12 +200,7 @@
     <link rel="icon" href="../favicon.ico" type="image/x-icon">
     <link rel="shortcut icon" href="../favicon.ico" type="image/x-icon">
     <link rel="manifest" href="../manifest.json">
-    <link rel="canonical" href="https://nivesguru.in/hi/national-pension-system-nps-calculator">
     <!-- Favicon -->
-    <link rel="alternate" href="https://nivesguru.in/national-pension-system-nps-calculator" hreflang="en" />
-    <link rel="alternate" href="https://nivesguru.in/hi/national-pension-system-nps-calculator" hreflang="hi" />
-    <link rel="alternate" href="https://nivesguru.in/bn/national-pension-system-nps-calculator" hreflang="bn" />
-    <link rel="alternate" href="https://nivesguru.in/national-pension-system-nps-calculator" hreflang="x-default" />
 
     <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css">
     <style>
@@ -212,7 +239,9 @@
         }
 
         h2,
-        ul li a {
+        h3,
+        ul li a,
+        strong {
             color: rgba(0, 17, 105, 1);
         }
 
@@ -246,10 +275,16 @@
             max-width: 340px
         }
     </style>
-    <link rel="stylesheet" href="/assets/css/theme.css?v=2">
+    <link rel="canonical" href="https://nivesguru.in/hi/national-pension-system-nps-calculator">
+    <link rel="alternate" href="https://nivesguru.in/national-pension-system-nps-calculator" hreflang="en" />
+    <link rel="alternate" href="https://nivesguru.in/hi/national-pension-system-nps-calculator" hreflang="hi" />
+    <link rel="alternate" href="https://nivesguru.in/bn/national-pension-system-nps-calculator" hreflang="bn" />
+    <link rel="alternate" href="https://nivesguru.in/national-pension-system-nps-calculator" hreflang="x-default" />
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
+    <link rel="stylesheet" href="/assets/css/theme.css?v=4">
 </head>
 <body>
-    <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
+    <a class="visually-hidden-focusable ng-skip" href="#main">मुख्य जानकारी पर जाएँ</a>
     <nav class="navbar ng-nav navbar-expand-lg" aria-label="Main">
                 <div class="container">
                     <a class="navbar-brand fw-bold" href="./" title="Nivesguru">
@@ -260,7 +295,7 @@
                     </a>
                     <div class="ng-actions d-flex align-items-center order-lg-last ms-auto ms-lg-2">
                         <span id="ngLang" class="d-none d-sm-inline-flex"></span>
-                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">Search</span><kbd class="d-none d-xl-inline">/</kbd></button>
+                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">खोजें</span><kbd class="d-none d-xl-inline">/</kbd></button>
                         <button type="button" class="ng-icon-btn ng-theme-btn" id="ngTheme" aria-label="Toggle dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
                     </div>
                     <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
@@ -276,10 +311,11 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/hi/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>मनी हब</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Investment कैलकुलेटर
+                                    निवेश योजनाएँ
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li>
@@ -327,28 +363,42 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Finance कैलकुलेटर
+                                    लोन और टैक्स
                                 </a>
                                 <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="income-tax-calculator">इनकम टैक्स कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C टैक्स बचत प्लानर</a></li>
                                     <li><a class="dropdown-item" href="emi-calculator-online">EMI कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item"
                                             href="systematic-investment-plan-sip-return-calculator">SIP
                                             कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="swp-calculator-online">SWP कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="compound-interest-calculator">Compound Interest
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="simple-interest-calculator">Simple Interest
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="inflation-calculator-india">Inflation
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">Lumpsum
-                                            कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="simple-interest-calculator">साधारण ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="inflation-calculator-india">महँगाई कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">एकमुश्त निवेश कैलकुलेटर</a></li>
+                                
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="salary-calculator">सैलरी (इन-हैंड) कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="hra-calculator">HRA छूट कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="epf-calculator">EPF (PF) कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="gratuity-calculator">ग्रेच्युटी कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="tds-calculator">TDS कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="gst-calculator">GST कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="home-loan-emi-calculator">होम लोन EMI कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="retirement-calculator">रिटायरमेंट कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="step-up-sip-calculator">स्टेप-अप SIP कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">गोल SIP कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="cagr-calculator">CAGR कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Savings कैलकुलेटर
+                                    बैंक बचत
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
@@ -381,12 +431,12 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    About
+                                    जानकारी
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="about-us">About Us</a></li>
-                                    <li><a class="dropdown-item" href="contact-us">Contact Us</a></li>
-                                    <li><a class="dropdown-item" href="faq-page">FAQ</a></li>
+                                    <li><a class="dropdown-item" href="about-us">हमारे बारे में</a></li>
+                                    <li><a class="dropdown-item" href="contact-us">संपर्क करें</a></li>
+                                    <li><a class="dropdown-item" href="faq-page">सवाल-जवाब</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -403,9 +453,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="../national-pension-system-nps-calculator">English</a></li>
-                                    <li><a class="dropdown-item" href="national-pension-system-nps-calculator">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="../bn/national-pension-system-nps-calculator">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/national-pension-system-nps-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/national-pension-system-nps-calculator">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/national-pension-system-nps-calculator">বাংলা</a></li>
                                 </ul>
                             </li>
                         </ul>
@@ -417,1012 +467,184 @@
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="./">Home</a></li>
-                                            <li class="breadcrumb-item active" aria-current="nps-calculator">NPS
-                                                कैलकुलेटर</li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="px-5 mb-5 lead fw-bold fs-3">एनपीएस कैलकुलेटर राष्ट्रीय पेंशन प्रणाली के लिए</h1>
-                                <form class="px-5">
-                                    <div class="mb-3">
-                                        <label for="totinv" class="form-label">Amount of Investment / Year : <strong
-                                                id="inv-disp">12000</strong></label>
-                                        <input type="range" class="form-range" min="1000" max="144000" step="1000"
-                                            value="12000" id="totinv" onchange="dispInv()">
-                                        <div class="row">
-                                            <span class="col">1000</span>
-                                            <span class="text-end col">144000</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <p class="form-label">Rate of interest :
-                                            <strong>9%</strong>
-                                        </p>
-                                        <input type="hidden" class="form-control" id="ssyroi" value="9">
-                                    </div>
-                                    <div class="row">
-                                        <div class="col">
-                                            <div class="mb-3">
-                                                <label for="dage" class="form-label">Starting Age: <strong
-                                                        id="age-disp">37</strong></label>
-                                                <input type="range" class="form-range" min="18" max="70" step="1"
-                                                    value="37" id="dage" onchange="dispAge()">
-                                                <div class="row">
-                                                    <span class="col">18</span>
-                                                    <span class="text-end col">70</span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col">
-                                            <div class="mb-3">
-                                                <label for="mage" class="form-label">Maturity Age: <strong
-                                                        id="mage-disp">60</strong></label>
-                                                <input type="range" class="form-range" min="60" max="75" step="1"
-                                                    value="60" id="mage" onchange="matAge()">
-                                                <div class="row">
-                                                    <span class="col" id="mdisp">60</span>
-                                                    <span class="text-end col">75</span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="row">
-                                        <div class="col">
-                                            <div class="mb-3">
-                                                <label for="anut" class="form-label">Annuity of Corpus <strong
-                                                        id="anut-disp">40</strong>%</label>
-                                                <input type="range" class="form-range" min="40" max="100" step="1"
-                                                    value="40" id="anut" onchange="dispAnut()">
-                                                <div class="row">
-                                                    <span class="col">40</span>
-                                                    <span class="text-end col">100</span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="col">
-                                            <div class="mb-3">
-                                                <label for="arate" class="form-label">Interest on Annuity <strong
-                                                        id="arate-disp">8</strong>%</label>
-                                                <input type="range" class="form-range" min="4" max="12" step="1"
-                                                    value="8" id="arate" onchange="dispArate()">
-                                                <div class="row">
-                                                    <span class="col" id="aratedisp">4</span>
-                                                    <span class="text-end col">12</span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="my-4">
-                                        <button type="button" onclick="npsCalc();"
-                                            class="btn btn-primary rounded-pill shadow-none px-5">Calculate</button>
-                                        <!-- <button type="button" onclick="npsCalc();"
-                                            class="btn btn-primary rounded-pill shadow-none px-5" data-bs-toggle="modal"
-                                            data-bs-target="#resultModal">Calculate</button> -->
-                                    </div>
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">होम</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">NPS कैलकुलेटर</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">NPS कैलकुलेटर — 60 की उम्र पर कितना फ़ंड, कितनी पेंशन?</h1>
+                                <p class="text-muted small mb-4">मासिक जमा · नए निकासी नियम · पेंशन का अनुमान</p>
+                                <form class="ng-calc" onsubmit="return false">
+        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">झटपट चुनें:</small><button type="button" class="ng-chip" data-for="amt" data-pick="2000">₹2,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="5000">₹5,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="10000">₹10,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="20000">₹20,000</button></div>
+        <div class="mb-3">
+            <label class="form-label" for="amt">हर महीने NPS में जमा</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="amt" data-sync="amtR"
+                min="0" step="any" value="5000"></div>
+            <input type="range" class="form-range" id="amtR" data-sync="amt" min="100" max="200000" step="100" value="5000" aria-label="हर महीने NPS में जमा slider">
+            <div class="form-text">Tier-1 खाते में साल में कम से कम ₹1,000 जमा करना ज़रूरी है।</div>
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="age">आपकी आज की उम्र</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="age" data-sync="ageR"
+                min="0" step="any" value="30"><span class="input-group-text"> साल</span></div>
+            <input type="range" class="form-range" id="ageR" data-sync="age" min="18" max="70" step="1" value="30" aria-label="आपकी आज की उम्र slider">
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="ret_age">किस उम्र में पैसा निकालेंगे</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="ret_age" data-sync="ret_ageR"
+                min="0" step="any" value="60"><span class="input-group-text"> साल</span></div>
+            <input type="range" class="form-range" id="ret_ageR" data-sync="ret_age" min="60" max="75" step="1" value="60" aria-label="किस उम्र में पैसा निकालेंगे slider">
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="ret">अनुमानित रिटर्न (सालाना)</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="ret" data-sync="retR"
+                min="0" step="any" value="10"><span class="input-group-text">%</span></div>
+            <input type="range" class="form-range" id="retR" data-sync="ret" min="5" max="14" step="0.5" value="10" aria-label="अनुमानित रिटर्न (सालाना) slider">
+            <div class="form-text">इक्विटी-डेट मिलाकर NPS का लंबा औसत 9–11% रहा है।</div>
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="ann">पेंशन (एन्युटी) के लिए कितना हिस्सा</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="ann" data-sync="annR"
+                min="0" step="any" value="40"><span class="input-group-text">%</span></div>
+            <input type="range" class="form-range" id="annR" data-sync="ann" min="20" max="100" step="5" value="40" aria-label="पेंशन (एन्युटी) के लिए कितना हिस्सा slider">
+            <div class="form-text">दिसंबर 2025 के नए नियम: ग़ैर-सरकारी सदस्यों को कम से कम 20% से एन्युटी लेनी होती है।</div>
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="ar">एन्युटी पर सालाना दर</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="ar" data-sync="arR"
+                min="0" step="any" value="6"><span class="input-group-text">%</span></div>
+            <input type="range" class="form-range" id="arR" data-sync="ar" min="4" max="9" step="0.1" value="6" aria-label="एन्युटी पर सालाना दर slider">
+        </div>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="p-5">
-                                    <div class="card border-0">
-                                        <div class="card-body">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div>
-                                    <canvas id="myChart"></canvas>
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">रिटायरमेंट पर आपका NPS</h2>
+                                <div class="ng-kpi mb-3"><small>कुल जमा फ़ंड</small><span class="ng-big" id="corp">–</span></div>
+                                <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>एक साथ मिलेगा</small><b id="lump">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>हर महीने पेंशन</small><b id="pen">–</b></div></div></div>
+                                <div class="ng-bar mb-1"><span id="b1" style="background:#0071e3"></span><span id="b2" style="background:#1d7a37"></span></div>
+                                <div class="ng-legend small mb-3"><span style="background:#0071e3"></span>आपका लगाया पैसा &nbsp;<span style="background:#1d7a37"></span>कमाई (रिटर्न)</div>
+                                <p class="small mb-2">आपने कुल जमा किया: <b id="inv">–</b></p>
+                                <p class="small mb-2" id="note"></p>
+                                <div class="ng-share mt-4 pt-3 border-top">
+                                    <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=NPS%20%E0%A4%95%E0%A5%88%E0%A4%B2%E0%A4%95%E0%A5%81%E0%A4%B2%E0%A5%87%E0%A4%9F%E0%A4%B0%20%E2%80%93%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%9F%E0%A5%80%E0%A4%95%3A%20https%3A//nivesguru.in/hi/national-pension-system-nps-calculator" target="_blank" rel="noopener">WhatsApp पर शेयर करें</a>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">प्रिंट / PDF सेव करें</button>
                                 </div>
                             </div>
                         </div>
-                        <!-- <div class="p-5">
-                            <lottie-player src="https://assets4.lottiefiles.com/packages/lf20_06a6pf9i.json"
-                                background="transparent" speed="1" class="img-fluid" loop autoplay></lottie-player>
-                        </div> -->
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="card shadow border-0 my-3">
+                            <div class="card-body px-4 px-md-5 small">
+                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                    href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
+                                · NPS पर अनुमानित रिटर्न; असली रिटर्न आपकी चुनी स्कीम और बाज़ार पर निर्भर
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </header>
-    <!-- <section class="g-adsense">
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+        var T = {"small": "फ़ंड ₹8 लाख या उससे कम है, इसलिए नए नियमों में पूरी रकम एक साथ निकाली जा सकती है।", "mid": "₹8–12 लाख के फ़ंड पर ₹6 लाख तक एक साथ मिलते हैं; बाक़ी किस्तों में या एन्युटी से।", "big": "एक साथ मिलने वाली रकम का 60% तक टैक्स-फ़्री है; पेंशन आपकी आय में जुड़कर टैक्स होती है।"};
+        function bar(a, b) {
+            var s = a + b;
+            document.getElementById('b1').style.width = (s ? a / s * 100 : 0) + '%';
+            document.getElementById('b2').style.width = (s ? b / s * 100 : 0) + '%';
+        }
+        function rows(list) {
+            NG.setHTML('yearRows', list.map(function (r) {
+                return '<tr>' + r.map(function (c, i) { return '<td' + (i ? ' class="text-end"' : '') + '>' + c + '</td>'; }).join('') + '</tr>';
+            }).join(''));
+        }
+        function inr(v) { return NG.inr(Math.round(v)); }
+        function calc() {
+            var p = NG.val('amt'), i = NG.val('ret') / 1200, n = Math.max(0, Math.round(NG.val('ret_age') - NG.val('age'))) * 12, v = 0;
+            for (var m = 0; m < n; m++) v = (v + p) * (1 + i);
+            var a = Math.min(100, Math.max(20, NG.val('ann'))) / 100, inv = p * n;
+            NG.setText('corp', inr(v)); NG.setText('lump', inr(v * (1 - a))); NG.setText('pen', inr(v * a * NG.val('ar') / 1200));
+            NG.setText('inv', inr(inv)); bar(inv, Math.max(v - inv, 0));
+            NG.setText('note', v <= 800000 ? T.small : (v <= 1200000 ? T.mid : T.big));
+        }
+        Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
+            b.addEventListener('click', function () {
+                var el = document.getElementById(b.dataset.for); el.value = b.dataset.pick;
+                el.dispatchEvent(new Event('input', { bubbles: true }));
+            });
+        });
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
+    <section class="ng-content">
         <div class="container">
             <div class="row">
-                <div class="col-12">
-                    <div class="g-in-article-adsense">
-                        <ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article"
-                            data-ad-format="fluid" data-ad-client="ca-pub-1195438021979002"
-                            data-ad-slot="8059393466"></ins>
-                        <script>
-                            (adsbygoogle = window.adsbygoogle || []).push({});
-                        </script>
+                <div class="col-12 col-lg-10">
+                    <h2>NPS क्या है — आसान भाषा में</h2>
+                    <p>नेशनल पेंशन सिस्टम (NPS) सरकार की देखरेख (PFRDA) में चलने वाली रिटायरमेंट योजना है। आप नौकरी के दिनों में हर महीने या जब चाहें पैसा जमा करते हैं, वह पैसा शेयर, सरकारी बॉन्ड और कॉर्पोरेट बॉन्ड में लगता है, और 60 की उम्र पर आपके पास एक बड़ा फ़ंड तैयार मिलता है।</p>
+                    <p>उस फ़ंड का एक हिस्सा आप एक साथ निकाल लेते हैं, और बाक़ी से बीमा कंपनी से "एन्युटी" ख़रीदते हैं — जिससे ज़िंदगी भर हर महीने पेंशन आती है। जिनकी नौकरी में सरकारी पेंशन नहीं है — प्राइवेट नौकरी, दुकानदार, फ़्रीलांसर — उनके लिए NPS बुढ़ापे की पक्की लाठी बन सकता है।</p>
+                    <div class="row g-2 my-3">
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>कौन खोल सकता है</small><b>18 से 70 साल का कोई भी भारतीय</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>कम से कम जमा</small><b>साल में ₹1,000</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>कहाँ खोलें</small><b>बैंक, पोस्ट ऑफ़िस या eNPS ऑनलाइन</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>पैसा कब तक बंद</small><b>60 की उम्र तक (कुछ छूट के साथ)</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>अतिरिक्त टैक्स छूट</small><b>80CCD(1B): ₹50,000 (पुरानी व्यवस्था)</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>एक साथ निकासी</small><b>₹12 लाख से बड़े फ़ंड पर 80% तक</b></div></div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
-    <section class="mt-5" id="intro">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <ul class="list-group list-group-flush">
-                        <li class="list-group-item lead text-secondary py-1 px-0 border-0">
-                            <time pubdate="pubdate" datetime="2023-05-23">प्रकाशित: 23 मई, 2023</time>
-                        </li>
+                    <h2>दिसंबर 2025 के नए नियम: 60 पर पैसा कैसे मिलेगा</h2>
+                    <p>PFRDA ने दिसंबर 2025 में ग़ैर-सरकारी सदस्यों (प्राइवेट नौकरी, स्वरोज़गार) के लिए निकासी के नियम आसान कर दिए। अब फ़ंड के आकार के हिसाब से:</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>60 पर कुल फ़ंड</th><th class="text-end">एक साथ कितना ले सकते हैं</th><th class="text-end">बाक़ी का क्या</th></tr></thead><tbody><tr><td>₹8 लाख या कम</td><td class="text-end">पूरा ₹8 लाख</td><td class="text-end">एन्युटी ज़रूरी नहीं</td></tr><tr><td>₹8 से 12 लाख</td><td class="text-end">₹6 लाख तक</td><td class="text-end">बाक़ी किस्तों (SWP) में या एन्युटी से</td></tr><tr><td>₹12 लाख से ज़्यादा</td><td class="text-end">80% तक</td><td class="text-end">कम से कम 20% से एन्युटी (पेंशन)</td></tr></tbody></table></div>
+                    <p>चाहें तो पैसा तुरंत न निकालें — खाता 85 साल की उम्र तक चालू रख सकते हैं, और फ़ंड बढ़ता रहेगा। सरकारी कर्मचारियों के लिए पुराने नियम (60% एक साथ, 40% एन्युटी) ही लागू हैं; उनके लिए कैलकुलेटर में "पेंशन के लिए हिस्सा" 40% रखें।</p>
+                    <h2>एक उदाहरण से समझें</h2>
+                    <p>30 साल के राहुल हर महीने ₹5,000 NPS में डालते हैं और 60 तक डालते रहते हैं। 10% सालाना रिटर्न मानें तो:</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>हिसाब</th><th class="text-end">40% एन्युटी</th><th class="text-end">20% एन्युटी (नए नियम)</th></tr></thead><tbody><tr><td>आपने कुल जमा किया</td><td class="text-end">₹18,00,000</td><td class="text-end">₹18,00,000</td></tr><tr><td>60 पर कुल फ़ंड</td><td class="text-end">₹1,13,96,627</td><td class="text-end">₹1,13,96,627</td></tr><tr><td>एक साथ हाथ में</td><td class="text-end">₹68,37,976</td><td class="text-end">₹91,17,301</td></tr><tr><td>हर महीने पेंशन (6% एन्युटी दर)</td><td class="text-end">₹22,793</td><td class="text-end">₹11,397</td></tr></tbody></table></div>
+                    <p>यानी फ़ैसला आपके हाथ में है: ज़्यादा पैसा एक साथ चाहिए या ज़्यादा पक्की मासिक पेंशन। जिनके पास किराया, ब्याज या दूसरी आमदनी नहीं है, उनके लिए 40% या उससे ज़्यादा एन्युटी लेना ज़्यादा सुरक्षित रहता है।</p>
+                    <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-warning) !important">
+                        <div class="card-body"><p class="fw-semibold mb-1">देर से शुरू करने की क़ीमत</p><div class="mb-0">यही ₹5,000 महीना अगर 40 की उम्र से शुरू करें, तो 60 पर फ़ंड लगभग ₹38.3 लाख बनता है — 30 से शुरू करने के मुक़ाबले एक-तिहाई। 10 साल की देरी, फ़ंड लगभग तीन गुना कम।</div></div>
+                    </div>
+                    <h2>टैक्स में कितनी बचत</h2>
+                    <ul>
+                        <li><b>80CCD(1B):</b> पुरानी टैक्स व्यवस्था में 80C के ₹1.5 लाख के ऊपर ₹50,000 की अलग छूट सिर्फ़ NPS के लिए है। 30% टैक्स स्लैब वालों की इससे लगभग ₹15,600 सालाना बचत होती है।</li>
+                        <li><b>80CCD(2):</b> कंपनी आपकी तरफ़ से NPS में पैसा डाले तो वह नई टैक्स व्यवस्था में भी बेसिक सैलरी के 14% तक टैक्स-फ़्री है। HR से "कॉर्पोरेट NPS" के बारे में ज़रूर पूछें।</li>
+                        <li><b>निकासी पर:</b> 60 पर एक साथ निकाली रकम का 60% तक हिस्सा टैक्स-फ़्री है। हर महीने की पेंशन आपकी आमदनी में जुड़ती है और स्लैब के हिसाब से टैक्स लगता है।</li>
                     </ul>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 mb-4">परिचय : राष्ट्रीय पेंशन प्रणाली</h2>
-                    <p class="lead fs-6">राष्ट्रीय पेंशन प्रणाली (एनपीएस) एक सरकार समर्थित सेवानिवृत्ति बचत है
-                        भारत में योजना. यह एक स्वैच्छिक योजना है जो व्यक्तियों को अपनी सेवानिवृत्ति के लिए बचत करने की अनुमति देती है
-                        और सेवानिवृत्त होने के बाद नियमित आय प्राप्त करें। एक राष्ट्रीय पेंशन
-                        स्कीम निवेश कैलकुलेटर एक उपकरण है जो निवेशकों को उनके पास मौजूद धनराशि का अनुमान लगाने में मदद कर सकता है
-                        योजना के तहत बचत कर सकते हैं और तदनुसार अपने वित्त की योजना बना सकते हैं। एक उपकरण है जो निवेशकों की मदद कर सकता है
-                        उनके पीपीएफ निवेश पर रिटर्न का अनुमान लगाएं और उसके अनुसार अपने वित्त की योजना बनाएं।</p>
-                    <p class="lead fs-6">आज की तेज़-तर्रार दुनिया में, अपना वित्तीय भविष्य सुरक्षित करना अधिक महत्वपूर्ण है
-                        पहले से कहीं ज्यादा. राष्ट्रीय पेंशन प्रणाली (एनपीएस) एक बहुमुखी सेवानिवृत्ति बचत योजना है
-                        भारत में अपार लोकप्रियता हासिल की। चाहे आप सरकारी कर्मचारी हों या निजी क्षेत्र के
-                        कर्मचारी, एनपीएस आपकी सेवानिवृत्ति के लिए योजना बनाने का एक व्यवस्थित और कुशल तरीका प्रदान करता है।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h5 class="text-danger my-3">कुछ लोकप्रिय निवेश कैलकुलेटर आज़माएँ</h5>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-mssc.webp" class="img-fluid d-block mx-auto"
-                                    alt="Mahila Samman Savings Certificate / MSSC"
-                                    title="Mahila Samman Savings Certificate / MSSC" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">एमएसएससी कैलकुलेटर</h3>
-                                    <a href="mahila-samman-savings-certificate-mssc-calculator"
-                                        title="Mahila Samman Savings Certificate / MSSC कैलकुलेटर"
-                                        class="stretched-link shadow-none lead fs-6">महिला सम्मान बचत
-                                        प्रमाण पत्र</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-mis.webp" class="img-fluid d-block mx-auto"
-                                    alt="Post Office Monthly Income Scheme / MIS"
-                                    title="Post Office Monthly Income Scheme / MIS" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">एमआईएस कैलकुलेटर</h3>
-                                    <a href="post-office-monthly-income-scheme-mis-calculator"
-                                        class="stretched-link shadow-none lead fs-6"
-                                        title="Post Office Monthly Income Scheme / MIS कैलकुलेटर">डाकघर मासिक
-                                        आय योजना</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-td.webp" class="img-fluid d-block mx-auto"
-                                    alt="Post Office Time Deposit / TD" title="Post Office Time Deposit / TD"
-                                    width="105" height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">टीडी कैलकुलेटर</h3>
-                                    <!-- <p class="card-text mb-2">Post Office Time Deposit</p> -->
-                                    <a href="post-office-time-deposit-td-calculator"
-                                        class="stretched-link shadow-none lead fs-6"
-                                        title="Post Office Time Deposit / TD कैलकुलेटर">डाकघर सावधि जमा
-                                        स्कीम</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    <h2>स्कीम कैसे चुनें</h2>
+                    <p>खाता खोलते समय "ऑटो चॉइस" चुनें तो उम्र बढ़ने के साथ इक्विटी का हिस्सा अपने-आप घटता जाता है — ज़्यादातर लोगों के लिए यही आसान रास्ता है। "एक्टिव चॉइस" में आप ख़ुद तय करते हैं कि कितना इक्विटी (E), कॉर्पोरेट बॉन्ड (C) और सरकारी बॉन्ड (G) में जाए; 50 की उम्र तक इक्विटी 75% तक रख सकते हैं।</p>
+                    <h2>ये कैलकुलेटर भी काम आएँगे</h2>
+                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/apy-calculator">अटल पेंशन योजना कैलकुलेटर</a><a class="ng-chip" href="/hi/ppf-calculator">PPF कैलकुलेटर</a><a class="ng-chip" href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/swp-calculator-online">SWP कैलकुलेटर</a><a class="ng-chip" href="/hi/senior-citizens-savings-scheme-scss-calculator">SCSS कैलकुलेटर</a><a class="ng-chip" href="/hi/income-tax-calculator">इनकम टैक्स कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
+
+                    <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
+                    <h3>₹5,000 महीने NPS में डालूँ तो 60 पर कितना मिलेगा?</h3>
+                    <p>30 की उम्र से शुरू करें और 10% सालाना रिटर्न मानें तो 60 पर लगभग ₹1.14 करोड़ का फ़ंड बनता है। 40% एन्युटी लें तो लगभग ₹68 लाख एक साथ और ₹22,800 के आसपास मासिक पेंशन।</p>
+                    <h3>नए नियमों में NPS से कितना पैसा एक साथ निकाल सकते हैं?</h3>
+                    <p>दिसंबर 2025 से ग़ैर-सरकारी सदस्य ₹12 लाख से बड़े फ़ंड का 80% तक एक साथ ले सकते हैं, कम से कम 20% से एन्युटी लेनी होती है। ₹8 लाख तक का पूरा फ़ंड एक साथ, और ₹8–12 लाख के फ़ंड पर ₹6 लाख तक एक साथ मिलता है।</p>
+                    <h3>क्या 60 से पहले NPS से पैसा निकाल सकते हैं?</h3>
+                    <p>खाता 3 साल पुराना हो जाए तो बच्चों की पढ़ाई, शादी, घर ख़रीदने या गंभीर बीमारी जैसे कामों के लिए अपने योगदान का एक हिस्सा (आम तौर पर 25% तक) आंशिक रूप से निकाल सकते हैं। पूरी तरह समय से पहले बाहर निकलने पर फ़ंड का बड़ा हिस्सा एन्युटी में लगाना पड़ता है।</p>
+                    <h3>NPS में रिटर्न कितना मिलता है?</h3>
+                    <p>रिटर्न तय नहीं है, यह आपकी स्कीम पर निर्भर है। इक्विटी और बॉन्ड मिलाकर लंबे समय में NPS का औसत 9–11% के आसपास रहा है। कैलकुलेटर में 9–10% मानकर चलना समझदारी है।</p>
+                    <h3>NPS बेहतर है या PPF?</h3>
+                    <p>PPF में ब्याज पक्का (अभी 7.1%) और पूरी रकम टैक्स-फ़्री है, पर हर साल ₹1.5 लाख की सीमा है। NPS में रिटर्न बाज़ार से जुड़ा और आम तौर पर ज़्यादा है, ऊपर से ₹50,000 की अलग छूट मिलती है, पर पैसा 60 तक बंद रहता है और पेंशन पर टैक्स है। बहुत से लोग दोनों रखते हैं।</p>
+                    <h3>NPS खाता कैसे खोलें?</h3>
+                    <p>eNPS वेबसाइट या बैंक की नेट बैंकिंग से PAN और आधार के साथ 15–20 मिनट में खाता खुल जाता है। बैंक शाखा या पोस्ट ऑफ़िस में फ़ॉर्म भरकर भी खोल सकते हैं।</p>
+                    <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>
         </div>
     </section>
-    <!-- <section id="toc">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-4">Table of Contents</h2>
-
-                    <p class="lead fs-6">What is NPS (National Pension System)?</p>
-                    <p>- Understanding the Basics</p>
-                    <p>- Purpose and Objectives of NPS</p>
-
-                    <p class="lead fs-6">How to Open an NPS Account</p>
-                    <p>- Step-by-Step Guide to Opening an NPS Account</p>
-                    <p>- Eligibility Criteria</p>
-
-                    <p class="lead fs-6">NPS Scheme Explained</p>
-                    <p>- Investment Options</p>
-                    <p>- Fund Managers</p>
-                    <p>- Contribution Tiers (Tier 1 and Tier 2)</p>
-
-                    <p class="lead fs-6">Investing in NPS</p>
-                    <p>- Contribution Amount</p>
-                    <p>- Choosing an Investment Plan</p>
-                    <p>- NPS for Government Employees</p>
-
-                    <p class="lead fs-6">Tax Benefits of NPS</p>
-                    - Section 80CCD Deductions<p></p>
-                    - Exempt-Exempt-Tax (EET) Regime<p></p>
-
-                    <p class="lead fs-6">Understanding NPS: How It Works</p>
-                    <p>- Benefits of NPS</p>
-                    <p>- Investment Value Calculation</p>
-                    <p>- Current Yearly Interest Rate</p>
-                    <p>- Corpus and Maturity Value</p>
-                    <p>- Maturity Period and Duration</p>
-                    <p>- Age Limit for NPS</p>
-
-                    <p class="lead fs-6">Required Documents and Eligibility</p>
-                    <p>- Documents Needed to Open an NPS Account</p>
-                    <p></p>- Eligibility Criteria</p>
-
-                    <p class="lead fs-6">List of Institutions/Banks Supporting NPS</p>
-                    <p>- Where You Can Open an NPS Account</p>
-
-                    <p class="lead fs-6">Managing Your NPS Account</p>
-                    <p>- Checking NPS Balance</p>
-                    <p>- Making Payments (Online and Offline)</p>
-                    <p>- Withdrawal Rules</p>
-                    <p>- Closure Rules</p>
-
-                    <p class="lead fs-6">Now, let's dive into the details of each section.</p>
-                </div>
-            </div>
-        </div>
-    </section> -->
-    <section id="eligibility">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">एनपीएस का समर्थन करने वाले संस्थानों/बैंकों की सूची</h2>
-                    <p class="lead fs-6">आप अधिकृत संस्थानों और बैंकों में एनपीएस खाता खोल सकते हैं। कुछ के
-                        प्रमुख लोगों में शामिल हैं:</p>
-                    <div class="card mb-3">
-                        <div class="card-body">
-                            <table class="table lead fs-6">
-                                <thead>
-                                    <tr>
-                                        <th scope="col" colspan="2">Supporting Institutions / Banks</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>State Bank of India (SBI)</td>
-                                    </tr>
-                                    <tr>
-                                        <td>ICICI Bank</td>
-                                    </tr>
-                                    <tr>
-                                        <td>HDFC Bank</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Axis Bank</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Kotak Mahindra Bank</td>
-                                    </tr>
-                                    <tr>
-                                        <td>LIC Housing Finance</td>
-                                    </tr>
-                                    <tr>
-                                        <td colspan="2">UTI Retirement Solutions</td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="card border-0">
-                        <div class="card-body p-5">
-                            <img class="img-fluid" loading="lazy" src="../national-pension-system-nps-calculator.svg"
-                                alt="National Pension System (NPS) कैलकुलेटर"
-                                title="National Pension System (NPS) कैलकुलेटर">
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h5 class="text-danger mb-3">Try other Investment कैलकुलेटर for Retirement</h5>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/pension-plan.webp" class="img-fluid d-block mx-auto"
-                                    alt="Atal Pension Yojana / APY कैलकुलेटर"
-                                    title="Atal Pension Yojana / APY कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">APY कैलकुलेटर</h3>
-                                    <a href="apy-calculator"
-                                        class="stretched-link shadow-none lead fs-6">Atal
-                                        Pension Yojana</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-scss.webp" class="img-fluid d-block mx-auto"
-                                    alt="Senior Citizens Savings Scheme / SCSS कैलकुलेटर"
-                                    title="Senior Citizens Savings Scheme / SCSS कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 mb-0">SCSS कैलकुलेटर</h3>
-                                    <a href="senior-citizens-savings-scheme-scss-calculator"
-                                        class="stretched-link shadow-none lead fs-6"
-                                        title="Senior Citizens Savings Scheme / SCSS कैलकुलेटर">Senior Citizens
-                                        Savings Scheme</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/pension-plan.webp" class="img-fluid d-block mx-auto"
-                                    alt="Public Provident Fund Deposit / PPF कैलकुलेटर"
-                                    title="Public Provident Fund Deposit / PPF कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">PPF कैलकुलेटर</h3>
-                                    <a href="ppf-calculator"
-                                        class="stretched-link shadow-none lead fs-6">Public Provident Fund</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">एनपीएस को समझना: यह कैसे काम करता है</h2>
-                    <p class="lead fs-6"><strong>एनपीएस के लाभ:</strong>एनपीएस एक सेवानिवृत्ति कोष प्रदान करता है जो कर सकता है
-                        अपने वित्तीय भविष्य को सुरक्षित करने के लिए उपयोग करें। यह लचीलापन, निवेश का विकल्प आदि प्रदान करता है
-                        पोर्टेबिलिटी.</p>
-                    <p class="lead fs-6"><strong>निवेश मूल्य गणना:</strong>आपका एनपीएस निवेश मूल्य
-                        किए गए योगदान, चुने गए निवेश फंडों के प्रदर्शन और पर निर्भर करता है
-                        निवेश की अवधि.</p>
-                    <p class="lead fs-6"><strong>वर्तमान वार्षिक ब्याज दर:</strong>एनपीएस ब्याज दर अलग-अलग होती है
-                        आपके चुने हुए निवेश फंड के प्रदर्शन के आधार पर। यह स्थिर नहीं है और इसमें उतार-चढ़ाव हो सकता है।</p>
-                    <p class="lead fs-6"><strong>कॉर्पस और परिपक्वता मूल्य: </strong>आपका एनपीएस कॉर्पस कुल है
-                        समय के साथ आपके खाते में जमा हुई राशि. परिपक्वता पर आप इसका एक हिस्सा निकाल सकते हैं
-                        एकमुश्त राशि, और शेष राशि का उपयोग वार्षिकी खरीदने के लिए किया जाता है।</p>
-                    <p class="lead fs-6"><strong>परिपक्वता अवधि और अवधि:</strong>एनपीएस में लॉक-इन अवधि होती है, और
-                        60 वर्ष की आयु के बाद ही निकासी की अनुमति है, यह सुनिश्चित करते हुए कि धन का उपयोग किया जा रहा है
-                        सेवानिवृत्ति.</p>
-                    <p class="lead fs-6"><strong>एनपीएस के लिए आयु सीमा: </strong>एनपीएस को अधिक उम्र के व्यक्ति खोल सकते हैं
-                        18 से 65 वर्ष के बीच, इसे व्यापक श्रेणी के लोगों के लिए सुलभ बनाना।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">आवश्यक दस्तावेज़ एवं पात्रता</h2>
-                    <p class="lead fs-6">एनपीएस खाता खोलने के लिए आपको निम्नलिखित दस्तावेजों की आवश्यकता होगी:</p>
-                    <div class="card">
-                        <div class="card-body">
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">पासपोर्ट आकार की तस्वीरें</li>
-                                <li class="list-group-item">पहचान का प्रमाण (आधार कार्ड, पासपोर्ट, पैन कार्ड, आदि)
-                                </li>
-                                <li class="list-group-item">पते का प्रमाण (पासपोर्ट, उपयोगिता बिल, बैंक विवरण,
-                                    आदि)</li>
-                                <li class="list-group-item">जन्मतिथि का प्रमाण (जन्म प्रमाण पत्र, स्कूल
-                                    प्रमाणपत्र, पासपोर्ट, आदि)</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <h2 class="h4 my-3">पात्रता मानदंड में शामिल हैं:</h2>
-                    <div class="card">
-                        <div class="card-body">
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">भारत का निवासी होना</li>
-                                <li class="list-group-item">आयु 18 से 65 वर्ष के बीच</li>
-                                <li class="list-group-item">दूसरा एनपीएस खाता नहीं होना</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="mt-5" id="What">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-4">एनपीएस (राष्ट्रीय पेंशन प्रणाली) क्या है?</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6"><strong>राष्ट्रीय पेंशन प्रणाली (एनपीएस)</strong>एक स्वैच्छिक, दीर्घकालिक है
-                        भारत सरकार द्वारा स्थापित सेवानिवृत्ति बचत योजना। इसे उपलब्ध कराने के लिए डिज़ाइन किया गया है
-                        सेवानिवृत्ति के दौरान वित्तीय सुरक्षा। एनपीएस व्यक्तियों को नियमित रूप से योगदान करने की अनुमति देता है
-                        सेवानिवृत्ति खाता, जिसे रिटर्न उत्पन्न करने के लिए विभिन्न वित्तीय साधनों में निवेश किया जाता है
-                        समय के साथ.</p>
-                    <p class="lead fs-6">एनपीएस के मुख्य उद्देश्य हैं:</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="card">
-                        <div class="card-body">
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">सेवानिवृत्ति के लिए नियमित बचत का अवसर प्रदान करें।
-                                </li>
-                                <li class="list-group-item">लंबी अवधि में उचित रिटर्न उत्पन्न करें।</li>
-                                <li class="list-group-item">एक पेंशन कोष बनाएं जिसका उपयोग खरीदारी के लिए किया जा सके
-                                    सेवानिवृत्ति पर वार्षिकी.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-4">एनपीएस योजना की व्याख्या</h2>
-                    <p class="lead fs-6">एनपीएस योजना निवेश विकल्पों के मामले में लचीलापन प्रदान करती है। ग्राहकों
-                        निम्नलिखित में से चुन सकते हैं:</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6"><strong>इक्विटी फंड: </strong> <br/>मुख्य रूप से इक्विटी और ऑफर में निवेश करता है
-                        उच्च रिटर्न की संभावना.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6"><strong>कॉर्पोरेट बॉन्ड फंड: </strong><br/>निश्चित आय में निवेश करता है
-                        कॉरपोरेट्स द्वारा जारी प्रतिभूतियाँ।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6"><strong>सरकारी प्रतिभूति कोष: </strong><br />सरकार में निवेश करता है
-                        बांड और प्रतिभूतियां, अपेक्षाकृत कम जोखिम वाला विकल्प प्रदान करते हैं।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6"><strong>वैकल्पिक निवेश कोष: </strong><br />विकल्प में निवेश करता है
-                        रियल एस्टेट और बुनियादी ढांचे जैसी संपत्ति।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <p class="lead fs-6">आप अपनी निवेश यात्रा के दौरान इन फंडों के बीच स्विच कर सकते हैं, जिससे आपको अनुमति मिलती है
-                        अपने पोर्टफोलियो को बदलते वित्तीय लक्ष्यों और बाजार स्थितियों के अनुरूप ढालने के लिए।</p>
-                    <p class="lead fs-6">एनपीएस आपके पसंदीदा फंड मैनेजर को चुनने का विकल्प भी प्रदान करता है, जो ऐसा करेगा
-                        अपनी चुनी हुई निवेश योजना और जोखिम प्रोफ़ाइल के आधार पर अपने निवेश का प्रबंधन करें।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section class="mt-5" id="how">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-4">एनपीएस खाता कैसे खोलें</h2>
-                    <p class="lead fs-6">एनपीएस खाता खोलना एक सीधी प्रक्रिया है। यहां चरण-दर-चरण है
-                        आरंभ करने में आपकी सहायता के लिए मार्गदर्शिका:</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6"><strong>अपना एनपीएस खाता प्रकार चुनें</strong> - एनपीएस दो प्रकार के खाता प्रदान करता है:
-                        टियर 1 और टियर 2. टियर 1 सभी एनपीएस ग्राहकों के लिए अनिवार्य है, जबकि टियर 2 वैकल्पिक है और
-                        अधिक लचीली निकासी की अनुमति देता है।</p>
-                    <p class="lead fs-6"><strong>अपना एनपीएस फंड मैनेजर और निवेश योजना चुनें</strong>- आप चुन सकते हैं
-                        अपनी जोखिम सहनशीलता के आधार पर विभिन्न फंड प्रबंधकों और निवेश योजनाओं में से चयन करें
-                        वित्तीय लक्ष्य.</p>
-                    <p class="lead fs-6"><strong>आवश्यक दस्तावेज़ प्रदान करें</strong>- आपको दस्तावेज़ जमा करने होंगे
-                        जैसे कि पहचान का प्रमाण, पता और जन्मतिथि, साथ ही एक हालिया तस्वीर।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6"><strong>एनपीएस पंजीकरण फॉर्म भरें</strong>- एनपीएस भरें
-                        पंजीकरण फॉर्म, जिसे अधिकृत सेवा प्रदाताओं से या ऑनलाइन प्राप्त किया जा सकता है।</p>
-                    <p class="lead fs-6"><strong>अपना प्रारंभिक योगदान करें</strong>- प्रारंभिक योगदान दें
-                        आपके एनपीएस खाते में, जो आपके चुने हुए फंड मैनेजर और योजना के आधार पर भिन्न हो सकता है।</p>
-                    <p class="lead fs-6"><strong>अपना PRAN (स्थायी सेवानिवृत्ति खाता संख्या) प्राप्त करें</strong>- एक बार
-                        आपका खाता खुल गया है, आपको एक PRAN प्राप्त होगा, जो एक विशिष्ट पहचान संख्या है
-                        आपका एनपीएस खाता.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-4">एनपीएस में निवेश</h2>
-                    <h3 class="h6 mb-3">एनपीएस में निवेश करने के लिए आपको अपने खाते में नियमित योगदान करना होगा।
-                        यहां बताया गया है कि यह कैसे काम करता है:</h3>
-                    <p class="lead fs-6"><strong>योगदान राशि: </strong><br />न्यूनतम योगदान राशि
-                        टियर 1 एनपीएस खातों के लिए रु. 500 प्रति माह या रु. 6,000 प्रति वर्ष. टियर 2 खातों के लिए, यह
-                        फंड मैनेजर के आधार पर भिन्न होता है।</p>
-                    <p class="lead fs-6"><strong>निवेश योजना चुनना: </strong><br />निवेश का चयन करें
-                        ऐसी योजना बनाएं जो आपकी जोखिम सहनशीलता और वित्तीय लक्ष्यों के अनुकूल हो। आप अपनी निवेश योजना बदल सकते हैं और
-                        जरूरत पड़ने पर फंड मैनेजर।</p>
-                    <p class="lead fs-6"><strong>सरकारी कर्मचारियों के लिए एनपीएस: </strong><br />सरकारी कर्मचारी
-                        एनपीएस के तहत कुछ लाभ प्राप्त करें, जैसे कि अपने वेतन से अनिवार्य योगदान करना
-                        इस समूह के बीच एक लोकप्रिय विकल्प।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="card border-0">
-                        <div class="card-body px-5">
-                            <img class="img-fluid" loading="lazy" src="../national-pension-system-calculator-nivesguru.svg"
-                                alt="National Pension System कैलकुलेटर by Nivesguru"
-                                title="National Pension System कैलकुलेटर by Nivesguru">
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h5 class="text-danger mb-3">निवेश के लिए अन्य कैलकुलेटर आज़माएं</h5>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/sip-calculator.webp" class="img-fluid d-block mx-auto"
-                                    alt="Systematic Investments Plan Return कैलकुलेटर" title="Systematic Investments Plan Return
-                                    कैलकुलेटर" width="105" height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-1">एसआईपी कैलकुलेटर</h3>
-                                    <a href="systematic-investment-plan-sip-return-calculator"
-                                        class="stretched-link shadow-none lead fs-6">व्यवस्थित निवेश योजना रिटर्न
-                                        कैलकुलेटर</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/inflation-calculator.webp" class="img-fluid d-block mx-auto"
-                                    alt="Inflation कैलकुलेटर for India by Nivesguru"
-                                    title="Inflation कैलकुलेटर for India by Nivesguru" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 mb-2">मुद्रास्फीति कैलकुलेटर</h3>
-                                    <a href="inflation-calculator-india"
-                                        class="stretched-link shadow-none lead fs-6">भारत के लिए मुद्रास्फीति कैलकुलेटर</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/compound-interest-calculator.webp" class="img-fluid d-block mx-auto"
-                                    alt="Compound Interest कैलकुलेटर Investment कैलकुलेटर"
-                                    title="Compound Interest कैलकुलेटर Financial कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">ब्याज कैलक्यूलेटर</h3>
-                                    <a href="compound-interest-calculator"
-                                        class="stretched-link shadow-none lead fs-6">चक्रवृद्धि ब्याज कैलकुलेटर</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-4">अपने एनपीएस खाते का प्रबंधन</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6"><strong>एनपीएस बैलेंस चेक करना: </strong>आप अपना एनपीएस बैलेंस ऑनलाइन चेक कर सकते हैं
-                        आधिकारिक एनपीएस वेबसाइट के माध्यम से या अपने सेवा प्रदाता से संपर्क करके।</p>
-                    <p class="lead fs-6"><strong>भुगतान करना (ऑनलाइन और ऑफलाइन):</strong>एनपीएस योगदान कर सकते हैं
-                        एनपीएस वेबसाइट के माध्यम से ऑनलाइन या निर्दिष्ट सेवा बिंदुओं पर ऑफ़लाइन किया जा सकता है।</p>
-                    <p class="lead fs-6"><strong>बंद करने के नियम:</strong>एनपीएस खाते कुछ निश्चित शर्तों के तहत बंद किए जा सकते हैं
-                        परिस्थितियाँ, जैसे कि 60 वर्ष की आयु तक पहुँचने पर या ग्राहक की मृत्यु पर।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6"><strong>निकासी नियम: </strong>एनपीएस के तहत आंशिक निकासी की अनुमति है
-                        विशिष्ट स्थितियाँ, जैसे शिक्षा, विवाह, या चिकित्सा आपात स्थिति के लिए। हालाँकि, ए
-                        महत्वपूर्ण हिस्से का उपयोग सेवानिवृत्ति पर वार्षिकी खरीद के लिए किया जाना चाहिए।</p>
-                    <p class="lead fs-6"><strong>अस्वीकरण : </strong>यह लेख सामान्य जानकारी प्रदान करता है
-                        राष्ट्रीय पेंशन प्रणाली और सुकन्या समृद्धि योजना। कृपया किसी वित्तीय सलाहकार से परामर्श लें
-                        विशिष्ट विवरण और अपडेट के लिए एनपीएस और एसएसवाई की आधिकारिक वेबसाइट पर जाएं।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-3">नेशनल पेंशन सिस्टम (एनपीएस) कैलकुलेटर कैसे काम करता है?</h2>
-                    <p class="lead fs-6">राष्ट्रीय पेंशन प्रणाली निवेश कैलकुलेटर एक सरल उपकरण है जिसकी आवश्यकता होती है
-                        दो मुख्य इनपुटों को ध्यान में रखें: निवेश की गई धनराशि और रिटर्न की अपेक्षित दर।
-                        इन इनपुट के आधार पर, कैलकुलेटर अनुमान लगाता है कि कुल कितनी धनराशि बचाई जा सकती है
-                        निवेश अवधि की समाप्ति. एनपीएस में बचाई गई कुल धनराशि की गणना करने के लिए
-                        खाते में, कैलकुलेटर एक सूत्र का उपयोग करता है जो निवेश राशि को ध्यान में रखता है
-                        रिटर्न की अपेक्षित दर, और निवेश अवधि।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="why">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-3 col-md-4 col-12">
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="fixed-deposit-fd-calculator"><span class="fs-5">🪙</span> FD कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="sb-calculator"><span class="fs-5">🪙</span> SB
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="rd-calculator"><span class="fs-5">🪙</span> RD
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="sukanya-samriddhi-yojana-ssy-calculator"><span class="fs-5">🪙</span> SSY
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="ppf-calculator"><span class="fs-5">🪙</span> PPF
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="apy-calculator"><span class="fs-5">🪙</span> APY
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator"><span
-                                    class="fs-5">🪙</span> PMJJBY
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="pradhan-mantri-suraksha-bima-yojana-pmsby-calculator"><span class="fs-5">🪙</span>
-                                PMSBY
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="kvp-calculator"><span class="fs-5">🪙</span> KVP
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="national-savings-certificate-nsc-calculator"><span class="fs-5">🪙</span> NSC
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="sgb-calculator"><span class="fs-5">🪙</span> SGB
-                                कैलकुलेटर</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-lg-9 col-md-8 col-12">
-                    <h2 class="h4 my-4">राष्ट्रीय पेंशन प्रणाली (एनपीएस) कैलकुलेटर का उपयोग क्यों करें?</h2>
-                    <p class="lead fs-6"><strong>बचाए गए धन की कुल राशि का अनुमान लगाना: </strong>का उपयोग करके
-                        राष्ट्रीय पेंशन प्रणाली निवेश कैलकुलेटर, निवेशक धन की कुल राशि का अनुमान लगा सकते हैं
-                        वे अपने निवेश के दौरान बचत कर सकते हैं।</p>
-                    <p class="lead fs-6"><strong>रिटर्न की अपेक्षित दर के प्रभाव को समझना:</strong>द
-                        रिटर्न की अपेक्षित दर एनपीएस में अर्जित धन की मात्रा पर महत्वपूर्ण प्रभाव डाल सकती है
-                        खाता। राष्ट्रीय पेंशन योजना निवेश कैलकुलेटर का उपयोग करके, निवेशक यह निर्धारित कर सकते हैं
-                        उनकी बचत पर रिटर्न की विभिन्न अपेक्षित दरों का प्रभाव।</p>
-                    <p class="lead fs-6"><strong>सेवानिवृत्ति के लिए योजना बनाना:</strong>राष्ट्रीय पेंशन प्रणाली का उपयोग करके
-                        निवेश कैलकुलेटर, निवेशक अपनी सेवानिवृत्ति की योजना बना सकते हैं और सुनिश्चित कर सकते हैं कि उनके पास है
-                        सेवानिवृत्त होने के बाद उनकी जीवनशैली को सहारा देने के लिए पर्याप्त धनराशि उपलब्ध है।</p>
-                    <p class="lead fs-6"><strong>सही निवेश विकल्प चुनना:</strong>राष्ट्रीय पेंशन
-                        सिस्टम विभिन्न निवेश विकल्प प्रदान करता है जिन्हें निवेशक चुन सकते हैं। एक राष्ट्रीय का उपयोग करके
-                        पेंशन प्रणाली निवेश कैलकुलेटर, निवेशक विभिन्न द्वारा दिए गए रिटर्न की तुलना कर सकते हैं
-                        निवेश विकल्प चुनें और वह चुनें जो उनके वित्तीय लक्ष्यों के लिए सबसे उपयुक्त हो।</p>
-                    <p class="lead fs-6"><strong>कर लाभ का लाभ लेनाः</strong>राष्ट्रीय पेंशन प्रणाली
-                        आयकर अधिनियम की धारा 80सी और धारा 80सीसीडी(1बी) के तहत कर लाभ प्रदान करता है, जो अनुमति देता है
-                        निवेशकों को योजना में निवेश की गई राशि पर कटौती का दावा करना होगा। राष्ट्रीय पेंशन का उपयोग करके
-                        सिस्टम निवेश कैलकुलेटर, निवेशक यह सुनिश्चित कर सकते हैं कि वे इन करों का पूरा लाभ उठाएँ
-                        लाभ.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="formula">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-9 col-md-6 col-12">
-                    <h2 class="h4 my-3">राष्ट्रीय पेंशन प्रणाली निवेश की परिपक्वता राशि की गणना का उपयोग करके की जाती है
-                        निम्नलिखित सूत्र:</h2>
-                    <p class="lead fs-6">
-                        एम = पी एक्स ((1 + आर/100)^एन - 1) / (1 - (1 + आर/100)^-12)
-                        <br>कहाँ:
-                        <br>ए = परिपक्वता राशि
-                        <br>पी = मूल राशि (निवेश राशि)
-                        <br>r = ब्याज दर (दशमलव में)
-                        <br>n = कंपाउंडिंग आवृत्ति (वार्षिक, अर्ध-वार्षिक, त्रैमासिक, या मासिक)
-                        <br>t = निवेश की अवधि (वर्षों में)
-                    </p>
-                    <div class="my-4">
-                        <a href="#calculator" title="National Pension System (NPS) कैलकुलेटर"
-                            class="btn btn-outline-primary rounded-pill shadow-none px-5">NPS Calulator</a>
-                    </div>
-                </div>
-                <div class="col-lg-3 col-md-6 col-12">
-                    <img loading="lazy" decoding="async" src="../nivesguru-investment-calculator-nps.svg" width="300" height="300"
-                        alt="nivesguru investment कैलकुलेटर nps">
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h5 class="text-danger my-3">Try some popular Investment कैलकुलेटर</h5>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-mssc.webp" class="img-fluid d-block mx-auto"
-                                    alt="Mahila Samman Savings Certificate / MSSC"
-                                    title="Mahila Samman Savings Certificate / MSSC" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">MSSC कैलकुलेटर</h3>
-                                    <a href="mahila-samman-savings-certificate-mssc-calculator"
-                                        title="Mahila Samman Savings Certificate / MSSC कैलकुलेटर"
-                                        class="stretched-link shadow-none lead fs-6">Mahila Samman Savings
-                                        Certificate</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-mis.webp" class="img-fluid d-block mx-auto"
-                                    alt="Post Office Monthly Income Scheme / MIS"
-                                    title="Post Office Monthly Income Scheme / MIS" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">MIS कैलकुलेटर</h3>
-                                    <a href="post-office-monthly-income-scheme-mis-calculator"
-                                        class="stretched-link shadow-none lead fs-6"
-                                        title="Post Office Monthly Income Scheme / MIS कैलकुलेटर">Post Office Monthly
-                                        Income Scheme</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-td.webp" class="img-fluid d-block mx-auto"
-                                    alt="Post Office Time Deposit / TD" title="Post Office Time Deposit / TD"
-                                    width="105" height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">TD कैलकुलेटर</h3>
-                                    <a href="post-office-time-deposit-td-calculator"
-                                        class="stretched-link shadow-none lead fs-6"
-                                        title="Post Office Time Deposit / TD कैलकुलेटर">Post Office Time Deposit
-                                        Scheme</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h5 class="text-danger my-3">Try other Investment कैलकुलेटर for Retirement</h5>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/pension-plan.webp" class="img-fluid d-block mx-auto" alt="Atal Pension Yojana / APY कैलकुलेटर" title="Atal Pension Yojana / APY कैलकुलेटर" width="105" height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">APY कैलकुलेटर</h3>
-                                    <a href="apy-calculator" class="stretched-link shadow-none lead fs-6">Atal
-                                        Pension Yojana</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-scss.webp" class="img-fluid d-block mx-auto" alt="Senior Citizens Savings Scheme / SCSS कैलकुलेटर" title="Senior Citizens Savings Scheme / SCSS कैलकुलेटर" width="105" height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 mb-0">SCSS कैलकुलेटर</h3>
-                                    <a href="senior-citizens-savings-scheme-scss-calculator" class="stretched-link shadow-none lead fs-6" title="Senior Citizens Savings Scheme / SCSS कैलकुलेटर">Senior Citizens
-                                        Savings Scheme</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/pension-plan.webp" class="img-fluid d-block mx-auto" alt="National Pension System / NPS कैलकुलेटर" title="National Pension System / NPS कैलकुलेटर" width="105" height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">NPS कैलकुलेटर</h3>
-                                    <a href="national-pension-system-nps-calculator" class="stretched-link shadow-none lead fs-6">National Pension System</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="tax-benifit">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-4">एनपीएस/राष्ट्रीय पेंशन प्रणाली के कर लाभ</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6">एनपीएस सेवानिवृत्ति बचत को प्रोत्साहित करने के लिए आकर्षक कर लाभ प्रदान करता है:</p>
-                    <p class="lead fs-6"><strong>धारा 80सीसीडी कटौती: </strong>के तहत आप कटौती का दावा कर सकते हैं
-                        आपके एनपीएस खाते में किए गए योगदान के लिए आयकर अधिनियम की धारा 80सीसीडी, अधिकतम एक
-                        निर्दिष्ट सीमा.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p class="lead fs-6"><strong>छूट-छूट-कर (ईईटी) व्यवस्था: </strong>जबकि योगदान और
-                        रिटर्न कर-मुक्त हैं, निकासी कर योग्य हैं। हालाँकि, आप अपने कोष के एक हिस्से का उपयोग कर सकते हैं
-                        एक वार्षिकी खरीदने के लिए, जो नियमित आय प्रदान करती है और कराधान के अधीन भी है।</p>
-                </div>
-                <div class="col-12">
-                    <p class="lead fs-6">आयकर कटौती पर कोई भी भारतीय नागरिक भारी कर लाभ प्राप्त कर सकता है
-                        एनपीएस/राष्ट्रीय पेंशन प्रणाली के साथ। धारा 80CCD (1), 80CCD (2) और 80CCD (1B) के तहत ₹2 लाख तक
-                        जिन्होंने एनपीएस/राष्ट्रीय पेंशन प्रणाली के लिए सदस्यता ली है। 80CCD(1) में ग्राहक दावा कर सकता है
-                        एक वित्तीय वर्ष में अधिकतम कटौती ₹1.5 लाख तक। u/s 80CCD (1B) के जरिए भी बचत कर सकते हैं
-                        आपके आयकर पर अतिरिक्त ₹50,000, आप मूल वेतन की ओर से 10% छूट का दावा भी कर सकते हैं
-                        धारा 80सीसीडी (2) के तहत। इसके अलावा एनपीएस में आप बिना किसी आयकर कटौती के परिपक्वता राशि का आनंद ले सकते हैं,
-                        यह आयकर अधिनियम से पूरी तरह छूट प्राप्त है। 1961. लेकिन सेवानिवृत्ति के बाद आपको वार्षिकी राशि प्राप्त होगी
-                        आयकर ब्रैकेट के अंतर्गत आता है।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="conclusion">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-4">निष्कर्ष</h2>
-                    <p class="lead fs-6">राष्ट्रीय पेंशन प्रणाली निवेश कैलकुलेटर निवेशकों के लिए एक उपयोगी उपकरण है
-                        अपनी सेवानिवृत्ति के लिए बचत करना चाह रहे हैं। राष्ट्रीय पेंशन प्रणाली निवेश कैलकुलेटर का उपयोग करके,
-                        निवेशक अनुमान लगा सकते हैं कि वे कितना पैसा बचा सकते हैं,
-                        उनके निवेश के बारे में जानकारीपूर्ण निर्णय लें और उनकी सेवानिवृत्ति के लिए योजना बनाएं। चाहे आप हों
-                        एक निवेशक जो आपकी सेवानिवृत्ति के लिए बचत करना चाहता है या कोई एनपीएस में निवेश करने में रुचि रखता है
-                        राष्ट्रीय पेंशन प्रणाली निवेश कैलकुलेटर
-                        आपको अपने वित्तीय लक्ष्य हासिल करने में मदद मिल सकती है. तो यदि आप अपना निवेश शुरू करने के लिए तैयार हैं
-                        सेवानिवृत्ति, आज ही राष्ट्रीय पेंशन प्रणाली निवेश कैलकुलेटर का उपयोग शुरू करें!
-                    </p>
-                    <p class="lead fs-6">राष्ट्रीय पेंशन प्रणाली (एनपीएस) आपकी सुरक्षा के लिए एक शक्तिशाली उपकरण है
-                        वित्तीय भविष्य और अपने सेवानिवृत्ति लक्ष्यों को प्राप्त करना। चाहे आप सरकारी कर्मचारी हों या
-                        निजी क्षेत्र के श्रमिकों के लिए, एनपीएस लचीलापन, कर लाभ और निवेश विकल्पों की एक श्रृंखला प्रदान करता है
-                        आपकी आवश्यकताओं के अनुरूप. याद रखें, एनपीएस एक दीर्घकालिक प्रतिबद्धता है, और जितनी जल्दी आप शुरू करेंगे
-                        ग्रेटर
-                        आपका सेवानिवृत्ति कोष होगा. तो, अपने भविष्य को सुरक्षित करने और खोलने की दिशा में पहला कदम उठाएं
-                        आज आपका एनपीएस खाता। नेशनल पेंशन को धन्यवाद, आपके सेवानिवृत्ति के सपने पहुंच के भीतर हैं
-                        सिस्टम.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="faqs">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-4">अक्सर पूछे जाने वाले प्रश्न - अक्सर पूछे जाने वाले प्रश्न</h2>
-                    <p> क्या मैं 60 साल से पहले एनपीएस से बाहर निकल सकता हूं?</p>
-                    <p class="lead fs-6">आप 60 वर्ष की आयु प्राप्त करने से पहले स्वेच्छा से एनपीएस से बाहर निकल सकते हैं
-                        सेवानिवृत्ति वार्षिकीकरण - संचित पेंशन धन का न्यूनतम 80% उपयोग किया जाएगा
-                        मासिक वार्षिकी या पेंशन के लिए.
-                    </p>
-                    <p>एनपीएस के लिए लॉकिंग अवधि क्या है?</p>
-                    <p class="lead fs-6"> एनपीएस के लिए लॉक-इन अवधि क्या है? एनपीएस में आपके द्वारा किया गया निवेश लॉक हो जाता है
-                        60 वर्ष की आयु तक। और जब आप 60 वर्ष की आयु तक पहुंच जाएंगे, तो आप अधिकतम 60% राशि निकाल सकते हैं।
-                        आपका कोष. शेष 40% का उपयोग खरीदने के लिए किया जाना चाहिए
-                        वार्षिकी
-                    </p>
-                    <p> अगर मैं काम करना बंद कर दूं तो एनपीएस का क्या होगा?</p>
-                    <p class="lead fs-6">यदि योगदान बंद कर दिया गया है और ग्राहक एनपीएस से बाहर निकलना चाहता है
-                        60 वर्ष की आयु प्राप्त करने से पहले, वह उस तक जमा की गई राशि का 20% तक निकाल सकता है
-                        इस समय पर। सब्सक्राइबर को बाकी रकम से एन्युटी खरीदनी होगी
-                        पीएफआरडीए द्वारा सूचीबद्ध वार्षिकी सेवा प्रदाताओं से प्राप्त धनराशि।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <hr>
-                    <ul class="list-group list-group-flush">
-                        <li class="list-group-item lead fs-6 border-0 py-1 px-0">
-                            <time pubdate="pubdate" datetime="2023-01-10">Modified : Oct 10, 2023</time>
-                        </li>
-                        <li class="list-group-item lead pt-0 px-0">
-                            Author : <a href="https://anupammondal.in" title="Posts by Anupam Mondal"
-                                rel="author">Anupam Mondal</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- <section class="g-adsense">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="g-multiplex-adsense">
-                        <ins class="adsbygoogle" style="display:block" data-ad-format="autorelaxed"
-                            data-ad-client="ca-pub-1195438021979002" data-ad-slot="2998638475"></ins>
-                        <script>
-                            (adsbygoogle = window.adsbygoogle || []).push({});
-                        </script>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
     <footer class="bg-dark">
         <div class="container-fluid bg-duo">
             <div class="row">
@@ -1492,22 +714,22 @@
                 <div class="col-lg-3 col-md-6 col-12">
                     <ul class="nav flex-column text-center mt-4">
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="./">Homepage</a>
+                            <a class="nav-link text-white" href="./">होम पेज</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="about-us">About us</a>
+                            <a class="nav-link text-white" href="about-us">हमारे बारे में</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="contact-us">Contact us</a>
+                            <a class="nav-link text-white" href="contact-us">संपर्क करें</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="faq-page">FAQ page</a>
+                            <a class="nav-link text-white" href="faq-page">सवाल-जवाब</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../privacy-policy">Privacy policy</a>
+                            <a class="nav-link text-white" href="../privacy-policy">प्राइवेसी पॉलिसी</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../terms-and-conditions">Terms & condition</a>
+                            <a class="nav-link text-white" href="../terms-and-conditions">नियम और शर्तें</a>
                         </li>
                     </ul>
                 </div>
@@ -1566,130 +788,28 @@
                     <img src="../maskable_icon_x192.png" width="130" height="130"
                         class="rounded-circle mx-auto mt-3 d-block" loading="lazy"
                         alt="Investment make easy with Nivesguru" title="Investment make easy with Nivesguru">
-                    <p class="h5 text-white text-center mt-3">Investment make<br>easy with Nivesguru</p>
-                    <p class="text-center text-white"><a class="text-white" href="../sitemap.html">HTML Sitemap</a> | <a
-                            class="text-white" href="../sitemap.xml">XML Sitemap</a></p>
+                    <p class="h5 text-white text-center mt-3">निवेश हुआ आसान<br>Nivesguru के साथ</p>
+                    <p class="text-center text-white"><a class="text-white" href="../sitemap.html">HTML साइटमैप</a> | <a
+                            class="text-white" href="../sitemap.xml">XML साइटमैप</a></p>
                 </div>
             </div>
         </div>
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru के कैलकुलेटर और लेख सिर्फ़ जानकारी के लिए हैं — यह निवेश, टैक्स या क़ानूनी सलाह नहीं है। नतीजे अनुमान हैं; फ़ैसला लेने से पहले ताज़ा दरें और नियम जाँच लें, या SEBI में पंजीकृत सलाहकार से पूछें।</p>
+                    <p>🇮🇳 Nivesguru &copy; 2026 | सह-प्रायोजक -
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
-                        Designed & Developed by : Team
-                        <a class="text-warning" href="https://anupammondal.in" target="_blank">Anupam Mondal</a>
+                        डिज़ाइन और डेवलपमेंट: टीम
+                        <a class="text-warning" href="https://anupammondal.in" target="_blank">अनुपम मंडल</a>
                     </p>
                 </div>
             </div>
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
-    <script>
-        function dispInv() {
-            let invdisp = document.getElementById("totinv").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
-        }
-
-        function dispAge() {
-            let aged = document.getElementById("dage").value;
-            document.getElementById("age-disp").innerHTML = aged;
-            if (aged >= 60) {
-                document.getElementById("mage").value = parseInt(aged) + 1;
-                document.getElementById("mage").min.value = parseInt(aged) + 1;
-                document.getElementById("mdisp").innerHTML = parseInt(aged) + 1;
-                document.getElementById("mage-disp").innerHTML = parseInt(aged) + 1;
-            } else {
-                document.getElementById("mage").value = 60;
-                document.getElementById("mage").min.value = 60;
-                document.getElementById("mdisp").innerHTML = 60;
-                document.getElementById("mage-disp").innerHTML = 60;
-            }
-        }
-
-        function dispAnut() {
-            let anutdisp = document.getElementById("anut").value;
-            document.getElementById("anut-disp").innerHTML = anutdisp;
-        }
-
-        function dispArate() {
-            let aratedisp = document.getElementById("arate").value;
-            document.getElementById("arate-disp").innerHTML = aratedisp;
-        }
-
-        function matAge() {
-            let mged = document.getElementById("mage").value;
-            document.getElementById("mage-disp").innerHTML = mged;
-        }
-
-        function npsCalc() {
-            let tinv = parseInt(document.getElementById("totinv").value);
-            let ssyi = parseFloat(document.getElementById("ssyroi").value);
-            let dage = parseInt(document.getElementById("dage").value);
-            // let invy = (70 - dage);
-            let mage = parseInt(document.getElementById("mage").value);
-            let anut = parseInt(document.getElementById("anut").value);
-            let anutirate = parseInt(document.getElementById("arate").value);
-            console.log(mage);
-
-
-            let rinv = tinv;
-            let totali = 0;
-            for (let i = dage; i < mage; i++) {
-                totali = (((rinv / 100) * ssyi) + rinv);
-                rinv = totali + tinv;
-                console.log("Year " + (i + 1) + " - " + parseFloat(totali).toFixed(2));
-            }
-
-            let date = new Date().getFullYear();
-            // document.getElementById("invfrom").innerHTML = date;
-            let xtinv = (tinv * (mage - dage));
-            // document.getElementById("invto").innerHTML = (date + ((mage - dage) - 1));
-            // document.getElementById("myear").innerHTML = (date + (mage - dage));
-            // document.getElementById("totalInterest").innerHTML = parseFloat(totali - (tinv * (mage - dage))).toFixed(0);
-            // document.getElementById("maturityValue").innerHTML = parseFloat(totali).toFixed(0);
-            let anutval = parseFloat((totali * anut) / 100).toFixed(0);
-            let lumsumval = parseFloat(totali - anutval).toFixed(0);
-            let pnsnval = parseFloat(((anutval * anutirate) / 100) / 12).toFixed(0);
-            let xtint = lumsumval;
-            let xmval = pnsnval;
-            // console.log("Maturity value : " + parseFloat(totali).toFixed(0));
-            console.log(pnsnval);
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Lumpsum Amount</td><th class='text-end'>" + lumsumval + "</td></tr><tr><td>Annuity Value</td><th class='text-end'>" + anutval + "</td</tr><tr><td>Pension / month</td><th class='text-end'>" + pnsnval + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Lumpsum Amount", "Annuity Value"];
-            var yValues = [lumsumval, anutval];
-            var barColors = ["#f50057", "#03a9f4"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
-        }
-    </script>
-    <script src="../app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/app.js"></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 </body>
 </html>

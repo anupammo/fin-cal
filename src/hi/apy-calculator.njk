@@ -1,7 +1,7 @@
 ---json
 {
-  "title": "अटल पेंशन योजना के लिए एपीवाई कैलकुलेटर: निवेशगुरु",
-  "description": "अटल पेंशन योजना के लिए APY कैलकुलेटर, सरकार द्वारा मासिक ₹1,000 से ₹5,000 तक पेंशन। आयु 18-40 के बीच होनी चाहिए, 60 वर्ष तक न्यूनतम योगदान ₹42/माह होना चाहिए",
+  "title": "अटल पेंशन योजना कैलकुलेटर: हर महीने कितना जमा, कितनी पेंशन? | Nivesguru",
+  "description": "अटल पेंशन योजना (APY) कैलकुलेटर: अपनी उम्र और चाही गई पेंशन (₹1,000 से ₹5,000) चुनें — सरकारी चार्ट से तुरंत देखें हर महीने कितना जमा करना होगा और नॉमिनी को कितना मिलेगा।",
   "translations": [
     "en",
     "hi",
@@ -13,7 +13,7 @@
 }
 ---
 {% raw %}
-    <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
+    <a class="visually-hidden-focusable ng-skip" href="#main">मुख्य जानकारी पर जाएँ</a>
     <nav class="navbar ng-nav navbar-expand-lg" aria-label="Main">
                 <div class="container">
                     <a class="navbar-brand fw-bold" href="./" title="Nivesguru">
@@ -24,7 +24,7 @@
                     </a>
                     <div class="ng-actions d-flex align-items-center order-lg-last ms-auto ms-lg-2">
                         <span id="ngLang" class="d-none d-sm-inline-flex"></span>
-                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">Search</span><kbd class="d-none d-xl-inline">/</kbd></button>
+                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">खोजें</span><kbd class="d-none d-xl-inline">/</kbd></button>
                         <button type="button" class="ng-icon-btn ng-theme-btn" id="ngTheme" aria-label="Toggle dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
                     </div>
                     <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
@@ -40,10 +40,11 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/hi/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>मनी हब</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Investmentकैलकुलेटर
+                                    निवेश योजनाएँ
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li>
@@ -91,28 +92,42 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Financeकैलकुलेटर
+                                    लोन और टैक्स
                                 </a>
                                 <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="income-tax-calculator">इनकम टैक्स कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C टैक्स बचत प्लानर</a></li>
                                     <li><a class="dropdown-item" href="emi-calculator-online">EMI कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item"
                                             href="systematic-investment-plan-sip-return-calculator">SIP
                                             कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="swp-calculator-online">SWP कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="compound-interest-calculator">Compound Interest
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="simple-interest-calculator">Simple Interest
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="inflation-calculator-india">Inflation
-                                            कैलकुलेटर</a></li>
-                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">Lumpsum
-                                            कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="simple-interest-calculator">साधारण ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="inflation-calculator-india">महँगाई कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">एकमुश्त निवेश कैलकुलेटर</a></li>
+                                
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="salary-calculator">सैलरी (इन-हैंड) कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="hra-calculator">HRA छूट कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="epf-calculator">EPF (PF) कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="gratuity-calculator">ग्रेच्युटी कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="tds-calculator">TDS कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="gst-calculator">GST कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="home-loan-emi-calculator">होम लोन EMI कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="retirement-calculator">रिटायरमेंट कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="step-up-sip-calculator">स्टेप-अप SIP कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">गोल SIP कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="cagr-calculator">CAGR कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Savingsकैलकुलेटर
+                                    बैंक बचत
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
@@ -145,12 +160,12 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    About
+                                    जानकारी
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="about-us">About Us</a></li>
-                                    <li><a class="dropdown-item" href="contact-us">Contact Us</a></li>
-                                    <li><a class="dropdown-item" href="faq-page">FAQ</a></li>
+                                    <li><a class="dropdown-item" href="about-us">हमारे बारे में</a></li>
+                                    <li><a class="dropdown-item" href="contact-us">संपर्क करें</a></li>
+                                    <li><a class="dropdown-item" href="faq-page">सवाल-जवाब</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -167,9 +182,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="../apy-calculator">English</a></li>
-                                    <li><a class="dropdown-item" href="apy-calculator">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="../bn/apy-calculator">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/apy-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/apy-calculator">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/apy-calculator">বাংলা</a></li>
                                 </ul>
                             </li>
                         </ul>
@@ -181,89 +196,55 @@
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
-                        <div class="card shadow mb-3 h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="./">Home</a></li>
-                                            <li class="breadcrumb-item active" aria-current="apy-calculator">APY
-                                                कैलकुलेटर</li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="lead fw-bold px-5 mb-5 fs-3">निवेशगुरु द्वारा अटल पेंशन योजना के लिए ऑनलाइन
-                                    एपीवाई कैलकुलेटर</h1>
-                                <form class="px-5 lead fs-6">
-                                    <div class="row">
-                                        <div class="col">
-                                            <label for="totinv" class="form-label">Pension/month</label>
-                                        </div>
-                                        <div class="col">
-                                            <label for="totinv" class="form-label float-end">₹
-                                                <strong class="fs-4" id="inv-disp">1000</strong>
-                                            </label>
-                                        </div>
-                                    </div>
-                                    <div class="row">
-                                        <div class="col">
-                                            <div class="mb-3">
-                                                <input type="range" class="form-range" min="1000" max="5000" step="1000"
-                                                    value="1000" id="totinv" onchange="dispInv()">
-                                                <div class="row">
-                                                    <span class="col">₹1000</span>
-                                                    <span class="text-end col">₹5000</span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="row">
-                                        <div class="col">
-                                            <label for="dage" class="form-label">Starting Age </label>
-                                        </div>
-                                        <div class="col">
-                                            <label for="dage" class="form-label float-end">
-                                                <strong class="fs-4" id="age-disp">37</strong>
-                                            </label>
-                                        </div>
-                                    </div>
-                                    <div class="row">
-                                        <div class="col">
-                                            <div class="mb-3">
-                                                <input type="range" class="form-range" min="18" max="40" step="1"
-                                                    value="37" id="dage" onchange="dispAge()">
-                                                <div class="row">
-                                                    <span class="col">18</span>
-                                                    <span class="text-end col">40</span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <label class="form-label">Monthly investment : ₹<strong
-                                                id="pminv"></strong></label>
-                                    </div>
-                                    <div class="my-4">
-                                        <button type="button" onclick="npsCalc();"
-                                            class="btn btn-primary rounded-pill shadow-none px-5">Calculate</button>
-                                    </div>
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">होम</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">अटल पेंशन योजना कैलकुलेटर</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">अटल पेंशन योजना कैलकुलेटर — छोटी किस्त, 60 के बाद पक्की पेंशन</h1>
+                                <p class="text-muted small mb-4">सरकारी चार्ट · ₹1,000–₹5,000 पेंशन · पति-पत्नी दोनों को</p>
+                                <form class="ng-calc" onsubmit="return false">
+        <div class="mb-3">
+            <label class="form-label" for="age">आज आपकी उम्र</label>
+            <select class="form-select" id="age"><option value="18">18 साल</option><option value="19">19 साल</option><option value="20">20 साल</option><option value="21">21 साल</option><option value="22">22 साल</option><option value="23">23 साल</option><option value="24">24 साल</option><option value="25">25 साल</option><option value="26">26 साल</option><option value="27">27 साल</option><option value="28">28 साल</option><option value="29">29 साल</option><option value="30" selected>30 साल</option><option value="31">31 साल</option><option value="32">32 साल</option><option value="33">33 साल</option><option value="34">34 साल</option><option value="35">35 साल</option><option value="36">36 साल</option><option value="37">37 साल</option><option value="38">38 साल</option><option value="39">39 साल</option><option value="40">40 साल</option></select>
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="pen">60 की उम्र के बाद कितनी पेंशन चाहिए</label>
+            <select class="form-select" id="pen"><option value="1000">₹1,000 महीना</option><option value="2000">₹2,000 महीना</option><option value="3000">₹3,000 महीना</option><option value="4000">₹4,000 महीना</option><option value="5000" selected>₹5,000 महीना</option></select>
+        </div>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
-                        <div class="card bg-pattern shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div>
-                                    <canvas id="myChart"></canvas>
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">आपको कितना जमा करना होगा</h2>
+                                <div class="ng-kpi mb-3"><small>हर महीने जमा</small><span class="ng-big" id="m">–</span></div>
+                                <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>यानी साल भर में</small><b id="q">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>कितने साल जमा</small><b id="yrs">–</b></div></div></div>
+                                <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>कुल जमा करेंगे</small><b id="tot">–</b></div></div>
+                                <div class="col-6"><div class="ng-kpi"><small>नॉमिनी को वापस</small><b id="corp">–</b></div></div></div>
+                                <p class="small mb-2" id="note"></p>
+                                <div class="ng-share mt-4 pt-3 border-top">
+                                    <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=%E0%A4%85%E0%A4%9F%E0%A4%B2%20%E0%A4%AA%E0%A5%87%E0%A4%82%E0%A4%B6%E0%A4%A8%20%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE%20%E0%A4%95%E0%A5%88%E0%A4%B2%E0%A4%95%E0%A5%81%E0%A4%B2%E0%A5%87%E0%A4%9F%E0%A4%B0%20%E2%80%93%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%9F%E0%A5%80%E0%A4%95%3A%20https%3A//nivesguru.in/hi/apy-calculator" target="_blank" rel="noopener">WhatsApp पर शेयर करें</a>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">प्रिंट / PDF सेव करें</button>
                                 </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="card shadow border-0 my-3">
+                            <div class="card-body px-4 px-md-5 small">
+                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                    href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
+                                · PFRDA के आधिकारिक अंशदान चार्ट पर आधारित (मासिक भुगतान)
                             </div>
                         </div>
                     </div>
@@ -271,1057 +252,82 @@
             </div>
         </div>
     </header>
-    <!-- <section class="g-adsense">
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+        var T = {"chart": {"18": [42, 84, 126, 168, 210], "19": [46, 92, 138, 183, 228], "20": [50, 100, 150, 198, 248], "21": [54, 108, 162, 215, 269], "22": [59, 117, 177, 234, 292], "23": [64, 127, 192, 254, 318], "24": [70, 139, 208, 277, 346], "25": [76, 151, 226, 301, 376], "26": [82, 164, 246, 327, 409], "27": [90, 178, 268, 356, 446], "28": [97, 194, 292, 388, 485], "29": [106, 212, 318, 423, 529], "30": [116, 231, 347, 462, 577], "31": [126, 252, 379, 504, 630], "32": [138, 276, 414, 551, 689], "33": [151, 302, 453, 602, 752], "34": [165, 330, 495, 659, 824], "35": [181, 362, 543, 722, 902], "36": [198, 396, 594, 792, 990], "37": [218, 436, 654, 870, 1087], "38": [240, 480, 720, 957, 1196], "39": [264, 528, 792, 1054, 1318], "40": [291, 582, 873, 1164, 1454]}, "note": "60 की उम्र से हर महीने {p} पेंशन, जीवनसाथी को भी उतनी ही, और दोनों के बाद नॉमिनी को {c}।", "yrs": "साल"};
+        function bar(a, b) {
+            var s = a + b;
+            document.getElementById('b1').style.width = (s ? a / s * 100 : 0) + '%';
+            document.getElementById('b2').style.width = (s ? b / s * 100 : 0) + '%';
+        }
+        function rows(list) {
+            NG.setHTML('yearRows', list.map(function (r) {
+                return '<tr>' + r.map(function (c, i) { return '<td' + (i ? ' class="text-end"' : '') + '>' + c + '</td>'; }).join('') + '</tr>';
+            }).join(''));
+        }
+        function inr(v) { return NG.inr(Math.round(v)); }
+        function calc() {
+            var a = +document.getElementById('age').value, k = +document.getElementById('pen').value, m = T.chart[a][k / 1000 - 1], y = 60 - a;
+            var corpus = k * 170;   // ₹1.7 lakh for every ₹1,000 of monthly pension
+            NG.setText('m', inr(m)); NG.setText('q', inr(m * 12)); NG.setText('yrs', y + ' ' + T.yrs);
+            NG.setText('tot', inr(m * 12 * y)); NG.setText('corp', inr(corpus));
+            NG.setText('note', T.note.replace('{p}', inr(k)).replace('{c}', inr(corpus)));
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
+    <section class="ng-content">
         <div class="container">
             <div class="row">
-                <div class="col-12">
-                    <div class="g-in-article-adsense">
-                        <ins class="adsbygoogle" style="display:block; text-align:center;" data-ad-layout="in-article"
-                            data-ad-format="fluid" data-ad-client="ca-pub-1195438021979002"
-                            data-ad-slot="8059393466"></ins>
-                        <script>
-                            (adsbygoogle = window.adsbygoogle || []).push({});
-                        </script>
+                <div class="col-12 col-lg-10">
+                    <h2>अटल पेंशन योजना किसके लिए है</h2>
+                    <p>अटल पेंशन योजना (APY) उन लोगों के लिए बनी है जिनके पास नौकरी वाली पेंशन नहीं है — दुकान पर काम करने वाले, ड्राइवर, घरेलू कामगार, खेतिहर मज़दूर, छोटे कारोबारी। 18 से 40 साल की उम्र में जुड़ें, 60 तक हर महीने छोटी-सी किस्त भरें, और 60 के बाद ₹1,000 से ₹5,000 तक की <b>पक्की</b> मासिक पेंशन पाएँ।</p>
+                    <p>पक्की इसलिए कि यह रक़म सरकार की गारंटी में है — बाज़ार ऊपर-नीचे हो, आपकी पेंशन वही रहेगी जो आपने चुनी थी।</p>
+                    <div class="row g-2 my-3">
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>उम्र</small><b>18 से 40 साल में जुड़ें</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>पेंशन</small><b>₹1,000 / 2,000 / 3,000 / 4,000 / 5,000</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>कब से</small><b>60 की उम्र से, ज़िंदगी भर</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ज़रूरी</small><b>बचत खाता, आधार, मोबाइल</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>कौन नहीं जुड़ सकता</small><b>इनकम टैक्स भरने वाले (1 अक्टूबर 2022 से)</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>किस्त</small><b>मासिक, तिमाही या छमाही ऑटो-डेबिट</b></div></div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
-    <section id="intro">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <ul class="list-group list-group-flush">
-                        <li class="list-group-item lead text-secondary py-1 px-0 border-0">
-                            <time pubdate="pubdate" datetime="2023-05-23">प्रकाशित: 23 मई, 2023</time>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h3 mb-5">परिचय : अटल पेंशन योजना</h2>
-                    <p class="lead fs-6">अटल पेंशन योजना (एपीवाई) पर हमारे व्यापक गाइड में आपका स्वागत है
-                        सरकार समर्थित पेंशन योजना असंगठित लोगों को वित्तीय सुरक्षा प्रदान करने के लिए बनाई गई है
-                        भारत का क्षेत्र. इस ब्लॉग में, हम पहलुओं को कवर करते हुए एपीवाई की जटिलताओं पर गहराई से विचार
-                        करेंगे
-                        जैसे कि योजना के लाभ, विवरण, कैलकुलेटर और स्पष्ट वित्तीय स्थिति के लिए एपीवाई चार्ट
-                        भविष्य।</p>
-                    <p class="lead fs-6">अटल पेंशन योजना (एपीवाई) का उद्देश्य न्यूनतम पेंशन की गारंटी प्रदान करना है
-                        असंगठित क्षेत्र के श्रमिक. यह एक स्वैच्छिक योगदान-आधारित योजना है जो अनुमति देती है
-                        व्यक्ति अपनी सेवानिवृत्ति के लिए बचत कर सकें और सेवानिवृत्त होने के बाद नियमित आय प्राप्त कर
-                        सकें। एक अटल
-                        पेंशन योजना निवेश कैलकुलेटर एक उपकरण है जो निवेशकों को राशि का अनुमान लगाने में मदद कर सकता है
-                        वे योजना के तहत पैसा बचा सकते हैं और उसके अनुसार अपने वित्त की योजना बना सकते हैं।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- <section id="toc">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h3 my-5">Table of Contents</h2>
-                    <ul class="list-group list-group-flush">
-                        <li class="list-group-item">1. What is Atal Pension Yojana?
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">Definition and purpose</li>
-                                <li class="list-group-item">Eligibility criteria</li>
-                                <li class="list-group-item">Contribution levels</li>
-                            </ul>
-                        </li>
-                        <li class="list-group-item">2. Benefits of Atal Pension Yojana
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">Guaranteed pension</li>
-                                <li class="list-group-item">Death and disability benefits</li>
-                                <li class="list-group-item">Tax benefits</li>
-                                <li class="list-group-item">Easy enrollment</li>
-                            </ul>
-                        </li>
-                        <li class="list-group-item">3. Atal Pension Yojana कैलकुलेटर: Plan Your Retirement
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">How the APY कैलकुलेटर works</li>
-                                <li class="list-group-item">Step-by-step guide to using the कैलकुलेटर</li>
-                                <li class="list-group-item">Real-life examples</li>
-                            </ul>
-                        </li>
-                        <li class="list-group-item">4. Understanding the Atal Pension Yojana Chart
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">APY contribution chart</li>
-                                <li class="list-group-item">Age vs. contribution</li>
-                                <li class="list-group-item">Maturity benefits</li>
-                            </ul>
-                        </li>
-                        <li class="list-group-item">5. Steps to Enroll in Atal Pension Yojana
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">Registering through a bank</li>
-                                <li class="list-group-item">Online registration process</li>
-                                <li class="list-group-item">Required documents</li>
-                            </ul>
-                        </li>
-                        <li class="list-group-item">6. Atal Pension Yojana vs. Other Retirement Plans
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">APY vs. EPF</li>
-                                <li class="list-group-item">APY vs. PPF</li>
-                                <li class="list-group-item">Advantages of choosing APY</li>
-                            </ul>
-                        </li>
-                        <li class="list-group-item">7. Frequently Asked Questions (FAQs)
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">Common queries about APY</li>
-                                <li class="list-group-item">Detailed answers for clarity</li>
-                            </ul>
-                        </li>
-                        <li class="list-group-item">8. Conclusion: Secure Your Future with Atal Pension Yojana
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">Summarizing the key points</li>
-                                <li class="list-group-item">Encouraging readers to take advantage of APY</li>
-                            </ul>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section> -->
-    <section id="understand">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h3 my-5">अटल पेंशन योजना (एपीवाई) चार्ट को समझना</h2>
-                    <p class="lead fs-6">भारत सरकार द्वारा शुरू की गई अटल पेंशन योजना स्वैच्छिक है
-                        पेंशन योजना का उद्देश्य सेवानिवृत्ति के बाद स्थिर आय प्रदान करना है। यह योजना श्रमिकों को
-                        प्रोत्साहित करती है
-                        असंगठित क्षेत्र से अपनी सेवानिवृत्ति के वर्षों के लिए बचत करने के लिए। APY चार्ट एक दृश्य है
-                        योजना कैसे काम करती है इसका प्रतिनिधित्व। यह विभिन्न उम्र में आवश्यक योगदानों की रूपरेखा
-                        प्रस्तुत करता है
-                        सेवानिवृत्ति के बाद एक विशिष्ट पेंशन राशि प्राप्त करने के लिए।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-7 col-md-6 col-12">
-                    <h3 class="h4 my-4">एपीवाई योगदान चार्ट</h3>
-                    <p class="lead fs-6">योगदान चार्ट में आम तौर पर आयु, मासिक के कॉलम शामिल होते हैं
-                        योगदान, और संबंधित पेंशन राशि। यह एक त्वरित संदर्भ मार्गदर्शिका के रूप में कार्य करता है
-                        व्यक्ति अपने योगदान की योजना बना रहे हैं।</p>
-                    <h3 class="h4 my-4">आयु बनाम योगदान</h3>
-                    <p class="lead fs-6">एपीवाई चार्ट से पता चलता है कि जितनी जल्दी आप योजना में योगदान देना शुरू
-                        करेंगे,
-                        आपका मासिक योगदान उतना ही कम होगा. यह युवा व्यक्तियों को इसमें नामांकन के लिए प्रोत्साहित करता
-                        है
-                        APY और कम लागत पर उनकी सेवानिवृत्ति सुरक्षित करें।</p>
-                    <h3 class="h4 my-4">परिपक्वता लाभ</h3>
-                    <p class="lead fs-6">चार्ट परिपक्वता लाभ पर भी प्रकाश डालता है, जिसमें पेंशन राशि का संकेत मिलता है
-                        जो चुने गए योगदान स्तर के आधार पर सेवानिवृत्ति के बाद मासिक रूप से प्राप्त किया जाएगा।</p>
-                </div>
-                <div class="col-lg-5 col-md-6 col-12">
-                    <img loading="lazy" decoding="async" src="../apy-calculator-atal-pension-yojana-nivesguru.svg"
-                        alt="Online Atal Pension Yojana / APY कैलकुलेटर"
-                        title="Online Atal Pension Yojana / APY कैलकुलेटर">
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h5 class="text-danger my-3">सेवानिवृत्ति के लिए अन्य निवेश कैलकुलेटर आज़माएं</h5>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/pension-plan.webp" class="img-fluid d-block mx-auto"
-                                    alt="Atal Pension Yojana / APY कैलकुलेटर"
-                                    title="Atal Pension Yojana / APY कैलकुलेटर" width="105" height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">एपीवाई कैलकुलेटर</h3>
-                                    <a href="apy-calculator" class="stretched-link shadow-none lead fs-6">अटल पेंशन
-                                        योजना</a>
-                                </div>
-                            </div>
-                        </div>
+                    <h2>जितनी जल्दी जुड़ें, उतनी छोटी किस्त</h2>
+                    <p>₹5,000 मासिक पेंशन के लिए हर महीने की किस्त (सरकारी चार्ट से):</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>जुड़ते समय उम्र</th><th class="text-end">हर महीने किस्त</th><th class="text-end">कितने साल भरेंगे</th><th class="text-end">कुल जमा</th></tr></thead><tbody><tr><td>18 साल</td><td class="text-end">₹210</td><td class="text-end">42 साल</td><td class="text-end">₹1,05,840</td></tr><tr><td>25 साल</td><td class="text-end">₹376</td><td class="text-end">35 साल</td><td class="text-end">₹1,57,920</td></tr><tr><td>30 साल</td><td class="text-end">₹577</td><td class="text-end">30 साल</td><td class="text-end">₹2,07,720</td></tr><tr><td>35 साल</td><td class="text-end">₹902</td><td class="text-end">25 साल</td><td class="text-end">₹2,70,600</td></tr><tr><td>40 साल</td><td class="text-end">₹1,454</td><td class="text-end">20 साल</td><td class="text-end">₹3,48,960</td></tr></tbody></table></div>
+                    <p>18 की उम्र में जुड़ने वाला 40 की उम्र वाले से एक-तिहाई से भी कम किस्त भरता है, और पेंशन दोनों को बराबर मिलती है।</p>
+                    <h2>पेंशन के बाद परिवार को क्या मिलता है</h2>
+                    <ol>
+                        <li>60 के बाद आपको हर महीने चुनी गई पेंशन मिलती है — ज़िंदगी भर।</li>
+                        <li>आपके बाद आपके पति या पत्नी को <b>उतनी ही</b> पेंशन मिलती रहती है।</li>
+                        <li>दोनों के बाद नॉमिनी को जमा फ़ंड लौटाया जाता है — ₹1,000 पेंशन पर ₹1.7 लाख, ₹5,000 पेंशन पर ₹8.5 लाख।</li>
+                        <li>अगर 60 से पहले सदस्य की मृत्यु हो जाए, तो पति/पत्नी चाहें तो बाक़ी किस्तें भरकर खाता चालू रख सकते हैं, या जमा पैसा वापस ले सकते हैं।</li>
+                    </ol>
+                    <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-warning) !important">
+                        <div class="card-body"><p class="fw-semibold mb-1">किस्त चूकी तो?</p><div class="mb-0">किस्त देर से भरने पर किस्त के हिसाब से ₹1 से ₹10 महीने तक का छोटा जुर्माना लगता है। लंबे समय तक किस्त न भरी जाए तो खाता बंद हो सकता है। इसलिए ऑटो-डेबिट वाले खाते में किस्त की तारीख़ पर पैसा ज़रूर रखें।</div></div>
                     </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-scss.webp" class="img-fluid d-block mx-auto"
-                                    alt="Senior Citizens Savings Scheme / SCSS कैलकुलेटर"
-                                    title="Senior Citizens Savings Scheme / SCSS कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 mb-0">एससीएसएस कैलकुलेटर</h3>
-                                    <a href="senior-citizens-savings-scheme-scss-calculator"
-                                        class="stretched-link shadow-none lead fs-6"
-                                        title="Senior Citizens Savings Scheme / SCSS कैलकुलेटर">वरिष्ठ नागरिकों
-                                        बचत योजना</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/pension-plan.webp" class="img-fluid d-block mx-auto"
-                                    alt="National Pension System / NPS कैलकुलेटर"
-                                    title="National Pension System / NPS कैलकुलेटर" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5 my-2">एनपीएस कैलकुलेटर</h3>
-                                    <a href="national-pension-system-nps-calculator"
-                                        class="stretched-link shadow-none lead fs-6">राष्ट्रीय पेंशन प्रणाली</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h3 class="h4 my-4">एपीवाई चार्ट को समझना</h3>
-                    <p class="lead fs-6">एपीवाई चार्ट मासिक योगदान और संबंधित पेंशन प्रदर्शित करता है
-                        उम्र के आधार पर राशि. यह आपके योगदान की योजना बनाने और उसका अनुमान लगाने के लिए एक उपयोगी दृश्य
-                        उपकरण है
-                        पेंशन आपको मिलेगी.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h4 my-4">एपीवाई चार्ट की व्याख्या</h3>
-                    <p class="lead fs-6">आप जितनी कम उम्र में शुरुआत करेंगे, इसके लिए आवश्यक मासिक योगदान उतना ही कम
-                        होगा
-                        पेंशन राशि. योगदान राशि और प्रारंभिक आयु के अनुसार पेंशन राशि बढ़ती है
-                        उच्चतर.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="benifits">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h3 my-5">अटल पेंशन योजना के लाभ</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h3 class="h4 my-4">गारंटीशुदा पेंशन</h3>
-                    <p class="lead fs-6">APY के प्राथमिक लाभों में से एक निश्चित पेंशन का आश्वासन है
-                        सेवानिवृत्ति के बाद राशि. यह योजना रुपये के पेंशन विकल्प प्रदान करती है। 1,000, रु. 2,000, रु.
-                        3,000,
-                        रु. 4,000, या रु. 5,000, चुने गए योगदान पर निर्भर करता है।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h4 my-4">मृत्यु और विकलांगता लाभ</h3>
-                    <p class="lead fs-6">परिपक्वता से पहले योगदानकर्ता की मृत्यु की दुर्भाग्यपूर्ण घटना में
-                        योजना के तहत पति या पत्नी पेंशन प्राप्त करने के हकदार हैं। इसके अतिरिक्त, के मामले में
-                        किसी भी कारण से विकलांगता होने पर, योगदानकर्ता पेंशन राशि का दावा कर सकता है।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h4 my-4">कर लाभ</h3>
-                    <p class="lead fs-6">अटल पेंशन योजना एपीवाई योगदान के तहत कर लाभ के लिए पात्र हैं
-                        भारत के आयकर अधिनियम, 1961 की धारा 80सीसीडी। यह योजना को और भी आकर्षक बनाता है
-                        कर नियोजन परिप्रेक्ष्य से।</p>
-                    <h3 class="h4 my-4">आसान नामांकन</h3>
-                    <p class="lead fs-6">APY में नामांकन एक परेशानी मुक्त प्रक्रिया है। के माध्यम से किया जा सकता है
-                        अधिकृत बैंक या ऑनलाइन प्लेटफ़ॉर्म, यह सुनिश्चित करते हुए कि योजना सभी के लिए सुलभ है।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="card my-3">
-                        <div class="card-body">
-                            <h4 class="h5 my-3 px-3">APY चुनने के लाभ</h4>
-                            <hr>
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">APY सेवानिवृत्ति के दौरान एक स्थिर आय सुनिश्चित करता है।
-                                </li>
-                                <li class="list-group-item">यह योजना व्यापक जनसांख्यिकीय के लिए सुलभ है।</li>
-                                <li class="list-group-item">कर लाभ इसे वित्तीय रूप से विवेकपूर्ण विकल्प बनाते हैं।</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h3 class="h4 my-4">अटल पेंशन योजना के कुछ और लाभ</h3>
-                    <p class="lead fs-6"><strong>1. निश्चित योगदान : </strong> योगदान निश्चित हैं और
-                        किफायती, जिससे अलग-अलग आय स्तर वाले व्यक्तियों के लिए भाग लेना आसान हो जाता है।</p>
-                    <p class="lead fs-6"><strong>2. सरकार द्वारा सह-योगदान: </strong>सरकार
-                        ग्राहक के योगदान का 50% या रुपये का योगदान देता है। 1000 प्रति वर्ष/वर्ष, 5 वर्षों के लिए
-                        अवधि, जो भी कम हो.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="eligiblity">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h3 my-5">अटल पेंशन योजना पात्रता, नामांकन विवरण</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-4 col-12">
-                    <div class="card">
-                        <div class="card-body">
-                            <h3 class="h4 my-4">प्रक्रिया</h3>
-                            <p class="lead fs-6"><strong>1. किसी बैंक या डाकघर पर जाएँ : </strong> एक पर जाएँ
-                                APY खाता खोलने के लिए सहभागी बैंक या डाकघर।</p>
-                            <p class="lead fs-6"><strong>2. आवश्यक दस्तावेज़ प्रदान करें : </strong> अपना आधार जमा करें
-                                कार्ड और बचत बैंक खाते का विवरण।</p>
-                            <p class="lead fs-6"><strong>3. पेंशन राशि चुनें : </strong> वांछित पेंशन का चयन करें
-                                आपकी योगदान क्षमता और उम्र के आधार पर राशि।</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-12">
-                    <div class="card my-3">
-                        <div class="card-body">
-                            <h3 class="h4 my-4">आवश्यक दस्तावेज</h3>
-                            <p class="lead fs-6">APY में नामांकन के लिए आपको निम्नलिखित दस्तावेजों की आवश्यकता होगी:</p>
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">आधार कार्ड</li>
-                                <li class="list-group-item">बचत बैंक खाता</li>
-                                <li class="list-group-item">निवास प्रमाण पत्र</li>
-                                <li class="list-group-item">पहचान प्रमाण</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-12">
-                    <div class="card">
-                        <div class="card-body">
-                            <h3 class="h4 my-4">एपीवाई के लिए पात्रता मानदंड</h3>
-                            <p class="lead fs-6">अटल पेंशन योजना के लिए, एक व्यक्ति को इसके लिए पात्र होना चाहिए:</p>
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">भारतीय नागरिक बनें.</li>
-                                <li class="list-group-item">आयु 18 से 40 वर्ष के बीच होनी चाहिए।</li>
-                                <li class="list-group-item">एक वैध बचत बैंक खाता हो.</li>
-                                <li class="list-group-item">किसी वैधानिक सामाजिक सुरक्षा योजना का सदस्य न हों।
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h3 class="h4 mt-5">5. अटल पेंशन योजना में नामांकन के चरण</h3>
-                    <p class="lead fs-6 mb-5">APY में नामांकन एक सीधी प्रक्रिया है, और इसमें दो प्राथमिक प्रक्रियाएँ हैं
-                        ऐसा करने के तरीके:</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <div class="card">
-                        <div class="card-body">
-                            <h4 class="h5 my-3 ps-3">बैंक के माध्यम से पंजीकरण</h4>
-                            <hr>
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">1. अपनी निकटतम बैंक शाखा पर जाएँ जो APY सेवाएँ प्रदान करती
-                                    है।
-                                </li>
-                                <li class="list-group-item">2. APY पंजीकरण फॉर्म भरें.</li>
-                                <li class="list-group-item">3. अपना आधार कार्ड और बैंक खाता विवरण प्रदान करें।</li>
-                                <li class="list-group-item">4. अपनी पसंदीदा पेंशन राशि और अंशदान चुनें
-                                    आवृत्ति।</li>
-                                <li class="list-group-item">5.सबसे पहले अपने खाते में पर्याप्त धनराशि सुनिश्चित करें
-                                    योगदान।</li>
-                                <li class="list-group-item">6. आपका बैंक इसके लिए एक पावती संख्या प्रदान करेगा
-                                    भविष्य के सन्दर्भ.</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="card">
-                        <div class="card-body">
-                            <h4 class="h5 my-3 ps-3">ऑनलाइन पंजीकरण प्रक्रिया</h4>
-                            <hr>
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">1. आधिकारिक APY वेबसाइट या अपने बैंक पर जाएँ
-                                    इंटरनेट
-                                    बैंकिंग पोर्टल.</li>
-                                <li class="list-group-item">2. ऑनलाइन पंजीकरण फॉर्म पूरा करें.</li>
-                                <li class="list-group-item">3. अपना आधार नंबर प्रमाणित करें.</li>
-                                <li class="list-group-item">4. अपनी इच्छित पेंशन राशि और योगदान का चयन करें
-                                    आवृत्ति.</li>
-                                <li class="list-group-item">5. प्रारंभिक योगदान अपने लिंक्ड बैंक से करें
-                                    खाता.</li>
-                                <li class="list-group-item">6. एक पावती और PRAN (स्थायी प्राप्त करें
-                                    निवृत्ति
-                                    सफल पंजीकरण पर खाता संख्या)</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="how">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h3 my-5">अटल पेंशन योजना कैलकुलेटर: अपनी सेवानिवृत्ति की योजना बनाएं</h2>
-                    <p class="lead fs-6">एपीवाई कैलकुलेटर योजना बनाने के इच्छुक व्यक्तियों के लिए एक मूल्यवान उपकरण है
-                        उनकी सेवानिवृत्ति प्रभावी ढंग से. यह आवश्यक मासिक योगदान निर्धारित करने में मदद करता है
-                        वांछित पेंशन राशि प्राप्त करें। यहां बताया गया है कि यह कैसे काम करता है:</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h3 class="h4 my-4">APY कैलकुलेटर कैसे काम करता है</h3>
-                    <p class="lead fs-6">APY कैलकुलेटर आपकी वर्तमान आयु जैसे कारकों को ध्यान में रखता है,
-                        वह उम्र जिस पर आप सेवानिवृत्त होना चाहते हैं, वांछित पेंशन राशि और आपकी आवृत्ति
-                        योगदान (मासिक)। इसके बाद यह आप तक पहुंचने के लिए आवश्यक मासिक योगदान की गणना करता है
-                        सेवानिवृत्ति लक्ष्य.</p>
+                    <h2>खाता कैसे खोलें</h2>
+                    <p>जिस बैंक या पोस्ट ऑफ़िस में आपका बचत खाता है, वहीं APY का फ़ॉर्म भरें, या ज़्यादातर बैंकों की मोबाइल ऐप/नेट बैंकिंग में "Atal Pension Yojana" विकल्प से ख़ुद खोलें। साल में एक बार पेंशन की रक़म बढ़ाई या घटाई भी जा सकती है।</p>
+                    <h2>ये कैलकुलेटर भी काम आएँगे</h2>
+                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/national-pension-system-nps-calculator">NPS कैलकुलेटर</a><a class="ng-chip" href="/hi/pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator">PMJJBY कैलकुलेटर</a><a class="ng-chip" href="/hi/pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">PMSBY कैलकुलेटर</a><a class="ng-chip" href="/hi/ppf-calculator">PPF कैलकुलेटर</a><a class="ng-chip" href="/hi/rd-calculator">RD कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
 
-                    <h3 class="h4 my-4">वास्तविक जीवन के उदाहरण</h3>
-                    <p class="lead fs-6">यह समझाने के लिए कि एपीवाई कैलकुलेटर कैसे काम करता है, आइए वास्तविक जीवन पर
-                        विचार करें
-                        परिदृश्य। मान लीजिए कि आप 30 वर्ष के हैं, 60 वर्ष की आयु में सेवानिवृत्त होना चाहते हैं और मासिक
-                        पेंशन का लक्ष्य रखते हैं
-                        रु. 3,000. कैलकुलेटर का उपयोग करके, आप प्राप्त करने के लिए आवश्यक मासिक योगदान निर्धारित कर सकते
-                        हैं
-                        यह लक्ष्य।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h4 my-4">कैलकुलेटर का उपयोग करने के लिए चरण-दर-चरण मार्गदर्शिका</h3>
-
-                    <p class="lead fs-6"><strong>1. अपनी आयु दर्ज करें : </strong>अपनी वर्तमान आयु दर्ज करके प्रारंभ
-                        करें.</p>
-                    <p class="lead fs-6"><strong>2.सेवानिवृत्ति आयु चुनें : </strong>वह आयु निर्दिष्ट करें जिस पर आप हैं
-                        रिटायर होना चाहते हैं. याद रखें कि उम्र 60 से 70 साल के बीच होनी चाहिए.</p>
-                    <p class="lead fs-6"><strong>3. वांछित पेंशन राशि का चयन करें: </strong>आप राशि बताएं
-                        मासिक पेंशन के रूप में प्राप्त करना चाहते हैं.</p>
-                    <p class="lead fs-6"><strong>4. योगदान की आवृत्ति : </strong>तय करें कि आप करना चाहते हैं या नहीं
-                        मासिक योगदान करें.</p>
-                    <p class="lead fs-6"><strong>5. परिणाम दर्शन : </strong>एक बार जब आप विवरण भर देते हैं, तो
-                        कैलकुलेटर आपकी चुनी हुई पेंशन राशि प्राप्त करने के लिए आवश्यक मासिक योगदान प्रदर्शित करेगा।
-                    </p>
+                    <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
+                    <h3>30 की उम्र में ₹5,000 पेंशन के लिए कितना जमा करना होगा?</h3>
+                    <p>सरकारी चार्ट के अनुसार हर महीने ₹577, 60 की उम्र तक यानी 30 साल। कुल जमा लगभग ₹2.08 लाख होगा, और 60 के बाद ज़िंदगी भर ₹5,000 महीना मिलेगा।</p>
+                    <h3>क्या 40 साल के बाद अटल पेंशन योजना में जुड़ सकते हैं?</h3>
+                    <p>नहीं, जुड़ने की अधिकतम उम्र 40 साल है। 40 के बाद आप NPS में खाता खोल सकते हैं, जिसमें 70 की उम्र तक जुड़ सकते हैं।</p>
+                    <h3>इनकम टैक्स भरने वाले APY में जुड़ सकते हैं?</h3>
+                    <p>1 अक्टूबर 2022 से इनकम टैक्स भरने वाले नए खाते नहीं खोल सकते। उससे पहले खुले खाते चलते रहेंगे।</p>
+                    <h3>APY में पति-पत्नी दोनों खाता खोल सकते हैं?</h3>
+                    <p>हाँ, दोनों अलग-अलग खाते खोल सकते हैं। दोनों ₹5,000 वाली पेंशन लें तो 60 के बाद घर में ₹10,000 महीने की पक्की पेंशन आएगी।</p>
+                    <h3>क्या APY की किस्त पर टैक्स छूट मिलती है?</h3>
+                    <p>हाँ, APY की किस्त NPS की तरह 80CCD(1) में गिनी जाती है (पुरानी टैक्स व्यवस्था में)। पर ज़्यादातर APY सदस्य टैक्स के दायरे में नहीं होते।</p>
+                    <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>
         </div>
     </section>
-    <section id="vs-others">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h3 my-5">एबिसल पेंशन स्कीम वीज़ा। उनकी सेवानिवृत्ति योजनाएं</h2>
-                    <p class="lead fs-6">APY अन्य सेवानिवृत्ति योजनाओं की तुलना में कई लाभ प्रदान करता है, जैसे कि
-                        कर्मचारी भविष्य निधि (ईपीएफ) और सार्वजनिक भविष्य निधि (पीपीएफ)। यहां एक संक्षिप्त तुलना है:</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <div class="card mb-3">
-                        <div class="card-body">
-                            <h4 class="h5 my-3 px-3">अफ़ीम वीज़ा एफ</h4>
-                            <hr>
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">APY सभी व्यक्तियों के लिए खुला है, जिनमें वे भी शामिल हैं
-                                    असंगठित क्षेत्र, जबकि ईपीएफ मुख्य रूप से है</li>
-                                <li class="list-group-item"><strong>वेतनभोगी कर्मचारियों के लिए - </strong>APY एक प्रदान
-                                    करता है
-                                    निश्चित पेंशन, जबकि ईपीएफ एकमुश्त बचत प्रदान करता है।</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="card mb-3">
-                        <div class="card-body">
-                            <h4 class="h5 my-3 px-3">अफ़ीम वीज़ा कश</h4>
-                            <hr>
-                            <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">APY एक पेंशन-केंद्रित योजना है, जबकि PPF एक दीर्घकालिक योजना
-                                    है
-                                    बचत योजना.</li>
-                                <li class="list-group-item">APY एक गारंटीकृत पेंशन राशि प्रदान करता है, जबकि PPF प्रदान
-                                    करता है
-                                    बचत पर कर-मुक्त ब्याज।</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="what">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h3 my-5">अटल पेंशन योजना क्या है?</h2>
-                    <p class="lead fs-6">अटल पेंशन योजना (एपीवाई) सरकार द्वारा शुरू की गई एक पेंशन योजना है
-                        भारत में असंगठित क्षेत्र के कार्यबल को वित्तीय सुरक्षा प्रदान करना। द्वारा लॉन्च किया गया
-                        भारत सरकार की यह योजना विशेष रूप से उन व्यक्तियों के लिए फायदेमंद है जो काम करते हैं
-                        निजी क्षेत्र में हैं या स्व-रोज़गार हैं और औपचारिक पेंशन योजनाओं तक उनकी पहुँच नहीं है।</p>
-                    <p class="lead fs-6">सुनिश्चित करें कि जब आप ऑप के लिए आवेदन करें तो आपके पास वही दस्तावेज़ तैयार
-                        हों।</p>
-                    <h3 class="h4 my-4">योगदान स्तर</h3>
-                    <p class="lead fs-6">अटल पेंशन योजना अंशदाताओं को अपनी पेंशन राशि चुनने की अनुमति देती है
-                        उनके मासिक योगदान को निर्दिष्ट करके। पेंशन राशि रुपये से लेकर हो सकती है। 1,000 से रु.
-                        5,000, व्यक्ति की पसंद और सामर्थ्य पर निर्भर करता है।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="card border-0">
-                        <div class="card-body px-5">
-                            <img loading="lazy" decoding="async" src="../atal-pension-yojana-apy-calculator-nivesguru.svg"
-                                alt="Atal Pension Yojana / APY कैलकुलेटर - Nivesguru"
-                                title="Atal Pension Yojana / APY कैलकुलेटर - Nivesguru">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="formula">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h3 my-5">अटल पेंशन योजना कैलकुलेटर (ओपीआई कैलकुलेटर)</h2>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-4 col-12">
-                    <h3 class="h4 my-4">ओपियम कैलकुलेटर कैसे काम करता है</h3>
-                    <p class="lead fs-6">एपीवाई कैलकुलेटर आपको आवश्यक मासिक योगदान निर्धारित करने में मदद करता है
-                        अपनी वांछित पेंशन राशि प्राप्त करें। यह आपकी वर्तमान उम्र, जिस उम्र में है, को ध्यान में रखता है
-                        आप योगदान देना शुरू करते हैं, और चुनी गई पेंशन राशि।</p>
-                </div>
-                <div class="col-md-8 col-12">
-                    <h3 class="h4 my-4">ओपीआई कैलकुलेटर का उपयोग करने के चरण</h3>
-                    <p class="lead fs-6 mb-2"><strong>1. इनपुट आयु : </strong> अपनी वर्तमान आयु दर्ज करें.</p>
-                    <p class="lead fs-6 mb-2"><strong>2. चुसे में पेंशन राशि : </strong> वांछित पेंशन का चयन करें
-                        वह राशि जो आप सेवानिवृत्ति के बाद मासिक प्राप्त करना चाहते हैं।</p>
-                    <p class="lead fs-6 mb-2"><strong>3. योगदान की गणना करें : </strong> कैलकुलेटर करेगा
-                        चुनी गई पेंशन प्राप्त करने के लिए आवश्यक मासिक योगदान की गणना करें।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h3 class="h4 my-4">देश अटल पेंशन योजना निवेश कैलकुलेटर कैसे काम करता है?</h3>
-                    <p class="lead fs-6">अटल पेंशन योजना निवेश कैलकुलेटर एक सरल उपकरण है जो इसमें शामिल होता है
-                        खाते में दो मुख्य इनपुट होते हैं: निवेशक की आयु और अपेक्षित मासिक पेंशन राशि। आधारित
-                        इन इनपुटों पर, कैलकुलेटर मासिक योगदान का अनुमान लगाता है
-                        वांछित पेंशन राशि प्राप्त करने के लिए आवश्यक है। आवश्यक मासिक योगदान की गणना करने के लिए
-                        अटल पेंशन योजना खाते के लिए, कैलकुलेटर एक सूत्र का उपयोग करता है जो ध्यान में रखता है
-                        निवेशक की आयु, अपेक्षित मासिक पेंशन राशि और निवेश अवधि।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <div class="card my-4">
-                        <div class="card-body">
-                            <div class="table-responsive">
-                                <table class="table table-sm table-hover lead fs-6">
-                                    <thead class="bg-light">
-                                        <tr>
-                                            <td>तूफानी युग</td>
-                                            <td>योगदान के वर्ष</td>
-                                            <td><strong>₹1,000</strong> मासिक पेंशन
-                                                <hr /> <strong>₹1.70</strong> लाखों का कॉर्पस रिटर्न
-                                            </td>
-                                            <td><strong>₹2,000</strong> मासिक पेंशन
-                                                <hr /> <strong>₹3.40</strong> लाखों का कॉर्पस रिटर्न
-                                            </td>
-                                            <td><strong>₹3,000</strong> मासिक पेंशन
-                                                <hr /> <strong>₹5.10</strong> लाखों का कॉर्पस रिटर्न
-                                            </td>
-                                            <td><strong>₹4,000</strong> मासिक पेंशन
-                                                <hr /> <strong>₹6.80</strong> लाखों का कॉर्पस रिटर्न
-                                            </td>
-                                            <td><strong>₹5,000</strong> मासिक पेंशन
-                                                <hr /> <strong>₹8.50</strong> लाखों का कॉर्पस रिटर्न
-                                            </td>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr>
-                                            <td>18</td>
-                                            <td>42</td>
-                                            <td>42</td>
-                                            <td>84</td>
-                                            <td>126</td>
-                                            <td>168</td>
-                                            <td>210</td>
-                                        </tr>
-                                        <tr>
-                                            <td>19</td>
-                                            <td>41</td>
-                                            <td>46</td>
-                                            <td>92</td>
-                                            <td>138</td>
-                                            <td>183</td>
-                                            <td>228</td>
-                                        </tr>
-                                        <tr>
-                                            <td>20</td>
-                                            <td>40</td>
-                                            <td>50</td>
-                                            <td>100</td>
-                                            <td>150</td>
-                                            <td>198</td>
-                                            <td>248</td>
-                                        </tr>
-                                        <tr>
-                                            <td>21</td>
-                                            <td>39</td>
-                                            <td>54</td>
-                                            <td>108</td>
-                                            <td>162</td>
-                                            <td>215</td>
-                                            <td>269</td>
-                                        </tr>
-                                        <tr>
-                                            <td>22</td>
-                                            <td>38</td>
-                                            <td>59</td>
-                                            <td>117</td>
-                                            <td>177</td>
-                                            <td>234</td>
-                                            <td>292</td>
-                                        </tr>
-                                        <tr>
-                                            <td>23</td>
-                                            <td>37</td>
-                                            <td>64</td>
-                                            <td>127</td>
-                                            <td>192</td>
-                                            <td>254</td>
-                                            <td>318</td>
-                                        </tr>
-                                        <tr>
-                                            <td>24</td>
-                                            <td>36</td>
-                                            <td>70</td>
-                                            <td>139</td>
-                                            <td>208</td>
-                                            <td>277</td>
-                                            <td>346</td>
-                                        </tr>
-                                        <tr>
-                                            <td>25</td>
-                                            <td>35</td>
-                                            <td>76</td>
-                                            <td>151</td>
-                                            <td>226</td>
-                                            <td>301</td>
-                                            <td>376</td>
-                                        </tr>
-                                        <tr>
-                                            <td>26</td>
-                                            <td>34</td>
-                                            <td>82</td>
-                                            <td>164</td>
-                                            <td>246</td>
-                                            <td>327</td>
-                                            <td>409</td>
-                                        </tr>
-                                        <tr>
-                                            <td>27</td>
-                                            <td>33</td>
-                                            <td>90</td>
-                                            <td>178</td>
-                                            <td>268</td>
-                                            <td>356</td>
-                                            <td>446</td>
-                                        </tr>
-                                        <tr>
-                                            <td>28</td>
-                                            <td>32</td>
-                                            <td>97</td>
-                                            <td>194</td>
-                                            <td>292</td>
-                                            <td>388</td>
-                                            <td>485</td>
-                                        </tr>
-                                        <tr>
-                                            <td>29</td>
-                                            <td>31</td>
-                                            <td>106</td>
-                                            <td>212</td>
-                                            <td>318</td>
-                                            <td>423</td>
-                                            <td>529</td>
-                                        </tr>
-                                        <tr>
-                                            <td>30</td>
-                                            <td>30</td>
-                                            <td>116</td>
-                                            <td>231</td>
-                                            <td>347</td>
-                                            <td>462</td>
-                                            <td>577</td>
-                                        </tr>
-                                        <tr>
-                                            <td>31</td>
-                                            <td>29</td>
-                                            <td>126</td>
-                                            <td>252</td>
-                                            <td>379</td>
-                                            <td>504</td>
-                                            <td>630</td>
-                                        </tr>
-                                        <tr>
-                                            <td>32</td>
-                                            <td>28</td>
-                                            <td>138</td>
-                                            <td>276</td>
-                                            <td>414</td>
-                                            <td>551</td>
-                                            <td>689</td>
-                                        </tr>
-                                        <tr>
-                                            <td>33</td>
-                                            <td>27</td>
-                                            <td>151</td>
-                                            <td>302</td>
-                                            <td>453</td>
-                                            <td>602</td>
-                                            <td>752</td>
-                                        </tr>
-                                        <tr>
-                                            <td>34</td>
-                                            <td>26</td>
-                                            <td>165</td>
-                                            <td>330</td>
-                                            <td>495</td>
-                                            <td>659</td>
-                                            <td>824</td>
-                                        </tr>
-                                        <tr>
-                                            <td>35</td>
-                                            <td>25</td>
-                                            <td>181</td>
-                                            <td>362</td>
-                                            <td>543</td>
-                                            <td>722</td>
-                                            <td>902</td>
-                                        </tr>
-                                        <tr>
-                                            <td>36</td>
-                                            <td>24</td>
-                                            <td>198</td>
-                                            <td>396</td>
-                                            <td>594</td>
-                                            <td>792</td>
-                                            <td>990</td>
-                                        </tr>
-                                        <tr>
-                                            <td>37</td>
-                                            <td>23</td>
-                                            <td>218</td>
-                                            <td>436</td>
-                                            <td>654</td>
-                                            <td>870</td>
-                                            <td>1,087</td>
-                                        </tr>
-                                        <tr>
-                                            <td>38</td>
-                                            <td>22</td>
-                                            <td>240</td>
-                                            <td>480</td>
-                                            <td>720</td>
-                                            <td>957</td>
-                                            <td>1,196</td>
-                                        </tr>
-                                        <tr>
-                                            <td>39</td>
-                                            <td>21</td>
-                                            <td>264</td>
-                                            <td>528</td>
-                                            <td>792</td>
-                                            <td>1,054</td>
-                                            <td>1,318</td>
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-3 col-md-4 col-12">
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="fixed-deposit-fd-calculator"><span class="fs-5">🪙</span> FD कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="sb-calculator"><span class="fs-5">🪙</span> SB
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="rd-calculator"><span class="fs-5">🪙</span> RD
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="sukanya-samriddhi-yojana-ssy-calculator"><span class="fs-5">🪙</span> SSY
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="ppf-calculator"><span class="fs-5">🪙</span> PPF
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="national-pension-system-nps-calculator"><span class="fs-5">🪙</span> NPS
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator"><span
-                                    class="fs-5">🪙</span> PMJJBY
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="pradhan-mantri-suraksha-bima-yojana-pmsby-calculator"><span class="fs-5">🪙</span>
-                                PMSBY
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="kvp-calculator"><span class="fs-5">🪙</span> KVP
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="national-savings-certificate-nsc-calculator"><span class="fs-5">🪙</span> NSC
-                                कैलकुलेटर</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="sgb-calculator"><span class="fs-5">🪙</span> SGB
-                                कैलकुलेटर</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-lg-9 col-md-8 col-12">
-                    <h2 class="h3 my-5">अटल पेंशन योजना निवेश कैलकुलेटर का उपयोग कैसे करें?</h2>
-                    <p class="lead fs-6"><strong>अपेक्षित टी मासिक अंशदान का अनुमान: </strong>एक अटल का उपयोग करके
-                        पेंशन योजना निवेश कैलकुलेटर, निवेशक आवश्यक मासिक योगदान का अनुमान लगा सकते हैं
-                        अपनी वांछित पेंशन राशि प्राप्त करने के लिए।</p>
-                    <p class="lead fs-6"><strong>सेवानिवृत्ति के लिए योजना: </strong> अटल पेंशन योजना का उपयोग करके
-                        निवेश कैलकुलेटर, निवेशक अपनी सेवानिवृत्ति की योजना बना सकते हैं और सुनिश्चित कर सकते हैं कि उनके
-                        पास है
-                        सेवानिवृत्त होने के बाद उनकी जीवनशैली को सहारा देने के लिए पर्याप्त धनराशि उपलब्ध है।</p>
-                    <p class="lead fs-6"><strong>आयु और निवेश अवधि के प्रभाव को समझना: </strong> निवेशक की उम्र और निवेश
-                        की अवधि का राशि पर महत्वपूर्ण प्रभाव पड़ सकता है
-                        APY खाते में अर्जित धन। अटल पेंशन योजना निवेश कैलकुलेटर का उपयोग करके, निवेशक
-                        वे अपनी बचत पर विभिन्न आयु और निवेश अवधि के प्रभाव को निर्धारित कर सकते हैं।</p>
-                    <p class="lead fs-6"><strong>सही पेंशन राशि का चयन: </strong> अटल पेंशन योजना
-                        विभिन्न पेंशन राशियाँ प्रदान करता है जिन्हें निवेशक चुन सकते हैं। अटल पेंशन योजना का उपयोग करके
-                        निवेश कैलकुलेटर, निवेशक विभिन्न पेंशन के लिए आवश्यक योगदान की तुलना कर सकते हैं
-                        राशियाँ चुनें और वह चुनें जो उनके वित्तीय लक्ष्यों के लिए सबसे उपयुक्त हो।</p>
-                    <p class="lead fs-6"><strong>कर लाभ का लाभ उठाना:</strong> अटल पेंशन योजना
-                        आयकर अधिनियम की धारा 80सीसीडी के तहत कर लाभ प्रदान करता है, जो निवेशकों को दावा करने की अनुमति
-                        देता है
-                        योजना में निवेश की गई राशि पर कटौती। अटल पेंशन योजना निवेश का उपयोग करके
-                        कैलकुलेटर, निवेशक यह सुनिश्चित कर सकते हैं कि वे इन कर लाभों का पूरा लाभ उठाएँ।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-8 col-md-6 col-12">
-                    <h2 class="h3 my-5">अटल पेंशन योजना निवेश की परिपक्वता राशि की गणना का उपयोग करके की जाती है
-                        निम्नलिखित सूत्र:
-                    </h2>
-                    <p class="lead fs-6">पी = (ए * एफ) / [(1 + आर)^(एन/12) - 1
-                        <br> यहाँ:<br> पी = मासिक योगदान
-                        <br>ए = अपेक्षित मासिक पेंशन राशि
-                        <br> एफ = निवेश की आयु के आधार पर संचय कारक
-                        <br>आर = रिटर्न की अपेक्षित दर (प्रतिशत में)
-                        <br> नहीं = निवेश अवधि (तीन महीने)
-                    </p>
-                    <div class="my-4">
-                        <a href="#calculator" title="APY कैलकुलेटर"
-                            class="btn btn-outline-primary rounded-pill shadow-none px-5">ओपी कलुलतो</a>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <div class="card border-0 my-5">
-                        <div class="card-body">
-                            <img loading="lazy" decoding="async" src="../nivesguru-investment-calculator-apy.svg"
-                                alt="APY कैलकुलेटर for Investment - Nivesguru"
-                                title="APY कैलकुलेटर for Investment - Nivesguru">
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h5 class="text-danger my-3">तीन सोम्मे लोकप्रिय निवेश कैलकुलेटर</h5>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-mssc.webp" class="img-fluid d-block mx-auto"
-                                    alt="Mahila Samman Savings Certificate / MSSC"
-                                    title="Mahila Samman Savings Certificate / MSSC" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">मौसा कैलकुलेटर</h3>
-                                    <a href="mahila-samman-savings-certificate-mssc-calculator"
-                                        title="Mahila Samman Savings Certificate / MSSC कैलकुलेटर"
-                                        class="stretched-link shadow-none lead fs-6">महिला सम्मान बचत
-                                        प्रमाणपत्र</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-mis.webp" class="img-fluid d-block mx-auto"
-                                    alt="Post Office Monthly Income Scheme / MIS"
-                                    title="Post Office Monthly Income Scheme / MIS" width="105" height="105"
-                                    loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">मिस कैलकुलेटर</h3>
-                                    <a href="post-office-monthly-income-scheme-mis-calculator"
-                                        class="stretched-link shadow-none lead fs-6"
-                                        title="Post Office Monthly Income Scheme / MIS कैलकुलेटर">डाकघर मासिक
-                                        आय योजना</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="card mb-4 p-3">
-                        <div class="row g-0">
-                            <div class="col-md-4">
-                                <img src="../res/icon/post-office-td.webp" class="img-fluid d-block mx-auto"
-                                    alt="Post Office Time Deposit / TD" title="Post Office Time Deposit / TD"
-                                    width="105" height="105" loading="lazy">
-                            </div>
-                            <div class="col-md-8">
-                                <div class="card-body">
-                                    <h3 class="card-title h5">टॉड कैलकुलेटर</h3>
-                                    <!-- <p class="card-text mb-2">Post Office Time Deposit</p> -->
-                                    <a href="post-office-time-deposit-td-calculator"
-                                        class="stretched-link shadow-none lead fs-6"
-                                        title="Post Office Time Deposit / TD कैलकुलेटर">डाकघर सावधि जमा
-                                        योजना</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="conclusion">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h3 my-5">निष्कर्ष: अटल पेंशन योजना से अपना भविष्य सुरक्षित करें</h2>
-                    <p class="lead fs-6">अटल पेंशन योजना निवेश कैलकुलेटर निवेशकों के लिए एक उपयोगी उपकरण है
-                        अपनी सेवानिवृत्ति के लिए बचत करना चाह रहे हैं। अटल पेंशन योजना निवेश कैलकुलेटर का उपयोग करके,
-                        निवेशक अपनी वांछित पेंशन प्राप्त करने के लिए आवश्यक मासिक योगदान का अनुमान लगा सकते हैं
-                        राशि, उनके निवेश के बारे में सूचित निर्णय लें और उनकी सेवानिवृत्ति की योजना बनाएं। चाहे
-                        आप एक निवेशक हैं जो अपनी सेवानिवृत्ति के लिए बचत करना चाहते हैं या निवेश में रुचि रखने वाले
-                        व्यक्ति हैं
-                        APY, एक अटल पेंशन योजना निवेश कैलकुलेटर आपके वित्तीय लक्ष्यों को प्राप्त करने में आपकी सहायता कर
-                        सकता है। इसलिए
-                        यदि आप अपनी सेवानिवृत्ति में निवेश शुरू करने के लिए तैयार हैं, तो अटल पेंशन योजना का उपयोग शुरू
-                        करें
-                        निवेश कैलकुलेटर आज!</p>
-                    <p class="lead fs-6"><strong>निष्कर्ष के तौर पर, </strong>अटल पेंशन योजना एक शक्तिशाली उपकरण है
-                        सेवानिवृत्ति के दौरान अपना वित्तीय भविष्य सुरक्षित करें। यह गारंटीशुदा पेंशन, कर लाभ, प्रदान
-                        करता है
-                        और अपनी पेंशन राशि चुनने में लचीलापन। APY कैलकुलेटर का उपयोग करके और समझकर
-                        एपीवाई चार्ट से आप अपनी सेवानिवृत्ति योजना पर नियंत्रण रख सकते हैं। इंतज़ार मत करो; APY में आज
-                        ही नामांकन करें
-                        और आर्थिक रूप से सुरक्षित सेवानिवृत्ति की दिशा में यात्रा शुरू करें।</p>
-                    <p class='lead fs-6'>अधिक जानकारी और व्यक्तिगत सहायता के लिए, बेझिझक हमसे संपर्क करें।
-                        या आधिकारिक एपीवाई वेबसाइट पर जाएं।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="faqs">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h3 my-5">नकली - बार-बार बढ़ती लागत</h2>
-                    <p>यदि अफ़ीम धारक की मृत्यु हो जाए तो क्या होगा?</p>
-                    <p class="lead fs-6">मृत्यु की स्थिति में, पेंशन संपत्ति की संचित राशि का भुगतान किया जाएगा
-                        पति या पत्नी, जो डिफ़ॉल्ट नामांकित व्यक्ति है या एपीवाई के लिए ग्राहक द्वारा निर्धारित नामित
-                        व्यक्ति है
-                        खाता।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <p>ओह क्या अफ़ीम के लिए पात्र नहीं है?</p>
-                    <p class="lead fs-6">आयकर दाता इस योजना में शामिल नहीं हो सकते, वित्त मंत्रालय द्वारा संशोधित,
-                        अटल पेंशन योजना (एपीवाई) योजना के लिए भारत सरकार। 5 अक्टूबर 2022 तक की डेडलाइन थी
-                        आयकर दाताओं के लिए इस योजना से जुड़ने का प्रावधान किया गया। अगर आपकी आय छूट से अधिक है
-                        कर दाखिल करने और भुगतान करने के लिए सीमा आवश्यक है और अटल पेंशन योजना (एपीवाई) के लिए पात्र नहीं
-                        हैं
-                        योजनाएं.</p>
-
-                    <p>क्या परिपक्वता से पहले राशि निकाली जा सकती है?</p>
-                    <p class="lead fs-6">अटल पेंशन योजना (एपीवाई) के दिशानिर्देशों के अनुसार, सब्सक्राइबर इससे बाहर निकल
-                        सकता है
-                        60 वर्ष पूरे होने पर APY योजना और पेंशन प्राप्त कर सकते हैं। इसके अलावा, कुछ हैं
-                        कुछ परिदृश्य जहां ग्राहक अटल पेंशन योजना से बाहर हो सकते हैं
-                        अभिदाता की आयु 60 वर्ष हो जाती है।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <p>यदि मेरे पास पहले से ही नौकरी है तो क्या मैं इसमें शामिल हो सकता हूँ?</p>
-                    <p class="lead fs-6">हां, एपीवाई सभी व्यक्तियों के लिए खुला है, चाहे उनका रोजगार कुछ भी हो
-                        स्थिति। यह उन लोगों के लिए विशेष रूप से फायदेमंद है जिनके पास औपचारिक पेंशन योजनाओं तक पहुंच
-                        नहीं है।</p>
-
-                    <p>यदि मैं मासिक अंशदान चूक जाऊं तो क्या होगा?</p>
-                    <p class="lead fs-6">योगदान न देने पर जुर्माना और निलंबन हो सकता है
-                        फ़ायदे। समय पर भुगतान सुनिश्चित करना महत्वपूर्ण है।</p>
-
-                    <p>क्या मैं बाद में अपनी पेंशन राशि बदल सकता हूँ?</p>
-                    <p class="lead fs-6">हां, आप अपनी पेंशन राशि को संशोधित कर सकते हैं, लेकिन इसके लिए आपको अपने पास
-                        जाना होगा
-                        बैंक और विशिष्ट दिशानिर्देशों का पालन।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <hr>
-                    <ul class="list-group list-group-flush">
-                        <li class="list-group-item lead fs-6 border-0 py-1 px-0">
-                            <time pubdate="pubdate" datetime="2023-09-26">Modified : Sep 26, 2023</time>
-                        </li>
-                        <li class="list-group-item lead pt-0 px-0">
-                            Author : <a href="https://anupammondal.in" title="Posts by Anupam Mondal"
-                                rel="author">Anupam Mondal</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!-- <section class="g-adsense">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <div class="g-multiplex-adsense">
-                        <ins class="adsbygoogle" style="display:block" data-ad-format="autorelaxed"
-                            data-ad-client="ca-pub-1195438021979002" data-ad-slot="2998638475"></ins>
-                        <script>
-                            (adsbygoogle = window.adsbygoogle || []).push({});
-                        </script>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section> -->
     <footer class="bg-dark">
         <div class="container-fluid bg-duo">
             <div class="row">
@@ -1391,22 +397,22 @@
                 <div class="col-lg-3 col-md-6 col-12">
                     <ul class="nav flex-column text-center mt-4">
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="./">Homepage</a>
+                            <a class="nav-link text-white" href="./">होम पेज</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="about-us">About us</a>
+                            <a class="nav-link text-white" href="about-us">हमारे बारे में</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="contact-us">Contact us</a>
+                            <a class="nav-link text-white" href="contact-us">संपर्क करें</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="faq-page">FAQ page</a>
+                            <a class="nav-link text-white" href="faq-page">सवाल-जवाब</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../privacy-policy">Privacy policy</a>
+                            <a class="nav-link text-white" href="../privacy-policy">प्राइवेसी पॉलिसी</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../terms-and-conditions">Terms & condition</a>
+                            <a class="nav-link text-white" href="../terms-and-conditions">नियम और शर्तें</a>
                         </li>
                     </ul>
                 </div>
@@ -1465,329 +471,27 @@
                     <img src="../maskable_icon_x192.png" width="130" height="130"
                         class="rounded-circle mx-auto mt-3 d-block" loading="lazy"
                         alt="Investment make easy with Nivesguru" title="Investment make easy with Nivesguru">
-                    <p class="h5 text-white text-center mt-3">Investment make<br>easy with Nivesguru</p>
-                    <p class="text-center text-white"><a class="text-white" href="../sitemap.html">HTML Sitemap</a> | <a
-                            class="text-white" href="../sitemap.xml">XML Sitemap</a></p>
+                    <p class="h5 text-white text-center mt-3">निवेश हुआ आसान<br>Nivesguru के साथ</p>
+                    <p class="text-center text-white"><a class="text-white" href="../sitemap.html">HTML साइटमैप</a> | <a
+                            class="text-white" href="../sitemap.xml">XML साइटमैप</a></p>
                 </div>
             </div>
         </div>
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru के कैलकुलेटर और लेख सिर्फ़ जानकारी के लिए हैं — यह निवेश, टैक्स या क़ानूनी सलाह नहीं है। नतीजे अनुमान हैं; फ़ैसला लेने से पहले ताज़ा दरें और नियम जाँच लें, या SEBI में पंजीकृत सलाहकार से पूछें।</p>
+                    <p>🇮🇳 Nivesguru &copy; 2026 | सह-प्रायोजक -
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
-                        Designed & Developed by : Team
-                        <a class="text-warning" href="https://anupammondal.in" target="_blank">Anupam Mondal</a>
+                        डिज़ाइन और डेवलपमेंट: टीम
+                        <a class="text-warning" href="https://anupammondal.in" target="_blank">अनुपम मंडल</a>
                     </p>
                 </div>
             </div>
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
-    <script>
-        function dispInv() {
-            let invdisp = document.getElementById("totinv").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
-        }
-
-        function dispAge() {
-            let aged = document.getElementById("dage").value;
-            document.getElementById("age-disp").innerHTML = aged;
-        }
-
-        function npsCalc() {
-            let invdisp = document.getElementById("totinv").value;
-            let age = document.getElementById("dage").value;
-            let invpm = 0;
-            if (invdisp == 1000) {
-                if (age == 18) {
-                    invpm = 42;
-                } else if (age == 19) {
-                    invpm = 46;
-                } else if (age == 20) {
-                    invpm = 50;
-                } else if (age == 21) {
-                    invpm = 54;
-                } else if (age == 22) {
-                    invpm = 59;
-                } else if (age == 23) {
-                    invpm = 64;
-                } else if (age == 24) {
-                    invpm = 70;
-                } else if (age == 25) {
-                    invpm = 76;
-                } else if (age == 26) {
-                    invpm = 82;
-                } else if (age == 27) {
-                    invpm = 90;
-                } else if (age == 28) {
-                    invpm = 97;
-                } else if (age == 29) {
-                    invpm = 106;
-                } else if (age == 30) {
-                    invpm = 116;
-                } else if (age == 31) {
-                    invpm = 126;
-                } else if (age == 32) {
-                    invpm = 138;
-                } else if (age == 33) {
-                    invpm = 151;
-                } else if (age == 34) {
-                    invpm = 165;
-                } else if (age == 35) {
-                    invpm = 181;
-                } else if (age == 36) {
-                    invpm = 198;
-                } else if (age == 37) {
-                    invpm = 218;
-                } else if (age == 38) {
-                    invpm = 240;
-                } else if (age == 39) {
-                    invpm = 264;
-                } else if (age == 40) {
-                    invpm = 291;
-                } else {
-                    invpm = 0;
-                }
-            } else if (invdisp == 2000) {
-                if (age == 18) {
-                    invpm = 84;
-                } else if (age == 19) {
-                    invpm = 92;
-                } else if (age == 20) {
-                    invpm = 100;
-                } else if (age == 21) {
-                    invpm = 108;
-                } else if (age == 22) {
-                    invpm = 117;
-                } else if (age == 23) {
-                    invpm = 127;
-                } else if (age == 24) {
-                    invpm = 139;
-                } else if (age == 25) {
-                    invpm = 151;
-                } else if (age == 26) {
-                    invpm = 164;
-                } else if (age == 27) {
-                    invpm = 178;
-                } else if (age == 28) {
-                    invpm = 194;
-                } else if (age == 29) {
-                    invpm = 212;
-                } else if (age == 30) {
-                    invpm = 231;
-                } else if (age == 31) {
-                    invpm = 252;
-                } else if (age == 32) {
-                    invpm = 276;
-                } else if (age == 33) {
-                    invpm = 302;
-                } else if (age == 34) {
-                    invpm = 330;
-                } else if (age == 35) {
-                    invpm = 362;
-                } else if (age == 36) {
-                    invpm = 396;
-                } else if (age == 37) {
-                    invpm = 436;
-                } else if (age == 38) {
-                    invpm = 480;
-                } else if (age == 39) {
-                    invpm = 528;
-                } else if (age == 40) {
-                    invpm = 582;
-                } else {
-                    invpm = 0;
-                }
-            } else if (invdisp == 3000) {
-                if (age == 18) {
-                    invpm = 126;
-                } else if (age == 19) {
-                    invpm = 138;
-                } else if (age == 20) {
-                    invpm = 150;
-                } else if (age == 21) {
-                    invpm = 162;
-                } else if (age == 22) {
-                    invpm = 177;
-                } else if (age == 23) {
-                    invpm = 192;
-                } else if (age == 24) {
-                    invpm = 208;
-                } else if (age == 25) {
-                    invpm = 226;
-                } else if (age == 26) {
-                    invpm = 246;
-                } else if (age == 27) {
-                    invpm = 268;
-                } else if (age == 28) {
-                    invpm = 292;
-                } else if (age == 29) {
-                    invpm = 318;
-                } else if (age == 30) {
-                    invpm = 347;
-                } else if (age == 31) {
-                    invpm = 379;
-                } else if (age == 32) {
-                    invpm = 414;
-                } else if (age == 33) {
-                    invpm = 453;
-                } else if (age == 34) {
-                    invpm = 495;
-                } else if (age == 35) {
-                    invpm = 543;
-                } else if (age == 36) {
-                    invpm = 594;
-                } else if (age == 37) {
-                    invpm = 654;
-                } else if (age == 38) {
-                    invpm = 720;
-                } else if (age == 39) {
-                    invpm = 792;
-                } else if (age == 40) {
-                    invpm = 873;
-                } else {
-                    invpm = 0;
-                }
-            } else if (invdisp == 4000) {
-                if (age == 18) {
-                    invpm = 168;
-                } else if (age == 19) {
-                    invpm = 183;
-                } else if (age == 20) {
-                    invpm = 198;
-                } else if (age == 21) {
-                    invpm = 215;
-                } else if (age == 22) {
-                    invpm = 234;
-                } else if (age == 23) {
-                    invpm = 254;
-                } else if (age == 24) {
-                    invpm = 277;
-                } else if (age == 25) {
-                    invpm = 301;
-                } else if (age == 26) {
-                    invpm = 327;
-                } else if (age == 27) {
-                    invpm = 356;
-                } else if (age == 28) {
-                    invpm = 388;
-                } else if (age == 29) {
-                    invpm = 423;
-                } else if (age == 30) {
-                    invpm = 462;
-                } else if (age == 31) {
-                    invpm = 504;
-                } else if (age == 32) {
-                    invpm = 551;
-                } else if (age == 33) {
-                    invpm = 602;
-                } else if (age == 34) {
-                    invpm = 659;
-                } else if (age == 35) {
-                    invpm = 722;
-                } else if (age == 36) {
-                    invpm = 792;
-                } else if (age == 37) {
-                    invpm = 870;
-                } else if (age == 38) {
-                    invpm = 957;
-                } else if (age == 39) {
-                    invpm = 1054;
-                } else if (age == 40) {
-                    invpm = 1164;
-                } else {
-                    invpm = 0;
-                }
-            } else {
-                if (age == 18) {
-                    invpm = 210;
-                } else if (age == 19) {
-                    invpm = 228;
-                } else if (age == 20) {
-                    invpm = 248;
-                } else if (age == 21) {
-                    invpm = 269;
-                } else if (age == 22) {
-                    invpm = 292;
-                } else if (age == 23) {
-                    invpm = 318;
-                } else if (age == 24) {
-                    invpm = 346;
-                } else if (age == 25) {
-                    invpm = 376;
-                } else if (age == 26) {
-                    invpm = 409;
-                } else if (age == 27) {
-                    invpm = 446;
-                } else if (age == 28) {
-                    invpm = 485;
-                } else if (age == 29) {
-                    invpm = 529;
-                } else if (age == 30) {
-                    invpm = 577;
-                } else if (age == 31) {
-                    invpm = 630;
-                } else if (age == 32) {
-                    invpm = 689;
-                } else if (age == 33) {
-                    invpm = 752;
-                } else if (age == 34) {
-                    invpm = 824;
-                } else if (age == 35) {
-                    invpm = 902;
-                } else if (age == 36) {
-                    invpm = 990;
-                } else if (age == 37) {
-                    invpm = 1087;
-                } else if (age == 38) {
-                    invpm = 1196;
-                } else if (age == 39) {
-                    invpm = 1318;
-                } else if (age == 40) {
-                    invpm = 1454;
-                } else {
-                    invpm = 0;
-                }
-            }
-            document.getElementById("pminv").innerHTML = invpm;
-            // document.getElementById("dpstpm").innerHTML = invpm;
-            // document.getElementById("pnsnval").innerHTML = invdisp;
-            // console.log(aged);
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Investment / month</td><th class='text-end'>" + invpm + "</td></tr><tr><td>Pension / month</td><th class='text-end'>" + invdisp + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [invpm, invdisp];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
-        }
-    </script>
-    <script src="../app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/app.js"></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 {% endraw %}

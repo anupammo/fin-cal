@@ -1,19 +1,19 @@
 ---json
 {
-  "title": "বিনামূল্যে প্রধানমন্ত্রী নিরাপত্তা বিমা যোজনা / PMSBY ক্যালকুলেটর",
-  "description": "প্রধানমন্ত্রী সুরক্ষা বিমা যোজনা (PMSBY) হল একটি সরকার-সমর্থিত জীবন বীমা প্রকল্প যা পলিসিধারীর পরিবারকে আর্থিক সুরক্ষা প্রদান করে",
+  "title": "PMSBY ক্যালকুলেটর: ₹20-এ ₹2 লাখের দুর্ঘটনা বিমা — পরিবারের খরচ দেখুন | Nivesguru",
+  "description": "প্রধানমন্ত্রী সুরক্ষা বিমা যোজনা (PMSBY) ক্যালকুলেটর: পরিবারের কতজনের বিমা, সঙ্গে PMJJBY নেবেন কি না — দেখুন বছরের প্রিমিয়াম আর দুর্ঘটনায় কত পাবেন।",
   "translations": [
     "en",
-    "bn",
-    "hi"
+    "hi",
+    "bn"
   ],
-  "ogImage": "https://nivesguru.in/res/meta/pradhan-mantri-suraksha-bima-yojana-calculator.png",
+  "ogImage": "https://nivesguru.in/res/meta/pradhan-mantri-suraksha-bima-yojana-pmsby-calculator.png",
   "pageStyle": "styles/bn-pradhan-mantri-suraksha-bima-yojana-pmsby-calculator.njk",
   "pageSchema": "schema/bn-pradhan-mantri-suraksha-bima-yojana-pmsby-calculator.njk"
 }
 ---
 {% raw %}
-    <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
+    <a class="visually-hidden-focusable ng-skip" href="#main">মূল অংশে যান</a>
     <nav class="navbar ng-nav navbar-expand-lg" aria-label="Main">
                 <div class="container">
                     <a class="navbar-brand fw-bold" href="./" title="Nivesguru">
@@ -24,7 +24,7 @@
                     </a>
                     <div class="ng-actions d-flex align-items-center order-lg-last ms-auto ms-lg-2">
                         <span id="ngLang" class="d-none d-sm-inline-flex"></span>
-                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">Search</span><kbd class="d-none d-xl-inline">/</kbd></button>
+                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">খুঁজুন</span><kbd class="d-none d-xl-inline">/</kbd></button>
                         <button type="button" class="ng-icon-btn ng-theme-btn" id="ngTheme" aria-label="Toggle dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
                     </div>
                     <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
@@ -40,10 +40,11 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/bn/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>মানি হাব</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Investment ক্যালকুলেটর
+                                    বিনিয়োগ প্রকল্প
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li>
@@ -92,7 +93,7 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Finance ক্যালকুলেটর
+                                    লোন ও ট্যাক্স
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="emi-calculator-online">EMI ক্যালকুলেটর</a></li>
@@ -100,20 +101,32 @@
                                             href="systematic-investment-plan-sip-return-calculator">SIP
                                             ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="swp-calculator-online">SWP ক্যালকুলেটর</a></li>
-                                    <li><a class="dropdown-item" href="compound-interest-calculator">Compound Interest
-                                            ক্যালকুলেটর</a></li>
-                                    <li><a class="dropdown-item" href="simple-interest-calculator">Simple Interest
-                                            ক্যালকুলেটর</a></li>
-                                    <li><a class="dropdown-item" href="inflation-calculator-india">Inflation
-                                            ক্যালকুলেটর</a></li>
-                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">Lumpsum
-                                            ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="compound-interest-calculator">চক্রবৃদ্ধি সুদ ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="simple-interest-calculator">সরল সুদ ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="inflation-calculator-india">মূল্যবৃদ্ধি ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">এককালীন বিনিয়োগ ক্যালকুলেটর</a></li>
+                                
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="salary-calculator">স্যালারি (ইন-হ্যান্ড) ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="hra-calculator">HRA ছাড় ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="epf-calculator">EPF (PF) ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="gratuity-calculator">গ্র্যাচুইটি ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="tds-calculator">TDS ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="capital-gain-tax-calculator">ক্যাপিটাল গেন ট্যাক্স ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="gst-calculator">GST ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="home-loan-emi-calculator">হোম লোন EMI ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="retirement-calculator">অবসর পরিকল্পনা ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="step-up-sip-calculator">স্টেপ-আপ SIP ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">গোল SIP ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="cagr-calculator">CAGR ক্যালকুলেটর</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Savings ক্যালকুলেটর
+                                    ব্যাংক সঞ্চয়
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD ক্যালকুলেটর</a>
@@ -146,12 +159,12 @@
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    About
+                                    আমাদের কথা
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="about-us">About us</a></li>
-                                    <li><a class="dropdown-item" href="contact-us">Contact us</a></li>
-                                    <li><a class="dropdown-item" href="faq-page">FAQ</a></li>
+                                    <li><a class="dropdown-item" href="about-us">আমাদের সম্পর্কে</a></li>
+                                    <li><a class="dropdown-item" href="contact-us">যোগাযোগ</a></li>
+                                    <li><a class="dropdown-item" href="faq-page">প্রশ্নোত্তর</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -170,14 +183,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu" data-bs-popper="static">
-                                    <li><a class="dropdown-item"
-                                            href="../pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">English</a>
-                                    </li>
-                                    <li><a class="dropdown-item"
-                                            href="../hi/pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">हिंदी</a>
-                                    </li>
-                                    <li><a class="dropdown-item"
-                                            href="./pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">বাংলা</a></li>
                                 </ul>
                             </li>
                         </ul>
@@ -189,66 +197,61 @@
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
-                        <div class="card shadow border-0">
-                            <div class="card-body">
-                                <div class="p-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="./">Home</a></li>
-                                            <li class="breadcrumb-item active"
-                                                aria-current="pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">
-                                                PMSBY ক্যালকুলেটর</li>
-                                        </ol>
-                                    </nav>
-                                    <h1 class="lead fw-bold mb-5 fs-3">বিনামূল্যে প্রধানমন্ত্রী নিরাপত্তা বিমা যোজনা /
-                                        PMSBY ক্যালকুলেটর</h1>
-                                    <form class="pt-">
-                                        <div class="mb-3">
-                                            <label for="dage" class="form-label">Starting Age: <strong class="fs-3"
-                                                    id="age-disp">37</strong></label>
-                                            <input type="range" class="form-range" min="18" max="70" step="1" value="37"
-                                                id="dage" onchange="dispAge()">
-                                            <div class="row">
-                                                <span class="col">18 Year</span>
-                                                <span class="text-end col">70 Year</span>
-                                            </div>
-                                        </div>
-                                        <div class="row">
-                                            <div class="col">
-                                                <div class="my-2">
-                                                    <p class="form-label">Premium / Year : ₹ <strong class="fs-4">20
-                                                        </strong></p>
-                                                </div>
-                                            </div>
-                                            <div class="col">
-                                                <div class="my-2">
-                                                    <p class="form-label float-end">Sum Assured : <strong class="fs-3">2
-                                                        </strong>Lac</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="my-4">
-                                            <button type="button" onclick="pmsbyCalc();"
-                                                class="btn btn-primary rounded-pill shadow-none px-5">Calculate</button>
-                                        </div>
-                                    </form>
-                                </div>
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">হোম</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">PMSBY ক্যালকুলেটর</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">PMSBY ক্যালকুলেটর — বছরে ₹20, ₹2 লাখের দুর্ঘটনা বিমা</h1>
+                                <p class="text-muted small mb-4">বছরে ₹20 · ₹2 লাখ দুর্ঘটনা কভার · 18 থেকে 70 বছর</p>
+                                <form class="ng-calc" onsubmit="return false">
+        <div class="mb-3">
+            <label class="form-label" for="age">আপনার বয়স</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="age" data-sync="ageR"
+                min="0" step="any" value="35"><span class="input-group-text"> বছর</span></div>
+            <input type="range" class="form-range" id="ageR" data-sync="age" min="18" max="80" step="1" value="35" aria-label="আপনার বয়স slider">
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="n">পরিবারের কতজনের বিমা</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="n" data-sync="nR"
+                min="0" step="any" value="2"><span class="input-group-text"> জন</span></div>
+            <input type="range" class="form-range" id="nR" data-sync="n" min="1" max="8" step="1" value="2" aria-label="পরিবারের কতজনের বিমা slider">
+        </div>
+        <div class="form-check form-switch mb-3">
+            <input class="form-check-input" type="checkbox" role="switch" id="both">
+            <label class="form-check-label" for="both">সঙ্গে PMJJBY-ও (₹436, ₹2 লাখ জীবন বিমা) নেব</label>
+        </div>
+                                </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div>
-                                    <canvas id="myChart"></canvas>
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">PMSBY: আপনার খরচ আর কভার</h2>
+                                <div class="ng-kpi mb-3"><small>বার্ষিক প্রিমিয়াম (মোট)</small><span class="ng-big" id="prem">–</span></div>
+                                <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>দুর্ঘটনায় মৃত্যু/পুরো অক্ষমতা</small><b id="death">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>আংশিক অক্ষমতা</small><b id="part">–</b></div></div></div>
+                                <p class="small mb-2" id="note"></p>
+                                <div class="ng-share mt-4 pt-3 border-top">
+                                    <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=PMSBY%20%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%95%E0%A7%81%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A6%B0%20%E2%80%93%20%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A7%87%2C%20%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A7%81%E0%A6%B2%20%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A6%BE%E0%A6%AC%3A%20https%3A//nivesguru.in/bn/pradhan-mantri-suraksha-bima-yojana-pmsby-calculator" target="_blank" rel="noopener">WhatsApp-এ শেয়ার করুন</a>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">প্রিন্ট / PDF সেভ করুন</button>
                                 </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="card shadow border-0 my-3">
+                            <div class="card-body px-4 px-md-5 small">
+                                <time datetime="2026-12-12">আপডেট: 12 ডিসেম্বর 2026</time> · লেখক: <a
+                                    href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">অনুপম মণ্ডল</a>
+                                · সরকার নির্ধারিত প্রিমিয়াম আর কভার (জুন–মে বিমা বছর)
                             </div>
                         </div>
                     </div>
@@ -256,339 +259,74 @@
             </div>
         </div>
     </header>
-    <section id="intro">
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+        var T = {"ok": "প্রত্যেক সদস্যের ₹2 লাখের দুর্ঘটনা কভার। প্রিমিয়াম 1 জুনের আগে সেভিংস অ্যাকাউন্ট থেকে নিজে থেকেই কাটে।", "both": "PMJJBY যোগ করলে যে কোনো কারণে মৃত্যুতে আরও ₹2 লাখ, দুর্ঘটনায় মৃত্যুতে মোট ₹4 লাখ। (PMJJBY নেওয়া যায় 50 বছর বয়স পর্যন্ত।)", "no": "PMSBY 18 থেকে 70 বছর বয়স পর্যন্ত।"};
+        function bar(a, b) {
+            var s = a + b;
+            document.getElementById('b1').style.width = (s ? a / s * 100 : 0) + '%';
+            document.getElementById('b2').style.width = (s ? b / s * 100 : 0) + '%';
+        }
+        function rows(list) {
+            NG.setHTML('yearRows', list.map(function (r) {
+                return '<tr>' + r.map(function (c, i) { return '<td' + (i ? ' class="text-end"' : '') + '>' + c + '</td>'; }).join('') + '</tr>';
+            }).join(''));
+        }
+        function inr(v) { return NG.inr(Math.round(v)); }
+        function calc() {
+            var a = NG.val('age'), n = Math.max(1, Math.round(NG.val('n'))), both = document.getElementById('both').checked && a <= 50, ok = a >= 18 && a <= 70;
+            NG.setText('prem', ok ? inr(n * (20 + (both ? 436 : 0))) : '—');
+            NG.setText('death', ok ? inr(200000 + (both ? 200000 : 0)) : '—'); NG.setText('part', ok ? inr(100000) : '—');
+            NG.setText('note', ok ? (both ? T.both : T.ok) : T.no);
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
+    <section class="ng-content">
         <div class="container">
             <div class="row">
-                <div class="col-12">
-                    <ul class="list-group list-group-flush">
-                        <li class="list-group-item lead text-secondary py-1 px-0 border-0">
-                            <time pubdate="pubdate" datetime="2023-05-23">প্রকাশিত: 23 মে, 2023</time>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 mb-5">ভূমিকা: প্রধানমন্ত্রী নিরাপত্তা বিমা যোজনা</h2>
-                    <p class="lead fs-6">প্রধানমন্ত্রী সুরক্ষা বিমা যোজনা (PMSBY) হল একটি সরকার-সমর্থিত জীবন বীমা
-                        প্রকল্প যা পলিসিধারকের পরিবারকে তাদের অকাল মৃত্যুতে আর্থিক সুরক্ষা প্রদান করে। স্কিমটি 18 থেকে
-                        70 বছর বয়সী ব্যক্তিদের জন্য উপলব্ধ এবং একটি সাশ্রয়ী মূল্যের প্রিমিয়ামে বিভিন্ন স্তরের কভারেজ
-                        অফার করে৷ PMSBY-এর জন্য একটি বিনিয়োগ ক্যালকুলেটর বিনিয়োগকারীদের প্রিমিয়ামের পরিমাণ এবং
-                        স্কিমের অধীনে বিমাকৃত রাশি অনুমান করতে সাহায্য করতে পারে।
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="what-features">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">PMSBY-এর মূল বৈশিষ্ট্যগুলি কী কী?</h2>
-                    <p class="lead fs-6">প্রধানমন্ত্রী নিরাপত্তা বিমা যোজনা, প্রায়শই PMSBY নামে পরিচিত, ভারত সরকার
-                        কর্তৃক সূচিত একটি বীমা প্রকল্প। এটি ভারতীয় নাগরিকদের সাশ্রয়ী মূল্যের দুর্ঘটনা বীমা প্রদানের
-                        জন্য চালু করা হয়েছিল। এই স্কিমের লক্ষ্য হল দুর্ঘটনাজনিত মৃত্যু বা অক্ষমতার ক্ষেত্রে ব্যক্তি এবং
-                        তাদের পরিবারকে আর্থিক সহায়তা প্রদান করা।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">PMSBY-এর মূল বৈশিষ্ট্য</h3>
-                    <p class="lead fs-6"><strong> সাশ্রয়ী মূল্যের প্রিমিয়াম: </strong> PMSBY-এর সবচেয়ে আকর্ষণীয়
-                        বৈশিষ্ট্যগুলির মধ্যে একটি হল কম প্রিমিয়াম খরচ৷ নামমাত্র প্রিমিয়াম পরিমাণের জন্য, ব্যক্তিরা
-                        যথেষ্ট বীমা কভারেজ পেতে পারেন।</p>
-                    <p class="lead fs-6"><strong>দুর্ঘটনাজনিত মৃত্যু কভারেজ: </strong> দুর্ঘটনাজনিত মৃত্যুর ক্ষেত্রে,
-                        মনোনীত ব্যক্তি একটি যথেষ্ট পরিমাণ বীমা পান, যা বীমাকৃত ব্যক্তির পরিবারকে আর্থিক ত্রাণ প্রদান
-                        করে।</p>
-                    <p class="lead fs-6"><strong>মোট এবং আংশিক অক্ষমতা কভারেজ: </strong> PMSBY দুর্ঘটনার ফলে মোট এবং
-                        আংশিক অক্ষমতাও কভার করে, পুনরুদ্ধারের সময় আর্থিক সহায়তা নিশ্চিত করে।</p>
-                    <p class="lead fs-6"><strong> সহজ নথিভুক্তি: </strong> PMSBY-তে নথিভুক্ত করা একটি ঝামেলা-মুক্ত
-                        প্রক্রিয়া, এটি বিভিন্ন ব্যক্তির কাছে অ্যাক্সেসযোগ্য করে তোলে।</p>
-                    <p class="lead fs-6"><strong>উচ্চ প্রবেশের বয়স : </strong> এই স্কিমটি 70 বছর বয়স পর্যন্ত
-                        অংশগ্রহণকারীদের গ্রহণ করে, একটি বিস্তৃত জনসংখ্যার এই বীমা থেকে উপকৃত হতে দেয়।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="card px-5 border-0">
-                        <div class="card-body">
-                            <img loading="lazy" decoding="async" src="../pradhan-mantri-suraksha-bima-yojana-life-insurance.svg"
-                                alt="বিনামূল্যে প্রধানমন্ত্রী নিরাপত্তা বিমা যোজনা / PMSBY ক্যালকুলেটর - Nivesguru"
-                                title="বিনামূল্যে প্রধানমন্ত্রী নিরাপত্তা বিমা যোজনা / PMSBY ক্যালকুলেটর - Nivesguru">
-                        </div>
+                <div class="col-12 col-lg-10">
+                    <h2>PMSBY কী</h2>
+                    <p>প্রধানমন্ত্রী সুরক্ষা বিমা যোজনা হলো এক বছরের দুর্ঘটনা বিমা। বছরে মাত্র ₹20 — এক কাপ চা আর টিফিনের দাম — আর বদলে ₹2 লাখের কভার। পথ দুর্ঘটনা, কাজের সময় চোট, জলে ডোবা, বিদ্যুতের শক, সাপের কামড় — দুর্ঘটনায় মৃত্যু বা স্থায়ী অক্ষমতা হলে টাকা মেলে।</p>
+                    <p>যাঁরা রোজ রাস্তায়, মাঠে, কারখানায় বা নির্মাণের কাজে বেরোন, তাঁদের পরিবারের জন্য এই ₹20-ই সবচেয়ে বুদ্ধিমানের খরচ।</p>
+                    <div class="row g-2 my-3">
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>প্রিমিয়াম</small><b>বছরে ₹20</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>বয়স</small><b>18 থেকে 70 বছর</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>বিমা বছর</small><b>1 জুন থেকে 31 মে</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>অটো-ডেবিট</small><b>31 মে-র মধ্যে</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>যা লাগবে</small><b>সেভিংস অ্যাকাউন্ট + আধার</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>একজন</small><b>শুধু একটা অ্যাকাউন্ট থেকে</b></div></div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="tax-benifits">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">প্রধানমন্ত্রী জীবন জ্যোতি বিমা যোজনার (PMJJBY) জন্য কর সুবিধা</h2>
-                </div>
-                <div class="col-12">
-                    <p class="lead fs-6">প্রধানমন্ত্রী জীবন জ্যোতি বিমা যোজনা (PMSBY) হল ভারতে একটি সরকার-সমর্থিত জীবন
-                        বীমা প্রকল্প, যার লক্ষ্য ব্যক্তিদের একটি সাশ্রয়ী মূল্যের প্রিমিয়ামে জীবন বীমা কভারেজ প্রদান
-                        করা। এটি প্রাথমিকভাবে ট্যাক্স সুবিধা প্রদানের জন্য ডিজাইন করা হয়নি, তবে এটি কয়েকটি পরোক্ষ
-                        আর্থিক সুবিধা প্রদান করে। PMSBY এর ট্যাক্সের প্রভাব সম্পর্কে আপনার যা জানা দরকার তা এখানে:</p>
-
-                    <p class="lead fs-6"><strong>1. আয়কর সুবিধা: </strong>PMSBY-এর জন্য প্রদত্ত প্রিমিয়াম আয়কর আইন,
-                        1961-এর ধারা 80C-এর অধীনে কোনো আয়কর কর্তনের জন্য যোগ্য নয়। এর মানে হল আপনি এই পলিসির জন্য
-                        প্রদত্ত প্রিমিয়ামের পরিমাণের জন্য কর কর্তনের দাবি করতে পারবেন না।</p>
-
-                    <p class="lead fs-6"><strong>2. ডেথ বেনিফিট </strong> বীমাকৃত ব্যক্তির দুর্ভাগ্যজনক মৃত্যুর
-                        ক্ষেত্রে, মনোনীত ব্যক্তি (সুবিধাভোগী) স্কিমের অধীনে বিমাকৃত অর্থ পান। এই পেআউটটি আয়কর আইনের
-                        ধারা 10(10D) এর অধীনে করমুক্ত, যার অর্থ মনোনীত ব্যক্তির প্রাপ্ত পরিমাণ আয়করের অধীন নয়।</p>
-
-                    <p class="lead fs-6"><strong>3. সুদের উপর কর: </strong>প্রিমিয়াম স্বয়ংক্রিয়ভাবে ডেবিট করা হয় বা
-                        যেখানে বীমা প্রদান জমা হয় সেই ব্যাঙ্ক অ্যাকাউন্টে অর্জিত যে কোনও সুদ বা রিটার্ন প্রযোজ্য আয়কর
-                        নিয়ম অনুসারে আয়করের অধীন হতে পারে।</p>
-
-                    <p class="lead fs-6"><strong>4.পরিষেবা কর এবং GST: </strong>PMSBY-এর জন্য প্রদত্ত প্রিমিয়ামের মধ্যে
-                        পরিষেবা কর বা পণ্য ও পরিষেবা কর (GST), যা বীমা প্রদানকারী দ্বারা চার্জ করা হয়। এটি একটি কর
-                        সুবিধা নয় তবে প্রিমিয়াম খরচের একটি অংশ।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="eligibility-claim">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-5">কে PMSBY এর জন্য যোগ্য?</h2>
-                    <p class="lead fs-6">PMSBY ভারতীয় জনসংখ্যার একটি বিশাল অংশের জন্য অন্তর্ভুক্ত এবং অ্যাক্সেসযোগ্য
-                        হওয়ার জন্য ডিজাইন করা হয়েছে। এই স্কিমের জন্য, ব্যক্তিকে যোগ্য হতে নিম্নলিখিত মানদণ্ড পূরণ করতে
-                        হবে:
-                    </p>
-                    <p class="lead fs-6"><strong>বয়স সীমা: </strong> 18 থেকে 70 বছরের মধ্যে ব্যক্তিরা PMSBY-তে অংশগ্রহণ
-                        করতে পারে৷</p>
-                    <p class="lead fs-6"><strong> ব্যাঙ্ক অ্যাকাউন্ট: </strong> আবেদনকারীদের অবশ্যই একটি নিবন্ধিত
-                        ব্যাঙ্কে একটি সঞ্চয় ব্যাঙ্ক অ্যাকাউন্ট থাকতে হবে। এই অ্যাকাউন্টটি প্রিমিয়াম ছাড় এবং দাবি
-                        নিষ্পত্তির জন্য ব্যবহৃত হয়।</p>
-                    <p class="lead fs-6"><strong> সম্মতি: </strong> তালিকাভুক্তির জন্য তাদের ব্যাঙ্ক অ্যাকাউন্ট থেকে
-                        প্রিমিয়াম স্বয়ংক্রিয়ভাবে ডেবিট করার জন্য অংশগ্রহণকারীর স্পষ্ট সম্মতি প্রয়োজন।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-5">PMSBY-এর জন্য দাবির প্রক্রিয়া</h2>
-                    <p class="lead fs-6">একটি দুর্ঘটনার দুর্ভাগ্যজনক ঘটনায়, PMSBY-এর দাবির প্রক্রিয়াটি দক্ষ এবং
-                        ব্যবহারকারী-বান্ধব হওয়ার জন্য ডিজাইন করা হয়েছে। এখানে কিভাবে এটা কাজ করে:</p>
-                    <p class="lead fs-6"><strong>ঘটনাটি রিপোর্ট করুন: </strong>দুর্ঘটনা ঘটলেই ঘটনাটি সম্পর্কে আপনার
-                        ব্যাঙ্ককে জানান।</p>
-                    <p class="lead fs-6"><strong> দাবি ফর্ম জমা: </strong> আপনার ব্যাঙ্কে প্রয়োজনীয় নথি সহ একটি
-                        যথাযথভাবে পূরণ করা দাবি ফর্ম জমা দিন।</p>
-                    <p class="lead fs-6"><strong>যাচাইকরণ: </strong> ব্যাংক জমা দেওয়া বিবরণ এবং নথি যাচাই করবে।</p>
-                    <p class="lead fs-6"><strong> নিষ্পত্তি: </strong> দাবি অনুমোদিত হলে, বীমার পরিমাণ মনোনীত ব্যক্তির
-                        ব্যাঙ্ক অ্যাকাউন্টে বিতরণ করা হবে।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="enrollment">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-5">কীভাবে প্রধানমন্ত্রী সুরক্ষা বিমা যোজনায় নাম নথিভুক্ত করবেন</h2>
-                    <p class="lead fs-6"> PMSBY-তে নথিভুক্ত করা একটি সহজবোধ্য প্রক্রিয়া। এখানে অনুসরণ করার পদক্ষেপ আছে:
-                    </p>
-                    <p class="lead fs-6"><strong> একটি নিবন্ধিত ব্যাঙ্কে যান: </strong> আপনার একটি সেভিংস অ্যাকাউন্ট আছে
-                        এমন একটি ব্যাঙ্কের সন্ধান করুন এবং PMSBY স্কিমের বিষয়ে অনুসন্ধান করুন৷</p>
-
-                    <p class="lead fs-6"><strong> আবেদনপত্রটি পূরণ করুন: </strong> PMSBY আবেদনপত্রটি পান, প্রয়োজনীয়
-                        তথ্য দিয়ে এটি পূরণ করুন এবং আপনার ব্যাঙ্কের বিবরণ প্রদান করুন।</p>
-
-                    <p class="lead fs-6"><strong>একজন সুবিধাভোগী মনোনীত করুন: </strong>একজন মনোনীত ব্যক্তিকে মনোনীত করুন
-                        যিনি একটি দুর্ভাগ্যজনক ঘটনার ক্ষেত্রে বীমার পরিমাণ পাবেন।</p>
-
-                    <p class="lead fs-6"><strong>প্রিমিয়াম প্রদান করুন : </strong> PMSBY-এর জন্য বার্ষিক প্রিমিয়াম
-                        সাধারণত খুব সাশ্রয়ী হয়, যা জীবনের সকল স্তরের ব্যক্তিদের জন্য সহজ করে তোলে।</p>
-
-                    <p class="lead fs-6"><strong>অটো-ডেবিট অনুমোদন: </strong> আপনার ব্যাঙ্ক অ্যাকাউন্ট থেকে প্রিমিয়ামের
-                        অটো-ডেবিট করার জন্য সম্মতি প্রদান করুন।</p>
-
-                    <p class="lead fs-6"><strong>নিশ্চিতকরণ: </strong> একবার আপনার আবেদন প্রক্রিয়া হয়ে গেলে, আপনি
-                        আপনার ব্যাঙ্ক থেকে একটি নিশ্চিতকরণ পাবেন।</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <img loading="lazy" decoding="async" src="../pradhan-mantri-suraksha-bima-yojana-life-insurance.svg"
-                        alt="বিনামূল্যে প্রধানমন্ত্রী নিরাপত্তা বিমা যোজনা / PMSBY ক্যালকুলেটর - Nivesguru"
-                        title="বিনামূল্যে প্রধানমন্ত্রী নিরাপত্তা বিমা যোজনা / PMSBY ক্যালকুলেটর - Nivesguru">
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="how-why">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">একজন প্রধানমন্ত্রী সুরক্ষা বীমা যোজনা ক্যালকুলেটর কীভাবে কাজ করে?</h2>
-                    <p class="lead fs-6">একটি PMSBY ইনভেস্টমেন্ট ক্যালকুলেটর হল একটি টুল যা দুটি প্রধান ইনপুট বিবেচনা
-                        করে: বিনিয়োগকারীর বয়স এবং বিমাকৃত অর্থ। এই ইনপুটগুলির উপর ভিত্তি করে, ক্যালকুলেটরটি
-                        প্রিমিয়ামের পরিমাণ অনুমান করে যা বিনিয়োগকারীকে নির্বাচিত বিমা প্রাপ্তির জন্য দিতে হবে৷ একটি
-                        PMSBY পলিসির জন্য প্রিমিয়ামের পরিমাণ গণনা করতে, ক্যালকুলেটর একটি সূত্র ব্যবহার করে যা
-                        বিনিয়োগকারীর বয়স, বিমাকৃত অর্থ এবং মৃত্যুর হার বিবেচনা করে।</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-lg-3 col-md-4 col-12">
-                    <ul class="list-group list-group-flush lead fw-bold fs-6 my-3">
-                        <li class="list-group-item border-0">
-                            <a href="fixed-deposit-fd-calculator"><span class="fs-5">🪙</span> FD ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="sb-calculator"><span class="fs-5">🪙</span> SB
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="rd-calculator"><span class="fs-5">🪙</span> RD
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="sukanya-samriddhi-yojana-ssy-calculator"><span class="fs-5">🪙</span> SSY
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="ppf-calculator"><span class="fs-5">🪙</span> PPF
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="national-pension-system-nps-calculator"><span class="fs-5">🪙</span> NPS
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="apy-calculator"><span class="fs-5">🪙</span> APY
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator"><span
-                                    class="fs-5">🪙</span> PMJJBY
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <!-- <li class="list-group-item border-0">
-                            <a href="pradhan-mantri-suraksha-bima-yojana-pmsby-calculator"><span class="fs-5">🪙</span> PMSBY
-                                ক্যালকুলেটর</a>
-                        </li> -->
-                        <li class="list-group-item border-0">
-                            <a href="kvp-calculator"><span class="fs-5">🪙</span> KVP
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="national-savings-certificate-nsc-calculator"><span class="fs-5">🪙</span> NSC
-                                ক্যালকুলেটর</a>
-                        </li>
-                        <li class="list-group-item border-0">
-                            <a href="sgb-calculator"><span class="fs-5">🪙</span> SGB
-                                ক্যালকুলেটর</a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="col-lg-9 col-md-8 col-12">
-                    <h2 class="h4 my-5">কেন প্রধানমন্ত্রী নিরাপত্তা বিমা যোজনা (PMSBY) ক্যালকুলেটর ব্যবহার করবেন?</h2>
-                    <p class="lead fs-6"><strong>প্রিমিয়ামের পরিমাণ অনুমান করা: </strong>একটি PMSBY বিনিয়োগ
-                        ক্যালকুলেটর ব্যবহার করে, বিনিয়োগকারীরা তাদের পছন্দসই জীবন বীমা কভারেজ পেতে তাদের প্রিমিয়ামের
-                        পরিমাণ অনুমান করতে পারে।</p>
-                    <p class="lead fs-6"><strong>বয়সের প্রভাব বোঝা: </strong>বিনিয়োগকারীর বয়স প্রিমিয়ামের পরিমাণ এবং
-                        PMSBY-এর অধীনে বিমাকৃত রাশির উপর উল্লেখযোগ্য প্রভাব ফেলতে পারে। একটি PMSBY বিনিয়োগ ক্যালকুলেটর
-                        ব্যবহার করে, বিনিয়োগকারীরা তাদের প্রিমিয়াম এবং কভারেজের উপর বিভিন্ন বয়সের প্রভাব নির্ধারণ
-                        করতে পারে।
-                    </p>
-                    <p class="lead fs-6"><strong>সঠিক বীমাকৃত অর্থ নির্বাচন করা </strong> PMSBY স্কিম বিভিন্ন রাশির
-                        নিশ্চিত বিকল্প প্রদান করে যা বিনিয়োগকারীরা বেছে নিতে পারেন। একটি PMSBY বিনিয়োগ ক্যালকুলেটর
-                        ব্যবহার করে, বিনিয়োগকারীরা বিভিন্ন নিশ্চিত পরিমাণের জন্য প্রয়োজনীয় প্রিমিয়ামের তুলনা করতে
-                        পারেন এবং তাদের আর্থিক লক্ষ্যগুলির জন্য সবচেয়ে উপযুক্ত একটি বেছে নিতে পারেন।</p>
-                    <p class="lead fs-6"><strong>ভবিষ্যতের জন্য পরিকল্পনা: </strong>একটি PMSBY বিনিয়োগ ক্যালকুলেটর
-                        ব্যবহার করে, বিনিয়োগকারীরা তাদের ভবিষ্যতের জন্য পরিকল্পনা করতে পারে এবং তাদের অকাল মৃত্যুতে
-                        তাদের প্রিয়জনকে রক্ষা করার জন্য তাদের পর্যাপ্ত জীবন বীমা কভারেজ রয়েছে তা নিশ্চিত করতে পারে।
-                    </p>
-                    <p class="lead fs-6"><strong>কর সুবিধার সুবিধা গ্রহণ: </strong>PMSBY আয়কর আইনের ধারা 80C এর অধীনে
-                        কর সুবিধা প্রদান করে, যা বিনিয়োগকারীদের স্কিমের জন্য প্রদত্ত প্রিমিয়াম পরিমাণের উপর কর্তন দাবি
-                        করতে দেয়। একটি PMSBY বিনিয়োগ ক্যালকুলেটর ব্যবহার করে, বিনিয়োগকারীরা নিশ্চিত করতে পারে যে তারা
-                        এই ট্যাক্স সুবিধাগুলির সম্পূর্ণ সুবিধা গ্রহণ করে।</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="formula">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8 col-md-6 col-12">
-                    <h2 class="h4 my-5">একটি PMSBY বিনিয়োগের পরিপক্কতার পরিমাণ নিম্নলিখিত সূত্র ব্যবহার করে গণনা করা
-                        হয়:</h2>
-                    <p class="lead fs-6">প্রিমিয়াম = (বিশ্বাসকৃত * মৃত্যুর হার) / 1000
-                        <br> কোথায়:
-                        <br> প্রিমিয়াম = প্রিমিয়ামের অর্থ প্রদান করা হবে
-                        <br> বিমাকৃত অর্থ = বিনিয়োগকারীর দ্বারা নির্বাচিত জীবন বীমা কভারেজের পরিমাণ
-                        <br> মৃত্যুর হার = বিনিয়োগকারীর বয়স গোষ্ঠীর জনসংখ্যার মধ্যে মৃত্যুর হার
-                    </p>
-                    <div class="my-5">
-                        <a href="#calculator" title="Pradhan Mantri Suraksha Bima Yojana (PMSBY) ক্যালকুলেটর"
-                            class="btn btn-outline-primary rounded-pill shadow-none px-5">PMSBY Calulator</a>
+                    <h2>কখন, কত পাওয়া যায়</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>দুর্ঘটনার ফল</th><th class="text-end">কত পাবেন</th></tr></thead><tbody><tr><td>মৃত্যু</td><td class="text-end">₹2,00,000 (নমিনি)</td></tr><tr><td>দুই চোখ, বা দুই হাত/পা পুরোপুরি অকেজো</td><td class="text-end">₹2,00,000</td></tr><tr><td>এক চোখ, বা এক হাত/পা পুরোপুরি অকেজো</td><td class="text-end">₹1,00,000</td></tr></tbody></table></div>
+                    <p>চিকিৎসার খরচ (হাসপাতালের বিল) এই বিমায় পড়ে না — তার জন্য আয়ুষ্মান ভারত, স্বাস্থ্যসাথী বা আলাদা স্বাস্থ্য বিমা দেখুন।</p>
+                    <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
+                        <div class="card-body"><p class="fw-semibold mb-1">PMSBY + PMJJBY = ₹456-এ দ্বিগুণ সুরক্ষা</p><div class="mb-0">দুটো যোজনা একসঙ্গে নিলে বছরের খরচ ₹456। দুর্ঘটনায় মৃত্যুতে নমিনি মোট ₹4 লাখ, আর অসুখে মৃত্যুতে ₹2 লাখ পান। (PMJJBY-তে 50 বছর পর্যন্তই যোগ দেওয়া যায়।)</div></div>
                     </div>
-                </div>
-                <div class="col-lg-4 col-md-6 col-12">
-                    <img loading="lazy" decoding="async" src="../nivesguru-investment-calculator-pmsby.svg" width="300" height="300"
-                        alt="nivesguru investment calculator pmsby">
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="conclusion">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">উপসংহার: </h2>
-                    <p class="lead fs-6">একটি PMSBY ইনভেস্টমেন্ট ক্যালকুলেটর হল বিনিয়োগকারীদের জন্য একটি দরকারী টুল যা
-                        তাদের ভবিষ্যৎ সুরক্ষিত করতে চায় এবং তাদের প্রিয়জনকে তাদের অকালমৃত্যুর ক্ষেত্রে আর্থিক সমস্যা
-                        থেকে রক্ষা করে। একটি PMSBY ইনভেস্টমেন্ট ক্যালকুলেটর ব্যবহার করে, বিনিয়োগকারীরা প্রিমিয়ামের
-                        পরিমাণ এবং আশ্বাসের পরিমাণ অনুমান করতে পারে যে তারা স্কিমের অধীনে পাবে, তাদের বিনিয়োগ সম্পর্কে
-                        অবগত সিদ্ধান্ত নিতে পারে এবং তাদের ভবিষ্যতের জন্য পরিকল্পনা করতে পারে। আপনি আপনার ভবিষ্যত
-                        সুরক্ষিত করতে চাওয়া একজন বিনিয়োগকারী বা PMSBY-তে বিনিয়োগ করতে আগ্রহী কেউ হোন না কেন, একটি
-                        PMSBY বিনিয়োগ ক্যালকুলেটর আপনাকে আপনার আর্থিক লক্ষ্য অর্জনে সহায়তা করতে পারে। তাই আপনি যদি
-                        আপনার ভবিষ্যতে বিনিয়োগ শুরু করতে প্রস্তুত হন, তাহলে আজই একটি PMSBY বিনিয়োগ ক্যালকুলেটর ব্যবহার
-                        করা শুরু করুন!</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    <section id="faqs">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">FAQ - প্রায়শই জিজ্ঞাসিত প্রশ্ন</h2>
-                    <p>PMSBY দাবি করার কোন সময়সীমা আছে কি?
-                    </p>
-                    <p class="lead fs-6">দাবি ফর্মটি অবশ্যই ব্যাঙ্ক বা মনোনীত বীমা সংস্থাগুলি থেকে বা ওয়েবসাইটের
-                        মাধ্যমে প্রাপ্ত করতে হবে। ফর্মটি যথাযথভাবে পূরণ করতে হবে। দুর্ঘটনার দিন থেকে 30 দিনের মধ্যে
-                        সম্পূর্ণ দাবি ফর্মটি ব্যাঙ্ক শাখায় জমা দিতে হবে।
-                    </p>
-                    <p>PMSBY কি প্রাকৃতিক মৃত্যুকে কভার করে?
-                    </p>
-                    <p class="lead fs-6">আত্মহত্যা/হত্যার কভারেজ সম্পর্কে কি? প্রাকৃতিক বিপর্যয়গুলি দুর্ঘটনার প্রকৃতির,
-                        এই ধরনের প্রাকৃতিক দুর্যোগের ফলে যেকোন মৃত্যু/অক্ষমতা (PMSBY-এর অধীনে সংজ্ঞায়িত)ও PMSBY-এর
-                        আওতায় রয়েছে। যদিও আত্মহত্যার কারণে মৃত্যুকে ঢেকে রাখা হয় না, হত্যা থেকে তা ঢেকে রাখা হয়।
-                    </p>
-                    <p>PMSBY এর শর্তাবলী কি কি?</p>
-                    <p class="lead fs-6">স্কিমটি 18 থেকে 70 বছর বয়সী লোকেদের জন্য একটি ব্যাঙ্ক অ্যাকাউন্টের সাথে উপলব্ধ
-                        যারা বার্ষিক পুনর্নবীকরণের ভিত্তিতে 1লা জুন থেকে 31শে মে কভারেজ সময়ের জন্য 31শে মে বা তার আগে
-                        অটো-ডেবিট যোগদান/সক্রিয় করতে তাদের সম্মতি দেয়৷ ব্যাঙ্ক অ্যাকাউন্টের জন্য আধার প্রাথমিক
-                        কেওয়াইসি হবে।
-                    </p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <hr>
-                    <ul class="list-group list-group-flush">
-                        <li class="list-group-item lead fs-6 border-0 py-1 px-0">
-                            <time pubdate="pubdate" datetime="2023-10-13">সংশোধিত: 13 অক্টোবর, 2023</time>
-                        </li>
-                        <li class="list-group-item lead pt-0 px-0">
-                            লেখকঃ <a href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">অনুপম
-                                মন্ডল</a>
-                        </li>
+                    <h2>দাবি করার সময় খেয়াল রাখুন</h2>
+                    <ul>
+                        <li>দুর্ঘটনার পরে থানায় FIR/রিপোর্ট অবশ্যই করান — দাবিতে এটা লাগে।</li>
+                        <li>মৃত্যুর ক্ষেত্রে পোস্টমর্টেম রিপোর্ট আর ডেথ সার্টিফিকেট, অক্ষমতার ক্ষেত্রে সরকারি ডাক্তারের সার্টিফিকেট লাগে।</li>
+                        <li>দুর্ঘটনার 30 দিনের মধ্যে ব্যাংকের শাখায় দাবি জমা দেওয়া ভালো; দেরি হলেও ব্যাংকের সঙ্গে কথা বলুন।</li>
+                        <li>নমিনির নাম ঠিক থাকা আর বাড়ির লোকের এই বিমার কথা জানা — এটাই সবচেয়ে জরুরি।</li>
                     </ul>
+                    <h2>এই ক্যালকুলেটরগুলোও কাজে লাগবে</h2>
+                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/bn/pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator">PMJJBY ক্যালকুলেটর</a><a class="ng-chip" href="/bn/apy-calculator">অটল পেনশন যোজনা ক্যালকুলেটর</a><a class="ng-chip" href="/bn/national-pension-system-nps-calculator">NPS ক্যালকুলেটর</a><a class="ng-chip" href="/bn/sb-calculator">সেভিংস অ্যাকাউন্ট সুদ ক্যালকুলেটর</a><a class="ng-chip" href="/bn/money-hub">ফ্যামিলি মানি হাব</a></div>
+
+                    <h2 id="faq">সাধারণ প্রশ্নোত্তর</h2>
+                    <h3>PMSBY-র প্রিমিয়াম কত?</h3>
+                    <p>মাথাপিছু বছরে মাত্র ₹20, যা 31 মে-র মধ্যে আপনার সেভিংস অ্যাকাউন্ট থেকে নিজে থেকেই কাটে।</p>
+                    <h3>PMSBY-তে কোন কোন ক্ষেত্রে টাকা পাওয়া যায়?</h3>
+                    <p>দুর্ঘটনায় মৃত্যু বা পুরো স্থায়ী অক্ষমতায় ₹2 লাখ, আর আংশিক স্থায়ী অক্ষমতায় (এক চোখ বা এক হাত/পা) ₹1 লাখ। অসুখে মৃত্যুতে এই বিমা টাকা দেয় না।</p>
+                    <h3>PMSBY-তে কত বছর বয়স পর্যন্ত যোগ দেওয়া যায়?</h3>
+                    <p>18 থেকে 70 বছর পর্যন্ত। বয়স্ক মা-বাবার সেভিংস অ্যাকাউন্ট থাকলে তাঁদের জন্যও এটা সহজ সুরক্ষা।</p>
+                    <h3>গোটা পরিবারের PMSBY করানো যায়?</h3>
+                    <p>হ্যাঁ, তবে প্রত্যেকের নিজের সেভিংস অ্যাকাউন্ট থাকতে হবে, কারণ বিমা অ্যাকাউন্টের সঙ্গে যুক্ত। চারজনের বিমা বছরে মাত্র ₹80-তে হয়ে যায়।</p>
+                    <h3>PMSBY কখন বন্ধ হয়ে যায়?</h3>
+                    <p>31 মে অ্যাকাউন্টে টাকা না থাকলে, অ্যাকাউন্ট বন্ধ হলে, বা বয়স 70 পেরোলে বিমা থেমে যায়। পরে আবার যোগ দেওয়া যায়।</p>
+                    <p class="small text-muted mt-5">সতর্কতা: এখানে দেখানো ফল পরিকল্পনার জন্য আনুমানিক হিসাব। সুদের হার ও প্রকল্পের নিয়ম বদলায়; কোনো সিদ্ধান্ত নেওয়ার আগে পোস্ট অফিস, ব্যাংক বা যোগ্য পরামর্শদাতার কাছ থেকে মিলিয়ে নিন।</p>
                 </div>
             </div>
         </div>
@@ -662,22 +400,22 @@
                 <div class="col-lg-3 col-md-6 col-12">
                     <ul class="nav flex-column text-center mt-4">
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="./">Homepage</a>
+                            <a class="nav-link text-white" href="./">হোম পেজ</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="about-us">About us</a>
+                            <a class="nav-link text-white" href="about-us">আমাদের সম্পর্কে</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="contact-us">Contact us</a>
+                            <a class="nav-link text-white" href="contact-us">যোগাযোগ</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="faq-page">FAQ page</a>
+                            <a class="nav-link text-white" href="faq-page">প্রশ্নোত্তর</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../privacy-policy">Privacy policy</a>
+                            <a class="nav-link text-white" href="../privacy-policy">গোপনীয়তা নীতি</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../terms-and-conditions">Terms & condition</a>
+                            <a class="nav-link text-white" href="../terms-and-conditions">শর্তাবলি</a>
                         </li>
                     </ul>
                 </div>
@@ -736,68 +474,27 @@
                     <img src="../maskable_icon_x192.png" width="130" height="130"
                         class="rounded-circle mx-auto mt-3 d-block" loading="lazy"
                         alt="Investment make easy with Nivesguru" title="Investment make easy with Nivesguru">
-                    <p class="h5 text-white text-center mt-3">Investment make<br>easy with Nivesguru</p>
-                    <p class="text-center text-white"><a class="text-white" href="../sitemap">HTML Sitemap</a> | <a
-                            class="text-white" href="../sitemap.xml">XML Sitemap</a></p>
+                    <p class="h5 text-white text-center mt-3">বিনিয়োগ হোক সহজ<br>Nivesguru-র সঙ্গে</p>
+                    <p class="text-center text-white"><a class="text-white" href="../sitemap">HTML সাইটম্যাপ</a> | <a
+                            class="text-white" href="../sitemap.xml">XML সাইটম্যাপ</a></p>
                 </div>
             </div>
         </div>
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru-র ক্যালকুলেটর আর লেখা শুধু জানার জন্য — এটা বিনিয়োগ, কর বা আইনি পরামর্শ নয়। ফলাফল আনুমানিক; সিদ্ধান্ত নেওয়ার আগে সর্বশেষ হার আর নিয়ম মিলিয়ে নিন, বা SEBI-তে নথিভুক্ত উপদেষ্টাকে জিজ্ঞেস করুন।</p>
+                    <p>🇮🇳 Nivesguru &copy; 2026 | সহযোগী -
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
-                        Designed & Developed by : Team
-                        <a class="text-warning" href="https://anupammondal.in" target="_blank">Anupam Mondal</a>
+                        ডিজাইন ও ডেভেলপমেন্ট: টিম
+                        <a class="text-warning" href="https://anupammondal.in" target="_blank">অনুপম মণ্ডল</a>
                     </p>
                 </div>
             </div>
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
-    <script>
-        function dispAge() {
-            let aged = document.getElementById("dage").value;
-            document.getElementById("age-disp").innerHTML = aged;
-        }
-
-        function pmsbyCalc() {
-            let permonth = 20;
-            let coverage = 200000;
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Premium / Year</td><th class='text-end'>" + permonth + "</td></tr><tr><td>Sum Assured</td><th class='text-end'>" + coverage + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Premium / Year", "Sum Assured"];
-            var yValues = [permonth, coverage];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
-        }
-    </script>
-    <script src="../app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/app.js"></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 {% endraw %}

@@ -40,6 +40,7 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>Money Hub</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
@@ -122,11 +123,13 @@
                                     <li><a class="dropdown-item" href="hra-calculator">HRA Calculator</a></li>
                                     <li><a class="dropdown-item" href="gratuity-calculator">Gratuity Calculator</a></li>
                                     <li><a class="dropdown-item" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                     <li><a class="dropdown-item" href="cagr-calculator">CAGR Calculator</a></li>
                                     <li><a class="dropdown-item" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                     <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
                                     <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
                                     <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -184,9 +187,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu" data-bs-popper="static">
-                                    <li><a class="dropdown-item" href="./">English</a></li>
-                                    <li><a class="dropdown-item" href="./hi/boi-sb-calculator">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="./bn/boi-sb-calculator">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/sb-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/sb-calculator">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/sb-calculator">বাংলা</a></li>
                                 </ul>
                             </li>
                         </ul>
@@ -220,7 +223,7 @@
                                             </div>
                                             <div class="col">
                                                 <!-- <label class="form-label fw-bold float-end" id="inv-disp">10000</label> -->
-                                                <input type="number" class="fw-bold float-end" id="amt_ti" value="2000" min="1000" max="100000" oninput="scroll_ti.value=amt_ti.value">
+                                                <input type="number" class="fw-bold float-end" id="amt_ti" aria-label="Total investment (₹)" value="2000" min="1000" max="100000" oninput="scroll_ti.value=amt_ti.value">
                                             </div>
                                         </div>
                                         <!-- <input type="range" class="form-range" min="1000" max="100000" step="100"
@@ -238,7 +241,7 @@
                                             </div>
                                             <div class="col">
                                                 <!-- <label class="form-label fw-bold float-end" id="age-disp">2</label> -->
-                                                <input type="number" class="fw-bold float-end" id="amt_ri" value="2" min="1" max="15" oninput="scroll_ri.value=amt_ri.value">
+                                                <input type="number" class="fw-bold float-end" id="amt_ri" aria-label="Rate of interest (%)" value="2" min="1" max="15" oninput="scroll_ri.value=amt_ri.value">
                                             </div>
                                         </div>
                                         <!-- <input type="range" class="form-range" min="1" max="15" step=".1" value="2"
@@ -257,7 +260,7 @@
                                             </div>
                                             <div class="col">
                                                 <!-- <label class="form-label fw-bold float-end" id="dur-disp">5</label> -->
-                                                <input type="number" class="fw-bold float-end" id="amt_tm" value="1" min="1" max="25" oninput="scroll_tm.value=amt_tm.value">
+                                                <input type="number" class="fw-bold float-end" id="amt_tm" aria-label="Time period (years)" value="1" min="1" max="25" oninput="scroll_tm.value=amt_tm.value">
                                             </div>
                                         </div>
                                         <!-- <input type="range" class="form-range" min="1" max="25" step="1" value="5"
@@ -639,11 +642,13 @@
                                 <li class="nav-item"><a class="nav-link" href="gratuity-calculator">Gratuity Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="gst-calculator">GST Calculator (GST 2.0)</a></li>
                                 <li class="nav-item"><a class="nav-link" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="cagr-calculator">CAGR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                             </ul>
                         </div>
                     </div>
@@ -803,7 +808,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-sponsored by
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -814,7 +820,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
+    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
         function dispInv() {
             let invdisp = document.getElementById("fd_toti").value;
@@ -841,7 +847,7 @@
             let fdroi = document.getElementById("scroll_ri").value;
             let fdidur = document.getElementById("scroll_tm").value;
 
-            let toti = ((fdtoti * fdroi * fdidur) / 100);
+            let toti = Math.round(fdtoti * (Math.pow(1 + fdroi / 400, 4 * fdidur) - 1)); // quarterly compounding, as banks do for cumulative FDs
             let mamnt = (parseInt(toti) + parseInt(fdtoti));
             // document.getElementById("inte").innerHTML = toti;
             // document.getElementById("mval").innerHTML = mamnt;
@@ -882,5 +888,5 @@
         }
     </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 {% endraw %}

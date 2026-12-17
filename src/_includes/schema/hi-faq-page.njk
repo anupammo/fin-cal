@@ -17,45 +17,139 @@
         }
     </script>
 <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
         {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [{
-                "@type": "Question",
-                "name": "What are the rules for FD?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "If the interest on your FD is less than the interest being received on the savings account, then you will keep getting the interest with FD. If the interest earned on FD is more than the interest earned on the savings account, then you will get the interest on the savings account after maturity."
-                }
-            }, {
-                "@type": "Question",
-                "name": "How many transactions are allowed in SB account?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The typical range of 3 to 5 transactions per month is the maximum allowed without incurring any fees (financial and non-financial). Every time the cash deposit limit in your savings account surpasses INR 50,000, you must supply your PAN card information."
-                }
-            }, {
-                "@type": "Question",
-                "name": "What are the rules for RD?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "RD allows you to earn fixed interests on the amount invested at frequent intervals until the investment matures or a predetermined term ends. The total amount (i.e., the capital invested and the interest accumulated) is disbursed to the investor after the maturity period completes."
-                }
-            }, {
-                "@type": "Question",
-                "name": "What are the new rules of SSY?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "The SSY account shall be mandatorily operated by the girl child after she attains the age of 18 years. The minimum deposit amount for an SSY account is Rs.250 (this amount was previously Rs.1,000), thereafter in multiples of Rs.50, and the maximum is Rs.1,50,000 in every financial year, up to 15 years."
-                }
-            }, {
-                "@type": "Question",
-                "name": "What are the rules regarding PPF account?",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "As a rule, one can fully withdraw the PPF account balance only upon maturity, i.e. after the completion of 15 years. Upon completion of 15 years, the entire amount standing to the credit of an account holder in the PPF account along with the accrued interest can be withdrawn freely and the account can be closed."
-                }
-            }]
+            "@type": "Question",
+            "name": "बचत खाते पर कितना ब्याज मिलता है?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "बड़े सरकारी बैंक आम तौर पर 2.5–3% सालाना देते हैं। ब्याज रोज़ के बैलेंस पर गिना जाता है और आम तौर पर हर तिमाही खाते में जमा होता है।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "FD का ब्याज कब टैक्सेबल होता है और TDS कब कटता है?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "FD का पूरा ब्याज टैक्सेबल है। एक बैंक में साल का ब्याज ₹50,000 (वरिष्ठ नागरिक ₹1 लाख) से ज़्यादा हो तो 10% TDS कटता है। आमदनी टैक्स सीमा से कम हो तो फ़ॉर्म 15G/15H जमा करें।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "FD समय से पहले तोड़ें तो क्या होता है?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "जितने दिन FD चली, उस मियाद की दर से ब्याज मिलता है, और आम तौर पर 0.5–1% जुर्माना कटता है। 5 साल की टैक्स सेवर FD पहले नहीं टूटती।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "RD की किस्त छूट जाए तो?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "बैंक छोटा जुर्माना लेता है; लगातार कई किस्तें छूटें तो RD बंद हो सकती है। किस्त की तारीख़ तनख़्वाह आने के 2–3 दिन बाद रखें।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "बैंक में जमा पैसा कितना सुरक्षित है?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "हर बैंक में एक व्यक्ति की कुल जमा ₹5 लाख तक DICGC बीमा से सुरक्षित है। डाकघर योजनाओं पर पूरी रकम की सरकारी गारंटी है।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "PPF से पैसा कब निकाल सकते हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "पूरा पैसा 15 साल बाद। 7वें साल से हर साल एक बार आंशिक निकासी हो सकती है, और तीसरे साल से PPF पर लोन भी मिलता है। 15 साल बाद 5-5 साल के लिए खाता बढ़ा सकते हैं।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "सुकन्या समृद्धि के नियम क्या हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "बेटी के 10 साल की होने से पहले खाता खुलता है। साल में कम से कम ₹250, ज़्यादा से ज़्यादा ₹1.5 लाख, 15 साल तक जमा। खाता 21 साल में पूरा होता है; 18 के बाद पढ़ाई या शादी के लिए निकासी हो सकती है। अभी ब्याज 8.2%।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "NSC मैच्योरिटी से पहले निकाल सकते हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "नहीं, सिर्फ़ खाताधारक की मृत्यु या कोर्ट के आदेश जैसे ख़ास हालात में। NSC 5 साल का है, अभी 7.7% ब्याज।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "पोस्ट ऑफ़िस की दरें कब बदलती हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "वित्त मंत्रालय हर तिमाही (जनवरी, अप्रैल, जुलाई, अक्टूबर से पहले) दरें घोषित करता है। अक्टूबर–दिसंबर 2026 की दरें पिछली तिमाही जैसी ही हैं।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "क्या 60 से पहले NPS से निकल सकते हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "हाँ, पर समय से पहले बाहर निकलने पर फ़ंड का बड़ा हिस्सा एन्युटी (पेंशन) में लगाना पड़ता है। खाता 3 साल पुराना होने पर पढ़ाई, शादी, घर या बीमारी के लिए अपने योगदान का एक हिस्सा आंशिक रूप से निकाल सकते हैं।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "60 पर NPS से कितना एक साथ मिलता है?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "दिसंबर 2025 के नियमों से ग़ैर-सरकारी सदस्य ₹12 लाख से बड़े फ़ंड का 80% तक एक साथ ले सकते हैं, कम से कम 20% की एन्युटी लेनी होती है। ₹8 लाख तक का पूरा फ़ंड एक साथ मिल सकता है।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "नौकरी छूट जाए तो NPS का क्या होगा?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "खाता चालू रहता है और पैसा बढ़ता रहता है। Tier-1 में साल में कम से कम ₹1,000 जमा करते रहें ताकि खाता फ़्रीज़ न हो।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "अटल पेंशन योजना में कौन नहीं जुड़ सकता?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "1 अक्टूबर 2022 से इनकम टैक्स भरने वाले नए खाते नहीं खोल सकते। जुड़ने की उम्र 18 से 40 साल है।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "क्या ये कैलकुलेटर मुफ़्त हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "हाँ, सभी कैलकुलेटर पूरी तरह मुफ़्त हैं, बिना साइन-अप। साइट विज्ञापनों से चलती है।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "क्या आप मेरी जानकारी सेव करते हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "नहीं। कैलकुलेटर आपके ब्राउज़र में चलते हैं। मनी हब का डेटा भी सिर्फ़ आपके फ़ोन/ब्राउज़र में रहता है। हम कभी खाता नंबर, OTP या पासवर्ड नहीं माँगते।"
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "क्या नतीजे बिल्कुल सही होते हैं?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "हिसाब आधिकारिक फ़ॉर्मूलों से होता है, पर नतीजे अनुमान हैं — बैंक का गोल करने का तरीक़ा या तारीख़ अलग होने से कुछ रुपयों का फ़र्क़ आ सकता है। अंतिम रकम बैंक/डाकघर से पक्की करें।"
+            }
         }
+    ]
+}
     </script>
 {% endraw %}

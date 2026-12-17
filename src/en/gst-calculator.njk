@@ -2,6 +2,11 @@
 {
   "title": "GST Calculator 2026: New GST 2.0 Rates (5%, 18%, 40%) | Nivesguru",
   "description": "Free GST calculator with new GST 2.0 rates (5%, 18%, 40%, 3%). Add or remove GST, get CGST, SGST &amp; IGST split instantly. Formula, examples and rate list.",
+  "translations": [
+    "en",
+    "bn",
+    "hi"
+  ],
   "ogImage": "https://nivesguru.in/res/meta/gst-calculator.png",
   "pageStyle": "styles/en-gst-calculator.njk",
   "pageSchema": "schema/en-gst-calculator.njk"
@@ -36,6 +41,7 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>Money Hub</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
@@ -118,11 +124,13 @@
                                     <li><a class="dropdown-item" href="hra-calculator">HRA Calculator</a></li>
                                     <li><a class="dropdown-item" href="gratuity-calculator">Gratuity Calculator</a></li>
                                     <li><a class="dropdown-item" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                     <li><a class="dropdown-item" href="cagr-calculator">CAGR Calculator</a></li>
                                     <li><a class="dropdown-item" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                     <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
                                     <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
                                     <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -180,9 +188,9 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu" data-bs-popper="static">
-                                    <li><a class="dropdown-item" href="./">English</a></li>
-                                    <li><a class="dropdown-item" href="./hi/boi-sb-calculator">हिंदी</a></li>
-                                    <li><a class="dropdown-item" href="./bn/boi-sb-calculator">বাংলা</a></li>
+                                    <li><a class="dropdown-item" href="/gst-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/gst-calculator">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/gst-calculator">বাংলা</a></li>
                                 </ul>
                             </li> -->
                         </ul>
@@ -267,6 +275,31 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function calc() {
+            var amt = NG.val('amt'), mode = document.getElementById('mode').value;
+            var sel = document.getElementById('rate').value;
+            document.getElementById('customBox').classList.toggle('d-none', sel !== 'custom');
+            var rate = sel === 'custom' ? NG.val('crate') : parseFloat(sel);
+            var net, gst;
+            if (mode === 'add') { net = amt; gst = amt * rate / 100; }
+            else { net = amt * 100 / (100 + rate); gst = amt - net; }
+            var total = net + gst, f = function (v) { return '₹ ' + v.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
+            NG.setText('net', f(net)); NG.setText('gst', f(gst)); NG.setText('total', f(total));
+            var inter = document.getElementById('supply').value === 'inter';
+            NG.setHTML('split', inter
+                ? '<tr><td>IGST @ ' + rate + '%</td><td class="text-end">' + f(gst) + '</td></tr>'
+                : '<tr><td>CGST @ ' + rate / 2 + '%</td><td class="text-end">' + f(gst / 2) + '</td></tr>' +
+                  '<tr><td>SGST / UTGST @ ' + rate / 2 + '%</td><td class="text-end">' + f(gst / 2) + '</td></tr>');
+            var p = total > 0 ? net / total * 100 : 100;
+            document.getElementById('barNet').style.width = p + '%';
+            document.getElementById('barGst').style.width = (100 - p) + '%';
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="ng-content">
         <div class="container">
             <div class="row">
@@ -357,11 +390,13 @@
                                 <li class="nav-item"><a class="nav-link" href="gratuity-calculator">Gratuity Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="gst-calculator">GST Calculator (GST 2.0)</a></li>
                                 <li class="nav-item"><a class="nav-link" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="cagr-calculator">CAGR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                             </ul>
                         </div>
                     </div>
@@ -371,7 +406,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card lead fs-6 my-4">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Few more Tax Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Few more Tax Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -400,7 +435,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card bg-light lead fs-6 my-2">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Our Finance Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Our Finance Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -433,7 +468,7 @@
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card lead fs-6 my-4">
                         <div class="card-body">
-                            <h4 class="fs-6 ps-3 mt-3">Some Savings Calculators</h4>
+                            <h2 class="fs-6 ps-3 mt-3">Some Savings Calculators</h2>
                             <hr class="mx-3 w-50" />
                             <ul class="nav flex-column">
                                 <li class="nav-item">
@@ -616,7 +651,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-sponsored by
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -627,29 +663,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="calc-core.js"></script>
-    <script>
-        function calc() {
-            var amt = NG.val('amt'), mode = document.getElementById('mode').value;
-            var sel = document.getElementById('rate').value;
-            document.getElementById('customBox').classList.toggle('d-none', sel !== 'custom');
-            var rate = sel === 'custom' ? NG.val('crate') : parseFloat(sel);
-            var net, gst;
-            if (mode === 'add') { net = amt; gst = amt * rate / 100; }
-            else { net = amt * 100 / (100 + rate); gst = amt - net; }
-            var total = net + gst, f = function (v) { return '₹ ' + v.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); };
-            NG.setText('net', f(net)); NG.setText('gst', f(gst)); NG.setText('total', f(total));
-            var inter = document.getElementById('supply').value === 'inter';
-            NG.setHTML('split', inter
-                ? '<tr><td>IGST @ ' + rate + '%</td><td class="text-end">' + f(gst) + '</td></tr>'
-                : '<tr><td>CGST @ ' + rate / 2 + '%</td><td class="text-end">' + f(gst / 2) + '</td></tr>' +
-                  '<tr><td>SGST / UTGST @ ' + rate / 2 + '%</td><td class="text-end">' + f(gst / 2) + '</td></tr>');
-            var p = total > 0 ? net / total * 100 : 100;
-            document.getElementById('barNet').style.width = p + '%';
-            document.getElementById('barGst').style.width = (100 - p) + '%';
-        }
-        NG.bind(calc);
-    </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 {% endraw %}

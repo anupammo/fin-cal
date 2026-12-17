@@ -8,6 +8,12 @@
     <meta name="color-scheme" content="light dark">
     <script>(function(){var t;try{t=localStorage.getItem("ng-theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-bs-theme",t)})();</script>
     <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- ng-pwa -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="NivesGuru">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="application-name" content="NivesGuru">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YHX88MXWW4"></script>
     <script>
@@ -40,7 +46,7 @@
                 "url": "https://anupammondal.in"
             },
             "datePublished": "2023-05-23T10:00:00+05:30",
-            "dateModified": "2023-11-30T14:03:00+05:30",
+            "dateModified": "2026-12-10T10:00:00+05:30",
             "image": [
                 "https://nivesguru.in/national-pension-system-nps-calculator.svg",
                 "https://nivesguru.in/national-pension-system-calculator-nivesguru.svg",
@@ -284,7 +290,7 @@
                     #fff 100%);
         }
     </style>
-    <link rel="stylesheet" href="/assets/css/theme.css?v=2">
+    <link rel="stylesheet" href="/assets/css/theme.css?v=4">
 </head>
 
 <body>
@@ -315,6 +321,7 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>Money Hub</a></li>
                             <li class="nav-item dropdown">
                                 <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
@@ -398,11 +405,13 @@
                                     <li><a class="dropdown-item" href="hra-calculator">HRA Calculator</a></li>
                                     <li><a class="dropdown-item" href="gratuity-calculator">Gratuity Calculator</a></li>
                                     <li><a class="dropdown-item" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                     <li><a class="dropdown-item" href="cagr-calculator">CAGR Calculator</a></li>
                                     <li><a class="dropdown-item" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                     <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
                                     <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
                                     <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -643,7 +652,7 @@
             </div>
             <div class="row">
                 <div class="col-12">
-                    <h5 class="text-danger my-3">Try some popular Investment Calculators</h5>
+                    <h2 class="h5 text-danger my-3">Try some popular Investment Calculators</h2>
                 </div>
                 <div class="col-md-4 col-12">
                     <div class="card mb-4 p-3">
@@ -823,7 +832,7 @@
             </div>
             <div class="row">
                 <div class="col-12">
-                    <h5 class="text-danger mb-3">Try other Investment Calculators for Retirement</h5>
+                    <h2 class="h5 text-danger mb-3">Try other Investment Calculators for Retirement</h2>
                 </div>
                 <div class="col-md-4 col-12">
                     <div class="card mb-4 p-3">
@@ -1057,7 +1066,7 @@
             </div>
             <div class="row">
                 <div class="col-12">
-                    <h5 class="text-danger mb-3">Try other Calculators for Investment</h5>
+                    <h2 class="h5 text-danger mb-3">Try other Calculators for Investment</h2>
                 </div>
                 <div class="col-md-4 col-12">
                     <div class="card mb-4 p-3">
@@ -1236,17 +1245,21 @@
                 <div class="col-lg-9 col-md-6 col-12">
                     <h2 class="h4 my-3">The maturity amount of a National Pension System investment is calculated using
                         the following formula :</h2>
-                    <p class="lead fs-6">
-                        M = P x ((1 + r/100)^n - 1) / (1 - (1 + r/100)^-12)
-                        <br>Where:
-                        <br>A = maturity amount
-                        <br>P = principal amount (investment amount)
-                        <br>r = interest rate (in decimal)
-                        <br>n = compounding frequency (annually, semi-annually, quarterly, or monthly)
-                        <br>t = tenure of the investment (in years)
-                    </p>
-                    <div class="my-4">
-                        <a href="#calculator" title="National Pension System (NPS) Calculator"
+                    <p class="ng-formula">Corpus = P × [((1 + r)<sup>n</sup> − 1) ÷ r] × (1 + r)</p>
+                    <ul>
+                        <li><b>P</b> = amount you invest every year</li>
+                        <li><b>r</b> = expected yearly return ÷ 100 (for example 10% → 0.10)</li>
+                        <li><b>n</b> = years until you retire (retirement age − current age)</li>
+                    </ul>
+                    <p class="lead fs-6">At retirement the corpus is split: the share you choose for the annuity buys a
+                        pension, and the rest is paid as a lump sum.</p>
+                    <p class="ng-formula">Lump sum = Corpus × (100 − annuity %) ÷ 100<br>
+                        Monthly pension = Corpus × annuity % ÷ 100 × annuity rate ÷ 100 ÷ 12</p>
+                    <p class="lead fs-6">Example: ₹50,000 a year from age 30 to 60 at 10% builds a corpus of about
+                        ₹90.5 lakh. With 40% in an annuity at 6%, you get a lump sum of about ₹54.3 lakh and a pension
+                        of about ₹18,094 a month.</p>
+                    
+                    <a href="#calculator" title="National Pension System (NPS) Calculator"
                             class="btn btn-outline-primary rounded-pill shadow-none px-5">NPS Calulator</a>
                     </div>
                 </div>
@@ -1257,7 +1270,7 @@
             </div>
             <div class="row">
                 <div class="col-12">
-                    <h5 class="text-danger my-3">Try some popular Investment Calculators</h5>
+                    <h2 class="h5 text-danger my-3">Try some popular Investment Calculators</h2>
                 </div>
                 <div class="col-md-4 col-12">
                     <div class="card mb-4 p-3">
@@ -1324,7 +1337,7 @@
             </div>
             <div class="row">
                 <div class="col-12">
-                    <h5 class="text-danger my-3">Try other Investment Calculators for Retirement</h5>
+                    <h2 class="h5 text-danger my-3">Try other Investment Calculators for Retirement</h2>
                 </div>
                 <div class="col-md-4 col-12">
                     <div class="card mb-4 p-3">
@@ -1516,11 +1529,13 @@
                                 <li class="nav-item"><a class="nav-link" href="gratuity-calculator">Gratuity Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="gst-calculator">GST Calculator (GST 2.0)</a></li>
                                 <li class="nav-item"><a class="nav-link" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="goal-sip-calculator">Goal SIP Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="cagr-calculator">CAGR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
                                 <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
                             </ul>
                         </div>
                     </div>
@@ -1680,7 +1695,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2024 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-sponsored by
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -1691,7 +1707,7 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.5.0/Chart.min.js"></script>
+    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
         function dispInv() {
             let invdisp = document.getElementById("totinv").value;
@@ -1795,7 +1811,7 @@
         }
     </script>
     <script src="app.js"></script>
-    <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/theme.js?v=4" defer></script>
 </body>
 
 </html>
