@@ -119,6 +119,13 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 - [ ] P1 (owner): WhatsApp channel, Instagram carousels, Shorts/Reels and Pinterest pins on the Section 9 timeline (T−7 and T−1 days).
 - [ ] Targets: share rate ≥ 15%, viral coefficient ≥ 0.3, tip-block CTR ≥ 3%, all wish URLs indexed within 4 weeks.
 
+### Batch 15 — 21 Dec 2026 (Search Console: 13.2k impressions, 7 clicks, avg position 40)
+- [x] **New EPS pension calculator** (`/pension-calculator`) for "pension calculator" (275 impressions/28 days, no page). Linked from every English menu, homepage, search, EPF and gratuity pages.
+- [x] **SCSS duplicate merged:** `/scss-interest-rate-calculator` was a near-copy of the main SCSS page with the same description; it now points its canonical to `/senior-citizens-savings-scheme-scss-calculator`.
+- [x] **Wrong fact fixed:** SCSS limit said ₹15 lakh; it is ₹30 lakh since April 2023.
+- [x] **Broken titles fixed:** 7 pages showed "&amp;amp;" in Google (retirement, salary, income tax, gratuity, GST, XIRR, Money Hub).
+- [x] Titles/descriptions for SCSS, RD, BOB FD, SBI savings and SGB: kept the 26 Dec rewrite from main; fixed its "&amp;amp;" titles.
+
 ### Still to fix
 - Hindi/Bengali versions of the 10 new calculators and the rebuilt income tax/GST pages.
 

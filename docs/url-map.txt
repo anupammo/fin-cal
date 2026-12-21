@@ -574,3 +574,4 @@
 /vb-g-ram-g-rural-employment-guarantee-scheme-guide
 /hi/vb-g-ram-g-rural-employment-guarantee-scheme-guide
 /bn/vb-g-ram-g-rural-employment-guarantee-scheme-guide
+/pension-calculator
