@@ -18,7 +18,11 @@ python3 ../add-disclaimer.py                           # 'education only, not ad
 python3 ../add-rate-check.py                           # 'current rate, last checked, source' line on small-savings pages (edit each quarter)
 python3 ../fix-lang-menu.py                            # English/हिंदी/বাংলা menu points at the same page in that language
 python3 ../hub-i18n/build.py                           # after adding hi/bn pages or hub strings: rebuild the hub's Hindi/Bengali wording
+python3 inject_links_5.py                              # old vs new regime, rent receipt and advance tax pages in all menus/home pages
 ```
+
+Tax-season pages (all three languages): `./build_taxseason.sh` rebuilds them from `p_taxseason.py` and runs the pipeline.
+After rebuilding any page, mirror it into the Eleventy source with `node scripts/migrate-page.mjs <page.html>`.
 
 ### Hindi and Bengali pages
 

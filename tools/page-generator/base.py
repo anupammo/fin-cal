@@ -30,6 +30,7 @@ def _pieces(lang):
         fix = lambda t: re.sub(r'\b(href|src)="(?!https?:|/|#|\.\./|\./|mailto:|tel:)([^"]+\.(?:png|ico|json|xml|svg|webp|jpe?g|css|js))"', r'\1="/\2"', t)
         top, style, nav, links_footer = fix(top), fix(style), fix(nav), fix(links_footer)
         top = top.replace('<html lang="en">', f'<html lang="{lang}">')
+    style = style.replace('favicon-icon-', 'apple-icon-')  # the bn template points at icon files that never existed
     return dict(TOP=top, STYLE=style, NAV=nav, LINKS_FOOTER=links_footer)
 
 

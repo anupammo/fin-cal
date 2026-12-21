@@ -187,3 +187,12 @@
 /goal-sip-calculator
 /hi/goal-sip-calculator
 /bn/goal-sip-calculator
+/old-vs-new-tax-regime-calculator
+/hi/old-vs-new-tax-regime-calculator
+/bn/old-vs-new-tax-regime-calculator
+/rent-receipt-generator
+/hi/rent-receipt-generator
+/bn/rent-receipt-generator
+/advance-tax-calculator
+/hi/advance-tax-calculator
+/bn/advance-tax-calculator

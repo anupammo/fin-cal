@@ -149,9 +149,9 @@ content = '''                    <h2>यह इनकम टैक्स कै�
                     </ul>
 
                     <h2>संबंधित कैलकुलेटर</h2>
-                    <p><a href="/hi/80c-tax-saving-calculator">80C टैक्स बचत प्लानर</a> · <a href="/salary-calculator">इन-हैंड सैलरी कैलकुलेटर</a> (अंग्रेज़ी) ·
-                        <a href="/hra-calculator">HRA कैलकुलेटर</a> (अंग्रेज़ी) · <a href="/hi/ppf-calculator">PPF कैलकुलेटर</a> ·
-                        <a href="/hi/national-pension-system-nps-calculator">NPS कैलकुलेटर</a></p>
+                    <p><a href="/hi/80c-tax-saving-calculator">80C टैक्स बचत प्लानर</a> · <a href="/hi/salary-calculator">इन-हैंड सैलरी कैलकुलेटर</a> ·
+                        <a href="/hi/hra-calculator">HRA कैलकुलेटर</a> · <a href="/hi/ppf-calculator">PPF कैलकुलेटर</a> ·
+                        <a href="/hi/national-pension-system-nps-calculator">NPS कैलकुलेटर</a> · <a href="/hi/old-vs-new-tax-regime-calculator">पुरानी बनाम नई कर व्यवस्था</a> · <a href="/hi/rent-receipt-generator">किराया रसीद जनरेटर</a> · <a href="/hi/advance-tax-calculator">एडवांस टैक्स कैलकुलेटर</a></p>
 '''
 
 faqs = [

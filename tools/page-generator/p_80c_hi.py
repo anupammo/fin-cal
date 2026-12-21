@@ -130,7 +130,7 @@ content = '''                    <h2>यह 80C प्लानर कैसे 
 
                     <h2>संबंधित कैलकुलेटर</h2>
                     <p><a href="/hi/income-tax-calculator">इनकम टैक्स कैलकुलेटर (नई बनाम पुरानी)</a> · <a href="/hi/ppf-calculator">PPF कैलकुलेटर</a> ·
-                        <a href="/hi/national-pension-system-nps-calculator">NPS कैलकुलेटर</a> · <a href="/hra-calculator">HRA कैलकुलेटर</a> (अंग्रेज़ी)</p>
+                        <a href="/hi/national-pension-system-nps-calculator">NPS कैलकुलेटर</a> · <a href="/hi/hra-calculator">HRA कैलकुलेटर</a> · <a href="/hi/old-vs-new-tax-regime-calculator">पुरानी बनाम नई कर व्यवस्था</a> · <a href="/hi/rent-receipt-generator">किराया रसीद जनरेटर</a> · <a href="/hi/advance-tax-calculator">एडवांस टैक्स कैलकुलेटर</a></p>
 '''
 
 faqs = [

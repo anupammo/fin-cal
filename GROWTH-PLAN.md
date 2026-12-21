@@ -63,6 +63,12 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 - [x] Page generator supports Hindi (`lang='hi'`); "Lower tax" badge localized.
 - [x] Scheduled: small-savings rate update on 1 Jan 2027, Budget update on 1 Feb 2027.
 
+### Batch 5 — 21 Dec 2026 (Jan–Mar tax season)
+- [x] **Old vs new regime break-even calculator** (`/old-vs-new-tax-regime-calculator`): both taxes, the deductions needed for the old regime to win at your salary, and a break-even table by salary.
+- [x] **Rent receipt generator** (`/rent-receipt-generator`): 12 monthly receipts for HRA proof, print/PDF, PAN, revenue stamp and 194-IB notes; nothing leaves the device.
+- [x] **Advance tax calculator** (`/advance-tax-calculator`): instalments for FY 2026-27, the amount due by 15 March 2027, 234C/234B interest, senior-citizen and 44AD/44ADA cases.
+- [x] All three in English, Hindi and Bengali with hreflang, FAQ/Article/Breadcrumb/WebApplication schema, share images, sitemap, RSS, search, every menu, home pages and related links on the HRA/salary/tax/80C pages.
+
 ### Still to fix
 - Hindi/Bengali versions of the 10 new calculators and the rebuilt income tax/GST pages.
 
@@ -84,7 +90,7 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 ### Phase 2 — Content engine, weeks 2–8
 Publish **2 new calculators per week** using the same template as the new pages (calculator + 1,000-word guide + FAQ schema). Priority order by Indian search demand:
 
-~~1. Home loan EMI with prepayment · 2. Retirement · 3. XIRR · 4. Post Office RD~~ (done) · 5. NPS vs PPF vs EPF comparison · 6. Car loan & personal loan EMI · 7. Age calculator / DA calculator (8th Pay Commission demand) · 8. Leave encashment · 9. Old vs new regime break-even · 10. Advance tax · 11. Rent receipt generator · 12. SGB redemption value calculator (existing holders still search this; SGB pages already explain it).
+~~1. Home loan EMI with prepayment · 2. Retirement · 3. XIRR · 4. Post Office RD~~ (done) · 5. NPS vs PPF vs EPF comparison · 6. Car loan & personal loan EMI · 7. Age calculator / DA calculator (8th Pay Commission demand) · 8. Leave encashment · ~~9. Old vs new regime break-even · 10. Advance tax · 11. Rent receipt generator~~ (done 21 Dec 2026, EN/HI/BN) · 12. SGB redemption value calculator (existing holders still search this; SGB pages already explain it).
 
 **Refresh calendar (freshness = rankings):**
 | When | What to update |
