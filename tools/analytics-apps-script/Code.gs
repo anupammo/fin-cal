@@ -14,7 +14,7 @@
  */
 
 // ---- set these two ----
-var GA4_PROPERTY_ID = '';                       // Admin -> Property details: a number like 123456789 (not G-YHX88MXWW4)
+var GA4_PROPERTY_ID = '358075930';                     // Admin -> Property details: a number like 123456789 (not G-YHX88MXWW4)
 var GSC_SITE = 'sc-domain:nivesguru.in';        // or 'https://nivesguru.in/' if your Search Console property is a URL prefix
 // ---- optional ----
 var EMAIL_REPORT = true;                        // also email the report to you

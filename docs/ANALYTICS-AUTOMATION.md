@@ -31,8 +31,8 @@ The analytics data stays in your Google account; nothing is committed to the pub
 3. Replace the contents of `Code.gs` with `tools/analytics-apps-script/Code.gs` from this repo.
 4. Click the gear (**Project Settings**) and tick **Show "appsscript.json" manifest file in editor**. Go back to the
    editor, open `appsscript.json` and replace it with `tools/analytics-apps-script/appsscript.json`.
-5. At the top of `Code.gs`, set:
-   - `GA4_PROPERTY_ID`: the number under GA4 **Admin → Property details** (like `123456789`, not `G-YHX88MXWW4`).
+5. At the top of `Code.gs`, check:
+   - `GA4_PROPERTY_ID`: already set to `358075930`, the nivesguru.in GA4 property. Change it only if you use a different property (GA4 **Admin → Property details**).
    - `GSC_SITE`: keep `sc-domain:nivesguru.in` if Search Console shows a **Domain** property. Use
      `https://nivesguru.in/` for a **URL prefix** property.
 6. Save. Choose the function **setup** in the toolbar and click **Run**.
