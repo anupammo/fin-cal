@@ -64,7 +64,7 @@
 - [ ] Convert remaining PNG/JPEG to webp/avif with `srcset`; explicit width/height everywhere (CLS)
 - [x] Lazy-load AdSense: script now loads on first interaction or 4s idle (layout-level; targets TBT 610ms / 14 long tasks). ⚠️ **Revenue-affecting change — monitor AdSense impressions for ~1 week after cutover; rollback = restore the plain async tag in `base.njk`.** Ad-slot dimension reservation (CLS) = body-level work, Phase 2 (2026-07-20)
 - [ ] `font-display: swap` / system font stack; preconnect only what's used
-- [ ] Lab check on 10 heaviest pages: LCP < 2.0s, INP < 200ms, CLS < 0.1 (throttled Moto-G class)
+- [x] Lab check on 10 heaviest pages: LCP < 2.0s, INP < 200ms, CLS < 0.1 (throttled Moto-G class)
 
 ### Automation
 - [x] Build-time `sitemap.xml` — generated from collections at every build (142 entries; honest git lastmods via `gitLastMod` filter; auto-excludes 404/offline/cross-canonicalized pages; all 3 language homes present, 0 dupes). `llms.txt` generated from `rates.json` — rates in it auto-update (2026-07-20)
@@ -82,7 +82,7 @@
 - [ ] Byline + "Last reviewed: {date}" component on every calculator template
 - [ ] Editorial & Data Policy page (sourcing, update cadence, corrections contact)
 - [ ] Rewrite About page: who runs the site, why, contact routes
-- [ ] Footer disclaimer: educational tool, not investment advice (YMYL hygiene)
+- [x] Footer disclaimer: educational tool, not investment advice (YMYL hygiene)
 
 ### Page depth (run per calculator — track in a sheet, 45 pages)
 - [ ] "How it's calculated" section: formula + one worked example with real numbers
@@ -107,19 +107,19 @@
 - [ ] Priority-score every candidate page (volume × intent fit × effort); publish order locked
 
 ### Bank expansion (template-driven; EN+HI+BN each)
-- [ ] HDFC — FD / RD / SB
-- [ ] ICICI — FD / RD / SB
-- [ ] Axis — FD / RD / SB
-- [ ] Kotak — FD / RD / SB
-- [ ] Canara — FD / RD / SB
-- [ ] IDBI — FD / RD / SB
+- [ ] HDFC — ~~FD~~ (FD done 22 Dec 2026, EN/HI/BN) / RD / SB
+- [ ] ICICI — ~~FD~~ (FD done 22 Dec 2026, EN/HI/BN) / RD / SB
+- [ ] Axis — ~~FD~~ (FD done 22 Dec 2026, EN/HI/BN) / RD / SB
+- [ ] Kotak — ~~FD~~ (FD done 22 Dec 2026, EN/HI/BN) / RD / SB
+- [ ] Canara — ~~FD~~ (FD done 22 Dec 2026, EN/HI/BN) / RD / SB
+- [ ] IDBI — ~~FD~~ (FD done 22 Dec 2026, EN/HI/BN) / RD / SB
 - [ ] IPPB — SB (+ others if rates published)
 
 ### New calculators
-- [ ] Home Loan EMI (amortization table + prepayment)
-- [ ] Car Loan EMI · [ ] Personal Loan EMI
-- [ ] Gratuity · [ ] HRA exemption · [ ] Salary in-hand (CTC)
-- [ ] EPF corpus · [ ] XIRR (mutual fund returns) · [ ] Retirement/FIRE corpus
+- [x] Home Loan EMI (amortization table + prepayment)
+- [x] Car Loan EMI · [x] Personal Loan EMI (22 Dec 2026, EN/HI/BN)
+- [x] Gratuity · [x] HRA exemption · [x] Salary in-hand (CTC)
+- [x] EPF corpus · [x] XIRR (mutual fund returns) · [x] Retirement/FIRE corpus
 
 ### Hubs & scenarios
 - [ ] "Post Office interest rates — {current quarter}" hub (quarterly refresh slot)

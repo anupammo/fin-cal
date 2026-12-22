@@ -78,6 +78,9 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 - [x] **Car loan EMI**, **personal loan EMI**, **DA calculator** (63% from July 2026, arrears, 8th Pay Commission fitment estimate) and **leave encashment** (₹25 lakh exemption) calculators, each in English, Hindi and Bengali.
 - [x] Highlighted result boxes on NPS vs PPF vs EPF, home loan and retirement pages no longer show a wrong "Lower tax" badge.
 
+### Batch 8 — 22 Dec 2026
+- [x] **FD calculators for HDFC, ICICI, Axis, Kotak, Canara and IDBI Bank** in English, Hindi and Bengali (maturity, monthly/quarterly payout, senior-citizen rate, TDS check), linked from the existing bank FD pages and menus.
+
 ### Still to fix
 - Hindi/Bengali versions of the 10 new calculators and the rebuilt income tax/GST pages.
 
