@@ -92,7 +92,7 @@
 - [ ] Meta title/description rewritten against current top-ranking SERP competitors
 
 ### Architecture
-- [ ] Category hub pages: Post Office Schemes · Bank Deposits · Tax · Mutual Funds/SIP · Pension & Insurance
+- [x] Category hub pages: Post Office Schemes · Bank Deposits · Tax · Mutual Funds/SIP · Pension (+ Loans, Salary) — 22 Dec 2026, EN/HI/BN
 - [ ] Breadcrumbs (visible + schema) on every page, hub-linked
 - [ ] HI/BN parity for top-20-traffic calculators (native phrasing, not machine-translation dumps)
 
