@@ -107,12 +107,12 @@
 - [ ] Priority-score every candidate page (volume × intent fit × effort); publish order locked
 
 ### Bank expansion (template-driven; EN+HI+BN each)
-- [ ] HDFC — ~~FD / RD~~ (done 22 Dec 2026, EN/HI/BN) / SB
-- [ ] ICICI — ~~FD / RD~~ (done 22 Dec 2026, EN/HI/BN) / SB
-- [ ] Axis — ~~FD / RD~~ (done 22 Dec 2026, EN/HI/BN) / SB
-- [ ] Kotak — ~~FD / RD~~ (done 22 Dec 2026, EN/HI/BN) / SB
-- [ ] Canara — ~~FD / RD~~ (done 22 Dec 2026, EN/HI/BN) / SB
-- [ ] IDBI — ~~FD / RD~~ (done 22 Dec 2026, EN/HI/BN) / SB
+- [x] HDFC — FD / RD / SB (22 Dec 2026, EN/HI/BN)
+- [x] ICICI — FD / RD / SB (22 Dec 2026, EN/HI/BN)
+- [x] Axis — FD / RD / SB (22 Dec 2026, EN/HI/BN)
+- [x] Kotak — FD / RD / SB (22 Dec 2026, EN/HI/BN)
+- [x] Canara — FD / RD / SB (22 Dec 2026, EN/HI/BN)
+- [x] IDBI — FD / RD / SB (22 Dec 2026, EN/HI/BN)
 - [ ] IPPB — SB (+ others if rates published)
 
 ### New calculators

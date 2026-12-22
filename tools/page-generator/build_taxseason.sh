@@ -8,6 +8,7 @@ NG_DATE=2026-12-22 python3 build.py p_tax_bn
 NG_DATE=2026-12-22 python3 p_batch7.py
 NG_DATE=2026-12-22 python3 p_bankfd.py
 NG_DATE=2026-12-22 python3 p_bankrd.py
+NG_DATE=2026-12-22 python3 p_banksb.py
 NG_DATE=2026-12-22 python3 p_hubs.py
 python3 inject_links.py >/dev/null && python3 inject_links_2.py >/dev/null
 python3 ../apply-theme.py >/dev/null && python3 fix_logo.py >/dev/null
@@ -20,4 +21,5 @@ python3 inject_links_6.py
 python3 inject_links_7.py
 python3 inject_links_8.py
 python3 inject_links_10.py
+python3 inject_links_11.py
 python3 inject_links_9.py

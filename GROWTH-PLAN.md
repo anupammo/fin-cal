@@ -87,6 +87,9 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 ### Batch 10 — 22 Dec 2026
 - [x] **RD calculators for HDFC, ICICI, Axis, Kotak, Canara and IDBI Bank** in English, Hindi and Bengali, linked from the existing RD pages, menus and the bank deposits category page.
 
+### Batch 11 — 22 Dec 2026
+- [x] **Savings account interest calculators for HDFC, ICICI, Axis, Kotak, Canara and IDBI Bank** in English, Hindi and Bengali (FD comparison, 80TTA/80TTB). All six banks now have FD, RD and savings pages.
+
 ### Still to fix
 - Hindi/Bengali versions of the 10 new calculators and the rebuilt income tax/GST pages.
 
