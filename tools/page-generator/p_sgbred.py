@@ -74,7 +74,7 @@ def sgb_page(lang):
     links = (f'<a href="{pre}sgb-calculator">' + L(lang, 'SGB calculator', 'SGB कैलकुलेटर', 'SGB ক্যালকুলেটর') + '</a>'
              + (' · <a href="sovereign-gold-bond-calculator">Sovereign gold bond returns</a>' if lang == 'en' else '')
              + f' · <a href="{pre}income-tax-calculator">' + L(lang, 'Income tax calculator', 'इनकम टैक्स कैलकुलेटर', 'আয়কর ক্যালকুলেটর') + '</a>'
-             + f' · <a href="{pre}fixed-deposit-calculator">' + L(lang, 'FD calculator', 'FD कैलकुलेटर', 'FD ক্যালকুলেটর') + '</a>')
+             + f' · <a href="{pre}fixed-deposit-fd-calculator">' + L(lang, 'FD calculator', 'FD कैलकुलेटर', 'FD ক্যালকুলেটর') + '</a>')
     content = {
         'en': f'''                    <h2>How RBI fixes the redemption price</h2>
                     <p>RBI pays the <b>simple average of the closing price of 999-purity gold</b> published by the India Bullion and Jewellers Association
