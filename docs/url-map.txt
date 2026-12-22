@@ -196,3 +196,7 @@
 /advance-tax-calculator
 /hi/advance-tax-calculator
 /bn/advance-tax-calculator
+/nps-vs-ppf-vs-epf-calculator
+/hi/nps-vs-ppf-vs-epf-calculator
+/bn/nps-vs-ppf-vs-epf-calculator
+/bn/income-tax-calculator

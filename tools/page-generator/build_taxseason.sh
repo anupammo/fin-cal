@@ -3,6 +3,8 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 NG_DATE="${NG_DATE:-2026-12-21}" python3 p_taxseason.py
+NG_DATE=2026-12-22 python3 p_compare.py
+NG_DATE=2026-12-22 python3 build.py p_tax_bn
 python3 inject_links.py >/dev/null && python3 inject_links_2.py >/dev/null
 python3 ../apply-theme.py >/dev/null && python3 fix_logo.py >/dev/null
 python3 ../pwa-head.py >/dev/null && python3 ../inject-hub-nav.py >/dev/null
@@ -10,3 +12,4 @@ python3 inject_links_3.py >/dev/null && python3 inject_links_4.py >/dev/null && 
 python3 ../localize-chrome.py >/dev/null && python3 ../early-calc.py >/dev/null && python3 inject_links_r3.py >/dev/null
 python3 ../add-disclaimer.py >/dev/null && python3 ../add-rate-check.py >/dev/null && python3 ../fix-lang-menu.py >/dev/null
 python3 inject_links_5.py
+python3 inject_links_6.py

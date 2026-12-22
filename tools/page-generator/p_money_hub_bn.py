@@ -85,7 +85,7 @@ content = '''                    <h2>ফ্যামিলি মানি হ�
                         সবচেয়ে ভালো অভিজ্ঞতার জন্য ব্রাউজারের মেনু থেকে Nivesguru-কে অ্যাপ হিসেবে ইনস্টল করুন।</p>
 
                     <h2>সম্পর্কিত ক্যালকুলেটর</h2>
-                    <p><a href="/income-tax-calculator">ইনকাম ট্যাক্স ক্যালকুলেটর (ইংরেজি)</a> · <a href="/80c-tax-saving-calculator">80C কর সাশ্রয় প্ল্যানার (ইংরেজি)</a> ·
+                    <p><a href="/bn/income-tax-calculator">আয়কর ক্যালকুলেটর</a> · <a href="/80c-tax-saving-calculator">80C কর সাশ্রয় প্ল্যানার (ইংরেজি)</a> ·
                         <a href="systematic-investment-plan-sip-return-calculator">SIP ক্যালকুলেটর</a> · <a href="retirement-calculator">অবসর ক্যালকুলেটর</a> ·
                         <a href="sukanya-samriddhi-yojana-ssy-calculator">সুকন্যা সমৃদ্ধি ক্যালকুলেটর</a> · <a href="home-loan-emi-calculator">হোম লোন EMI ক্যালকুলেটর</a></p>
 '''

@@ -335,7 +335,7 @@ RENT_CONTENT = {
 
                     <h2>এই ক্যালকুলেটরগুলোও কাজে লাগবে</h2>
                     <p><a href="/bn/hra-calculator">HRA ছাড় ক্যালকুলেটর</a> · <a href="/bn/old-vs-new-tax-regime-calculator">পুরনো বনাম নতুন ব্যবস্থা</a> ·
-                        <a href="/income-tax-calculator">আয়কর ক্যালকুলেটর (English)</a> · <a href="/bn/advance-tax-calculator">অ্যাডভান্স ট্যাক্স ক্যালকুলেটর</a> ·
+                        <a href="/bn/income-tax-calculator">আয়কর ক্যালকুলেটর</a> · <a href="/bn/advance-tax-calculator">অ্যাডভান্স ট্যাক্স ক্যালকুলেটর</a> ·
                         <a href="/bn/salary-calculator">ইন-হ্যান্ড স্যালারি ক্যালকুলেটর</a></p>
 ''',
 }
@@ -667,7 +667,7 @@ ADV_CONTENT = {
                         কিস্তি আর সুদের হার একই রেখেছে।</p>
 
                     <h2>এই ক্যালকুলেটরগুলোও কাজে লাগবে</h2>
-                    <p><a href="/income-tax-calculator">আয়কর ক্যালকুলেটর (English)</a> · <a href="/bn/old-vs-new-tax-regime-calculator">পুরনো বনাম নতুন ব্যবস্থা</a> ·
+                    <p><a href="/bn/income-tax-calculator">আয়কর ক্যালকুলেটর</a> · <a href="/bn/old-vs-new-tax-regime-calculator">পুরনো বনাম নতুন ব্যবস্থা</a> ·
                         <a href="/bn/capital-gain-tax-calculator">ক্যাপিটাল গেন ট্যাক্স</a> · <a href="/bn/tds-calculator">TDS ক্যালকুলেটর</a> ·
                         <a href="/bn/rent-receipt-generator">ভাড়ার রসিদ জেনারেটর</a></p>
 ''',
@@ -947,7 +947,7 @@ REG_CONTENT = {
                         ব্যবসার আয় থাকলে পুরনো ব্যবস্থায় ফেরার সুযোগ একবারই।</p>
 
                     <h2>এই ক্যালকুলেটরগুলোও কাজে লাগবে</h2>
-                    <p><a href="/income-tax-calculator">আয়কর ক্যালকুলেটর (English)</a> · <a href="/bn/hra-calculator">HRA ক্যালকুলেটর</a> ·
+                    <p><a href="/bn/income-tax-calculator">আয়কর ক্যালকুলেটর</a> · <a href="/bn/hra-calculator">HRA ক্যালকুলেটর</a> ·
                         <a href="/bn/rent-receipt-generator">ভাড়ার রসিদ জেনারেটর</a> · <a href="/bn/salary-calculator">ইন-হ্যান্ড স্যালারি</a> ·
                         <a href="/bn/advance-tax-calculator">অ্যাডভান্স ট্যাক্স</a></p>
 ''',
