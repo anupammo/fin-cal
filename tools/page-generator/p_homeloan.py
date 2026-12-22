@@ -13,7 +13,7 @@ result = '''                                <h2 class="h5 mb-3">Your home loan</
                                 <div class="row g-2 mb-3">
                                     <div class="col-6"><div class="ng-kpi"><small>Total interest</small><b id="int">–</b></div></div>
                                     <div class="col-6"><div class="ng-kpi"><small>Total amount paid</small><b id="tot">–</b></div></div>
-                                    <div class="col-6"><div class="ng-kpi" id="boxSave"><small>Interest saved by prepaying</small><b id="saved">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi ng-nolabel" id="boxSave"><small>Interest saved by prepaying</small><b id="saved">–</b></div></div>
                                     <div class="col-6"><div class="ng-kpi"><small>Loan closes in</small><b id="tenure">–</b></div></div>
                                 </div>
                                 <div class="ng-bar mb-1"><span id="b1" style="background:#03a9f4"></span><span id="b2" style="background:#f50057"></span></div>

@@ -17,7 +17,7 @@ result = '''                                <h2 class="h5 mb-3">Your retirement 
                                     <div class="col-6"><div class="ng-kpi"><small>Monthly expenses at retirement</small><b id="expRet">–</b></div></div>
                                     <div class="col-6"><div class="ng-kpi"><small>Your savings will grow to</small><b id="fvs">–</b></div></div>
                                     <div class="col-6"><div class="ng-kpi"><small>Shortfall to build</small><b id="gap">–</b></div></div>
-                                    <div class="col-6"><div class="ng-kpi" id="boxSip"><small>Monthly SIP needed (starting now)</small><b id="sip">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi ng-nolabel" id="boxSip"><small>Monthly SIP needed (starting now)</small><b id="sip">–</b></div></div>
                                 </div>
                                 <p class="small mb-0" id="msg"></p>'''
 

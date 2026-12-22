@@ -200,3 +200,15 @@
 /hi/nps-vs-ppf-vs-epf-calculator
 /bn/nps-vs-ppf-vs-epf-calculator
 /bn/income-tax-calculator
+/car-loan-emi-calculator
+/hi/car-loan-emi-calculator
+/bn/car-loan-emi-calculator
+/personal-loan-emi-calculator
+/hi/personal-loan-emi-calculator
+/bn/personal-loan-emi-calculator
+/da-calculator
+/hi/da-calculator
+/bn/da-calculator
+/leave-encashment-calculator
+/hi/leave-encashment-calculator
+/bn/leave-encashment-calculator

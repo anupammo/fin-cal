@@ -22,9 +22,9 @@ def compare_page(lang):
     th = L(lang, ('', 'NPS', 'PPF', 'EPF / VPF'), ('', 'NPS', 'PPF', 'EPF / VPF'), ('', 'NPS', 'PPF', 'EPF / VPF'))
     result = f'''                                <h2 class="h5 mb-3">{L(lang, 'What each one builds', 'किसमें कितना बनेगा', 'কোনটায় কত জমবে')}</h2>
                                 <div class="row g-2 mb-3">
-                                    <div class="col-4"><div class="ng-kpi" id="kN"><small>NPS</small><b id="cN">–</b></div></div>
-                                    <div class="col-4"><div class="ng-kpi" id="kP"><small>PPF</small><b id="cP">–</b></div></div>
-                                    <div class="col-4"><div class="ng-kpi" id="kE"><small>EPF / VPF</small><b id="cE">–</b></div></div>
+                                    <div class="col-4"><div class="ng-kpi ng-nolabel" id="kN"><small>NPS</small><b id="cN">–</b></div></div>
+                                    <div class="col-4"><div class="ng-kpi ng-nolabel" id="kP"><small>PPF</small><b id="cP">–</b></div></div>
+                                    <div class="col-4"><div class="ng-kpi ng-nolabel" id="kE"><small>EPF / VPF</small><b id="cE">–</b></div></div>
                                 </div>
                                 <p id="verdict" class="mb-3"></p>
                                 <table class="table ng-table">
