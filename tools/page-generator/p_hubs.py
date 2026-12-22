@@ -34,6 +34,7 @@ HUBS = [
      ['fixed-deposit-fd-calculator', 'rd-calculator', 'sb-calculator', 'sbi-fd-calculator', 'pnb-fd-calculator', 'bob-fd-calculator', 'boi-fd-calculator', 'ubi-fd-calculator',
       'hdfc-fd-calculator', 'icici-fd-calculator', 'axis-fd-calculator', 'kotak-fd-calculator', 'canara-fd-calculator', 'idbi-fd-calculator',
       'sbi-rd-calculator', 'pnb-rd-calculator', 'bob-rd-calculator', 'boi-rd-calculator', 'ubi-rd-calculator',
+      'hdfc-rd-calculator', 'icici-rd-calculator', 'axis-rd-calculator', 'kotak-rd-calculator', 'canara-rd-calculator', 'idbi-rd-calculator',
       'sbi-sb-calculator', 'pnb-sb-calculator', 'bob-sb-calculator', 'boi-sb-calculator', 'ubi-sb-calculator']),
     ('post-office-scheme-calculators', ('Post Office & Small Savings Calculators', 'पोस्ट ऑफ़िस और छोटी बचत योजना कैलकुलेटर', 'পোস্ট অফিস আর ক্ষুদ্র সঞ্চয় ক্যালকুলেটর'),
      ('Government-backed small savings schemes: PPF, Sukanya Samriddhi, NSC, KVP, MIS, time deposit, RD, SCSS and Mahila Samman.',

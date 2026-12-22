@@ -84,6 +84,9 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 ### Batch 9 — 22 Dec 2026
 - [x] **Seven category hub pages** in English, Hindi and Bengali (`/tax-calculators`, `/loan-emi-calculators`, `/bank-deposit-calculators`, `/post-office-scheme-calculators`, `/retirement-pension-calculators`, `/salary-calculators`, `/sip-mutual-fund-calculators`) with CollectionPage/ItemList markup, linked from a "Browse by category" row on each home page.
 
+### Batch 10 — 22 Dec 2026
+- [x] **RD calculators for HDFC, ICICI, Axis, Kotak, Canara and IDBI Bank** in English, Hindi and Bengali, linked from the existing RD pages, menus and the bank deposits category page.
+
 ### Still to fix
 - Hindi/Bengali versions of the 10 new calculators and the rebuilt income tax/GST pages.
 
