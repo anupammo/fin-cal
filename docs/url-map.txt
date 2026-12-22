@@ -287,3 +287,6 @@
 /idbi-sb-calculator
 /hi/idbi-sb-calculator
 /bn/idbi-sb-calculator
+/sgb-redemption-calculator
+/hi/sgb-redemption-calculator
+/bn/sgb-redemption-calculator

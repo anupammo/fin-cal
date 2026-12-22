@@ -90,6 +90,9 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 ### Batch 11 — 22 Dec 2026
 - [x] **Savings account interest calculators for HDFC, ICICI, Axis, Kotak, Canara and IDBI Bank** in English, Hindi and Bengali (FD comparison, 80TTA/80TTB). All six banks now have FD, RD and savings pages.
 
+### Batch 12 — 22 Dec 2026
+- [x] **SGB redemption calculator** in English, Hindi and Bengali: RBI redemption value, interest, and tax after the 1 April 2026 rule change (early redemption and exchange-bought bonds taxed at 12.5%). Default price is the RBI price reported for the 16 Dec 2026 window; update it when RBI announces new prices.
+
 ### Still to fix
 - Hindi/Bengali versions of the 10 new calculators and the rebuilt income tax/GST pages.
 

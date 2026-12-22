@@ -107,6 +107,7 @@
         ['KVP Calculator', 'kvp-calculator', 'Government schemes', 'kisan vikas patra'],
         ['NSC Calculator', 'national-savings-certificate-nsc-calculator', 'Government schemes', 'national savings certificate'],
         ['SGB Calculator', 'sgb-calculator', 'Government schemes', 'sovereign gold bond'],
+        ['SGB Redemption Calculator', 'sgb-redemption-calculator', 'Investment', 'sgb sovereign gold bond redemption premature rbi price tax'],
         ['PMJJBY Calculator', 'pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator', 'Insurance', 'jeevan jyoti bima'],
         ['PMSBY Calculator', 'pradhan-mantri-suraksha-bima-yojana-pmsby-calculator', 'Insurance', 'suraksha bima'],
         ['FD Calculator', 'fixed-deposit-fd-calculator', 'Bank deposits', 'fixed deposit'],
