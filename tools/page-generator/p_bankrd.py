@@ -69,7 +69,7 @@ def rd_page(key, lang):
     pub = b['kind'] == 'public'
     pre = '' if lang == 'en' else f'/{lang}/'
     olinks = ' · '.join(f'<a href="{pre}{k}-rd-calculator">{BANKS[k]["n"]} RD</a>' for k in BANKS if k != key)
-    olinks += f' · <a href="{pre}{key}-fd-calculator">{n} FD</a> · <a href="{pre}sbi-rd-calculator">SBI RD</a> · <a href="{pre}post-office-rd-calculator">' + L(lang, 'Post Office RD', 'पोस्ट ऑफ़िस RD', 'পোস্ট অফিস RD') + '</a>'
+    olinks += f' · <a href="{pre}{key}-fd-calculator">{n} FD</a> · <a href="{pre}sbi-rd-calculator">SBI RD</a> · ' + L(lang, '<a href="post-office-rd-calculator">Post Office RD</a>', '<a href="/hi/rd-calculator">RD कैलकुलेटर</a>', '<a href="/bn/rd-calculator">RD ক্যালকুলেটর</a>')
     content = {
         'en': f'''                    <h2>About {n} recurring deposits</h2>
                     <p>{b['en']}</p>
