@@ -147,7 +147,7 @@
 </url>
 <url>
   <loc>https://nivesguru.in/sgb-calculator</loc>
-  <lastmod>2026-12-10T10:00:00+05:30</lastmod>
+  <lastmod>2026-12-22T23:30:00+05:30</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
@@ -392,12 +392,12 @@
 </url>
 <url>
   <loc>https://nivesguru.in/hi/sgb-calculator</loc>
-  <lastmod>2026-11-12T10:00:00+05:30</lastmod>
+  <lastmod>2026-12-22T23:30:00+05:30</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/sgb-calculator</loc>
-  <lastmod>2026-12-10T10:00:00+05:30</lastmod>
+  <lastmod>2026-12-22T23:30:00+05:30</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
@@ -1405,5 +1405,20 @@
   <loc>https://nivesguru.in/bn/idbi-sb-calculator</loc>
   <lastmod>2026-12-22T23:00:00+05:30</lastmod>
   <priority>0.60</priority>
+</url>
+<url>
+  <loc>https://nivesguru.in/sgb-redemption-calculator</loc>
+  <lastmod>2026-12-22T23:30:00+05:30</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://nivesguru.in/hi/sgb-redemption-calculator</loc>
+  <lastmod>2026-12-22T23:30:00+05:30</lastmod>
+  <priority>0.70</priority>
+</url>
+<url>
+  <loc>https://nivesguru.in/bn/sgb-redemption-calculator</loc>
+  <lastmod>2026-12-22T23:30:00+05:30</lastmod>
+  <priority>0.70</priority>
 </url>
 </urlset>
