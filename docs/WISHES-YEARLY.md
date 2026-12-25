@@ -24,7 +24,7 @@ URLs never change, and the wishes stay valid. Only the year, the dates and the o
    - Fixed dates stay the same: 1 Jan, 26 Jan, 8 Mar, 14 Apr, 15 Aug, 5 Sep, 2 Oct, 14 Nov and 25 Dec. Only the weekday changes.
    - For Eid, keep the "(expected; depends on the moon sighting)" note.
 3. Run `cd tools/page-generator && python3 validate_wishes.py <every module in LIVE>`. It must print OK. New modules go into the `LIVE` list in `p_wishes.py`.
-4. Run `NG_DATE=<today> python3 p_wishes.py`, then `NG_DATE=<today> python3 wire_wishes.py`, then `node og_wishes.cjs`.
+4. Run `./build_taxseason.sh` (it builds the wish pages, wires them in and applies the site theme, header and menus; never run `p_wishes.py` on its own), then `node og_wishes.cjs`.
 5. Run the usual checks: migrate-page, `npm run check`, verify-migration, sync-faq-schema. Bump the service-worker VERSION, then publish.
 6. In Search Console, resubmit `sitemap.xml`, and request indexing for the next 3 or 4 occasions.
 

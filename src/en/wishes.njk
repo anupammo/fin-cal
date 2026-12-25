@@ -13,20 +13,24 @@
 }
 ---
 {% raw %}
-    <header id="calculator">
-        <div class="wave1">
-            <nav class="navbar navbar-expand-lg">
+    <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
+    <nav class="navbar ng-nav navbar-expand-lg" aria-label="Main">
                 <div class="container">
-                    <a class="navbar-brand text-white fw-bold" href="./" title="Nivesguru">
-                        <img src="favicon-32x32.png"
+                    <a class="navbar-brand fw-bold" href="./" title="Nivesguru">
+                        <img src="maskable_icon_x96.png"
                             width="32" height="32" class="d-inline-block align-text-top rounded-circle"
                             alt="Nivesguru Logo" title="Nivesguru Logo">
                         <p class="d-inline-block h4">Nivesguru</p>
                     </a>
+                    <div class="ng-actions d-flex align-items-center order-lg-last ms-auto ms-lg-2">
+                        <span id="ngLang" class="d-none d-sm-inline-flex"></span>
+                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">Search</span><kbd class="d-none d-xl-inline">/</kbd></button>
+                        <button type="button" class="ng-icon-btn ng-theme-btn" id="ngTheme" aria-label="Toggle dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+                    </div>
                     <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
                         data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
                         aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="text-white">
+                        <span class="">
                             <svg
                                 xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
                                 class="bi bi-grid-fill" viewBox="0 0 16 16">
@@ -37,8 +41,9 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>Money Hub</a></li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
                                     Investment Calculators
                                 </a>
@@ -59,6 +64,7 @@
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sgb-calculator">SGB Calculator</a></li>
+                                    <li><a class="dropdown-item" href="sgb-redemption-calculator">SGB Redemption Calculator</a></li>
                                     <li><a class="dropdown-item" href="kvp-calculator">KVP
                                             Calculator</a></li>
                                     <li><a class="dropdown-item" href="national-savings-certificate-nsc-calculator">NSC
@@ -72,6 +78,7 @@
                                             Calculator</a></li>
                                     <li><a class="dropdown-item" href="national-pension-system-nps-calculator">NPS
                                             Calculator</a></li>
+                                    <li><a class="dropdown-item" href="nps-vs-ppf-vs-epf-calculator">NPS vs PPF vs EPF</a></li>
                                     <li><a class="dropdown-item" href="ppf-calculator">PPF
                                             Calculator</a></li>
                                     <li>
@@ -86,7 +93,7 @@
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
                                     Finance Calculators
                                 </a>
@@ -113,10 +120,30 @@
                                             Calculator</a></li>
                                     <li><a class="dropdown-item" href="lumpsum-calculator-online">Lumpsum
                                             Calculator</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="salary-calculator">In-Hand Salary Calculator</a></li>
+                                    <li><a class="dropdown-item" href="epf-calculator">EPF Calculator</a></li>
+                                    <li><a class="dropdown-item" href="hra-calculator">HRA Calculator</a></li>
+                                    <li><a class="dropdown-item" href="gratuity-calculator">Gratuity Calculator</a></li>
+                                    <li><a class="dropdown-item" href="da-calculator">DA Calculator (63%)</a></li>
+                                    <li><a class="dropdown-item" href="leave-encashment-calculator">Leave Encashment Calculator</a></li>
+                                    <li><a class="dropdown-item" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">Goal SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="cagr-calculator">CAGR Calculator</a></li>
+                                    <li><a class="dropdown-item" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
+                                    <li><a class="dropdown-item" href="car-loan-emi-calculator">Car Loan EMI Calculator</a></li>
+                                    <li><a class="dropdown-item" href="personal-loan-emi-calculator">Personal Loan EMI Calculator</a></li>
+                                    <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
+                                    <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
+                                    <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
+                                    <li><a class="dropdown-item" href="old-vs-new-tax-regime-calculator">Old vs New Regime Calculator</a></li>
+                                    <li><a class="dropdown-item" href="rent-receipt-generator">Rent Receipt Generator</a></li>
+                                    <li><a class="dropdown-item" href="advance-tax-calculator">Advance Tax Calculator</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
                                     Savings Calculators
                                 </a>
@@ -127,6 +154,12 @@
                                     <li><a class="dropdown-item" href="pnb-fd-calculator">PNB FD Calculator</a></li>
                                     <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD Calculator</a></li>
                                     <li><a class="dropdown-item" href="ubi-fd-calculator">UBI FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="hdfc-fd-calculator">HDFC FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="icici-fd-calculator">ICICI FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="axis-fd-calculator">Axis FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="kotak-fd-calculator">Kotak FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="canara-fd-calculator">Canara FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="idbi-fd-calculator">IDBI FD Calculator</a></li>
                                     <li><hr class="dropdown-divider"></li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD Calculator</a></li>
                                     <li><a class="dropdown-item" href="bob-rd-calculator">BOB RD Calculator</a></li>
@@ -134,6 +167,12 @@
                                     <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD Calculator</a></li>
                                     <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD Calculator</a></li>
                                     <li><a class="dropdown-item" href="ubi-rd-calculator">UBI RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="hdfc-rd-calculator">HDFC RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="icici-rd-calculator">ICICI RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="axis-rd-calculator">Axis RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="kotak-rd-calculator">Kotak RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="canara-rd-calculator">Canara RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="idbi-rd-calculator">IDBI RD Calculator</a></li>
                                     <li><hr class="dropdown-divider"></li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB Calculator</a></li>
                                     <li><a class="dropdown-item" href="bob-sb-calculator">BOB SB Calculator</a></li>
@@ -141,10 +180,16 @@
                                     <li><a class="dropdown-item" href="pnb-sb-calculator">PNB SB Calculator</a></li>
                                     <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB Calculator</a></li>
                                     <li><a class="dropdown-item" href="ubi-sb-calculator">UBI SB Calculator</a></li>
+                                    <li><a class="dropdown-item" href="hdfc-sb-calculator">HDFC Savings Account Calculator</a></li>
+                                    <li><a class="dropdown-item" href="icici-sb-calculator">ICICI Savings Account Calculator</a></li>
+                                    <li><a class="dropdown-item" href="axis-sb-calculator">Axis Savings Account Calculator</a></li>
+                                    <li><a class="dropdown-item" href="kotak-sb-calculator">Kotak Savings Account Calculator</a></li>
+                                    <li><a class="dropdown-item" href="canara-sb-calculator">Canara Savings Account Calculator</a></li>
+                                    <li><a class="dropdown-item" href="idbi-sb-calculator">IDBI Savings Account Calculator</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
                                     About
                                 </a>
@@ -155,7 +200,7 @@
                                 </ul>
                             </li>
                             <!-- <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
                                     <span class="d-inline-block">
                                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
@@ -179,6 +224,10 @@
                     </div>
                 </div>
             </nav>
+    <span id="main"></span>
+    <header id="calculator">
+        <div class="wave1">
+            
             <div class="container py-5">
                 <div class="row g-3">
                     <div class="col-12">
@@ -190,106 +239,101 @@
                         </nav>
                         <h1 class="lead fs-3 mb-1">Festival Wishes and Cards</h1>
                         <p class="text-muted small mb-3">42 festivals and days · whole-year calendar · free card maker</p>
-                        <p class="lead fs-6 mb-4">Original wishes for every big day of the year, in English, Hindi and Bengali, with a free card maker that puts your name on a card you can share.</p>
-                        <div class="row g-3 mb-3">
-                            <h2 class="h5 col-12 mt-4 mb-0">December 2026</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="christmas-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Christmas Wishes</h3><p class="small text-body-secondary mb-0">Friday, 25 December 2026</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">January 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="new-year-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">New Year Wishes</h3><p class="small text-body-secondary mb-0">Friday, 1 January 2027</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="lohri-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Lohri Wishes</h3><p class="small text-body-secondary mb-0">Wednesday, 13 January 2027 (some calendars say 14 January)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="makar-sankranti-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Makar Sankranti Wishes</h3><p class="small text-body-secondary mb-0">Friday, 15 January 2027 (some calendars mark it on 14 January)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="netaji-jayanti-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Netaji Jayanti and Parakram Diwas Wishes</h3><p class="small text-body-secondary mb-0">Saturday, 23 January 2027: Netaji Subhas Chandra Bose&#x27;s birth anniversary (Parakram Diwas)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="national-girl-child-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">National Girl Child Day Wishes</h3><p class="small text-body-secondary mb-0">Sunday, 24 January 2027</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="republic-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Republic Day Wishes</h3><p class="small text-body-secondary mb-0">Tuesday, 26 January 2027: the 78th Republic Day</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">February 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="saraswati-puja-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Saraswati Puja and Vasant Panchami Wishes</h3><p class="small text-body-secondary mb-0">Thursday, 11 February 2027</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">March 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="maha-shivratri-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Maha Shivratri Wishes</h3><p class="small text-body-secondary mb-0">Saturday, 6 March 2027 (night worship on 6 March; the fast is usually broken on the morning of 7 March; timings vary by city)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="womens-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Women&#x27;s Day Wishes</h3><p class="small text-body-secondary mb-0">Monday, 8 March 2027: International Women&#x27;s Day</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="eid-ul-fitr-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Eid ul-Fitr Wishes: Eid Mubarak</h3><p class="small text-body-secondary mb-0">Wednesday, 10 March 2027 (expected; depends on the moon sighting, and some calendars say Tuesday, 9 March)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="holi-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Holi Wishes</h3><p class="small text-body-secondary mb-0">Monday, 22 March 2027 (Holika Dahan on Sunday evening, 21 March)</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">April 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="chaitra-navratri-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Chaitra Navratri, Gudi Padwa and Ugadi Wishes</h3><p class="small text-body-secondary mb-0">Wednesday, 7 April to Thursday, 15 April 2027 (Ram Navami); Gudi Padwa and Ugadi on Wednesday, 7 April</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="baisakhi-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Baisakhi Wishes</h3><p class="small text-body-secondary mb-0">Wednesday, 14 April 2027 (Vaisakhi; Mesha Sankranti)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="ambedkar-jayanti-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Ambedkar Jayanti Wishes and Messages</h3><p class="small text-body-secondary mb-0">Wednesday, 14 April 2027: Dr B.R. Ambedkar&#x27;s 136th birth anniversary</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="poila-baisakh-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Poila Baisakh Wishes: Shubho Noboborsho</h3><p class="small text-body-secondary mb-0">Thursday, 15 April 2027 in West Bengal and Tripura: Bengali year 1434 begins (Bangladesh marks it on Wednesday, 14 April)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="ram-navami-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Ram Navami Wishes</h3><p class="small text-body-secondary mb-0">Thursday, 15 April 2027 (the last day of Chaitra Navratri)</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">May 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="akshaya-tritiya-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Akshaya Tritiya Wishes</h3><p class="small text-body-secondary mb-0">Sunday, 9 May 2027 (Vaishakha Shukla Tritiya; muhurat timings vary by city, check your local panchang)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="mothers-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Mother&#x27;s Day Wishes</h3><p class="small text-body-secondary mb-0">Sunday, 9 May 2027 (second Sunday of May)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="rabindra-jayanti-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Rabindra Jayanti Wishes</h3><p class="small text-body-secondary mb-0">25 Boishakh: Sunday, 9 May 2027 in West Bengal (Tagore was born on 7 May 1861; some places mark 7 May)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="bakrid-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Bakrid (Eid al-Adha) Wishes</h3><p class="small text-body-secondary mb-0">Expected Monday, 17 May 2027 in India (depends on moon sighting; may shift by a day)</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">June 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="fathers-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Father&#x27;s Day Wishes</h3><p class="small text-body-secondary mb-0">Sunday, 20 June 2027 (third Sunday of June)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="yoga-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">International Yoga Day Wishes</h3><p class="small text-body-secondary mb-0">Monday, 21 June 2027: International Day of Yoga</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">July 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="guru-purnima-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Guru Purnima Wishes</h3><p class="small text-body-secondary mb-0">Sunday, 18 July 2027 (Ashadha Purnima; the full-moon tithi begins on the evening of 17 July, check your local panchang)</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">August 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="friendship-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Friendship Day Wishes</h3><p class="small text-body-secondary mb-0">Sunday, 1 August 2027: first Sunday of August in India</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="independence-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Independence Day Wishes</h3><p class="small text-body-secondary mb-0">Sunday, 15 August 2027: India&#x27;s 81st Independence Day</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="raksha-bandhan-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Raksha Bandhan Wishes</h3><p class="small text-body-secondary mb-0">Tuesday, 17 August 2027 (Shravan Purnima; check your local panchang for the rakhi muhurat)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="janmashtami-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Janmashtami Wishes</h3><p class="small text-body-secondary mb-0">Wednesday, 25 August 2027 (some calendars and traditions mark it on Tuesday, 24 August; check your local panchang)</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">September 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="ganesh-chaturthi-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Ganesh Chaturthi Wishes</h3><p class="small text-body-secondary mb-0">Saturday, 4 September 2027 (Chaturthi tithi starts on the afternoon of 3 September; some calendars list 3 September)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="teachers-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Teachers&#x27; Day Wishes</h3><p class="small text-body-secondary mb-0">Sunday, 5 September 2027: Dr Sarvepalli Radhakrishnan&#x27;s birth anniversary</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="mahalaya-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Mahalaya Wishes</h3><p class="small text-body-secondary mb-0">Wednesday, 29 September 2027: Mahalaya Amavasya (some calendars may differ by a day; check your local panjika)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="navratri-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Navratri Wishes</h3><p class="small text-body-secondary mb-0">Thursday, 30 September to Friday, 8 October 2027 (Ghatasthapana on 30 September; Dussehra on 9 October; some calendars differ by a day)</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">October 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="gandhi-jayanti-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Gandhi Jayanti Wishes and Messages</h3><p class="small text-body-secondary mb-0">Saturday, 2 October 2027</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="durga-puja-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Durga Puja Wishes</h3><p class="small text-body-secondary mb-0">Tuesday, 5 October (Shashthi) to Saturday, 9 October 2027 (Dashami): Saptami 6 Oct, Ashtami 7 Oct, Navami 8 Oct. Some panjikas may differ by a day.</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="dussehra-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Happy Dussehra Wishes</h3><p class="small text-body-secondary mb-0">Saturday, 9 October 2027: Vijayadashami (some Bengal panjikas may mark Bijoya Dashami a day later)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="karva-chauth-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Karva Chauth Wishes</h3><p class="small text-body-secondary mb-0">Monday, 18 October 2027 (some calendars give 19 October; moonrise time varies by city)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="dhanteras-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Dhanteras Wishes and What to Buy</h3><p class="small text-body-secondary mb-0">Wednesday, 27 October 2027 (Dhantrayodashi; puja timings vary by city, so check a local panchang)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="diwali-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Diwali Wishes</h3><p class="small text-body-secondary mb-0">Friday, 29 October 2027: Lakshmi Puja (Dhanteras 27 October, Bhai Dooj 31 October; Tamil Nadu marks Deepavali on 28 October)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="world-savings-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">World Savings Day Wishes and Messages</h3><p class="small text-body-secondary mb-0">Saturday, 30 October 2027 in India (most other countries mark World Savings Day on 31 October)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="bhai-dooj-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Bhai Dooj Wishes for Brother and Sister</h3><p class="small text-body-secondary mb-0">Sunday, 31 October 2027 in most calendars (Drik Panchang puts the tilak muhurat on Saturday, 30 October; check your local panchang)</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">November 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="chhath-puja-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Chhath Puja Wishes</h3><p class="small text-body-secondary mb-0">Thursday, 4 November 2027: Sandhya Arghya at sunset; Usha Arghya at sunrise on Friday, 5 November (Nahay Khay 2 November, Kharna 3 November)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="childrens-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">Children&#x27;s Day Wishes</h3><p class="small text-body-secondary mb-0">Sunday, 14 November 2027: Pandit Jawaharlal Nehru&#x27;s birth anniversary</p></div></a></div>
-                        </div>
-                        <p class="small text-body-secondary">Dates for lunar festivals move every year; we update this calendar before each new year.</p>
+                        <p class="wh-lead">Original wishes for every big day of the year, in English, Hindi and Bengali, with a free card maker that puts your name on a card you can share.</p>
+                        <nav class="wh-jump" aria-label="Jump to month"><a class="ng-chip" href="#m2026-12">Dec</a><a class="ng-chip" href="#m2027-01">Jan</a><a class="ng-chip" href="#m2027-02">Feb</a><a class="ng-chip" href="#m2027-03">Mar</a><a class="ng-chip" href="#m2027-04">Apr</a><a class="ng-chip" href="#m2027-05">May</a><a class="ng-chip" href="#m2027-06">Jun</a><a class="ng-chip" href="#m2027-07">Jul</a><a class="ng-chip" href="#m2027-08">Aug</a><a class="ng-chip" href="#m2027-09">Sep</a><a class="ng-chip" href="#m2027-10">Oct</a><a class="ng-chip" href="#m2027-11">Nov</a></nav>
+                        <div class="wh-next" id="whNext" hidden><h2><i></i>Coming up next</h2><ul class="wh-grid"></ul></div>
+                        <h2 class="wh-m" id="m2026-12">December 2026</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="christmas-wishes" data-iso="2026-12-25"><span class="wh-dot" style="background:linear-gradient(135deg,#7f1d1d,#b91c1c)">25<small>Dec</small></span><span><b>Christmas Wishes</b><span class="wh-d">Friday, 25 December 2026</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-01">January 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="new-year-wishes" data-iso="2027-01-01"><span class="wh-dot" style="background:linear-gradient(135deg,#0f172a,#312e81)">1<small>Jan</small></span><span><b>New Year Wishes</b><span class="wh-d">Friday, 1 January 2027</span></span></a></li>
+                            <li><a class="wh-card" href="lohri-wishes" data-iso="2027-01-13"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#c2410c)">13<small>Jan</small></span><span><b>Lohri Wishes</b><span class="wh-d">Wednesday, 13 January 2027 (some calendars say 14 January)</span></span></a></li>
+                            <li><a class="wh-card" href="makar-sankranti-wishes" data-iso="2027-01-15"><span class="wh-dot" style="background:linear-gradient(135deg,#0f4c81,#1a7fc1)">15<small>Jan</small></span><span><b>Makar Sankranti Wishes</b><span class="wh-d">Friday, 15 January 2027 (some calendars mark it on 14 January)</span></span></a></li>
+                            <li><a class="wh-card" href="netaji-jayanti-wishes" data-iso="2027-01-23"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#ea580c)">23<small>Jan</small></span><span><b>Netaji Jayanti and Parakram Diwas Wishes</b><span class="wh-d">Saturday, 23 January 2027: Netaji Subhas Chandra Bose&#x27;s birth anniversary (Parakram Diwas)</span></span></a></li>
+                            <li><a class="wh-card" href="national-girl-child-day-wishes" data-iso="2027-01-24"><span class="wh-dot" style="background:linear-gradient(135deg,#9d174d,#db2777)">24<small>Jan</small></span><span><b>National Girl Child Day Wishes</b><span class="wh-d">Sunday, 24 January 2027</span></span></a></li>
+                            <li><a class="wh-card" href="republic-day-wishes" data-iso="2027-01-26"><span class="wh-dot" style="background:linear-gradient(135deg,#0b1f4d,#1e3a8a)">26<small>Jan</small></span><span><b>Republic Day Wishes</b><span class="wh-d">Tuesday, 26 January 2027: the 78th Republic Day</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-02">February 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="saraswati-puja-wishes" data-iso="2027-02-11"><span class="wh-dot" style="background:linear-gradient(135deg,#92400e,#d97706)">11<small>Feb</small></span><span><b>Saraswati Puja and Vasant Panchami Wishes</b><span class="wh-d">Thursday, 11 February 2027</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-03">March 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="maha-shivratri-wishes" data-iso="2027-03-06"><span class="wh-dot" style="background:linear-gradient(135deg,#1e1b4b,#3730a3)">6<small>Mar</small></span><span><b>Maha Shivratri Wishes</b><span class="wh-d">Saturday, 6 March 2027 (night worship on 6 March; the fast is usually broken on the morning of 7 March; timings vary by city)</span></span></a></li>
+                            <li><a class="wh-card" href="womens-day-wishes" data-iso="2027-03-08"><span class="wh-dot" style="background:linear-gradient(135deg,#581c87,#7e22ce)">8<small>Mar</small></span><span><b>Women&#x27;s Day Wishes</b><span class="wh-d">Monday, 8 March 2027: International Women&#x27;s Day</span></span></a></li>
+                            <li><a class="wh-card" href="eid-ul-fitr-wishes" data-iso="2027-03-10"><span class="wh-dot" style="background:linear-gradient(135deg,#064e3b,#047857)">10<small>Mar</small></span><span><b>Eid ul-Fitr Wishes: Eid Mubarak</b><span class="wh-d">Wednesday, 10 March 2027 (expected; depends on the moon sighting, and some calendars say Tuesday, 9 March)</span></span></a></li>
+                            <li><a class="wh-card" href="holi-wishes" data-iso="2027-03-22"><span class="wh-dot" style="background:linear-gradient(135deg,#6d28d9,#db2777)">22<small>Mar</small></span><span><b>Holi Wishes</b><span class="wh-d">Monday, 22 March 2027 (Holika Dahan on Sunday evening, 21 March)</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-04">April 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="chaitra-navratri-wishes" data-iso="2027-04-07"><span class="wh-dot" style="background:linear-gradient(135deg,#9f1239,#e11d48)">7<small>Apr</small></span><span><b>Chaitra Navratri, Gudi Padwa and Ugadi Wishes</b><span class="wh-d">Wednesday, 7 April to Thursday, 15 April 2027 (Ram Navami); Gudi Padwa and Ugadi on Wednesday, 7 April</span></span></a></li>
+                            <li><a class="wh-card" href="baisakhi-wishes" data-iso="2027-04-14"><span class="wh-dot" style="background:linear-gradient(135deg,#854d0e,#b45309)">14<small>Apr</small></span><span><b>Baisakhi Wishes</b><span class="wh-d">Wednesday, 14 April 2027 (Vaisakhi; Mesha Sankranti)</span></span></a></li>
+                            <li><a class="wh-card" href="ambedkar-jayanti-wishes" data-iso="2027-04-14"><span class="wh-dot" style="background:linear-gradient(135deg,#1e3a8a,#1d4ed8)">14<small>Apr</small></span><span><b>Ambedkar Jayanti Wishes and Messages</b><span class="wh-d">Wednesday, 14 April 2027: Dr B.R. Ambedkar&#x27;s 136th birth anniversary</span></span></a></li>
+                            <li><a class="wh-card" href="poila-baisakh-wishes" data-iso="2027-04-15"><span class="wh-dot" style="background:linear-gradient(135deg,#991b1b,#dc2626)">15<small>Apr</small></span><span><b>Poila Baisakh Wishes: Shubho Noboborsho</b><span class="wh-d">Thursday, 15 April 2027 in West Bengal and Tripura: Bengali year 1434 begins (Bangladesh marks it on Wednesday, 14 April)</span></span></a></li>
+                            <li><a class="wh-card" href="ram-navami-wishes" data-iso="2027-04-15"><span class="wh-dot" style="background:linear-gradient(135deg,#9a3412,#ea580c)">15<small>Apr</small></span><span><b>Ram Navami Wishes</b><span class="wh-d">Thursday, 15 April 2027 (the last day of Chaitra Navratri)</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-05">May 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="akshaya-tritiya-wishes" data-iso="2027-05-09"><span class="wh-dot" style="background:linear-gradient(135deg,#92400e,#d97706)">9<small>May</small></span><span><b>Akshaya Tritiya Wishes</b><span class="wh-d">Sunday, 9 May 2027 (Vaishakha Shukla Tritiya; muhurat timings vary by city, check your local panchang)</span></span></a></li>
+                            <li><a class="wh-card" href="mothers-day-wishes" data-iso="2027-05-09"><span class="wh-dot" style="background:linear-gradient(135deg,#9d174d,#e11d48)">9<small>May</small></span><span><b>Mother&#x27;s Day Wishes</b><span class="wh-d">Sunday, 9 May 2027 (second Sunday of May)</span></span></a></li>
+                            <li><a class="wh-card" href="rabindra-jayanti-wishes" data-iso="2027-05-09"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#b45309)">9<small>May</small></span><span><b>Rabindra Jayanti Wishes</b><span class="wh-d">25 Boishakh: Sunday, 9 May 2027 in West Bengal (Tagore was born on 7 May 1861; some places mark 7 May)</span></span></a></li>
+                            <li><a class="wh-card" href="bakrid-wishes" data-iso="2027-05-17"><span class="wh-dot" style="background:linear-gradient(135deg,#064e3b,#047857)">17<small>May</small></span><span><b>Bakrid (Eid al-Adha) Wishes</b><span class="wh-d">Expected Monday, 17 May 2027 in India (depends on moon sighting; may shift by a day)</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-06">June 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="fathers-day-wishes" data-iso="2027-06-20"><span class="wh-dot" style="background:linear-gradient(135deg,#1e3a8a,#1d4ed8)">20<small>Jun</small></span><span><b>Father&#x27;s Day Wishes</b><span class="wh-d">Sunday, 20 June 2027 (third Sunday of June)</span></span></a></li>
+                            <li><a class="wh-card" href="yoga-day-wishes" data-iso="2027-06-21"><span class="wh-dot" style="background:linear-gradient(135deg,#c2410c,#ea580c)">21<small>Jun</small></span><span><b>International Yoga Day Wishes</b><span class="wh-d">Monday, 21 June 2027: International Day of Yoga</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-07">July 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="guru-purnima-wishes" data-iso="2027-07-18"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#c2410c)">18<small>Jul</small></span><span><b>Guru Purnima Wishes</b><span class="wh-d">Sunday, 18 July 2027 (Ashadha Purnima; the full-moon tithi begins on the evening of 17 July, check your local panchang)</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-08">August 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="friendship-day-wishes" data-iso="2027-08-01"><span class="wh-dot" style="background:linear-gradient(135deg,#9d174d,#e11d48)">1<small>Aug</small></span><span><b>Friendship Day Wishes</b><span class="wh-d">Sunday, 1 August 2027: first Sunday of August in India</span></span></a></li>
+                            <li><a class="wh-card" href="independence-day-wishes" data-iso="2027-08-15"><span class="wh-dot" style="background:linear-gradient(135deg,#c2410c,#ea580c)">15<small>Aug</small></span><span><b>Independence Day Wishes</b><span class="wh-d">Sunday, 15 August 2027: India&#x27;s 81st Independence Day</span></span></a></li>
+                            <li><a class="wh-card" href="raksha-bandhan-wishes" data-iso="2027-08-17"><span class="wh-dot" style="background:linear-gradient(135deg,#9f1239,#e11d48)">17<small>Aug</small></span><span><b>Raksha Bandhan Wishes</b><span class="wh-d">Tuesday, 17 August 2027 (Shravan Purnima; check your local panchang for the rakhi muhurat)</span></span></a></li>
+                            <li><a class="wh-card" href="janmashtami-wishes" data-iso="2027-08-25"><span class="wh-dot" style="background:linear-gradient(135deg,#1e3a8a,#4338ca)">25<small>Aug</small></span><span><b>Janmashtami Wishes</b><span class="wh-d">Wednesday, 25 August 2027 (some calendars and traditions mark it on Tuesday, 24 August; check your local panchang)</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-09">September 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="ganesh-chaturthi-wishes" data-iso="2027-09-04"><span class="wh-dot" style="background:linear-gradient(135deg,#9a3412,#ea580c)">4<small>Sep</small></span><span><b>Ganesh Chaturthi Wishes</b><span class="wh-d">Saturday, 4 September 2027 (Chaturthi tithi starts on the afternoon of 3 September; some calendars list 3 September)</span></span></a></li>
+                            <li><a class="wh-card" href="teachers-day-wishes" data-iso="2027-09-05"><span class="wh-dot" style="background:linear-gradient(135deg,#1e3a8a,#2563eb)">5<small>Sep</small></span><span><b>Teachers&#x27; Day Wishes</b><span class="wh-d">Sunday, 5 September 2027: Dr Sarvepalli Radhakrishnan&#x27;s birth anniversary</span></span></a></li>
+                            <li><a class="wh-card" href="mahalaya-wishes" data-iso="2027-09-29"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#c2410c)">29<small>Sep</small></span><span><b>Mahalaya Wishes</b><span class="wh-d">Wednesday, 29 September 2027: Mahalaya Amavasya (some calendars may differ by a day; check your local panjika)</span></span></a></li>
+                            <li><a class="wh-card" href="navratri-wishes" data-iso="2027-09-30"><span class="wh-dot" style="background:linear-gradient(135deg,#9f1239,#e11d48)">30<small>Sep</small></span><span><b>Navratri Wishes</b><span class="wh-d">Thursday, 30 September to Friday, 8 October 2027 (Ghatasthapana on 30 September; Dussehra on 9 October; some calendars differ by a day)</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-10">October 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="gandhi-jayanti-wishes" data-iso="2027-10-02"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#ea580c)">2<small>Oct</small></span><span><b>Gandhi Jayanti Wishes and Messages</b><span class="wh-d">Saturday, 2 October 2027</span></span></a></li>
+                            <li><a class="wh-card" href="durga-puja-wishes" data-iso="2027-10-05"><span class="wh-dot" style="background:linear-gradient(135deg,#991b1b,#dc2626)">5<small>Oct</small></span><span><b>Durga Puja Wishes</b><span class="wh-d">Tuesday, 5 October (Shashthi) to Saturday, 9 October 2027 (Dashami): Saptami 6 Oct, Ashtami 7 Oct, Navami 8 Oct. Some panjikas may differ by a day.</span></span></a></li>
+                            <li><a class="wh-card" href="dussehra-wishes" data-iso="2027-10-09"><span class="wh-dot" style="background:linear-gradient(135deg,#9a3412,#ea580c)">9<small>Oct</small></span><span><b>Happy Dussehra Wishes</b><span class="wh-d">Saturday, 9 October 2027: Vijayadashami (some Bengal panjikas may mark Bijoya Dashami a day later)</span></span></a></li>
+                            <li><a class="wh-card" href="karva-chauth-wishes" data-iso="2027-10-18"><span class="wh-dot" style="background:linear-gradient(135deg,#7f1d1d,#be123c)">18<small>Oct</small></span><span><b>Karva Chauth Wishes</b><span class="wh-d">Monday, 18 October 2027 (some calendars give 19 October; moonrise time varies by city)</span></span></a></li>
+                            <li><a class="wh-card" href="dhanteras-wishes" data-iso="2027-10-27"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#b45309)">27<small>Oct</small></span><span><b>Dhanteras Wishes and What to Buy</b><span class="wh-d">Wednesday, 27 October 2027 (Dhantrayodashi; puja timings vary by city, so check a local panchang)</span></span></a></li>
+                            <li><a class="wh-card" href="diwali-wishes" data-iso="2027-10-29"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#c2410c)">29<small>Oct</small></span><span><b>Diwali Wishes</b><span class="wh-d">Friday, 29 October 2027: Lakshmi Puja (Dhanteras 27 October, Bhai Dooj 31 October; Tamil Nadu marks Deepavali on 28 October)</span></span></a></li>
+                            <li><a class="wh-card" href="world-savings-day-wishes" data-iso="2027-10-30"><span class="wh-dot" style="background:linear-gradient(135deg,#065f46,#059669)">30<small>Oct</small></span><span><b>World Savings Day Wishes and Messages</b><span class="wh-d">Saturday, 30 October 2027 in India (most other countries mark World Savings Day on 31 October)</span></span></a></li>
+                            <li><a class="wh-card" href="bhai-dooj-wishes" data-iso="2027-10-31"><span class="wh-dot" style="background:linear-gradient(135deg,#9a3412,#db2777)">31<small>Oct</small></span><span><b>Bhai Dooj Wishes for Brother and Sister</b><span class="wh-d">Sunday, 31 October 2027 in most calendars (Drik Panchang puts the tilak muhurat on Saturday, 30 October; check your local panchang)</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-11">November 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="chhath-puja-wishes" data-iso="2027-11-04"><span class="wh-dot" style="background:linear-gradient(135deg,#9a3412,#ea580c)">4<small>Nov</small></span><span><b>Chhath Puja Wishes</b><span class="wh-d">Thursday, 4 November 2027: Sandhya Arghya at sunset; Usha Arghya at sunrise on Friday, 5 November (Nahay Khay 2 November, Kharna 3 November)</span></span></a></li>
+                            <li><a class="wh-card" href="childrens-day-wishes" data-iso="2027-11-14"><span class="wh-dot" style="background:linear-gradient(135deg,#1d4ed8,#7c3aed)">14<small>Nov</small></span><span><b>Children&#x27;s Day Wishes</b><span class="wh-d">Sunday, 14 November 2027: Pandit Jawaharlal Nehru&#x27;s birth anniversary</span></span></a></li>
+                        </ul>
+                        <p class="small text-body-secondary mt-4">Dates for lunar festivals move every year; we update this calendar before each new year.</p>
+                        <script>
+                        (function () {
+                            var t = new Date(); t.setHours(0, 0, 0, 0); var up = [];
+                            document.querySelectorAll('.wh-card[data-iso]').forEach(function (a) {
+                                var d = new Date(a.dataset.iso + 'T00:00:00');
+                                if (d < t) a.classList.add('is-past'); else if (up.length < 3) up.push(a);
+                            });
+                            if (!up.length) return;
+                            var box = document.getElementById('whNext'), ul = box.querySelector('ul');
+                            up.forEach(function (a) { var li = document.createElement('li'); var c = a.cloneNode(true); c.removeAttribute('data-iso'); li.appendChild(c); ul.appendChild(li); });
+                            box.hidden = false;
+                        })();
+                        </script>
                     </div>
                 </div>
                 <div class="row">
@@ -327,6 +371,40 @@
     </section>
     <section class="internal-links py-5">
         <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card border-0 bg-light my-2">
+                        <div class="card-body">
+                            <h2 class="fs-6 ps-3 mt-2">Popular salary &amp; tax calculators</h2>
+                            <hr class="mx-3 w-25" />
+                            <ul class="nav">
+                                <li class="nav-item"><a class="nav-link" href="income-tax-calculator">Income Tax Calculator 2026-27</a></li>
+                                <li class="nav-item"><a class="nav-link" href="salary-calculator">In-Hand Salary Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="epf-calculator">EPF Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="hra-calculator">HRA Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="gratuity-calculator">Gratuity Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="gst-calculator">GST Calculator (GST 2.0)</a></li>
+                                <li class="nav-item"><a class="nav-link" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="goal-sip-calculator">Goal SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="cagr-calculator">CAGR Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
+                                <li class="nav-item"><a class="nav-link" href="old-vs-new-tax-regime-calculator">Old vs New Regime Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="rent-receipt-generator">Rent Receipt Generator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="advance-tax-calculator">Advance Tax Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="nps-vs-ppf-vs-epf-calculator">NPS vs PPF vs EPF Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="leave-encashment-calculator">Leave Encashment Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="da-calculator">DA Calculator (63%)</a></li>
+                                <li class="nav-item"><a class="nav-link" href="personal-loan-emi-calculator">Personal Loan EMI Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="car-loan-emi-calculator">Car Loan EMI Calculator</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
             <div class="row">
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card lead fs-6 my-4">
@@ -576,7 +654,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2026 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-sponsored by
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -586,8 +665,7 @@
             </div>
         </div>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
-        crossorigin="anonymous"></script>
+    <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
     <script src="/app.js"></script>
+    <script src="/assets/js/theme.js?v=5" defer></script>
 {% endraw %}

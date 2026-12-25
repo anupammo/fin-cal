@@ -10,7 +10,7 @@ NG_DATE=2026-12-22 python3 p_bankfd.py
 NG_DATE=2026-12-22 python3 p_bankrd.py
 NG_DATE=2026-12-22 python3 p_banksb.py
 NG_DATE=2026-12-22 python3 p_sgbred.py
-NG_DATE=2026-12-25 python3 p_wishes.py
+NG_DATE=2026-12-25 python3 p_wishes.py && NG_DATE=2026-12-25 python3 wire_wishes.py >/dev/null
 NG_DATE=2026-12-22 python3 p_hubs.py
 python3 inject_links.py >/dev/null && python3 inject_links_2.py >/dev/null
 python3 ../apply-theme.py >/dev/null && python3 fix_logo.py >/dev/null

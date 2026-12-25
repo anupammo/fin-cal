@@ -13,20 +13,24 @@
 }
 ---
 {% raw %}
-    <header id="calculator">
-        <div class="wave1">
-            <nav class="navbar navbar-expand-lg">
+    <a class="visually-hidden-focusable ng-skip" href="#main">মূল অংশে যান</a>
+    <nav class="navbar ng-nav navbar-expand-lg" aria-label="Main">
                 <div class="container">
-                    <a class="navbar-brand text-white fw-bold" href="./" title="Nivesguru">
-                        <img src="../favicon-32x32.png" width="32" height="32"
+                    <a class="navbar-brand fw-bold" href="./" title="Nivesguru">
+                        <img src="../maskable_icon_x96.png" width="32" height="32"
                             class="d-inline-block align-text-top rounded-circle" alt="Nivesguru Logo"
                             title="Nivesguru Logo">
                         <p class="d-inline-block h4">Nivesguru</p>
                     </a>
+                    <div class="ng-actions d-flex align-items-center order-lg-last ms-auto ms-lg-2">
+                        <span id="ngLang" class="d-none d-sm-inline-flex"></span>
+                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">খুঁজুন</span><kbd class="d-none d-xl-inline">/</kbd></button>
+                        <button type="button" class="ng-icon-btn ng-theme-btn" id="ngTheme" aria-label="Toggle dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+                    </div>
                     <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
                         data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
                         aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="text-white">
+                        <span class="">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
                                 class="bi bi-grid-fill" viewBox="0 0 16 16">
                                 <path
@@ -36,10 +40,11 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/bn/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>মানি হাব</a></li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Investment ক্যালকুলেটর
+                                    বিনিয়োগ প্রকল্প
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li>
@@ -59,6 +64,7 @@
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sgb-calculator">SGB ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="sgb-redemption-calculator">SGB রিডেম্পশন ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="kvp-calculator">KVP
                                             ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="national-savings-certificate-nsc-calculator">NSC
@@ -72,6 +78,7 @@
                                             ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="national-pension-system-nps-calculator">NPS
                                             ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="nps-vs-ppf-vs-epf-calculator">NPS বনাম PPF বনাম EPF</a></li>
                                     <li><a class="dropdown-item" href="ppf-calculator">PPF
                                             ক্যালকুলেটর</a></li>
                                     <li>
@@ -86,9 +93,9 @@
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Finance ক্যালকুলেটর
+                                    লোন ও ট্যাক্স
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="emi-calculator-online">EMI ক্যালকুলেটর</a></li>
@@ -96,20 +103,39 @@
                                             href="systematic-investment-plan-sip-return-calculator">SIP
                                             ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="swp-calculator-online">SWP ক্যালকুলেটর</a></li>
-                                    <li><a class="dropdown-item" href="compound-interest-calculator">Compound Interest
-                                            ক্যালকুলেটর</a></li>
-                                    <li><a class="dropdown-item" href="simple-interest-calculator">Simple Interest
-                                            ক্যালকুলেটর</a></li>
-                                    <li><a class="dropdown-item" href="inflation-calculator-india">Inflation
-                                            ক্যালকুলেটর</a></li>
-                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">Lumpsum
-                                            ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="compound-interest-calculator">চক্রবৃদ্ধি সুদ ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="simple-interest-calculator">সরল সুদ ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="inflation-calculator-india">মূল্যবৃদ্ধি ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">এককালীন বিনিয়োগ ক্যালকুলেটর</a></li>
+                                
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="salary-calculator">স্যালারি (ইন-হ্যান্ড) ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="hra-calculator">HRA ছাড় ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="income-tax-calculator">আয়কর ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="old-vs-new-tax-regime-calculator">পুরনো বনাম নতুন কর ব্যবস্থা</a></li>
+                                    <li><a class="dropdown-item" href="rent-receipt-generator">ভাড়ার রসিদ জেনারেটর</a></li>
+                                    <li><a class="dropdown-item" href="advance-tax-calculator">অ্যাডভান্স ট্যাক্স ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="epf-calculator">EPF (PF) ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="gratuity-calculator">গ্র্যাচুইটি ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="da-calculator">DA ক্যালকুলেটর (63%)</a></li>
+                                    <li><a class="dropdown-item" href="leave-encashment-calculator">লিভ এনক্যাশমেন্ট ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="tds-calculator">TDS ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="capital-gain-tax-calculator">ক্যাপিটাল গেন ট্যাক্স ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="gst-calculator">GST ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="home-loan-emi-calculator">হোম লোন EMI ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="car-loan-emi-calculator">কার লোন EMI ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="personal-loan-emi-calculator">পার্সোনাল লোন EMI ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="retirement-calculator">অবসর পরিকল্পনা ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="step-up-sip-calculator">স্টেপ-আপ SIP ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="cagr-calculator">CAGR ক্যালকুলেটর</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    Savings ক্যালকুলেটর
+                                    ব্যাংক সঞ্চয়
                                 </a>
                                 <ul class="dropdown-menu">
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD ক্যালকুলেটর</a>
@@ -119,6 +145,12 @@
                                     <li><a class="dropdown-item" href="pnb-fd-calculator">PNB FD ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="ubi-fd-calculator">UBI FD ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="hdfc-fd-calculator">HDFC FD ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="icici-fd-calculator">ICICI FD ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="axis-fd-calculator">Axis FD ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="kotak-fd-calculator">Kotak FD ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="canara-fd-calculator">Canara FD ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="idbi-fd-calculator">IDBI FD ক্যালকুলেটর</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
@@ -128,6 +160,12 @@
                                     <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="ubi-rd-calculator">UBI RD ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="hdfc-rd-calculator">HDFC RD ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="icici-rd-calculator">ICICI RD ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="axis-rd-calculator">Axis RD ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="kotak-rd-calculator">Kotak RD ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="canara-rd-calculator">Canara RD ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="idbi-rd-calculator">IDBI RD ক্যালকুলেটর</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
@@ -137,21 +175,27 @@
                                     <li><a class="dropdown-item" href="pnb-sb-calculator">PNB SB ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="ubi-sb-calculator">UBI SB ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="hdfc-sb-calculator">HDFC সেভিংস অ্যাকাউন্ট ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="icici-sb-calculator">ICICI সেভিংস অ্যাকাউন্ট ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="axis-sb-calculator">Axis সেভিংস অ্যাকাউন্ট ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="kotak-sb-calculator">Kotak সেভিংস অ্যাকাউন্ট ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="canara-sb-calculator">Canara সেভিংস অ্যাকাউন্ট ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="idbi-sb-calculator">IDBI সেভিংস অ্যাকাউন্ট ক্যালকুলেটর</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
-                                    About
+                                    আমাদের কথা
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="about-us">About us</a></li>
-                                    <li><a class="dropdown-item" href="contact-us">Contact us</a></li>
-                                    <li><a class="dropdown-item" href="faq-page">FAQ</a></li>
+                                    <li><a class="dropdown-item" href="about-us">আমাদের সম্পর্কে</a></li>
+                                    <li><a class="dropdown-item" href="contact-us">যোগাযোগ</a></li>
+                                    <li><a class="dropdown-item" href="faq-page">প্রশ্নোত্তর</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
                                     <span class="d-inline-block">
                                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
@@ -175,6 +219,10 @@
                     </div>
                 </div>
             </nav>
+    <span id="main"></span>
+    <header id="calculator">
+        <div class="wave1">
+            
             <div class="container py-5">
                 <div class="row g-3">
                     <div class="col-12">
@@ -186,106 +234,101 @@
                         </nav>
                         <h1 class="lead fs-3 mb-1">উৎসবের শুভেচ্ছা আর কার্ড</h1>
                         <p class="text-muted small mb-3">42টি উৎসব ও বিশেষ দিন · সারা বছরের ক্যালেন্ডার · বিনামূল্যে কার্ড মেকার</p>
-                        <p class="lead fs-6 mb-4">বছরের প্রতিটা বড় দিনের জন্য নতুন শুভেচ্ছা, বাংলা, হিন্দি আর ইংরেজিতে — সঙ্গে বিনামূল্যে কার্ড মেকার, যা আপনার নামে কার্ড বানায়।</p>
-                        <div class="row g-3 mb-3">
-                            <h2 class="h5 col-12 mt-4 mb-0">ডিসেম্বর 2026</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/christmas-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">বড়দিনের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">শুক্রবার, 25 ডিসেম্বর 2026</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">জানুয়ারি 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/new-year-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">নতুন বছরের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">শুক্রবার, 1 জানুয়ারি 2027</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/lohri-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">লোহরির শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">বুধবার, 13 জানুয়ারি 2027 (কিছু পঞ্জিকায় 14 জানুয়ারি)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/makar-sankranti-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">পৌষ সংক্রান্তি ও মকর সংক্রান্তির শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">শুক্রবার, 15 জানুয়ারি 2027 (কিছু পঞ্জিকায় 14 জানুয়ারি)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/netaji-jayanti-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">নেতাজি জয়ন্তী ও পরাক্রম দিবসের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">শনিবার, 23 জানুয়ারি 2027: নেতাজি সুভাষচন্দ্র বসুর জন্মজয়ন্তী (পরাক্রম দিবস)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/national-girl-child-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">জাতীয় কন্যাশিশু দিবসের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">রবিবার, 24 জানুয়ারি 2027</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/republic-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">প্রজাতন্ত্র দিবসের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">মঙ্গলবার, 26 জানুয়ারি 2027: 78তম প্রজাতন্ত্র দিবস</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">ফেব্রুয়ারি 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/saraswati-puja-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">সরস্বতী পূজার শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">বৃহস্পতিবার, 11 ফেব্রুয়ারি 2027</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">মার্চ 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/maha-shivratri-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">মহাশিবরাত্রির শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">শনিবার, 6 মার্চ 2027 (রাতের পুজো 6 মার্চ; উপবাস ভাঙা হয় সাধারণত 7 মার্চ সকালে; সময় শহর অনুযায়ী বদলায়)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/womens-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">নারী দিবসের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">সোমবার, 8 মার্চ 2027: আন্তর্জাতিক নারী দিবস</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/eid-ul-fitr-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">ঈদ মোবারক: ঈদুল ফিতরের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">বুধবার, 10 মার্চ 2027 (সম্ভাব্য; চাঁদ দেখার ওপর নির্ভর করে, কিছু ক্যালেন্ডারে মঙ্গলবার, 9 মার্চ)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/holi-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">দোলযাত্রা ও হোলির শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">হোলি সোমবার, 22 মার্চ 2027; দোলযাত্রা পূর্ণিমায়, সাধারণত এক দিন আগে (পঞ্জিকা দেখে নিন)</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">এপ্রিল 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/chaitra-navratri-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">চৈত্র নবরাত্রি, গুড়ি পাড়ওয়া ও উগাদির শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">বুধবার, 7 এপ্রিল থেকে বৃহস্পতিবার, 15 এপ্রিল 2027 (রামনবমী); গুড়ি পাড়ওয়া ও উগাদি বুধবার, 7 এপ্রিল</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/baisakhi-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">বৈশাখীর শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">বুধবার, 14 এপ্রিল 2027 (বৈশাখী; মেষ সংক্রান্তি)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/ambedkar-jayanti-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">আম্বেদকর জয়ন্তীর শুভেচ্ছা ও বার্তা</h3><p class="small text-body-secondary mb-0">বুধবার, 14 এপ্রিল 2027: ডঃ ভীমরাও আম্বেদকরের 136তম জন্মজয়ন্তী</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/poila-baisakh-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">পয়লা বৈশাখ ও শুভ নববর্ষের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">বৃহস্পতিবার, 15 এপ্রিল 2027, পশ্চিমবঙ্গ ও ত্রিপুরায়: বঙ্গাব্দ 1434-এর শুরু (বাংলাদেশে বুধবার, 14 এপ্রিল)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/ram-navami-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">রামনবমীর শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">বৃহস্পতিবার, 15 এপ্রিল 2027 (চৈত্র নবরাত্রির শেষ দিন)</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">মে 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/akshaya-tritiya-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">অক্ষয় তৃতীয়ার শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">রবিবার, 9 মে 2027 (বৈশাখ শুক্লা তৃতীয়া; শুভ সময় শহর অনুযায়ী বদলায়, পঞ্জিকা দেখে নিন)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/mothers-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">মাতৃ দিবসের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">রবিবার, 9 মে 2027 (মে মাসের দ্বিতীয় রবিবার)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/rabindra-jayanti-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">রবীন্দ্র জয়ন্তী ও পঁচিশে বৈশাখের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">পঁচিশে বৈশাখ: রবিবার, 9 মে 2027 (পঞ্জিকা অনুযায়ী 8 বা 9 মে হতে পারে; ইংরেজি ক্যালেন্ডারে জন্মদিন 7 মে 1861)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/bakrid-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">ঈদুল আজহার শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">ভারতে সম্ভাব্য সোমবার, 17 মে 2027 (চাঁদ দেখার ওপর নির্ভর করে; এক দিন এদিক-ওদিক হতে পারে)</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">জুন 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/fathers-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">পিতৃ দিবসের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">রবিবার, 20 জুন 2027 (জুন মাসের তৃতীয় রবিবার)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/yoga-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">যোগ দিবসের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">সোমবার, 21 জুন 2027: আন্তর্জাতিক যোগ দিবস</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">জুলাই 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/guru-purnima-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">গুরু পূর্ণিমার শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">রবিবার, 18 জুলাই 2027 (আষাঢ় পূর্ণিমা; পূর্ণিমা তিথি শুরু 17 জুলাই সন্ধ্যায়, পঞ্জিকা দেখে নিন)</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">আগস্ট 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/friendship-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">বন্ধুত্ব দিবসের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">রবিবার, 1 আগস্ট 2027: ভারতে আগস্টের প্রথম রবিবার</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/independence-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">স্বাধীনতা দিবসের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">রবিবার, 15 আগস্ট 2027: ভারতের 81তম স্বাধীনতা দিবস</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/raksha-bandhan-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">রাখি বন্ধনের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">মঙ্গলবার, 17 আগস্ট 2027 (শ্রাবণী পূর্ণিমা, রাখি পূর্ণিমা; সময় পঞ্জিকা দেখে নিন)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/janmashtami-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">জন্মাষ্টমীর শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">বুধবার, 25 আগস্ট 2027 (কিছু পঞ্জিকা ও সম্প্রদায়ে মঙ্গলবার, 24 আগস্ট; স্থানীয় পঞ্জিকা দেখে নিন)</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">সেপ্টেম্বর 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/ganesh-chaturthi-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">গণেশ চতুর্থীর শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">শনিবার, 4 সেপ্টেম্বর 2027 (চতুর্থী তিথি শুরু 3 সেপ্টেম্বর দুপুরে; কিছু পঞ্জিকায় 3 সেপ্টেম্বর)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/teachers-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">শিক্ষক দিবসের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">রবিবার, 5 সেপ্টেম্বর 2027: ড. সর্বপল্লি রাধাকৃষ্ণনের জন্মদিন</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/mahalaya-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">শুভ মহালয়ার শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">বুধবার, 29 সেপ্টেম্বর 2027: মহালয়া অমাবস্যা (পঞ্জিকাভেদে এক দিনের তফাত হতে পারে, স্থানীয় পঞ্জিকা দেখে নিন)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/navratri-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">নবরাত্রির শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">বৃহস্পতিবার, 30 সেপ্টেম্বর থেকে শুক্রবার, 8 অক্টোবর 2027 (ঘটস্থাপন 30 সেপ্টেম্বর, দশেরা 9 অক্টোবর; পঞ্জিকাভেদে এক দিনের তফাত হতে পারে)</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">অক্টোবর 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/gandhi-jayanti-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">গান্ধী জয়ন্তীর শুভেচ্ছা ও বার্তা</h3><p class="small text-body-secondary mb-0">শনিবার, 2 অক্টোবর 2027</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/durga-puja-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">দুর্গাপূজার শুভেচ্ছা ও শারদীয়ার শুভেচ্ছা বার্তা</h3><p class="small text-body-secondary mb-0">মঙ্গলবার, 5 অক্টোবর (ষষ্ঠী) থেকে শনিবার, 9 অক্টোবর 2027 (দশমী): সপ্তমী 6, অষ্টমী 7, নবমী 8 অক্টোবর। পঞ্জিকাভেদে এক দিনের তফাত হতে পারে, স্থানীয় পঞ্জিকা দেখে নিন।</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/dussehra-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">শুভ বিজয়ার শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">শনিবার, 9 অক্টোবর 2027: বিজয়া দশমী (কিছু পঞ্জিকায় এক দিন পরে হতে পারে, স্থানীয় পঞ্জিকা দেখে নিন)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/karva-chauth-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">করওয়া চৌথের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">সোমবার, 18 অক্টোবর 2027 (কিছু পঞ্জিকায় 19 অক্টোবর; চাঁদ ওঠার সময় শহরভেদে আলাদা)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/dhanteras-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">ধনতেরাসের শুভেচ্ছা ও কী কিনবেন</h3><p class="small text-body-secondary mb-0">বুধবার, 27 অক্টোবর 2027 (ধনত্রয়োদশী; পুজোর সময় শহর অনুযায়ী বদলায়, পঞ্জিকা দেখে নিন)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/diwali-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">দীপাবলি ও কালীপুজোর শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">দীপাবলি শুক্রবার, 29 অক্টোবর 2027; কালীপুজো অমাবস্যার রাতে, বেশিরভাগ পঞ্জিকায় বৃহস্পতিবার 28 অক্টোবর রাতে, কিছুতে 29 অক্টোবর (পঞ্জিকা দেখে নিন)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/world-savings-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">বিশ্ব সঞ্চয় দিবসের শুভেচ্ছা ও বার্তা</h3><p class="small text-body-secondary mb-0">শনিবার, 30 অক্টোবর 2027 (ভারতে; বেশিরভাগ দেশে এটি 31 অক্টোবর পালিত হয়)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/bhai-dooj-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">ভাইফোঁটার শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">বেশিরভাগ পঞ্জিকায় রবিবার, 31 অক্টোবর 2027; কিছু পঞ্জিকায় শনিবার, 30 অক্টোবর (নিজের পঞ্জিকা দেখে নিন)</p></div></a></div>
-                            <h2 class="h5 col-12 mt-4 mb-0">নভেম্বর 2027</h2>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/chhath-puja-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">ছট পুজোর শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">বৃহস্পতিবার, 4 নভেম্বর 2027: সন্ধ্যা অর্ঘ্য; শুক্রবার, 5 নভেম্বর ভোরে ঊষা অর্ঘ্য (নহায়-খায় 2 নভেম্বর, খরনা 3 নভেম্বর)</p></div></a></div>
-                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/bn/childrens-day-wishes">
-                                <div class="card-body"><h3 class="h6 mb-1">শিশু দিবসের শুভেচ্ছা</h3><p class="small text-body-secondary mb-0">রবিবার, 14 নভেম্বর 2027: পণ্ডিত জওহরলাল নেহরুর জন্মদিন</p></div></a></div>
-                        </div>
-                        <p class="small text-body-secondary">তিথি-নির্ভর উৎসবের তারিখ প্রতি বছর বদলায়; প্রতি নতুন বছরের আগে আমরা এই ক্যালেন্ডার আপডেট করি।</p>
+                        <p class="wh-lead">বছরের প্রতিটা বড় দিনের জন্য নতুন শুভেচ্ছা, বাংলা, হিন্দি আর ইংরেজিতে — সঙ্গে বিনামূল্যে কার্ড মেকার, যা আপনার নামে কার্ড বানায়।</p>
+                        <nav class="wh-jump" aria-label="মাসে যান"><a class="ng-chip" href="#m2026-12">ডিসেম্বর</a><a class="ng-chip" href="#m2027-01">জানুয়ারি</a><a class="ng-chip" href="#m2027-02">ফেব্রুয়ারি</a><a class="ng-chip" href="#m2027-03">মার্চ</a><a class="ng-chip" href="#m2027-04">এপ্রিল</a><a class="ng-chip" href="#m2027-05">মে</a><a class="ng-chip" href="#m2027-06">জুন</a><a class="ng-chip" href="#m2027-07">জুলাই</a><a class="ng-chip" href="#m2027-08">আগস্ট</a><a class="ng-chip" href="#m2027-09">সেপ্টেম্বর</a><a class="ng-chip" href="#m2027-10">অক্টোবর</a><a class="ng-chip" href="#m2027-11">নভেম্বর</a></nav>
+                        <div class="wh-next" id="whNext" hidden><h2><i></i>সামনে যে উৎসবগুলো</h2><ul class="wh-grid"></ul></div>
+                        <h2 class="wh-m" id="m2026-12">ডিসেম্বর 2026</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="/bn/christmas-wishes" data-iso="2026-12-25"><span class="wh-dot" style="background:linear-gradient(135deg,#7f1d1d,#b91c1c)">25<small></small></span><span><b>বড়দিনের শুভেচ্ছা</b><span class="wh-d">শুক্রবার, 25 ডিসেম্বর 2026</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-01">জানুয়ারি 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="/bn/new-year-wishes" data-iso="2027-01-01"><span class="wh-dot" style="background:linear-gradient(135deg,#0f172a,#312e81)">1<small></small></span><span><b>নতুন বছরের শুভেচ্ছা</b><span class="wh-d">শুক্রবার, 1 জানুয়ারি 2027</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/lohri-wishes" data-iso="2027-01-13"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#c2410c)">13<small></small></span><span><b>লোহরির শুভেচ্ছা</b><span class="wh-d">বুধবার, 13 জানুয়ারি 2027 (কিছু পঞ্জিকায় 14 জানুয়ারি)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/makar-sankranti-wishes" data-iso="2027-01-15"><span class="wh-dot" style="background:linear-gradient(135deg,#0f4c81,#1a7fc1)">15<small></small></span><span><b>পৌষ সংক্রান্তি ও মকর সংক্রান্তির শুভেচ্ছা</b><span class="wh-d">শুক্রবার, 15 জানুয়ারি 2027 (কিছু পঞ্জিকায় 14 জানুয়ারি)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/netaji-jayanti-wishes" data-iso="2027-01-23"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#ea580c)">23<small></small></span><span><b>নেতাজি জয়ন্তী ও পরাক্রম দিবসের শুভেচ্ছা</b><span class="wh-d">শনিবার, 23 জানুয়ারি 2027: নেতাজি সুভাষচন্দ্র বসুর জন্মজয়ন্তী (পরাক্রম দিবস)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/national-girl-child-day-wishes" data-iso="2027-01-24"><span class="wh-dot" style="background:linear-gradient(135deg,#9d174d,#db2777)">24<small></small></span><span><b>জাতীয় কন্যাশিশু দিবসের শুভেচ্ছা</b><span class="wh-d">রবিবার, 24 জানুয়ারি 2027</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/republic-day-wishes" data-iso="2027-01-26"><span class="wh-dot" style="background:linear-gradient(135deg,#0b1f4d,#1e3a8a)">26<small></small></span><span><b>প্রজাতন্ত্র দিবসের শুভেচ্ছা</b><span class="wh-d">মঙ্গলবার, 26 জানুয়ারি 2027: 78তম প্রজাতন্ত্র দিবস</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-02">ফেব্রুয়ারি 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="/bn/saraswati-puja-wishes" data-iso="2027-02-11"><span class="wh-dot" style="background:linear-gradient(135deg,#92400e,#d97706)">11<small></small></span><span><b>সরস্বতী পূজার শুভেচ্ছা</b><span class="wh-d">বৃহস্পতিবার, 11 ফেব্রুয়ারি 2027</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-03">মার্চ 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="/bn/maha-shivratri-wishes" data-iso="2027-03-06"><span class="wh-dot" style="background:linear-gradient(135deg,#1e1b4b,#3730a3)">6<small></small></span><span><b>মহাশিবরাত্রির শুভেচ্ছা</b><span class="wh-d">শনিবার, 6 মার্চ 2027 (রাতের পুজো 6 মার্চ; উপবাস ভাঙা হয় সাধারণত 7 মার্চ সকালে; সময় শহর অনুযায়ী বদলায়)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/womens-day-wishes" data-iso="2027-03-08"><span class="wh-dot" style="background:linear-gradient(135deg,#581c87,#7e22ce)">8<small></small></span><span><b>নারী দিবসের শুভেচ্ছা</b><span class="wh-d">সোমবার, 8 মার্চ 2027: আন্তর্জাতিক নারী দিবস</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/eid-ul-fitr-wishes" data-iso="2027-03-10"><span class="wh-dot" style="background:linear-gradient(135deg,#064e3b,#047857)">10<small></small></span><span><b>ঈদ মোবারক: ঈদুল ফিতরের শুভেচ্ছা</b><span class="wh-d">বুধবার, 10 মার্চ 2027 (সম্ভাব্য; চাঁদ দেখার ওপর নির্ভর করে, কিছু ক্যালেন্ডারে মঙ্গলবার, 9 মার্চ)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/holi-wishes" data-iso="2027-03-22"><span class="wh-dot" style="background:linear-gradient(135deg,#6d28d9,#db2777)">22<small></small></span><span><b>দোলযাত্রা ও হোলির শুভেচ্ছা</b><span class="wh-d">হোলি সোমবার, 22 মার্চ 2027; দোলযাত্রা পূর্ণিমায়, সাধারণত এক দিন আগে (পঞ্জিকা দেখে নিন)</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-04">এপ্রিল 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="/bn/chaitra-navratri-wishes" data-iso="2027-04-07"><span class="wh-dot" style="background:linear-gradient(135deg,#9f1239,#e11d48)">7<small></small></span><span><b>চৈত্র নবরাত্রি, গুড়ি পাড়ওয়া ও উগাদির শুভেচ্ছা</b><span class="wh-d">বুধবার, 7 এপ্রিল থেকে বৃহস্পতিবার, 15 এপ্রিল 2027 (রামনবমী); গুড়ি পাড়ওয়া ও উগাদি বুধবার, 7 এপ্রিল</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/baisakhi-wishes" data-iso="2027-04-14"><span class="wh-dot" style="background:linear-gradient(135deg,#854d0e,#b45309)">14<small></small></span><span><b>বৈশাখীর শুভেচ্ছা</b><span class="wh-d">বুধবার, 14 এপ্রিল 2027 (বৈশাখী; মেষ সংক্রান্তি)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/ambedkar-jayanti-wishes" data-iso="2027-04-14"><span class="wh-dot" style="background:linear-gradient(135deg,#1e3a8a,#1d4ed8)">14<small></small></span><span><b>আম্বেদকর জয়ন্তীর শুভেচ্ছা ও বার্তা</b><span class="wh-d">বুধবার, 14 এপ্রিল 2027: ডঃ ভীমরাও আম্বেদকরের 136তম জন্মজয়ন্তী</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/poila-baisakh-wishes" data-iso="2027-04-15"><span class="wh-dot" style="background:linear-gradient(135deg,#991b1b,#dc2626)">15<small></small></span><span><b>পয়লা বৈশাখ ও শুভ নববর্ষের শুভেচ্ছা</b><span class="wh-d">বৃহস্পতিবার, 15 এপ্রিল 2027, পশ্চিমবঙ্গ ও ত্রিপুরায়: বঙ্গাব্দ 1434-এর শুরু (বাংলাদেশে বুধবার, 14 এপ্রিল)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/ram-navami-wishes" data-iso="2027-04-15"><span class="wh-dot" style="background:linear-gradient(135deg,#9a3412,#ea580c)">15<small></small></span><span><b>রামনবমীর শুভেচ্ছা</b><span class="wh-d">বৃহস্পতিবার, 15 এপ্রিল 2027 (চৈত্র নবরাত্রির শেষ দিন)</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-05">মে 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="/bn/akshaya-tritiya-wishes" data-iso="2027-05-09"><span class="wh-dot" style="background:linear-gradient(135deg,#92400e,#d97706)">9<small></small></span><span><b>অক্ষয় তৃতীয়ার শুভেচ্ছা</b><span class="wh-d">রবিবার, 9 মে 2027 (বৈশাখ শুক্লা তৃতীয়া; শুভ সময় শহর অনুযায়ী বদলায়, পঞ্জিকা দেখে নিন)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/mothers-day-wishes" data-iso="2027-05-09"><span class="wh-dot" style="background:linear-gradient(135deg,#9d174d,#e11d48)">9<small></small></span><span><b>মাতৃ দিবসের শুভেচ্ছা</b><span class="wh-d">রবিবার, 9 মে 2027 (মে মাসের দ্বিতীয় রবিবার)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/rabindra-jayanti-wishes" data-iso="2027-05-09"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#b45309)">9<small></small></span><span><b>রবীন্দ্র জয়ন্তী ও পঁচিশে বৈশাখের শুভেচ্ছা</b><span class="wh-d">পঁচিশে বৈশাখ: রবিবার, 9 মে 2027 (পঞ্জিকা অনুযায়ী 8 বা 9 মে হতে পারে; ইংরেজি ক্যালেন্ডারে জন্মদিন 7 মে 1861)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/bakrid-wishes" data-iso="2027-05-17"><span class="wh-dot" style="background:linear-gradient(135deg,#064e3b,#047857)">17<small></small></span><span><b>ঈদুল আজহার শুভেচ্ছা</b><span class="wh-d">ভারতে সম্ভাব্য সোমবার, 17 মে 2027 (চাঁদ দেখার ওপর নির্ভর করে; এক দিন এদিক-ওদিক হতে পারে)</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-06">জুন 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="/bn/fathers-day-wishes" data-iso="2027-06-20"><span class="wh-dot" style="background:linear-gradient(135deg,#1e3a8a,#1d4ed8)">20<small></small></span><span><b>পিতৃ দিবসের শুভেচ্ছা</b><span class="wh-d">রবিবার, 20 জুন 2027 (জুন মাসের তৃতীয় রবিবার)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/yoga-day-wishes" data-iso="2027-06-21"><span class="wh-dot" style="background:linear-gradient(135deg,#c2410c,#ea580c)">21<small></small></span><span><b>যোগ দিবসের শুভেচ্ছা</b><span class="wh-d">সোমবার, 21 জুন 2027: আন্তর্জাতিক যোগ দিবস</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-07">জুলাই 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="/bn/guru-purnima-wishes" data-iso="2027-07-18"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#c2410c)">18<small></small></span><span><b>গুরু পূর্ণিমার শুভেচ্ছা</b><span class="wh-d">রবিবার, 18 জুলাই 2027 (আষাঢ় পূর্ণিমা; পূর্ণিমা তিথি শুরু 17 জুলাই সন্ধ্যায়, পঞ্জিকা দেখে নিন)</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-08">আগস্ট 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="/bn/friendship-day-wishes" data-iso="2027-08-01"><span class="wh-dot" style="background:linear-gradient(135deg,#9d174d,#e11d48)">1<small></small></span><span><b>বন্ধুত্ব দিবসের শুভেচ্ছা</b><span class="wh-d">রবিবার, 1 আগস্ট 2027: ভারতে আগস্টের প্রথম রবিবার</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/independence-day-wishes" data-iso="2027-08-15"><span class="wh-dot" style="background:linear-gradient(135deg,#c2410c,#ea580c)">15<small></small></span><span><b>স্বাধীনতা দিবসের শুভেচ্ছা</b><span class="wh-d">রবিবার, 15 আগস্ট 2027: ভারতের 81তম স্বাধীনতা দিবস</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/raksha-bandhan-wishes" data-iso="2027-08-17"><span class="wh-dot" style="background:linear-gradient(135deg,#9f1239,#e11d48)">17<small></small></span><span><b>রাখি বন্ধনের শুভেচ্ছা</b><span class="wh-d">মঙ্গলবার, 17 আগস্ট 2027 (শ্রাবণী পূর্ণিমা, রাখি পূর্ণিমা; সময় পঞ্জিকা দেখে নিন)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/janmashtami-wishes" data-iso="2027-08-25"><span class="wh-dot" style="background:linear-gradient(135deg,#1e3a8a,#4338ca)">25<small></small></span><span><b>জন্মাষ্টমীর শুভেচ্ছা</b><span class="wh-d">বুধবার, 25 আগস্ট 2027 (কিছু পঞ্জিকা ও সম্প্রদায়ে মঙ্গলবার, 24 আগস্ট; স্থানীয় পঞ্জিকা দেখে নিন)</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-09">সেপ্টেম্বর 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="/bn/ganesh-chaturthi-wishes" data-iso="2027-09-04"><span class="wh-dot" style="background:linear-gradient(135deg,#9a3412,#ea580c)">4<small></small></span><span><b>গণেশ চতুর্থীর শুভেচ্ছা</b><span class="wh-d">শনিবার, 4 সেপ্টেম্বর 2027 (চতুর্থী তিথি শুরু 3 সেপ্টেম্বর দুপুরে; কিছু পঞ্জিকায় 3 সেপ্টেম্বর)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/teachers-day-wishes" data-iso="2027-09-05"><span class="wh-dot" style="background:linear-gradient(135deg,#1e3a8a,#2563eb)">5<small></small></span><span><b>শিক্ষক দিবসের শুভেচ্ছা</b><span class="wh-d">রবিবার, 5 সেপ্টেম্বর 2027: ড. সর্বপল্লি রাধাকৃষ্ণনের জন্মদিন</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/mahalaya-wishes" data-iso="2027-09-29"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#c2410c)">29<small></small></span><span><b>শুভ মহালয়ার শুভেচ্ছা</b><span class="wh-d">বুধবার, 29 সেপ্টেম্বর 2027: মহালয়া অমাবস্যা (পঞ্জিকাভেদে এক দিনের তফাত হতে পারে, স্থানীয় পঞ্জিকা দেখে নিন)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/navratri-wishes" data-iso="2027-09-30"><span class="wh-dot" style="background:linear-gradient(135deg,#9f1239,#e11d48)">30<small></small></span><span><b>নবরাত্রির শুভেচ্ছা</b><span class="wh-d">বৃহস্পতিবার, 30 সেপ্টেম্বর থেকে শুক্রবার, 8 অক্টোবর 2027 (ঘটস্থাপন 30 সেপ্টেম্বর, দশেরা 9 অক্টোবর; পঞ্জিকাভেদে এক দিনের তফাত হতে পারে)</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-10">অক্টোবর 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="/bn/gandhi-jayanti-wishes" data-iso="2027-10-02"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#ea580c)">2<small></small></span><span><b>গান্ধী জয়ন্তীর শুভেচ্ছা ও বার্তা</b><span class="wh-d">শনিবার, 2 অক্টোবর 2027</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/durga-puja-wishes" data-iso="2027-10-05"><span class="wh-dot" style="background:linear-gradient(135deg,#991b1b,#dc2626)">5<small></small></span><span><b>দুর্গাপূজার শুভেচ্ছা ও শারদীয়ার শুভেচ্ছা বার্তা</b><span class="wh-d">মঙ্গলবার, 5 অক্টোবর (ষষ্ঠী) থেকে শনিবার, 9 অক্টোবর 2027 (দশমী): সপ্তমী 6, অষ্টমী 7, নবমী 8 অক্টোবর। পঞ্জিকাভেদে এক দিনের তফাত হতে পারে, স্থানীয় পঞ্জিকা দেখে নিন।</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/dussehra-wishes" data-iso="2027-10-09"><span class="wh-dot" style="background:linear-gradient(135deg,#9a3412,#ea580c)">9<small></small></span><span><b>শুভ বিজয়ার শুভেচ্ছা</b><span class="wh-d">শনিবার, 9 অক্টোবর 2027: বিজয়া দশমী (কিছু পঞ্জিকায় এক দিন পরে হতে পারে, স্থানীয় পঞ্জিকা দেখে নিন)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/karva-chauth-wishes" data-iso="2027-10-18"><span class="wh-dot" style="background:linear-gradient(135deg,#7f1d1d,#be123c)">18<small></small></span><span><b>করওয়া চৌথের শুভেচ্ছা</b><span class="wh-d">সোমবার, 18 অক্টোবর 2027 (কিছু পঞ্জিকায় 19 অক্টোবর; চাঁদ ওঠার সময় শহরভেদে আলাদা)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/dhanteras-wishes" data-iso="2027-10-27"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#b45309)">27<small></small></span><span><b>ধনতেরাসের শুভেচ্ছা ও কী কিনবেন</b><span class="wh-d">বুধবার, 27 অক্টোবর 2027 (ধনত্রয়োদশী; পুজোর সময় শহর অনুযায়ী বদলায়, পঞ্জিকা দেখে নিন)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/diwali-wishes" data-iso="2027-10-29"><span class="wh-dot" style="background:linear-gradient(135deg,#7c2d12,#c2410c)">29<small></small></span><span><b>দীপাবলি ও কালীপুজোর শুভেচ্ছা</b><span class="wh-d">দীপাবলি শুক্রবার, 29 অক্টোবর 2027; কালীপুজো অমাবস্যার রাতে, বেশিরভাগ পঞ্জিকায় বৃহস্পতিবার 28 অক্টোবর রাতে, কিছুতে 29 অক্টোবর (পঞ্জিকা দেখে নিন)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/world-savings-day-wishes" data-iso="2027-10-30"><span class="wh-dot" style="background:linear-gradient(135deg,#065f46,#059669)">30<small></small></span><span><b>বিশ্ব সঞ্চয় দিবসের শুভেচ্ছা ও বার্তা</b><span class="wh-d">শনিবার, 30 অক্টোবর 2027 (ভারতে; বেশিরভাগ দেশে এটি 31 অক্টোবর পালিত হয়)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/bhai-dooj-wishes" data-iso="2027-10-31"><span class="wh-dot" style="background:linear-gradient(135deg,#9a3412,#db2777)">31<small></small></span><span><b>ভাইফোঁটার শুভেচ্ছা</b><span class="wh-d">বেশিরভাগ পঞ্জিকায় রবিবার, 31 অক্টোবর 2027; কিছু পঞ্জিকায় শনিবার, 30 অক্টোবর (নিজের পঞ্জিকা দেখে নিন)</span></span></a></li>
+                        </ul>
+                        <h2 class="wh-m" id="m2027-11">নভেম্বর 2027</h2>
+                        <ul class="wh-grid">
+                            <li><a class="wh-card" href="/bn/chhath-puja-wishes" data-iso="2027-11-04"><span class="wh-dot" style="background:linear-gradient(135deg,#9a3412,#ea580c)">4<small></small></span><span><b>ছট পুজোর শুভেচ্ছা</b><span class="wh-d">বৃহস্পতিবার, 4 নভেম্বর 2027: সন্ধ্যা অর্ঘ্য; শুক্রবার, 5 নভেম্বর ভোরে ঊষা অর্ঘ্য (নহায়-খায় 2 নভেম্বর, খরনা 3 নভেম্বর)</span></span></a></li>
+                            <li><a class="wh-card" href="/bn/childrens-day-wishes" data-iso="2027-11-14"><span class="wh-dot" style="background:linear-gradient(135deg,#1d4ed8,#7c3aed)">14<small></small></span><span><b>শিশু দিবসের শুভেচ্ছা</b><span class="wh-d">রবিবার, 14 নভেম্বর 2027: পণ্ডিত জওহরলাল নেহরুর জন্মদিন</span></span></a></li>
+                        </ul>
+                        <p class="small text-body-secondary mt-4">তিথি-নির্ভর উৎসবের তারিখ প্রতি বছর বদলায়; প্রতি নতুন বছরের আগে আমরা এই ক্যালেন্ডার আপডেট করি।</p>
+                        <script>
+                        (function () {
+                            var t = new Date(); t.setHours(0, 0, 0, 0); var up = [];
+                            document.querySelectorAll('.wh-card[data-iso]').forEach(function (a) {
+                                var d = new Date(a.dataset.iso + 'T00:00:00');
+                                if (d < t) a.classList.add('is-past'); else if (up.length < 3) up.push(a);
+                            });
+                            if (!up.length) return;
+                            var box = document.getElementById('whNext'), ul = box.querySelector('ul');
+                            up.forEach(function (a) { var li = document.createElement('li'); var c = a.cloneNode(true); c.removeAttribute('data-iso'); li.appendChild(c); ul.appendChild(li); });
+                            box.hidden = false;
+                        })();
+                        </script>
                     </div>
                 </div>
                 <div class="row">
@@ -390,22 +433,22 @@
                 <div class="col-lg-3 col-md-6 col-12">
                     <ul class="nav flex-column text-center mt-4">
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="./">Homepage</a>
+                            <a class="nav-link text-white" href="./">হোম পেজ</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="about-us">About us</a>
+                            <a class="nav-link text-white" href="about-us">আমাদের সম্পর্কে</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="contact-us">Contact us</a>
+                            <a class="nav-link text-white" href="contact-us">যোগাযোগ</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="faq-page">FAQ page</a>
+                            <a class="nav-link text-white" href="faq-page">প্রশ্নোত্তর</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../privacy-policy">Privacy policy</a>
+                            <a class="nav-link text-white" href="../privacy-policy">গোপনীয়তা নীতি</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link text-white" href="../terms-and-conditions">Terms & condition</a>
+                            <a class="nav-link text-white" href="../terms-and-conditions">শর্তাবলি</a>
                         </li>
                     </ul>
                 </div>
@@ -464,27 +507,27 @@
                     <img src="../maskable_icon_x192.png" width="130" height="130"
                         class="rounded-circle mx-auto mt-3 d-block" loading="lazy"
                         alt="Investment make easy with Nivesguru" title="Investment make easy with Nivesguru">
-                    <p class="h5 text-white text-center mt-3">Investment make<br>easy with Nivesguru</p>
-                    <p class="text-center text-white"><a class="text-white" href="../sitemap">HTML Sitemap</a> | <a
-                            class="text-white" href="../sitemap.xml">XML Sitemap</a></p>
+                    <p class="h5 text-white text-center mt-3">বিনিয়োগ হোক সহজ<br>Nivesguru-র সঙ্গে</p>
+                    <p class="text-center text-white"><a class="text-white" href="../sitemap">HTML সাইটম্যাপ</a> | <a
+                            class="text-white" href="../sitemap.xml">XML সাইটম্যাপ</a></p>
                 </div>
             </div>
         </div>
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2026 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru-র ক্যালকুলেটর আর লেখা শুধু জানার জন্য — এটা বিনিয়োগ, কর বা আইনি পরামর্শ নয়। ফলাফল আনুমানিক; সিদ্ধান্ত নেওয়ার আগে সর্বশেষ হার আর নিয়ম মিলিয়ে নিন, বা SEBI-তে নথিভুক্ত উপদেষ্টাকে জিজ্ঞেস করুন।</p>
+                    <p>🇮🇳 Nivesguru &copy; 2026 | সহযোগী -
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
-                        Designed & Developed by : Team
-                        <a class="text-warning" href="https://anupammondal.in" target="_blank">Anupam Mondal</a>
+                        ডিজাইন ও ডেভেলপমেন্ট: টিম
+                        <a class="text-warning" href="https://anupammondal.in" target="_blank">অনুপম মণ্ডল</a>
                     </p>
                 </div>
             </div>
         </div>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
-        crossorigin="anonymous"></script>
+    <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
     <script src="/app.js"></script>
+    <script src="/assets/js/theme.js?v=5" defer></script>
 {% endraw %}

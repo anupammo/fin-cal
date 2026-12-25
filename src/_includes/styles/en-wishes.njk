@@ -28,7 +28,6 @@
             right: 5%;
             width: 150px;
             height: 150px;
-            background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Ashoka_Chakra.svg/330px-Ashoka_Chakra.svg.png');
             background-size: contain;
             background-repeat: no-repeat;
             background-position: center;
@@ -100,5 +99,25 @@
             width: 100%;
             max-width: 340px
         }
+    </style>
+<style>
+        h1.lead.fs-3 { font-size: clamp(2rem, 1.2rem + 3vw, 3.25rem) !important; font-weight: 800 !important; letter-spacing: -.03em; line-height: 1.05; }
+        .wh-lead { font-size: 1.1rem; color: var(--ng-muted); max-width: 44rem; margin: 0 0 1.5rem; }
+        .wh-jump { display: flex; gap: .5rem; overflow-x: auto; scrollbar-width: none; padding: 2px 2px 6px; margin-bottom: 1.5rem; }
+        .wh-jump::-webkit-scrollbar { display: none; }
+        .wh-jump .ng-chip { flex: none; white-space: nowrap; }
+        .wh-next { background: var(--ng-surface); border: 1px solid var(--ng-border); border-radius: var(--ng-radius-lg); padding: clamp(1rem, 3vw, 1.5rem); box-shadow: var(--ng-shadow); margin-bottom: 1rem; }
+        .wh-next h2 { font-size: 1.1rem; font-weight: 750; margin: 0 0 .9rem; display: flex; align-items: center; gap: .5rem; }
+        .wh-next h2 i { width: 8px; height: 8px; border-radius: 50%; background: var(--ng-green); box-shadow: 0 0 0 4px var(--ng-green-soft); }
+        .wh-m { font-size: 1.2rem; font-weight: 750; margin: 2.25rem 0 .9rem; scroll-margin-top: 84px; }
+        .wh-grid { display: grid; gap: .85rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); list-style: none; margin: 0; padding: 0; }
+        .wh-card { display: flex; gap: .9rem; align-items: center; height: 100%; padding: .9rem 1rem; border-radius: var(--ng-radius); background: var(--ng-surface); border: 1px solid var(--ng-border); box-shadow: var(--ng-shadow-sm); text-decoration: none !important; color: var(--ng-text) !important; transition: transform .2s var(--ng-ease), box-shadow .2s var(--ng-ease); }
+        .wh-card:hover { transform: translateY(-2px); box-shadow: var(--ng-shadow); }
+        .wh-dot { flex: none; width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 1.05rem; line-height: 1; text-align: center; }
+        .wh-dot small { display: block; font-size: .62rem; font-weight: 700; letter-spacing: .04em; opacity: .9; margin-top: 2px; }
+        .wh-card b { display: block; font-size: 1rem; font-weight: 650; line-height: 1.3; }
+        .wh-card span.wh-d { display: block; color: var(--ng-muted); font-size: .82rem; margin-top: .15rem; }
+        .wh-card.is-past { opacity: .62; }
+        @media (prefers-reduced-motion: reduce) { .wh-card { transition: none; } .wh-card:hover { transform: none; } }
     </style>
 {% endraw %}
