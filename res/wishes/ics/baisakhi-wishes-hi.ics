@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:बैसाखी की शुभकामनाएं
+BEGIN:VEVENT
+UID:baisakhi-wishes-2027-04-14-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:बैसाखी
+DESCRIPTION:बुधवार\, 14 अप्रैल 2027 (वैसा
+ खी\; मेष संक्रांति)\nबैसाखी की
+  शुभकामनाएं: https://nivesguru.in/hi/baisakhi-wishes
+URL:https://nivesguru.in/hi/baisakhi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:बैसाखी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

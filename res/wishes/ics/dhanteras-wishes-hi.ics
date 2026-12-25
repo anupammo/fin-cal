@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:धनतेरस की शुभकामनाएं औ
+ र क्या ख़रीदें
+BEGIN:VEVENT
+UID:dhanteras-wishes-2027-10-27-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:धनतेरस
+DESCRIPTION:बुधवार\, 27 अक्टूबर 2027 (धनत
+ ्रयोदशी\; पूजा का मुहूर्त शह
+ र के हिसाब से बदलता है\, स्थान
+ ीय पंचांग देखें)\nधनतेरस की श
+ ुभकामनाएं और क्या ख़रीदें: htt
+ ps://nivesguru.in/hi/dhanteras-wishes
+URL:https://nivesguru.in/hi/dhanteras-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:धनतेरस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

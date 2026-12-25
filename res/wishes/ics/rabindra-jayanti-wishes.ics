@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rabindra Jayanti Wishes
+BEGIN:VEVENT
+UID:rabindra-jayanti-wishes-2027-05-09-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Rabindra Jayanti
+DESCRIPTION:25 Boishakh: Sunday\, 9 May 2027 in West Bengal (Tagore was bo
+ rn on 7 May 1861\; some places mark 7 May)\nRabindra Jayanti Wishes: https
+ ://nivesguru.in/rabindra-jayanti-wishes
+URL:https://nivesguru.in/rabindra-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rabindra Jayanti
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gandhi Jayanti Wishes and Messages
+BEGIN:VEVENT
+UID:gandhi-jayanti-wishes-2027-10-02-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Gandhi Jayanti
+DESCRIPTION:Saturday\, 2 October 2027\nGandhi Jayanti Wishes and Messages:
+  https://nivesguru.in/gandhi-jayanti-wishes
+URL:https://nivesguru.in/gandhi-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gandhi Jayanti
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

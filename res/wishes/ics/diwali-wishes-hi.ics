@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:दिवाली की शुभकामनाएं
+BEGIN:VEVENT
+UID:diwali-wishes-2027-10-29-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:दिवाली
+DESCRIPTION:शुक्रवार\, 29 अक्टूबर 2027: ल
+ क्ष्मी पूजा (धनतेरस 27 अक्टूब
+ र\, भाई दूज 31 अक्टूबर)\nदिवाली 
+ की शुभकामनाएं: https://nivesguru.in/hi/diwali-wish
+ es
+URL:https://nivesguru.in/hi/diwali-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Friendship Day Wishes
+BEGIN:VEVENT
+UID:friendship-day-wishes-2027-08-01-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Friendship Day
+DESCRIPTION:Sunday\, 1 August 2027: first Sunday of August in India\nFrien
+ dship Day Wishes: https://nivesguru.in/friendship-day-wishes
+URL:https://nivesguru.in/friendship-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friendship Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

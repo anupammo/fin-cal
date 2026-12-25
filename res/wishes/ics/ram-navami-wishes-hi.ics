@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:राम नवमी की शुभकामनाएं
+BEGIN:VEVENT
+UID:ram-navami-wishes-2027-04-15-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:राम नवमी
+DESCRIPTION:गुरुवार\, 15 अप्रैल 2027 (चैत
+ ्र नवरात्रि का अंतिम दिन)\nरा
+ म नवमी की शुभकामनाएं: https://nivesguru.
+ in/hi/ram-navami-wishes
+URL:https://nivesguru.in/hi/ram-navami-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:राम नवमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

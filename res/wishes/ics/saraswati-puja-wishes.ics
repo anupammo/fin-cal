@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Saraswati Puja and Vasant Panchami Wishes
+BEGIN:VEVENT
+UID:saraswati-puja-wishes-2027-02-11-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Saraswati Puja
+DESCRIPTION:Thursday\, 11 February 2027\nSaraswati Puja and Vasant Pancham
+ i Wishes: https://nivesguru.in/saraswati-puja-wishes
+URL:https://nivesguru.in/saraswati-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saraswati Puja
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

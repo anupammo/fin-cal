@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Teachers' Day Wishes
+BEGIN:VEVENT
+UID:teachers-day-wishes-2027-09-05-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Teachers' Day
+DESCRIPTION:Sunday\, 5 September 2027: Dr Sarvepalli Radhakrishnan's birth
+  anniversary\nTeachers' Day Wishes: https://nivesguru.in/teachers-day-wish
+ es
+URL:https://nivesguru.in/teachers-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Teachers' Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

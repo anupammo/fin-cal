@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:দুর্গাপূজার শুভেচ্ছা 
+ ও শারদীয়ার শুভেচ্ছা বার্ত
+ া
+BEGIN:VEVENT
+UID:durga-puja-wishes-2027-10-05-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:দুর্গাপূজা
+DESCRIPTION:মঙ্গলবার\, 5 অক্টোবর (ষষ্
+ ঠী) থেকে শনিবার\, 9 অক্টোবর 2027 (
+ দশমী): সপ্তমী 6\, অষ্টমী 7\, নবমী 
+ 8 অক্টোবর। পঞ্জিকাভেদে এক দি
+ নের তফাত হতে পারে\, স্থানীয় 
+ পঞ্জিকা দেখে নিন।\nদুর্গাপূ
+ জার শুভেচ্ছা ও শারদীয়ার শু
+ ভেচ্ছা বার্তা: https://nivesguru.in/bn/durga-puja-
+ wishes
+URL:https://nivesguru.in/bn/durga-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:দুর্গাপূজা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

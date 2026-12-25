@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:নতুন বছরের শুভেচ্ছা
+BEGIN:VEVENT
+UID:new-year-wishes-2027-01-01-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:নববর্ষ
+DESCRIPTION:শুক্রবার\, 1 জানুয়ারি 2027\
+ nনতুন বছরের শুভেচ্ছা: https://nivesguru.
+ in/bn/new-year-wishes
+URL:https://nivesguru.in/bn/new-year-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:নববর্ষ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

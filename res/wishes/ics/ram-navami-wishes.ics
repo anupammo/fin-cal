@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ram Navami Wishes
+BEGIN:VEVENT
+UID:ram-navami-wishes-2027-04-15-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ram Navami
+DESCRIPTION:Thursday\, 15 April 2027 (the last day of Chaitra Navratri)\nR
+ am Navami Wishes: https://nivesguru.in/ram-navami-wishes
+URL:https://nivesguru.in/ram-navami-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ram Navami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Women's Day Wishes
+BEGIN:VEVENT
+UID:womens-day-wishes-2027-03-08-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Women's Day
+DESCRIPTION:Monday\, 8 March 2027: International Women's Day\nWomen's Day 
+ Wishes: https://nivesguru.in/womens-day-wishes
+URL:https://nivesguru.in/womens-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Women's Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

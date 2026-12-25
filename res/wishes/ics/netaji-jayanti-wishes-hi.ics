@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:नेताजी जयंती और पराक्र
+ म दिवस की शुभकामनाएं
+BEGIN:VEVENT
+UID:netaji-jayanti-wishes-2027-01-23-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:नेताजी जयंती
+DESCRIPTION:शनिवार\, 23 जनवरी 2027: नेताज
+ ी सुभाष चंद्र बोस की जयंती (प
+ राक्रम दिवस)\nनेताजी जयंती औ
+ र पराक्रम दिवस की शुभकामनाए
+ ं: https://nivesguru.in/hi/netaji-jayanti-wishes
+URL:https://nivesguru.in/hi/netaji-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:नेताजी जयंती
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

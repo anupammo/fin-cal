@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:শিশু দিবসের শুভেচ্ছা
+BEGIN:VEVENT
+UID:childrens-day-wishes-2027-11-14-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:শিশু দিবস
+DESCRIPTION:রবিবার\, 14 নভেম্বর 2027: পণ্
+ ডিত জওহরলাল নেহরুর জন্মদিন\n
+ শিশু দিবসের শুভেচ্ছা: https://nivesgur
+ u.in/bn/childrens-day-wishes
+URL:https://nivesguru.in/bn/childrens-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:শিশু দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ঈদুল আজহার শুভেচ্ছা
+BEGIN:VEVENT
+UID:bakrid-wishes-2027-05-17-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:ঈদুল আজহা
+DESCRIPTION:ভারতে সম্ভাব্য সোমবার\, 
+ 17 মে 2027 (চাঁদ দেখার ওপর নির্ভর 
+ করে\; এক দিন এদিক-ওদিক হতে পার
+ ে)\nঈদুল আজহার শুভেচ্ছা: https://nives
+ guru.in/bn/bakrid-wishes
+URL:https://nivesguru.in/bn/bakrid-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ঈদুল আজহা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset
       xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
       xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
@@ -1440,630 +1441,1023 @@
   <loc>https://nivesguru.in/christmas-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/christmas-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/christmas-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/christmas-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/christmas-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/christmas-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/new-year-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/new-year-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/new-year-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/new-year-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/new-year-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/new-year-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/lohri-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/lohri-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/lohri-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/lohri-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/lohri-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/lohri-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/makar-sankranti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/makar-sankranti-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/makar-sankranti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/makar-sankranti-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/makar-sankranti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/makar-sankranti-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/netaji-jayanti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/netaji-jayanti-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/netaji-jayanti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/netaji-jayanti-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/netaji-jayanti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/netaji-jayanti-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/national-girl-child-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/national-girl-child-day-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/national-girl-child-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/national-girl-child-day-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/national-girl-child-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/national-girl-child-day-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/republic-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/republic-day-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/republic-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/republic-day-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/republic-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/republic-day-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/saraswati-puja-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/saraswati-puja-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/saraswati-puja-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/saraswati-puja-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/saraswati-puja-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/saraswati-puja-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/maha-shivratri-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/maha-shivratri-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/maha-shivratri-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/maha-shivratri-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/maha-shivratri-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/maha-shivratri-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/womens-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/womens-day-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/womens-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/womens-day-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/womens-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/womens-day-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/eid-ul-fitr-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/eid-ul-fitr-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/eid-ul-fitr-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/eid-ul-fitr-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/eid-ul-fitr-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/eid-ul-fitr-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/holi-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/holi-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/holi-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/holi-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/holi-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/holi-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/chaitra-navratri-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/chaitra-navratri-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/chaitra-navratri-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/chaitra-navratri-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/chaitra-navratri-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/chaitra-navratri-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/baisakhi-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/baisakhi-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/baisakhi-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/baisakhi-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/baisakhi-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/baisakhi-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/ambedkar-jayanti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/ambedkar-jayanti-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/ambedkar-jayanti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/ambedkar-jayanti-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/ambedkar-jayanti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/ambedkar-jayanti-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/poila-baisakh-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/poila-baisakh-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/poila-baisakh-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/poila-baisakh-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/poila-baisakh-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/poila-baisakh-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/ram-navami-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/ram-navami-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/ram-navami-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/ram-navami-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/ram-navami-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/ram-navami-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/akshaya-tritiya-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/akshaya-tritiya-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/akshaya-tritiya-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/akshaya-tritiya-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/akshaya-tritiya-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/akshaya-tritiya-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/mothers-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/mothers-day-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/mothers-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/mothers-day-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/mothers-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/mothers-day-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/rabindra-jayanti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/rabindra-jayanti-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/rabindra-jayanti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/rabindra-jayanti-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/rabindra-jayanti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/rabindra-jayanti-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bakrid-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/bakrid-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/bakrid-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/bakrid-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/bakrid-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/bakrid-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/fathers-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/fathers-day-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/fathers-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/fathers-day-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/fathers-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/fathers-day-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/yoga-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/yoga-day-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/yoga-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/yoga-day-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/yoga-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/yoga-day-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/guru-purnima-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/guru-purnima-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/guru-purnima-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/guru-purnima-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/guru-purnima-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/guru-purnima-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/friendship-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/friendship-day-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/friendship-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/friendship-day-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/friendship-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/friendship-day-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/independence-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/independence-day-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/independence-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/independence-day-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/independence-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/independence-day-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/raksha-bandhan-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/raksha-bandhan-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/raksha-bandhan-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/raksha-bandhan-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/raksha-bandhan-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/raksha-bandhan-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/janmashtami-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/janmashtami-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/janmashtami-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/janmashtami-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/janmashtami-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/janmashtami-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/ganesh-chaturthi-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/ganesh-chaturthi-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/ganesh-chaturthi-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/ganesh-chaturthi-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/ganesh-chaturthi-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/ganesh-chaturthi-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/teachers-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/teachers-day-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/teachers-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/teachers-day-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/teachers-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/teachers-day-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/mahalaya-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/mahalaya-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/mahalaya-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/mahalaya-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/mahalaya-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/mahalaya-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/navratri-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/navratri-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/navratri-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/navratri-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/navratri-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/navratri-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/gandhi-jayanti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/gandhi-jayanti-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/gandhi-jayanti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/gandhi-jayanti-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/gandhi-jayanti-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/gandhi-jayanti-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/durga-puja-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/durga-puja-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/durga-puja-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/durga-puja-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/durga-puja-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/durga-puja-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/dussehra-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/dussehra-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/dussehra-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/dussehra-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/dussehra-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/dussehra-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/karva-chauth-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/karva-chauth-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/karva-chauth-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/karva-chauth-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/karva-chauth-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/karva-chauth-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/dhanteras-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/dhanteras-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/dhanteras-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/dhanteras-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/dhanteras-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/dhanteras-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/diwali-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/diwali-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/diwali-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/diwali-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/diwali-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/diwali-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/world-savings-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/world-savings-day-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/world-savings-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/world-savings-day-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/world-savings-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/world-savings-day-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bhai-dooj-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/bhai-dooj-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/bhai-dooj-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/bhai-dooj-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/bhai-dooj-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/bhai-dooj-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/chhath-puja-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/chhath-puja-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/chhath-puja-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/chhath-puja-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/chhath-puja-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/chhath-puja-wishes-bn.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/childrens-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/childrens-day-wishes.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/hi/childrens-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/childrens-day-wishes-hi.webp</image:loc>
+  </image:image>
 </url>
 <url>
   <loc>https://nivesguru.in/bn/childrens-day-wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.70</priority>
+  <image:image>
+    <image:loc>https://nivesguru.in/res/wishes/childrens-day-wishes-bn.webp</image:loc>
+  </image:image>
+</url>
+<url>
+  <loc>https://nivesguru.in/editorial-policy</loc>
+  <lastmod>2026-12-25T12:00:00+05:30</lastmod>
+  <priority>0.40</priority>
+</url>
+<url>
+  <loc>https://nivesguru.in/hi/editorial-policy</loc>
+  <lastmod>2026-12-25T12:00:00+05:30</lastmod>
+  <priority>0.40</priority>
+</url>
+<url>
+  <loc>https://nivesguru.in/bn/editorial-policy</loc>
+  <lastmod>2026-12-25T12:00:00+05:30</lastmod>
+  <priority>0.40</priority>
 </url>
 </urlset>

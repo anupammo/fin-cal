@@ -1,0 +1,704 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nivesguru festival dates
+BEGIN:VEVENT
+UID:christmas-wishes-2026-12-25-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Christmas
+DESCRIPTION:Friday\, 25 December 2026\nChristmas Wishes: https://nivesguru
+ .in/christmas-wishes
+URL:https://nivesguru.in/christmas-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Christmas
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:new-year-wishes-2027-01-01-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year
+DESCRIPTION:Friday\, 1 January 2027\nNew Year Wishes: https://nivesguru.in
+ /new-year-wishes
+URL:https://nivesguru.in/new-year-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New Year
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lohri-wishes-2027-01-13-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Lohri
+DESCRIPTION:Wednesday\, 13 January 2027 (some calendars say 14 January)\nL
+ ohri Wishes: https://nivesguru.in/lohri-wishes
+URL:https://nivesguru.in/lohri-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lohri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:makar-sankranti-wishes-2027-01-15-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Makar Sankranti
+DESCRIPTION:Friday\, 15 January 2027 (some calendars mark it on 14 January
+ )\nMakar Sankranti Wishes: https://nivesguru.in/makar-sankranti-wishes
+URL:https://nivesguru.in/makar-sankranti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Makar Sankranti
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:netaji-jayanti-wishes-2027-01-23-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Netaji Jayanti
+DESCRIPTION:Saturday\, 23 January 2027: Netaji Subhas Chandra Bose's birth
+  anniversary (Parakram Diwas)\nNetaji Jayanti and Parakram Diwas Wishes: h
+ ttps://nivesguru.in/netaji-jayanti-wishes
+URL:https://nivesguru.in/netaji-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Netaji Jayanti
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:national-girl-child-day-wishes-2027-01-24-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:National Girl Child Day
+DESCRIPTION:Sunday\, 24 January 2027\nNational Girl Child Day Wishes: http
+ s://nivesguru.in/national-girl-child-day-wishes
+URL:https://nivesguru.in/national-girl-child-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:National Girl Child Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:republic-day-wishes-2027-01-26-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Republic Day
+DESCRIPTION:Tuesday\, 26 January 2027: the 78th Republic Day\nRepublic Day
+  Wishes: https://nivesguru.in/republic-day-wishes
+URL:https://nivesguru.in/republic-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Republic Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saraswati-puja-wishes-2027-02-11-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Saraswati Puja
+DESCRIPTION:Thursday\, 11 February 2027\nSaraswati Puja and Vasant Pancham
+ i Wishes: https://nivesguru.in/saraswati-puja-wishes
+URL:https://nivesguru.in/saraswati-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saraswati Puja
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maha-shivratri-wishes-2027-03-06-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Maha Shivratri
+DESCRIPTION:Saturday\, 6 March 2027 (night worship on 6 March\; the fast i
+ s usually broken on the morning of 7 March\; timings vary by city)\nMaha S
+ hivratri Wishes: https://nivesguru.in/maha-shivratri-wishes
+URL:https://nivesguru.in/maha-shivratri-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maha Shivratri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:womens-day-wishes-2027-03-08-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Women's Day
+DESCRIPTION:Monday\, 8 March 2027: International Women's Day\nWomen's Day 
+ Wishes: https://nivesguru.in/womens-day-wishes
+URL:https://nivesguru.in/womens-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Women's Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-ul-fitr-wishes-2027-03-10-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Eid ul-Fitr
+DESCRIPTION:Wednesday\, 10 March 2027 (expected\; depends on the moon sigh
+ ting\, and some calendars say Tuesday\, 9 March)\nEid ul-Fitr Wishes: Eid 
+ Mubarak: https://nivesguru.in/eid-ul-fitr-wishes
+URL:https://nivesguru.in/eid-ul-fitr-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eid ul-Fitr
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holi-wishes-2027-03-22-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Holi
+DESCRIPTION:Monday\, 22 March 2027 (Holika Dahan on Sunday evening\, 21 Ma
+ rch)\nHoli Wishes: https://nivesguru.in/holi-wishes
+URL:https://nivesguru.in/holi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Holi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chaitra-navratri-wishes-2027-04-07-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Chaitra Navratri
+DESCRIPTION:Wednesday\, 7 April to Thursday\, 15 April 2027 (Ram Navami)\;
+  Gudi Padwa and Ugadi on Wednesday\, 7 April\nChaitra Navratri\, Gudi Padw
+ a and Ugadi Wishes: https://nivesguru.in/chaitra-navratri-wishes
+URL:https://nivesguru.in/chaitra-navratri-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chaitra Navratri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:baisakhi-wishes-2027-04-14-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Baisakhi
+DESCRIPTION:Wednesday\, 14 April 2027 (Vaisakhi\; Mesha Sankranti)\nBaisak
+ hi Wishes: https://nivesguru.in/baisakhi-wishes
+URL:https://nivesguru.in/baisakhi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Baisakhi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ambedkar-jayanti-wishes-2027-04-14-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Ambedkar Jayanti
+DESCRIPTION:Wednesday\, 14 April 2027: Dr B.R. Ambedkar's 136th birth anni
+ versary\nAmbedkar Jayanti Wishes and Messages: https://nivesguru.in/ambedk
+ ar-jayanti-wishes
+URL:https://nivesguru.in/ambedkar-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ambedkar Jayanti
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:poila-baisakh-wishes-2027-04-15-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Poila Baisakh
+DESCRIPTION:Thursday\, 15 April 2027 in West Bengal and Tripura: Bengali y
+ ear 1434 begins (Bangladesh marks it on Wednesday\, 14 April)\nPoila Baisa
+ kh Wishes: Shubho Noboborsho: https://nivesguru.in/poila-baisakh-wishes
+URL:https://nivesguru.in/poila-baisakh-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Poila Baisakh
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ram-navami-wishes-2027-04-15-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Ram Navami
+DESCRIPTION:Thursday\, 15 April 2027 (the last day of Chaitra Navratri)\nR
+ am Navami Wishes: https://nivesguru.in/ram-navami-wishes
+URL:https://nivesguru.in/ram-navami-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ram Navami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:akshaya-tritiya-wishes-2027-05-09-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Akshaya Tritiya
+DESCRIPTION:Sunday\, 9 May 2027 (Vaishakha Shukla Tritiya\; muhurat timing
+ s vary by city\, check your local panchang)\nAkshaya Tritiya Wishes: https
+ ://nivesguru.in/akshaya-tritiya-wishes
+URL:https://nivesguru.in/akshaya-tritiya-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Akshaya Tritiya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mothers-day-wishes-2027-05-09-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Mother's Day
+DESCRIPTION:Sunday\, 9 May 2027 (second Sunday of May)\nMother's Day Wishe
+ s: https://nivesguru.in/mothers-day-wishes
+URL:https://nivesguru.in/mothers-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mother's Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rabindra-jayanti-wishes-2027-05-09-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Rabindra Jayanti
+DESCRIPTION:25 Boishakh: Sunday\, 9 May 2027 in West Bengal (Tagore was bo
+ rn on 7 May 1861\; some places mark 7 May)\nRabindra Jayanti Wishes: https
+ ://nivesguru.in/rabindra-jayanti-wishes
+URL:https://nivesguru.in/rabindra-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rabindra Jayanti
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bakrid-wishes-2027-05-17-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Bakrid
+DESCRIPTION:Expected Monday\, 17 May 2027 in India (depends on moon sighti
+ ng\; may shift by a day)\nBakrid (Eid al-Adha) Wishes: https://nivesguru.i
+ n/bakrid-wishes
+URL:https://nivesguru.in/bakrid-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bakrid
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fathers-day-wishes-2027-06-20-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Father's Day
+DESCRIPTION:Sunday\, 20 June 2027 (third Sunday of June)\nFather's Day Wis
+ hes: https://nivesguru.in/fathers-day-wishes
+URL:https://nivesguru.in/fathers-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Father's Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yoga-day-wishes-2027-06-21-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Yoga Day
+DESCRIPTION:Monday\, 21 June 2027: International Day of Yoga\nInternationa
+ l Yoga Day Wishes: https://nivesguru.in/yoga-day-wishes
+URL:https://nivesguru.in/yoga-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yoga Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:guru-purnima-wishes-2027-07-18-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Guru Purnima
+DESCRIPTION:Sunday\, 18 July 2027 (Ashadha Purnima\; the full-moon tithi b
+ egins on the evening of 17 July\, check your local panchang)\nGuru Purnima
+  Wishes: https://nivesguru.in/guru-purnima-wishes
+URL:https://nivesguru.in/guru-purnima-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Guru Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:friendship-day-wishes-2027-08-01-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Friendship Day
+DESCRIPTION:Sunday\, 1 August 2027: first Sunday of August in India\nFrien
+ dship Day Wishes: https://nivesguru.in/friendship-day-wishes
+URL:https://nivesguru.in/friendship-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Friendship Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:independence-day-wishes-2027-08-15-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:Independence Day
+DESCRIPTION:Sunday\, 15 August 2027: India's 81st Independence Day\nIndepe
+ ndence Day Wishes: https://nivesguru.in/independence-day-wishes
+URL:https://nivesguru.in/independence-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Independence Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:raksha-bandhan-wishes-2027-08-17-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Raksha Bandhan
+DESCRIPTION:Tuesday\, 17 August 2027 (Shravan Purnima\; check your local p
+ anchang for the rakhi muhurat)\nRaksha Bandhan Wishes: https://nivesguru.i
+ n/raksha-bandhan-wishes
+URL:https://nivesguru.in/raksha-bandhan-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Raksha Bandhan
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:janmashtami-wishes-2027-08-25-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Janmashtami
+DESCRIPTION:Wednesday\, 25 August 2027 (some calendars and traditions mark
+  it on Tuesday\, 24 August\; check your local panchang)\nJanmashtami Wishe
+ s: https://nivesguru.in/janmashtami-wishes
+URL:https://nivesguru.in/janmashtami-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Janmashtami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ganesh-chaturthi-wishes-2027-09-04-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Ganesh Chaturthi
+DESCRIPTION:Saturday\, 4 September 2027 (Chaturthi tithi starts on the aft
+ ernoon of 3 September\; some calendars list 3 September)\nGanesh Chaturthi
+  Wishes: https://nivesguru.in/ganesh-chaturthi-wishes
+URL:https://nivesguru.in/ganesh-chaturthi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ganesh Chaturthi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:teachers-day-wishes-2027-09-05-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:Teachers' Day
+DESCRIPTION:Sunday\, 5 September 2027: Dr Sarvepalli Radhakrishnan's birth
+  anniversary\nTeachers' Day Wishes: https://nivesguru.in/teachers-day-wish
+ es
+URL:https://nivesguru.in/teachers-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Teachers' Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mahalaya-wishes-2027-09-29-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Mahalaya
+DESCRIPTION:Wednesday\, 29 September 2027: Mahalaya Amavasya (some calenda
+ rs may differ by a day\; check your local panjika)\nMahalaya Wishes: https
+ ://nivesguru.in/mahalaya-wishes
+URL:https://nivesguru.in/mahalaya-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mahalaya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:navratri-wishes-2027-09-30-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Navratri
+DESCRIPTION:Thursday\, 30 September to Friday\, 8 October 2027 (Ghatasthap
+ ana on 30 September\; Dussehra on 9 October\; some calendars differ by a d
+ ay)\nNavratri Wishes: https://nivesguru.in/navratri-wishes
+URL:https://nivesguru.in/navratri-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Navratri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gandhi-jayanti-wishes-2027-10-02-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:Gandhi Jayanti
+DESCRIPTION:Saturday\, 2 October 2027\nGandhi Jayanti Wishes and Messages:
+  https://nivesguru.in/gandhi-jayanti-wishes
+URL:https://nivesguru.in/gandhi-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gandhi Jayanti
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:durga-puja-wishes-2027-10-05-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Durga Puja
+DESCRIPTION:Tuesday\, 5 October (Shashthi) to Saturday\, 9 October 2027 (D
+ ashami): Saptami 6 Oct\, Ashtami 7 Oct\, Navami 8 Oct. Some panjikas may d
+ iffer by a day.\nDurga Puja Wishes: https://nivesguru.in/durga-puja-wishes
+URL:https://nivesguru.in/durga-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Durga Puja
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dussehra-wishes-2027-10-09-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Dussehra
+DESCRIPTION:Saturday\, 9 October 2027: Vijayadashami (some Bengal panjikas
+  may mark Bijoya Dashami a day later)\nHappy Dussehra Wishes: https://nive
+ sguru.in/dussehra-wishes
+URL:https://nivesguru.in/dussehra-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dussehra
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:karva-chauth-wishes-2027-10-18-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Karva Chauth
+DESCRIPTION:Monday\, 18 October 2027 (some calendars give 19 October\; moo
+ nrise time varies by city)\nKarva Chauth Wishes: https://nivesguru.in/karv
+ a-chauth-wishes
+URL:https://nivesguru.in/karva-chauth-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Karva Chauth
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dhanteras-wishes-2027-10-27-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Dhanteras
+DESCRIPTION:Wednesday\, 27 October 2027 (Dhantrayodashi\; puja timings var
+ y by city\, so check a local panchang)\nDhanteras Wishes and What to Buy: 
+ https://nivesguru.in/dhanteras-wishes
+URL:https://nivesguru.in/dhanteras-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dhanteras
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-wishes-2027-10-29-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Diwali
+DESCRIPTION:Friday\, 29 October 2027: Lakshmi Puja (Dhanteras 27 October\,
+  Bhai Dooj 31 October\; Tamil Nadu marks Deepavali on 28 October)\nDiwali 
+ Wishes: https://nivesguru.in/diwali-wishes
+URL:https://nivesguru.in/diwali-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Diwali
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-savings-day-wishes-2027-10-30-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:World Savings Day
+DESCRIPTION:Saturday\, 30 October 2027 in India (most other countries mark
+  World Savings Day on 31 October)\nWorld Savings Day Wishes and Messages: 
+ https://nivesguru.in/world-savings-day-wishes
+URL:https://nivesguru.in/world-savings-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:World Savings Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bhai-dooj-wishes-2027-10-31-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Bhai Dooj
+DESCRIPTION:Sunday\, 31 October 2027 in most calendars (Drik Panchang puts
+  the tilak muhurat on Saturday\, 30 October\; check your local panchang)\n
+ Bhai Dooj Wishes for Brother and Sister: https://nivesguru.in/bhai-dooj-wi
+ shes
+URL:https://nivesguru.in/bhai-dooj-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bhai Dooj
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chhath-puja-wishes-2027-11-04-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Chhath Puja
+DESCRIPTION:Thursday\, 4 November 2027: Sandhya Arghya at sunset\; Usha Ar
+ ghya at sunrise on Friday\, 5 November (Nahay Khay 2 November\, Kharna 3 N
+ ovember)\nChhath Puja Wishes: https://nivesguru.in/chhath-puja-wishes
+URL:https://nivesguru.in/chhath-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chhath Puja
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:childrens-day-wishes-2027-11-14-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Children's Day
+DESCRIPTION:Sunday\, 14 November 2027: Pandit Jawaharlal Nehru's birth ann
+ iversary\nChildren's Day Wishes: https://nivesguru.in/childrens-day-wishes
+URL:https://nivesguru.in/childrens-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Children's Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:दुर्गा पूजा की शुभकामन
+ ाएं
+BEGIN:VEVENT
+UID:durga-puja-wishes-2027-10-05-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:दुर्गा पूजा
+DESCRIPTION:मंगलवार\, 5 अक्टूबर (षष्ठ
+ ी) से शनिवार\, 9 अक्टूबर 2027 (दशम
+ ी) तक: सप्तमी 6\, अष्टमी 7\, नवमी 8 
+ अक्टूबर। कुछ पंचांगों में ए
+ क दिन का अंतर हो सकता है।\nदुर
+ ्गा पूजा की शुभकामनाएं: https://nive
+ sguru.in/hi/durga-puja-wishes
+URL:https://nivesguru.in/hi/durga-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दुर्गा पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

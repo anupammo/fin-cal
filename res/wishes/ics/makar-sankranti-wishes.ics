@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Makar Sankranti Wishes
+BEGIN:VEVENT
+UID:makar-sankranti-wishes-2027-01-15-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Makar Sankranti
+DESCRIPTION:Friday\, 15 January 2027 (some calendars mark it on 14 January
+ )\nMakar Sankranti Wishes: https://nivesguru.in/makar-sankranti-wishes
+URL:https://nivesguru.in/makar-sankranti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Makar Sankranti
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

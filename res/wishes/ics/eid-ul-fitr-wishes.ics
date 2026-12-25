@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eid ul-Fitr Wishes: Eid Mubarak
+BEGIN:VEVENT
+UID:eid-ul-fitr-wishes-2027-03-10-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Eid ul-Fitr
+DESCRIPTION:Wednesday\, 10 March 2027 (expected\; depends on the moon sigh
+ ting\, and some calendars say Tuesday\, 9 March)\nEid ul-Fitr Wishes: Eid 
+ Mubarak: https://nivesguru.in/eid-ul-fitr-wishes
+URL:https://nivesguru.in/eid-ul-fitr-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eid ul-Fitr
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

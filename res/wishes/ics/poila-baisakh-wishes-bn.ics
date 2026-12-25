@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:পয়লা বৈশাখ ও শুভ নববর্
+ ষের শুভেচ্ছা
+BEGIN:VEVENT
+UID:poila-baisakh-wishes-2027-04-15-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:পয়লা বৈশাখ
+DESCRIPTION:বৃহস্পতিবার\, 15 এপ্রিল 2027
+ \, পশ্চিমবঙ্গ ও ত্রিপুরায়: ব
+ ঙ্গাব্দ 1434-এর শুরু (বাংলাদেশ
+ ে বুধবার\, 14 এপ্রিল)\nপয়লা বৈশ
+ াখ ও শুভ নববর্ষের শুভেচ্ছা: ht
+ tps://nivesguru.in/bn/poila-baisakh-wishes
+URL:https://nivesguru.in/bn/poila-baisakh-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:পয়লা বৈশাখ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

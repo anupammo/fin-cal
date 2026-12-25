@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:अंबेडकर जयंती की शुभका
+ मनाएं और संदेश
+BEGIN:VEVENT
+UID:ambedkar-jayanti-wishes-2027-04-14-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:अंबेडकर जयंती
+DESCRIPTION:बुधवार\, 14 अप्रैल 2027: डॉ. भ
+ ीमराव अंबेडकर की 136वीं जयंती\
+ nअंबेडकर जयंती की शुभकामनाए
+ ं और संदेश: https://nivesguru.in/hi/ambedkar-jayanti-wishe
+ s
+URL:https://nivesguru.in/hi/ambedkar-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अंबेडकर जयंती
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

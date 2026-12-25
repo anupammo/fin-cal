@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:নবরাত্রির শুভেচ্ছা
+BEGIN:VEVENT
+UID:navratri-wishes-2027-09-30-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:নবরাত্রি
+DESCRIPTION:বৃহস্পতিবার\, 30 সেপ্টেম
+ ্বর থেকে শুক্রবার\, 8 অক্টোবর 
+ 2027 (ঘটস্থাপন 30 সেপ্টেম্বর\, দশ
+ েরা 9 অক্টোবর\; পঞ্জিকাভেদে এ
+ ক দিনের তফাত হতে পারে)\nনবরাত
+ ্রির শুভেচ্ছা: https://nivesguru.in/bn/navratri-wi
+ shes
+URL:https://nivesguru.in/bn/navratri-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:নবরাত্রি
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

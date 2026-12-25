@@ -451,6 +451,8 @@ Mark `wish_card_share` and `wish_share_whatsapp` as key events in GA4.
 - Dates checked against two sources, with caveats written where they disagree.
 - No invented quotes, no religious claims, nothing that could offend another community.
 
+**[Ref] gate:** `scripts/qa-wishes.cjs` serves the built site locally and runs all of the above for every wish page, plus the personalised-link, countdown, copy, home-banner and hub-schema checks. It exits 1 on any failure; publishing is blocked until it prints "all passed".
+
 **Post-deploy:** every URL returns 200, the smoke test passes, and the share preview is checked once on a real phone in WhatsApp.
 
 ---
@@ -553,20 +555,20 @@ Rule types: **F** = fixed date, **W** = weekday rule, **L** = lunar/solar (check
 
 ## 17. Growth roadmap: what to add next (industry standard)
 
-Prioritised by **impact ÷ effort**. P0 = do next, P1 = this quarter, P2 = later. Items marked ✅ are already done in the reference build.
+Prioritised by **impact ÷ effort**. P0 = do next, P1 = this quarter, P2 = later. Items marked ✅ are already done in the reference build (P0 set completed 26 Dec 2026: personalised links, seasonal banner, .ics files, countdown, sample-card images + image sitemap, hub ItemList, editorial policy, pre-publish QA gate).
 
 ### A. Share loop and product (biggest lever)
 
 | P | Feature | Why | Notes |
 |---|---|---|---|
 | ✅ | Per-wish WhatsApp button + UTM-tagged links | Measures and grows the share loop | `utm_campaign=<slug>` |
-| P0 | **Personalised greeting links** (`/diwali-wishes?to=Riya&from=Amit`) | The recipient opens a page that greets them by name and offers "Make your own". This is the strongest viral pattern for wish content. | Render client-side from the query; `noindex` the parameter variants (canonical stays clean); escape the input; 40-char cap |
-| P0 | **Seasonal home-page banner** chosen automatically from the date | Sends link equity and visitors to the next occasion | JS picks the next occasion within 21 days; static fallback links the hub |
-| P0 | **"Add festival dates to calendar" (.ics)** per occasion and for the whole year | Return visits, brand in the user's calendar | Static `.ics` files built from the data; one event per occasion, with a link back |
+| ✅ | **Personalised greeting links** (`/diwali-wishes?to=Riya&from=Amit`) | The recipient opens a page that greets them by name and offers "Make your own". This is the strongest viral pattern for wish content. | Render client-side from the query; `noindex` the parameter variants (canonical stays clean); escape the input; 40-char cap |
+| ✅ | **Seasonal home-page banner** chosen automatically from the date | Sends link equity and visitors to the next occasion | JS picks the next occasion within 21 days; static fallback links the hub |
+| ✅ | **"Add festival dates to calendar" (.ics)** per occasion and for the whole year | Return visits, brand in the user's calendar | Static `.ics` files built from the data; one event per occasion, with a link back |
 | P1 | **More card templates** per occasion (photo-style, minimal, regional art) + brand-logo upload for businesses (local only) | Businesses send bulk greetings; branded B2B cards are lead generation | Logo drawn from a local file; never uploaded |
 | P1 | **Photo on card** (local file, circle crop) | Much higher share rate for family cards | Canvas `drawImage` from a FileReader; privacy note |
 | P1 | **Animated card export** (short MP4/WebM via `MediaRecorder` on the canvas, or GIF) | Reels/Status-ready; stands out in chats | Feature-detect; fall back to PNG |
-| P1 | **Countdown chip** on occasion pages ("Diwali in 12 days") | Urgency and freshness signals | Client-side from `iso` |
+| ✅ | **Countdown chip** on occasion pages ("Diwali in 12 days") | Urgency and freshness signals | Client-side from `iso` |
 | P2 | **Stickers pack** (WhatsApp sticker format, 512×512 WebP) | Durable brand presence in chats | Needs a sticker app or PWA flow |
 | P2 | **Reminder opt-in** (web push via the existing PWA, or email/WhatsApp channel) | Owned audience; re-engagement before each festival | Explicit consent; no account needed |
 
@@ -575,11 +577,11 @@ Prioritised by **impact ÷ effort**. P0 = do next, P1 = this quarter, P2 = later
 | P | Feature | Why | Notes |
 |---|---|---|---|
 | ✅ | Evergreen URLs, native languages, FAQ schema, hreflang, share images, sitemap/llms wiring | Foundation | |
-| P0 | **Image SEO:** an `ImageObject` per sample card, an image sitemap, descriptive `alt` text, and a static sample-card PNG per page (crawlable, unlike a canvas) | "Diwali wishes images" is a huge query; canvas pixels aren't indexable | Generate 3 sample cards per page at build time |
-| P0 | **Author and editorial E-E-A-T:** a real author bio page, an editorial policy, "how we choose dates" and sources | Trust signals for YMYL-adjacent sites (finance, health) | Never invent credentials |
+| ✅ | **Image SEO:** an `ImageObject` per sample card, an image sitemap, descriptive `alt` text, and a static sample-card PNG per page (crawlable, unlike a canvas) | "Diwali wishes images" is a huge query; canvas pixels aren't indexable | Generate 3 sample cards per page at build time |
+| ✅ | **Author and editorial E-E-A-T:** a real author bio page, an editorial policy, "how we choose dates" and sources | Trust signals for YMYL-adjacent sites (finance, health) | Never invent credentials |
 | P1 | **Long-tail sub-pages** for the largest occasions: `/diwali-wishes/for-boss`, `/for-employees`, `/for-customers`, `/for-husband`, `/in-hindi` | Captures intents that one page can't rank for | Only where search data shows demand; 20+ unique wishes each |
 | P1 | **Web Stories** (AMP) per major occasion | Google Discover and Image surfaces | 5–8 slides of cards with a link back |
-| P1 | **`ItemList` schema on the hub** + `dateModified` on the hub | Rich results, freshness | |
+| ✅ | **`ItemList` schema on the hub** + `dateModified` on the hub | Rich results, freshness | |
 | P1 | **More languages** (Marathi, Tamil, Telugu, Gujarati, Kannada, Malayalam, Punjabi, Odia, Assamese) | Low competition, high volume in regional languages | Native writers only; the validator gets new script rules |
 | P2 | **Evergreen wish pages** (birthday, anniversary, good morning…; Section 16) | Year-round traffic, not only seasonal | Same system, `iso=None` (hide the date pill) |
 | P2 | **Regional festivals hub** per state | Local SEO, community engagement | |
@@ -607,7 +609,7 @@ Prioritised by **impact ÷ effort**. P0 = do next, P1 = this quarter, P2 = later
 | P | Item | Why |
 |---|---|---|
 | ✅ | Validator gate, idempotent wiring, single build script, yearly runbook | Reliability |
-| P0 | **CI job** that runs the validator + link check + browser smoke test on every push | Stops regressions like the missing-theme incident |
+| ✅ | **CI job** that runs the validator + link check + browser smoke test on every push | Stops regressions like the missing-theme incident |
 | P0 | **Visual regression snapshots** (one wish page per language, light and dark) | Catches design drift from theme changes |
 | P1 | **Move the data to JSON/YAML** (if non-developers will edit it), or use a headless CMS | Editors don't touch code |
 | P1 | **Date source assist:** a script that pre-fills next year's lunar dates from an astronomy library or a panchang API, **flagged for human verification** | Faster yearly refresh, fewer mistakes |
@@ -788,7 +790,11 @@ document.querySelectorAll('.wh-card[data-iso]').forEach(function (a) {
 | `tools/page-generator/wire_wishes.py` | Sitemap, URL map, llms.txt, site search (with synonyms `KW`), HTML sitemap, share-image list |
 | `tools/page-generator/og_wishes.cjs` | Share images (Playwright) → `res/meta/<slug>.png` |
 | `tools/page-generator/build_taxseason.sh` | The one build script: generators → wiring → theme/header/menus pipeline |
-| `assets/js/wish-card.js` | Card maker, copy/use/WhatsApp handlers, GA4 events, UTM links |
+| `assets/js/wish-card.js` | Card maker, copy/use/WhatsApp handlers, personalised links (`?to=&from=&w=`), countdown, GA4 events, UTM links |
+| `tools/page-generator/cards_wishes.cjs` | Static sample-card WebP per page → `res/wishes/` (poster image + image sitemap) |
+| `tools/page-generator/p_editorial.py` | Editorial policy page (en/hi/bn) |
+| `res/wishes/ics/*.ics` | Calendar files per occasion + `festivals*.ics` for the whole year (written by `p_wishes.py`) |
+| `scripts/qa-wishes.cjs` | Pre-publish QA gate (Section 13) |
 | `docs/WISHES-YEARLY.md` | Yearly refresh steps |
 | `docs/WISH-PAGES-HANDOFF.md` | This blueprint |
 

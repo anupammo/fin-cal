@@ -8,7 +8,16 @@
     var cv = document.getElementById('wcCanvas'), ctx = cv.getContext('2d');
     var $ = function (id) { return document.getElementById(id); };
     var FONT = '"Noto Sans Devanagari","Noto Sans Bengali","Nirmala UI","Mukta","Hind",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
-    var state = { wish: 0, design: 0, tall: false, name: '' };
+    var state = { wish: 0, design: 0, tall: false, name: '', to: '' };
+    function clean(v) { return String(v || '').replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, 40); }
+    var Q = new URLSearchParams(location.search), qTo = clean(Q.get('to')), qFrom = clean(Q.get('from')), qW = parseInt(Q.get('w'), 10);
+    if (qTo || qFrom) {
+        // Personalised greeting link: keep these variants out of search (the canonical stays the clean URL).
+        var rb = document.querySelector('meta[name="robots"]'); if (!rb) { rb = document.createElement('meta'); rb.name = 'robots'; document.head.appendChild(rb); }
+        rb.content = 'noindex, follow';
+        state.to = qTo; state.name = qFrom;
+        if (qW >= 0 && qW < C.wishes.length) state.wish = qW;
+    }
 
     function track(n, p) { try { if (typeof window.gtag === 'function') window.gtag('event', n, p || {}); } catch (e) { } }
 
@@ -124,6 +133,7 @@
         motif(W, H, P);
         var pad = 70, top = state.tall ? H * 0.3 : H * 0.3, foot = 150;
         ctx.fillStyle = P[2]; ctx.textBaseline = 'top';
+        if (state.to) { ctx.font = '600 42px ' + FONT; ctx.globalAlpha = 0.92; ctx.fillText((C.labels.forName || 'For {to}').replace('{to}', state.to), pad, top - 78); ctx.globalAlpha = 1; }
         var t = fit(C.title, W - pad * 2, H * 0.22, 104, 60, 800, 1.15), y = top;
         ctx.font = '800 ' + t.size + 'px ' + FONT;
         t.lines.forEach(function (l) { ctx.fillText(l, pad, y); y += t.size * 1.15; });
@@ -146,6 +156,8 @@
         ctx.textAlign = 'right'; ctx.fillText(url, W - pad, H - foot / 2); ctx.textAlign = 'left';
     }
 
+    var poster = $('wcPoster'), drawn = false;
+    var _draw = draw; draw = function () { _draw(); if (!drawn) { drawn = true; cv.hidden = false; if (poster) poster.remove(); } };
     function blob(cb) { cv.toBlob(cb, 'image/png'); }
     function fileName() { return C.slug + (state.name ? '-' + state.name.replace(/[^\w\u0900-\u097f\u0980-\u09ff]+/g, '-').slice(0, 30) : '') + '.png'; }
 
@@ -158,7 +170,24 @@
     function mark() { [].forEach.call(dBox.children, function (b, i) { b.setAttribute('aria-pressed', i === state.design ? 'true' : 'false'); }); }
     dBox.addEventListener('click', function (e) { var b = e.target.closest('.wc-sw'); if (!b) return; state.design = +b.dataset.i; mark(); draw(); });
     wSel.addEventListener('change', function () { state.wish = +wSel.value; draw(); });
-    $('wcName').addEventListener('input', function () { state.name = this.value.trim().slice(0, 40); draw(); });
+    $('wcName').addEventListener('input', function () { state.name = clean(this.value); draw(); });
+    if ($('wcTo')) $('wcTo').addEventListener('input', function () { state.to = clean(this.value); draw(); });
+    if (state.name) $('wcName').value = state.name;
+    if (state.to && $('wcTo')) $('wcTo').value = state.to;
+    if (state.wish) wSel.value = state.wish;
+    var gb = $('wcGreet');
+    if (gb && (qTo || qFrom)) {
+        var msg = qTo && qFrom ? C.labels.greetBoth : qFrom ? C.labels.greetFrom : C.labels.greetTo;
+        gb.querySelector('b').textContent = msg.replace('{to}', qTo).replace('{from}', qFrom);
+        gb.hidden = false; track('wish_link_open', { occasion: C.slug });
+    }
+    // Countdown chip next to the date.
+    var cd = $('wcCount');
+    if (cd && C.iso) {
+        var t0 = new Date(); t0.setHours(0, 0, 0, 0);
+        var dd = Math.round((new Date(C.iso + 'T00:00:00') - t0) / 864e5);
+        if (dd >= 0 && dd <= 400) { cd.textContent = dd === 0 ? C.labels.today : dd === 1 ? C.labels.tomorrow : C.labels.inDays.replace('{n}', dd); cd.hidden = false; }
+    }
     $('wcTall').addEventListener('change', function () { state.tall = this.checked; draw(); });
     $('wcDown').addEventListener('click', function () {
         blob(function (b) { var a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = fileName(); document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1500); });
@@ -167,7 +196,9 @@
     // Shared links carry UTM tags so GA4 can attribute visits from the share loop (canonical URLs stay clean).
     function link(src, med) { return 'https://nivesguru.in/' + C.path + '?utm_source=' + src + '&utm_medium=' + med + '&utm_campaign=' + C.slug; }
     $('wcShare').addEventListener('click', function () {
-        var text = C.wishes[state.wish] + (state.name ? ' — ' + state.name : '') + '\n' + C.shareLine + ' ' + link('share', 'wish_card');
+        var personal = state.to ? '&to=' + encodeURIComponent(state.to) + (state.name ? '&from=' + encodeURIComponent(state.name) : '') + '&w=' + state.wish : '';
+        var text = (state.to ? state.to + ', ' : '') + C.wishes[state.wish] + (state.name ? ' — ' + state.name : '') + '\n' + (state.to ? C.labels.openLine : C.shareLine) + ' ' + link('share', state.to ? 'wish_link' : 'wish_card') + personal;
+        if (state.to) track('wish_link_create', { occasion: C.slug });
         blob(function (b) {
             var f; try { f = new File([b], fileName(), { type: 'image/png' }); } catch (e) { }
             if (f && navigator.canShare && navigator.canShare({ files: [f] })) {

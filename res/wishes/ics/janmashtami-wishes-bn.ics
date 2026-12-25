@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:জন্মাষ্টমীর শুভেচ্ছা
+BEGIN:VEVENT
+UID:janmashtami-wishes-2027-08-25-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:জন্মাষ্টমী
+DESCRIPTION:বুধবার\, 25 আগস্ট 2027 (কিছু প
+ ঞ্জিকা ও সম্প্রদায়ে মঙ্গল
+ বার\, 24 আগস্ট\; স্থানীয় পঞ্জি
+ কা দেখে নিন)\nজন্মাষ্টমীর শু
+ ভেচ্ছা: https://nivesguru.in/bn/janmashtami-wishes
+URL:https://nivesguru.in/bn/janmashtami-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:জন্মাষ্টমী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

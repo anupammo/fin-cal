@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Durga Puja Wishes
+BEGIN:VEVENT
+UID:durga-puja-wishes-2027-10-05-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:Durga Puja
+DESCRIPTION:Tuesday\, 5 October (Shashthi) to Saturday\, 9 October 2027 (D
+ ashami): Saptami 6 Oct\, Ashtami 7 Oct\, Navami 8 Oct. Some panjikas may d
+ iffer by a day.\nDurga Puja Wishes: https://nivesguru.in/durga-puja-wishes
+URL:https://nivesguru.in/durga-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Durga Puja
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

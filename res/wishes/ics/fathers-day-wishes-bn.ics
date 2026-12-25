@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:পিতৃ দিবসের শুভেচ্ছা
+BEGIN:VEVENT
+UID:fathers-day-wishes-2027-06-20-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:পিতৃ দিবস
+DESCRIPTION:রবিবার\, 20 জুন 2027 (জুন মাসে
+ র তৃতীয় রবিবার)\nপিতৃ দিবসে
+ র শুভেচ্ছা: https://nivesguru.in/bn/fathers-day-wishes
+URL:https://nivesguru.in/bn/fathers-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:পিতৃ দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

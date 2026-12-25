@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:রাখি বন্ধনের শুভেচ্ছা
+BEGIN:VEVENT
+UID:raksha-bandhan-wishes-2027-08-17-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:রাখি বন্ধন
+DESCRIPTION:মঙ্গলবার\, 17 আগস্ট 2027 (শ্র
+ াবণী পূর্ণিমা\, রাখি পূর্ণিম
+ া\; সময় পঞ্জিকা দেখে নিন)\nরা
+ খি বন্ধনের শুভেচ্ছা: https://nivesguru.i
+ n/bn/raksha-bandhan-wishes
+URL:https://nivesguru.in/bn/raksha-bandhan-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:রাখি বন্ধন
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

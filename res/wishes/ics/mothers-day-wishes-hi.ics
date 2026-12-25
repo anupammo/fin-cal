@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:मदर्स डे की शुभकामनाएं 
+ और संदेश
+BEGIN:VEVENT
+UID:mothers-day-wishes-2027-05-09-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:मदर्स डे
+DESCRIPTION:रविवार\, 9 मई 2027 (मई का दूसर
+ ा रविवार)\nमदर्स डे की शुभकाम
+ नाएं और संदेश: https://nivesguru.in/hi/mothers-day-w
+ ishes
+URL:https://nivesguru.in/hi/mothers-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मदर्स डे
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

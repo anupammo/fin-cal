@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Poila Baisakh Wishes: Shubho Noboborsho
+BEGIN:VEVENT
+UID:poila-baisakh-wishes-2027-04-15-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Poila Baisakh
+DESCRIPTION:Thursday\, 15 April 2027 in West Bengal and Tripura: Bengali y
+ ear 1434 begins (Bangladesh marks it on Wednesday\, 14 April)\nPoila Baisa
+ kh Wishes: Shubho Noboborsho: https://nivesguru.in/poila-baisakh-wishes
+URL:https://nivesguru.in/poila-baisakh-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Poila Baisakh
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

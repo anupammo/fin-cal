@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:National Girl Child Day Wishes
+BEGIN:VEVENT
+UID:national-girl-child-day-wishes-2027-01-24-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:National Girl Child Day
+DESCRIPTION:Sunday\, 24 January 2027\nNational Girl Child Day Wishes: http
+ s://nivesguru.in/national-girl-child-day-wishes
+URL:https://nivesguru.in/national-girl-child-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:National Girl Child Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

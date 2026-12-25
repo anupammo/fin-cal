@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:রবীন্দ্র জয়ন্তী ও পঁচ
+ িশে বৈশাখের শুভেচ্ছা
+BEGIN:VEVENT
+UID:rabindra-jayanti-wishes-2027-05-09-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:রবীন্দ্র জয়ন্তী
+DESCRIPTION:পঁচিশে বৈশাখ: রবিবার\, 9 ম
+ ে 2027 (পঞ্জিকা অনুযায়ী 8 বা 9 মে
+  হতে পারে\; ইংরেজি ক্যালেন্ড
+ ারে জন্মদিন 7 মে 1861)\nরবীন্দ্র 
+ জয়ন্তী ও পঁচিশে বৈশাখের শু
+ ভেচ্ছা: https://nivesguru.in/bn/rabindra-jayanti-wishes
+URL:https://nivesguru.in/bn/rabindra-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:রবীন্দ্র জয়ন্তী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

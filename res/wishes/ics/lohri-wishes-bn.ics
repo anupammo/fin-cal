@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:লোহরির শুভেচ্ছা
+BEGIN:VEVENT
+UID:lohri-wishes-2027-01-13-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:লোহরি
+DESCRIPTION:বুধবার\, 13 জানুয়ারি 2027 (ক
+ িছু পঞ্জিকায় 14 জানুয়ারি)\nল
+ োহরির শুভেচ্ছা: https://nivesguru.in/bn/lohri-wi
+ shes
+URL:https://nivesguru.in/bn/lohri-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:লোহরি
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

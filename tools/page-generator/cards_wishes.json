@@ -1,0 +1,506 @@
+[
+{
+"url": "/christmas-wishes",
+"out": "res/wishes/christmas-wishes.webp"
+},
+{
+"url": "/hi/christmas-wishes",
+"out": "res/wishes/christmas-wishes-hi.webp"
+},
+{
+"url": "/bn/christmas-wishes",
+"out": "res/wishes/christmas-wishes-bn.webp"
+},
+{
+"url": "/new-year-wishes",
+"out": "res/wishes/new-year-wishes.webp"
+},
+{
+"url": "/hi/new-year-wishes",
+"out": "res/wishes/new-year-wishes-hi.webp"
+},
+{
+"url": "/bn/new-year-wishes",
+"out": "res/wishes/new-year-wishes-bn.webp"
+},
+{
+"url": "/lohri-wishes",
+"out": "res/wishes/lohri-wishes.webp"
+},
+{
+"url": "/hi/lohri-wishes",
+"out": "res/wishes/lohri-wishes-hi.webp"
+},
+{
+"url": "/bn/lohri-wishes",
+"out": "res/wishes/lohri-wishes-bn.webp"
+},
+{
+"url": "/makar-sankranti-wishes",
+"out": "res/wishes/makar-sankranti-wishes.webp"
+},
+{
+"url": "/hi/makar-sankranti-wishes",
+"out": "res/wishes/makar-sankranti-wishes-hi.webp"
+},
+{
+"url": "/bn/makar-sankranti-wishes",
+"out": "res/wishes/makar-sankranti-wishes-bn.webp"
+},
+{
+"url": "/netaji-jayanti-wishes",
+"out": "res/wishes/netaji-jayanti-wishes.webp"
+},
+{
+"url": "/hi/netaji-jayanti-wishes",
+"out": "res/wishes/netaji-jayanti-wishes-hi.webp"
+},
+{
+"url": "/bn/netaji-jayanti-wishes",
+"out": "res/wishes/netaji-jayanti-wishes-bn.webp"
+},
+{
+"url": "/national-girl-child-day-wishes",
+"out": "res/wishes/national-girl-child-day-wishes.webp"
+},
+{
+"url": "/hi/national-girl-child-day-wishes",
+"out": "res/wishes/national-girl-child-day-wishes-hi.webp"
+},
+{
+"url": "/bn/national-girl-child-day-wishes",
+"out": "res/wishes/national-girl-child-day-wishes-bn.webp"
+},
+{
+"url": "/republic-day-wishes",
+"out": "res/wishes/republic-day-wishes.webp"
+},
+{
+"url": "/hi/republic-day-wishes",
+"out": "res/wishes/republic-day-wishes-hi.webp"
+},
+{
+"url": "/bn/republic-day-wishes",
+"out": "res/wishes/republic-day-wishes-bn.webp"
+},
+{
+"url": "/saraswati-puja-wishes",
+"out": "res/wishes/saraswati-puja-wishes.webp"
+},
+{
+"url": "/hi/saraswati-puja-wishes",
+"out": "res/wishes/saraswati-puja-wishes-hi.webp"
+},
+{
+"url": "/bn/saraswati-puja-wishes",
+"out": "res/wishes/saraswati-puja-wishes-bn.webp"
+},
+{
+"url": "/maha-shivratri-wishes",
+"out": "res/wishes/maha-shivratri-wishes.webp"
+},
+{
+"url": "/hi/maha-shivratri-wishes",
+"out": "res/wishes/maha-shivratri-wishes-hi.webp"
+},
+{
+"url": "/bn/maha-shivratri-wishes",
+"out": "res/wishes/maha-shivratri-wishes-bn.webp"
+},
+{
+"url": "/womens-day-wishes",
+"out": "res/wishes/womens-day-wishes.webp"
+},
+{
+"url": "/hi/womens-day-wishes",
+"out": "res/wishes/womens-day-wishes-hi.webp"
+},
+{
+"url": "/bn/womens-day-wishes",
+"out": "res/wishes/womens-day-wishes-bn.webp"
+},
+{
+"url": "/eid-ul-fitr-wishes",
+"out": "res/wishes/eid-ul-fitr-wishes.webp"
+},
+{
+"url": "/hi/eid-ul-fitr-wishes",
+"out": "res/wishes/eid-ul-fitr-wishes-hi.webp"
+},
+{
+"url": "/bn/eid-ul-fitr-wishes",
+"out": "res/wishes/eid-ul-fitr-wishes-bn.webp"
+},
+{
+"url": "/holi-wishes",
+"out": "res/wishes/holi-wishes.webp"
+},
+{
+"url": "/hi/holi-wishes",
+"out": "res/wishes/holi-wishes-hi.webp"
+},
+{
+"url": "/bn/holi-wishes",
+"out": "res/wishes/holi-wishes-bn.webp"
+},
+{
+"url": "/chaitra-navratri-wishes",
+"out": "res/wishes/chaitra-navratri-wishes.webp"
+},
+{
+"url": "/hi/chaitra-navratri-wishes",
+"out": "res/wishes/chaitra-navratri-wishes-hi.webp"
+},
+{
+"url": "/bn/chaitra-navratri-wishes",
+"out": "res/wishes/chaitra-navratri-wishes-bn.webp"
+},
+{
+"url": "/baisakhi-wishes",
+"out": "res/wishes/baisakhi-wishes.webp"
+},
+{
+"url": "/hi/baisakhi-wishes",
+"out": "res/wishes/baisakhi-wishes-hi.webp"
+},
+{
+"url": "/bn/baisakhi-wishes",
+"out": "res/wishes/baisakhi-wishes-bn.webp"
+},
+{
+"url": "/ambedkar-jayanti-wishes",
+"out": "res/wishes/ambedkar-jayanti-wishes.webp"
+},
+{
+"url": "/hi/ambedkar-jayanti-wishes",
+"out": "res/wishes/ambedkar-jayanti-wishes-hi.webp"
+},
+{
+"url": "/bn/ambedkar-jayanti-wishes",
+"out": "res/wishes/ambedkar-jayanti-wishes-bn.webp"
+},
+{
+"url": "/poila-baisakh-wishes",
+"out": "res/wishes/poila-baisakh-wishes.webp"
+},
+{
+"url": "/hi/poila-baisakh-wishes",
+"out": "res/wishes/poila-baisakh-wishes-hi.webp"
+},
+{
+"url": "/bn/poila-baisakh-wishes",
+"out": "res/wishes/poila-baisakh-wishes-bn.webp"
+},
+{
+"url": "/ram-navami-wishes",
+"out": "res/wishes/ram-navami-wishes.webp"
+},
+{
+"url": "/hi/ram-navami-wishes",
+"out": "res/wishes/ram-navami-wishes-hi.webp"
+},
+{
+"url": "/bn/ram-navami-wishes",
+"out": "res/wishes/ram-navami-wishes-bn.webp"
+},
+{
+"url": "/akshaya-tritiya-wishes",
+"out": "res/wishes/akshaya-tritiya-wishes.webp"
+},
+{
+"url": "/hi/akshaya-tritiya-wishes",
+"out": "res/wishes/akshaya-tritiya-wishes-hi.webp"
+},
+{
+"url": "/bn/akshaya-tritiya-wishes",
+"out": "res/wishes/akshaya-tritiya-wishes-bn.webp"
+},
+{
+"url": "/mothers-day-wishes",
+"out": "res/wishes/mothers-day-wishes.webp"
+},
+{
+"url": "/hi/mothers-day-wishes",
+"out": "res/wishes/mothers-day-wishes-hi.webp"
+},
+{
+"url": "/bn/mothers-day-wishes",
+"out": "res/wishes/mothers-day-wishes-bn.webp"
+},
+{
+"url": "/rabindra-jayanti-wishes",
+"out": "res/wishes/rabindra-jayanti-wishes.webp"
+},
+{
+"url": "/hi/rabindra-jayanti-wishes",
+"out": "res/wishes/rabindra-jayanti-wishes-hi.webp"
+},
+{
+"url": "/bn/rabindra-jayanti-wishes",
+"out": "res/wishes/rabindra-jayanti-wishes-bn.webp"
+},
+{
+"url": "/bakrid-wishes",
+"out": "res/wishes/bakrid-wishes.webp"
+},
+{
+"url": "/hi/bakrid-wishes",
+"out": "res/wishes/bakrid-wishes-hi.webp"
+},
+{
+"url": "/bn/bakrid-wishes",
+"out": "res/wishes/bakrid-wishes-bn.webp"
+},
+{
+"url": "/fathers-day-wishes",
+"out": "res/wishes/fathers-day-wishes.webp"
+},
+{
+"url": "/hi/fathers-day-wishes",
+"out": "res/wishes/fathers-day-wishes-hi.webp"
+},
+{
+"url": "/bn/fathers-day-wishes",
+"out": "res/wishes/fathers-day-wishes-bn.webp"
+},
+{
+"url": "/yoga-day-wishes",
+"out": "res/wishes/yoga-day-wishes.webp"
+},
+{
+"url": "/hi/yoga-day-wishes",
+"out": "res/wishes/yoga-day-wishes-hi.webp"
+},
+{
+"url": "/bn/yoga-day-wishes",
+"out": "res/wishes/yoga-day-wishes-bn.webp"
+},
+{
+"url": "/guru-purnima-wishes",
+"out": "res/wishes/guru-purnima-wishes.webp"
+},
+{
+"url": "/hi/guru-purnima-wishes",
+"out": "res/wishes/guru-purnima-wishes-hi.webp"
+},
+{
+"url": "/bn/guru-purnima-wishes",
+"out": "res/wishes/guru-purnima-wishes-bn.webp"
+},
+{
+"url": "/friendship-day-wishes",
+"out": "res/wishes/friendship-day-wishes.webp"
+},
+{
+"url": "/hi/friendship-day-wishes",
+"out": "res/wishes/friendship-day-wishes-hi.webp"
+},
+{
+"url": "/bn/friendship-day-wishes",
+"out": "res/wishes/friendship-day-wishes-bn.webp"
+},
+{
+"url": "/independence-day-wishes",
+"out": "res/wishes/independence-day-wishes.webp"
+},
+{
+"url": "/hi/independence-day-wishes",
+"out": "res/wishes/independence-day-wishes-hi.webp"
+},
+{
+"url": "/bn/independence-day-wishes",
+"out": "res/wishes/independence-day-wishes-bn.webp"
+},
+{
+"url": "/raksha-bandhan-wishes",
+"out": "res/wishes/raksha-bandhan-wishes.webp"
+},
+{
+"url": "/hi/raksha-bandhan-wishes",
+"out": "res/wishes/raksha-bandhan-wishes-hi.webp"
+},
+{
+"url": "/bn/raksha-bandhan-wishes",
+"out": "res/wishes/raksha-bandhan-wishes-bn.webp"
+},
+{
+"url": "/janmashtami-wishes",
+"out": "res/wishes/janmashtami-wishes.webp"
+},
+{
+"url": "/hi/janmashtami-wishes",
+"out": "res/wishes/janmashtami-wishes-hi.webp"
+},
+{
+"url": "/bn/janmashtami-wishes",
+"out": "res/wishes/janmashtami-wishes-bn.webp"
+},
+{
+"url": "/ganesh-chaturthi-wishes",
+"out": "res/wishes/ganesh-chaturthi-wishes.webp"
+},
+{
+"url": "/hi/ganesh-chaturthi-wishes",
+"out": "res/wishes/ganesh-chaturthi-wishes-hi.webp"
+},
+{
+"url": "/bn/ganesh-chaturthi-wishes",
+"out": "res/wishes/ganesh-chaturthi-wishes-bn.webp"
+},
+{
+"url": "/teachers-day-wishes",
+"out": "res/wishes/teachers-day-wishes.webp"
+},
+{
+"url": "/hi/teachers-day-wishes",
+"out": "res/wishes/teachers-day-wishes-hi.webp"
+},
+{
+"url": "/bn/teachers-day-wishes",
+"out": "res/wishes/teachers-day-wishes-bn.webp"
+},
+{
+"url": "/mahalaya-wishes",
+"out": "res/wishes/mahalaya-wishes.webp"
+},
+{
+"url": "/hi/mahalaya-wishes",
+"out": "res/wishes/mahalaya-wishes-hi.webp"
+},
+{
+"url": "/bn/mahalaya-wishes",
+"out": "res/wishes/mahalaya-wishes-bn.webp"
+},
+{
+"url": "/navratri-wishes",
+"out": "res/wishes/navratri-wishes.webp"
+},
+{
+"url": "/hi/navratri-wishes",
+"out": "res/wishes/navratri-wishes-hi.webp"
+},
+{
+"url": "/bn/navratri-wishes",
+"out": "res/wishes/navratri-wishes-bn.webp"
+},
+{
+"url": "/gandhi-jayanti-wishes",
+"out": "res/wishes/gandhi-jayanti-wishes.webp"
+},
+{
+"url": "/hi/gandhi-jayanti-wishes",
+"out": "res/wishes/gandhi-jayanti-wishes-hi.webp"
+},
+{
+"url": "/bn/gandhi-jayanti-wishes",
+"out": "res/wishes/gandhi-jayanti-wishes-bn.webp"
+},
+{
+"url": "/durga-puja-wishes",
+"out": "res/wishes/durga-puja-wishes.webp"
+},
+{
+"url": "/hi/durga-puja-wishes",
+"out": "res/wishes/durga-puja-wishes-hi.webp"
+},
+{
+"url": "/bn/durga-puja-wishes",
+"out": "res/wishes/durga-puja-wishes-bn.webp"
+},
+{
+"url": "/dussehra-wishes",
+"out": "res/wishes/dussehra-wishes.webp"
+},
+{
+"url": "/hi/dussehra-wishes",
+"out": "res/wishes/dussehra-wishes-hi.webp"
+},
+{
+"url": "/bn/dussehra-wishes",
+"out": "res/wishes/dussehra-wishes-bn.webp"
+},
+{
+"url": "/karva-chauth-wishes",
+"out": "res/wishes/karva-chauth-wishes.webp"
+},
+{
+"url": "/hi/karva-chauth-wishes",
+"out": "res/wishes/karva-chauth-wishes-hi.webp"
+},
+{
+"url": "/bn/karva-chauth-wishes",
+"out": "res/wishes/karva-chauth-wishes-bn.webp"
+},
+{
+"url": "/dhanteras-wishes",
+"out": "res/wishes/dhanteras-wishes.webp"
+},
+{
+"url": "/hi/dhanteras-wishes",
+"out": "res/wishes/dhanteras-wishes-hi.webp"
+},
+{
+"url": "/bn/dhanteras-wishes",
+"out": "res/wishes/dhanteras-wishes-bn.webp"
+},
+{
+"url": "/diwali-wishes",
+"out": "res/wishes/diwali-wishes.webp"
+},
+{
+"url": "/hi/diwali-wishes",
+"out": "res/wishes/diwali-wishes-hi.webp"
+},
+{
+"url": "/bn/diwali-wishes",
+"out": "res/wishes/diwali-wishes-bn.webp"
+},
+{
+"url": "/world-savings-day-wishes",
+"out": "res/wishes/world-savings-day-wishes.webp"
+},
+{
+"url": "/hi/world-savings-day-wishes",
+"out": "res/wishes/world-savings-day-wishes-hi.webp"
+},
+{
+"url": "/bn/world-savings-day-wishes",
+"out": "res/wishes/world-savings-day-wishes-bn.webp"
+},
+{
+"url": "/bhai-dooj-wishes",
+"out": "res/wishes/bhai-dooj-wishes.webp"
+},
+{
+"url": "/hi/bhai-dooj-wishes",
+"out": "res/wishes/bhai-dooj-wishes-hi.webp"
+},
+{
+"url": "/bn/bhai-dooj-wishes",
+"out": "res/wishes/bhai-dooj-wishes-bn.webp"
+},
+{
+"url": "/chhath-puja-wishes",
+"out": "res/wishes/chhath-puja-wishes.webp"
+},
+{
+"url": "/hi/chhath-puja-wishes",
+"out": "res/wishes/chhath-puja-wishes-hi.webp"
+},
+{
+"url": "/bn/chhath-puja-wishes",
+"out": "res/wishes/chhath-puja-wishes-bn.webp"
+},
+{
+"url": "/childrens-day-wishes",
+"out": "res/wishes/childrens-day-wishes.webp"
+},
+{
+"url": "/hi/childrens-day-wishes",
+"out": "res/wishes/childrens-day-wishes-hi.webp"
+},
+{
+"url": "/bn/childrens-day-wishes",
+"out": "res/wishes/childrens-day-wishes-bn.webp"
+}
+]

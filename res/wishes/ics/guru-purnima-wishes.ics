@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Guru Purnima Wishes
+BEGIN:VEVENT
+UID:guru-purnima-wishes-2027-07-18-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Guru Purnima
+DESCRIPTION:Sunday\, 18 July 2027 (Ashadha Purnima\; the full-moon tithi b
+ egins on the evening of 17 July\, check your local panchang)\nGuru Purnima
+  Wishes: https://nivesguru.in/guru-purnima-wishes
+URL:https://nivesguru.in/guru-purnima-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Guru Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

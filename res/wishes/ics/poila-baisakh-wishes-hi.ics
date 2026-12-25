@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:पोइला बैशाख की शुभकामन
+ ाएं: शुभो नोबोबोर्षो
+BEGIN:VEVENT
+UID:poila-baisakh-wishes-2027-04-15-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:पोइला बैशाख
+DESCRIPTION:गुरुवार\, 15 अप्रैल 2027\, पश्
+ चिम बंगाल और त्रिपुरा में: ब
+ ंगाली वर्ष 1434 की शुरुआत (बांग
+ ्लादेश में बुधवार\, 14 अप्रैल)\n
+ पोइला बैशाख की शुभकामनाएं: श
+ ुभो नोबोबोर्षो: https://nivesguru.in/hi/poila-ba
+ isakh-wishes
+URL:https://nivesguru.in/hi/poila-baisakh-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पोइला बैशाख
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

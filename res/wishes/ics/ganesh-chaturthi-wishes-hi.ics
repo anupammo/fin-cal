@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:गणेश चतुर्थी की शुभकाम
+ नाएं
+BEGIN:VEVENT
+UID:ganesh-chaturthi-wishes-2027-09-04-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:गणेश चतुर्थी
+DESCRIPTION:शनिवार\, 4 सितंबर 2027 (चतुर
+ ्थी तिथि 3 सितंबर की दोपहर से\
+ ; कुछ पंचांगों में 3 सितंबर)\nग
+ णेश चतुर्थी की शुभकामनाएं: htt
+ ps://nivesguru.in/hi/ganesh-chaturthi-wishes
+URL:https://nivesguru.in/hi/ganesh-chaturthi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गणेश चतुर्थी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

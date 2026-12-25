@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ambedkar Jayanti Wishes and Messages
+BEGIN:VEVENT
+UID:ambedkar-jayanti-wishes-2027-04-14-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Ambedkar Jayanti
+DESCRIPTION:Wednesday\, 14 April 2027: Dr B.R. Ambedkar's 136th birth anni
+ versary\nAmbedkar Jayanti Wishes and Messages: https://nivesguru.in/ambedk
+ ar-jayanti-wishes
+URL:https://nivesguru.in/ambedkar-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ambedkar Jayanti
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

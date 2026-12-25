@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:বড়দিনের শুভেচ্ছা
+BEGIN:VEVENT
+UID:christmas-wishes-2026-12-25-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:বড়দিন
+DESCRIPTION:শুক্রবার\, 25 ডিসেম্বর 2026\n
+ বড়দিনের শুভেচ্ছা: https://nivesguru.in/bn
+ /christmas-wishes
+URL:https://nivesguru.in/bn/christmas-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বড়দিন
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

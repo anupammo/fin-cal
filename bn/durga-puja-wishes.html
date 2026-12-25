@@ -294,6 +294,13 @@
         .wp-rel a:hover { border-color: var(--ng-primary); transform: translateY(-1px); }
         .wp-rel b { font-size: .95rem; font-weight: 650; }
         .wp-rel small { color: var(--ng-muted); font-size: .8rem; }
+        .wp-cd { display: inline-flex; align-items: center; padding: .35rem .8rem; border-radius: 999px; background: var(--ng-primary-soft); color: var(--ng-primary); font-size: .82rem; font-weight: 700; }
+        .wp-ics { min-height: 36px !important; padding: .3rem .85rem !important; font-size: .84rem !important; }
+        .wp-greet { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; padding: 1rem 1.25rem; margin: 0 0 1.25rem; border-radius: var(--ng-radius); background: linear-gradient(135deg, var(--ng-primary-soft), var(--ng-green-soft)); border: 1px solid var(--ng-border); }
+        .wp-greet b { font-size: 1.15rem; color: var(--ng-heading); }
+        .wp-greet span { color: var(--ng-primary); font-weight: 650; font-size: .92rem; }
+        #wcPoster { aspect-ratio: 1 / 1; height: auto; }
+        .wc-cv[hidden] { display: none !important; }
         @media (prefers-reduced-motion: reduce) { .ng-wish, .wp-rel a, .wc-sw { transition: none; } .ng-wish:hover { transform: none; } }
     </style>
     <link rel="stylesheet" href="/assets/css/theme.css?v=5">
@@ -520,13 +527,15 @@
                         </nav>
                         <h1 class="lead fs-3 mb-1">দুর্গাপূজার শুভেচ্ছা ও শারদীয়ার শুভেচ্ছা বার্তা 2027</h1>
                         <p class="text-muted small mb-3">32টি শুভেচ্ছা · কপি করুন বা নিজের নামে কার্ড বানান · বিনামূল্যে</p>
-                        <div class="wp-hero" style="--wp-accent:#991b1b"><span class="ng-eyebrow"><i></i>মঙ্গলবার, 5 অক্টোবর (ষষ্ঠী) থেকে শনিবার, 9 অক্টোবর 2027 (দশমী): সপ্তমী 6, অষ্টমী 7, নবমী 8 অক্টোবর। পঞ্জিকাভেদে এক দিনের তফাত হতে পারে, স্থানীয় পঞ্জিকা দেখে নিন।</span></div>
+                        <div class="wp-hero" style="--wp-accent:#991b1b"><span class="ng-eyebrow"><i></i>মঙ্গলবার, 5 অক্টোবর (ষষ্ঠী) থেকে শনিবার, 9 অক্টোবর 2027 (দশমী): সপ্তমী 6, অষ্টমী 7, নবমী 8 অক্টোবর। পঞ্জিকাভেদে এক দিনের তফাত হতে পারে, স্থানীয় পঞ্জিকা দেখে নিন।</span><span class="wp-cd" id="wcCount" hidden></span><a class="ng-chip wp-ics" href="/res/wishes/ics/durga-puja-wishes-bn.ics" download><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right:.35rem"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>ক্যালেন্ডারে যোগ করুন</a></div>
                         <nav class="wp-jump" aria-label="এই পাতায়"><a class="ng-chip" href="#wcMaker">কার্ড বানান</a><a class="ng-chip" href="#w1">ছোট্ট শুভেচ্ছা বার্তা</a><a class="ng-chip" href="#w2">পরিবারের জন্য</a><a class="ng-chip" href="#w3">বন্ধুদের জন্য</a><a class="ng-chip" href="#w4">ঠাকুর দেখা আর প্যান্ডেল হপিংয়ের জন্য</a><a class="ng-chip" href="#w5">প্রবাসী বাঙালিদের জন্য</a><a class="ng-chip" href="#w6">সহকর্মীদের জন্য</a><a class="ng-chip" href="#w7">গ্রাহকদের জন্য</a><a class="ng-chip" href="#w8">হোয়াটসঅ্যাপ স্ট্যাটাস</a><a class="ng-chip" href="#money">টাকার কথা</a><a class="ng-chip" href="#faq">প্রশ্নোত্তর</a></nav>
+                        <div class="wp-greet" id="wcGreet" hidden><b></b><span>নিজের কার্ড বানিয়ে উত্তরে পাঠান ↓</span></div>
                         <div class="wp-maker" id="wcMaker">
-                            <div class="wp-stage"><canvas id="wcCanvas" class="wc-cv" width="1080" height="1080" role="img" aria-label="শুভেচ্ছা কার্ড: শারদীয়ার শুভেচ্ছা"></canvas></div>
+                            <div class="wp-stage"><img id="wcPoster" class="wc-cv" src="/res/wishes/durga-puja-wishes-bn.webp" width="1080" height="1080" alt="শারদীয়ার শুভেচ্ছা: শারদীয়ার শুভেচ্ছা! মা দুর্গা তোমার ঘর ভরিয়ে দিন শক্তি, শান্তি আর সমৃদ্ধিতে।" fetchpriority="high" decoding="async"><canvas id="wcCanvas" class="wc-cv" width="1080" height="1080" role="img" aria-label="শুভেচ্ছা কার্ড: শারদীয়ার শুভেচ্ছা" hidden></canvas></div>
                             <div class="wp-panel">
                                 <h2>নিজের কার্ড বানান</h2>
                                 <div class="mb-3"><label class="form-label fw-semibold" for="wcName"><span class="wp-step">1</span>আপনার নাম (কার্ডে ছাপা হবে)</label><input class="form-control form-control-lg" id="wcName" maxlength="40" autocomplete="off" placeholder="যেমন দত্ত পরিবার"></div>
+                                <div class="mb-3"><label class="form-label fw-semibold" for="wcTo">কাকে পাঠাবেন (ঐচ্ছিক)</label><input class="form-control" id="wcTo" maxlength="40" autocomplete="off" placeholder="যেমন রিয়া"><div class="form-text">নাম লিখলে শেয়ার করার সময় তাঁর নামে একটা লিংক যাবে।</div></div>
                                 <div class="mb-3"><label class="form-label fw-semibold" for="wcWish"><span class="wp-step">2</span>শুভেচ্ছা বাছুন</label><select class="form-select form-select-lg" id="wcWish"></select></div>
                                 <div class="mb-3"><div class="form-label fw-semibold"><span class="wp-step">3</span>ডিজাইন</div><div class="d-flex gap-3" id="wcDesigns"></div></div>
                                 <div class="form-check form-switch mb-4"><input class="form-check-input" type="checkbox" role="switch" id="wcTall"><label class="form-check-label" for="wcTall">হোয়াটসঅ্যাপ স্ট্যাটাসের জন্য লম্বা কার্ড</label></div>
@@ -534,7 +543,7 @@
                                 <p class="wp-private"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>কার্ড তৈরি হয় আপনার ব্রাউজারেই। আপনি যা লেখেন তা কোথাও আপলোড হয় না।</span></p>
                             </div>
                         </div>
-                        <script type="application/json" id="ng-wish-cfg">{"slug": "durga-puja-wishes", "path": "bn/durga-puja-wishes", "motif": "lotus", "title": "শারদীয়ার শুভেচ্ছা", "wishes": ["শারদীয়ার শুভেচ্ছা! মা দুর্গা তোমার ঘর ভরিয়ে দিন শক্তি, শান্তি আর সমৃদ্ধিতে।", "ঢাকের বোল, ধুনুচির ধোঁয়া, নতুন জামা আর পুরনো বন্ধু। পুজো খুব ভালো কাটুক!", "মা এসেছেন ঘরে। সবাইকে দুর্গাপূজার আন্তরিক শুভেচ্ছা ও অভিনন্দন।", "মা তোমার সব দুশ্চিন্তা দূর করে মনটা সাহসে ভরে দিন। শুভ শারদীয়া।", "আলো, অঞ্জলি আর ভোগের পাঁচটা দিন। তোমাকে ও তোমার পরিবারকে শারদীয়ার প্রীতি ও শুভেচ্ছা।", "এক বছরের অপেক্ষা শেষ, মা এলেন। শুভ দুর্গাপূজা!", "ঢাক বাজছে, মা এসেছেন। শুভ শারদীয়া।", "প্যান্ডেল হপিং মোড: অন।", "অষ্টমীর অঞ্জলি শেষ, এবার ভোগ!", "বছরে পাঁচটা দিন, যেখানেই থাকি, সেটাই বাড়ি। শুভ দুর্গাপূজা।", "নতুন জামা, পুরনো বন্ধু, সেই একই আনন্দ। শারদীয়ার শুভেচ্ছা।"], "palettes": [["#991b1b", "#dc2626", "#ffffff", "#fde047"], ["#7c2d12", "#c2410c", "#ffffff", "#fef3c7"], ["#4c1d95", "#be185d", "#ffffff", "#fcd34d"]], "tagline": "বিনামূল্যে টাকার ক্যালকুলেটর", "shareLine": "নিজের কার্ড বানান:", "labels": {"design": "ডিজাইন", "copied": "কপি হয়েছে"}}</script>
+                        <script type="application/json" id="ng-wish-cfg">{"slug": "durga-puja-wishes", "path": "bn/durga-puja-wishes", "motif": "lotus", "title": "শারদীয়ার শুভেচ্ছা", "wishes": ["শারদীয়ার শুভেচ্ছা! মা দুর্গা তোমার ঘর ভরিয়ে দিন শক্তি, শান্তি আর সমৃদ্ধিতে।", "ঢাকের বোল, ধুনুচির ধোঁয়া, নতুন জামা আর পুরনো বন্ধু। পুজো খুব ভালো কাটুক!", "মা এসেছেন ঘরে। সবাইকে দুর্গাপূজার আন্তরিক শুভেচ্ছা ও অভিনন্দন।", "মা তোমার সব দুশ্চিন্তা দূর করে মনটা সাহসে ভরে দিন। শুভ শারদীয়া।", "আলো, অঞ্জলি আর ভোগের পাঁচটা দিন। তোমাকে ও তোমার পরিবারকে শারদীয়ার প্রীতি ও শুভেচ্ছা।", "এক বছরের অপেক্ষা শেষ, মা এলেন। শুভ দুর্গাপূজা!", "ঢাক বাজছে, মা এসেছেন। শুভ শারদীয়া।", "প্যান্ডেল হপিং মোড: অন।", "অষ্টমীর অঞ্জলি শেষ, এবার ভোগ!", "বছরে পাঁচটা দিন, যেখানেই থাকি, সেটাই বাড়ি। শুভ দুর্গাপূজা।", "নতুন জামা, পুরনো বন্ধু, সেই একই আনন্দ। শারদীয়ার শুভেচ্ছা।"], "palettes": [["#991b1b", "#dc2626", "#ffffff", "#fde047"], ["#7c2d12", "#c2410c", "#ffffff", "#fef3c7"], ["#4c1d95", "#be185d", "#ffffff", "#fcd34d"]], "tagline": "বিনামূল্যে টাকার ক্যালকুলেটর", "shareLine": "নিজের কার্ড বানান:", "iso": "2027-10-05", "labels": {"design": "ডিজাইন", "copied": "কপি হয়েছে", "greetBoth": "{to}, {from} আপনাকে এই কার্ডটা পাঠিয়েছেন", "greetFrom": "{from} আপনাকে এই কার্ডটা পাঠিয়েছেন", "greetTo": "{to}, এই কার্ডটা আপনার জন্য", "forName": "{to}-এর জন্য", "openLine": "আপনার কার্ড খুলুন:", "today": "আজ", "tomorrow": "কাল", "inDays": "আর {n} দিন"}}</script>
 <div style="--wp-accent:#991b1b">
                         <section class="wp-sec" id="w1" aria-labelledby="w1h">
                             <h2 class="wp-sec-h" id="w1h">ছোট্ট শুভেচ্ছা বার্তা <span class="wp-count">6</span></h2>
@@ -578,7 +587,7 @@
                             <div class="card-body px-4 px-md-5 small">
                                 <time datetime="2026-12-25">আপডেট: 25 ডিসেম্বর 2026</time> · লেখক: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">অনুপম মণ্ডল</a>
-                                · তারিখ বেশিরভাগ পঞ্জিকা অনুযায়ী; স্থানীয় পঞ্জিকা দেখে নিন
+                                · তারিখ বেশিরভাগ পঞ্জিকা অনুযায়ী; স্থানীয় পঞ্জিকা দেখে নিন · <a href="/bn/editorial-policy">এই পাতাগুলো আমরা কীভাবে লিখি ও যাচাই করি</a>
                             </div>
                         </div>
                     </div>

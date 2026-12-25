@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:गांधी जयंती की शुभकामन
+ ाएं और संदेश
+BEGIN:VEVENT
+UID:gandhi-jayanti-wishes-2027-10-02-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:गांधी जयंती
+DESCRIPTION:शनिवार\, 2 अक्टूबर 2027\nगां
+ धी जयंती की शुभकामनाएं और सं
+ देश: https://nivesguru.in/hi/gandhi-jayanti-wishes
+URL:https://nivesguru.in/hi/gandhi-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गांधी जयंती
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

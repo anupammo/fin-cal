@@ -105,9 +105,10 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 
 ### Wish system: growth backlog (full detail in `docs/WISH-PAGES-HANDOFF.md`, Section 17)
 - [x] UTM-tagged share links (`utm_source` share/copy/whatsapp, `utm_campaign=<slug>`) so GA4 can measure the share loop.
-- [ ] P0: personalised greeting links (`?to=&from=`, noindex variants), seasonal home banner picked from the date, `.ics` "add festival dates to calendar".
-- [ ] P0: static sample-card images per page + image sitemap (canvas pixels are not indexable); author bio + editorial policy page (owner input needed).
-- [ ] P0: CI job (validator + link check + browser smoke) and visual snapshots of one wish page per language.
+- [x] P0 (26 Dec): personalised greeting links (`?to=&from=&w=`, noindex variants, greeting strip, "For <name>" on the card), seasonal home banner (en/hi/bn, next occasion within 21 days), `.ics` calendar files per occasion and for the whole year, countdown chip.
+- [x] P0 (26 Dec): static sample-card WebP per page as the card-maker poster (fast first paint, indexable) + `image:image` entries in sitemap.xml; hub ItemList schema; editorial policy page (en/hi/bn) linked from every wish page.
+- [ ] Owner: a fuller author bio page (real credentials only).
+- [x] P0 (26 Dec): pre-publish QA gate `scripts/qa-wishes.cjs` (every wish page at 390/1280 px + functional tests). Runs locally before each publish because GitHub Actions is locked; move it into CI when Actions is back.
 - [ ] P1: more card templates, logo/photo on card (local only), animated card export, countdown chip, long-tail sub-pages for Diwali/Durga Puja (for boss, employees, customers), Web Stories, hub ItemList schema.
 - [ ] P1: new occasions (Onam, Pongal, Bihu, Guru Nanak Jayanti, Buddha Purnima, Jamai Shashthi, Lakshmi Puja, New Financial Year) and evergreen pages (birthday, anniversary, retirement).
 - [ ] P1 (owner): WhatsApp channel, Instagram carousels, Shorts/Reels and Pinterest pins on the Section 9 timeline (T−7 and T−1 days).

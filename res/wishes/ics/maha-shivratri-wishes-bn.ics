@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:মহাশিবরাত্রির শুভেচ্ছ
+ া
+BEGIN:VEVENT
+UID:maha-shivratri-wishes-2027-03-06-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:মহাশিবরাত্রি
+DESCRIPTION:শনিবার\, 6 মার্চ 2027 (রাতের 
+ পুজো 6 মার্চ\; উপবাস ভাঙা হয় 
+ সাধারণত 7 মার্চ সকালে\; সময় শ
+ হর অনুযায়ী বদলায়)\nমহাশিবর
+ াত্রির শুভেচ্ছা: https://nivesguru.in/bn/maha-
+ shivratri-wishes
+URL:https://nivesguru.in/bn/maha-shivratri-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:মহাশিবরাত্রি
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

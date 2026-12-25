@@ -419,3 +419,6 @@
 /childrens-day-wishes
 /hi/childrens-day-wishes
 /bn/childrens-day-wishes
+/editorial-policy
+/hi/editorial-policy
+/bn/editorial-policy

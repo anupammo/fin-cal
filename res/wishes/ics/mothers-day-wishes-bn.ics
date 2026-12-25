@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:মাতৃ দিবসের শুভেচ্ছা
+BEGIN:VEVENT
+UID:mothers-day-wishes-2027-05-09-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:মাতৃ দিবস
+DESCRIPTION:রবিবার\, 9 মে 2027 (মে মাসের দ
+ ্বিতীয় রবিবার)\nমাতৃ দিবসের
+  শুভেচ্ছা: https://nivesguru.in/bn/mothers-day-wishes
+URL:https://nivesguru.in/bn/mothers-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:মাতৃ দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

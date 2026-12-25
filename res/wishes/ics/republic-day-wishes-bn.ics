@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:প্রজাতন্ত্র দিবসের শু
+ ভেচ্ছা
+BEGIN:VEVENT
+UID:republic-day-wishes-2027-01-26-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:প্রজাতন্ত্র দিবস
+DESCRIPTION:মঙ্গলবার\, 26 জানুয়ারি 2027
+ : 78তম প্রজাতন্ত্র দিবস\nপ্রজা
+ তন্ত্র দিবসের শুভেচ্ছা: https://ni
+ vesguru.in/bn/republic-day-wishes
+URL:https://nivesguru.in/bn/republic-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:প্রজাতন্ত্র দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

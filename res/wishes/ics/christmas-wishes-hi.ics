@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:क्रिसमस की शुभकामनाएं
+BEGIN:VEVENT
+UID:christmas-wishes-2026-12-25-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:क्रिसमस
+DESCRIPTION:शुक्रवार\, 25 दिसंबर 2026\nक्
+ रिसमस की शुभकामनाएं: https://nivesguru.i
+ n/hi/christmas-wishes
+URL:https://nivesguru.in/hi/christmas-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:क्रिसमस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

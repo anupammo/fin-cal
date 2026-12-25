@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:পৌষ সংক্রান্তি ও মকর সং
+ ক্রান্তির শুভেচ্ছা
+BEGIN:VEVENT
+UID:makar-sankranti-wishes-2027-01-15-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:পৌষ সংক্রান্তি
+DESCRIPTION:শুক্রবার\, 15 জানুয়ারি 2027
+  (কিছু পঞ্জিকায় 14 জানুয়ারি)
+ \nপৌষ সংক্রান্তি ও মকর সংক্র
+ ান্তির শুভেচ্ছা: https://nivesguru.in/bn/makar
+ -sankranti-wishes
+URL:https://nivesguru.in/bn/makar-sankranti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:পৌষ সংক্রান্তি
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

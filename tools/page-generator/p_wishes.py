@@ -7,7 +7,7 @@ are refreshed every season: update DATE / the year in the titles and add a few n
     cd tools/page-generator && NG_DATE=2026-12-25 python3 p_wishes.py
 """
 import glob, importlib, json, os, re, sys
-from base import page, esc, REPO, SITE
+from base import page, esc, REPO, SITE, TODAY
 from p_bankfd import L
 
 ALL = ['en', 'hi', 'bn']
@@ -370,6 +370,7 @@ LIVE = ['w_march', 'w_a', 'w_b', 'w_c', 'w_d', 'w_e', 'w_f']  # add a module her
 for _m in LIVE:
     O.update(importlib.import_module('wishes_data.' + _m).O)
 O = dict(sorted(O.items(), key=lambda kv: kv[1]['iso']))
+O_BY_SLUG = {o["slug"]: o for o in O.values()}
 
 UI = {
     'en': dict(maker='Make your own card', name='Your name (printed on the card)', ph='e.g. The Sharma family', wish='Choose a wish', design='Design',
@@ -438,6 +439,13 @@ CSS = '''    <style>
         .wp-rel a:hover { border-color: var(--ng-primary); transform: translateY(-1px); }
         .wp-rel b { font-size: .95rem; font-weight: 650; }
         .wp-rel small { color: var(--ng-muted); font-size: .8rem; }
+        .wp-cd { display: inline-flex; align-items: center; padding: .35rem .8rem; border-radius: 999px; background: var(--ng-primary-soft); color: var(--ng-primary); font-size: .82rem; font-weight: 700; }
+        .wp-ics { min-height: 36px !important; padding: .3rem .85rem !important; font-size: .84rem !important; }
+        .wp-greet { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; padding: 1rem 1.25rem; margin: 0 0 1.25rem; border-radius: var(--ng-radius); background: linear-gradient(135deg, var(--ng-primary-soft), var(--ng-green-soft)); border: 1px solid var(--ng-border); }
+        .wp-greet b { font-size: 1.15rem; color: var(--ng-heading); }
+        .wp-greet span { color: var(--ng-primary); font-weight: 650; font-size: .92rem; }
+        #wcPoster { aspect-ratio: 1 / 1; height: auto; }
+        .wc-cv[hidden] { display: none !important; }
         @media (prefers-reduced-motion: reduce) { .ng-wish, .wp-rel a, .wc-sw { transition: none; } .ng-wish:hover { transform: none; } }
     </style>
 '''
@@ -470,16 +478,76 @@ ICON = {
     'wa': '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>',
     'dl': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16"/></svg>',
     'share': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>',
+    'cal': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right:.35rem"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>',
     'lock': '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>',
 }
 EXTRA_UI = {
-    'en': dict(jump_card='Make a card', jump_money='Money tip', jump_faq='FAQs', wa='WhatsApp', tip='Money tip', open_calc='Open the calculator',
+    'en': dict(to='Send to (optional)', to_ph='e.g. Riya', to_note='Add a name and Share sends a personal link that greets them.',
+               greetBoth='{to}, {from} sent you this card', greetFrom='{from} sent you this card', greetTo='{to}, this card is for you', greet_cta='Make your own card and send one back',
+               forName='For {to}', openLine='Open your card:', today='Today', tomorrow='Tomorrow', inDays='In {n} days', ics='Add to calendar', ics_all='Add all festival dates to your calendar',
+               policy='How we write and check these pages', jump_card='Make a card', jump_money='Money tip', jump_faq='FAQs', wa='WhatsApp', tip='Money tip', open_calc='Open the calculator',
                s1='Your name', s2='Pick a wish', s3='Pick a design', upnext='Coming up next', past='this year'),
-    'hi': dict(jump_card='कार्ड बनाएं', jump_money='पैसे की बात', jump_faq='सवाल-जवाब', wa='व्हाट्सऐप', tip='पैसे की काम की बात', open_calc='कैलकुलेटर खोलें',
+    'hi': dict(to='किसे भेजना है (ज़रूरी नहीं)', to_ph='जैसे रिया', to_note='नाम जोड़ें, तो शेयर करने पर उन्हें उनके नाम वाला लिंक जाएगा।',
+               greetBoth='{to}, {from} ने आपको यह कार्ड भेजा है', greetFrom='{from} ने आपको यह कार्ड भेजा है', greetTo='{to}, यह कार्ड आपके लिए है', greet_cta='अपना कार्ड बनाएं और जवाब में भेजें',
+               forName='{to} के लिए', openLine='अपना कार्ड खोलें:', today='आज', tomorrow='कल', inDays='{n} दिन बाद', ics='कैलेंडर में जोड़ें', ics_all='सभी त्योहारों की तारीख़ें अपने कैलेंडर में जोड़ें',
+               policy='ये पेज हम कैसे लिखते और जांचते हैं', jump_card='कार्ड बनाएं', jump_money='पैसे की बात', jump_faq='सवाल-जवाब', wa='व्हाट्सऐप', tip='पैसे की काम की बात', open_calc='कैलकुलेटर खोलें',
                s1='आपका नाम', s2='शुभकामना चुनें', s3='डिज़ाइन चुनें', upnext='आगे आने वाले त्योहार', past='इस साल'),
-    'bn': dict(jump_card='কার্ড বানান', jump_money='টাকার কথা', jump_faq='প্রশ্নোত্তর', wa='হোয়াটসঅ্যাপ', tip='টাকার কাজের কথা', open_calc='ক্যালকুলেটর খুলুন',
+    'bn': dict(to='কাকে পাঠাবেন (ঐচ্ছিক)', to_ph='যেমন রিয়া', to_note='নাম লিখলে শেয়ার করার সময় তাঁর নামে একটা লিংক যাবে।',
+               greetBoth='{to}, {from} আপনাকে এই কার্ডটা পাঠিয়েছেন', greetFrom='{from} আপনাকে এই কার্ডটা পাঠিয়েছেন', greetTo='{to}, এই কার্ডটা আপনার জন্য', greet_cta='নিজের কার্ড বানিয়ে উত্তরে পাঠান',
+               forName='{to}-এর জন্য', openLine='আপনার কার্ড খুলুন:', today='আজ', tomorrow='কাল', inDays='আর {n} দিন', ics='ক্যালেন্ডারে যোগ করুন', ics_all='সব উৎসবের তারিখ নিজের ক্যালেন্ডারে যোগ করুন',
+               policy='এই পাতাগুলো আমরা কীভাবে লিখি ও যাচাই করি', jump_card='কার্ড বানান', jump_money='টাকার কথা', jump_faq='প্রশ্নোত্তর', wa='হোয়াটসঅ্যাপ', tip='টাকার কাজের কথা', open_calc='ক্যালকুলেটর খুলুন',
                s1='আপনার নাম', s2='শুভেচ্ছা বাছুন', s3='ডিজাইন বাছুন', upnext='সামনে যে উৎসবগুলো', past='এ বছর'),
 }
+
+
+def sample_path(o, lang):
+    return f'res/wishes/{o["slug"]}{"" if lang == "en" else "-" + lang}.webp'
+
+
+def ics_path(slug, lang):
+    return f'res/wishes/ics/{slug}{"" if lang == "en" else "-" + lang}.ics'
+
+
+def ics_text(items, lang, cal_name):
+    """All-day events with a reminder the evening before. items = list of occasions."""
+    i = ALL.index(lang); pre = '' if lang == 'en' else lang + '/'
+    def esc_ics(t): return str(t).replace('\\', '\\\\').replace(';', '\\;').replace(',', '\\,').replace('\n', '\\n')
+    def fold(line):
+        b = line.encode('utf-8'); out = []
+        while len(b) > 74:
+            k = 74
+            while (b[k] & 0xC0) == 0x80: k -= 1
+            out.append(b[:k].decode('utf-8')); b = b[k:]
+        out.append(b.decode('utf-8')); return '\r\n '.join(out)
+    import datetime as _dt
+    lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Nivesguru//Festival wishes//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:' + esc_ics(cal_name)]
+    stamp = TODAY.replace('-', '') + 'T000000Z'
+    for o in items:
+        d = _dt.date.fromisoformat(o['iso']); d2 = d + _dt.timedelta(days=1); url = SITE + pre + o['slug']
+        lines += ['BEGIN:VEVENT', f'UID:{o["slug"]}-{o["iso"]}-{lang}@nivesguru.in', 'DTSTAMP:' + stamp,
+                  'DTSTART;VALUE=DATE:' + d.strftime('%Y%m%d'), 'DTEND;VALUE=DATE:' + d2.strftime('%Y%m%d'),
+                  'SUMMARY:' + esc_ics(o['name'][i]), 'DESCRIPTION:' + esc_ics(o['date'][i] + '\n' + o['h1'][i] + ': ' + url),
+                  'URL:' + url, 'TRANSP:TRANSPARENT',
+                  'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc_ics(o['name'][i]), 'TRIGGER:-PT6H', 'END:VALARM', 'END:VEVENT']
+    lines.append('END:VCALENDAR')
+    return '\r\n'.join(fold(l) for l in lines) + '\r\n'
+
+
+def write_ics():
+    os.makedirs(os.path.join(REPO, 'res/wishes/ics'), exist_ok=True)
+    names = {'en': 'Nivesguru festival dates', 'hi': 'Nivesguru त्योहार कैलेंडर', 'bn': 'Nivesguru উৎসবের ক্যালেন্ডার'}
+    for lang in ALL:
+        for o in O.values():
+            open(os.path.join(REPO, ics_path(o['slug'], lang)), 'w', encoding='utf-8', newline='').write(ics_text([o], lang, o['h1'][ALL.index(lang)]))
+        open(os.path.join(REPO, ics_path('festivals', lang)), 'w', encoding='utf-8', newline='').write(ics_text(list(O.values()), lang, names[lang]))
+
+
+def add_ld(lang, slug, obj):
+    f = os.path.join(REPO, (slug if lang == 'en' else f'{lang}/{slug}') + '.html')
+    h = open(f, encoding='utf-8').read()
+    blk = '    <script type="application/ld+json">\n' + json.dumps(obj, ensure_ascii=False, indent=2) + '\n    </script>\n'
+    h = h.replace('</head>', blk + '</head>', 1)
+    open(f, 'w', encoding='utf-8').write(h)
 
 
 def short_date(o, lang):
@@ -492,12 +560,15 @@ def maker_html(o, lang):
     card_wishes = [w for sec in (o['sections'][lang][0], o['sections'][lang][-1]) for w in sec[1]]
     cfg = dict(slug=o['slug'], path=('' if lang == 'en' else lang + '/') + o['slug'], motif=o['motif'], title=o['card'][i],
                wishes=card_wishes, palettes=o['palettes'], tagline=u['tagline'], shareLine=u['shareLine'],
-               labels=dict(design=u['design'], copied=u['copied']))
-    return f'''                        <div class="wp-maker" id="wcMaker">
-                            <div class="wp-stage"><canvas id="wcCanvas" class="wc-cv" width="1080" height="1080" role="img" aria-label="{esc(u['cards_alt'])}: {esc(o['card'][i])}"></canvas></div>
+               iso=o['iso'], labels=dict(design=u['design'], copied=u['copied'], **{k: x[k] for k in ('greetBoth', 'greetFrom', 'greetTo', 'forName', 'openLine', 'today', 'tomorrow', 'inDays')}))
+    img = sample_path(o, lang)
+    return f'''                        <div class="wp-greet" id="wcGreet" hidden><b></b><span>{x['greet_cta']} ↓</span></div>
+                        <div class="wp-maker" id="wcMaker">
+                            <div class="wp-stage"><img id="wcPoster" class="wc-cv" src="/{img}" width="1080" height="1080" alt="{esc(o['card'][i])}: {esc(card_wishes[0])}" fetchpriority="high" decoding="async"><canvas id="wcCanvas" class="wc-cv" width="1080" height="1080" role="img" aria-label="{esc(u['cards_alt'])}: {esc(o['card'][i])}" hidden></canvas></div>
                             <div class="wp-panel">
                                 <h2>{u['maker']}</h2>
                                 <div class="mb-3"><label class="form-label fw-semibold" for="wcName"><span class="wp-step">1</span>{u['name']}</label><input class="form-control form-control-lg" id="wcName" maxlength="40" autocomplete="off" placeholder="{esc(u['ph'])}"></div>
+                                <div class="mb-3"><label class="form-label fw-semibold" for="wcTo">{x['to']}</label><input class="form-control" id="wcTo" maxlength="40" autocomplete="off" placeholder="{esc(x['to_ph'])}"><div class="form-text">{x['to_note']}</div></div>
                                 <div class="mb-3"><label class="form-label fw-semibold" for="wcWish"><span class="wp-step">2</span>{u['wish']}</label><select class="form-select form-select-lg" id="wcWish"></select></div>
                                 <div class="mb-3"><div class="form-label fw-semibold"><span class="wp-step">3</span>{u['design']}</div><div class="d-flex gap-3" id="wcDesigns"></div></div>
                                 <div class="form-check form-switch mb-4"><input class="form-check-input" type="checkbox" role="switch" id="wcTall"><label class="form-check-label" for="wcTall">{u['tall']}</label></div>
@@ -535,7 +606,7 @@ def occ_page(key, lang):
                             {wish_list(ws, lang, url)}
                         </section>
 ''' for k, (h, ws) in enumerate(secs))
-    app = (f'''                        <div class="wp-hero" style="--wp-accent:{accent}"><span class="ng-eyebrow"><i></i>{esc(o['date'][i])}</span></div>
+    app = (f'''                        <div class="wp-hero" style="--wp-accent:{accent}"><span class="ng-eyebrow"><i></i>{esc(o['date'][i])}</span><span class="wp-cd" id="wcCount" hidden></span><a class="ng-chip wp-ics" href="/{ics_path(o['slug'], lang)}" download>{ICON['cal']}{x['ics']}</a></div>
                         <nav class="wp-jump" aria-label="{L(lang, 'On this page', 'इस पेज पर', 'এই পাতায়')}">{jump}</nav>
 ''' + maker_html(o, lang) + f'<div style="--wp-accent:{accent}">\n' + wishes + '</div>\n')
     m = re.search(r'href="([^"]+)"', o['money'][lang])
@@ -560,7 +631,7 @@ def occ_page(key, lang):
     return dict(lang=lang, alternates=ALL, slug=o['slug'], image=SITE + 'res/meta/' + o['slug'] + '.png', title=title, description=desc,
                 app_name=o['h1'][i], h1=o['h1'][i] + f' {YEAR}', crumb=o['h1'][i],
                 tagline=L(lang, f'{n} wishes · copy or make a card with your name · free', f'{n} शुभकामनाएं · कॉपी करें या अपने नाम का कार्ड बनाएं · मुफ़्त', f'{n}টি শুভেচ্ছা · কপি করুন বা নিজের নামে কার্ড বানান · বিনামূল্যে'),
-                basis=L(lang, 'Date as given by most calendars; check your local panchang', 'तारीख़ ज़्यादातर पंचांगों के अनुसार; स्थानीय पंचांग देख लें', 'তারিখ বেশিরভাগ পঞ্জিকা অনুযায়ী; স্থানীয় পঞ্জিকা দেখে নিন'),
+                basis=L(lang, 'Date as given by most calendars; check your local panchang', 'तारीख़ ज़्यादातर पंचांगों के अनुसार; स्थानीय पंचांग देख लें', 'তারিখ বেশিরভাগ পঞ্জিকা অনুযায়ী; স্থানীয় পঞ্জিকা দেখে নিন') + f' · <a href="{pre}editorial-policy">{x["policy"]}</a>',
                 form='', result='', script='', app_html=app, extra_head=CSS, scripts=['/assets/js/wish-card.js'], defer=True,
                 content=content, faqs=o['faqs'][lang])
 
@@ -598,6 +669,7 @@ def hub(lang):
               'বছরের প্রতিটা বড় দিনের জন্য নতুন শুভেচ্ছা, বাংলা, হিন্দি আর ইংরেজিতে — সঙ্গে বিনামূল্যে কার্ড মেকার, যা আপনার নামে কার্ড বানায়।')
     app = f'''                        <p class="wh-lead">{intro}</p>
                         <nav class="wh-jump" aria-label="{nav_label}">{jump}</nav>
+                        <p class="mb-3"><a class="btn btn-outline-primary rounded-pill px-4" href="/{ics_path('festivals', lang)}" download>{ICON['cal']}{x['ics_all']}</a></p>
                         <div class="wh-next" id="whNext" hidden><h2><i></i>{x['upnext']}</h2><ul class="wh-grid"></ul></div>
 {cards}                        <p class="small text-body-secondary mt-4">{COMING[lang]}</p>
                         <script>
@@ -645,3 +717,8 @@ if __name__ == '__main__':
         for k in O:
             p = occ_page(k, lang); page(p); drop_webapp(lang, p['slug']); print('built', lang, p['slug'])
         p = hub(lang); page(p); drop_webapp(lang, 'wishes'); print('built', lang, 'wishes')
+        pre = '' if lang == 'en' else lang + '/'
+        add_ld(lang, 'wishes', {'@context': 'https://schema.org', '@type': 'ItemList', 'name': p['h1'], 'numberOfItems': len(O),
+                                'itemListElement': [{'@type': 'ListItem', 'position': n + 1, 'url': SITE + pre + o['slug'], 'name': o['h1'][ALL.index(lang)]}
+                                                    for n, o in enumerate(O.values())]})
+    write_ics(); print('wrote calendar files')

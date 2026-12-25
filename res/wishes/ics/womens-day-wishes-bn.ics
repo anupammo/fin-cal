@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:নারী দিবসের শুভেচ্ছা
+BEGIN:VEVENT
+UID:womens-day-wishes-2027-03-08-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:নারী দিবস
+DESCRIPTION:সোমবার\, 8 মার্চ 2027: আন্তর
+ ্জাতিক নারী দিবস\nনারী দিবসে
+ র শুভেচ্ছা: https://nivesguru.in/bn/womens-day-wishes
+URL:https://nivesguru.in/bn/womens-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:নারী দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -15,6 +15,10 @@ URLs never change, and the wishes stay valid. Only the year, the dates and the o
 | Checks (wish counts, scripts, digits, links) | `tools/page-generator/validate_wishes.py` |
 | Sitemap, search, llms, sitemap.html, share-image list | `tools/page-generator/wire_wishes.py` |
 | Share images (1200x630) | `tools/page-generator/og_wishes.cjs` writes `res/meta/<slug>.png` |
+| Sample-card images (1080x1080 WebP) | `tools/page-generator/cards_wishes.cjs` writes `res/wishes/<slug>[-hi/-bn].webp` from the built `_site` |
+| Calendar files | `p_wishes.py` writes `res/wishes/ics/<slug>[-hi/-bn].ics` and `festivals[-hi/-bn].ics` |
+| Seasonal home banner | `wire_wishes.py` rewrites the `<!--ng-season-->` block on the three home pages |
+| QA gate | `scripts/qa-wishes.cjs` |
 
 ## Every year, in October or November
 
@@ -25,6 +29,7 @@ URLs never change, and the wishes stay valid. Only the year, the dates and the o
    - For Eid, keep the "(expected; depends on the moon sighting)" note.
 3. Run `cd tools/page-generator && python3 validate_wishes.py <every module in LIVE>`. It must print OK. New modules go into the `LIVE` list in `p_wishes.py`.
 4. Run `./build_taxseason.sh` (it builds the wish pages, wires them in and applies the site theme, header and menus; never run `p_wishes.py` on its own), then `node og_wishes.cjs`.
+   Then from the repo root: migrate the changed pages, `npm run check`, `node tools/page-generator/cards_wishes.cjs` (sample-card images), `npm run check` again, and `node scripts/qa-wishes.cjs`. Publish only when it prints "all passed".
 5. Run the usual checks: migrate-page, `npm run check`, verify-migration, sync-faq-schema. Bump the service-worker VERSION, then publish.
 6. In Search Console, resubmit `sitemap.xml`, and request indexing for the next 3 or 4 occasions.
 

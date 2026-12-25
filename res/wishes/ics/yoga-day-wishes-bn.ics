@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:যোগ দিবসের শুভেচ্ছা
+BEGIN:VEVENT
+UID:yoga-day-wishes-2027-06-21-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:যোগ দিবস
+DESCRIPTION:সোমবার\, 21 জুন 2027: আন্তর্জ
+ াতিক যোগ দিবস\nযোগ দিবসের শু
+ ভেচ্ছা: https://nivesguru.in/bn/yoga-day-wishes
+URL:https://nivesguru.in/bn/yoga-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:যোগ দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
