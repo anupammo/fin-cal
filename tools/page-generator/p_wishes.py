@@ -366,7 +366,7 @@ O['saraswati-puja'] = dict(
 
 # More occasions live in wishes_data/*.py, each defining O = {key: dict(...)} in the same shape as above.
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-LIVE = ['w_march', 'w_a']  # add a module here once validate_wishes.py passes on it
+LIVE = ['w_march', 'w_a', 'w_b', 'w_c', 'w_d', 'w_e', 'w_f']  # add a module here once validate_wishes.py passes on it
 for _m in LIVE:
     O.update(importlib.import_module('wishes_data.' + _m).O)
 O = dict(sorted(O.items(), key=lambda kv: kv[1]['iso']))

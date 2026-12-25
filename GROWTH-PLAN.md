@@ -99,7 +99,8 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 ### Batch 14 — 25 Dec 2026: whole-year wish calendar
 - [x] Christmas (2026), New Year, Lohri, Netaji Jayanti, National Girl Child Day, Women's Day and Holi wish pages (en/hi/bn). The `/wishes` hub is now grouped by month. Ten new card designs.
 - [x] Reusable tooling: `wishes_data/` (one module per part of the year), `validate_wishes.py`, `wire_wishes.py` (sitemap, search, llms, sitemap.html), `og_wishes.cjs`. Yearly refresh steps: `docs/WISHES-YEARLY.md`.
-- [ ] Rest of the year (Shivratri to Children's Day), added as each part passes the checks.
+- [x] Rest of the year: Maha Shivratri, Eid ul-Fitr, Chaitra Navratri/Gudi Padwa/Ugadi, Baisakhi, Ambedkar Jayanti, Poila Baisakh, Ram Navami, Akshaya Tritiya, Mother's Day, Rabindra Jayanti, Bakrid, Father's Day, Yoga Day, Guru Purnima, Friendship Day, Independence Day, Raksha Bandhan, Janmashtami, Ganesh Chaturthi, Teachers' Day, Mahalaya, Navratri, Gandhi Jayanti, Durga Puja, Dussehra/Bijoya, Karva Chauth, Dhanteras, Diwali/Kali Puja, World Savings Day, Bhai Dooj/Bhai Phonta, Chhath, Children's Day. 42 occasions x 3 languages = 126 pages, plus 3 hubs.
+- [ ] Owner: request indexing in Search Console about 3 to 4 weeks before each date (next: New Year, Lohri, Makar Sankranti, Republic Day).
 
 ### Still to fix
 - Hindi/Bengali versions of the 10 new calculators and the rebuilt income tax/GST pages.

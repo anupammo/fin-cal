@@ -392,3 +392,403 @@ O['gandhi-jayanti'] = dict(
                ('2 অক্টোবর আর কার জন্মদিন?', 'ভারতের দ্বিতীয় প্রধানমন্ত্রী লাল বাহাদুর শাস্ত্রীর জন্মও 2 অক্টোবর (1904 সালে), তাই এদিন দুজনকেই স্মরণ করা হয়।'),
                ('নিজের নাম দিয়ে গান্ধী জয়ন্তীর কার্ড বানানো যায়?', 'হ্যাঁ। এই পাতার ওপরের কার্ড মেকারে নিজের নাম লিখুন, বার্তা আর ডিজাইন বাছুন, তারপর ডাউনলোড বা শেয়ার করুন। বিনামূল্যে, আপনার ব্রাউজারেই তৈরি হয়।')],
     })
+
+O['durga-puja'] = dict(
+    slug='durga-puja-wishes', motif='lotus', iso=f'{YEAR}-10-05',
+    palettes=[['#991b1b', '#dc2626', '#ffffff', '#fde047'], ['#7c2d12', '#c2410c', '#ffffff', '#fef3c7'], ['#4c1d95', '#be185d', '#ffffff', '#fcd34d']],
+    name=('Durga Puja', 'दुर्गा पूजा', 'দুর্গাপূজা'),
+    card=('Happy Durga Puja', 'दुर्गा पूजा की शुभकामनाएं', 'শারদীয়ার শুভেচ্ছা'),
+    h1=('Durga Puja Wishes', 'दुर्गा पूजा की शुभकामनाएं', 'দুর্গাপূজার শুভেচ্ছা ও শারদীয়ার শুভেচ্ছা বার্তা'),
+    date=(f'Tuesday, 5 October (Shashthi) to Saturday, 9 October {YEAR} (Dashami): Saptami 6 Oct, Ashtami 7 Oct, Navami 8 Oct. Some panjikas may differ by a day.',
+          f'मंगलवार, 5 अक्टूबर (षष्ठी) से शनिवार, 9 अक्टूबर {YEAR} (दशमी) तक: सप्तमी 6, अष्टमी 7, नवमी 8 अक्टूबर। कुछ पंचांगों में एक दिन का अंतर हो सकता है।',
+          f'মঙ্গলবার, 5 অক্টোবর (ষষ্ঠী) থেকে শনিবার, 9 অক্টোবর {YEAR} (দশমী): সপ্তমী 6, অষ্টমী 7, নবমী 8 অক্টোবর। পঞ্জিকাভেদে এক দিনের তফাত হতে পারে, স্থানীয় পঞ্জিকা দেখে নিন।'),
+    sections={
+        'en': [('Short Durga Puja wishes', [
+            'Happy Durga Puja! May Maa Durga bless your home with strength, peace and plenty.',
+            'Dhaak, dhunuchi, new clothes and old friends. Wishing you the happiest Pujo ever!',
+            'May the Mother destroy every worry in your life and fill it with courage. Shubho Sharodiya.',
+            'Five days of lights, prayers and bhog. Happy Durga Puja to you and your family.',
+            'Ma is home! Wishing you a joyful, safe and delicious Pujo. Shubho Sharodiya.']),
+            ('For family', [
+            'To my family: Pujo is not Pujo without all of us under one roof. Shubho Sharodiya, with love.',
+            'Ma, Baba: may the Goddess give you good health and every reason to smile this Pujo.',
+            'Wishing our family Ashtami anjali together, Navami bhog together and a hundred laughs in between.']),
+            ('For friends and pandal-hopping', [
+            'Comfortable shoes, a full phone battery and you. Ready for pandal-hopping? Happy Durga Puja!',
+            'May your queues be short, your phuchka spicy and your Pujo photos perfect. Shubho Sharodiya!',
+            'Saptami to Dashami, every pandal is better with you. Happy Pujo, friend.']),
+            ('For those away from home', [
+            'Celebrating Pujo far from home? May your local pandal feel like your para back home. Shubho Sharodiya.',
+            'Different city, same dhaak, same Ma. Happy Durga Puja to every Bengali celebrating away from home.',
+            'Miss you this Pujo. Saving you a plate of bhog for when you are back. Happy Durga Puja.']),
+            ('For colleagues and customers', [
+            'Happy Durga Puja to our customers. May the Goddess bless your family with health, happiness and prosperity.',
+            'Wishing the team a wonderful Pujo break. Rest well, eat well and come back recharged!',
+            'Thank you for your trust all year. Shubho Sharodiya from all of us.']),
+            ('Durga Puja WhatsApp status', [
+            'Dhaak is playing. Ma is home. Shubho Sharodiya.',
+            'Pandal-hopping mode: ON.',
+            'Ashtami anjali done. Bhog next. Happy Durga Puja!',
+            'Five days a year, home everywhere. Happy Pujo.'])],
+        'hi': [('छोटी शुभकामनाएं', [
+            'दुर्गा पूजा की हार्दिक शुभकामनाएं! मां दुर्गा आपके घर को शक्ति, शांति और समृद्धि दें।',
+            'ढाक की थाप, नए कपड़े और पुराने दोस्त। आपकी पूजा सबसे ख़ुशहाल हो!',
+            'मां आपकी हर चिंता दूर करें और जीवन हिम्मत से भर दें। दुर्गा पूजा की शुभकामनाएं।',
+            'रोशनी, प्रार्थना और भोग के पांच दिन। आपको और आपके परिवार को शुभ दुर्गा पूजा।',
+            'मां घर आई हैं! आपको आनंद और सुरक्षा भरी पूजा की शुभकामनाएं।']),
+            ('परिवार के लिए', [
+            'मेरे परिवार को: जब तक हम सब एक छत के नीचे न हों, पूजा अधूरी है। ढेर सारे प्यार के साथ शुभ दुर्गा पूजा।',
+            'मां-पापा, देवी आपको अच्छी सेहत और मुस्कुराने की हर वजह दें। दुर्गा पूजा की शुभकामनाएं।',
+            'अष्टमी की अंजलि साथ, नवमी का भोग साथ और बीच में ढेर सारी हंसी। परिवार को शुभ दुर्गा पूजा।']),
+            ('दोस्तों और पंडाल घूमने वालों के लिए', [
+            'आरामदायक जूते, फ़ुल चार्ज फ़ोन और तुम। पंडाल घूमने चलें? दुर्गा पूजा की शुभकामनाएं!',
+            'लाइनें छोटी हों, पुचके तीखे हों और पूजा की हर फ़ोटो शानदार हो। शुभ दुर्गा पूजा!',
+            'सप्तमी से दशमी तक, हर पंडाल तुम्हारे साथ ही अच्छा लगता है। हैप्पी पूजा, दोस्त।']),
+            ('घर से दूर रहने वालों के लिए', [
+            'घर से दूर पूजा मना रहे हैं? आपके शहर का पंडाल भी अपने मोहल्ले जैसा लगे। दुर्गा पूजा की शुभकामनाएं।',
+            'शहर अलग, पर ढाक वही, मां वही। घर से दूर पूजा मनाने वाले हर किसी को शुभकामनाएं।',
+            'इस पूजा तुम्हारी बहुत याद आएगी। लौटोगे तो तुम्हारे हिस्से का भोग रखा मिलेगा।']),
+            ('साथियों और ग्राहकों के लिए', [
+            'हमारे सभी ग्राहकों को दुर्गा पूजा की शुभकामनाएं। मां आपके परिवार को सेहत, ख़ुशी और समृद्धि दें।',
+            'टीम को पूजा की छुट्टियों की शुभकामनाएं। अच्छे से आराम करें, अच्छा खाएं और नई ऊर्जा के साथ लौटें!',
+            'पूरे साल के भरोसे के लिए धन्यवाद। हम सबकी ओर से शुभ दुर्गा पूजा।']),
+            ('व्हाट्सऐप स्टेटस', [
+            'ढाक बज रहा है, मां घर आई हैं। शुभ दुर्गा पूजा।',
+            'पंडाल हॉपिंग मोड: ऑन।',
+            'अष्टमी की अंजलि हो गई, अब भोग की बारी!',
+            'साल के पांच दिन, हर जगह घर जैसा। शुभ दुर्गा पूजा।'])],
+        'bn': [('ছোট্ট শুভেচ্ছা বার্তা', [
+            'শারদীয়ার শুভেচ্ছা! মা দুর্গা তোমার ঘর ভরিয়ে দিন শক্তি, শান্তি আর সমৃদ্ধিতে।',
+            'ঢাকের বোল, ধুনুচির ধোঁয়া, নতুন জামা আর পুরনো বন্ধু। পুজো খুব ভালো কাটুক!',
+            'মা এসেছেন ঘরে। সবাইকে দুর্গাপূজার আন্তরিক শুভেচ্ছা ও অভিনন্দন।',
+            'মা তোমার সব দুশ্চিন্তা দূর করে মনটা সাহসে ভরে দিন। শুভ শারদীয়া।',
+            'আলো, অঞ্জলি আর ভোগের পাঁচটা দিন। তোমাকে ও তোমার পরিবারকে শারদীয়ার প্রীতি ও শুভেচ্ছা।',
+            'এক বছরের অপেক্ষা শেষ, মা এলেন। শুভ দুর্গাপূজা!']),
+            ('পরিবারের জন্য', [
+            'আমার পরিবারকে: সবাই এক ছাদের নিচে না থাকলে পুজো পুজো লাগে না। অনেক ভালোবাসা নিয়ে শারদীয়ার শুভেচ্ছা।',
+            'মা, বাবা: দেবী তোমাদের ভালো রাখুন, সুস্থ রাখুন, হাসিখুশি রাখুন। শুভ শারদীয়া।',
+            'অষ্টমীর অঞ্জলি একসঙ্গে, নবমীর ভোগ একসঙ্গে, আর মাঝে অজস্র হাসি। পরিবারের সবাইকে দুর্গাপূজার শুভেচ্ছা।',
+            'ঠাকুমার হাতের নাড়ু আর দাদুর পুজোর গল্প ছাড়া পুজো অসম্পূর্ণ। তোমাদের প্রণাম, শুভ শারদীয়া।']),
+            ('বন্ধুদের জন্য', [
+            'নতুন জামা, পুরনো আড্ডা আর তুই। এবারের পুজোটা জমিয়ে দিতে হবে! শারদীয়ার শুভেচ্ছা।',
+            'স্কুলের বন্ধুরা মিলে আবার সেই পাড়ার প্যান্ডেলে বসব। শুভ দুর্গাপূজা রে!',
+            'তোর পুজো কাটুক রোল, ফুচকা আর রাত জাগা আড্ডায়। ডায়েটটা দশমীর পরে ভাবিস। শুভ শারদীয়া!',
+            'যত দূরেই থাকিস, অষ্টমীর সকালে একটা ফোন যেন আসে। দুর্গাপূজার শুভেচ্ছা নিস।']),
+            ('ঠাকুর দেখা আর প্যান্ডেল হপিংয়ের জন্য', [
+            'আরামের জুতো, ফুল চার্জ ফোন আর তুই। ঠাকুর দেখতে বেরোবি তো? শুভ শারদীয়া!',
+            'লাইন হোক ছোট, ফুচকা হোক ঝাল, আর পুজোর প্রতিটা ছবি হোক দারুণ। দুর্গাপূজার শুভেচ্ছা!',
+            'উত্তর থেকে দক্ষিণ, সারা রাত ঠাকুর দেখা আর ভোরে চা। এবারের পুজোও হোক এমনই। শুভ শারদীয়া।',
+            'সপ্তমী থেকে দশমী, প্রতিটা প্যান্ডেল তোর সঙ্গেই সবচেয়ে ভালো লাগে। শুভ পুজো, বন্ধু।']),
+            ('প্রবাসী বাঙালিদের জন্য', [
+            'এবারের পুজো বাংলার বাইরে? তোমার শহরের প্যান্ডেলটাও যেন পাড়ার পুজোর মতো আপন লাগে। শারদীয়ার শুভেচ্ছা।',
+            'শহর আলাদা, কিন্তু ঢাক এক, মা এক। দেশ-বিদেশের সব প্রবাসী বাঙালিকে দুর্গাপূজার শুভেচ্ছা।',
+            'এবার পুজোয় তোকে খুব মিস করব। ফিরলে তোর ভাগের ভোগ তোলা রইল। শুভ শারদীয়া।',
+            'ভিডিও কলে অঞ্জলি দেখা আর মায়ের হাতের রান্নার গন্ধ মনে করা, প্রবাসের পুজো এমনই। তবু মা সবার কাছে আসেন। শুভ শারদীয়া।']),
+            ('সহকর্মীদের জন্য', [
+            'পুরো টিমকে পুজোর ছুটির শুভেচ্ছা। ভালো করে বিশ্রাম নিন, প্রাণভরে খান আর নতুন উদ্যমে ফিরুন!',
+            'আপনাকে ও আপনার পরিবারকে শারদীয়ার আন্তরিক শুভেচ্ছা। পুজো আনন্দে কাটুক।']),
+            ('গ্রাহকদের জন্য', [
+            'আমাদের সব গ্রাহককে দুর্গাপূজার শুভেচ্ছা। মা আপনার পরিবারকে দিন সুস্বাস্থ্য, আনন্দ আর সমৃদ্ধি।',
+            'সারা বছর ভরসা রাখার জন্য ধন্যবাদ। আমাদের সবার তরফে শুভ শারদীয়া।',
+            'এই শারদোৎসবে আপনার ঘরে আসুক নতুন আলো, আর আপনার প্রতিটা পরিকল্পনা পূর্ণ হোক। দুর্গাপূজার শুভেচ্ছা।']),
+            ('হোয়াটসঅ্যাপ স্ট্যাটাস', [
+            'ঢাক বাজছে, মা এসেছেন। শুভ শারদীয়া।',
+            'প্যান্ডেল হপিং মোড: অন।',
+            'অষ্টমীর অঞ্জলি শেষ, এবার ভোগ!',
+            'বছরে পাঁচটা দিন, যেখানেই থাকি, সেটাই বাড়ি। শুভ দুর্গাপূজা।',
+            'নতুন জামা, পুরনো বন্ধু, সেই একই আনন্দ। শারদীয়ার শুভেচ্ছা।'])],
+    },
+    money={
+        'en': f'''<h2>Got a Puja bonus? Enjoy some, grow the rest</h2>
+                    <p>Pujo is for new clothes, good food and gifts, so do enjoy it. Just decide in advance how much of the bonus is for spending. ₹10,000 of it kept invested for 10 years grows to about <b>{inr(PUJA_LUMP)}</b>, and a ₹1,000 monthly SIP for 10 years to about <b>{inr(PUJA_SIP)}</b>, at an assumed 12% a year (returns are not guaranteed).</p>
+                    <ul>
+                        <li>Split it before you shop: one part for Pujo, one part for savings, one part for any costly debt you have.</li>
+                        <li>Need the money safe within a year or two? Park it in an FD; see the maturity in the <a href="fixed-deposit-fd-calculator">FD calculator</a>.</li>
+                        <li>Investing for five years or more? Try a one-time amount in the <a href="lumpsum-calculator-online">lumpsum calculator</a> or a monthly amount in the <a href="systematic-investment-plan-sip-return-calculator">SIP calculator</a>.</li>
+                    </ul>''',
+        'hi': f'''<h2>पूजा बोनस मिला? कुछ का आनंद लें, बाक़ी बढ़ने दें</h2>
+                    <p>पूजा नए कपड़ों, अच्छे खाने और तोहफ़ों का समय है, तो ज़रूर आनंद लें। बस पहले तय कर लें कि बोनस का कितना हिस्सा ख़र्च के लिए है। उसमें से ₹10,000 को 10 साल निवेश में रखें तो लगभग <b>{inr(PUJA_LUMP)}</b>, और 10 साल तक ₹1,000 महीने की SIP लगभग <b>{inr(PUJA_SIP)}</b> बन सकती है, अनुमानित 12% सालाना पर (रिटर्न की गारंटी नहीं है)।</p>
+                    <ul>
+                        <li>ख़रीदारी से पहले बांट लें: एक हिस्सा पूजा के लिए, एक बचत के लिए, एक किसी महंगे क़र्ज़ को चुकाने के लिए।</li>
+                        <li>पैसा एक-दो साल में चाहिए? FD में रखें; मैच्योरिटी <a href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a> में देखें।</li>
+                        <li>पांच साल या उससे ज़्यादा के लिए निवेश? एकमुश्त रकम <a href="/hi/lumpsum-calculator-online">लमसम कैलकुलेटर</a> में या हर महीने की रकम <a href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a> में आज़माएं।</li>
+                    </ul>''',
+        'bn': f'''<h2>পুজোর বোনাস পেলেন? কিছুটা আনন্দে, বাকিটা সঞ্চয়ে</h2>
+                    <p>পুজো মানে নতুন জামা, ভালো খাওয়া আর উপহার, তাই প্রাণভরে আনন্দ করুন। শুধু আগে থেকে ঠিক করে নিন বোনাসের কতটা খরচের জন্য। তার থেকে ₹10,000 যদি 10 বছর বিনিয়োগে থাকে, তা হতে পারে প্রায় <b>{inr(PUJA_LUMP)}</b>, আর 10 বছর ধরে মাসে ₹1,000-এর SIP প্রায় <b>{inr(PUJA_SIP)}</b>, আনুমানিক বছরে 12% রিটার্নে (রিটার্নের নিশ্চয়তা নেই)।</p>
+                    <ul>
+                        <li>কেনাকাটার আগেই ভাগ করে নিন: এক ভাগ পুজোর জন্য, এক ভাগ সঞ্চয়ে, এক ভাগ কোনো দামি ধার শোধে।</li>
+                        <li>টাকাটা এক-দু বছরের মধ্যে দরকার? FD-তে রাখুন; মেয়াদশেষে কত পাবেন দেখুন <a href="/bn/fixed-deposit-fd-calculator">FD ক্যালকুলেটরে</a>।</li>
+                        <li>পাঁচ বছর বা তার বেশি সময়ের বিনিয়োগ? এককালীন অঙ্ক দেখুন <a href="/bn/lumpsum-calculator-online">লামসাম ক্যালকুলেটরে</a>, মাসিক অঙ্ক <a href="/bn/systematic-investment-plan-sip-return-calculator">SIP ক্যালকুলেটরে</a>।</li>
+                    </ul>''',
+    },
+    faqs={
+        'en': [(f'When is Durga Puja in {YEAR}?', f'Durga Puja runs from Shashthi on Tuesday, 5 October to Dashami on Saturday, 9 October {YEAR}: Saptami on 6 October, Ashtami on 7 October and Navami on 8 October. Panjikas can differ by a day, so check your local calendar for exact timings.'),
+               ('Why is Durga Puja celebrated?', 'Durga Puja celebrates Goddess Durga, who in the scriptures defeats the demon Mahishasura. In Bengal she is also welcomed as a daughter returning to her parents\' home with her children, Lakshmi, Saraswati, Ganesh and Kartik, before leaving on Dashami.'),
+               ('Is Durga Puja recognised by UNESCO?', 'Yes. Durga Puja in Kolkata was added to UNESCO\'s Representative List of the Intangible Cultural Heritage of Humanity in 2021.'),
+               ('Can I make a Shubho Sharodiya card with my name?', 'Yes. Use the card maker at the top of this page: add your name, pick a wish and a design, then download or share it. It is free and made in your browser.')],
+        'hi': [(f'{YEAR} में दुर्गा पूजा कब है?', f'दुर्गा पूजा मंगलवार, 5 अक्टूबर (षष्ठी) से शनिवार, 9 अक्टूबर {YEAR} (दशमी) तक है: सप्तमी 6, अष्टमी 7 और नवमी 8 अक्टूबर को। पंचांगों में एक दिन का अंतर हो सकता है, सही समय के लिए स्थानीय पंचांग देखें।'),
+               ('दुर्गा पूजा क्यों मनाई जाती है?', 'दुर्गा पूजा मां दुर्गा का पर्व है, जिन्होंने शास्त्रों के अनुसार महिषासुर का वध किया। बंगाल में उन्हें ऐसी बेटी के रूप में भी पूजा जाता है जो अपने बच्चों लक्ष्मी, सरस्वती, गणेश और कार्तिक के साथ मायके आती हैं और दशमी को विदा होती हैं।'),
+               ('क्या दुर्गा पूजा को यूनेस्को की मान्यता मिली है?', 'हां। कोलकाता की दुर्गा पूजा को 2021 में यूनेस्को की मानवता की अमूर्त सांस्कृतिक विरासत की सूची में शामिल किया गया।'),
+               ('क्या अपने नाम के साथ दुर्गा पूजा कार्ड बना सकते हैं?', 'हां। इस पेज के ऊपर कार्ड मेकर में अपना नाम जोड़ें, शुभकामना और डिज़ाइन चुनें, फिर डाउनलोड या शेयर करें। यह मुफ़्त है और आपके ब्राउज़र में ही बनता है।')],
+        'bn': [(f'{YEAR} সালে দুর্গাপূজা কবে?', f'দুর্গাপূজা মঙ্গলবার, 5 অক্টোবর (ষষ্ঠী) থেকে শনিবার, 9 অক্টোবর {YEAR} (দশমী): সপ্তমী 6, অষ্টমী 7 আর নবমী 8 অক্টোবর। পঞ্জিকাভেদে এক দিনের তফাত হতে পারে, সঠিক সময়ের জন্য স্থানীয় পঞ্জিকা দেখে নিন।'),
+               ('দুর্গাপূজা কেন পালন করা হয়?', 'দুর্গাপূজা দেবী দুর্গার আরাধনা, শাস্ত্রমতে যিনি মহিষাসুরকে বধ করেন। বাংলায় তিনি ঘরের মেয়েও, যিনি ছেলেমেয়ে লক্ষ্মী, সরস্বতী, গণেশ আর কার্তিককে নিয়ে বাপের বাড়ি আসেন, আর দশমীতে ফিরে যান।'),
+               ('দুর্গাপূজা কি ইউনেস্কোর স্বীকৃতি পেয়েছে?', 'হ্যাঁ। কলকাতার দুর্গাপূজা 2021 সালে ইউনেস্কোর মানবতার অধরা সাংস্কৃতিক ঐতিহ্যের তালিকায় জায়গা পেয়েছে।'),
+               ('শারদীয়ার শুভেচ্ছা লেখা কার্ডে নিজের নাম দেওয়া যায়?', 'হ্যাঁ। এই পাতার ওপরের কার্ড মেকারে নিজের নাম লিখুন, শুভেচ্ছা আর ডিজাইন বাছুন, তারপর ডাউনলোড বা হোয়াটসঅ্যাপে শেয়ার করুন। বিনামূল্যে, আপনার ব্রাউজারেই তৈরি হয়।')],
+    })
+
+O['dussehra'] = dict(
+    slug='dussehra-wishes', motif='sun', iso=f'{YEAR}-10-09',
+    palettes=[['#9a3412', '#ea580c', '#ffffff', '#fde047'], ['#7f1d1d', '#b91c1c', '#ffffff', '#fdba74'], ['#713f12', '#a16207', '#ffffff', '#fef08a']],
+    name=('Dussehra', 'दशहरा', 'বিজয়া দশমী'),
+    card=('Happy Dussehra', 'दशहरा की हार्दिक शुभकामनाएं', 'শুভ বিজয়া'),
+    h1=('Happy Dussehra Wishes', 'दशहरा की शुभकामनाएं', 'শুভ বিজয়ার শুভেচ্ছা'),
+    date=(f'Saturday, 9 October {YEAR}: Vijayadashami (some Bengal panjikas may mark Bijoya Dashami a day later)',
+          f'शनिवार, 9 अक्टूबर {YEAR}: विजयादशमी (कुछ पंचांगों में एक दिन का अंतर हो सकता है)',
+          f'শনিবার, 9 অক্টোবর {YEAR}: বিজয়া দশমী (কিছু পঞ্জিকায় এক দিন পরে হতে পারে, স্থানীয় পঞ্জিকা দেখে নিন)'),
+    sections={
+        'en': [('Short Dussehra wishes', [
+            'Happy Dussehra! May good always win over evil in your life, just as it did today.',
+            'Burn away anger, ego and fear with the effigies tonight. Wishing you a joyful Vijayadashami.',
+            'May Lord Rama bless you with courage, patience and success. Happy Dussehra.',
+            'A day to celebrate every victory, big or small. Happy Vijayadashami!',
+            'Shubho Bijoya! Hugs to friends, pranam to elders and sweets for everyone.']),
+            ('For family', [
+            'To my family: may every year bring us new victories and the same old togetherness. Happy Dussehra.',
+            'Watching the Ravan Dahan with you is a tradition I never want to miss. Happy Dussehra, everyone.',
+            'May our home always choose truth, kindness and patience. Happy Vijayadashami to my family.']),
+            ('For friends', [
+            'May your battles this year be few and your victories many. Happy Dussehra, my friend!',
+            'Ramlila, fireworks and jalebi with you. That is my kind of Dussehra. Have a great one!',
+            'Here is to defeating Monday mornings and every other demon in your life. Happy Dussehra!']),
+            ('Shubho Bijoya (for Bengali friends)', [
+            'Shubho Bijoya! Ma leaves today, but she leaves her blessings in every home. See you next year, Ma.',
+            'Pranam to all elders and love to everyone younger. Shubho Bijoya, with a box of sweets on the way!',
+            'The dhaak is quieter, the hearts are full. Asche bochor abar hobe! Shubho Bijoya.']),
+            ('For colleagues and customers', [
+            'Happy Dussehra from our team. May this Vijayadashami mark a winning start to every plan you have.',
+            'Wishing you and your family a blessed Dussehra and a year of steady progress.',
+            'Thank you for your trust. May your home always be full of good news. Happy Vijayadashami.']),
+            ('Dussehra WhatsApp status', [
+            'Good wins. Always. Happy Dussehra.',
+            'Let the ego burn with Ravan. Happy Vijayadashami.',
+            'Shubho Bijoya. Asche bochor abar hobe!',
+            'New victories start today. Happy Dussehra.'])],
+        'hi': [('छोटी शुभकामनाएं', [
+            'दशहरा की हार्दिक शुभकामनाएं! आपके जीवन में हमेशा अच्छाई की बुराई पर जीत हो।',
+            'आज रावण के साथ अपने ग़ुस्से, अहंकार और डर को भी जला दें। विजयादशमी की शुभकामनाएं।',
+            'प्रभु श्रीराम आपको साहस, धैर्य और सफलता दें। शुभ दशहरा।',
+            'हर छोटी-बड़ी जीत का जश्न मनाने का दिन। विजयादशमी मुबारक!',
+            'असत्य पर सत्य की जीत का पर्व आपके घर में ख़ुशियां लाए। जय श्रीराम।']),
+            ('परिवार के लिए', [
+            'मेरे परिवार को: हर साल नई जीत लाए और हमारा साथ वैसा ही बना रहे। दशहरा की शुभकामनाएं।',
+            'आप सबके साथ रावण दहन देखना वो परंपरा है जिसे मैं कभी छोड़ना नहीं चाहता। शुभ दशहरा।',
+            'हमारे घर में हमेशा सच, दया और धैर्य का साथ रहे। परिवार को विजयादशमी की शुभकामनाएं।']),
+            ('दोस्तों के लिए', [
+            'इस साल तुम्हारी लड़ाइयां कम हों और जीतें ज़्यादा। दशहरा मुबारक, दोस्त!',
+            'रामलीला, आतिशबाज़ी और तुम्हारे साथ जलेबी। यही है मेरा दशहरा। ख़ूब मज़े करो!',
+            'सोमवार की सुबह से लेकर हर मुश्किल रूपी रावण पर तुम्हारी जीत हो। हैप्पी दशहरा!']),
+            ('बंगाली दोस्तों के लिए शुभ बिजया', [
+            'शुभ बिजया! मां आज विदा हो रही हैं, पर हर घर में अपना आशीर्वाद छोड़ जाती हैं।',
+            'सभी बड़ों को प्रणाम और छोटों को ढेर सारा प्यार। शुभ बिजया, मिठाई का डिब्बा रास्ते में है!',
+            'ढाक धीमा हुआ, पर दिल भरे हुए हैं। अगले बरस फिर आना, मां। शुभ बिजया।']),
+            ('साथियों और ग्राहकों के लिए', [
+            'हमारी टीम की ओर से दशहरा की शुभकामनाएं। यह विजयादशमी आपकी हर योजना की जीत भरी शुरुआत बने।',
+            'आपको और आपके परिवार को शुभ दशहरा और लगातार तरक़्क़ी भरे साल की शुभकामनाएं।',
+            'आपके भरोसे के लिए धन्यवाद। आपके घर में हमेशा अच्छी ख़बरें आती रहें। विजयादशमी की शुभकामनाएं।']),
+            ('व्हाट्सऐप स्टेटस', [
+            'अच्छाई की जीत, हमेशा। शुभ दशहरा।',
+            'अहंकार जले रावण के साथ। विजयादशमी की शुभकामनाएं।',
+            'शुभ बिजया। अगले बरस फिर आना, मां!',
+            'नई जीत आज से शुरू। दशहरा मुबारक।'])],
+        'bn': [('ছোট্ট শুভেচ্ছা বার্তা', [
+            'শুভ বিজয়া! বড়দের প্রণাম, ছোটদের ভালোবাসা, আর সবার জন্য মিষ্টিমুখ।',
+            'মা আজ কৈলাসে ফিরছেন, রেখে যাচ্ছেন আশীর্বাদ। আসছে বছর আবার হবে! শুভ বিজয়া।',
+            'চোখে জল, মনে আনন্দ, হাতে নারকেল নাড়ু। সবাইকে বিজয়ার প্রীতি ও শুভেচ্ছা।',
+            'জীবনে সব সময় শুভর জয় হোক। শুভ বিজয়া দশমী।',
+            'সিঁদুরে রাঙা মুখ, ঢাকের শেষ বোল আর কোলাকুলি। শুভ বিজয়া।']),
+            ('বড়দের প্রণাম জানাতে', [
+            'জেঠু, জেঠিমা: বিজয়ার প্রণাম নেবেন। আপনাদের আশীর্বাদ যেন সারা বছর মাথার ওপর থাকে।',
+            'দাদু, ঠাকুমা: এবার বিজয়ায় সামনে গিয়ে প্রণাম করতে পারলাম না, তাই ফোনেই প্রণাম পাঠালাম। ভালো থেকো।',
+            'মা, বাবা: তোমাদের বিজয়ার প্রণাম। মিষ্টির প্লেট সাজিয়ে রেখো, সন্ধেবেলা সবাই আসছি।']),
+            ('পরিবার ও আত্মীয়দের জন্য', [
+            'আমার পরিবারকে: প্রতি বছর আসুক নতুন জয়, আর থাকুক সেই একই একসঙ্গে থাকা। শুভ বিজয়া।',
+            'বিজয়ার কোলাকুলি, মিষ্টি আর আড্ডা, সবকিছু তোমাদের সঙ্গে। আত্মীয়স্বজন সবাইকে শুভ বিজয়া।',
+            'সিঁদুর খেলার লাল রঙ সারা বছর তোমার জীবনে আনন্দ হয়ে থাকুক। বৌদি, দিদি, সবাইকে শুভ বিজয়া।']),
+            ('বন্ধুদের জন্য', [
+            'পুজো শেষ, মন খারাপ, তবু তুই আছিস। চল, বিজয়ার মিষ্টি খেতে যাই। শুভ বিজয়া রে!',
+            'এ বছর তোর লড়াই কম হোক আর জয় বেশি। বিজয়ার অনেক শুভেচ্ছা, বন্ধু।',
+            'বিসর্জনের নাচ, শেষ রাতের ফুচকা, আর আসছে বছরের প্ল্যান। শুভ বিজয়া!']),
+            ('সহকর্মী ও গ্রাহকদের জন্য', [
+            'আমাদের সব গ্রাহককে শুভ বিজয়া ও দশেরার শুভেচ্ছা। আপনার প্রতিটা পরিকল্পনার জয় হোক।',
+            'পুরো টিমকে বিজয়ার শুভেচ্ছা। পুজোর পরে নতুন উদ্যমে আবার একসঙ্গে এগিয়ে চলি।',
+            'আপনার ভরসার জন্য ধন্যবাদ। আপনার ঘরে সারা বছর থাকুক সুখবর। শুভ বিজয়া।']),
+            ('হোয়াটসঅ্যাপ স্ট্যাটাস', [
+            'শুভ বিজয়া। আসছে বছর আবার হবে!',
+            'মা ফিরছেন, আশীর্বাদ রইল। শুভ বিজয়া।',
+            'প্রণাম, কোলাকুলি, মিষ্টিমুখ। বিজয়ার শুভেচ্ছা।',
+            'সিঁদুর খেলা শেষ, অপেক্ষা শুরু। শুভ বিজয়া দশমী।'])],
+    },
+    money={
+        'en': '''<h2>This Vijayadashami, win the war on costly debt</h2>
+                    <p>Dussehra is about victory over what holds us back. For many families that is a credit card balance or a personal loan. A simple plan:</p>
+                    <ul>
+                        <li>List every loan with its interest rate. Pay the minimum on all, and put every spare rupee into the costliest one first, usually credit card dues and personal loans.</li>
+                        <li>See how much a part-prepayment or a shorter tenure saves in the <a href="personal-loan-emi-calculator">personal loan EMI calculator</a>.</li>
+                        <li>Thinking of a festive loan for a phone or appliance? Check the total interest in the <a href="emi-calculator-online">EMI calculator</a> before you sign.</li>
+                    </ul>''',
+        'hi': '''<h2>इस विजयादशमी, महंगे क़र्ज़ पर जीत</h2>
+                    <p>दशहरा उस पर जीत का पर्व है जो हमें पीछे रोकता है। कई परिवारों के लिए यह क्रेडिट कार्ड का बकाया या पर्सनल लोन होता है। एक आसान योजना:</p>
+                    <ul>
+                        <li>हर लोन और उसकी ब्याज दर की सूची बनाएं। सब पर न्यूनतम भुगतान करें और बची हुई हर रकम सबसे महंगे क़र्ज़ में डालें, आम तौर पर क्रेडिट कार्ड और पर्सनल लोन।</li>
+                        <li>पार्ट-प्रीपेमेंट या कम अवधि से कितनी बचत होगी, <a href="/hi/personal-loan-emi-calculator">पर्सनल लोन EMI कैलकुलेटर</a> में देखें।</li>
+                        <li>त्योहार पर फ़ोन या सामान के लिए लोन सोच रहे हैं? साइन करने से पहले <a href="/hi/emi-calculator-online">EMI कैलकुलेटर</a> में कुल ब्याज देखें।</li>
+                    </ul>''',
+        'bn': '''<h2>এই বিজয়ায় দামি ধারের বিরুদ্ধে জয়</h2>
+                    <p>বিজয়া দশমী মানে যা আমাদের পিছিয়ে রাখে তার ওপর জয়। অনেক পরিবারের কাছে সেটা ক্রেডিট কার্ডের বকেয়া বা পার্সোনাল লোন। একটা সহজ পরিকল্পনা:</p>
+                    <ul>
+                        <li>প্রতিটা লোন আর তার সুদের হারের তালিকা করুন। সবগুলোয় ন্যূনতম কিস্তি দিন, আর বাড়তি প্রতিটা টাকা আগে সবচেয়ে দামি ধারে দিন, সাধারণত ক্রেডিট কার্ড আর পার্সোনাল লোন।</li>
+                        <li>আংশিক আগাম শোধ বা কম মেয়াদে কত বাঁচবে, দেখুন <a href="/bn/personal-loan-emi-calculator">পার্সোনাল লোন EMI ক্যালকুলেটরে</a>।</li>
+                        <li>পুজোর অফারে ফোন বা জিনিসের জন্য লোন ভাবছেন? সই করার আগে <a href="/bn/emi-calculator-online">EMI ক্যালকুলেটরে</a> মোট সুদটা দেখে নিন।</li>
+                    </ul>''',
+    },
+    faqs={
+        'en': [(f'When is Dussehra in {YEAR}?', f'Dussehra (Vijayadashami) is on Saturday, 9 October {YEAR}, the day after Navratri ends. Some Bengal panjikas may mark Bijoya Dashami a day later, so check your local calendar.'),
+               ('Why is Dussehra celebrated?', 'Dussehra celebrates the victory of good over evil: Lord Rama\'s victory over Ravana, and Goddess Durga\'s victory over Mahishasura. In many towns Ramlila plays end with the burning of effigies of Ravana, Meghnad and Kumbhakarna.'),
+               ('What is Bijoya Dashami?', 'In Bengal, Dashami is the last day of Durga Puja, when the idols are immersed. Married women play sindoor khela, and families visit elders to touch their feet, embrace friends and share sweets, wishing each other "Shubho Bijoya".'),
+               ('Can I make a Dussehra card with my name?', 'Yes. Use the card maker at the top of this page: add your name, pick a wish and a design, then download or share it. It is free and made in your browser.')],
+        'hi': [(f'{YEAR} में दशहरा कब है?', f'दशहरा (विजयादशमी) शनिवार, 9 अक्टूबर {YEAR} को है, नवरात्रि ख़त्म होने के अगले दिन। कुछ पंचांगों में एक दिन का अंतर हो सकता है।'),
+               ('दशहरा क्यों मनाया जाता है?', 'दशहरा बुराई पर अच्छाई की जीत का पर्व है: भगवान राम की रावण पर विजय और मां दुर्गा की महिषासुर पर विजय। कई शहरों में रामलीला का समापन रावण, मेघनाद और कुंभकर्ण के पुतलों के दहन से होता है।'),
+               ('बिजया दशमी क्या है?', 'बंगाल में दशमी दुर्गा पूजा का आख़िरी दिन है, जब प्रतिमाओं का विसर्जन होता है। विवाहित महिलाएं सिंदूर खेला करती हैं, और लोग बड़ों के पैर छूकर, गले मिलकर और मिठाई बांटकर "शुभ बिजया" कहते हैं।'),
+               ('क्या अपने नाम के साथ दशहरा कार्ड बना सकते हैं?', 'हां। इस पेज के ऊपर कार्ड मेकर में अपना नाम जोड़ें, शुभकामना और डिज़ाइन चुनें, फिर डाउनलोड या शेयर करें। यह मुफ़्त है और आपके ब्राउज़र में ही बनता है।')],
+        'bn': [(f'{YEAR} সালে বিজয়া দশমী কবে?', f'বিজয়া দশমী (দশেরা) শনিবার, 9 অক্টোবর {YEAR}। কিছু পঞ্জিকায় এক দিন পরে হতে পারে, তাই স্থানীয় পঞ্জিকা দেখে নিন।'),
+               ('বিজয়া দশমীতে কী হয়?', 'দশমী দুর্গাপূজার শেষ দিন। দর্পণ বিসর্জনের পর বিবাহিত মহিলারা মাকে বরণ করে সিঁদুর খেলেন, তারপর প্রতিমা বিসর্জন। এরপর বড়দের প্রণাম, সমবয়সীদের সঙ্গে কোলাকুলি আর মিষ্টিমুখ, সঙ্গে "শুভ বিজয়া"।'),
+               ('দশেরা কেন পালন করা হয়?', 'দশেরা অশুভের ওপর শুভের জয়ের উৎসব: রামচন্দ্রের রাবণ বধ আর দেবী দুর্গার মহিষাসুর বধ। উত্তর ভারতের অনেক জায়গায় রামলীলার শেষে রাবণের কুশপুতুল পোড়ানো হয়।'),
+               ('নিজের নাম দিয়ে শুভ বিজয়ার কার্ড বানানো যায়?', 'হ্যাঁ। এই পাতার ওপরের কার্ড মেকারে নিজের নাম লিখুন, শুভেচ্ছা আর ডিজাইন বাছুন, তারপর ডাউনলোড বা শেয়ার করুন। বিনামূল্যে, আপনার ব্রাউজারেই তৈরি হয়।')],
+    })
+
+O['karva-chauth'] = dict(
+    slug='karva-chauth-wishes', motif='moon', iso=f'{YEAR}-10-18',
+    palettes=[['#7f1d1d', '#be123c', '#ffffff', '#fde68a'], ['#831843', '#db2777', '#ffffff', '#fef3c7'], ['#1e1b4b', '#6d28d9', '#ffffff', '#fcd34d']],
+    name=('Karva Chauth', 'करवा चौथ', 'করওয়া চৌথ'),
+    card=('Happy Karva Chauth', 'करवा चौथ की हार्दिक शुभकामनाएं', 'করওয়া চৌথের শুভেচ্ছা'),
+    h1=('Karva Chauth Wishes', 'करवा चौथ की शुभकामनाएं', 'করওয়া চৌথের শুভেচ্ছা'),
+    date=(f'Monday, 18 October {YEAR} (some calendars give 19 October; moonrise time varies by city)',
+          f'सोमवार, 18 अक्टूबर {YEAR} (कुछ पंचांगों में 19 अक्टूबर; चांद निकलने का समय शहर के हिसाब से अलग)',
+          f'সোমবার, 18 অক্টোবর {YEAR} (কিছু পঞ্জিকায় 19 অক্টোবর; চাঁদ ওঠার সময় শহরভেদে আলাদা)'),
+    sections={
+        'en': [('Short Karva Chauth wishes', [
+            'Happy Karva Chauth! May the moon bless your love with a lifetime of togetherness.',
+            'A day of faith, a night of moonlight and a bond that grows stronger every year. Happy Karva Chauth.',
+            'May your fast be easy and your love story long and happy. Happy Karva Chauth.',
+            'Sargi at dawn, the moon at night and love all day. Wishing you a beautiful Karva Chauth.',
+            'May the moon rise early for you tonight! Happy Karva Chauth.']),
+            ('For your wife', [
+            'You keep a fast for me, and I promise to keep my word to you every single day. Happy Karva Chauth.',
+            'Of all the moons I see tonight, the brightest one is sitting next to me. Happy Karva Chauth, my love.',
+            'This year I am fasting with you. We are a team, today and always. Happy Karva Chauth.']),
+            ('For your husband', [
+            'Through every season, you have stood by me. Happy Karva Chauth to my partner in everything.',
+            'Tonight the moon and you, both in my sieve. Happy Karva Chauth, jaan.',
+            'May we keep laughing, planning and growing old together. Happy Karva Chauth.']),
+            ('For newly married couples', [
+            'Congratulations on your first Karva Chauth! May this be the first of many, many happy years together.',
+            'First sargi, first fast, first moonrise together. Wishing the newlyweds a lovely Karva Chauth.']),
+            ('For friends, sisters and colleagues', [
+            'To every woman keeping the fast today: may your day pass gently and your evening glow. Happy Karva Chauth.',
+            'Didi, your mehndi looks lovely and so does your smile. Happy Karva Chauth!',
+            'Wishing you and your partner health, happiness and a long life together. Happy Karva Chauth.']),
+            ('Karva Chauth WhatsApp status', [
+            'Waiting for the moon, grateful for my sun. Happy Karva Chauth.',
+            'Mehndi, moonlight and a lifetime of love.',
+            'Two hearts, one moon. Happy Karva Chauth.',
+            'Chand nikla? Happy Karva Chauth!'])],
+        'hi': [('छोटी शुभकामनाएं', [
+            'करवा चौथ की हार्दिक शुभकामनाएं! चांद आपके प्यार को उम्र भर के साथ का आशीर्वाद दे।',
+            'आस्था का दिन, चांदनी की रात और हर साल गहराता रिश्ता। करवा चौथ की शुभकामनाएं।',
+            'आपका व्रत आसानी से पूरा हो और आपकी जोड़ी सदा सलामत रहे। करवा चौथ मुबारक।',
+            'भोर में सरगी, रात में चांद और दिन भर प्यार। आपको सुंदर करवा चौथ की शुभकामनाएं।',
+            'आज चांद आपके लिए जल्दी निकले! करवा चौथ की शुभकामनाएं।']),
+            ('पत्नी के लिए', [
+            'तुम मेरे लिए व्रत रखती हो, और मैं वादा करता हूं कि हर दिन तुम्हारा साथ निभाऊंगा। करवा चौथ मुबारक।',
+            'आज रात कितने भी चांद दिखें, सबसे ख़ूबसूरत चांद तो मेरे पास बैठा है। करवा चौथ की शुभकामनाएं।',
+            'इस बार मैं भी तुम्हारे साथ व्रत रख रहा हूं। हम एक टीम हैं, आज भी और हमेशा। हैप्पी करवा चौथ।']),
+            ('पति के लिए', [
+            'हर मौसम में तुम मेरे साथ खड़े रहे। मेरे हमसफ़र को करवा चौथ की शुभकामनाएं।',
+            'आज छलनी में चांद भी और तुम भी। करवा चौथ मुबारक, जान।',
+            'हम यूं ही हंसते रहें, योजनाएं बनाते रहें और साथ-साथ बूढ़े हों। करवा चौथ की शुभकामनाएं।']),
+            ('नवविवाहित जोड़ों के लिए', [
+            'पहले करवा चौथ की बधाई! यह साथ के बहुत सारे ख़ुशहाल सालों की शुरुआत हो।',
+            'पहली सरगी, पहला व्रत, साथ में पहला चांद। नए जोड़े को करवा चौथ की ढेरों शुभकामनाएं।']),
+            ('सहेलियों, बहनों और साथियों के लिए', [
+            'आज व्रत रखने वाली हर महिला को: आपका दिन आराम से कटे और शाम रोशन हो। करवा चौथ की शुभकामनाएं।',
+            'दीदी, मेहंदी भी कमाल की है और मुस्कान भी। हैप्पी करवा चौथ!',
+            'आपको और आपके जीवनसाथी को अच्छी सेहत, ख़ुशी और लंबे साथ की शुभकामनाएं। करवा चौथ मुबारक।']),
+            ('व्हाट्सऐप स्टेटस', [
+            'चांद का इंतज़ार, अपने चांद से प्यार। करवा चौथ मुबारक।',
+            'मेहंदी, चांदनी और उम्र भर का साथ।',
+            'दो दिल, एक चांद। करवा चौथ की शुभकामनाएं।',
+            'चांद निकला क्या? हैप्पी करवा चौथ!'])],
+        'bn': [('ছোট্ট শুভেচ্ছা বার্তা', [
+            'করওয়া চৌথের শুভেচ্ছা! চাঁদ তোমাদের ভালোবাসাকে আশীর্বাদ করুক সারা জীবনের সঙ্গে।',
+            'বিশ্বাসের দিন, জ্যোৎস্নার রাত আর প্রতি বছর আরও গভীর হওয়া সম্পর্ক। করওয়া চৌথের শুভেচ্ছা।',
+            'তোমার উপোস সহজে কাটুক, আর তোমাদের জুটি চিরকাল ভালো থাকুক। শুভ করওয়া চৌথ।',
+            'ভোরে সরগি, রাতে চাঁদ আর সারা দিন ভালোবাসা। করওয়া চৌথ সুন্দর কাটুক।',
+            'আজ চাঁদ যেন তোমার জন্য তাড়াতাড়ি ওঠে! করওয়া চৌথের শুভেচ্ছা।']),
+            ('স্ত্রীর জন্য', [
+            'তুমি আমার জন্য উপোস করো, আর আমি কথা দিচ্ছি প্রতিদিন তোমার পাশে থাকব। করওয়া চৌথের শুভেচ্ছা।',
+            'আজ রাতে যত চাঁদই দেখি, সবচেয়ে সুন্দরটা আমার পাশেই বসে আছে। শুভ করওয়া চৌথ।',
+            'এবার আমিও তোমার সঙ্গে উপোস করছি। আমরা এক টিম, আজও, চিরকাল।']),
+            ('স্বামীর জন্য', [
+            'সব ঋতুতে তুমি আমার পাশে থেকেছ। আমার জীবনসঙ্গীকে করওয়া চৌথের শুভেচ্ছা।',
+            'আজ ছাঁকনিতে চাঁদও আছে, তুমিও আছ। শুভ করওয়া চৌথ।',
+            'এভাবেই হাসি, পরিকল্পনা আর একসঙ্গে বুড়ো হওয়া চলুক। করওয়া চৌথের শুভেচ্ছা।']),
+            ('নবদম্পতিদের জন্য', [
+            'প্রথম করওয়া চৌথের অভিনন্দন! এটা হোক একসঙ্গে অনেক অনেক সুখের বছরের শুরু।',
+            'প্রথম সরগি, প্রথম উপোস, একসঙ্গে প্রথম চাঁদ দেখা। নবদম্পতিকে করওয়া চৌথের শুভেচ্ছা।']),
+            ('বন্ধু, দিদি ও সহকর্মীদের জন্য', [
+            'আজ যাঁরা উপোস রাখছেন, সবার দিন শান্তিতে কাটুক আর সন্ধে হোক আলোয় ভরা। করওয়া চৌথের শুভেচ্ছা।',
+            'দিদি, মেহেন্দিটা দারুণ হয়েছে, হাসিটাও। শুভ করওয়া চৌথ!',
+            'তোমাকে আর তোমার জীবনসঙ্গীকে সুস্বাস্থ্য, আনন্দ আর দীর্ঘ সঙ্গের শুভেচ্ছা।']),
+            ('হোয়াটসঅ্যাপ স্ট্যাটাস', [
+            'চাঁদের অপেক্ষা, নিজের চাঁদের প্রতি ভালোবাসা। শুভ করওয়া চৌথ।',
+            'মেহেন্দি, জ্যোৎস্না আর সারা জীবনের সঙ্গ।',
+            'দুটো মন, একটা চাঁদ। করওয়া চৌথের শুভেচ্ছা।',
+            'চাঁদ উঠল? শুভ করওয়া চৌথ!'])],
+    },
+    money={
+        'en': '''<h2>Protect the one you pray for: plan together</h2>
+                    <p>Karva Chauth is a prayer for a partner's long life. The practical side of that prayer is making sure the family is safe whatever happens. Sit down together this week:</p>
+                    <ul>
+                        <li>Check that the earning members have enough term life insurance to cover loans and a few years of household expenses. Compare plans from several insurers; pure term cover usually costs far less than plans that mix insurance and investment.</li>
+                        <li>Both partners should know every account, policy, loan and password location. Keep it in one place in the <a href="money-hub">family money app</a>.</li>
+                        <li>Plan retirement as a couple. The <a href="retirement-calculator">retirement calculator</a> shows how much you need to save each month.</li>
+                        <li>Make each other the nominee where it makes sense, and update it after marriage.</li>
+                    </ul>''',
+        'hi': '''<h2>जिसके लिए व्रत, उसकी सुरक्षा भी: मिलकर योजना बनाएं</h2>
+                    <p>करवा चौथ जीवनसाथी की लंबी उम्र की प्रार्थना है। इस प्रार्थना का व्यावहारिक पहलू है कि कुछ भी हो, परिवार सुरक्षित रहे। इस हफ़्ते साथ बैठकर ये काम करें:</p>
+                    <ul>
+                        <li>देखें कि कमाने वाले सदस्यों के पास इतना टर्म लाइफ़ इंश्योरेंस है कि लोन और कुछ साल का घर ख़र्च निकल जाए। कई कंपनियों के प्लान की तुलना करें; सिर्फ़ टर्म कवर आम तौर पर बीमा और निवेश मिले प्लान से काफ़ी सस्ता होता है।</li>
+                        <li>दोनों को हर खाते, पॉलिसी, लोन और ज़रूरी काग़ज़ों की जानकारी हो। सब कुछ <a href="/hi/money-hub">फ़ैमिली मनी ऐप</a> में एक जगह रखें।</li>
+                        <li>रिटायरमेंट की योजना साथ में बनाएं। <a href="/hi/retirement-calculator">रिटायरमेंट कैलकुलेटर</a> बताएगा हर महीने कितना बचाना है।</li>
+                        <li>जहां ठीक लगे, एक-दूसरे को नॉमिनी बनाएं, और शादी के बाद नॉमिनी अपडेट करें।</li>
+                    </ul>''',
+        'bn': '''<h2>যাঁর জন্য প্রার্থনা, তাঁর সুরক্ষাও: একসঙ্গে পরিকল্পনা করুন</h2>
+                    <p>করওয়া চৌথ জীবনসঙ্গীর দীর্ঘ জীবনের প্রার্থনা। সেই প্রার্থনার বাস্তব দিক হল, যা-ই ঘটুক, পরিবার যেন সুরক্ষিত থাকে। এই সপ্তাহে একসঙ্গে বসে এগুলো করুন:</p>
+                    <ul>
+                        <li>উপার্জনকারী সদস্যদের এমন টার্ম লাইফ ইনস্যুরেন্স আছে কি না দেখুন যাতে লোন আর কয়েক বছরের সংসার খরচ মেটে। কয়েকটা কোম্পানির প্ল্যান তুলনা করুন; শুধু টার্ম কভার সাধারণত বিমা আর বিনিয়োগ মেশানো প্ল্যানের চেয়ে অনেক সস্তা।</li>
+                        <li>দুজনেরই প্রতিটা অ্যাকাউন্ট, পলিসি, লোন আর দরকারি কাগজের খোঁজ জানা থাকুক। সব এক জায়গায় রাখুন <a href="/bn/money-hub">ফ্যামিলি মানি অ্যাপে</a>।</li>
+                        <li>অবসরের পরিকল্পনা একসঙ্গে করুন। <a href="/bn/retirement-calculator">অবসর ক্যালকুলেটর</a> দেখাবে প্রতি মাসে কত জমাতে হবে।</li>
+                        <li>যেখানে ঠিক মনে হয়, একে অপরকে নমিনি করুন, আর বিয়ের পরে নমিনি আপডেট করুন।</li>
+                    </ul>''',
+    },
+    faqs={
+        'en': [(f'When is Karva Chauth in {YEAR}?', f'Karva Chauth is on Monday, 18 October {YEAR}, on the fourth day (Chaturthi) after the full moon in the month of Kartik. Some calendars list 19 October; moonrise time differs from city to city.'),
+               ('How is Karva Chauth observed?', 'Married women, mainly in North India, fast from sunrise until the moon rises. Many eat sargi before dawn, often prepared by the mother-in-law, gather in the evening for the katha and puja, and break the fast after seeing the moon, often through a sieve, and then their husband\'s face. Today many husbands fast too.'),
+               ('Can I make a Karva Chauth card with my name?', 'Yes. Use the card maker at the top of this page: add your name, pick a wish and a design, then download or share it. It is free and made in your browser.')],
+        'hi': [(f'{YEAR} में करवा चौथ कब है?', f'करवा चौथ सोमवार, 18 अक्टूबर {YEAR} को है, कार्तिक मास की पूर्णिमा के बाद चतुर्थी को। कुछ पंचांगों में 19 अक्टूबर दिया है; चांद निकलने का समय हर शहर में अलग होता है।'),
+               ('करवा चौथ कैसे मनाते हैं?', 'विवाहित महिलाएं, ख़ासकर उत्तर भारत में, सूर्योदय से चांद निकलने तक व्रत रखती हैं। भोर से पहले सरगी खाई जाती है, जो अक्सर सास देती हैं। शाम को कथा और पूजा होती है, और चांद को, अक्सर छलनी से, देखकर और फिर पति का चेहरा देखकर व्रत खोला जाता है। आजकल कई पति भी व्रत रखते हैं।'),
+               ('क्या अपने नाम के साथ करवा चौथ कार्ड बना सकते हैं?', 'हां। इस पेज के ऊपर कार्ड मेकर में अपना नाम जोड़ें, शुभकामना और डिज़ाइन चुनें, फिर डाउनलोड या शेयर करें। यह मुफ़्त है और आपके ब्राउज़र में ही बनता है।')],
+        'bn': [(f'{YEAR} সালে করওয়া চৌথ কবে?', f'করওয়া চৌথ সোমবার, 18 অক্টোবর {YEAR}, কার্তিক মাসের পূর্ণিমার পরের চতুর্থীতে। কিছু পঞ্জিকায় 19 অক্টোবর দেওয়া আছে; চাঁদ ওঠার সময় শহরভেদে আলাদা।'),
+               ('করওয়া চৌথ কীভাবে পালন করা হয়?', 'মূলত উত্তর ভারতের বিবাহিত মহিলারা সূর্যোদয় থেকে চাঁদ ওঠা পর্যন্ত উপোস রাখেন। ভোরের আগে সরগি খাওয়া হয়, যা অনেক সময় শাশুড়ি দেন। সন্ধ্যায় কথা আর পুজো হয়, তারপর ছাঁকনি দিয়ে চাঁদ আর স্বামীর মুখ দেখে উপোস ভাঙা হয়। এখন অনেক স্বামীও উপোস রাখেন।'),
+               ('নিজের নাম দিয়ে করওয়া চৌথের কার্ড বানানো যায়?', 'হ্যাঁ। এই পাতার ওপরের কার্ড মেকারে নিজের নাম লিখুন, শুভেচ্ছা আর ডিজাইন বাছুন, তারপর ডাউনলোড বা শেয়ার করুন। বিনামূল্যে, আপনার ব্রাউজারেই তৈরি হয়।')],
+    })
