@@ -8,7 +8,7 @@
     var cv = document.getElementById('wcCanvas'), ctx = cv.getContext('2d');
     var $ = function (id) { return document.getElementById(id); };
     var FONT = '"Noto Sans Devanagari","Noto Sans Bengali","Nirmala UI","Mukta","Hind",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif';
-    var state = { wish: 0, design: 0, tall: false, name: '', to: '' };
+    var state = { wish: 0, design: 0, tall: false, name: '', to: '', style: 0, photo: null, logo: null };
     function clean(v) { return String(v || '').replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, 40); }
     var Q = new URLSearchParams(location.search), qTo = clean(Q.get('to')), qFrom = clean(Q.get('from')), qW = parseInt(Q.get('w'), 10);
     if (qTo || qFrom) {
@@ -39,6 +39,8 @@
         }
         return { lines: wrap(text, maxW, min, weight), size: min };
     }
+
+    function rr(x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
 
     function kite(x, y, s, col, rot) {
         ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
@@ -128,11 +130,27 @@
     function draw() {
         var W = 1080, H = state.tall ? 1920 : 1080, P = C.palettes[state.design];
         cv.width = W; cv.height = H;
+        var light = state.style === 1;
         var g = ctx.createLinearGradient(0, 0, W * 0.3, H); g.addColorStop(0, P[0]); g.addColorStop(1, P[1]);
         ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-        motif(W, H, P);
-        var pad = 70, top = state.tall ? H * 0.3 : H * 0.3, foot = 150;
-        ctx.fillStyle = P[2]; ctx.textBaseline = 'top';
+        if (light) { ctx.fillStyle = '#fffaf2'; rr(34, 34, W - 68, H - 68 - 150, 36); ctx.fill(); }
+        ctx.save(); if (light) { ctx.beginPath(); rr(34, 34, W - 68, H - 68 - 150, 36); ctx.clip(); }
+        ctx.globalAlpha = state.photo ? 0.35 : 1; motif(W, H, light ? [P[0], P[1], P[0], P[0]] : P); ctx.globalAlpha = 1; ctx.restore();
+        if (state.photo) {
+            var pr = state.tall ? 190 : 125, px = W / 2, py = state.tall ? H * 0.17 : H * 0.15, im = state.photo;
+            var sc = Math.max(pr * 2 / im.width, pr * 2 / im.height);
+            ctx.save(); ctx.beginPath(); ctx.arc(px, py, pr, 0, 7); ctx.clip();
+            ctx.drawImage(im, px - im.width * sc / 2, py - im.height * sc / 2, im.width * sc, im.height * sc); ctx.restore();
+            ctx.lineWidth = 10; ctx.strokeStyle = light ? P[0] : '#ffffff'; ctx.beginPath(); ctx.arc(px, py, pr, 0, 7); ctx.stroke();
+        }
+        if (state.logo) {
+            var lg = state.logo, ls = 130 / Math.max(lg.width, lg.height), lw = lg.width * ls, lh = lg.height * ls;
+            ctx.fillStyle = '#ffffff'; rr(56, 56, lw + 28, lh + 28, 18); ctx.fill();
+            ctx.drawImage(lg, 70, 70, lw, lh);
+        }
+        var pad = light ? 90 : 70, top = state.tall ? H * 0.3 : H * 0.3, foot = 150;
+        ctx.fillStyle = light ? P[0] : P[2]; ctx.textBaseline = 'top';
+        if (state.photo) top = state.tall ? H * 0.3 : H * 0.34;
         if (state.to) { ctx.font = '600 42px ' + FONT; ctx.globalAlpha = 0.92; ctx.fillText((C.labels.forName || 'For {to}').replace('{to}', state.to), pad, top - 78); ctx.globalAlpha = 1; }
         var t = fit(C.title, W - pad * 2, H * 0.22, 104, 60, 800, 1.15), y = top;
         ctx.font = '800 ' + t.size + 'px ' + FONT;
@@ -140,12 +158,12 @@
         y += 30;
         var room = H - foot - 70 - y - (state.name ? 80 : 0);
         var w = fit(C.wishes[state.wish], W - pad * 2, room, 52, 30, 500, 1.4);
-        ctx.font = '500 ' + w.size + 'px ' + FONT; ctx.globalAlpha = 0.95;
+        ctx.font = '500 ' + w.size + 'px ' + FONT; ctx.globalAlpha = 0.95; if (light) ctx.fillStyle = '#1f2937';
         w.lines.forEach(function (l) { ctx.fillText(l, pad, y); y += w.size * 1.4; });
         ctx.globalAlpha = 1;
-        if (state.name) { ctx.font = '700 44px ' + FONT; ctx.fillText('— ' + state.name, pad, y + 26); }
-        ctx.fillStyle = 'rgba(0,0,0,.22)'; ctx.fillRect(0, H - foot, W, foot);
-        ctx.fillStyle = '#ffffff'; ctx.textBaseline = 'middle';
+        if (state.name) { ctx.font = '700 44px ' + FONT; if (light) ctx.fillStyle = P[0]; ctx.fillText('— ' + state.name, pad, y + 26); }
+        ctx.fillStyle = light ? 'rgba(0,0,0,.12)' : 'rgba(0,0,0,.22)'; ctx.fillRect(0, H - foot, W, foot);
+        ctx.fillStyle = '#ffffff'; ctx.textBaseline = 'middle'; pad = 70;
         ctx.font = '800 46px ' + FONT; ctx.fillText('Nivesguru', pad, H - foot / 2 - 18);
         ctx.font = '400 28px ' + FONT; ctx.globalAlpha = 0.9; ctx.fillText(C.tagline, pad, H - foot / 2 + 26);
         ctx.globalAlpha = 1;
@@ -189,6 +207,54 @@
         if (dd >= 0 && dd <= 400) { cd.textContent = dd === 0 ? C.labels.today : dd === 1 ? C.labels.tomorrow : C.labels.inDays.replace('{n}', dd); cd.hidden = false; }
     }
     $('wcTall').addEventListener('change', function () { state.tall = this.checked; draw(); });
+    var sBox = $('wcStyles');
+    function markS() { if (sBox) [].forEach.call(sBox.children, function (b, i) { b.setAttribute('aria-pressed', i === state.style ? 'true' : 'false'); }); }
+    if (sBox) sBox.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; state.style = +b.dataset.s; markS(); draw(); track('wish_card_style', { occasion: C.slug, style: state.style }); });
+    markS();
+    // Photo and logo stay in this browser: read with FileReader, drawn on the canvas, never uploaded.
+    function pick(id, key, ev) {
+        var inp = $(id); if (!inp) return;
+        inp.addEventListener('change', function () {
+            var fl = inp.files && inp.files[0]; if (!fl || !/^image\//.test(fl.type)) return;
+            var url = URL.createObjectURL(fl), im = new Image();
+            im.onload = function () { state[key] = im; draw(); var rm = $(id + 'X'); if (rm) rm.hidden = false; track(ev, { occasion: C.slug }); };
+            im.src = url;
+        });
+        var rm = $(id + 'X'); if (rm) rm.addEventListener('click', function () { state[key] = null; inp.value = ''; rm.hidden = true; draw(); });
+    }
+    pick('wcPhoto', 'photo', 'wish_card_photo'); pick('wcLogo', 'logo', 'wish_card_logo');
+    // Animated card: a 5-second video recorded from the canvas (MP4 where the browser can, else WebM).
+    var vb = $('wcVideo'), mime = '';
+    if (vb && window.MediaRecorder && cv.captureStream) {
+        ['video/mp4;codecs=avc1', 'video/mp4', 'video/webm;codecs=vp9', 'video/webm'].some(function (m) { if (MediaRecorder.isTypeSupported(m)) { mime = m; return true; } });
+        if (mime) vb.hidden = false;
+    }
+    if (vb) vb.addEventListener('click', function () {
+        if (vb.disabled) return; vb.disabled = true; var lbl = vb.querySelector('span'), old = lbl.textContent; lbl.textContent = C.labels.recording;
+        draw(); var snap = document.createElement('canvas'); snap.width = cv.width; snap.height = cv.height; snap.getContext('2d').drawImage(cv, 0, 0);
+        var W = cv.width, H = cv.height, P = C.palettes[state.design], parts = [];
+        for (var k = 0; k < 40; k++) parts.push({ x: Math.random() * W, y: H * (0.2 + Math.random() * 0.8), r: 4 + Math.random() * 10, v: 1 + Math.random() * 2.5, a: Math.random() * 6 });
+        var st = cv.captureStream(30), rec = new MediaRecorder(st, { mimeType: mime, videoBitsPerSecond: 4e6 }), chunks = [], t0 = performance.now(), D = 5000;
+        rec.ondataavailable = function (e) { if (e.data.size) chunks.push(e.data); };
+        rec.onstop = function () {
+            draw(); vb.disabled = false; lbl.textContent = old;
+            var ext = mime.indexOf('mp4') > -1 ? 'mp4' : 'webm', bl = new Blob(chunks, { type: mime.split(';')[0] }), name = fileName().replace(/\.png$/, '.' + ext), fv;
+            try { fv = new File([bl], name, { type: bl.type }); } catch (e) { }
+            if (fv && navigator.canShare && navigator.canShare({ files: [fv] })) navigator.share({ files: [fv], text: C.wishes[state.wish] }).catch(function () { });
+            else { var a = document.createElement('a'); a.href = URL.createObjectURL(bl); a.download = name; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 2000); }
+            track('wish_card_video', { occasion: C.slug, format: ext });
+        };
+        rec.start();
+        (function frame(now) {
+            var t = Math.min(1, (now - t0) / D), e = Math.min(1, t / 0.3), ease = 1 - Math.pow(1 - e, 3);
+            var g = ctx.createLinearGradient(0, 0, W * 0.3, H); g.addColorStop(0, P[0]); g.addColorStop(1, P[1]); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+            ctx.save(); ctx.globalAlpha = ease; ctx.translate(0, (1 - ease) * 60); ctx.drawImage(snap, 0, 0); ctx.restore();
+            ctx.fillStyle = P[3];
+            parts.forEach(function (q) { var yy = (q.y - (now - t0) * q.v * 0.06) % H; if (yy < 0) yy += H; ctx.globalAlpha = 0.35 + 0.35 * Math.sin(q.a + (now - t0) / 300); ctx.beginPath(); ctx.arc(q.x, yy, q.r, 0, 7); ctx.fill(); });
+            ctx.globalAlpha = 1;
+            if (t < 1) requestAnimationFrame(frame); else { ctx.drawImage(snap, 0, 0); setTimeout(function () { rec.stop(); }, 120); }
+        })(t0);
+    });
     $('wcDown').addEventListener('click', function () {
         blob(function (b) { var a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = fileName(); document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1500); });
         track('wish_card_download', { occasion: C.slug, design: state.design, tall: state.tall });
