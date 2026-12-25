@@ -164,8 +164,10 @@
         blob(function (b) { var a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = fileName(); document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1500); });
         track('wish_card_download', { occasion: C.slug, design: state.design, tall: state.tall });
     });
+    // Shared links carry UTM tags so GA4 can attribute visits from the share loop (canonical URLs stay clean).
+    function link(src, med) { return 'https://nivesguru.in/' + C.path + '?utm_source=' + src + '&utm_medium=' + med + '&utm_campaign=' + C.slug; }
     $('wcShare').addEventListener('click', function () {
-        var text = C.wishes[state.wish] + (state.name ? ' — ' + state.name : '') + '\n' + C.shareLine + ' https://nivesguru.in/' + C.path;
+        var text = C.wishes[state.wish] + (state.name ? ' — ' + state.name : '') + '\n' + C.shareLine + ' ' + link('share', 'wish_card');
         blob(function (b) {
             var f; try { f = new File([b], fileName(), { type: 'image/png' }); } catch (e) { }
             if (f && navigator.canShare && navigator.canShare({ files: [f] })) {
@@ -185,7 +187,7 @@
         if (b.classList.contains('ng-copy')) {
             var lb = b.querySelector('.ng-bl') || b;
             var done = function () { var o = lb.textContent; lb.textContent = C.labels.copied; b.classList.add('is-done'); setTimeout(function () { lb.textContent = o; b.classList.remove('is-done'); }, 1500); };
-            if (navigator.clipboard) navigator.clipboard.writeText(txt + '\nhttps://nivesguru.in/' + C.path).then(done, function () { });
+            if (navigator.clipboard) navigator.clipboard.writeText(txt + '\n' + link('copy', 'wish_text')).then(done, function () { });
             track('wish_copy', { occasion: C.slug });
         } else {
             var i = C.wishes.indexOf(txt);
