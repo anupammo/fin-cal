@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:বুদ্ধপূর্ণিমার শুভেচ্
+ ছা
+BEGIN:VEVENT
+UID:buddha-purnima-wishes-2027-05-20-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:বুদ্ধপূর্ণিমা
+DESCRIPTION:বৃহস্পতিবার\, 20 মে 2027 (বৈশ
+ াখী পূর্ণিমা\; ভারতের বাইরের
+  কিছু ক্যালেন্ডারে 19 মে)\nবুদ
+ ্ধপূর্ণিমার শুভেচ্ছা: https://nivesg
+ uru.in/bn/buddha-purnima-wishes
+URL:https://nivesguru.in/bn/buddha-purnima-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বুদ্ধপূর্ণিমা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

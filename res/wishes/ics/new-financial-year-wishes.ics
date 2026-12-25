@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:New Financial Year Wishes
+BEGIN:VEVENT
+UID:new-financial-year-wishes-2027-04-01-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:New Financial Year
+DESCRIPTION:Thursday\, 1 April 2027: start of FY 2027-28 in India (runs to
+  31 March 2028)\nNew Financial Year Wishes: https://nivesguru.in/new-finan
+ cial-year-wishes
+URL:https://nivesguru.in/new-financial-year-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New Financial Year
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

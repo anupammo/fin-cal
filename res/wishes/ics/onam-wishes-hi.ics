@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ओणम की शुभकामनाएं
+BEGIN:VEVENT
+UID:onam-wishes-2027-09-12-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:ओणम
+DESCRIPTION:रविवार\, 12 सितंबर 2027 (तिरु
+ वोणम\, मुख्य दिन\; उत्सव लगभग 
+ दस दिन पहले अत्तम से शुरू हो
+ ता है)\nओणम की शुभकामनाएं: https://n
+ ivesguru.in/hi/onam-wishes
+URL:https://nivesguru.in/hi/onam-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ओणम
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

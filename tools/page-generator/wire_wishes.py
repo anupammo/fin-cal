@@ -49,6 +49,11 @@ s = s[:m.end()] + new + s[m.end():]; wr('src/llms.njk', s)
 s = rd('assets/js/theme.js')
 s = re.sub(r"        \['[^']*', '(?:wishes|[a-z0-9-]+-wishes)', 'Wishes', '[^']*'\],\n", '', s)
 KW = {  # extra search words people type (Hindi/Bengali names in Latin letters)
+    'pongal-wishes': 'thai pongal bhogi mattu pongal tamil harvest', 'valentines-day-wishes': 'valentine 14 february love propose day',
+    'easter-wishes': 'happy easter sunday good friday', 'new-financial-year-wishes': 'new financial year fy 1 april business new year',
+    'bohag-bihu-wishes': 'rongali bihu assamese new year xubhessa', 'buddha-purnima-wishes': 'buddha jayanti vesak vesak day',
+    'jamai-shashthi-wishes': 'jamai sasthi shashti jamai babu son in law', 'onam-wishes': 'thiruvonam onashamsakal kerala sadya',
+    'lakshmi-puja-wishes': 'kojagari lokkhi puja laxmi puja bengali', 'guru-nanak-jayanti-wishes': 'gurpurab prakash parv guru nanak dev',
     'christmas-wishes': 'xmas merry christmas bada din 25 december', 'new-year-wishes': 'happy new year naya saal 1 january resolution',
     'lohri-wishes': 'lohri punjabi', 'netaji-jayanti-wishes': 'subhas chandra bose parakram diwas 23 january',
     'national-girl-child-day-wishes': 'girl child day beti 24 january', 'makar-sankranti-wishes': 'pongal uttarayan poush sankranti til gud',

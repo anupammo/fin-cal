@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Easter Wishes
+BEGIN:VEVENT
+UID:easter-wishes-2027-03-28-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter
+DESCRIPTION:Sunday\, 28 March 2027 (Western churches\; Good Friday is on 2
+ 6 March\; Orthodox Easter is on 2 May 2027)\nEaster Wishes: https://nivesg
+ uru.in/easter-wishes
+URL:https://nivesguru.in/easter-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Easter
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

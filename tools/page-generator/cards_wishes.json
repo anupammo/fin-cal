@@ -48,6 +48,18 @@
 "out": "res/wishes/makar-sankranti-wishes-bn.webp"
 },
 {
+"url": "/pongal-wishes",
+"out": "res/wishes/pongal-wishes.webp"
+},
+{
+"url": "/hi/pongal-wishes",
+"out": "res/wishes/pongal-wishes-hi.webp"
+},
+{
+"url": "/bn/pongal-wishes",
+"out": "res/wishes/pongal-wishes-bn.webp"
+},
+{
 "url": "/netaji-jayanti-wishes",
 "out": "res/wishes/netaji-jayanti-wishes.webp"
 },
@@ -94,6 +106,18 @@
 {
 "url": "/bn/saraswati-puja-wishes",
 "out": "res/wishes/saraswati-puja-wishes-bn.webp"
+},
+{
+"url": "/valentines-day-wishes",
+"out": "res/wishes/valentines-day-wishes.webp"
+},
+{
+"url": "/hi/valentines-day-wishes",
+"out": "res/wishes/valentines-day-wishes-hi.webp"
+},
+{
+"url": "/bn/valentines-day-wishes",
+"out": "res/wishes/valentines-day-wishes-bn.webp"
 },
 {
 "url": "/maha-shivratri-wishes",
@@ -144,6 +168,30 @@
 "out": "res/wishes/holi-wishes-bn.webp"
 },
 {
+"url": "/easter-wishes",
+"out": "res/wishes/easter-wishes.webp"
+},
+{
+"url": "/hi/easter-wishes",
+"out": "res/wishes/easter-wishes-hi.webp"
+},
+{
+"url": "/bn/easter-wishes",
+"out": "res/wishes/easter-wishes-bn.webp"
+},
+{
+"url": "/new-financial-year-wishes",
+"out": "res/wishes/new-financial-year-wishes.webp"
+},
+{
+"url": "/hi/new-financial-year-wishes",
+"out": "res/wishes/new-financial-year-wishes-hi.webp"
+},
+{
+"url": "/bn/new-financial-year-wishes",
+"out": "res/wishes/new-financial-year-wishes-bn.webp"
+},
+{
 "url": "/chaitra-navratri-wishes",
 "out": "res/wishes/chaitra-navratri-wishes.webp"
 },
@@ -178,6 +226,18 @@
 {
 "url": "/bn/ambedkar-jayanti-wishes",
 "out": "res/wishes/ambedkar-jayanti-wishes-bn.webp"
+},
+{
+"url": "/bohag-bihu-wishes",
+"out": "res/wishes/bohag-bihu-wishes.webp"
+},
+{
+"url": "/hi/bohag-bihu-wishes",
+"out": "res/wishes/bohag-bihu-wishes-hi.webp"
+},
+{
+"url": "/bn/bohag-bihu-wishes",
+"out": "res/wishes/bohag-bihu-wishes-bn.webp"
 },
 {
 "url": "/poila-baisakh-wishes",
@@ -250,6 +310,30 @@
 {
 "url": "/bn/bakrid-wishes",
 "out": "res/wishes/bakrid-wishes-bn.webp"
+},
+{
+"url": "/buddha-purnima-wishes",
+"out": "res/wishes/buddha-purnima-wishes.webp"
+},
+{
+"url": "/hi/buddha-purnima-wishes",
+"out": "res/wishes/buddha-purnima-wishes-hi.webp"
+},
+{
+"url": "/bn/buddha-purnima-wishes",
+"out": "res/wishes/buddha-purnima-wishes-bn.webp"
+},
+{
+"url": "/jamai-shashthi-wishes",
+"out": "res/wishes/jamai-shashthi-wishes.webp"
+},
+{
+"url": "/hi/jamai-shashthi-wishes",
+"out": "res/wishes/jamai-shashthi-wishes-hi.webp"
+},
+{
+"url": "/bn/jamai-shashthi-wishes",
+"out": "res/wishes/jamai-shashthi-wishes-bn.webp"
 },
 {
 "url": "/fathers-day-wishes",
@@ -360,6 +444,18 @@
 "out": "res/wishes/teachers-day-wishes-bn.webp"
 },
 {
+"url": "/onam-wishes",
+"out": "res/wishes/onam-wishes.webp"
+},
+{
+"url": "/hi/onam-wishes",
+"out": "res/wishes/onam-wishes-hi.webp"
+},
+{
+"url": "/bn/onam-wishes",
+"out": "res/wishes/onam-wishes-bn.webp"
+},
+{
 "url": "/mahalaya-wishes",
 "out": "res/wishes/mahalaya-wishes.webp"
 },
@@ -418,6 +514,18 @@
 {
 "url": "/bn/dussehra-wishes",
 "out": "res/wishes/dussehra-wishes-bn.webp"
+},
+{
+"url": "/lakshmi-puja-wishes",
+"out": "res/wishes/lakshmi-puja-wishes.webp"
+},
+{
+"url": "/hi/lakshmi-puja-wishes",
+"out": "res/wishes/lakshmi-puja-wishes-hi.webp"
+},
+{
+"url": "/bn/lakshmi-puja-wishes",
+"out": "res/wishes/lakshmi-puja-wishes-bn.webp"
 },
 {
 "url": "/karva-chauth-wishes",
@@ -502,5 +610,17 @@
 {
 "url": "/bn/childrens-day-wishes",
 "out": "res/wishes/childrens-day-wishes-bn.webp"
+},
+{
+"url": "/guru-nanak-jayanti-wishes",
+"out": "res/wishes/guru-nanak-jayanti-wishes.webp"
+},
+{
+"url": "/hi/guru-nanak-jayanti-wishes",
+"out": "res/wishes/guru-nanak-jayanti-wishes-hi.webp"
+},
+{
+"url": "/bn/guru-nanak-jayanti-wishes",
+"out": "res/wishes/guru-nanak-jayanti-wishes-bn.webp"
 }
 ]

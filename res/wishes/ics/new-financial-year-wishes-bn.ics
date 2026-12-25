@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:নতুন অর্থবর্ষের শুভেচ
+ ্ছা
+BEGIN:VEVENT
+UID:new-financial-year-wishes-2027-04-01-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:নতুন অর্থবর্ষ
+DESCRIPTION:বৃহস্পতিবার\, 1 এপ্রিল 2027:
+  ভারতে FY 2027-28-এর শুরু (চলবে 31 মার
+ ্চ 2028 পর্যন্ত)\nনতুন অর্থবর্ষ
+ ের শুভেচ্ছা: https://nivesguru.in/bn/new-financial-yea
+ r-wishes
+URL:https://nivesguru.in/bn/new-financial-year-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:নতুন অর্থবর্ষ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

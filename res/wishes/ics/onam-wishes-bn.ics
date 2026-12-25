@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ওনামের শুভেচ্ছা
+BEGIN:VEVENT
+UID:onam-wishes-2027-09-12-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:ওনাম
+DESCRIPTION:রবিবার\, 12 সেপ্টেম্বর 2027 (
+ থিরুওনাম\, মূল দিন\; উৎসব শুরু
+  হয় প্রায় দশ দিন আগে অত্তম 
+ থেকে)\nওনামের শুভেচ্ছা: https://nivesg
+ uru.in/bn/onam-wishes
+URL:https://nivesguru.in/bn/onam-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ওনাম
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

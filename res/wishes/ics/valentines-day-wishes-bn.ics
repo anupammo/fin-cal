@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ভ্যালেন্টাইনস ডে-র শুভ
+ েচ্ছা
+BEGIN:VEVENT
+UID:valentines-day-wishes-2027-02-14-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:ভ্যালেন্টাইনস ডে
+DESCRIPTION:রবিবার\, 14 ফেব্রুয়ারি 2027
+  (প্রতি বছর একই তারিখ)\nভ্যালে
+ ন্টাইনস ডে-র শুভেচ্ছা: https://nivesgu
+ ru.in/bn/valentines-day-wishes
+URL:https://nivesguru.in/bn/valentines-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ভ্যালেন্টাইনস ডে
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

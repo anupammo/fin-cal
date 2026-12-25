@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:बुद्ध पूर्णिमा की शुभक
+ ामनाएं
+BEGIN:VEVENT
+UID:buddha-purnima-wishes-2027-05-20-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:बुद्ध पूर्णिमा
+DESCRIPTION:गुरुवार\, 20 मई 2027 (वैशाख पू
+ र्णिमा\; भारत से बाहर के कुछ क
+ ैलेंडर 19 मई बताते हैं)\nबुद्ध 
+ पूर्णिमा की शुभकामनाएं: https://ni
+ vesguru.in/hi/buddha-purnima-wishes
+URL:https://nivesguru.in/hi/buddha-purnima-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:बुद्ध पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

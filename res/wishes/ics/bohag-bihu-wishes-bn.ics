@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:বহাগ বিহুর শুভেচ্ছা
+BEGIN:VEVENT
+UID:bohag-bihu-wishes-2027-04-14-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:বহাগ বিহু
+DESCRIPTION:শুরু বুধবার\, 14 এপ্রিল 2027\;
+  অনেক ক্যালেন্ডারে বৃহস্পত
+ িবার\, 15 এপ্রিল অসমিয়া নববর্
+ ষ (মানুহ বিহু)। ছুটির তালিকা
+ য় 14 আর 15 এপ্রিলের তফাত আছে\, ত
+ াই আসাম সরকারের তালিকা দেখে 
+ নিন। উৎসব চলে প্রায় এক সপ্ত
+ াহ।\nবহাগ বিহুর শুভেচ্ছা: https://
+ nivesguru.in/bn/bohag-bihu-wishes
+URL:https://nivesguru.in/bn/bohag-bihu-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বহাগ বিহু
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

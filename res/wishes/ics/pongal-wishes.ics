@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Pongal Wishes
+BEGIN:VEVENT
+UID:pongal-wishes-2027-01-15-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Pongal
+DESCRIPTION:Friday\, 15 January 2027: Thai Pongal (Bhogi on Thursday 14 Ja
+ nuary\, Mattu Pongal on Saturday 16 January\, Kaanum Pongal on Sunday 17 J
+ anuary\; some calendars\, especially outside India\, list Pongal on 14 Jan
+ uary)\nPongal Wishes: https://nivesguru.in/pongal-wishes
+URL:https://nivesguru.in/pongal-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pongal
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

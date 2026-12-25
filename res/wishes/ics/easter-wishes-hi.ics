@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ईस्टर की शुभकामनाएं
+BEGIN:VEVENT
+UID:easter-wishes-2027-03-28-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:ईस्टर
+DESCRIPTION:रविवार\, 28 मार्च 2027 (पश्चि
+ मी चर्च\; गुड फ़्राइडे 26 मार्
+ च को\; ऑर्थोडॉक्स ईस्टर 2 मई 2027 
+ को)\nईस्टर की शुभकामनाएं: https://ni
+ vesguru.in/hi/easter-wishes
+URL:https://nivesguru.in/hi/easter-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ईस्टर
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

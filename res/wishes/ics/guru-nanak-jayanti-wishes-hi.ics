@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:गुरु नानक जयंती की शुभक
+ ामनाएं
+BEGIN:VEVENT
+UID:guru-nanak-jayanti-wishes-2027-11-14-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:गुरु नानक जयंती
+DESCRIPTION:रविवार\, 14 नवंबर 2027 (कार्त
+ िक पूर्णिमा\; कुछ राज्यों की 
+ छुट्टी सूची में शनिवार\, 13 नव
+ ंबर है\, अपने गुरुद्वारे से प
+ ुष्टि कर लें)\nगुरु नानक जयंत
+ ी की शुभकामनाएं: https://nivesguru.in/hi/guru-na
+ nak-jayanti-wishes
+URL:https://nivesguru.in/hi/guru-nanak-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गुरु नानक जयंती
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

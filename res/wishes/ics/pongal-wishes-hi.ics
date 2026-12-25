@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:पोंगल की शुभकामनाएं
+BEGIN:VEVENT
+UID:pongal-wishes-2027-01-15-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:पोंगल
+DESCRIPTION:शुक्रवार\, 15 जनवरी 2027: थाई 
+ पोंगल (भोगी गुरुवार 14 जनवरी\, 
+ मट्टू पोंगल शनिवार 16 जनवरी\, 
+ कानुम पोंगल रविवार 17 जनवरी\; 
+ कुछ कैलेंडर\, ख़ासकर विदेशों
+  में\, पोंगल 14 जनवरी को बताते ह
+ ैं)\nपोंगल की शुभकामनाएं: https://ni
+ vesguru.in/hi/pongal-wishes
+URL:https://nivesguru.in/hi/pongal-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पोंगल
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

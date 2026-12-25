@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:কোজাগরী লক্ষ্মীপুজোর 
+ শুভেচ্ছা
+BEGIN:VEVENT
+UID:lakshmi-puja-wishes-2027-10-14-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:কোজাগরী লক্ষ্মীপুজো
+DESCRIPTION:বৃহস্পতিবার\, 14 অক্টোবর 2
+ 027 (আশ্বিন পূর্ণিমা\; পুজো হয় 
+ পূর্ণিমার রাতে\, সময় শহর অন
+ ুযায়ী বদলায়\, পঞ্জিকা মিলি
+ য়ে নিন)\nকোজাগরী লক্ষ্মীপুজ
+ োর শুভেচ্ছা: https://nivesguru.in/bn/lakshmi-puja-wish
+ es
+URL:https://nivesguru.in/bn/lakshmi-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:কোজাগরী লক্ষ্মীপুজো
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

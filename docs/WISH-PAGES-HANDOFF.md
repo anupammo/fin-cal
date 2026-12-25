@@ -7,7 +7,7 @@
 
 Everything needed is in this document. Section 14 is a step-by-step build checklist.
 
-**Reference implementation:** nivesguru.in (Indian personal-finance calculators, English, Hindi and Bengali). The system was built there in December 2026, with 42 occasions × 3 languages = 126 pages plus 3 hubs. Examples in this file come from that build and are marked **[Ref]**. Replace them with the host site's details.
+**Reference implementation:** nivesguru.in (Indian personal-finance calculators, English, Hindi and Bengali). The system was built there in December 2026, with 52 occasions × 3 languages = 156 pages plus 3 hubs. Examples in this file come from that build and are marked **[Ref]**. Replace them with the host site's details.
 
 ---
 
@@ -547,8 +547,18 @@ Rule types: **F** = fixed date, **W** = weekday rule, **L** = lunar/solar (check
 | Oct–Nov | Chhath Puja (`chhath-puja-wishes`) | L | |
 | Nov | Children's Day (`childrens-day-wishes`) | F | 14 Nov |
 | Dec | Christmas (`christmas-wishes`) | F | |
+| Jan | Pongal (`pongal-wishes`) | L≈F | 14 or 15 Jan |
+| Feb | Valentine's Day (`valentines-day-wishes`) | F | Couple money-planning tip |
+| Mar–Apr | Easter (`easter-wishes`) | computed | Western date by the Gregorian rule |
+| Apr | New Financial Year (`new-financial-year-wishes`) | F | 1 Apr; FY-start checklist |
+| Apr | Bohag Bihu (`bohag-bihu-wishes`) | L≈F | 14 or 15 Apr |
+| May | Buddha Purnima (`buddha-purnima-wishes`) | L | No (often misattributed) Buddha quotes |
+| Jun | Jamai Shashthi (`jamai-shashthi-wishes`) | L | Bengali flagship |
+| Aug–Sep | Onam (`onam-wishes`) | L | Thiruvonam |
+| Oct | Kojagari Lakshmi Puja (`lakshmi-puja-wishes`) | L | Bengal/Odisha/Assam; not the Diwali Lakshmi Puja |
+| Nov | Guru Nanak Jayanti (`guru-nanak-jayanti-wishes`) | L | Gurpurab |
 
-**Add next for India** (high volume): Onam, Pongal (separate page), Bihu, Guru Nanak Jayanti, Mahavir Jayanti, Buddha Purnima, Easter, Good Friday, Valentine's Day, Navy/Army Day, Engineers' Day, Hindi Diwas, Bengali-specific (Jamai Shashthi, Lakshmi Puja, Jagaddhatri Puja), Gujarati New Year, Ganesh Visarjan, Muharram (as observance, not greetings), New Financial Year (1 April, a natural fit for finance brands).
+**Add next for India** (high volume): Mahavir Jayanti, Magh Bihu, Navy/Army Day, Engineers' Day, Hindi Diwas, Bengali-specific (Jagaddhatri Puja), Gujarati New Year, Ganesh Visarjan, Muharram (as observance, not greetings).
 
 **Evergreen pages with very high volume** that run all year: Birthday wishes (with sub-pages for mom/dad/wife/husband/friend/boss), Anniversary wishes, Retirement wishes, Good morning/night messages, Congratulations (new job, new home, new baby), Get well soon, Thank you messages, and Condolence messages (handle with care).
 

@@ -305,6 +305,9 @@
 /makar-sankranti-wishes
 /hi/makar-sankranti-wishes
 /bn/makar-sankranti-wishes
+/pongal-wishes
+/hi/pongal-wishes
+/bn/pongal-wishes
 /netaji-jayanti-wishes
 /hi/netaji-jayanti-wishes
 /bn/netaji-jayanti-wishes
@@ -317,6 +320,9 @@
 /saraswati-puja-wishes
 /hi/saraswati-puja-wishes
 /bn/saraswati-puja-wishes
+/valentines-day-wishes
+/hi/valentines-day-wishes
+/bn/valentines-day-wishes
 /maha-shivratri-wishes
 /hi/maha-shivratri-wishes
 /bn/maha-shivratri-wishes
@@ -329,6 +335,12 @@
 /holi-wishes
 /hi/holi-wishes
 /bn/holi-wishes
+/easter-wishes
+/hi/easter-wishes
+/bn/easter-wishes
+/new-financial-year-wishes
+/hi/new-financial-year-wishes
+/bn/new-financial-year-wishes
 /chaitra-navratri-wishes
 /hi/chaitra-navratri-wishes
 /bn/chaitra-navratri-wishes
@@ -338,6 +350,9 @@
 /ambedkar-jayanti-wishes
 /hi/ambedkar-jayanti-wishes
 /bn/ambedkar-jayanti-wishes
+/bohag-bihu-wishes
+/hi/bohag-bihu-wishes
+/bn/bohag-bihu-wishes
 /poila-baisakh-wishes
 /hi/poila-baisakh-wishes
 /bn/poila-baisakh-wishes
@@ -356,6 +371,12 @@
 /bakrid-wishes
 /hi/bakrid-wishes
 /bn/bakrid-wishes
+/buddha-purnima-wishes
+/hi/buddha-purnima-wishes
+/bn/buddha-purnima-wishes
+/jamai-shashthi-wishes
+/hi/jamai-shashthi-wishes
+/bn/jamai-shashthi-wishes
 /fathers-day-wishes
 /hi/fathers-day-wishes
 /bn/fathers-day-wishes
@@ -383,6 +404,9 @@
 /teachers-day-wishes
 /hi/teachers-day-wishes
 /bn/teachers-day-wishes
+/onam-wishes
+/hi/onam-wishes
+/bn/onam-wishes
 /mahalaya-wishes
 /hi/mahalaya-wishes
 /bn/mahalaya-wishes
@@ -398,6 +422,9 @@
 /dussehra-wishes
 /hi/dussehra-wishes
 /bn/dussehra-wishes
+/lakshmi-puja-wishes
+/hi/lakshmi-puja-wishes
+/bn/lakshmi-puja-wishes
 /karva-chauth-wishes
 /hi/karva-chauth-wishes
 /bn/karva-chauth-wishes
@@ -419,6 +446,9 @@
 /childrens-day-wishes
 /hi/childrens-day-wishes
 /bn/childrens-day-wishes
+/guru-nanak-jayanti-wishes
+/hi/guru-nanak-jayanti-wishes
+/bn/guru-nanak-jayanti-wishes
 /editorial-policy
 /hi/editorial-policy
 /bn/editorial-policy

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:कोजागरी लक्ष्मी पूजा क
+ ी शुभकामनाएं
+BEGIN:VEVENT
+UID:lakshmi-puja-wishes-2027-10-14-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:कोजागरी लक्ष्मी पूजा
+DESCRIPTION:गुरुवार\, 14 अक्टूबर 2027 (आश
+ ्विन पूर्णिमा\; पूजा पूर्णिम
+ ा की रात होती है\, समय शहर के ह
+ िसाब से बदलता है)\nकोजागरी लक
+ ्ष्मी पूजा की शुभकामनाएं: https:
+ //nivesguru.in/hi/lakshmi-puja-wishes
+URL:https://nivesguru.in/hi/lakshmi-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कोजागरी लक्ष्मी पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

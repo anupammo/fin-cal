@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:গুরু নানক জয়ন্তীর শুভ
+ েচ্ছা
+BEGIN:VEVENT
+UID:guru-nanak-jayanti-wishes-2027-11-14-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:গুরু নানক জয়ন্তী
+DESCRIPTION:রবিবার\, 14 নভেম্বর 2027 (কার
+ ্তিক পূর্ণিমা\; কিছু রাজ্যের
+  ছুটির তালিকায় শনিবার\, 13 নভ
+ েম্বর\, তাই স্থানীয় গুরুদ্ব
+ ারে জেনে নিন)\nগুরু নানক জয়ন
+ ্তীর শুভেচ্ছা: https://nivesguru.in/bn/guru-nanak-
+ jayanti-wishes
+URL:https://nivesguru.in/bn/guru-nanak-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:গুরু নানক জয়ন্তী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
