@@ -290,3 +290,15 @@
 /sgb-redemption-calculator
 /hi/sgb-redemption-calculator
 /bn/sgb-redemption-calculator
+/wishes
+/hi/wishes
+/bn/wishes
+/makar-sankranti-wishes
+/hi/makar-sankranti-wishes
+/bn/makar-sankranti-wishes
+/republic-day-wishes
+/hi/republic-day-wishes
+/bn/republic-day-wishes
+/saraswati-puja-wishes
+/hi/saraswati-puja-wishes
+/bn/saraswati-puja-wishes

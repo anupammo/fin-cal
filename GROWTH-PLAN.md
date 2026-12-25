@@ -93,6 +93,9 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 ### Batch 12 — 22 Dec 2026
 - [x] **SGB redemption calculator** in English, Hindi and Bengali: RBI redemption value, interest, and tax after the 1 April 2026 rule change (early redemption and exchange-bought bonds taxed at 12.5%). Default price is the RBI price reported for the 16 Dec 2026 window; update it when RBI announces new prices.
 
+### Batch 13 — 25 Dec 2026: festival wish pages
+- [x] **Wish pages with a free name card maker** for Makar Sankranti, Republic Day and Saraswati Puja / Vasant Panchami, plus a `/wishes` hub, in English, Hindi and Bengali. URLs carry no year: each season, update the date and year, add a few new wishes and refresh `dateModified`. Card maker: `assets/js/wish-card.js`; generator: `tools/page-generator/p_wishes.py`. Next: Holi and Women's Day by early February.
+
 ### Still to fix
 - Hindi/Bengali versions of the 10 new calculators and the rebuilt income tax/GST pages.
 
