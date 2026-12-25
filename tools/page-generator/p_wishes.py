@@ -6,31 +6,16 @@ are refreshed every season: update DATE / the year in the titles and add a few n
 
     cd tools/page-generator && NG_DATE=2026-12-25 python3 p_wishes.py
 """
-import json, os, re
+import glob, importlib, json, os, re, sys
 from base import page, esc, REPO, SITE
 from p_bankfd import L
 
 ALL = ['en', 'hi', 'bn']
-YEAR = 2027
-
-
-def sip_fv(m, r, yrs):
-    i = r / 1200; n = yrs * 12
-    return m * ((1 + i) ** n - 1) / i * (1 + i)
-
+from wish_helpers import YEAR, sip_fv, inr
+YEAR_DEFAULT = YEAR
 
 SIP15 = sip_fv(2000, 12, 15)
 GOAL_M = 2000000 / sip_fv(1, 12, 15)
-
-
-def inr(x):
-    s = str(int(round(x)))
-    if len(s) <= 3: return '₹' + s
-    head, tail = s[:-3], s[-3:]
-    parts = []
-    while len(head) > 2: parts.insert(0, head[-2:]); head = head[:-2]
-    if head: parts.insert(0, head)
-    return '₹' + ','.join(parts) + ',' + tail
 
 
 O = {}
@@ -379,6 +364,13 @@ O['saraswati-puja'] = dict(
                ('নিজের নাম দিয়ে কার্ড বানানো যায়?', 'হ্যাঁ। ওপরের কার্ড মেকারে নিজের নাম লিখুন, শুভেচ্ছা আর ডিজাইন বাছুন, তারপর ডাউনলোড বা শেয়ার করুন। বিনামূল্যে।')],
     })
 
+# More occasions live in wishes_data/*.py, each defining O = {key: dict(...)} in the same shape as above.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+LIVE = ['w_march', 'w_a']  # add a module here once validate_wishes.py passes on it
+for _m in LIVE:
+    O.update(importlib.import_module('wishes_data.' + _m).O)
+O = dict(sorted(O.items(), key=lambda kv: kv[1]['iso']))
+
 UI = {
     'en': dict(maker='Make your own card', name='Your name (printed on the card)', ph='e.g. The Sharma family', wish='Choose a wish', design='Design',
                tall='Tall card for WhatsApp status and stories', down='Download card', share='Share', note='The card is made in your browser. Nothing you type is uploaded.',
@@ -438,9 +430,11 @@ def wish_list(ws, lang):
 
 def occ_page(key, lang):
     o = O[key]; i = ALL.index(lang); u = UI[lang]; pre = '' if lang == 'en' else f'/{lang}/'
+    YEAR = o.get('year', YEAR_DEFAULT)
     n = sum(len(s[1]) for s in o['sections'][lang])
     body = ''.join(f'                    <h2>{esc(h)}</h2>\n                    {wish_list(ws, lang)}\n' for h, ws in o['sections'][lang])
-    others = ' · '.join(f'<a href="{pre}{O[k]["slug"]}">{esc(O[k]["h1"][i])}</a>' for k in O if k != key)
+    ks = list(O); j = ks.index(key); nxt = [ks[(j + d) % len(ks)] for d in range(1, min(9, len(ks)))]
+    others = ' · '.join(f'<a href="{pre}{O[k]["slug"]}">{esc(O[k]["h1"][i])}</a>' for k in nxt)
     content = (body + '                    ' + o['money'][lang] + '\n'
                + f'                    <h2>{u["more"]}</h2>\n                    <p>{others} · <a href="{pre}wishes">{L(lang, "All festival wishes", "सभी त्योहारों की शुभकामनाएं", "সব উৎসবের শুভেচ্ছা")}</a></p>\n')
     nm = o['name'][i]
@@ -458,16 +452,25 @@ def occ_page(key, lang):
                 content=content, faqs=o['faqs'][lang])
 
 
-COMING = {'en': f'Coming next: Holi (22 March {YEAR}), Women\'s Day (8 March), Poila Baisakh and Akshaya Tritiya.',
-          'hi': f'जल्द आ रहे हैं: होली (22 मार्च {YEAR}), महिला दिवस (8 मार्च), अक्षय तृतीया और मदर्स डे।',
-          'bn': f'শিগগিরই আসছে: দোলযাত্রা ও হোলি (22 মার্চ {YEAR}), নারী দিবস (8 মার্চ), পয়লা বৈশাখ আর অক্ষয় তৃতীয়া।'}
+MONTHS = {'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+          'hi': ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'],
+          'bn': ['জানুয়ারি', 'ফেব্রুয়ারি', 'মার্চ', 'এপ্রিল', 'মে', 'জুন', 'জুলাই', 'আগস্ট', 'সেপ্টেম্বর', 'অক্টোবর', 'নভেম্বর', 'ডিসেম্বর']}
+COMING = {'en': 'Dates for lunar festivals move every year; we update this calendar before each new year.',
+          'hi': 'चंद्र तिथि वाले त्योहारों की तारीख़ हर साल बदलती है; हम हर नए साल से पहले यह कैलेंडर अपडेट करते हैं।',
+          'bn': 'তিথি-নির্ভর উৎসবের তারিখ প্রতি বছর বদলায়; প্রতি নতুন বছরের আগে আমরা এই ক্যালেন্ডার আপডেট করি।'}
 
 
 def hub(lang):
     i = ALL.index(lang); pre = '' if lang == 'en' else f'/{lang}/'
-    cards = ''.join(f'''                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="{pre}{o['slug']}">
-                                <div class="card-body"><h2 class="h6 mb-1">{esc(o['h1'][i])}</h2><p class="small text-body-secondary mb-0">{esc(o['date'][i])}</p></div></a></div>
-''' for o in O.values())
+    cards, last = '', None
+    for o in O.values():
+        y, m = int(o['iso'][:4]), int(o['iso'][5:7])
+        if (y, m) != last:
+            cards += f'''                            <h2 class="h5 col-12 mt-4 mb-0">{MONTHS[lang][m - 1]} {y}</h2>\n'''
+            last = (y, m)
+        cards += f'''                            <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="{pre}{o['slug']}">
+                                <div class="card-body"><h3 class="h6 mb-1">{esc(o['h1'][i])}</h3><p class="small text-body-secondary mb-0">{esc(o['date'][i])}</p></div></a></div>
+'''
     t = L(lang, 'Festival Wishes and Cards', 'त्योहारों की शुभकामनाएं और कार्ड', 'উৎসবের শুভেচ্ছা আর কার্ড')
     intro = L(lang, 'Original wishes for every big day of the year, in English, Hindi and Bengali, with a free card maker that puts your name on a card you can share.',
               'साल के हर बड़े दिन के लिए नई शुभकामनाएं, हिंदी, अंग्रेज़ी और बांग्ला में — साथ में मुफ़्त कार्ड मेकर, जो आपके नाम वाला कार्ड बनाता है।',
@@ -477,9 +480,9 @@ def hub(lang):
 {cards}                        </div>
                         <p class="small text-body-secondary">{COMING[lang]}</p>'''
     content = f'''                    <h2>{L(lang, 'Money tips for every festival', 'हर त्योहार के साथ पैसे की एक काम की बात', 'প্রতিটা উৎসবের সঙ্গে টাকার একটা কাজের কথা')}</h2>
-                    <p>{L(lang, 'Each wish page also has one practical money tip linked to a free calculator: a SIP for a fresh start on Makar Sankranti, tax planning before 31 March on Republic Day, and an education plan on Saraswati Puja.',
-                         'हर शुभकामना पेज पर पैसे की एक काम की बात भी है, जो एक मुफ़्त कैलकुलेटर से जुड़ी है: संक्रांति पर नई शुरुआत के लिए SIP, गणतंत्र दिवस पर 31 मार्च से पहले टैक्स प्लानिंग, और वसंत पंचमी पर पढ़ाई की योजना।',
-                         'প্রতিটা শুভেচ্ছার পাতায় টাকার একটা কাজের কথাও আছে, একটা বিনামূল্যের ক্যালকুলেটরের সঙ্গে: সংক্রান্তিতে নতুন শুরুর SIP, প্রজাতন্ত্র দিবসে 31 মার্চের আগে কর পরিকল্পনা, আর সরস্বতী পূজায় পড়াশোনার পরিকল্পনা।')}</p>
+                    <p>{L(lang, 'Each wish page also has one practical money tip linked to a free calculator: a SIP for a fresh start at New Year, tax planning before 31 March around Holi, gold choices on Akshaya Tritiya and Dhanteras, and where to put a Puja or Diwali bonus.',
+                         'हर शुभकामना पेज पर पैसे की एक काम की बात भी है, जो एक मुफ़्त कैलकुलेटर से जुड़ी है: नए साल पर SIP की शुरुआत, होली के आसपास 31 मार्च से पहले टैक्स प्लानिंग, अक्षय तृतीया और धनतेरस पर सोने के विकल्प, और दिवाली बोनस कहां लगाएं।',
+                         'প্রতিটা শুভেচ্ছার পাতায় টাকার একটা কাজের কথাও আছে, একটা বিনামূল্যের ক্যালকুলেটরের সঙ্গে: নতুন বছরে SIP শুরু, দোলের আশেপাশে 31 মার্চের আগে কর পরিকল্পনা, অক্ষয় তৃতীয়া আর ধনতেরাসে সোনার বিকল্প, আর পুজোর বোনাস কোথায় রাখবেন।')}</p>
                     <p><a href="{pre or '/'}money-hub">{L(lang, 'Family Money Hub', 'फ़ैमिली मनी हब', 'ফ্যামিলি মানি হাব')}</a> · <a href="{pre}sip-mutual-fund-calculators">{L(lang, 'SIP calculators', 'SIP कैलकुलेटर', 'SIP ক্যালকুলেটর')}</a> · <a href="{pre}tax-calculators">{L(lang, 'Tax calculators', 'टैक्स कैलकुलेटर', 'কর ক্যালকুলেটর')}</a></p>
 '''
     faqs = [(L(lang, 'Are the wishes and cards free to use?', 'क्या शुभकामनाएं और कार्ड मुफ़्त हैं?', 'শুভেচ্ছা আর কার্ড কি বিনামূল্যে?'),
@@ -487,9 +490,9 @@ def hub(lang):
                'हां। कोई भी शुभकामना कॉपी करें या अपने नाम का कार्ड बनाकर कहीं भी शेयर करें। कार्ड आपके ब्राउज़र में बनते हैं और आप जो लिखते हैं वह अपलोड नहीं होता।',
                'হ্যাঁ। যেকোনো শুভেচ্ছা কপি করুন বা নিজের নামে কার্ড বানিয়ে যেখানে খুশি শেয়ার করুন। কার্ড তৈরি হয় আপনার ব্রাউজারে, আপনি যা লেখেন তা আপলোড হয় না।'))]
     return dict(lang=lang, alternates=ALL, slug='wishes', image=SITE + 'res/meta/wishes.png',
-                title=L(lang, f'Festival Wishes {YEAR} in English, Hindi & Bengali, with Free Card Maker | Nivesguru', f'त्योहारों की शुभकामनाएं {YEAR}: हिंदी संदेश और मुफ़्त कार्ड मेकर | Nivesguru', f'উৎসবের শুভেচ্ছা {YEAR}: বাংলা বার্তা আর বিনামূল্যে কার্ড মেকার | Nivesguru'),
+                title=L(lang, f'Festival Wishes Calendar {YEAR}: Wishes in English, Hindi & Bengali + Free Card Maker | Nivesguru', f'त्योहारों की शुभकामनाएं {YEAR}: पूरे साल का कैलेंडर, संदेश और मुफ़्त कार्ड मेकर | Nivesguru', f'উৎসবের শুভেচ্ছা {YEAR}: সারা বছরের ক্যালেন্ডার, বার্তা আর বিনামূল্যে কার্ড | Nivesguru'),
                 description=intro, app_name=t, h1=t, crumb=t,
-                tagline=L(lang, f'{len(O)} festivals so far · new ones added before each date', f'अभी {len(O)} त्योहार · हर तारीख़ से पहले नए जुड़ते हैं', f'এখন {len(O)}টি উৎসব · প্রতিটা তারিখের আগে নতুন যোগ হয়'),
+                tagline=L(lang, f'{len(O)} festivals and days · whole-year calendar · free card maker', f'{len(O)} त्योहार और ख़ास दिन · पूरे साल का कैलेंडर · मुफ़्त कार्ड मेकर', f'{len(O)}টি উৎসব ও বিশেষ দিন · সারা বছরের ক্যালেন্ডার · বিনামূল্যে কার্ড মেকার'),
                 basis=L(lang, f'Dates for {YEAR}', f'{YEAR} की तारीख़ें', f'{YEAR}-এর তারিখ'),
                 form='', result='', script='', app_html=app, content=content, faqs=faqs)
 

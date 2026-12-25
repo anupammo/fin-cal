@@ -96,6 +96,11 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 ### Batch 13 — 25 Dec 2026: festival wish pages
 - [x] **Wish pages with a free name card maker** for Makar Sankranti, Republic Day and Saraswati Puja / Vasant Panchami, plus a `/wishes` hub, in English, Hindi and Bengali. URLs carry no year: each season, update the date and year, add a few new wishes and refresh `dateModified`. Card maker: `assets/js/wish-card.js`; generator: `tools/page-generator/p_wishes.py`. Next: Holi and Women's Day by early February.
 
+### Batch 14 — 25 Dec 2026: whole-year wish calendar
+- [x] Christmas (2026), New Year, Lohri, Netaji Jayanti, National Girl Child Day, Women's Day and Holi wish pages (en/hi/bn). The `/wishes` hub is now grouped by month. Ten new card designs.
+- [x] Reusable tooling: `wishes_data/` (one module per part of the year), `validate_wishes.py`, `wire_wishes.py` (sitemap, search, llms, sitemap.html), `og_wishes.cjs`. Yearly refresh steps: `docs/WISHES-YEARLY.md`.
+- [ ] Rest of the year (Shivratri to Children's Day), added as each part passes the checks.
+
 ### Still to fix
 - Hindi/Bengali versions of the 10 new calculators and the rebuilt income tax/GST pages.
 
