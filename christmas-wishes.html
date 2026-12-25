@@ -4,6 +4,16 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- ng-theme:head -->
+    <meta name="color-scheme" content="light dark">
+    <script>(function(){var t;try{t=localStorage.getItem("ng-theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-bs-theme",t)})();</script>
+    <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- ng-pwa -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="NivesGuru">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="application-name" content="NivesGuru">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YHX88MXWW4"></script>
     <script>
@@ -143,8 +153,7 @@
     <link rel="manifest" href="manifest.json">
     <!-- Favicon -->
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css">
     <style>
         nav.navbar {
             background-color: #00000077;
@@ -174,7 +183,6 @@
             right: 5%;
             width: 150px;
             height: 150px;
-            background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Ashoka_Chakra.svg/330px-Ashoka_Chakra.svg.png');
             background-size: contain;
             background-repeat: no-repeat;
             background-position: center;
@@ -253,30 +261,80 @@
     <link rel="alternate" href="https://nivesguru.in/bn/christmas-wishes" hreflang="bn" />
     <link rel="alternate" href="https://nivesguru.in/christmas-wishes" hreflang="x-default" />
     <style>
-        .wc-cv{display:block;width:auto;height:auto;max-width:100%;max-height:72vh;margin:0 auto;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
-        .wc-sw{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.3);cursor:pointer}
-        .wc-sw[aria-pressed=true]{outline:3px solid var(--bs-primary,#0d6efd);outline-offset:2px}
-        .ng-wishes{list-style:none;padding:0;margin:0 0 1.5rem}
-        .ng-wish{padding:.75rem 0;border-bottom:1px solid rgba(127,127,127,.25)}
-        .ng-wish .ng-wt{margin:0 0 .4rem;font-size:1.05rem}
-        .ng-wish .btn{min-height:36px}
+        /* Wish pages: built only from theme v3 tokens (assets/css/theme.css), so light and dark mode both follow the site. */
+        h1.lead.fs-3 { font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3rem) !important; font-weight: 800 !important; letter-spacing: -.025em; line-height: 1.08; margin-bottom: .5rem !important; }
+        .wp-hero { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin: .25rem 0 1.25rem; }
+        .wp-hero .ng-eyebrow { color: var(--ng-text); border-radius: 16px; line-height: 1.45; padding: .4rem .9rem; }
+        .wp-hero .ng-eyebrow i { flex: none; }
+        .wp-hero .ng-eyebrow i { background: var(--wp-accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--wp-accent) 22%, transparent); }
+        .wp-jump { display: flex; gap: .5rem; overflow-x: auto; scrollbar-width: none; margin: 0 0 1.75rem; padding: 2px 2px 6px; -webkit-mask-image: linear-gradient(90deg, #000 92%, transparent); mask-image: linear-gradient(90deg, #000 92%, transparent); }
+        .wp-jump::-webkit-scrollbar { display: none; }
+        .wp-jump .ng-chip { flex: none; white-space: nowrap; }
+        .wp-maker { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); align-items: start; scroll-margin-top: 84px; }
+        @media (min-width: 992px) { .wp-maker { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); } .wp-stage { position: sticky; top: 84px; } }
+        .wp-stage { background: var(--ng-surface); border: 1px solid var(--ng-border); border-radius: var(--ng-radius-lg); padding: clamp(.75rem, 2vw, 1.25rem); box-shadow: var(--ng-shadow); }
+        .wc-cv { display: block; width: auto; height: auto; max-width: 100%; max-height: 70vh; margin: 0 auto; border-radius: var(--ng-radius); box-shadow: var(--ng-shadow-lg); }
+        .wp-panel { background: var(--ng-surface); border: 1px solid var(--ng-border); border-radius: var(--ng-radius-lg); padding: clamp(1.25rem, 3vw, 2rem); box-shadow: var(--ng-shadow); }
+        .wp-panel h2 { font-size: 1.25rem; font-weight: 750; margin: 0 0 1.1rem; }
+        .wp-step { display: inline-grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--ng-primary-soft); color: var(--ng-primary); font-size: .8rem; font-weight: 750; margin-right: .45rem; }
+        .wc-sw { width: 46px; height: 46px; border-radius: 50%; border: 3px solid var(--ng-surface); box-shadow: 0 0 0 1px var(--ng-border-strong), var(--ng-shadow-sm); cursor: pointer; transition: transform .18s var(--ng-ease); }
+        .wc-sw:hover { transform: scale(1.06); }
+        .wc-sw[aria-pressed=true] { box-shadow: 0 0 0 3px var(--ng-primary); }
+        .wp-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: .6rem; }
+        .wp-actions .btn { white-space: nowrap; }
+        .wp-actions .btn { min-height: 48px; font-weight: 650; display: inline-flex; align-items: center; justify-content: center; gap: .45rem; }
+        .wp-actions .btn-success { background: #1f8f4e; border-color: #1f8f4e; }
+        .wp-actions svg { width: 20px; height: 20px; flex: none; }
+        .wp-private { display: flex; gap: .5rem; align-items: flex-start; color: var(--ng-muted); font-size: .82rem; margin: .9rem 0 0; }
+        .wp-sec { margin-top: 2.75rem; scroll-margin-top: 84px; }
+        .wp-sec-h { display: flex; align-items: center; gap: .6rem; margin: 0 0 1rem; font-size: clamp(1.2rem, 1rem + .8vw, 1.55rem); font-weight: 750; letter-spacing: -.01em; }
+        .wp-count { font-size: .78rem; font-weight: 650; color: var(--ng-muted); background: var(--ng-fill-1, var(--ng-surface-2)); border-radius: 999px; padding: .15rem .6rem; }
+        .ng-wishes { list-style: none; padding: 0; margin: 0; display: grid; gap: .85rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
+        .ng-wish { position: relative; display: flex; flex-direction: column; gap: .9rem; background: var(--ng-surface); border: 1px solid var(--ng-border); border-radius: var(--ng-radius); padding: 1.15rem 1.15rem .95rem 1.35rem; box-shadow: var(--ng-shadow-sm); transition: transform .2s var(--ng-ease), box-shadow .2s var(--ng-ease); }
+        .ng-wish::before { content: ""; position: absolute; left: 0; top: 1rem; bottom: 1rem; width: 4px; border-radius: 0 4px 4px 0; background: var(--wp-accent); opacity: .85; }
+        .ng-wish:hover { transform: translateY(-2px); box-shadow: var(--ng-shadow); }
+        .ng-wish .ng-wt { margin: 0; font-size: 1.04rem; line-height: 1.55; color: var(--ng-text); flex: 1; }
+        .wp-btns { display: flex; flex-wrap: wrap; gap: .4rem; }
+        .wp-btns .btn { min-height: 38px; display: inline-flex; align-items: center; gap: .35rem; font-size: .85rem; font-weight: 600; border-radius: 999px; padding: .3rem .85rem; border: 0; background: var(--ng-fill-1, var(--ng-surface-2)); color: var(--ng-text); }
+        .wp-btns .btn:hover { background: var(--ng-primary-soft); color: var(--ng-primary); }
+        .wp-btns .ng-wa { color: #1f8f4e; }
+        .wp-btns .ng-wa:hover { background: rgba(37, 211, 102, .14); color: #1f8f4e; }
+        [data-bs-theme="dark"] .wp-btns .ng-wa, [data-bs-theme="dark"] .wp-btns .ng-wa:hover { color: #4ade80; }
+        .wp-btns .is-done { background: var(--ng-green-soft); color: var(--ng-green); }
+        .wp-btns svg { width: 16px; height: 16px; flex: none; }
+        .wp-money { position: relative; overflow: hidden; background: var(--ng-surface); border: 1px solid var(--ng-border); border-radius: var(--ng-radius-lg); padding: clamp(1.25rem, 3vw, 2rem); box-shadow: var(--ng-shadow); margin: 2.5rem 0; }
+        .wp-money::after { content: ""; position: absolute; right: -80px; top: -80px; width: 240px; height: 240px; border-radius: 50%; background: radial-gradient(circle, var(--ng-glow-2), transparent 70%); pointer-events: none; }
+        .wp-money .wp-tag { display: inline-block; font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ng-saffron); margin-bottom: .35rem; }
+        .wp-money h2 { margin-top: 0 !important; }
+        .wp-money ul { margin-bottom: .5rem; }
+        .wp-rel { display: grid; gap: .6rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); margin: 1rem 0 2.5rem; padding: 0; list-style: none; }
+        .wp-rel a { display: flex; flex-direction: column; gap: .1rem; height: 100%; padding: .8rem 1rem; border-radius: var(--ng-radius-sm); background: var(--ng-surface); border: 1px solid var(--ng-border); text-decoration: none !important; color: var(--ng-text) !important; transition: border-color .15s, transform .18s var(--ng-ease); }
+        .wp-rel a:hover { border-color: var(--ng-primary); transform: translateY(-1px); }
+        .wp-rel b { font-size: .95rem; font-weight: 650; }
+        .wp-rel small { color: var(--ng-muted); font-size: .8rem; }
+        @media (prefers-reduced-motion: reduce) { .ng-wish, .wp-rel a, .wc-sw { transition: none; } .ng-wish:hover { transform: none; } }
     </style>
+    <link rel="stylesheet" href="/assets/css/theme.css?v=5">
 </head>
 <body>
-    <header id="calculator">
-        <div class="wave1">
-            <nav class="navbar navbar-expand-lg">
+    <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
+    <nav class="navbar ng-nav navbar-expand-lg" aria-label="Main">
                 <div class="container">
-                    <a class="navbar-brand text-white fw-bold" href="./" title="Nivesguru">
-                        <img src="favicon-32x32.png"
+                    <a class="navbar-brand fw-bold" href="./" title="Nivesguru">
+                        <img src="maskable_icon_x96.png"
                             width="32" height="32" class="d-inline-block align-text-top rounded-circle"
                             alt="Nivesguru Logo" title="Nivesguru Logo">
                         <p class="d-inline-block h4">Nivesguru</p>
                     </a>
+                    <div class="ng-actions d-flex align-items-center order-lg-last ms-auto ms-lg-2">
+                        <span id="ngLang" class="d-none d-sm-inline-flex"></span>
+                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">Search</span><kbd class="d-none d-xl-inline">/</kbd></button>
+                        <button type="button" class="ng-icon-btn ng-theme-btn" id="ngTheme" aria-label="Toggle dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+                    </div>
                     <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
                         data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
                         aria-expanded="false" aria-label="Toggle navigation">
-                        <span class="text-white">
+                        <span class="">
                             <svg
                                 xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
                                 class="bi bi-grid-fill" viewBox="0 0 16 16">
@@ -287,8 +345,9 @@
                     </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>Money Hub</a></li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
                                     Investment Calculators
                                 </a>
@@ -309,6 +368,7 @@
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sgb-calculator">SGB Calculator</a></li>
+                                    <li><a class="dropdown-item" href="sgb-redemption-calculator">SGB Redemption Calculator</a></li>
                                     <li><a class="dropdown-item" href="kvp-calculator">KVP
                                             Calculator</a></li>
                                     <li><a class="dropdown-item" href="national-savings-certificate-nsc-calculator">NSC
@@ -322,6 +382,7 @@
                                             Calculator</a></li>
                                     <li><a class="dropdown-item" href="national-pension-system-nps-calculator">NPS
                                             Calculator</a></li>
+                                    <li><a class="dropdown-item" href="nps-vs-ppf-vs-epf-calculator">NPS vs PPF vs EPF</a></li>
                                     <li><a class="dropdown-item" href="ppf-calculator">PPF
                                             Calculator</a></li>
                                     <li>
@@ -336,7 +397,7 @@
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
                                     Finance Calculators
                                 </a>
@@ -363,10 +424,30 @@
                                             Calculator</a></li>
                                     <li><a class="dropdown-item" href="lumpsum-calculator-online">Lumpsum
                                             Calculator</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="salary-calculator">In-Hand Salary Calculator</a></li>
+                                    <li><a class="dropdown-item" href="epf-calculator">EPF Calculator</a></li>
+                                    <li><a class="dropdown-item" href="hra-calculator">HRA Calculator</a></li>
+                                    <li><a class="dropdown-item" href="gratuity-calculator">Gratuity Calculator</a></li>
+                                    <li><a class="dropdown-item" href="da-calculator">DA Calculator (63%)</a></li>
+                                    <li><a class="dropdown-item" href="leave-encashment-calculator">Leave Encashment Calculator</a></li>
+                                    <li><a class="dropdown-item" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">Goal SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="cagr-calculator">CAGR Calculator</a></li>
+                                    <li><a class="dropdown-item" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
+                                    <li><a class="dropdown-item" href="car-loan-emi-calculator">Car Loan EMI Calculator</a></li>
+                                    <li><a class="dropdown-item" href="personal-loan-emi-calculator">Personal Loan EMI Calculator</a></li>
+                                    <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
+                                    <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
+                                    <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
+                                    <li><a class="dropdown-item" href="old-vs-new-tax-regime-calculator">Old vs New Regime Calculator</a></li>
+                                    <li><a class="dropdown-item" href="rent-receipt-generator">Rent Receipt Generator</a></li>
+                                    <li><a class="dropdown-item" href="advance-tax-calculator">Advance Tax Calculator</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
                                     Savings Calculators
                                 </a>
@@ -377,6 +458,12 @@
                                     <li><a class="dropdown-item" href="pnb-fd-calculator">PNB FD Calculator</a></li>
                                     <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD Calculator</a></li>
                                     <li><a class="dropdown-item" href="ubi-fd-calculator">UBI FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="hdfc-fd-calculator">HDFC FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="icici-fd-calculator">ICICI FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="axis-fd-calculator">Axis FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="kotak-fd-calculator">Kotak FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="canara-fd-calculator">Canara FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="idbi-fd-calculator">IDBI FD Calculator</a></li>
                                     <li><hr class="dropdown-divider"></li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD Calculator</a></li>
                                     <li><a class="dropdown-item" href="bob-rd-calculator">BOB RD Calculator</a></li>
@@ -384,6 +471,12 @@
                                     <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD Calculator</a></li>
                                     <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD Calculator</a></li>
                                     <li><a class="dropdown-item" href="ubi-rd-calculator">UBI RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="hdfc-rd-calculator">HDFC RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="icici-rd-calculator">ICICI RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="axis-rd-calculator">Axis RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="kotak-rd-calculator">Kotak RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="canara-rd-calculator">Canara RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="idbi-rd-calculator">IDBI RD Calculator</a></li>
                                     <li><hr class="dropdown-divider"></li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB Calculator</a></li>
                                     <li><a class="dropdown-item" href="bob-sb-calculator">BOB SB Calculator</a></li>
@@ -391,10 +484,16 @@
                                     <li><a class="dropdown-item" href="pnb-sb-calculator">PNB SB Calculator</a></li>
                                     <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB Calculator</a></li>
                                     <li><a class="dropdown-item" href="ubi-sb-calculator">UBI SB Calculator</a></li>
+                                    <li><a class="dropdown-item" href="hdfc-sb-calculator">HDFC Savings Account Calculator</a></li>
+                                    <li><a class="dropdown-item" href="icici-sb-calculator">ICICI Savings Account Calculator</a></li>
+                                    <li><a class="dropdown-item" href="axis-sb-calculator">Axis Savings Account Calculator</a></li>
+                                    <li><a class="dropdown-item" href="kotak-sb-calculator">Kotak Savings Account Calculator</a></li>
+                                    <li><a class="dropdown-item" href="canara-sb-calculator">Canara Savings Account Calculator</a></li>
+                                    <li><a class="dropdown-item" href="idbi-sb-calculator">IDBI Savings Account Calculator</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
                                     About
                                 </a>
@@ -405,7 +504,7 @@
                                 </ul>
                             </li>
                             <!-- <li class="nav-item dropdown">
-                                <a class="nav-link text-white dropdown-toggle" href="#" role="button"
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
                                     data-bs-toggle="dropdown" aria-expanded="false">
                                     <span class="d-inline-block">
                                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
@@ -429,6 +528,10 @@
                     </div>
                 </div>
             </nav>
+    <span id="main"></span>
+    <header id="calculator">
+        <div class="wave1">
+            
             <div class="container py-5">
                 <div class="row g-3">
                     <div class="col-12">
@@ -440,20 +543,43 @@
                         </nav>
                         <h1 class="lead fs-3 mb-1">Christmas Wishes 2026</h1>
                         <p class="text-muted small mb-3">20 wishes · copy or make a card with your name · free</p>
-                        <p class="mb-3"><b>Friday, 25 December 2026</b></p>
-                        <div class="row g-4 align-items-start" id="wcMaker">
-                            <div class="col-lg-6 col-12"><canvas id="wcCanvas" class="wc-cv" width="1080" height="1080" role="img" aria-label="Wish card preview: Merry Christmas"></canvas></div>
-                            <div class="col-lg-6 col-12"><div class="card border-0 shadow-sm"><div class="card-body p-4">
-                                <h2 class="h5 mb-3">Make your own card</h2>
-                                <div class="mb-3"><label class="form-label" for="wcName">Your name (printed on the card)</label><input class="form-control" id="wcName" maxlength="40" autocomplete="off" placeholder="e.g. The Sharma family"></div>
-                                <div class="mb-3"><label class="form-label" for="wcWish">Choose a wish</label><select class="form-select" id="wcWish"></select></div>
-                                <div class="mb-3"><div class="form-label">Design</div><div class="d-flex gap-3" id="wcDesigns"></div></div>
-                                <div class="form-check form-switch mb-3"><input class="form-check-input" type="checkbox" role="switch" id="wcTall"><label class="form-check-label" for="wcTall">Tall card for WhatsApp status and stories</label></div>
-                                <div class="d-flex flex-wrap gap-2 mb-2"><button type="button" class="btn btn-primary rounded-pill px-4" id="wcDown">Download card</button><button type="button" class="btn btn-success rounded-pill px-4" id="wcShare">Share</button></div>
-                                <p class="small text-body-secondary mb-0">The card is made in your browser. Nothing you type is uploaded.</p>
-                            </div></div></div>
+                        <div class="wp-hero" style="--wp-accent:#7f1d1d"><span class="ng-eyebrow"><i></i>Friday, 25 December 2026</span></div>
+                        <nav class="wp-jump" aria-label="On this page"><a class="ng-chip" href="#wcMaker">Make a card</a><a class="ng-chip" href="#w1">Short Christmas wishes</a><a class="ng-chip" href="#w2">For family and parents</a><a class="ng-chip" href="#w3">For friends</a><a class="ng-chip" href="#w4">For colleagues and customers</a><a class="ng-chip" href="#w5">Christmas WhatsApp status</a><a class="ng-chip" href="#money">Money tip</a><a class="ng-chip" href="#faq">FAQs</a></nav>
+                        <div class="wp-maker" id="wcMaker">
+                            <div class="wp-stage"><canvas id="wcCanvas" class="wc-cv" width="1080" height="1080" role="img" aria-label="Wish card preview: Merry Christmas"></canvas></div>
+                            <div class="wp-panel">
+                                <h2>Make your own card</h2>
+                                <div class="mb-3"><label class="form-label fw-semibold" for="wcName"><span class="wp-step">1</span>Your name (printed on the card)</label><input class="form-control form-control-lg" id="wcName" maxlength="40" autocomplete="off" placeholder="e.g. The Sharma family"></div>
+                                <div class="mb-3"><label class="form-label fw-semibold" for="wcWish"><span class="wp-step">2</span>Choose a wish</label><select class="form-select form-select-lg" id="wcWish"></select></div>
+                                <div class="mb-3"><div class="form-label fw-semibold"><span class="wp-step">3</span>Design</div><div class="d-flex gap-3" id="wcDesigns"></div></div>
+                                <div class="form-check form-switch mb-4"><input class="form-check-input" type="checkbox" role="switch" id="wcTall"><label class="form-check-label" for="wcTall">Tall card for WhatsApp status and stories</label></div>
+                                <div class="wp-actions"><button type="button" class="btn btn-primary rounded-pill" id="wcDown"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16"/></svg>Download card</button><button type="button" class="btn btn-success rounded-pill" id="wcShare"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>Share</button></div>
+                                <p class="wp-private"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>The card is made in your browser. Nothing you type is uploaded.</span></p>
+                            </div>
                         </div>
                         <script type="application/json" id="ng-wish-cfg">{"slug": "christmas-wishes", "path": "christmas-wishes", "motif": "star", "title": "Merry Christmas", "wishes": ["Merry Christmas! May your home be warm, your table full and your heart at peace.", "Wishing you a Christmas of fairy lights, plum cake and the people you love most.", "May the star that shone over Bethlehem bring light and hope to your home. Merry Christmas.", "Peace on earth, joy in every home and a little extra cake for you. Merry Christmas!", "Here is to slow mornings, long dinners and loud carols. Have a wonderful Christmas.", "Lights on, cake out, heart full. Merry Christmas.", "All I want for Christmas is peace, cake and my people.", "Less hurry, more carols. Merry Christmas, everyone."], "palettes": [["#7f1d1d", "#b91c1c", "#ffffff", "#fde68a"], ["#14532d", "#166534", "#ffffff", "#fca5a5"], ["#1e1b4b", "#3730a3", "#ffffff", "#fcd34d"]], "tagline": "Free money calculators", "shareLine": "Make your own card:", "labels": {"design": "Design", "copied": "Copied"}}</script>
+<div style="--wp-accent:#7f1d1d">
+                        <section class="wp-sec" id="w1" aria-labelledby="w1h">
+                            <h2 class="wp-sec-h" id="w1h">Short Christmas wishes <span class="wp-count">5</span></h2>
+                            <ul class="ng-wishes"><li class="ng-wish"><p class="ng-wt">Merry Christmas! May your home be warm, your table full and your heart at peace.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=Merry%20Christmas%21%20May%20your%20home%20be%20warm%2C%20your%20table%20full%20and%20your%20heart%20at%20peace.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">Wishing you a Christmas of fairy lights, plum cake and the people you love most.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=Wishing%20you%20a%20Christmas%20of%20fairy%20lights%2C%20plum%20cake%20and%20the%20people%20you%20love%20most.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">May the star that shone over Bethlehem bring light and hope to your home. Merry Christmas.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=May%20the%20star%20that%20shone%20over%20Bethlehem%20bring%20light%20and%20hope%20to%20your%20home.%20Merry%20Christmas.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">Peace on earth, joy in every home and a little extra cake for you. Merry Christmas!</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=Peace%20on%20earth%2C%20joy%20in%20every%20home%20and%20a%20little%20extra%20cake%20for%20you.%20Merry%20Christmas%21%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">Here is to slow mornings, long dinners and loud carols. Have a wonderful Christmas.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=Here%20is%20to%20slow%20mornings%2C%20long%20dinners%20and%20loud%20carols.%20Have%20a%20wonderful%20Christmas.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li></ul>
+                        </section>
+                        <section class="wp-sec" id="w2" aria-labelledby="w2h">
+                            <h2 class="wp-sec-h" id="w2h">For family and parents <span class="wp-count">4</span></h2>
+                            <ul class="ng-wishes"><li class="ng-wish"><p class="ng-wt">Maa, Papa, the best gift under our tree is still the two of you. Merry Christmas.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=Maa%2C%20Papa%2C%20the%20best%20gift%20under%20our%20tree%20is%20still%20the%20two%20of%20you.%20Merry%20Christmas.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">To my family: thank you for every hug, every meal and every quiet word this year. Merry Christmas to all of us.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=To%20my%20family%3A%20thank%20you%20for%20every%20hug%2C%20every%20meal%20and%20every%20quiet%20word%20this%20year.%20Merry%20Christmas%20to%20all%20of%20us.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">May our home always smell of cake and coffee, and always be full of laughter. Merry Christmas, family.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=May%20our%20home%20always%20smell%20of%20cake%20and%20coffee%2C%20and%20always%20be%20full%20of%20laughter.%20Merry%20Christmas%2C%20family.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">Far from home this Christmas, but you are in every carol I hear. Save me a slice of cake!</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=Far%20from%20home%20this%20Christmas%2C%20but%20you%20are%20in%20every%20carol%20I%20hear.%20Save%20me%20a%20slice%20of%20cake%21%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li></ul>
+                        </section>
+                        <section class="wp-sec" id="w3" aria-labelledby="w3h">
+                            <h2 class="wp-sec-h" id="w3h">For friends <span class="wp-count">4</span></h2>
+                            <ul class="ng-wishes"><li class="ng-wish"><p class="ng-wt">Secret Santa or not, you are the best gift this year gave me. Merry Christmas, friend!</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=Secret%20Santa%20or%20not%2C%20you%20are%20the%20best%20gift%20this%20year%20gave%20me.%20Merry%20Christmas%2C%20friend%21%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">To the friend who turns every gathering into a party: have the merriest Christmas yet.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=To%20the%20friend%20who%20turns%20every%20gathering%20into%20a%20party%3A%20have%20the%20merriest%20Christmas%20yet.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">May your stocking be full and your group chat even fuller. Merry Christmas!</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=May%20your%20stocking%20be%20full%20and%20your%20group%20chat%20even%20fuller.%20Merry%20Christmas%21%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">Cake, carols and catching up: that is all I want this Christmas. Let us make it happen.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=Cake%2C%20carols%20and%20catching%20up%3A%20that%20is%20all%20I%20want%20this%20Christmas.%20Let%20us%20make%20it%20happen.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li></ul>
+                        </section>
+                        <section class="wp-sec" id="w4" aria-labelledby="w4h">
+                            <h2 class="wp-sec-h" id="w4h">For colleagues and customers <span class="wp-count">4</span></h2>
+                            <ul class="ng-wishes"><li class="ng-wish"><p class="ng-wt">Thank you for a year of good work and good company. Merry Christmas to you and your family.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=Thank%20you%20for%20a%20year%20of%20good%20work%20and%20good%20company.%20Merry%20Christmas%20to%20you%20and%20your%20family.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">Warm Christmas wishes from all of us. May the season bring you rest, joy and a bright new year.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=Warm%20Christmas%20wishes%20from%20all%20of%20us.%20May%20the%20season%20bring%20you%20rest%2C%20joy%20and%20a%20bright%20new%20year.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">To our customers: thank you for trusting us this year. Wishing you a peaceful and happy Christmas.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=To%20our%20customers%3A%20thank%20you%20for%20trusting%20us%20this%20year.%20Wishing%20you%20a%20peaceful%20and%20happy%20Christmas.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">Wishing the whole team a well-earned break, a merry Christmas and a fresh start in January.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=Wishing%20the%20whole%20team%20a%20well-earned%20break%2C%20a%20merry%20Christmas%20and%20a%20fresh%20start%20in%20January.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li></ul>
+                        </section>
+                        <section class="wp-sec" id="w5" aria-labelledby="w5h">
+                            <h2 class="wp-sec-h" id="w5h">Christmas WhatsApp status <span class="wp-count">3</span></h2>
+                            <ul class="ng-wishes"><li class="ng-wish"><p class="ng-wt">Lights on, cake out, heart full. Merry Christmas.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=Lights%20on%2C%20cake%20out%2C%20heart%20full.%20Merry%20Christmas.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">All I want for Christmas is peace, cake and my people.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=All%20I%20want%20for%20Christmas%20is%20peace%2C%20cake%20and%20my%20people.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li><li class="ng-wish"><p class="ng-wt">Less hurry, more carols. Merry Christmas, everyone.</p><div class="wp-btns"><button type="button" class="btn ng-copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg><span class="ng-bl">Copy</span></button><button type="button" class="btn ng-use"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m3 16 5-5 4 4 3-3 6 6"/></svg><span>Use on card</span></button><a class="btn ng-wa" href="https://wa.me/?text=Less%20hurry%2C%20more%20carols.%20Merry%20Christmas%2C%20everyone.%0A%0Ahttps%3A//nivesguru.in/christmas-wishes" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a></div></li></ul>
+                        </section>
+</div>
 
                     </div>
                 </div>
@@ -478,16 +604,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 col-lg-10">
-                    <h2>Short Christmas wishes</h2>
-                    <ul class="ng-wishes"><li class="ng-wish"><p class="ng-wt">Merry Christmas! May your home be warm, your table full and your heart at peace.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">Wishing you a Christmas of fairy lights, plum cake and the people you love most.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">May the star that shone over Bethlehem bring light and hope to your home. Merry Christmas.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">Peace on earth, joy in every home and a little extra cake for you. Merry Christmas!</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">Here is to slow mornings, long dinners and loud carols. Have a wonderful Christmas.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li></ul>
-                    <h2>For family and parents</h2>
-                    <ul class="ng-wishes"><li class="ng-wish"><p class="ng-wt">Maa, Papa, the best gift under our tree is still the two of you. Merry Christmas.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">To my family: thank you for every hug, every meal and every quiet word this year. Merry Christmas to all of us.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">May our home always smell of cake and coffee, and always be full of laughter. Merry Christmas, family.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">Far from home this Christmas, but you are in every carol I hear. Save me a slice of cake!</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li></ul>
-                    <h2>For friends</h2>
-                    <ul class="ng-wishes"><li class="ng-wish"><p class="ng-wt">Secret Santa or not, you are the best gift this year gave me. Merry Christmas, friend!</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">To the friend who turns every gathering into a party: have the merriest Christmas yet.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">May your stocking be full and your group chat even fuller. Merry Christmas!</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">Cake, carols and catching up: that is all I want this Christmas. Let us make it happen.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li></ul>
-                    <h2>For colleagues and customers</h2>
-                    <ul class="ng-wishes"><li class="ng-wish"><p class="ng-wt">Thank you for a year of good work and good company. Merry Christmas to you and your family.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">Warm Christmas wishes from all of us. May the season bring you rest, joy and a bright new year.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">To our customers: thank you for trusting us this year. Wishing you a peaceful and happy Christmas.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">Wishing the whole team a well-earned break, a merry Christmas and a fresh start in January.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li></ul>
-                    <h2>Christmas WhatsApp status</h2>
-                    <ul class="ng-wishes"><li class="ng-wish"><p class="ng-wt">Lights on, cake out, heart full. Merry Christmas.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">All I want for Christmas is peace, cake and my people.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li><li class="ng-wish"><p class="ng-wt">Less hurry, more carols. Merry Christmas, everyone.</p><button type="button" class="btn btn-sm btn-outline-secondary rounded-pill ng-copy">Copy</button> <button type="button" class="btn btn-sm btn-outline-primary rounded-pill ng-use">Use on card</button></li></ul>
+                    <div class="wp-money" id="money"><span class="wp-tag">Money tip</span>
                     <h2>Christmas week: a 20-minute year-end money review</h2>
                     <p>The quiet days between Christmas and New Year are a good time to look back at your money. Staying with a plan matters: ₹5,000 a month in a SIP for 25 years grows to about <b>₹94,88,175</b> at an assumed 12% a year (returns are not guaranteed).</p>
                     <ul>
@@ -496,8 +613,11 @@
                         <li><b>Look at the long game.</b> The <a href="retirement-calculator">retirement calculator</a> shows whether your savings are on track.</li>
                         <li>Check nominees on bank accounts, investments and insurance before the year ends.</li>
                     </ul>
+                    <a class="btn btn-primary rounded-pill px-4 mt-2" href="systematic-investment-plan-sip-return-calculator">Open the calculator →</a>
+                    </div>
                     <h2>More wishes and cards</h2>
-                    <p><a href="new-year-wishes">New Year Wishes</a> · <a href="lohri-wishes">Lohri Wishes</a> · <a href="makar-sankranti-wishes">Makar Sankranti Wishes</a> · <a href="netaji-jayanti-wishes">Netaji Jayanti and Parakram Diwas Wishes</a> · <a href="national-girl-child-day-wishes">National Girl Child Day Wishes</a> · <a href="republic-day-wishes">Republic Day Wishes</a> · <a href="saraswati-puja-wishes">Saraswati Puja and Vasant Panchami Wishes</a> · <a href="maha-shivratri-wishes">Maha Shivratri Wishes</a> · <a href="wishes">All festival wishes</a></p>
+                    <ul class="wp-rel"><li><a href="new-year-wishes"><b>New Year Wishes</b><small>1 January</small></a></li><li><a href="lohri-wishes"><b>Lohri Wishes</b><small>13 January</small></a></li><li><a href="makar-sankranti-wishes"><b>Makar Sankranti Wishes</b><small>15 January</small></a></li><li><a href="netaji-jayanti-wishes"><b>Netaji Jayanti and Parakram Diwas Wishes</b><small>23 January</small></a></li><li><a href="national-girl-child-day-wishes"><b>National Girl Child Day Wishes</b><small>24 January</small></a></li><li><a href="republic-day-wishes"><b>Republic Day Wishes</b><small>26 January</small></a></li><li><a href="saraswati-puja-wishes"><b>Saraswati Puja and Vasant Panchami Wishes</b><small>11 February</small></a></li><li><a href="maha-shivratri-wishes"><b>Maha Shivratri Wishes</b><small>6 March</small></a></li></ul>
+                    <p><a class="btn btn-outline-primary rounded-pill px-4" href="wishes">All festival wishes →</a></p>
 
                     <h2 id="faq">Frequently asked questions</h2>
                     <h3>When is Christmas in 2026?</h3>
@@ -513,6 +633,40 @@
     </section>
     <section class="internal-links py-5">
         <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card border-0 bg-light my-2">
+                        <div class="card-body">
+                            <h2 class="fs-6 ps-3 mt-2">Popular salary &amp; tax calculators</h2>
+                            <hr class="mx-3 w-25" />
+                            <ul class="nav">
+                                <li class="nav-item"><a class="nav-link" href="income-tax-calculator">Income Tax Calculator 2026-27</a></li>
+                                <li class="nav-item"><a class="nav-link" href="salary-calculator">In-Hand Salary Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="epf-calculator">EPF Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="hra-calculator">HRA Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="gratuity-calculator">Gratuity Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="gst-calculator">GST Calculator (GST 2.0)</a></li>
+                                <li class="nav-item"><a class="nav-link" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="goal-sip-calculator">Goal SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="cagr-calculator">CAGR Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
+                                <li class="nav-item"><a class="nav-link" href="old-vs-new-tax-regime-calculator">Old vs New Regime Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="rent-receipt-generator">Rent Receipt Generator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="advance-tax-calculator">Advance Tax Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="nps-vs-ppf-vs-epf-calculator">NPS vs PPF vs EPF Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="leave-encashment-calculator">Leave Encashment Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="da-calculator">DA Calculator (63%)</a></li>
+                                <li class="nav-item"><a class="nav-link" href="personal-loan-emi-calculator">Personal Loan EMI Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="car-loan-emi-calculator">Car Loan EMI Calculator</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
             <div class="row">
                 <div class="col-lg-4 col-md-6 col-12">
                     <div class="card lead fs-6 my-4">
@@ -762,7 +916,8 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 text-light text-center">
-                    <p>🇮🇳 Nivesguru &copy 2026 | Co-Sponserd -
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy 2026 | Co-sponsored by
                         <a class="text-warning" href="https://wheelguru.in" target="_blank">Wheelguru</a>
                         <br>
                         Designed & Developed by : Team
@@ -772,9 +927,8 @@
             </div>
         </div>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
-        crossorigin="anonymous"></script>
+    <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
     <script src="/app.js"></script>
+    <script src="/assets/js/theme.js?v=5" defer></script>
 </body>
 </html>

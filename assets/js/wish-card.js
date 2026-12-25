@@ -179,10 +179,12 @@
     });
     // Copy and "use on card" buttons on the list of wishes.
     document.addEventListener('click', function (e) {
+        var wa = e.target.closest('.ng-wa'); if (wa) { track('wish_share_whatsapp', { occasion: C.slug }); return; }
         var b = e.target.closest('.ng-copy, .ng-use'); if (!b) return;
         var li = b.closest('.ng-wish'), txt = li.querySelector('.ng-wt').textContent.trim();
         if (b.classList.contains('ng-copy')) {
-            var done = function () { var o = b.textContent; b.textContent = C.labels.copied; setTimeout(function () { b.textContent = o; }, 1500); };
+            var lb = b.querySelector('.ng-bl') || b;
+            var done = function () { var o = lb.textContent; lb.textContent = C.labels.copied; b.classList.add('is-done'); setTimeout(function () { lb.textContent = o; b.classList.remove('is-done'); }, 1500); };
             if (navigator.clipboard) navigator.clipboard.writeText(txt + '\nhttps://nivesguru.in/' + C.path).then(done, function () { });
             track('wish_copy', { occasion: C.slug });
         } else {
