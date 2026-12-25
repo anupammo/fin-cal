@@ -23,7 +23,7 @@ URLs never change, and the wishes stay valid. Only the year, the dates and the o
 ## Every year, in October or November
 
 1. Set `YEAR` in `wish_helpers.py` to the coming year, and drop any `year=` overrides that are now in the past.
-2. Update the `iso=` date and the three `date=(en, hi, bn)` strings for each occasion. Then update any FAQ that names a date or a count (e.g. "78th Republic Day").
+2. Run `python3 tools/page-generator/next_year_dates.py <year>`: it prints the computed date for fixed-date, weekday-rule and Easter occasions and marks the rest CHECK. Then update the `iso=` date and the three `date=(en, hi, bn)` strings for each occasion. Then update any FAQ that names a date or a count (e.g. "78th Republic Day").
    - Lunar festivals move every year: Holi, Diwali, Durga Puja, Eid, Navratri, Raksha Bandhan and others. Check Drik Panchang, and a Bengali panjika for Bengal dates.
    - Fixed dates stay the same: 1 Jan, 26 Jan, 8 Mar, 14 Apr, 15 Aug, 5 Sep, 2 Oct, 14 Nov and 25 Dec. Only the weekday changes.
    - For Eid, keep the "(expected; depends on the moon sighting)" note.
