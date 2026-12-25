@@ -180,7 +180,10 @@
     function fileName() { return C.slug + (state.name ? '-' + state.name.replace(/[^\w\u0900-\u097f\u0980-\u09ff]+/g, '-').slice(0, 30) : '') + '.png'; }
 
     var wSel = $('wcWish');
-    wSel.innerHTML = C.wishes.map(function (x, i) { var o = document.createElement('option'); o.value = i; o.textContent = x.length > 70 ? x.slice(0, 68) + '…' : x; return o.outerHTML; }).join('');
+    // Every wish on the page, grouped by section, so the picker and the lists below always match.
+    function opt(i) { var o = document.createElement('option'); o.value = i; var x = C.wishes[i]; o.textContent = x.length > 70 ? x.slice(0, 68) + '…' : x; return o; }
+    if (C.groups) C.groups.forEach(function (g) { var og = document.createElement('optgroup'); og.label = g[0]; for (var k = g[1]; k < g[1] + g[2]; k++) og.appendChild(opt(k)); wSel.appendChild(og); });
+    else C.wishes.forEach(function (x, i) { wSel.appendChild(opt(i)); });
     var dBox = $('wcDesigns');
     dBox.innerHTML = C.palettes.map(function (p, i) {
         return '<button type="button" class="wc-sw" data-i="' + i + '" aria-label="' + C.labels.design + ' ' + (i + 1) + '" style="background:linear-gradient(135deg,' + p[0] + ',' + p[1] + ')"></button>';
@@ -288,11 +291,60 @@
             track('wish_copy', { occasion: C.slug });
         } else {
             var i = C.wishes.indexOf(txt);
-            if (i < 0) { C.wishes.push(txt); var o = document.createElement('option'); o.value = C.wishes.length - 1; o.textContent = txt.length > 70 ? txt.slice(0, 68) + '…' : txt; wSel.appendChild(o); i = C.wishes.length - 1; }
+            if (i < 0) { C.wishes.push(txt); wSel.appendChild(opt(C.wishes.length - 1)); i = C.wishes.length - 1; }
             state.wish = i; wSel.value = i; draw();
-            $('wcMaker').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            // Take the visitor to the preview, keep focus visible, announce it, and offer a way back to the wish.
+            origin = b; var back = $('wcBack'); if (back) back.hidden = false;
+            var target = innerWidth < 992 ? document.querySelector('.wp-stage') : $('wcMaker');
+            target.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'start' });
+            try { cv.focus({ preventScroll: true }); } catch (e2) { }
+            var lv = $('wcLive'); if (lv) { lv.textContent = ''; setTimeout(function () { lv.textContent = C.labels.added; }, 50); }
+            track('wish_use_on_card', { occasion: C.slug });
         }
     });
+    var origin = null, RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if ($('wcBack')) $('wcBack').addEventListener('click', function () {
+        if (!origin) return; var li = origin.closest('.ng-wish');
+        li.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'center' }); try { origin.focus({ preventScroll: true }); } catch (e) { }
+        this.hidden = true; origin = null;
+    });
+    // Sticky "On this page" chips: header height drives the offsets, and the chip for the section in view is highlighted.
+    var hdr = document.querySelector('header, .navbar');
+    function setHdr() { if (hdr && getComputedStyle(hdr).position !== 'static') document.documentElement.style.setProperty('--ng-hdr', Math.round(hdr.getBoundingClientRect().height) + 'px'); }
+    setHdr(); addEventListener('resize', setHdr);
+    var jump = document.querySelector('.wp-jump');
+    if (jump && 'IntersectionObserver' in window) {
+        var chips = {}; [].forEach.call(jump.querySelectorAll('a[href^="#"]'), function (a) { chips[a.getAttribute('href').slice(1)] = a; });
+        var vis = {};
+        var io = new IntersectionObserver(function (es) {
+            es.forEach(function (e) { vis[e.target.id] = e.isIntersecting; });
+            var ids = Object.keys(chips), cur = null;
+            for (var k = 0; k < ids.length; k++) if (vis[ids[k]]) { cur = ids[k]; break; }
+            if (!cur) return;
+            ids.forEach(function (id) { if (id === cur) chips[id].setAttribute('aria-current', 'true'); else chips[id].removeAttribute('aria-current'); });
+            var c = chips[cur], l = c.offsetLeft - jump.offsetLeft - 12;
+            if (l < jump.scrollLeft || l + c.offsetWidth > jump.scrollLeft + jump.clientWidth) jump.scrollTo({ left: l, behavior: RM ? 'auto' : 'smooth' });
+        }, { rootMargin: '-35% 0px -55% 0px' });
+        Object.keys(chips).forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
+    }
+    // Phones: when the form is on screen but the preview is not, a bar at the bottom shows the live card with Download and Share.
+    var stage = document.querySelector('.wp-stage'), panel = document.querySelector('.wp-panel'), dock = null, dctx = null;
+    if (stage && panel && 'IntersectionObserver' in window) {
+        dock = document.createElement('div'); dock.className = 'wp-dock'; dock.id = 'wcDock'; dock.setAttribute('aria-hidden', 'true');
+        dock.innerHTML = '<canvas width="104" height="104" aria-hidden="true"></canvas><button type="button" class="wd-t" tabindex="-1">' + C.labels.dock + '<small>' + C.labels.see_card + ' ↑</small></button>' +
+            '<button type="button" class="btn btn-primary" tabindex="-1" aria-label="' + C.labels.down + '">' + $('wcDown').querySelector('svg').outerHTML + '</button>' +
+            '<button type="button" class="btn btn-success" tabindex="-1" aria-label="' + C.labels.share + '">' + $('wcShare').querySelector('svg').outerHTML + '</button>';
+        document.body.appendChild(dock); dctx = dock.querySelector('canvas').getContext('2d');
+        var bs = dock.querySelectorAll('button');
+        bs[0].addEventListener('click', function () { stage.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'start' }); });
+        bs[1].addEventListener('click', function () { $('wcDown').click(); });
+        bs[2].addEventListener('click', function () { $('wcShare').click(); });
+        var sv = true, pv = false;
+        var upd = function () { var on = pv && !sv && innerWidth < 992; dock.classList.toggle('is-on', on); dock.setAttribute('aria-hidden', on ? 'false' : 'true'); [].forEach.call(bs, function (b) { b.tabIndex = on ? 0 : -1; }); };
+        new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.target === stage) sv = e.isIntersecting; else pv = e.isIntersecting; }); upd(); }).observe(stage);
+        new IntersectionObserver(function (es) { es.forEach(function (e) { pv = e.isIntersecting; }); upd(); }).observe(panel);
+    }
+    var _draw2 = draw; draw = function () { _draw2(); if (dctx) { dctx.clearRect(0, 0, 104, 104); var h = 104 * cv.height / cv.width; dctx.drawImage(cv, 0, (104 - h) / 2, 104, h); } };
     mark();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
     draw();
