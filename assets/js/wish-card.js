@@ -52,6 +52,57 @@
             var cx = W * 0.5, cy = y0 + 1.5 * b, r = b * 0.42;
             ctx.strokeStyle = '#000080'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(cx, cy, r, 0, 7); ctx.stroke();
             for (var i = 0; i < 24; i++) { var a = i * Math.PI / 12; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.lineTo(cx + r * Math.cos(a), cy + r * Math.sin(a)); ctx.stroke(); }
+        } else if (m === 'holi') {
+            var cols = ['#facc15', '#f472b6', '#22c55e', '#38bdf8', '#fb923c', '#ffffff'];
+            [[0.15, 0.1, 0.11], [0.42, 0.06, 0.07], [0.7, 0.12, 0.12], [0.9, 0.05, 0.06], [0.88, 0.3, 0.07], [0.28, 0.22, 0.05], [0.58, 0.25, 0.04]].forEach(function (c, i) {
+                ctx.fillStyle = cols[i % cols.length]; ctx.globalAlpha = 0.75;
+                for (var j = 0; j < 9; j++) { var a2 = j * 0.7 + i, rr = W * c[2] * (j ? 0.32 : 1); ctx.beginPath(); ctx.arc(W * c[0] + (j ? Math.cos(a2) * W * c[2] * 1.3 : 0), H * c[1] + (j ? Math.sin(a2) * W * c[2] * 1.1 : 0), rr, 0, 7); ctx.fill(); }
+            });
+            ctx.globalAlpha = 1;
+        } else if (m === 'flower' || m === 'heart' || m === 'star' || m === 'confetti') {
+            var pts = [[0.12, 0.1, 1], [0.86, 0.12, 1.3], [0.62, 0.06, 0.6], [0.36, 0.16, 0.5], [0.92, 0.36, 0.55]];
+            pts.forEach(function (q, i) {
+                var x = W * q[0], y = H * q[1], r = W * 0.045 * q[2];
+                ctx.fillStyle = i % 2 ? '#ffffff' : P[3]; ctx.globalAlpha = i % 2 ? 0.8 : 1;
+                if (m === 'flower') { for (var k2 = 0; k2 < 5; k2++) { var an = k2 * 1.2566; ctx.beginPath(); ctx.arc(x + Math.cos(an) * r * 0.7, y + Math.sin(an) * r * 0.7, r * 0.55, 0, 7); ctx.fill(); } ctx.fillStyle = P[0]; ctx.beginPath(); ctx.arc(x, y, r * 0.35, 0, 7); ctx.fill(); }
+                else if (m === 'heart') { ctx.beginPath(); ctx.moveTo(x, y + r * 0.9); ctx.bezierCurveTo(x - r * 1.6, y - r * 0.2, x - r * 0.6, y - r * 1.3, x, y - r * 0.4); ctx.bezierCurveTo(x + r * 0.6, y - r * 1.3, x + r * 1.6, y - r * 0.2, x, y + r * 0.9); ctx.fill(); }
+                else if (m === 'star') { ctx.beginPath(); for (var k3 = 0; k3 < 10; k3++) { var rad = k3 % 2 ? r * 0.45 : r, a3 = -Math.PI / 2 + k3 * Math.PI / 5; ctx.lineTo(x + Math.cos(a3) * rad, y + Math.sin(a3) * rad); } ctx.closePath(); ctx.fill(); }
+                else { for (var k4 = 0; k4 < 7; k4++) { ctx.save(); ctx.translate(x + Math.cos(k4 * 0.9) * r * 1.6, y + Math.sin(k4 * 1.3) * r * 1.2); ctx.rotate(k4); ctx.fillStyle = ['#facc15', '#f472b6', '#38bdf8', '#ffffff', '#4ade80'][k4 % 5]; ctx.fillRect(-r * 0.25, -r * 0.1, r * 0.5, r * 0.2); ctx.restore(); } }
+            });
+            ctx.globalAlpha = 1;
+        } else if (m === 'diya') {
+            [[0.2, 0.15, 1.2], [0.8, 0.12, 1], [0.5, 0.08, 0.7]].forEach(function (q) {
+                var x = W * q[0], y = H * q[1], r = W * 0.05 * q[2];
+                ctx.fillStyle = P[3]; ctx.globalAlpha = 0.25; ctx.beginPath(); ctx.arc(x, y - r * 0.6, r * 1.4, 0, 7); ctx.fill(); ctx.globalAlpha = 1;
+                ctx.beginPath(); ctx.moveTo(x, y - r * 1.4); ctx.quadraticCurveTo(x + r * 0.45, y - r * 0.6, x, y - r * 0.2); ctx.quadraticCurveTo(x - r * 0.45, y - r * 0.6, x, y - r * 1.4); ctx.fill();
+                ctx.fillStyle = '#ffffff'; ctx.globalAlpha = 0.9; ctx.beginPath(); ctx.ellipse(x, y, r * 1.1, r * 0.45, 0, 0, Math.PI); ctx.fill(); ctx.globalAlpha = 1;
+            });
+        } else if (m === 'moon') {
+            var mx = W * 0.8, my = H * 0.14, mr = W * 0.09;
+            ctx.fillStyle = P[3]; ctx.beginPath(); ctx.arc(mx, my, mr, 0, 7); ctx.fill();
+            var gm = ctx.createLinearGradient(0, 0, W * 0.3, H); gm.addColorStop(0, P[0]); gm.addColorStop(1, P[1]);
+            ctx.fillStyle = gm; ctx.beginPath(); ctx.arc(mx + mr * 0.45, my - mr * 0.2, mr * 0.85, 0, 7); ctx.fill();
+            ctx.fillStyle = '#ffffff';
+            [[0.15, 0.08], [0.3, 0.16], [0.55, 0.06], [0.92, 0.32], [0.1, 0.3]].forEach(function (q, i) { ctx.globalAlpha = 0.7; ctx.beginPath(); ctx.arc(W * q[0], H * q[1], i % 2 ? 5 : 8, 0, 7); ctx.fill(); });
+            ctx.globalAlpha = 1;
+        } else if (m === 'sun') {
+            var sx = W * 0.82, sy = H * 0.13, sr = W * 0.08;
+            ctx.strokeStyle = P[3]; ctx.lineWidth = 8; ctx.lineCap = 'round';
+            for (var k5 = 0; k5 < 12; k5++) { var a5 = k5 * Math.PI / 6; ctx.beginPath(); ctx.moveTo(sx + Math.cos(a5) * sr * 1.3, sy + Math.sin(a5) * sr * 1.3); ctx.lineTo(sx + Math.cos(a5) * sr * 1.75, sy + Math.sin(a5) * sr * 1.75); ctx.stroke(); }
+            ctx.fillStyle = P[3]; ctx.beginPath(); ctx.arc(sx, sy, sr, 0, 7); ctx.fill();
+        } else if (m === 'book') {
+            var bx = W * 0.78, by = H * 0.13, bs = W * 0.12;
+            ctx.fillStyle = '#ffffff'; ctx.globalAlpha = 0.92;
+            ctx.beginPath(); ctx.moveTo(bx, by); ctx.quadraticCurveTo(bx - bs * 0.5, by - bs * 0.25, bx - bs, by - bs * 0.1); ctx.lineTo(bx - bs, by + bs * 0.55); ctx.quadraticCurveTo(bx - bs * 0.5, by + bs * 0.4, bx, by + bs * 0.65); ctx.closePath(); ctx.fill();
+            ctx.beginPath(); ctx.moveTo(bx, by); ctx.quadraticCurveTo(bx + bs * 0.5, by - bs * 0.25, bx + bs, by - bs * 0.1); ctx.lineTo(bx + bs, by + bs * 0.55); ctx.quadraticCurveTo(bx + bs * 0.5, by + bs * 0.4, bx, by + bs * 0.65); ctx.closePath(); ctx.fill();
+            ctx.globalAlpha = 1; ctx.strokeStyle = P[3]; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(bx, by + bs * 0.65); ctx.stroke();
+            ctx.fillStyle = P[3]; [[0.14, 0.1], [0.3, 0.06]].forEach(function (q) { ctx.beginPath(); ctx.arc(W * q[0], H * q[1], 9, 0, 7); ctx.fill(); });
+        } else if (m === 'rakhi') {
+            var rx = W * 0.5, ry = H * 0.14, rr2 = W * 0.06;
+            ctx.strokeStyle = P[3]; ctx.lineWidth = 10; ctx.beginPath(); ctx.moveTo(0, ry); ctx.bezierCurveTo(W * 0.25, ry - 30, W * 0.75, ry + 30, W, ry); ctx.stroke();
+            ctx.fillStyle = '#ffffff'; for (var k6 = 0; k6 < 8; k6++) { var a6 = k6 * Math.PI / 4; ctx.beginPath(); ctx.ellipse(rx + Math.cos(a6) * rr2, ry + Math.sin(a6) * rr2, rr2 * 0.55, rr2 * 0.3, a6, 0, 7); ctx.fill(); }
+            ctx.fillStyle = P[3]; ctx.beginPath(); ctx.arc(rx, ry, rr2 * 0.7, 0, 7); ctx.fill();
+            ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.arc(rx, ry, rr2 * 0.3, 0, 7); ctx.fill();
         } else if (m === 'lotus') {
             var lx = W * 0.5, ly = H * 0.2, s = W * 0.12;
             ctx.fillStyle = P[3];
