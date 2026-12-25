@@ -201,10 +201,11 @@ Order matters: the tool comes first, then content, then the product tip.
 ├ H1: "<Occasion> Wishes <Year>"   (large, bold, tight letter-spacing)
 ├ Tagline: "<n> wishes · copy or make a card with your name · free"
 ├ Date pill (eyebrow): ● Friday, 29 October 2027 …          (dot in the occasion's accent colour)
-├ Jump chips (horizontal scroll): Make a card · <each section> · Money tip · FAQs
+├ Jump chips (horizontal scroll, STICKY under the header, current section highlighted): Make a card · <each section> · Money tip · FAQs
 ├ CARD MAKER (id=wcMaker)
 │   ├ Stage: <canvas> preview (sticky on desktop)
-│   └ Panel: 1 Your name · 2 Pick a wish · 3 Design swatches · Tall-card switch
+│   └ Panel (4 fieldsets with numbered legends): 1 Personalise (name, send-to, photo, logo) · 2 Choose a wish (every wish, grouped by section) · 3 Design (colours, Bold/Light, tall card) · 4 Save or send (Download, Share, Video)
+│   └ Phones only: bottom dock with live thumbnail + Download + Share while the form is on screen and the preview is not
 │            [Download card] [Share] · 🔒 "Made in your browser. Nothing is uploaded."
 ├ WISH SECTIONS (each: H2 + count pill + grid of wish cards)
 │   └ Wish card: text · [Copy] [Use on card] [WhatsApp]   (left accent stripe in the occasion colour)
@@ -228,7 +229,15 @@ Money-tips paragraph + links to product hubs · FAQ
 ```
 
 **Interaction details**
-- **Use on card** puts the wish into the card maker (adding it to the dropdown if needed), redraws, and scrolls smoothly to the maker.
+- **Use on card** selects that wish in the picker, redraws, scrolls to the **preview** (phones) or the maker (desktop), moves focus to the canvas, announces "Wish added to your card" in an `aria-live` region, and shows a **"Back to the wish"** button that returns to the same wish and restores focus to its button. Never leave the visitor stranded at the top of a long page.
+
+**Navigation system (the rules behind it)**
+1. **One source of truth for wishes:** the picker lists every wish on the page, grouped with `<optgroup>` by section heading, in page order. The index is stable and is what personal links use (`?w=`).
+2. **Wayfinding on long pages:** the "On this page" chips are `position: sticky` under the site header with a translucent, blurred background. An IntersectionObserver (root margin about −35% / −55%) marks the section in view with `aria-current="true"` and scrolls that chip into view horizontally.
+3. **Offsets come from the real header:** JS writes the header height to `--ng-hdr`. Sticky tops and every anchor's `scroll-margin-top` use `calc(var(--ng-hdr) + <chip bar height>)`, so no heading ever hides under the bars.
+4. **Keep the result visible:** on desktop the preview is sticky beside the form. On phones, a bottom dock (live 52px thumbnail, "See card ↑", Download, Share) appears only while the form is on screen and the preview is not. It respects `safe-area-inset-bottom`, its buttons are taken out of the tab order while it is hidden, and it is hidden at ≥992px.
+5. **Clear steps:** the panel uses `<fieldset>`/`<legend>` with numbered steps 1–4, so screen readers announce each group and every control sits under a step.
+6. **Motion:** all programmatic scrolling switches to instant under `prefers-reduced-motion`.
 - **Copy** writes "wish + newline + tracked page link" to the clipboard. The label changes to "Copied" with a success tint for 1.5 s.
 - **WhatsApp** is a plain `https://wa.me/?text=` link with the wish + tracked URL. It works without JavaScript.
 - **Share** uses the Web Share API with the PNG file where `navigator.canShare({files})` is true (most Android and iOS browsers). Otherwise it opens WhatsApp with the text and link.
@@ -237,7 +246,7 @@ Money-tips paragraph + links to product hubs · FAQ
 - **Tall card** switches to a 1080×1920 story/status format.
 - Touch targets are at least 44 px. Download and Share are at least 48 px high, and stack on narrow screens (`grid-template-columns: repeat(auto-fit, minmax(170px, 1fr))`) so long Hindi/Bengali labels don't wrap.
 - Layout: desktop = preview and panel side by side (`1.05fr 1fr`), preview `position: sticky; top: <header height>`. Wish grid `repeat(auto-fill, minmax(min(100%, 420px), 1fr))`, i.e. 2 columns on desktop and 1 on phones.
-- Anchors get `scroll-margin-top` equal to the header height.
+- Anchors get `scroll-margin-top: calc(var(--ng-hdr) + 64px)` (header + sticky chip bar).
 
 ---
 
@@ -392,6 +401,7 @@ It is idempotent, so a yearly refresh is a single run.
 | `wish_card_download` | occasion, design, tall | Card PNG downloaded |
 | `wish_card_share` | occasion, method (`native` / `whatsapp_text`) | Card shared |
 | `wish_card_video` | occasion, format (`mp4` / `webm`) | Animated card made |
+| `wish_use_on_card` | occasion | Wish picked from the list for the card |
 | `wish_card_photo` / `wish_card_logo` / `wish_card_style` | occasion (style) | Card personalised |
 | `wish_link_create` / `wish_link_open` | occasion | Personalised greeting link sent / opened (the share loop's k) |
 | (pageview, UTM) | `utm_source` = share / copy / whatsapp, `utm_medium` = wish_card / wish_text, `utm_campaign` = slug | Visits **from** the share loop |
@@ -445,7 +455,7 @@ Mark `wish_card_share` and `wish_share_whatsapp` as key events in GA4.
 **Browser test** (headless, every occasion × language, at 390 px and 1280 px):
 - No JS errors. `scrollWidth` ≤ viewport (no horizontal scroll). Site header present.
 - Wish count ≥ 15, and the number of WhatsApp links equals the wish count. The card dropdown has at least 5 options.
-- Functional test on one page per language: Use on card selects that wish; Copy writes a link with UTM tags; the WhatsApp href contains the wish and the tracked URL.
+- Functional test on one page per language: Use on card selects that wish, focuses the canvas, announces it, and Back returns to the wish; the picker holds every wish on the page; the chip bar is sticky and highlights the section in view; on a 390px screen the dock appears while editing the design step and hides when the preview is visible; Copy writes a link with UTM tags; the WhatsApp href contains the wish and the tracked URL.
 - Render the card with a sample name for each motif and **look at the images**: no text overlap, footer URL fits, Indic glyphs correct.
 - Dark-mode screenshots of one page per language.
 

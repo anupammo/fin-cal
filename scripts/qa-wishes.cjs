@@ -68,6 +68,21 @@ for (const l of ['', 'hi/', 'bn/']) for (const f of fs.readdirSync(path.join(SIT
   if (!/noindex/.test(g.robots)) bad('personal link: not noindex');
   if (/\?/.test(g.canon)) bad('personal link: canonical has query');
   if (g.name !== 'Amit' || g.to !== 'bRiya' && g.to !== 'Riya' && !g.to.includes('Riya') || g.wish !== '2') bad('personal link: form not prefilled ' + JSON.stringify(g));
+  // Navigation: picker has every wish, sticky chips, use-on-card focus + back, phone dock
+  await p.goto(B + '/bn/durga-puja-wishes', { waitUntil: 'load' });
+  const nv = await p.evaluate(() => ({ opts: document.querySelectorAll('#wcWish option').length, wishes: document.querySelectorAll('.ng-wish').length,
+    sticky: getComputedStyle(document.querySelector('.wp-jump')).position }));
+  if (nv.opts !== nv.wishes) bad(`nav: picker has ${nv.opts} options for ${nv.wishes} wishes`);
+  if (nv.sticky !== 'sticky') bad('nav: chip bar is not sticky');
+  await p.locator('.ng-wish').nth(15).locator('.ng-use').click(); await p.waitForTimeout(1500);
+  const uc = await p.evaluate(() => ({ focus: document.activeElement.id, back: !document.getElementById('wcBack').hidden, live: document.getElementById('wcLive').textContent }));
+  if (uc.focus !== 'wcCanvas' || !uc.back || !uc.live) bad('nav: use-on-card focus/back/announce ' + JSON.stringify(uc));
+  await p.click('#wcBack'); await p.waitForTimeout(1200);
+  if (!(await p.evaluate(() => document.activeElement.classList.contains('ng-use')))) bad('nav: back-to-wish did not restore focus');
+  await p.locator('#wcStyles').scrollIntoViewIfNeeded(); await p.waitForTimeout(500);
+  if (!(await p.evaluate(() => document.getElementById('wcDock').classList.contains('is-on')))) bad('nav: phone dock not shown while editing');
+  await p.locator('.wp-stage').scrollIntoViewIfNeeded(); await p.waitForTimeout(500);
+  if (await p.evaluate(() => document.getElementById('wcDock').classList.contains('is-on'))) bad('nav: dock still shown with preview visible');
   await p.goto(B + '/diwali-wishes', { waitUntil: 'load' });
   const cd = await p.evaluate(() => { const c = document.getElementById('wcCount'); return c.hidden ? null : c.textContent; });
   if (!cd) bad('countdown chip not shown on /diwali-wishes');

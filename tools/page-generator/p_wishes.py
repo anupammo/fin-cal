@@ -400,11 +400,26 @@ CSS = '''    <style>
         .wp-hero .ng-eyebrow { color: var(--ng-text); border-radius: 16px; line-height: 1.45; padding: .4rem .9rem; }
         .wp-hero .ng-eyebrow i { flex: none; }
         .wp-hero .ng-eyebrow i { background: var(--wp-accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--wp-accent) 22%, transparent); }
-        .wp-jump { display: flex; gap: .5rem; overflow-x: auto; scrollbar-width: none; margin: 0 0 1.75rem; padding: 2px 2px 6px; -webkit-mask-image: linear-gradient(90deg, #000 92%, transparent); mask-image: linear-gradient(90deg, #000 92%, transparent); }
+        .wp-jump { display: flex; gap: .5rem; overflow-x: auto; scrollbar-width: none; margin: 0 -12px 1.75rem; padding: 8px 12px; position: sticky; top: var(--ng-hdr, 62px); z-index: 1010; background: color-mix(in srgb, var(--ng-bg) 88%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); -webkit-mask-image: linear-gradient(90deg, #000 92%, transparent); mask-image: linear-gradient(90deg, #000 92%, transparent); }
         .wp-jump::-webkit-scrollbar { display: none; }
         .wp-jump .ng-chip { flex: none; white-space: nowrap; }
-        .wp-maker { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); align-items: start; scroll-margin-top: 84px; }
-        @media (min-width: 992px) { .wp-maker { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); } .wp-stage { position: sticky; top: 84px; } }
+        .wp-jump .ng-chip[aria-current="true"] { background: var(--ng-primary); border-color: var(--ng-primary); color: #fff; }
+        .wp-fs { border: 0; border-top: 1px solid var(--ng-border); margin: 0; padding: 1.1rem 0 1.25rem; min-width: 0; }
+        .wp-fs legend { float: none; display: flex; align-items: center; font-size: 1rem; font-weight: 700; color: var(--ng-heading); margin-bottom: .75rem; }
+        .wp-fs-last { padding-bottom: 0; }
+        .wp-back { display: block; margin: .9rem auto 0; min-height: 44px; font-weight: 600; }
+        .wp-dock { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 1030; display: flex; align-items: center; gap: .6rem; padding: .5rem .6rem; border-radius: 20px; background: var(--ng-surface); border: 1px solid var(--ng-border); box-shadow: var(--ng-shadow-lg); transform: translateY(140%); transition: transform .25s var(--ng-ease, ease); }
+        .wp-dock.is-on { transform: none; }
+        .wp-dock canvas { width: 52px; height: 52px; border-radius: 12px; flex: none; background: var(--ng-surface-2); }
+        .wp-dock .wd-t { flex: 1; min-width: 0; border: 0; background: none; text-align: left; color: var(--ng-heading); font-weight: 700; line-height: 1.2; padding: 0; min-height: 44px; }
+        .wp-dock .wd-t small { display: block; font-weight: 500; color: var(--ng-primary); }
+        .wp-dock .btn { width: 46px; height: 46px; padding: 0; border-radius: 50%; display: inline-grid; place-items: center; flex: none; }
+        .wp-dock .btn svg { width: 20px; height: 20px; margin: 0; }
+        @media (min-width: 992px) { .wp-dock { display: none; } }
+        @media (prefers-reduced-motion: reduce) { .wp-dock { transition: none; } }
+        .wp-maker { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); align-items: start; scroll-margin-top: calc(var(--ng-hdr, 62px) + 64px); }
+        .wp-stage { scroll-margin-top: calc(var(--ng-hdr, 62px) + 64px); }
+        @media (min-width: 992px) { .wp-maker { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); } .wp-stage { position: sticky; top: calc(var(--ng-hdr, 62px) + 68px); } }
         .wp-stage { background: var(--ng-surface); border: 1px solid var(--ng-border); border-radius: var(--ng-radius-lg); padding: clamp(.75rem, 2vw, 1.25rem); box-shadow: var(--ng-shadow); }
         .wc-cv { display: block; width: auto; height: auto; max-width: 100%; max-height: 70vh; margin: 0 auto; border-radius: var(--ng-radius); box-shadow: var(--ng-shadow-lg); }
         .wp-panel { background: var(--ng-surface); border: 1px solid var(--ng-border); border-radius: var(--ng-radius-lg); padding: clamp(1.25rem, 3vw, 2rem); box-shadow: var(--ng-shadow); }
@@ -419,7 +434,8 @@ CSS = '''    <style>
         .wp-actions .btn-success { background: #1f8f4e; border-color: #1f8f4e; }
         .wp-actions svg { width: 20px; height: 20px; flex: none; }
         .wp-private { display: flex; gap: .5rem; align-items: flex-start; color: var(--ng-muted); font-size: .82rem; margin: .9rem 0 0; }
-        .wp-sec { margin-top: 2.75rem; scroll-margin-top: 84px; }
+        .wp-sec { margin-top: 2.75rem; scroll-margin-top: calc(var(--ng-hdr, 62px) + 64px); }
+        #money, #faq { scroll-margin-top: calc(var(--ng-hdr, 62px) + 64px); }
         .wp-sec-h { display: flex; align-items: center; gap: .6rem; margin: 0 0 1rem; font-size: clamp(1.2rem, 1rem + .8vw, 1.55rem); font-weight: 750; letter-spacing: -.01em; }
         .wp-count { font-size: .78rem; font-weight: 650; color: var(--ng-muted); background: var(--ng-fill-1, var(--ng-surface-2)); border-radius: 999px; padding: .15rem .6rem; }
         .ng-wishes { list-style: none; padding: 0; margin: 0; display: grid; gap: .85rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); }
@@ -497,19 +513,22 @@ ICON = {
     'lock': '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>',
 }
 EXTRA_UI = {
-    'en': dict(style='Style', bold='Bold', light='Light', photo='Add photo', logo='Add logo', remove='Remove', video='Video card', recording='Making video…',
+    'en': dict(st_personal='Personalise', st_wish='Choose a wish', st_design='Design', st_send='Save or send', all_n='{n} wishes', dock='Your card', back_wish='Back to the wish', added='Wish added to your card', see_card='See card',
+               style='Style', bold='Bold', light='Light', photo='Add photo', logo='Add logo', remove='Remove', video='Video card', recording='Making video…',
                media_note='Your photo or shop logo stays on your device.', to='Send to (optional)', to_ph='e.g. Riya', to_note='Add a name and Share sends a personal link that greets them.',
                greetBoth='{to}, {from} sent you this card', greetFrom='{from} sent you this card', greetTo='{to}, this card is for you', greet_cta='Make your own card and send one back',
                forName='For {to}', openLine='Open your card:', today='Today', tomorrow='Tomorrow', inDays='In {n} days', ics='Add to calendar', ics_all='Add all festival dates to your calendar',
                policy='How we write and check these pages', jump_card='Make a card', jump_money='Money tip', jump_faq='FAQs', wa='WhatsApp', tip='Money tip', open_calc='Open the calculator',
                s1='Your name', s2='Pick a wish', s3='Pick a design', upnext='Coming up next', past='this year'),
-    'hi': dict(style='स्टाइल', bold='रंगीन', light='हल्का', photo='फ़ोटो जोड़ें', logo='लोगो जोड़ें', remove='हटाएं', video='वीडियो कार्ड', recording='वीडियो बन रहा है…',
+    'hi': dict(st_personal='अपना बनाएं', st_wish='शुभकामना चुनें', st_design='डिज़ाइन', st_send='सेव करें या भेजें', all_n='{n} शुभकामनाएं', dock='आपका कार्ड', back_wish='शुभकामना पर वापस जाएं', added='शुभकामना कार्ड पर लग गई', see_card='कार्ड देखें',
+               style='स्टाइल', bold='रंगीन', light='हल्का', photo='फ़ोटो जोड़ें', logo='लोगो जोड़ें', remove='हटाएं', video='वीडियो कार्ड', recording='वीडियो बन रहा है…',
                media_note='आपकी फ़ोटो या दुकान का लोगो आपके फ़ोन में ही रहता है।', to='किसे भेजना है (ज़रूरी नहीं)', to_ph='जैसे रिया', to_note='नाम जोड़ें, तो शेयर करने पर उन्हें उनके नाम वाला लिंक जाएगा।',
                greetBoth='{to}, {from} ने आपको यह कार्ड भेजा है', greetFrom='{from} ने आपको यह कार्ड भेजा है', greetTo='{to}, यह कार्ड आपके लिए है', greet_cta='अपना कार्ड बनाएं और जवाब में भेजें',
                forName='{to} के लिए', openLine='अपना कार्ड खोलें:', today='आज', tomorrow='कल', inDays='{n} दिन बाद', ics='कैलेंडर में जोड़ें', ics_all='सभी त्योहारों की तारीख़ें अपने कैलेंडर में जोड़ें',
                policy='ये पेज हम कैसे लिखते और जांचते हैं', jump_card='कार्ड बनाएं', jump_money='पैसे की बात', jump_faq='सवाल-जवाब', wa='व्हाट्सऐप', tip='पैसे की काम की बात', open_calc='कैलकुलेटर खोलें',
                s1='आपका नाम', s2='शुभकामना चुनें', s3='डिज़ाइन चुनें', upnext='आगे आने वाले त्योहार', past='इस साल'),
-    'bn': dict(style='স্টাইল', bold='রঙিন', light='হালকা', photo='ছবি যোগ করুন', logo='লোগো যোগ করুন', remove='সরান', video='ভিডিও কার্ড', recording='ভিডিও তৈরি হচ্ছে…',
+    'bn': dict(st_personal='নিজের মতো করুন', st_wish='শুভেচ্ছা বাছুন', st_design='ডিজাইন', st_send='সেভ করুন বা পাঠান', all_n='{n}টি শুভেচ্ছা', dock='আপনার কার্ড', back_wish='শুভেচ্ছায় ফিরে যান', added='শুভেচ্ছাটি কার্ডে বসানো হয়েছে', see_card='কার্ড দেখুন',
+               style='স্টাইল', bold='রঙিন', light='হালকা', photo='ছবি যোগ করুন', logo='লোগো যোগ করুন', remove='সরান', video='ভিডিও কার্ড', recording='ভিডিও তৈরি হচ্ছে…',
                media_note='আপনার ছবি বা দোকানের লোগো আপনার ফোনেই থাকে।', to='কাকে পাঠাবেন (ঐচ্ছিক)', to_ph='যেমন রিয়া', to_note='নাম লিখলে শেয়ার করার সময় তাঁর নামে একটা লিংক যাবে।',
                greetBoth='{to}, {from} আপনাকে এই কার্ডটা পাঠিয়েছেন', greetFrom='{from} আপনাকে এই কার্ডটা পাঠিয়েছেন', greetTo='{to}, এই কার্ডটা আপনার জন্য', greet_cta='নিজের কার্ড বানিয়ে উত্তরে পাঠান',
                forName='{to}-এর জন্য', openLine='আপনার কার্ড খুলুন:', today='আজ', tomorrow='কাল', inDays='আর {n} দিন', ics='ক্যালেন্ডারে যোগ করুন', ics_all='সব উৎসবের তারিখ নিজের ক্যালেন্ডারে যোগ করুন',
@@ -580,27 +599,38 @@ def short_date(o, lang):
 
 def maker_html(o, lang):
     u = UI[lang]; x = EXTRA_UI[lang]; i = ALL.index(lang)
-    card_wishes = [w for sec in (o['sections'][lang][0], o['sections'][lang][-1]) for w in sec[1]]
+    card_wishes = [w for h, ws in o['sections'][lang] for w in ws]  # every wish, in page order (index = ?w= in personal links)
+    groups, n0 = [], 0
+    for h, ws in o['sections'][lang]: groups.append([h, n0, len(ws)]); n0 += len(ws)
     cfg = dict(slug=o['slug'], path=('' if lang == 'en' else lang + '/') + o['slug'], motif=o['motif'], title=o['card'][i],
-               wishes=card_wishes, palettes=o['palettes'], tagline=u['tagline'], shareLine=u['shareLine'],
-               iso=o.get('iso', ''), labels=dict(design=u['design'], copied=u['copied'], **{k: x[k] for k in ('greetBoth', 'greetFrom', 'greetTo', 'forName', 'openLine', 'today', 'tomorrow', 'inDays', 'recording')}))
+               wishes=card_wishes, groups=groups, palettes=o['palettes'], tagline=u['tagline'], shareLine=u['shareLine'],
+               iso=o.get('iso', ''), labels=dict(design=u['design'], copied=u['copied'], **{k: x[k] for k in ('greetBoth', 'greetFrom', 'greetTo', 'forName', 'openLine', 'today', 'tomorrow', 'inDays', 'recording', 'dock', 'back_wish', 'added', 'see_card')}, down=u['down'], share=u['share']))
     img = sample_path(o, lang)
     return f'''                        <div class="wp-greet" id="wcGreet" hidden><b></b><span>{x['greet_cta']} ↓</span></div>
                         <div class="wp-maker" id="wcMaker">
-                            <div class="wp-stage"><img id="wcPoster" class="wc-cv" src="/{img}" width="1080" height="1080" alt="{esc(o['card'][i])}: {esc(card_wishes[0])}" fetchpriority="high" decoding="async"><canvas id="wcCanvas" class="wc-cv" width="1080" height="1080" role="img" aria-label="{esc(u['cards_alt'])}: {esc(o['card'][i])}" hidden></canvas></div>
+                            <div class="wp-stage"><img id="wcPoster" class="wc-cv" src="/{img}" width="1080" height="1080" alt="{esc(o['card'][i])}: {esc(card_wishes[0])}" fetchpriority="high" decoding="async"><canvas id="wcCanvas" class="wc-cv" width="1080" height="1080" role="img" tabindex="-1" aria-label="{esc(u['cards_alt'])}: {esc(o['card'][i])}" hidden></canvas><button type="button" class="btn btn-outline-primary rounded-pill wp-back" id="wcBack" hidden>↑ {x['back_wish']}</button><p class="visually-hidden" id="wcLive" aria-live="polite"></p></div>
                             <div class="wp-panel">
                                 <h2>{u['maker']}</h2>
-                                <div class="mb-3"><label class="form-label fw-semibold" for="wcName"><span class="wp-step">1</span>{u['name']}</label><input class="form-control form-control-lg" id="wcName" maxlength="40" autocomplete="off" placeholder="{esc(u['ph'])}"></div>
-                                <div class="mb-3"><label class="form-label fw-semibold" for="wcTo">{x['to']}</label><input class="form-control" id="wcTo" maxlength="40" autocomplete="off" placeholder="{esc(x['to_ph'])}"><div class="form-text">{x['to_note']}</div></div>
-                                <div class="mb-3"><label class="form-label fw-semibold" for="wcWish"><span class="wp-step">2</span>{u['wish']}</label><select class="form-select form-select-lg" id="wcWish"></select></div>
-                                <div class="mb-3"><div class="form-label fw-semibold"><span class="wp-step">3</span>{u['design']}</div><div class="d-flex gap-3" id="wcDesigns"></div></div>
-                                <div class="mb-3"><div class="form-label fw-semibold" id="wcStyleL">{x['style']}</div><div class="wp-seg" id="wcStyles" role="group" aria-labelledby="wcStyleL"><button type="button" data-s="0">{x['bold']}</button><button type="button" data-s="1">{x['light']}</button></div></div>
-                                <div class="wp-media mb-2"><label class="btn btn-outline-secondary rounded-pill">{ICON['img']}{x['photo']}<input type="file" accept="image/*" id="wcPhoto" class="visually-hidden"></label><button type="button" class="btn btn-link btn-sm" id="wcPhotoX" hidden>{x['remove']}</button>
+                                <fieldset class="wp-fs"><legend><span class="wp-step">1</span>{x['st_personal']}</legend>
+                                <div class="mb-3"><label class="form-label fw-semibold" for="wcName">{u['name']}</label><input class="form-control form-control-lg" id="wcName" maxlength="40" autocomplete="off" placeholder="{esc(u['ph'])}"></div>
+                                <div class="mb-3"><label class="form-label fw-semibold" for="wcTo">{x['to']}</label><input class="form-control" id="wcTo" maxlength="40" autocomplete="off" placeholder="{esc(x['to_ph'])}" aria-describedby="wcToH"><div class="form-text" id="wcToH">{x['to_note']}</div></div>
+                                <div class="wp-media"><label class="btn btn-outline-secondary rounded-pill">{ICON['img']}{x['photo']}<input type="file" accept="image/*" id="wcPhoto" class="visually-hidden"></label><button type="button" class="btn btn-link btn-sm" id="wcPhotoX" hidden>{x['remove']}</button>
                                     <label class="btn btn-outline-secondary rounded-pill">{ICON['shop']}{x['logo']}<input type="file" accept="image/*" id="wcLogo" class="visually-hidden"></label><button type="button" class="btn btn-link btn-sm" id="wcLogoX" hidden>{x['remove']}</button></div>
-                                <p class="form-text mt-0 mb-3">{x['media_note']}</p>
-                                <div class="form-check form-switch mb-4"><input class="form-check-input" type="checkbox" role="switch" id="wcTall"><label class="form-check-label" for="wcTall">{u['tall']}</label></div>
+                                <p class="form-text mt-2 mb-0">{x['media_note']}</p>
+                                </fieldset>
+                                <fieldset class="wp-fs"><legend><span class="wp-step">2</span>{x['st_wish']}</legend>
+                                <label class="visually-hidden" for="wcWish">{u['wish']}</label><select class="form-select form-select-lg" id="wcWish"></select>
+                                <div class="form-text">{x['all_n'].replace('{n}', str(len(card_wishes)))}</div>
+                                </fieldset>
+                                <fieldset class="wp-fs"><legend><span class="wp-step">3</span>{x['st_design']}</legend>
+                                <div class="d-flex gap-3 mb-3" id="wcDesigns" role="group" aria-label="{esc(u['design'])}"></div>
+                                <div class="mb-3"><div class="wp-seg" id="wcStyles" role="group" aria-label="{esc(x['style'])}"><button type="button" data-s="0">{x['bold']}</button><button type="button" data-s="1">{x['light']}</button></div></div>
+                                <div class="form-check form-switch mb-0"><input class="form-check-input" type="checkbox" role="switch" id="wcTall"><label class="form-check-label" for="wcTall">{u['tall']}</label></div>
+                                </fieldset>
+                                <fieldset class="wp-fs wp-fs-last"><legend><span class="wp-step">4</span>{x['st_send']}</legend>
                                 <div class="wp-actions"><button type="button" class="btn btn-primary rounded-pill" id="wcDown">{ICON['dl']}{u['down']}</button><button type="button" class="btn btn-success rounded-pill" id="wcShare">{ICON['share']}{u['share']}</button><button type="button" class="btn btn-outline-primary rounded-pill" id="wcVideo" hidden>{ICON['video']}<span>{x['video']}</span></button></div>
                                 <p class="wp-private">{ICON['lock']}<span>{u['note']}</span></p>
+                                </fieldset>
                             </div>
                         </div>
                         <script type="application/json" id="ng-wish-cfg">{json.dumps(cfg, ensure_ascii=False).replace('</', '<\\/')}</script>
