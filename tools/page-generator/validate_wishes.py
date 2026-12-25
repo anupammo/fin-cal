@@ -50,6 +50,7 @@ def check(mod):
             if lang == 'hi' and 'शुभकामनाएँ' in blob: e('hi: write शुभकामनाएं (anusvara), not शुभकामनाएँ')
             for href in re.findall(r'href="([^"]+)"', o['money'][lang]):
                 if href.startswith('http'): e(f'{lang}: external link {href}'); continue
+                if lang != 'en' and not href.startswith('/'): e(f'{lang}: relative link {href} resolves under /{lang}/; start it with /')
                 p = href.lstrip('/')
                 if p in ('', 'hi/', 'bn/'): continue
                 if not os.path.exists(os.path.join(REPO, p + '.html')): e(f'{lang}: broken link {href}')

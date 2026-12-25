@@ -373,7 +373,7 @@ O['easter'] = dict(
         'en': f'''<h2>Easter week is also financial year-end week</h2>
                     <p>In {YEAR}, Easter falls just days before 31 March, the last day of FY {PREV_FY}. It is a good moment for a fresh start with money too. Starting with just ₹2,000 a month in a SIP from April, you could build about <b>{inr(EASTER_SIP)}</b> in 10 years at an assumed 12% a year (returns are not guaranteed). Before the year closes:</p>
                     <ul>
-                        <li>If you use the old tax regime, check whether your 80C-type tax-saving investments for FY {PREV_FY} are complete in the <a href="80c-tax-saving-calculator">80C calculator</a>.</li>
+                        <li>If you use the old tax regime, check whether your 80C-type tax-saving investments for FY {PREV_FY} are complete in the <a href="/80c-tax-saving-calculator">80C calculator</a>.</li>
                         <li>Not sure which regime suits you for next year? Compare both in the <a href="old-vs-new-tax-regime-calculator">old vs new tax regime calculator</a>.</li>
                         <li>Begin the new year with a small monthly SIP; try your own numbers in the <a href="systematic-investment-plan-sip-return-calculator">SIP calculator</a>.</li>
                     </ul>''',
@@ -387,7 +387,7 @@ O['easter'] = dict(
         'bn': f'''<h2>ইস্টারের সপ্তাহই অর্থবর্ষের শেষ সপ্তাহ</h2>
                     <p>{YEAR} সালে ইস্টার পড়ছে 31 মার্চের কয়েকদিন আগে, যেটা FY {PREV_FY}-এর শেষ দিন। টাকাপয়সার ক্ষেত্রেও নতুন শুরুর এটা ভালো সময়। এপ্রিল থেকে মাসে মাত্র ₹2,000-এর SIP, আনুমানিক বছরে 12% রিটার্নে 10 বছরে প্রায় <b>{inr(EASTER_SIP)}</b> হতে পারে (রিটার্নের নিশ্চয়তা নেই)। বছর শেষ হওয়ার আগে:</p>
                     <ul>
-                        <li>পুরোনো কর ব্যবস্থায় থাকলে দেখে নিন FY {PREV_FY}-এর 80C ধরনের কর-সাশ্রয়ী বিনিয়োগ পুরো হয়েছে কি না, <a href="80c-tax-saving-calculator">80C ক্যালকুলেটরে</a> (ইংরেজিতে)।</li>
+                        <li>পুরোনো কর ব্যবস্থায় থাকলে দেখে নিন FY {PREV_FY}-এর 80C ধরনের কর-সাশ্রয়ী বিনিয়োগ পুরো হয়েছে কি না, <a href="/80c-tax-saving-calculator">80C ক্যালকুলেটরে</a> (ইংরেজিতে)।</li>
                         <li>সামনের বছরে কোন ব্যবস্থা ভালো, তুলনা করুন <a href="/bn/old-vs-new-tax-regime-calculator">পুরোনো বনাম নতুন কর ব্যবস্থা ক্যালকুলেটরে</a>।</li>
                         <li>নতুন বছর শুরু করুন ছোট একটা মাসিক SIP দিয়ে; নিজের হিসেব দেখুন <a href="/bn/systematic-investment-plan-sip-return-calculator">SIP ক্যালকুলেটরে</a>।</li>
                     </ul>''',
@@ -499,7 +499,7 @@ O['new-financial-year'] = dict(
                     <p>April is the easiest month to set up a calm financial year. A ₹5,000 monthly SIP kept flat for 15 years grows to about <b>{inr(FY_FLAT)}</b>, but raising it by 10% every April takes it to about <b>{inr(FY_STEP)}</b>, both at an assumed 12% a year (returns are not guaranteed). Three things to do this month:</p>
                     <ul>
                         <li>Choose your tax regime and tell your employer, so the right TDS is cut from the first salary. Compare both in the <a href="old-vs-new-tax-regime-calculator">old vs new tax regime calculator</a>.</li>
-                        <li>If you stay with the old regime, spread 80C-type investments such as PPF or ELSS across the year from April instead of rushing in March. Plan it in the <a href="80c-tax-saving-calculator">80C calculator</a>.</li>
+                        <li>If you stay with the old regime, spread 80C-type investments such as PPF or ELSS across the year from April instead of rushing in March. Plan it in the <a href="/80c-tax-saving-calculator">80C calculator</a>.</li>
                         <li>Step up your SIP with this year's increment. See the difference in the <a href="step-up-sip-calculator">step-up SIP calculator</a>.</li>
                     </ul>''',
         'hi': f'''<h2>FY {FY} की मनी चेकलिस्ट</h2>
@@ -513,7 +513,7 @@ O['new-financial-year'] = dict(
                     <p>নিশ্চিন্ত একটা অর্থবর্ষ গোছানোর সবচেয়ে সহজ মাস এপ্রিল। মাসে ₹5,000-এর SIP 15 বছর একই রাখলে প্রায় <b>{inr(FY_FLAT)}</b> হয়, কিন্তু প্রতি এপ্রিলে 10% বাড়ালে পৌঁছয় প্রায় <b>{inr(FY_STEP)}</b>-তে, দুটোই আনুমানিক বছরে 12% রিটার্নে (রিটার্নের নিশ্চয়তা নেই)। এই মাসে তিনটে কাজ:</p>
                     <ul>
                         <li>কর ব্যবস্থা বেছে নিয়োগকর্তাকে জানিয়ে দিন, যাতে প্রথম মাইনে থেকেই সঠিক TDS কাটে। দুটোর তুলনা করুন <a href="/bn/old-vs-new-tax-regime-calculator">পুরোনো বনাম নতুন কর ব্যবস্থা ক্যালকুলেটরে</a>।</li>
-                        <li>পুরোনো ব্যবস্থায় থাকলে PPF বা ELSS-এর মতো 80C ধরনের বিনিয়োগ মার্চের তাড়াহুড়োর বদলে এপ্রিল থেকেই সারা বছরে ভাগ করে নিন। পরিকল্পনা করুন <a href="80c-tax-saving-calculator">80C ক্যালকুলেটরে</a> (ইংরেজিতে)।</li>
+                        <li>পুরোনো ব্যবস্থায় থাকলে PPF বা ELSS-এর মতো 80C ধরনের বিনিয়োগ মার্চের তাড়াহুড়োর বদলে এপ্রিল থেকেই সারা বছরে ভাগ করে নিন। পরিকল্পনা করুন <a href="/80c-tax-saving-calculator">80C ক্যালকুলেটরে</a> (ইংরেজিতে)।</li>
                         <li>এ বছরের ইনক্রিমেন্টের সঙ্গে SIP-ও বাড়ান। তফাত দেখুন <a href="/bn/step-up-sip-calculator">স্টেপ-আপ SIP ক্যালকুলেটরে</a>।</li>
                     </ul>''',
     },
