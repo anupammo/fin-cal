@@ -596,7 +596,7 @@ Prioritised by **impact ÷ effort**. P0 = do next, P1 = this quarter, P2 = later
 | P1 | **Web Stories** (AMP) per major occasion | Google Discover and Image surfaces | 5–8 slides of cards with a link back |
 | ✅ | **`ItemList` schema on the hub** + `dateModified` on the hub | Rich results, freshness | |
 | P1 | **More languages** (Marathi, Tamil, Telugu, Gujarati, Kannada, Malayalam, Punjabi, Odia, Assamese) | Low competition, high volume in regional languages | Native writers only; the validator gets new script rules |
-| P2 | **Evergreen wish pages** (birthday, anniversary, good morning…; Section 16) | Year-round traffic, not only seasonal | Same system, `iso=None` (hide the date pill) |
+| ✅ | **Evergreen wish pages** (birthday, anniversary; next: good morning, congratulations…) | Year-round traffic, not only seasonal | [Ref] `wishes_data/w_ever.py` defines `E` with `evergreen=True` and no `iso`; the generator drops the year, date pill, countdown and .ics, lists them under "Any day" on the hub, and links them from every festival page. Keep them out of the calendar, .ics and home banner. |
 | P2 | **Regional festivals hub** per state | Local SEO, community engagement | |
 
 ### C. Distribution

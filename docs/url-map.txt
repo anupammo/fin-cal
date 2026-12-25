@@ -449,6 +449,12 @@
 /guru-nanak-jayanti-wishes
 /hi/guru-nanak-jayanti-wishes
 /bn/guru-nanak-jayanti-wishes
+/birthday-wishes
+/hi/birthday-wishes
+/bn/birthday-wishes
+/anniversary-wishes
+/hi/anniversary-wishes
+/bn/anniversary-wishes
 /editorial-policy
 /hi/editorial-policy
 /bn/editorial-policy

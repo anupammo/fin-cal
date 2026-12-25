@@ -113,7 +113,8 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 - [ ] P1: long-tail sub-pages for Diwali/Durga Puja (for boss, employees, customers) once Search Console shows the queries; Web Stories.
 - [x] P1 (26 Dec): 10 new occasions × en/hi/bn (Pongal, Valentine's Day, Easter, New Financial Year, Bohag Bihu, Buddha Purnima, Jamai Shashthi, Onam, Kojagari Lakshmi Puja, Guru Nanak Jayanti): 52 occasions, 156 pages. Dates flagged in the pages where calendars differ (Bohag Bihu 14/15 Apr, Jamai Shashthi 9/10 Jun, Guru Nanak Jayanti 13/14 Nov).
 - [x] Yearly refresh: `next_year_dates.py` + scheduled task on 1 Oct 2027 that prepares the 2028 refresh on a branch for owner review.
-- [ ] P2: evergreen pages (birthday, anniversary, retirement).
+- [x] Evergreen (26 Dec): Birthday (77 wishes, 16 sections) and Anniversary (66 wishes, 14 sections incl. work anniversary) in en/hi/bn, no year in URL/title, an "Any day" group on the hub, linked from every festival page; money tips: a child's birthday SIP/SSY, retirement check, couple goals, emergency fund.
+- [ ] P2: retirement, congratulations (new job/home/baby) and good-morning pages, only if the birthday/anniversary pages earn traffic first.
 - [ ] P1 (owner): WhatsApp channel, Instagram carousels, Shorts/Reels and Pinterest pins on the Section 9 timeline (T−7 and T−1 days).
 - [ ] Targets: share rate ≥ 15%, viral coefficient ≥ 0.3, tip-block CTR ≥ 3%, all wish URLs indexed within 4 weeks.
 

@@ -45,7 +45,9 @@ for (const l of ['', 'hi/', 'bn/']) for (const f of fs.readdirSync(path.join(SIT
         r.poster = pm && (pm[1] || pm[2]);
         if (!r.poster || !fs.existsSync(path.join(SITE, r.poster))) bad(`${tag}: sample card image missing ${r.poster}`);
         const ics = r.ics && path.join(SITE, r.ics);
-        if (!ics || !fs.existsSync(ics)) bad(`${tag}: calendar file missing`);
+        const evergreen = /\/(birthday|anniversary)-wishes$/.test(u) || !/wcCount/.test(html);
+        if (evergreen) { if (r.ics) bad(`${tag}: evergreen page should not offer a calendar file`); }
+        else if (!ics || !fs.existsSync(ics)) bad(`${tag}: calendar file missing`);
         else { const t = fs.readFileSync(ics, 'utf8'); if (!/^BEGIN:VCALENDAR\r\n[\s\S]*BEGIN:VEVENT[\s\S]*END:VCALENDAR\r\n$/.test(t) || t.split('\r\n').some(x => Buffer.byteLength(x) > 75)) bad(`${tag}: calendar file malformed`); }
       }
     }

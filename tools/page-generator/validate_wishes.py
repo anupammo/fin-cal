@@ -18,17 +18,19 @@ def texts(o, lang):
 
 def check(mod):
     errs = []
-    O = importlib.import_module('wishes_data.' + mod).O
+    M = importlib.import_module('wishes_data.' + mod); O = getattr(M, 'O', None) or getattr(M, 'E')
     for k, o in O.items():
         e = lambda m: errs.append(f'{mod}:{k}: {m}')
-        for f in ['slug', 'motif', 'iso', 'palettes', 'name', 'card', 'h1', 'date', 'sections', 'money', 'faqs']:
+        for f in (['slug', 'motif'] + ([] if o.get('evergreen') else ['iso']) + ['palettes', 'name', 'card', 'h1', 'date', 'sections', 'money', 'faqs']):
             if f not in o: e(f'missing {f}')
         if errs: continue
         if mod != 'w_march' and k in EXISTING: e('key already used')
         if not re.fullmatch(r'[a-z0-9-]+-wishes', o['slug']): e('slug must be lowercase and end in -wishes')
         if o['motif'] not in MOTIFS: e(f'motif {o["motif"]} not in {sorted(MOTIFS)}')
-        try: datetime.date.fromisoformat(o['iso'])
-        except Exception: e('iso not YYYY-MM-DD')
+        if not o.get('evergreen'):
+            try: datetime.date.fromisoformat(o['iso'])
+            except Exception: e('iso not YYYY-MM-DD')
+        elif 'iso' in o: e('evergreen pages have no iso')
         if len(o['palettes']) != 3 or any(len(p) != 4 or not all(re.fullmatch(r'#[0-9a-fA-F]{6}', c) for c in p) for p in o['palettes']): e('palettes must be 3 x 4 hex colours')
         for t in ('name', 'card', 'h1', 'date'):
             if len(o[t]) != 3: e(f'{t} needs (en, hi, bn)')

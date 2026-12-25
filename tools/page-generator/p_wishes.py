@@ -370,7 +370,13 @@ LIVE = ['w_march', 'w_a', 'w_b', 'w_c', 'w_d', 'w_e', 'w_f', 'w_g', 'w_h']  # ad
 for _m in LIVE:
     O.update(importlib.import_module('wishes_data.' + _m).O)
 O = dict(sorted(O.items(), key=lambda kv: kv[1]['iso']))
-O_BY_SLUG = {o["slug"]: o for o in O.values()}
+# Evergreen pages (birthday, anniversary): same shape, evergreen=True, no date. Kept out of the calendar, .ics and home banner.
+EVER_LIVE = ['w_ever']  # add 'w_ever' once validate_wishes.py passes on it
+EVER = {}
+for _m in EVER_LIVE:
+    EVER.update(importlib.import_module('wishes_data.' + _m).E)
+O_BY_SLUG = {o["slug"]: o for o in list(O.values()) + list(EVER.values())}
+ANYDAY = {'en': 'Any day', 'hi': 'किसी भी दिन', 'bn': 'যেকোনো দিন'}
 
 UI = {
     'en': dict(maker='Make your own card', name='Your name (printed on the card)', ph='e.g. The Sharma family', wish='Choose a wish', design='Design',
@@ -562,7 +568,12 @@ def add_ld(lang, slug, obj):
     open(f, 'w', encoding='utf-8').write(h)
 
 
+def O_BY_SLUG_K(k):
+    return O[k] if k in O else EVER[k]
+
+
 def short_date(o, lang):
+    if o.get('evergreen'): return ANYDAY[lang]
     d, m = int(o['iso'][8:10]), int(o['iso'][5:7])
     return f'{d} {MONTHS[lang][m - 1]}'
 
@@ -572,7 +583,7 @@ def maker_html(o, lang):
     card_wishes = [w for sec in (o['sections'][lang][0], o['sections'][lang][-1]) for w in sec[1]]
     cfg = dict(slug=o['slug'], path=('' if lang == 'en' else lang + '/') + o['slug'], motif=o['motif'], title=o['card'][i],
                wishes=card_wishes, palettes=o['palettes'], tagline=u['tagline'], shareLine=u['shareLine'],
-               iso=o['iso'], labels=dict(design=u['design'], copied=u['copied'], **{k: x[k] for k in ('greetBoth', 'greetFrom', 'greetTo', 'forName', 'openLine', 'today', 'tomorrow', 'inDays', 'recording')}))
+               iso=o.get('iso', ''), labels=dict(design=u['design'], copied=u['copied'], **{k: x[k] for k in ('greetBoth', 'greetFrom', 'greetTo', 'forName', 'openLine', 'today', 'tomorrow', 'inDays', 'recording')}))
     img = sample_path(o, lang)
     return f'''                        <div class="wp-greet" id="wcGreet" hidden><b></b><span>{x['greet_cta']} ↓</span></div>
                         <div class="wp-maker" id="wcMaker">
@@ -608,7 +619,8 @@ def wish_list(ws, lang, url):
 
 
 def occ_page(key, lang):
-    o = O[key]; i = ALL.index(lang); u = UI[lang]; x = EXTRA_UI[lang]; pre = '' if lang == 'en' else f'/{lang}/'
+    o = O[key] if key in O else EVER[key]; ev = bool(o.get('evergreen'))
+    i = ALL.index(lang); u = UI[lang]; x = EXTRA_UI[lang]; pre = '' if lang == 'en' else f'/{lang}/'
     YEAR = o.get('year', YEAR_DEFAULT)
     url = SITE + ('' if lang == 'en' else lang + '/') + o['slug']
     secs = o['sections'][lang]
@@ -622,13 +634,18 @@ def occ_page(key, lang):
                             {wish_list(ws, lang, url)}
                         </section>
 ''' for k, (h, ws) in enumerate(secs))
-    app = (f'''                        <div class="wp-hero" style="--wp-accent:{accent}"><span class="ng-eyebrow"><i></i>{esc(o['date'][i])}</span><span class="wp-cd" id="wcCount" hidden></span><a class="ng-chip wp-ics" href="/{ics_path(o['slug'], lang)}" download>{ICON['cal']}{x['ics']}</a></div>
+    app = (f'''                        <div class="wp-hero" style="--wp-accent:{accent}"><span class="ng-eyebrow"><i></i>{esc(o['date'][i])}</span>{'' if ev else f'<span class="wp-cd" id="wcCount" hidden></span><a class="ng-chip wp-ics" href="/{ics_path(o["slug"], lang)}" download>{ICON["cal"]}{x["ics"]}</a>'}</div>
                         <nav class="wp-jump" aria-label="{L(lang, 'On this page', 'इस पेज पर', 'এই পাতায়')}">{jump}</nav>
 ''' + maker_html(o, lang) + f'<div style="--wp-accent:{accent}">\n' + wishes + '</div>\n')
     m = re.search(r'href="([^"]+)"', o['money'][lang])
     cta = f'<a class="btn btn-primary rounded-pill px-4 mt-2" href="{m.group(1)}">{x["open_calc"]} →</a>' if m else ''
-    ks = list(O); j = ks.index(key); nxt = [ks[(j + d) % len(ks)] for d in range(1, min(9, len(ks)))]
-    rel = ''.join(f'<li><a href="{pre}{O[k]["slug"]}"><b>{esc(O[k]["h1"][i])}</b><small>{short_date(O[k], lang)}</small></a></li>' for k in nxt)
+    ks = list(O)
+    if ev:  # the next festivals from the build date, then the other evergreen pages
+        j = next((n for n, k in enumerate(ks) if O[k]['iso'] >= TODAY), 0)
+        nxt = [ks[(j + d) % len(ks)] for d in range(0, 7)] + [k for k in EVER if k != key]
+    else:
+        j = ks.index(key); nxt = [ks[(j + d) % len(ks)] for d in range(1, min(9, len(ks)))] + list(EVER)
+    rel = ''.join(f'<li><a href="{pre}{O_BY_SLUG_K(k)["slug"]}"><b>{esc(O_BY_SLUG_K(k)["h1"][i])}</b><small>{short_date(O_BY_SLUG_K(k), lang)}</small></a></li>' for k in nxt)
     content = (f'''                    <div class="wp-money" id="money"><span class="wp-tag">{x['tip']}</span>
                     {o['money'][lang].strip()}
                     {cta}
@@ -638,16 +655,26 @@ def occ_page(key, lang):
                     <p><a class="btn btn-outline-primary rounded-pill px-4" href="{pre}wishes">{L(lang, "All festival wishes", "सभी त्योहारों की शुभकामनाएं", "সব উৎসবের শুভেচ্ছা")} →</a></p>
 ''')
     nm = o['name'][i]
-    title = L(lang, f'{o["h1"][0]} {YEAR}: {n} Messages, Status & Free Card Maker | Nivesguru',
+    if ev:
+        title = L(lang, f'{o["h1"][0]}: {n} Messages, Status & Free Card Maker with Name | Nivesguru',
+                  f'{o["h1"][1]}: {n} संदेश, स्टेटस और नाम वाला मुफ़्त कार्ड | Nivesguru',
+                  f'{o["h1"][2]}: {n}টি বার্তা, স্ট্যাটাস আর নামসহ বিনামূল্যে কার্ড | Nivesguru')
+        desc = L(lang, f'{n} original {nm} wishes for family, partner, friends and colleagues, WhatsApp status lines, and a free card maker: add your name or a photo and share.',
+                 f'{nm} की {n} नई शुभकामनाएं — परिवार, जीवनसाथी, दोस्तों और सहकर्मियों के लिए, व्हाट्सऐप स्टेटस, और मुफ़्त कार्ड मेकर: अपना नाम या फ़ोटो जोड़ें और शेयर करें।',
+                 f'{nm}-এর {n}টি নতুন শুভেচ্ছা — পরিবার, জীবনসঙ্গী, বন্ধু আর সহকর্মীদের জন্য, হোয়াটসঅ্যাপ স্ট্যাটাস, আর বিনামূল্যে কার্ড মেকার: নিজের নাম বা ছবি দিয়ে শেয়ার করুন।')
+    title0 = L(lang, f'{o["h1"][0]} {YEAR}: {n} Messages, Status & Free Card Maker | Nivesguru',
               f'{o["h1"][1]} {YEAR}: {n} संदेश, स्टेटस और अपना कार्ड बनाएं | Nivesguru',
               f'{o["h1"][2]} {YEAR}: {n}টি বার্তা, স্ট্যাটাস আর নিজের কার্ড | Nivesguru')
-    desc = L(lang, f'{n} original {nm} wishes for family, friends, teachers and customers, WhatsApp status lines, and a free card maker: add your name and share. {nm} {YEAR} is on {o["date"][0].split(" (")[0].split(":")[0]}.',
+    desc0 = L(lang, f'{n} original {nm} wishes for family, friends, teachers and customers, WhatsApp status lines, and a free card maker: add your name and share. {nm} {YEAR} is on {o["date"][0].split(" (")[0].split(":")[0]}.',
              f'{nm} की {n} नई शुभकामनाएं — परिवार, दोस्तों, शिक्षकों और ग्राहकों के लिए, व्हाट्सऐप स्टेटस, और मुफ़्त कार्ड मेकर: अपना नाम जोड़ें और शेयर करें। {YEAR} में {nm}: {o["date"][1].split(" (")[0].split(":")[0]}।',
              f'{nm}-র {n}টি নতুন শুভেচ্ছা — পরিবার, বন্ধু, শিক্ষক আর গ্রাহকদের জন্য, হোয়াটসঅ্যাপ স্ট্যাটাস, আর বিনামূল্যে কার্ড মেকার: নিজের নাম দিয়ে শেয়ার করুন। {YEAR}-এ {nm}: {o["date"][2].split(" (")[0].split(":")[0]}।')
+    if not ev: title, desc = title0, desc0
+    basis = (L(lang, 'Wishes written for Nivesguru', 'शुभकामनाएं Nivesguru के लिए लिखी गईं', 'শুভেচ্ছাগুলো Nivesguru-র জন্য লেখা') if ev else
+             L(lang, 'Date as given by most calendars; check your local panchang', 'तारीख़ ज़्यादातर पंचांगों के अनुसार; स्थानीय पंचांग देख लें', 'তারিখ বেশিরভাগ পঞ্জিকা অনুযায়ী; স্থানীয় পঞ্জিকা দেখে নিন'))
     return dict(lang=lang, alternates=ALL, slug=o['slug'], image=SITE + 'res/meta/' + o['slug'] + '.png', title=title, description=desc,
-                app_name=o['h1'][i], h1=o['h1'][i] + f' {YEAR}', crumb=o['h1'][i],
+                app_name=o['h1'][i], h1=o['h1'][i] + ('' if ev else f' {YEAR}'), crumb=o['h1'][i],
                 tagline=L(lang, f'{n} wishes · copy or make a card with your name · free', f'{n} शुभकामनाएं · कॉपी करें या अपने नाम का कार्ड बनाएं · मुफ़्त', f'{n}টি শুভেচ্ছা · কপি করুন বা নিজের নামে কার্ড বানান · বিনামূল্যে'),
-                basis=L(lang, 'Date as given by most calendars; check your local panchang', 'तारीख़ ज़्यादातर पंचांगों के अनुसार; स्थानीय पंचांग देख लें', 'তারিখ বেশিরভাগ পঞ্জিকা অনুযায়ী; স্থানীয় পঞ্জিকা দেখে নিন') + f' · <a href="{pre}editorial-policy">{x["policy"]}</a>',
+                basis=basis + f' · <a href="{pre}editorial-policy">{x["policy"]}</a>',
                 form='', result='', script='', app_html=app, extra_head=CSS, scripts=['/assets/js/wish-card.js'], defer=True,
                 content=content, faqs=o['faqs'][lang])
 
@@ -668,6 +695,15 @@ def hub(lang):
         groups.setdefault((int(o['iso'][:4]), int(o['iso'][5:7])), []).append(o)
     SHORT = {'en': [m[:3] for m in MONTHS['en']], 'hi': MONTHS['hi'], 'bn': MONTHS['bn']}
     cards, jump = '', ''
+    if EVER:
+        jump += f'<a class="ng-chip" href="#anyday">{ANYDAY[lang]}</a>'
+        cards += f'                        <h2 class="wh-m" id="anyday">{L(lang, "Any day of the year", "साल के किसी भी दिन", "বছরের যেকোনো দিন")}</h2>\n                        <ul class="wh-grid">\n'
+        for o in EVER.values():
+            p0 = o['palettes'][0]
+            cards += (f'                            <li><a class="wh-card" href="{pre}{o["slug"]}">'
+                      f'<span class="wh-dot" style="background:linear-gradient(135deg,{p0[0]},{p0[1]})">✦</span>'
+                      f'<span><b>{esc(o["h1"][i])}</b><span class="wh-d">{esc(o["date"][i])}</span></span></a></li>\n')
+        cards += '                        </ul>\n'
     for (y, m), os_ in groups.items():
         gid = f'm{y}-{m:02d}'
         jump += f'<a class="ng-chip" href="#{gid}">{SHORT[lang][m - 1]}</a>'
@@ -730,7 +766,7 @@ def drop_webapp(lang, slug):
 
 if __name__ == '__main__':
     for lang in ALL:
-        for k in O:
+        for k in list(O) + list(EVER):
             p = occ_page(k, lang); page(p); drop_webapp(lang, p['slug']); print('built', lang, p['slug'])
         p = hub(lang); page(p); drop_webapp(lang, 'wishes'); print('built', lang, 'wishes')
         pre = '' if lang == 'en' else lang + '/'

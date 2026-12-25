@@ -622,5 +622,29 @@
 {
 "url": "/bn/guru-nanak-jayanti-wishes",
 "out": "res/wishes/guru-nanak-jayanti-wishes-bn.webp"
+},
+{
+"url": "/birthday-wishes",
+"out": "res/wishes/birthday-wishes.webp"
+},
+{
+"url": "/hi/birthday-wishes",
+"out": "res/wishes/birthday-wishes-hi.webp"
+},
+{
+"url": "/bn/birthday-wishes",
+"out": "res/wishes/birthday-wishes-bn.webp"
+},
+{
+"url": "/anniversary-wishes",
+"out": "res/wishes/anniversary-wishes.webp"
+},
+{
+"url": "/hi/anniversary-wishes",
+"out": "res/wishes/anniversary-wishes-hi.webp"
+},
+{
+"url": "/bn/anniversary-wishes",
+"out": "res/wishes/anniversary-wishes-bn.webp"
 }
 ]

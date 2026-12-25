@@ -7,8 +7,9 @@ from base import REPO
 
 LASTMOD = os.environ.get('NG_DATE', '2026-12-25') + 'T12:00:00+05:30'
 ALL = ['en', 'hi', 'bn']
-occ = list(W.O.values())
-SL = ['wishes'] + [o['slug'] for o in occ]
+occ = list(W.O.values())  # dated occasions (home banner)
+allw = occ + list(W.EVER.values())  # every wish page
+SL = ['wishes'] + [o['slug'] for o in allw]
 
 
 def rd(p): return open(os.path.join(REPO, p), encoding='utf-8').read()
@@ -41,7 +42,7 @@ wr('docs/url-map.txt', '\n'.join(lines))
 s = rd('src/llms.njk')
 s = re.sub(r'- \[[^\]]+\]\(https://nivesguru\.in/(?:wishes|[a-z0-9-]+-wishes)\)[^\n]*\n', '', s)
 new = '- [Festival Wishes & Cards](https://nivesguru.in/wishes): a whole-year calendar of original wishes in English, Hindi and Bengali with a free name card maker\n' + ''.join(
-    f'- [{o["h1"][0]}](https://nivesguru.in/{o["slug"]}): original wishes in English, Hindi and Bengali with a free name card maker\n' for o in occ)
+    f'- [{o["h1"][0]}](https://nivesguru.in/{o["slug"]}): original wishes in English, Hindi and Bengali with a free name card maker\n' for o in allw)
 m = re.search(r'- \[[^\]]*\]\(https://nivesguru\.in/sgb-redemption-calculator\)[^\n]*\n', s); assert m
 s = s[:m.end()] + new + s[m.end():]; wr('src/llms.njk', s)
 
@@ -49,6 +50,7 @@ s = s[:m.end()] + new + s[m.end():]; wr('src/llms.njk', s)
 s = rd('assets/js/theme.js')
 s = re.sub(r"        \['[^']*', '(?:wishes|[a-z0-9-]+-wishes)', 'Wishes', '[^']*'\],\n", '', s)
 KW = {  # extra search words people type (Hindi/Bengali names in Latin letters)
+    'birthday-wishes': 'happy birthday bday janmdin mubarak shubho jonmodin hbd', 'anniversary-wishes': 'happy anniversary wedding marriage salgirah bibaho barshiki work anniversary',
     'pongal-wishes': 'thai pongal bhogi mattu pongal tamil harvest', 'valentines-day-wishes': 'valentine 14 february love propose day',
     'easter-wishes': 'happy easter sunday good friday', 'new-financial-year-wishes': 'new financial year fy 1 april business new year',
     'bohag-bihu-wishes': 'rongali bihu assamese new year xubhessa', 'buddha-purnima-wishes': 'buddha jayanti vesak vesak day',
@@ -81,7 +83,7 @@ def kw(o):
     [seen.append(w) for w in words.split() if w not in seen]
     return ' '.join(seen)
 new = "        ['Festival Wishes & Cards', 'wishes', 'Wishes', 'festival wishes cards greetings calendar'],\n" + ''.join(
-    f"        ['{o['h1'][0].replace(chr(39), chr(92) + chr(39))}', '{o['slug']}', 'Wishes', '{kw(o)}'],\n" for o in occ)
+    f"        ['{o['h1'][0].replace(chr(39), chr(92) + chr(39))}', '{o['slug']}', 'Wishes', '{kw(o)}'],\n" for o in allw)
 m = re.search(r"        \['SGB Redemption Calculator'[^\n]*\n", s); assert m
 s = s[:m.end()] + new + s[m.end():]; wr('assets/js/theme.js', s)
 
@@ -92,20 +94,20 @@ hub = {'en': 'Festival Wishes & Cards', 'hi': 'त्योहारों क�
 for l in ALL:
     i = ALL.index(l)
     new = f'\t\t\t<li class="lpage"><a href="https://nivesguru.in/{path(l, "wishes")}">{hub[l]}</a></li>\n' + ''.join(
-        f'\t\t\t<li class="lpage"><a href="https://nivesguru.in/{path(l, o["slug"])}">{W.esc(o["h1"][i])}</a></li>\n' for o in occ)
+        f'\t\t\t<li class="lpage"><a href="https://nivesguru.in/{path(l, o["slug"])}">{W.esc(o["h1"][i])}</a></li>\n' for o in allw)
     m = re.search(r'\t\t\t<li class="lpage"><a href="https://nivesguru\.in/' + re.escape(path(l, 'sgb-redemption-calculator')) + r'">[^\n]*\n', s); assert m, l
     s = s[:m.end()] + new + s[m.end():]
 wr('sitemap.html', s)
 
 # share-image list for og_wishes.cjs
 items = [['wishes', 'Festival Wishes & Cards', 'Whole-year calendar · English, हिंदी, বাংলা']] + [
-    [o['slug'], f"{o['h1'][0]} {o.get('year', W.YEAR_DEFAULT)}", 'Wishes · WhatsApp status · free card maker'] for o in occ]
+    [o['slug'], o['h1'][0] if o.get('evergreen') else f"{o['h1'][0]} {o.get('year', W.YEAR_DEFAULT)}", 'Wishes · WhatsApp status · free card maker'] for o in allw]
 items.append(['editorial-policy', 'Editorial Policy', 'How we write, check and correct our pages'])
 json.dump(items, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'og_wishes.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 print('wired', len(SL), 'slugs x 3 languages')
 
 # sample-card list for cards_wishes.cjs (static poster images, crawlable)
-json.dump([{'url': '/' + path(l, o['slug']), 'out': W.sample_path(o, l)} for o in occ for l in ALL],
+json.dump([{'url': '/' + path(l, o['slug']), 'out': W.sample_path(o, l)} for o in allw for l in ALL],
           open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cards_wishes.json'), 'w', encoding='utf-8'), indent=0)
 
 # Seasonal home banner: static link to the hub; script swaps in the next occasion within 21 days.
