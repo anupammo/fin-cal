@@ -130,6 +130,12 @@
         .wp-greet span { color: var(--ng-primary); font-weight: 650; font-size: .92rem; }
         #wcPoster { aspect-ratio: 1 / 1; height: auto; }
         .wc-cv[hidden] { display: none !important; }
+        .wp-seg { display: inline-flex; padding: 4px; gap: 4px; border-radius: 999px; background: var(--ng-surface-2); border: 1px solid var(--ng-border); }
+        .wp-seg button { border: 0; background: transparent; color: var(--ng-text); font-weight: 600; min-height: 38px; padding: 0 1.1rem; border-radius: 999px; }
+        .wp-seg button[aria-pressed="true"] { background: var(--ng-surface); color: var(--ng-primary); box-shadow: var(--ng-shadow-sm); }
+        .wp-media { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+        .wp-media .btn { min-height: 42px; display: inline-flex; align-items: center; font-weight: 600; }
+        .wp-media label:focus-within { outline: 2px solid var(--ng-primary); outline-offset: 2px; }
         @media (prefers-reduced-motion: reduce) { .ng-wish, .wp-rel a, .wc-sw { transition: none; } .ng-wish:hover { transform: none; } }
     </style>
 {% endraw %}

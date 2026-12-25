@@ -391,6 +391,9 @@ It is idempotent, so a yearly refresh is a single run.
 | `wish_share_whatsapp` | occasion | Per-wish WhatsApp link tapped |
 | `wish_card_download` | occasion, design, tall | Card PNG downloaded |
 | `wish_card_share` | occasion, method (`native` / `whatsapp_text`) | Card shared |
+| `wish_card_video` | occasion, format (`mp4` / `webm`) | Animated card made |
+| `wish_card_photo` / `wish_card_logo` / `wish_card_style` | occasion (style) | Card personalised |
+| `wish_link_create` / `wish_link_open` | occasion | Personalised greeting link sent / opened (the share loop's k) |
 | (pageview, UTM) | `utm_source` = share / copy / whatsapp, `utm_medium` = wish_card / wish_text, `utm_campaign` = slug | Visits **from** the share loop |
 
 **Core metrics**
@@ -565,9 +568,9 @@ Prioritised by **impact ÷ effort**. P0 = do next, P1 = this quarter, P2 = later
 | ✅ | **Personalised greeting links** (`/diwali-wishes?to=Riya&from=Amit`) | The recipient opens a page that greets them by name and offers "Make your own". This is the strongest viral pattern for wish content. | Render client-side from the query; `noindex` the parameter variants (canonical stays clean); escape the input; 40-char cap |
 | ✅ | **Seasonal home-page banner** chosen automatically from the date | Sends link equity and visitors to the next occasion | JS picks the next occasion within 21 days; static fallback links the hub |
 | ✅ | **"Add festival dates to calendar" (.ics)** per occasion and for the whole year | Return visits, brand in the user's calendar | Static `.ics` files built from the data; one event per occasion, with a link back |
-| P1 | **More card templates** per occasion (photo-style, minimal, regional art) + brand-logo upload for businesses (local only) | Businesses send bulk greetings; branded B2B cards are lead generation | Logo drawn from a local file; never uploaded |
-| P1 | **Photo on card** (local file, circle crop) | Much higher share rate for family cards | Canvas `drawImage` from a FileReader; privacy note |
-| P1 | **Animated card export** (short MP4/WebM via `MediaRecorder` on the canvas, or GIF) | Reels/Status-ready; stands out in chats | Feature-detect; fall back to PNG |
+| ✅ | **More card templates** per occasion (photo-style, minimal, regional art) + brand-logo upload for businesses (local only) | Businesses send bulk greetings; branded B2B cards are lead generation | Logo drawn from a local file; never uploaded |
+| ✅ | **Photo on card** (local file, circle crop) | Much higher share rate for family cards | Canvas `drawImage` from a FileReader; privacy note |
+| ✅ | **Animated card export** (short MP4/WebM via `MediaRecorder` on the canvas, or GIF) | Reels/Status-ready; stands out in chats | Feature-detect; fall back to PNG |
 | ✅ | **Countdown chip** on occasion pages ("Diwali in 12 days") | Urgency and freshness signals | Client-side from `iso` |
 | P2 | **Stickers pack** (WhatsApp sticker format, 512×512 WebP) | Durable brand presence in chats | Needs a sticker app or PWA flow |
 | P2 | **Reminder opt-in** (web push via the existing PWA, or email/WhatsApp channel) | Owned audience; re-engagement before each festival | Explicit consent; no account needed |

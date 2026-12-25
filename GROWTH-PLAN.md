@@ -109,7 +109,8 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 - [x] P0 (26 Dec): static sample-card WebP per page as the card-maker poster (fast first paint, indexable) + `image:image` entries in sitemap.xml; hub ItemList schema; editorial policy page (en/hi/bn) linked from every wish page.
 - [ ] Owner: a fuller author bio page (real credentials only).
 - [x] P0 (26 Dec): pre-publish QA gate `scripts/qa-wishes.cjs` (every wish page at 390/1280 px + functional tests). Runs locally before each publish because GitHub Actions is locked; move it into CI when Actions is back.
-- [ ] P1: more card templates, logo/photo on card (local only), animated card export, countdown chip, long-tail sub-pages for Diwali/Durga Puja (for boss, employees, customers), Web Stories, hub ItemList schema.
+- [x] P1 (26 Dec): Bold/Light card styles, photo and shop-logo on the card (stays on the device), 5-second animated video card (MP4 where supported, else WebM), countdown chip, hub ItemList schema.
+- [ ] P1: long-tail sub-pages for Diwali/Durga Puja (for boss, employees, customers) once Search Console shows the queries; Web Stories.
 - [ ] P1: new occasions (Onam, Pongal, Bihu, Guru Nanak Jayanti, Buddha Purnima, Jamai Shashthi, Lakshmi Puja, New Financial Year) and evergreen pages (birthday, anniversary, retirement).
 - [ ] P1 (owner): WhatsApp channel, Instagram carousels, Shorts/Reels and Pinterest pins on the Section 9 timeline (T−7 and T−1 days).
 - [ ] Targets: share rate ≥ 15%, viral coefficient ≥ 0.3, tip-block CTR ≥ 3%, all wish URLs indexed within 4 weeks.

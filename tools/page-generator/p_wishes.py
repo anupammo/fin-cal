@@ -446,6 +446,12 @@ CSS = '''    <style>
         .wp-greet span { color: var(--ng-primary); font-weight: 650; font-size: .92rem; }
         #wcPoster { aspect-ratio: 1 / 1; height: auto; }
         .wc-cv[hidden] { display: none !important; }
+        .wp-seg { display: inline-flex; padding: 4px; gap: 4px; border-radius: 999px; background: var(--ng-surface-2); border: 1px solid var(--ng-border); }
+        .wp-seg button { border: 0; background: transparent; color: var(--ng-text); font-weight: 600; min-height: 38px; padding: 0 1.1rem; border-radius: 999px; }
+        .wp-seg button[aria-pressed="true"] { background: var(--ng-surface); color: var(--ng-primary); box-shadow: var(--ng-shadow-sm); }
+        .wp-media { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+        .wp-media .btn { min-height: 42px; display: inline-flex; align-items: center; font-weight: 600; }
+        .wp-media label:focus-within { outline: 2px solid var(--ng-primary); outline-offset: 2px; }
         @media (prefers-reduced-motion: reduce) { .ng-wish, .wp-rel a, .wc-sw { transition: none; } .ng-wish:hover { transform: none; } }
     </style>
 '''
@@ -478,21 +484,27 @@ ICON = {
     'wa': '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>',
     'dl': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 19h16"/></svg>',
     'share': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>',
+    'img': '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right:.4rem"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="M21 15l-5-5L5 21"/></svg>',
+    'shop': '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right:.4rem"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9h18M9 20v-6h6v6"/></svg>',
+    'video': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="14" height="14" rx="3"/><path d="M16 10l6-4v12l-6-4z"/></svg>',
     'cal': '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right:.35rem"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>',
     'lock': '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>',
 }
 EXTRA_UI = {
-    'en': dict(to='Send to (optional)', to_ph='e.g. Riya', to_note='Add a name and Share sends a personal link that greets them.',
+    'en': dict(style='Style', bold='Bold', light='Light', photo='Add photo', logo='Add logo', remove='Remove', video='Video card', recording='Making video…',
+               media_note='Your photo or shop logo stays on your device.', to='Send to (optional)', to_ph='e.g. Riya', to_note='Add a name and Share sends a personal link that greets them.',
                greetBoth='{to}, {from} sent you this card', greetFrom='{from} sent you this card', greetTo='{to}, this card is for you', greet_cta='Make your own card and send one back',
                forName='For {to}', openLine='Open your card:', today='Today', tomorrow='Tomorrow', inDays='In {n} days', ics='Add to calendar', ics_all='Add all festival dates to your calendar',
                policy='How we write and check these pages', jump_card='Make a card', jump_money='Money tip', jump_faq='FAQs', wa='WhatsApp', tip='Money tip', open_calc='Open the calculator',
                s1='Your name', s2='Pick a wish', s3='Pick a design', upnext='Coming up next', past='this year'),
-    'hi': dict(to='किसे भेजना है (ज़रूरी नहीं)', to_ph='जैसे रिया', to_note='नाम जोड़ें, तो शेयर करने पर उन्हें उनके नाम वाला लिंक जाएगा।',
+    'hi': dict(style='स्टाइल', bold='रंगीन', light='हल्का', photo='फ़ोटो जोड़ें', logo='लोगो जोड़ें', remove='हटाएं', video='वीडियो कार्ड', recording='वीडियो बन रहा है…',
+               media_note='आपकी फ़ोटो या दुकान का लोगो आपके फ़ोन में ही रहता है।', to='किसे भेजना है (ज़रूरी नहीं)', to_ph='जैसे रिया', to_note='नाम जोड़ें, तो शेयर करने पर उन्हें उनके नाम वाला लिंक जाएगा।',
                greetBoth='{to}, {from} ने आपको यह कार्ड भेजा है', greetFrom='{from} ने आपको यह कार्ड भेजा है', greetTo='{to}, यह कार्ड आपके लिए है', greet_cta='अपना कार्ड बनाएं और जवाब में भेजें',
                forName='{to} के लिए', openLine='अपना कार्ड खोलें:', today='आज', tomorrow='कल', inDays='{n} दिन बाद', ics='कैलेंडर में जोड़ें', ics_all='सभी त्योहारों की तारीख़ें अपने कैलेंडर में जोड़ें',
                policy='ये पेज हम कैसे लिखते और जांचते हैं', jump_card='कार्ड बनाएं', jump_money='पैसे की बात', jump_faq='सवाल-जवाब', wa='व्हाट्सऐप', tip='पैसे की काम की बात', open_calc='कैलकुलेटर खोलें',
                s1='आपका नाम', s2='शुभकामना चुनें', s3='डिज़ाइन चुनें', upnext='आगे आने वाले त्योहार', past='इस साल'),
-    'bn': dict(to='কাকে পাঠাবেন (ঐচ্ছিক)', to_ph='যেমন রিয়া', to_note='নাম লিখলে শেয়ার করার সময় তাঁর নামে একটা লিংক যাবে।',
+    'bn': dict(style='স্টাইল', bold='রঙিন', light='হালকা', photo='ছবি যোগ করুন', logo='লোগো যোগ করুন', remove='সরান', video='ভিডিও কার্ড', recording='ভিডিও তৈরি হচ্ছে…',
+               media_note='আপনার ছবি বা দোকানের লোগো আপনার ফোনেই থাকে।', to='কাকে পাঠাবেন (ঐচ্ছিক)', to_ph='যেমন রিয়া', to_note='নাম লিখলে শেয়ার করার সময় তাঁর নামে একটা লিংক যাবে।',
                greetBoth='{to}, {from} আপনাকে এই কার্ডটা পাঠিয়েছেন', greetFrom='{from} আপনাকে এই কার্ডটা পাঠিয়েছেন', greetTo='{to}, এই কার্ডটা আপনার জন্য', greet_cta='নিজের কার্ড বানিয়ে উত্তরে পাঠান',
                forName='{to}-এর জন্য', openLine='আপনার কার্ড খুলুন:', today='আজ', tomorrow='কাল', inDays='আর {n} দিন', ics='ক্যালেন্ডারে যোগ করুন', ics_all='সব উৎসবের তারিখ নিজের ক্যালেন্ডারে যোগ করুন',
                policy='এই পাতাগুলো আমরা কীভাবে লিখি ও যাচাই করি', jump_card='কার্ড বানান', jump_money='টাকার কথা', jump_faq='প্রশ্নোত্তর', wa='হোয়াটসঅ্যাপ', tip='টাকার কাজের কথা', open_calc='ক্যালকুলেটর খুলুন',
@@ -560,7 +572,7 @@ def maker_html(o, lang):
     card_wishes = [w for sec in (o['sections'][lang][0], o['sections'][lang][-1]) for w in sec[1]]
     cfg = dict(slug=o['slug'], path=('' if lang == 'en' else lang + '/') + o['slug'], motif=o['motif'], title=o['card'][i],
                wishes=card_wishes, palettes=o['palettes'], tagline=u['tagline'], shareLine=u['shareLine'],
-               iso=o['iso'], labels=dict(design=u['design'], copied=u['copied'], **{k: x[k] for k in ('greetBoth', 'greetFrom', 'greetTo', 'forName', 'openLine', 'today', 'tomorrow', 'inDays')}))
+               iso=o['iso'], labels=dict(design=u['design'], copied=u['copied'], **{k: x[k] for k in ('greetBoth', 'greetFrom', 'greetTo', 'forName', 'openLine', 'today', 'tomorrow', 'inDays', 'recording')}))
     img = sample_path(o, lang)
     return f'''                        <div class="wp-greet" id="wcGreet" hidden><b></b><span>{x['greet_cta']} ↓</span></div>
                         <div class="wp-maker" id="wcMaker">
@@ -571,8 +583,12 @@ def maker_html(o, lang):
                                 <div class="mb-3"><label class="form-label fw-semibold" for="wcTo">{x['to']}</label><input class="form-control" id="wcTo" maxlength="40" autocomplete="off" placeholder="{esc(x['to_ph'])}"><div class="form-text">{x['to_note']}</div></div>
                                 <div class="mb-3"><label class="form-label fw-semibold" for="wcWish"><span class="wp-step">2</span>{u['wish']}</label><select class="form-select form-select-lg" id="wcWish"></select></div>
                                 <div class="mb-3"><div class="form-label fw-semibold"><span class="wp-step">3</span>{u['design']}</div><div class="d-flex gap-3" id="wcDesigns"></div></div>
+                                <div class="mb-3"><div class="form-label fw-semibold" id="wcStyleL">{x['style']}</div><div class="wp-seg" id="wcStyles" role="group" aria-labelledby="wcStyleL"><button type="button" data-s="0">{x['bold']}</button><button type="button" data-s="1">{x['light']}</button></div></div>
+                                <div class="wp-media mb-2"><label class="btn btn-outline-secondary rounded-pill">{ICON['img']}{x['photo']}<input type="file" accept="image/*" id="wcPhoto" class="visually-hidden"></label><button type="button" class="btn btn-link btn-sm" id="wcPhotoX" hidden>{x['remove']}</button>
+                                    <label class="btn btn-outline-secondary rounded-pill">{ICON['shop']}{x['logo']}<input type="file" accept="image/*" id="wcLogo" class="visually-hidden"></label><button type="button" class="btn btn-link btn-sm" id="wcLogoX" hidden>{x['remove']}</button></div>
+                                <p class="form-text mt-0 mb-3">{x['media_note']}</p>
                                 <div class="form-check form-switch mb-4"><input class="form-check-input" type="checkbox" role="switch" id="wcTall"><label class="form-check-label" for="wcTall">{u['tall']}</label></div>
-                                <div class="wp-actions"><button type="button" class="btn btn-primary rounded-pill" id="wcDown">{ICON['dl']}{u['down']}</button><button type="button" class="btn btn-success rounded-pill" id="wcShare">{ICON['share']}{u['share']}</button></div>
+                                <div class="wp-actions"><button type="button" class="btn btn-primary rounded-pill" id="wcDown">{ICON['dl']}{u['down']}</button><button type="button" class="btn btn-success rounded-pill" id="wcShare">{ICON['share']}{u['share']}</button><button type="button" class="btn btn-outline-primary rounded-pill" id="wcVideo" hidden>{ICON['video']}<span>{x['video']}</span></button></div>
                                 <p class="wp-private">{ICON['lock']}<span>{u['note']}</span></p>
                             </div>
                         </div>
