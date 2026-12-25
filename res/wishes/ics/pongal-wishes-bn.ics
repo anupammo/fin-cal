@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:পোঙ্গলের শুভেচ্ছা
+BEGIN:VEVENT
+UID:pongal-wishes-2027-01-15-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:পোঙ্গল
+DESCRIPTION:শুক্রবার\, 15 জানুয়ারি 2027
+ : থাই পোঙ্গল (ভোগি বৃহস্পতিব
+ ার 14 জানুয়ারি\, মাট্টু পোঙ্গ
+ ল শনিবার 16 জানুয়ারি\, কানুম 
+ পোঙ্গল রবিবার 17 জানুয়ারি\; ক
+ িছু ক্যালেন্ডারে\, বিশেষ করে
+  বিদেশে\, পোঙ্গল 14 জানুয়ারি)\n
+ পোঙ্গলের শুভেচ্ছা: https://nivesguru.in/bn
+ /pongal-wishes
+URL:https://nivesguru.in/bn/pongal-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:পোঙ্গল
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

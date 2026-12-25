@@ -77,6 +77,29 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:pongal-wishes-2027-01-15-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:পোঙ্গল
+DESCRIPTION:শুক্রবার\, 15 জানুয়ারি 2027
+ : থাই পোঙ্গল (ভোগি বৃহস্পতিব
+ ার 14 জানুয়ারি\, মাট্টু পোঙ্গ
+ ল শনিবার 16 জানুয়ারি\, কানুম 
+ পোঙ্গল রবিবার 17 জানুয়ারি\; ক
+ িছু ক্যালেন্ডারে\, বিশেষ করে
+  বিদেশে\, পোঙ্গল 14 জানুয়ারি)\n
+ পোঙ্গলের শুভেচ্ছা: https://nivesguru.in/bn
+ /pongal-wishes
+URL:https://nivesguru.in/bn/pongal-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:পোঙ্গল
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:netaji-jayanti-wishes-2027-01-23-bn@nivesguru.in
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270123
@@ -145,6 +168,24 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:সরস্বতী পূজা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:valentines-day-wishes-2027-02-14-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:ভ্যালেন্টাইনস ডে
+DESCRIPTION:রবিবার\, 14 ফেব্রুয়ারি 2027
+  (প্রতি বছর একই তারিখ)\nভ্যালে
+ ন্টাইনস ডে-র শুভেচ্ছা: https://nivesgu
+ ru.in/bn/valentines-day-wishes
+URL:https://nivesguru.in/bn/valentines-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ভ্যালেন্টাইনস ডে
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
@@ -225,6 +266,44 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:easter-wishes-2027-03-28-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:ইস্টার
+DESCRIPTION:রবিবার\, 28 মার্চ 2027 (পশ্চি
+ মি চার্চ\; গুড ফ্রাইডে 26 মার্
+ চ\; অর্থোডক্স ইস্টার 2 মে 2027)\nই
+ স্টারের শুভেচ্ছা: https://nivesguru.in/bn/ea
+ ster-wishes
+URL:https://nivesguru.in/bn/easter-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ইস্টার
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:new-financial-year-wishes-2027-04-01-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:নতুন অর্থবর্ষ
+DESCRIPTION:বৃহস্পতিবার\, 1 এপ্রিল 2027:
+  ভারতে FY 2027-28-এর শুরু (চলবে 31 মার
+ ্চ 2028 পর্যন্ত)\nনতুন অর্থবর্ষ
+ ের শুভেচ্ছা: https://nivesguru.in/bn/new-financial-yea
+ r-wishes
+URL:https://nivesguru.in/bn/new-financial-year-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:নতুন অর্থবর্ষ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:chaitra-navratri-wishes-2027-04-07-bn@nivesguru.in
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270407
@@ -277,6 +356,29 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:আম্বেদকর জয়ন্তী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bohag-bihu-wishes-2027-04-14-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:বহাগ বিহু
+DESCRIPTION:শুরু বুধবার\, 14 এপ্রিল 2027\;
+  অনেক ক্যালেন্ডারে বৃহস্পত
+ িবার\, 15 এপ্রিল অসমিয়া নববর্
+ ষ (মানুহ বিহু)। ছুটির তালিকা
+ য় 14 আর 15 এপ্রিলের তফাত আছে\, ত
+ াই আসাম সরকারের তালিকা দেখে 
+ নিন। উৎসব চলে প্রায় এক সপ্ত
+ াহ।\nবহাগ বিহুর শুভেচ্ছা: https://
+ nivesguru.in/bn/bohag-bihu-wishes
+URL:https://nivesguru.in/bn/bohag-bihu-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বহাগ বিহু
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
@@ -390,6 +492,46 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:ঈদুল আজহা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:buddha-purnima-wishes-2027-05-20-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:বুদ্ধপূর্ণিমা
+DESCRIPTION:বৃহস্পতিবার\, 20 মে 2027 (বৈশ
+ াখী পূর্ণিমা\; ভারতের বাইরের
+  কিছু ক্যালেন্ডারে 19 মে)\nবুদ
+ ্ধপূর্ণিমার শুভেচ্ছা: https://nivesg
+ uru.in/bn/buddha-purnima-wishes
+URL:https://nivesguru.in/bn/buddha-purnima-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বুদ্ধপূর্ণিমা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jamai-shashthi-wishes-2027-06-10-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:জামাইষষ্ঠী
+DESCRIPTION:বৃহস্পতিবার\, 10 জুন 2027 (জ্
+ যৈষ্ঠ মাসের শুক্লা ষষ্ঠী\; এ
+ কটি অনলাইন পঞ্জিকায় বুধবা
+ র\, 9 জুন লেখা\, তাই বাড়ির পঞ্জ
+ িকা মিলিয়ে নিন)\nজামাইষষ্ঠী
+ র শুভেচ্ছা: https://nivesguru.in/bn/jamai-shashthi-wishe
+ s
+URL:https://nivesguru.in/bn/jamai-shashthi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:জামাইষষ্ঠী
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
@@ -558,6 +700,25 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:onam-wishes-2027-09-12-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:ওনাম
+DESCRIPTION:রবিবার\, 12 সেপ্টেম্বর 2027 (
+ থিরুওনাম\, মূল দিন\; উৎসব শুরু
+  হয় প্রায় দশ দিন আগে অত্তম 
+ থেকে)\nওনামের শুভেচ্ছা: https://nivesg
+ uru.in/bn/onam-wishes
+URL:https://nivesguru.in/bn/onam-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ওনাম
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mahalaya-wishes-2027-09-29-bn@nivesguru.in
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270929
@@ -654,6 +815,27 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:বিজয়া দশমী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lakshmi-puja-wishes-2027-10-14-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:কোজাগরী লক্ষ্মীপুজো
+DESCRIPTION:বৃহস্পতিবার\, 14 অক্টোবর 2
+ 027 (আশ্বিন পূর্ণিমা\; পুজো হয় 
+ পূর্ণিমার রাতে\, সময় শহর অন
+ ুযায়ী বদলায়\, পঞ্জিকা মিলি
+ য়ে নিন)\nকোজাগরী লক্ষ্মীপুজ
+ োর শুভেচ্ছা: https://nivesguru.in/bn/lakshmi-puja-wish
+ es
+URL:https://nivesguru.in/bn/lakshmi-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:কোজাগরী লক্ষ্মীপুজো
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
@@ -789,6 +971,27 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:শিশু দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:guru-nanak-jayanti-wishes-2027-11-14-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:গুরু নানক জয়ন্তী
+DESCRIPTION:রবিবার\, 14 নভেম্বর 2027 (কার
+ ্তিক পূর্ণিমা\; কিছু রাজ্যের
+  ছুটির তালিকায় শনিবার\, 13 নভ
+ েম্বর\, তাই স্থানীয় গুরুদ্ব
+ ারে জেনে নিন)\nগুরু নানক জয়ন
+ ্তীর শুভেচ্ছা: https://nivesguru.in/bn/guru-nanak-
+ jayanti-wishes
+URL:https://nivesguru.in/bn/guru-nanak-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:গুরু নানক জয়ন্তী
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT

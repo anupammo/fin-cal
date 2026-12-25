@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bohag Bihu Wishes
+BEGIN:VEVENT
+UID:bohag-bihu-wishes-2027-04-14-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Bohag Bihu
+DESCRIPTION:Begins Wednesday\, 14 April 2027\; many calendars mark Thursda
+ y\, 15 April as the Assamese New Year (Manuh Bihu). Holiday lists differ b
+ etween 14 and 15 April\, so check the Assam government list. Celebrations 
+ go on for about a week.\nBohag Bihu Wishes: https://nivesguru.in/bohag-bih
+ u-wishes
+URL:https://nivesguru.in/bohag-bihu-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bohag Bihu
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

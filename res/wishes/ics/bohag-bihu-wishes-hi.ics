@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:बोहाग बिहू की शुभकामना
+ एं
+BEGIN:VEVENT
+UID:bohag-bihu-wishes-2027-04-14-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:बोहाग बिहू
+DESCRIPTION:शुरुआत बुधवार\, 14 अप्रैल 
+ 2027 से\; कई कैलेंडर गुरुवार\, 15 अ
+ प्रैल को असमिया नया साल (मान
+ ुह बिहू) बताते हैं। छुट्टियो
+ ं की सूचियों में 14 और 15 अप्रैल
+  का फ़र्क़ है\, इसलिए असम सरका
+ र की सूची देख लें। उत्सव लगभ
+ ग एक हफ़्ता चलता है।\nबोहाग ब
+ िहू की शुभकामनाएं: https://nivesguru.in/hi/b
+ ohag-bihu-wishes
+URL:https://nivesguru.in/hi/bohag-bihu-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:बोहाग बिहू
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -74,6 +74,28 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:pongal-wishes-2027-01-15-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:पोंगल
+DESCRIPTION:शुक्रवार\, 15 जनवरी 2027: थाई 
+ पोंगल (भोगी गुरुवार 14 जनवरी\, 
+ मट्टू पोंगल शनिवार 16 जनवरी\, 
+ कानुम पोंगल रविवार 17 जनवरी\; 
+ कुछ कैलेंडर\, ख़ासकर विदेशों
+  में\, पोंगल 14 जनवरी को बताते ह
+ ैं)\nपोंगल की शुभकामनाएं: https://ni
+ vesguru.in/hi/pongal-wishes
+URL:https://nivesguru.in/hi/pongal-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पोंगल
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:netaji-jayanti-wishes-2027-01-23-hi@nivesguru.in
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270123
@@ -141,6 +163,24 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:वसंत पंचमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:valentines-day-wishes-2027-02-14-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:वैलेंटाइन डे
+DESCRIPTION:रविवार\, 14 फ़रवरी 2027 (हर सा
+ ल यही तारीख़ रहती है)\nवैलेंट
+ ाइन डे की शुभकामनाएं: https://nivesguru.
+ in/hi/valentines-day-wishes
+URL:https://nivesguru.in/hi/valentines-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वैलेंटाइन डे
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
@@ -221,6 +261,44 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:easter-wishes-2027-03-28-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:ईस्टर
+DESCRIPTION:रविवार\, 28 मार्च 2027 (पश्चि
+ मी चर्च\; गुड फ़्राइडे 26 मार्
+ च को\; ऑर्थोडॉक्स ईस्टर 2 मई 2027 
+ को)\nईस्टर की शुभकामनाएं: https://ni
+ vesguru.in/hi/easter-wishes
+URL:https://nivesguru.in/hi/easter-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ईस्टर
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:new-financial-year-wishes-2027-04-01-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:नया वित्त वर्ष
+DESCRIPTION:गुरुवार\, 1 अप्रैल 2027: भार
+ त में FY 2027-28 की शुरुआत (31 मार्च 202
+ 8 तक)\nनए वित्त वर्ष की हार्दि
+ क शुभकामनाएं: https://nivesguru.in/hi/new-financial-
+ year-wishes
+URL:https://nivesguru.in/hi/new-financial-year-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:नया वित्त वर्ष
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:chaitra-navratri-wishes-2027-04-07-hi@nivesguru.in
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270407
@@ -273,6 +351,30 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:अंबेडकर जयंती
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bohag-bihu-wishes-2027-04-14-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:बोहाग बिहू
+DESCRIPTION:शुरुआत बुधवार\, 14 अप्रैल 
+ 2027 से\; कई कैलेंडर गुरुवार\, 15 अ
+ प्रैल को असमिया नया साल (मान
+ ुह बिहू) बताते हैं। छुट्टियो
+ ं की सूचियों में 14 और 15 अप्रैल
+  का फ़र्क़ है\, इसलिए असम सरका
+ र की सूची देख लें। उत्सव लगभ
+ ग एक हफ़्ता चलता है।\nबोहाग ब
+ िहू की शुभकामनाएं: https://nivesguru.in/hi/b
+ ohag-bihu-wishes
+URL:https://nivesguru.in/hi/bohag-bihu-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:बोहाग बिहू
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
@@ -389,6 +491,45 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:बकरीद
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:buddha-purnima-wishes-2027-05-20-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:बुद्ध पूर्णिमा
+DESCRIPTION:गुरुवार\, 20 मई 2027 (वैशाख पू
+ र्णिमा\; भारत से बाहर के कुछ क
+ ैलेंडर 19 मई बताते हैं)\nबुद्ध 
+ पूर्णिमा की शुभकामनाएं: https://ni
+ vesguru.in/hi/buddha-purnima-wishes
+URL:https://nivesguru.in/hi/buddha-purnima-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:बुद्ध पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jamai-shashthi-wishes-2027-06-10-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:जमाई षष्ठी
+DESCRIPTION:गुरुवार\, 10 जून 2027 (ज्येष्
+ ठ शुक्ल षष्ठी\; एक ऑनलाइन पंच
+ ांग बुधवार\, 9 जून बताता है\, बं
+ गाली पंजिका से मिला लें)\nजमा
+ ई षष्ठी की शुभकामनाएं: https://nivesgu
+ ru.in/hi/jamai-shashthi-wishes
+URL:https://nivesguru.in/hi/jamai-shashthi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जमाई षष्ठी
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
@@ -559,6 +700,25 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:onam-wishes-2027-09-12-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:ओणम
+DESCRIPTION:रविवार\, 12 सितंबर 2027 (तिरु
+ वोणम\, मुख्य दिन\; उत्सव लगभग 
+ दस दिन पहले अत्तम से शुरू हो
+ ता है)\nओणम की शुभकामनाएं: https://n
+ ivesguru.in/hi/onam-wishes
+URL:https://nivesguru.in/hi/onam-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ओणम
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mahalaya-wishes-2027-09-29-hi@nivesguru.in
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270929
@@ -651,6 +811,26 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:दशहरा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lakshmi-puja-wishes-2027-10-14-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:कोजागरी लक्ष्मी पूजा
+DESCRIPTION:गुरुवार\, 14 अक्टूबर 2027 (आश
+ ्विन पूर्णिमा\; पूजा पूर्णिम
+ ा की रात होती है\, समय शहर के ह
+ िसाब से बदलता है)\nकोजागरी लक
+ ्ष्मी पूजा की शुभकामनाएं: https:
+ //nivesguru.in/hi/lakshmi-puja-wishes
+URL:https://nivesguru.in/hi/lakshmi-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कोजागरी लक्ष्मी पूजा
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
@@ -788,6 +968,27 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:बाल दिवस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:guru-nanak-jayanti-wishes-2027-11-14-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:गुरु नानक जयंती
+DESCRIPTION:रविवार\, 14 नवंबर 2027 (कार्त
+ िक पूर्णिमा\; कुछ राज्यों की 
+ छुट्टी सूची में शनिवार\, 13 नव
+ ंबर है\, अपने गुरुद्वारे से प
+ ुष्टि कर लें)\nगुरु नानक जयंत
+ ी की शुभकामनाएं: https://nivesguru.in/hi/guru-na
+ nak-jayanti-wishes
+URL:https://nivesguru.in/hi/guru-nanak-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गुरु नानक जयंती
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT

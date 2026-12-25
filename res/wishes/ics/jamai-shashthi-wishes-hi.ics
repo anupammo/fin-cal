@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:जमाई षष्ठी की शुभकामना
+ एं
+BEGIN:VEVENT
+UID:jamai-shashthi-wishes-2027-06-10-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:जमाई षष्ठी
+DESCRIPTION:गुरुवार\, 10 जून 2027 (ज्येष्
+ ठ शुक्ल षष्ठी\; एक ऑनलाइन पंच
+ ांग बुधवार\, 9 जून बताता है\, बं
+ गाली पंजिका से मिला लें)\nजमा
+ ई षष्ठी की शुभकामनाएं: https://nivesgu
+ ru.in/hi/jamai-shashthi-wishes
+URL:https://nivesguru.in/hi/jamai-shashthi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जमाई षष्ठी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

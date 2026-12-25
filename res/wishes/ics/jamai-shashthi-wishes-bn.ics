@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:জামাইষষ্ঠীর শুভেচ্ছা
+BEGIN:VEVENT
+UID:jamai-shashthi-wishes-2027-06-10-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:জামাইষষ্ঠী
+DESCRIPTION:বৃহস্পতিবার\, 10 জুন 2027 (জ্
+ যৈষ্ঠ মাসের শুক্লা ষষ্ঠী\; এ
+ কটি অনলাইন পঞ্জিকায় বুধবা
+ র\, 9 জুন লেখা\, তাই বাড়ির পঞ্জ
+ িকা মিলিয়ে নিন)\nজামাইষষ্ঠী
+ র শুভেচ্ছা: https://nivesguru.in/bn/jamai-shashthi-wishe
+ s
+URL:https://nivesguru.in/bn/jamai-shashthi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:জামাইষষ্ঠী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

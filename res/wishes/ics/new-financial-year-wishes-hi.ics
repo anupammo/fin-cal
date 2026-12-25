@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:नए वित्त वर्ष की हार्दि
+ क शुभकामनाएं
+BEGIN:VEVENT
+UID:new-financial-year-wishes-2027-04-01-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:नया वित्त वर्ष
+DESCRIPTION:गुरुवार\, 1 अप्रैल 2027: भार
+ त में FY 2027-28 की शुरुआत (31 मार्च 202
+ 8 तक)\nनए वित्त वर्ष की हार्दि
+ क शुभकामनाएं: https://nivesguru.in/hi/new-financial-
+ year-wishes
+URL:https://nivesguru.in/hi/new-financial-year-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:नया वित्त वर्ष
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

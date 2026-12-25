@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Buddha Purnima Wishes
+BEGIN:VEVENT
+UID:buddha-purnima-wishes-2027-05-20-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Buddha Purnima
+DESCRIPTION:Thursday\, 20 May 2027 (Vaishakha Purnima\; some calendars out
+ side India show 19 May)\nBuddha Purnima Wishes: https://nivesguru.in/buddh
+ a-purnima-wishes
+URL:https://nivesguru.in/buddha-purnima-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Buddha Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

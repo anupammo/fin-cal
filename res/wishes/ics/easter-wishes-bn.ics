@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ইস্টারের শুভেচ্ছা
+BEGIN:VEVENT
+UID:easter-wishes-2027-03-28-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:ইস্টার
+DESCRIPTION:রবিবার\, 28 মার্চ 2027 (পশ্চি
+ মি চার্চ\; গুড ফ্রাইডে 26 মার্
+ চ\; অর্থোডক্স ইস্টার 2 মে 2027)\nই
+ স্টারের শুভেচ্ছা: https://nivesguru.in/bn/ea
+ ster-wishes
+URL:https://nivesguru.in/bn/easter-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ইস্টার
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

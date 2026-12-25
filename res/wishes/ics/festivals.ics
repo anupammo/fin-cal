@@ -69,6 +69,24 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:pongal-wishes-2027-01-15-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Pongal
+DESCRIPTION:Friday\, 15 January 2027: Thai Pongal (Bhogi on Thursday 14 Ja
+ nuary\, Mattu Pongal on Saturday 16 January\, Kaanum Pongal on Sunday 17 J
+ anuary\; some calendars\, especially outside India\, list Pongal on 14 Jan
+ uary)\nPongal Wishes: https://nivesguru.in/pongal-wishes
+URL:https://nivesguru.in/pongal-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pongal
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:netaji-jayanti-wishes-2027-01-23-en@nivesguru.in
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270123
@@ -130,6 +148,22 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Saraswati Puja
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:valentines-day-wishes-2027-02-14-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Valentine's Day
+DESCRIPTION:Sunday\, 14 February 2027 (the date is the same every year)\nV
+ alentine's Day Wishes: https://nivesguru.in/valentines-day-wishes
+URL:https://nivesguru.in/valentines-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Valentine's Day
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
@@ -200,6 +234,40 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:easter-wishes-2027-03-28-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:Easter
+DESCRIPTION:Sunday\, 28 March 2027 (Western churches\; Good Friday is on 2
+ 6 March\; Orthodox Easter is on 2 May 2027)\nEaster Wishes: https://nivesg
+ uru.in/easter-wishes
+URL:https://nivesguru.in/easter-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Easter
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:new-financial-year-wishes-2027-04-01-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:New Financial Year
+DESCRIPTION:Thursday\, 1 April 2027: start of FY 2027-28 in India (runs to
+  31 March 2028)\nNew Financial Year Wishes: https://nivesguru.in/new-finan
+ cial-year-wishes
+URL:https://nivesguru.in/new-financial-year-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New Financial Year
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:chaitra-navratri-wishes-2027-04-07-en@nivesguru.in
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270407
@@ -246,6 +314,25 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Ambedkar Jayanti
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bohag-bihu-wishes-2027-04-14-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Bohag Bihu
+DESCRIPTION:Begins Wednesday\, 14 April 2027\; many calendars mark Thursda
+ y\, 15 April as the Assamese New Year (Manuh Bihu). Holiday lists differ b
+ etween 14 and 15 April\, so check the Assam government list. Celebrations 
+ go on for about a week.\nBohag Bihu Wishes: https://nivesguru.in/bohag-bih
+ u-wishes
+URL:https://nivesguru.in/bohag-bihu-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bohag Bihu
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
@@ -346,6 +433,40 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Bakrid
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:buddha-purnima-wishes-2027-05-20-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Buddha Purnima
+DESCRIPTION:Thursday\, 20 May 2027 (Vaishakha Purnima\; some calendars out
+ side India show 19 May)\nBuddha Purnima Wishes: https://nivesguru.in/buddh
+ a-purnima-wishes
+URL:https://nivesguru.in/buddha-purnima-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Buddha Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:jamai-shashthi-wishes-2027-06-10-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Jamai Shashthi
+DESCRIPTION:Thursday\, 10 June 2027 (Jyeshtha Shukla Shashthi\; one online
+  calendar lists Wednesday\, 9 June\, so check your Bengali panjika)\nJamai
+  Shashthi Wishes: https://nivesguru.in/jamai-shashthi-wishes
+URL:https://nivesguru.in/jamai-shashthi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jamai Shashthi
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
@@ -499,6 +620,23 @@ TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:onam-wishes-2027-09-12-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Onam
+DESCRIPTION:Sunday\, 12 September 2027 (Thiruvonam\, the main day\; celebr
+ ations begin about ten days earlier with Atham)\nOnam Wishes: Happy Onam: 
+ https://nivesguru.in/onam-wishes
+URL:https://nivesguru.in/onam-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Onam
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mahalaya-wishes-2027-09-29-en@nivesguru.in
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270929
@@ -579,6 +717,23 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Dussehra
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lakshmi-puja-wishes-2027-10-14-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Kojagari Lakshmi Puja
+DESCRIPTION:Thursday\, 14 October 2027 (Ashwin Purnima\; the puja is done 
+ on the full-moon night\, and timings vary by city\, so check your panjika)
+ \nKojagari Lakshmi Puja Wishes: https://nivesguru.in/lakshmi-puja-wishes
+URL:https://nivesguru.in/lakshmi-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kojagari Lakshmi Puja
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT
@@ -698,6 +853,24 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Children's Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:guru-nanak-jayanti-wishes-2027-11-14-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Guru Nanak Jayanti
+DESCRIPTION:Sunday\, 14 November 2027 (Kartik Purnima\; some state holiday
+  lists show Saturday\, 13 November\, so check with your local gurdwara)\nG
+ uru Nanak Jayanti Wishes: Happy Gurpurab: https://nivesguru.in/guru-nanak-
+ jayanti-wishes
+URL:https://nivesguru.in/guru-nanak-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Guru Nanak Jayanti
 TRIGGER:-PT6H
 END:VALARM
 END:VEVENT

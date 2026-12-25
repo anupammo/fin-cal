@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:वैलेंटाइन डे की शुभकाम
+ नाएं
+BEGIN:VEVENT
+UID:valentines-day-wishes-2027-02-14-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:वैलेंटाइन डे
+DESCRIPTION:रविवार\, 14 फ़रवरी 2027 (हर सा
+ ल यही तारीख़ रहती है)\nवैलेंट
+ ाइन डे की शुभकामनाएं: https://nivesguru.
+ in/hi/valentines-day-wishes
+URL:https://nivesguru.in/hi/valentines-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वैलेंटाइन डे
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
