@@ -516,7 +516,7 @@ def wish_list(ws, lang, url):
         f'<li class="ng-wish"><p class="ng-wt">{esc(w)}</p><div class="wp-btns">'
         f'<button type="button" class="btn ng-copy">{ICON["copy"]}<span class="ng-bl">{u["copy"]}</span></button>'
         f'<button type="button" class="btn ng-use">{ICON["card"]}<span>{u["use"]}</span></button>'
-        f'<a class="btn ng-wa" href="https://wa.me/?text={quote(w + chr(10) + chr(10) + url)}" target="_blank" rel="noopener">{ICON["wa"]}<span>{x["wa"]}</span></a>'
+        f'<a class="btn ng-wa" href="https://wa.me/?text={quote(w + chr(10) + chr(10) + url + '?utm_source=whatsapp&utm_medium=wish_text&utm_campaign=' + url.rsplit('/', 1)[1])}" target="_blank" rel="noopener">{ICON["wa"]}<span>{x["wa"]}</span></a>'
         f'</div></li>' for w in ws) + '</ul>'
 
 

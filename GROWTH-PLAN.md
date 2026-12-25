@@ -103,6 +103,16 @@ _Audit date: 6 Nov 2026 · Site: https://nivesguru.in (GitHub Pages, `main` bran
 - [x] 26 Dec: wish pages redesigned on theme v3 (header, search, dark mode were missing because the post-processing pipeline was skipped; `build_taxseason.sh` now always wires and themes them). Wish cards in a grid with Copy / Use on card / per-wish WhatsApp share (GA4 `wish_share_whatsapp`), sticky card preview, jump chips, money-tip callout, related festivals with dates; hub has month chips and an "up next" strip. All 419 pages now load one theme version (`?v=5`, matching the service-worker precache).
 - [ ] Owner: request indexing in Search Console about 3 to 4 weeks before each date (next: New Year, Lohri, Makar Sankranti, Republic Day).
 
+### Wish system: growth backlog (full detail in `docs/WISH-PAGES-HANDOFF.md`, Section 17)
+- [x] UTM-tagged share links (`utm_source` share/copy/whatsapp, `utm_campaign=<slug>`) so GA4 can measure the share loop.
+- [ ] P0: personalised greeting links (`?to=&from=`, noindex variants), seasonal home banner picked from the date, `.ics` "add festival dates to calendar".
+- [ ] P0: static sample-card images per page + image sitemap (canvas pixels are not indexable); author bio + editorial policy page (owner input needed).
+- [ ] P0: CI job (validator + link check + browser smoke) and visual snapshots of one wish page per language.
+- [ ] P1: more card templates, logo/photo on card (local only), animated card export, countdown chip, long-tail sub-pages for Diwali/Durga Puja (for boss, employees, customers), Web Stories, hub ItemList schema.
+- [ ] P1: new occasions (Onam, Pongal, Bihu, Guru Nanak Jayanti, Buddha Purnima, Jamai Shashthi, Lakshmi Puja, New Financial Year) and evergreen pages (birthday, anniversary, retirement).
+- [ ] P1 (owner): WhatsApp channel, Instagram carousels, Shorts/Reels and Pinterest pins on the Section 9 timeline (T−7 and T−1 days).
+- [ ] Targets: share rate ≥ 15%, viral coefficient ≥ 0.3, tip-block CTR ≥ 3%, all wish URLs indexed within 4 weeks.
+
 ### Still to fix
 - Hindi/Bengali versions of the 10 new calculators and the rebuilt income tax/GST pages.
 
