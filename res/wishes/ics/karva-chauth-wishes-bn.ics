@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:করওয়া চৌথের শুভেচ্ছা
+BEGIN:VEVENT
+UID:karva-chauth-wishes-2027-10-18-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:করওয়া চৌথ
+DESCRIPTION:সোমবার\, 18 অক্টোবর 2027 (কিছ
+ ু পঞ্জিকায় 19 অক্টোবর\; চাঁদ 
+ ওঠার সময় শহরভেদে আলাদা)\nকর
+ ওয়া চৌথের শুভেচ্ছা: https://nivesguru.i
+ n/bn/karva-chauth-wishes
+URL:https://nivesguru.in/bn/karva-chauth-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:করওয়া চৌথ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

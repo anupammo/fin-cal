@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:विश्व बचत दिवस की शुभका
+ मनाएं और संदेश
+BEGIN:VEVENT
+UID:world-savings-day-wishes-2027-10-30-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:विश्व बचत दिवस
+DESCRIPTION:शनिवार\, 30 अक्टूबर 2027 (भार
+ त में\; ज़्यादातर देशों में य
+ ह 31 अक्टूबर को मनाया जाता है)\n
+ विश्व बचत दिवस की शुभकामनाए
+ ं और संदेश: https://nivesguru.in/hi/world-savings-day-wish
+ es
+URL:https://nivesguru.in/hi/world-savings-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:विश्व बचत दिवस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

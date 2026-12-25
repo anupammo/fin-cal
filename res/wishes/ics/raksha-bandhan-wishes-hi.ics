@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:रक्षाबंधन की शुभकामना
+ एं
+BEGIN:VEVENT
+UID:raksha-bandhan-wishes-2027-08-17-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:रक्षाबंधन
+DESCRIPTION:मंगलवार\, 17 अगस्त 2027 (श्रा
+ वण पूर्णिमा\; राखी बांधने का 
+ मुहूर्त स्थानीय पंचांग में 
+ देखें)\nरक्षाबंधन की शुभकामन
+ ाएं: https://nivesguru.in/hi/raksha-bandhan-wishes
+URL:https://nivesguru.in/hi/raksha-bandhan-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रक्षाबंधन
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

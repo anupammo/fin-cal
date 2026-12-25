@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:होली की शुभकामनाएं
+BEGIN:VEVENT
+UID:holi-wishes-2027-03-22-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:होली
+DESCRIPTION:सोमवार\, 22 मार्च 2027 (होलिक
+ ा दहन रविवार\, 21 मार्च की शाम)\n
+ होली की शुभकामनाएं: https://nivesguru.in/h
+ i/holi-wishes
+URL:https://nivesguru.in/hi/holi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:होली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

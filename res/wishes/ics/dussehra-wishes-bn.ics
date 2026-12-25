@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:শুভ বিজয়ার শুভেচ্ছা
+BEGIN:VEVENT
+UID:dussehra-wishes-2027-10-09-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:বিজয়া দশমী
+DESCRIPTION:শনিবার\, 9 অক্টোবর 2027: বিজ
+ য়া দশমী (কিছু পঞ্জিকায় এক 
+ দিন পরে হতে পারে\, স্থানীয় প
+ ঞ্জিকা দেখে নিন)\nশুভ বিজয়া
+ র শুভেচ্ছা: https://nivesguru.in/bn/dussehra-wishes
+URL:https://nivesguru.in/bn/dussehra-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বিজয়া দশমী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

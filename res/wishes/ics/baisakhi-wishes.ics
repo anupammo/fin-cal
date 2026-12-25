@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Baisakhi Wishes
+BEGIN:VEVENT
+UID:baisakhi-wishes-2027-04-14-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Baisakhi
+DESCRIPTION:Wednesday\, 14 April 2027 (Vaisakhi\; Mesha Sankranti)\nBaisak
+ hi Wishes: https://nivesguru.in/baisakhi-wishes
+URL:https://nivesguru.in/baisakhi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Baisakhi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

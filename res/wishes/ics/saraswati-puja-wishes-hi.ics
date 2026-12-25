@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:वसंत पंचमी और सरस्वती प
+ ूजा की शुभकामनाएं
+BEGIN:VEVENT
+UID:saraswati-puja-wishes-2027-02-11-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:वसंत पंचमी
+DESCRIPTION:गुरुवार\, 11 फ़रवरी 2027\nवसं
+ त पंचमी और सरस्वती पूजा की श
+ ुभकामनाएं: https://nivesguru.in/hi/saraswati-puja-wishes
+URL:https://nivesguru.in/hi/saraswati-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वसंत पंचमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

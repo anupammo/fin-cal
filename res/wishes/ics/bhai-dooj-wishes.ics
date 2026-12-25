@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bhai Dooj Wishes for Brother and Sister
+BEGIN:VEVENT
+UID:bhai-dooj-wishes-2027-10-31-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Bhai Dooj
+DESCRIPTION:Sunday\, 31 October 2027 in most calendars (Drik Panchang puts
+  the tilak muhurat on Saturday\, 30 October\; check your local panchang)\n
+ Bhai Dooj Wishes for Brother and Sister: https://nivesguru.in/bhai-dooj-wi
+ shes
+URL:https://nivesguru.in/bhai-dooj-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bhai Dooj
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:रवींद्र जयंती की शुभका
+ मनाएं
+BEGIN:VEVENT
+UID:rabindra-jayanti-wishes-2027-05-09-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:रवींद्र जयंती
+DESCRIPTION:25 बैशाख: पश्चिम बंगाल मे
+ ं रविवार\, 9 मई 2027 (टैगोर का जन्
+ म 7 मई 1861 को हुआ था\; कुछ जगह 7 मई 
+ को मनाते हैं)\nरवींद्र जयंती 
+ की शुभकामनाएं: https://nivesguru.in/hi/rabindra-ja
+ yanti-wishes
+URL:https://nivesguru.in/hi/rabindra-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रवींद्र जयंती
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

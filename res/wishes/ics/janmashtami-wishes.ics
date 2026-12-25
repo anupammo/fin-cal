@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Janmashtami Wishes
+BEGIN:VEVENT
+UID:janmashtami-wishes-2027-08-25-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Janmashtami
+DESCRIPTION:Wednesday\, 25 August 2027 (some calendars and traditions mark
+  it on Tuesday\, 24 August\; check your local panchang)\nJanmashtami Wishe
+ s: https://nivesguru.in/janmashtami-wishes
+URL:https://nivesguru.in/janmashtami-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Janmashtami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

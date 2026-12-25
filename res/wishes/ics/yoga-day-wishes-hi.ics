@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:योग दिवस की शुभकामनाएं
+BEGIN:VEVENT
+UID:yoga-day-wishes-2027-06-21-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:योग दिवस
+DESCRIPTION:सोमवार\, 21 जून 2027: अंतरराष
+ ्ट्रीय योग दिवस\nयोग दिवस की 
+ शुभकामनाएं: https://nivesguru.in/hi/yoga-day-wishes
+URL:https://nivesguru.in/hi/yoga-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:योग दिवस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

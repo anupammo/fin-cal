@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ভাইফোঁটার শুভেচ্ছা
+BEGIN:VEVENT
+UID:bhai-dooj-wishes-2027-10-31-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:ভাইফোঁটা
+DESCRIPTION:বেশিরভাগ পঞ্জিকায় রবি
+ বার\, 31 অক্টোবর 2027\; কিছু পঞ্জি
+ কায় শনিবার\, 30 অক্টোবর (নিজে
+ র পঞ্জিকা দেখে নিন)\nভাইফোঁট
+ ার শুভেচ্ছা: https://nivesguru.in/bn/bhai-dooj-wishes
+URL:https://nivesguru.in/bn/bhai-dooj-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ভাইফোঁটা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

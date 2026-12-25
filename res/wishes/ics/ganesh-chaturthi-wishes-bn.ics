@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:গণেশ চতুর্থীর শুভেচ্ছ
+ া
+BEGIN:VEVENT
+UID:ganesh-chaturthi-wishes-2027-09-04-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:গণেশ চতুর্থী
+DESCRIPTION:শনিবার\, 4 সেপ্টেম্বর 2027 (
+ চতুর্থী তিথি শুরু 3 সেপ্টেম্
+ বর দুপুরে\; কিছু পঞ্জিকায় 3 স
+ েপ্টেম্বর)\nগণেশ চতুর্থীর শু
+ ভেচ্ছা: https://nivesguru.in/bn/ganesh-chaturthi-wishes
+URL:https://nivesguru.in/bn/ganesh-chaturthi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:গণেশ চতুর্থী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

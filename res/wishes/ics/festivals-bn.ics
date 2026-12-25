@@ -1,0 +1,795 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nivesguru উৎসবের ক্যালেন্ডা
+ র
+BEGIN:VEVENT
+UID:christmas-wishes-2026-12-25-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:বড়দিন
+DESCRIPTION:শুক্রবার\, 25 ডিসেম্বর 2026\n
+ বড়দিনের শুভেচ্ছা: https://nivesguru.in/bn
+ /christmas-wishes
+URL:https://nivesguru.in/bn/christmas-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বড়দিন
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:new-year-wishes-2027-01-01-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:নববর্ষ
+DESCRIPTION:শুক্রবার\, 1 জানুয়ারি 2027\
+ nনতুন বছরের শুভেচ্ছা: https://nivesguru.
+ in/bn/new-year-wishes
+URL:https://nivesguru.in/bn/new-year-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:নববর্ষ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lohri-wishes-2027-01-13-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:লোহরি
+DESCRIPTION:বুধবার\, 13 জানুয়ারি 2027 (ক
+ িছু পঞ্জিকায় 14 জানুয়ারি)\nল
+ োহরির শুভেচ্ছা: https://nivesguru.in/bn/lohri-wi
+ shes
+URL:https://nivesguru.in/bn/lohri-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:লোহরি
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:makar-sankranti-wishes-2027-01-15-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:পৌষ সংক্রান্তি
+DESCRIPTION:শুক্রবার\, 15 জানুয়ারি 2027
+  (কিছু পঞ্জিকায় 14 জানুয়ারি)
+ \nপৌষ সংক্রান্তি ও মকর সংক্র
+ ান্তির শুভেচ্ছা: https://nivesguru.in/bn/makar
+ -sankranti-wishes
+URL:https://nivesguru.in/bn/makar-sankranti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:পৌষ সংক্রান্তি
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:netaji-jayanti-wishes-2027-01-23-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:নেতাজি জয়ন্তী
+DESCRIPTION:শনিবার\, 23 জানুয়ারি 2027: ন
+ েতাজি সুভাষচন্দ্র বসুর জন্
+ মজয়ন্তী (পরাক্রম দিবস)\nনেত
+ াজি জয়ন্তী ও পরাক্রম দিবসে
+ র শুভেচ্ছা: https://nivesguru.in/bn/netaji-jayanti-wishe
+ s
+URL:https://nivesguru.in/bn/netaji-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:নেতাজি জয়ন্তী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:national-girl-child-day-wishes-2027-01-24-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:জাতীয় কন্যাশিশু দিবস
+DESCRIPTION:রবিবার\, 24 জানুয়ারি 2027\nজ
+ াতীয় কন্যাশিশু দিবসের শুভ
+ েচ্ছা: https://nivesguru.in/bn/national-girl-child-day-wishes
+URL:https://nivesguru.in/bn/national-girl-child-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:জাতীয় কন্যাশিশু দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:republic-day-wishes-2027-01-26-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:প্রজাতন্ত্র দিবস
+DESCRIPTION:মঙ্গলবার\, 26 জানুয়ারি 2027
+ : 78তম প্রজাতন্ত্র দিবস\nপ্রজা
+ তন্ত্র দিবসের শুভেচ্ছা: https://ni
+ vesguru.in/bn/republic-day-wishes
+URL:https://nivesguru.in/bn/republic-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:প্রজাতন্ত্র দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saraswati-puja-wishes-2027-02-11-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:সরস্বতী পূজা
+DESCRIPTION:বৃহস্পতিবার\, 11 ফেব্রুয
+ ়ারি 2027\nসরস্বতী পূজার শুভেচ
+ ্ছা: https://nivesguru.in/bn/saraswati-puja-wishes
+URL:https://nivesguru.in/bn/saraswati-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:সরস্বতী পূজা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maha-shivratri-wishes-2027-03-06-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:মহাশিবরাত্রি
+DESCRIPTION:শনিবার\, 6 মার্চ 2027 (রাতের 
+ পুজো 6 মার্চ\; উপবাস ভাঙা হয় 
+ সাধারণত 7 মার্চ সকালে\; সময় শ
+ হর অনুযায়ী বদলায়)\nমহাশিবর
+ াত্রির শুভেচ্ছা: https://nivesguru.in/bn/maha-
+ shivratri-wishes
+URL:https://nivesguru.in/bn/maha-shivratri-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:মহাশিবরাত্রি
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:womens-day-wishes-2027-03-08-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:নারী দিবস
+DESCRIPTION:সোমবার\, 8 মার্চ 2027: আন্তর
+ ্জাতিক নারী দিবস\nনারী দিবসে
+ র শুভেচ্ছা: https://nivesguru.in/bn/womens-day-wishes
+URL:https://nivesguru.in/bn/womens-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:নারী দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eid-ul-fitr-wishes-2027-03-10-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:ঈদুল ফিতর
+DESCRIPTION:বুধবার\, 10 মার্চ 2027 (সম্ভা
+ ব্য\; চাঁদ দেখার ওপর নির্ভর ক
+ রে\, কিছু ক্যালেন্ডারে মঙ্গল
+ বার\, 9 মার্চ)\nঈদ মোবারক: ঈদুল 
+ ফিতরের শুভেচ্ছা: https://nivesguru.in/bn/eid-u
+ l-fitr-wishes
+URL:https://nivesguru.in/bn/eid-ul-fitr-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ঈদুল ফিতর
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:holi-wishes-2027-03-22-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:দোলযাত্রা
+DESCRIPTION:হোলি সোমবার\, 22 মার্চ 2027\; 
+ দোলযাত্রা পূর্ণিমায়\, সাধা
+ রণত এক দিন আগে (পঞ্জিকা দেখে 
+ নিন)\nদোলযাত্রা ও হোলির শুভে
+ চ্ছা: https://nivesguru.in/bn/holi-wishes
+URL:https://nivesguru.in/bn/holi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:দোলযাত্রা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chaitra-navratri-wishes-2027-04-07-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:চৈত্র নবরাত্রি
+DESCRIPTION:বুধবার\, 7 এপ্রিল থেকে বৃ
+ হস্পতিবার\, 15 এপ্রিল 2027 (রামনব
+ মী)\; গুড়ি পাড়ওয়া ও উগাদি ব
+ ুধবার\, 7 এপ্রিল\nচৈত্র নবরাত্
+ রি\, গুড়ি পাড়ওয়া ও উগাদির 
+ শুভেচ্ছা: https://nivesguru.in/bn/chaitra-navratri-wishes
+URL:https://nivesguru.in/bn/chaitra-navratri-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:চৈত্র নবরাত্রি
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:baisakhi-wishes-2027-04-14-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:বৈশাখী
+DESCRIPTION:বুধবার\, 14 এপ্রিল 2027 (বৈশা
+ খী\; মেষ সংক্রান্তি)\nবৈশাখীর 
+ শুভেচ্ছা: https://nivesguru.in/bn/baisakhi-wishes
+URL:https://nivesguru.in/bn/baisakhi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বৈশাখী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ambedkar-jayanti-wishes-2027-04-14-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:আম্বেদকর জয়ন্তী
+DESCRIPTION:বুধবার\, 14 এপ্রিল 2027: ডঃ ভী
+ মরাও আম্বেদকরের 136তম জন্মজয
+ ়ন্তী\nআম্বেদকর জয়ন্তীর শু
+ ভেচ্ছা ও বার্তা: https://nivesguru.in/bn/ambedka
+ r-jayanti-wishes
+URL:https://nivesguru.in/bn/ambedkar-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:আম্বেদকর জয়ন্তী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:poila-baisakh-wishes-2027-04-15-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:পয়লা বৈশাখ
+DESCRIPTION:বৃহস্পতিবার\, 15 এপ্রিল 2027
+ \, পশ্চিমবঙ্গ ও ত্রিপুরায়: ব
+ ঙ্গাব্দ 1434-এর শুরু (বাংলাদেশ
+ ে বুধবার\, 14 এপ্রিল)\nপয়লা বৈশ
+ াখ ও শুভ নববর্ষের শুভেচ্ছা: ht
+ tps://nivesguru.in/bn/poila-baisakh-wishes
+URL:https://nivesguru.in/bn/poila-baisakh-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:পয়লা বৈশাখ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ram-navami-wishes-2027-04-15-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:রামনবমী
+DESCRIPTION:বৃহস্পতিবার\, 15 এপ্রিল 2027
+  (চৈত্র নবরাত্রির শেষ দিন)\nরা
+ মনবমীর শুভেচ্ছা: https://nivesguru.in/bn/ram-n
+ avami-wishes
+URL:https://nivesguru.in/bn/ram-navami-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:রামনবমী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:akshaya-tritiya-wishes-2027-05-09-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:অক্ষয় তৃতীয়া
+DESCRIPTION:রবিবার\, 9 মে 2027 (বৈশাখ শুক
+ ্লা তৃতীয়া\; শুভ সময় শহর অন
+ ুযায়ী বদলায়\, পঞ্জিকা দেখে
+  নিন)\nঅক্ষয় তৃতীয়ার শুভেচ
+ ্ছা: https://nivesguru.in/bn/akshaya-tritiya-wishes
+URL:https://nivesguru.in/bn/akshaya-tritiya-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:অক্ষয় তৃতীয়া
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mothers-day-wishes-2027-05-09-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:মাতৃ দিবস
+DESCRIPTION:রবিবার\, 9 মে 2027 (মে মাসের দ
+ ্বিতীয় রবিবার)\nমাতৃ দিবসের
+  শুভেচ্ছা: https://nivesguru.in/bn/mothers-day-wishes
+URL:https://nivesguru.in/bn/mothers-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:মাতৃ দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rabindra-jayanti-wishes-2027-05-09-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:রবীন্দ্র জয়ন্তী
+DESCRIPTION:পঁচিশে বৈশাখ: রবিবার\, 9 ম
+ ে 2027 (পঞ্জিকা অনুযায়ী 8 বা 9 মে
+  হতে পারে\; ইংরেজি ক্যালেন্ড
+ ারে জন্মদিন 7 মে 1861)\nরবীন্দ্র 
+ জয়ন্তী ও পঁচিশে বৈশাখের শু
+ ভেচ্ছা: https://nivesguru.in/bn/rabindra-jayanti-wishes
+URL:https://nivesguru.in/bn/rabindra-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:রবীন্দ্র জয়ন্তী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bakrid-wishes-2027-05-17-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:ঈদুল আজহা
+DESCRIPTION:ভারতে সম্ভাব্য সোমবার\, 
+ 17 মে 2027 (চাঁদ দেখার ওপর নির্ভর 
+ করে\; এক দিন এদিক-ওদিক হতে পার
+ ে)\nঈদুল আজহার শুভেচ্ছা: https://nives
+ guru.in/bn/bakrid-wishes
+URL:https://nivesguru.in/bn/bakrid-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ঈদুল আজহা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fathers-day-wishes-2027-06-20-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:পিতৃ দিবস
+DESCRIPTION:রবিবার\, 20 জুন 2027 (জুন মাসে
+ র তৃতীয় রবিবার)\nপিতৃ দিবসে
+ র শুভেচ্ছা: https://nivesguru.in/bn/fathers-day-wishes
+URL:https://nivesguru.in/bn/fathers-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:পিতৃ দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:yoga-day-wishes-2027-06-21-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:যোগ দিবস
+DESCRIPTION:সোমবার\, 21 জুন 2027: আন্তর্জ
+ াতিক যোগ দিবস\nযোগ দিবসের শু
+ ভেচ্ছা: https://nivesguru.in/bn/yoga-day-wishes
+URL:https://nivesguru.in/bn/yoga-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:যোগ দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:guru-purnima-wishes-2027-07-18-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:গুরু পূর্ণিমা
+DESCRIPTION:রবিবার\, 18 জুলাই 2027 (আষাঢ় 
+ পূর্ণিমা\; পূর্ণিমা তিথি শুর
+ ু 17 জুলাই সন্ধ্যায়\, পঞ্জিকা
+  দেখে নিন)\nগুরু পূর্ণিমার শু
+ ভেচ্ছা: https://nivesguru.in/bn/guru-purnima-wishes
+URL:https://nivesguru.in/bn/guru-purnima-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:গুরু পূর্ণিমা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:friendship-day-wishes-2027-08-01-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:বন্ধুত্ব দিবস
+DESCRIPTION:রবিবার\, 1 আগস্ট 2027: ভারতে 
+ আগস্টের প্রথম রবিবার\nবন্ধু
+ ত্ব দিবসের শুভেচ্ছা: https://nivesguru.i
+ n/bn/friendship-day-wishes
+URL:https://nivesguru.in/bn/friendship-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বন্ধুত্ব দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:independence-day-wishes-2027-08-15-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:স্বাধীনতা দিবস
+DESCRIPTION:রবিবার\, 15 আগস্ট 2027: ভারতে
+ র 81তম স্বাধীনতা দিবস\nস্বাধী
+ নতা দিবসের শুভেচ্ছা: https://nivesguru.i
+ n/bn/independence-day-wishes
+URL:https://nivesguru.in/bn/independence-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:স্বাধীনতা দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:raksha-bandhan-wishes-2027-08-17-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:রাখি বন্ধন
+DESCRIPTION:মঙ্গলবার\, 17 আগস্ট 2027 (শ্র
+ াবণী পূর্ণিমা\, রাখি পূর্ণিম
+ া\; সময় পঞ্জিকা দেখে নিন)\nরা
+ খি বন্ধনের শুভেচ্ছা: https://nivesguru.i
+ n/bn/raksha-bandhan-wishes
+URL:https://nivesguru.in/bn/raksha-bandhan-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:রাখি বন্ধন
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:janmashtami-wishes-2027-08-25-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:জন্মাষ্টমী
+DESCRIPTION:বুধবার\, 25 আগস্ট 2027 (কিছু প
+ ঞ্জিকা ও সম্প্রদায়ে মঙ্গল
+ বার\, 24 আগস্ট\; স্থানীয় পঞ্জি
+ কা দেখে নিন)\nজন্মাষ্টমীর শু
+ ভেচ্ছা: https://nivesguru.in/bn/janmashtami-wishes
+URL:https://nivesguru.in/bn/janmashtami-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:জন্মাষ্টমী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ganesh-chaturthi-wishes-2027-09-04-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:গণেশ চতুর্থী
+DESCRIPTION:শনিবার\, 4 সেপ্টেম্বর 2027 (
+ চতুর্থী তিথি শুরু 3 সেপ্টেম্
+ বর দুপুরে\; কিছু পঞ্জিকায় 3 স
+ েপ্টেম্বর)\nগণেশ চতুর্থীর শু
+ ভেচ্ছা: https://nivesguru.in/bn/ganesh-chaturthi-wishes
+URL:https://nivesguru.in/bn/ganesh-chaturthi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:গণেশ চতুর্থী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:teachers-day-wishes-2027-09-05-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:শিক্ষক দিবস
+DESCRIPTION:রবিবার\, 5 সেপ্টেম্বর 2027: 
+ ড. সর্বপল্লি রাধাকৃষ্ণনের জ
+ ন্মদিন\nশিক্ষক দিবসের শুভেচ
+ ্ছা: https://nivesguru.in/bn/teachers-day-wishes
+URL:https://nivesguru.in/bn/teachers-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:শিক্ষক দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mahalaya-wishes-2027-09-29-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:মহালয়া
+DESCRIPTION:বুধবার\, 29 সেপ্টেম্বর 2027: 
+ মহালয়া অমাবস্যা (পঞ্জিকাভ
+ েদে এক দিনের তফাত হতে পারে\, স
+ ্থানীয় পঞ্জিকা দেখে নিন)\nশ
+ ুভ মহালয়ার শুভেচ্ছা: https://nivesgur
+ u.in/bn/mahalaya-wishes
+URL:https://nivesguru.in/bn/mahalaya-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:মহালয়া
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:navratri-wishes-2027-09-30-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:নবরাত্রি
+DESCRIPTION:বৃহস্পতিবার\, 30 সেপ্টেম
+ ্বর থেকে শুক্রবার\, 8 অক্টোবর 
+ 2027 (ঘটস্থাপন 30 সেপ্টেম্বর\, দশ
+ েরা 9 অক্টোবর\; পঞ্জিকাভেদে এ
+ ক দিনের তফাত হতে পারে)\nনবরাত
+ ্রির শুভেচ্ছা: https://nivesguru.in/bn/navratri-wi
+ shes
+URL:https://nivesguru.in/bn/navratri-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:নবরাত্রি
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gandhi-jayanti-wishes-2027-10-02-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:গান্ধী জয়ন্তী
+DESCRIPTION:শনিবার\, 2 অক্টোবর 2027\nগান
+ ্ধী জয়ন্তীর শুভেচ্ছা ও বার
+ ্তা: https://nivesguru.in/bn/gandhi-jayanti-wishes
+URL:https://nivesguru.in/bn/gandhi-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:গান্ধী জয়ন্তী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:durga-puja-wishes-2027-10-05-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271006
+SUMMARY:দুর্গাপূজা
+DESCRIPTION:মঙ্গলবার\, 5 অক্টোবর (ষষ্
+ ঠী) থেকে শনিবার\, 9 অক্টোবর 2027 (
+ দশমী): সপ্তমী 6\, অষ্টমী 7\, নবমী 
+ 8 অক্টোবর। পঞ্জিকাভেদে এক দি
+ নের তফাত হতে পারে\, স্থানীয় 
+ পঞ্জিকা দেখে নিন।\nদুর্গাপূ
+ জার শুভেচ্ছা ও শারদীয়ার শু
+ ভেচ্ছা বার্তা: https://nivesguru.in/bn/durga-puja-
+ wishes
+URL:https://nivesguru.in/bn/durga-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:দুর্গাপূজা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dussehra-wishes-2027-10-09-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:বিজয়া দশমী
+DESCRIPTION:শনিবার\, 9 অক্টোবর 2027: বিজ
+ য়া দশমী (কিছু পঞ্জিকায় এক 
+ দিন পরে হতে পারে\, স্থানীয় প
+ ঞ্জিকা দেখে নিন)\nশুভ বিজয়া
+ র শুভেচ্ছা: https://nivesguru.in/bn/dussehra-wishes
+URL:https://nivesguru.in/bn/dussehra-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বিজয়া দশমী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:karva-chauth-wishes-2027-10-18-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:করওয়া চৌথ
+DESCRIPTION:সোমবার\, 18 অক্টোবর 2027 (কিছ
+ ু পঞ্জিকায় 19 অক্টোবর\; চাঁদ 
+ ওঠার সময় শহরভেদে আলাদা)\nকর
+ ওয়া চৌথের শুভেচ্ছা: https://nivesguru.i
+ n/bn/karva-chauth-wishes
+URL:https://nivesguru.in/bn/karva-chauth-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:করওয়া চৌথ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dhanteras-wishes-2027-10-27-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:ধনতেরাস
+DESCRIPTION:বুধবার\, 27 অক্টোবর 2027 (ধনত
+ ্রয়োদশী\; পুজোর সময় শহর অন
+ ুযায়ী বদলায়\, পঞ্জিকা দেখে
+  নিন)\nধনতেরাসের শুভেচ্ছা ও ক
+ ী কিনবেন: https://nivesguru.in/bn/dhanteras-wishes
+URL:https://nivesguru.in/bn/dhanteras-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ধনতেরাস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:diwali-wishes-2027-10-29-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:দীপাবলি
+DESCRIPTION:দীপাবলি শুক্রবার\, 29 অক্
+ টোবর 2027\; কালীপুজো অমাবস্যার 
+ রাতে\, বেশিরভাগ পঞ্জিকায় বৃ
+ হস্পতিবার 28 অক্টোবর রাতে\, কি
+ ছুতে 29 অক্টোবর (পঞ্জিকা দেখে 
+ নিন)\nদীপাবলি ও কালীপুজোর শু
+ ভেচ্ছা: https://nivesguru.in/bn/diwali-wishes
+URL:https://nivesguru.in/bn/diwali-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:দীপাবলি
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:world-savings-day-wishes-2027-10-30-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:বিশ্ব সঞ্চয় দিবস
+DESCRIPTION:শনিবার\, 30 অক্টোবর 2027 (ভার
+ তে\; বেশিরভাগ দেশে এটি 31 অক্ট
+ োবর পালিত হয়)\nবিশ্ব সঞ্চয় 
+ দিবসের শুভেচ্ছা ও বার্তা: https:
+ //nivesguru.in/bn/world-savings-day-wishes
+URL:https://nivesguru.in/bn/world-savings-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বিশ্ব সঞ্চয় দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bhai-dooj-wishes-2027-10-31-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:ভাইফোঁটা
+DESCRIPTION:বেশিরভাগ পঞ্জিকায় রবি
+ বার\, 31 অক্টোবর 2027\; কিছু পঞ্জি
+ কায় শনিবার\, 30 অক্টোবর (নিজে
+ র পঞ্জিকা দেখে নিন)\nভাইফোঁট
+ ার শুভেচ্ছা: https://nivesguru.in/bn/bhai-dooj-wishes
+URL:https://nivesguru.in/bn/bhai-dooj-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ভাইফোঁটা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:chhath-puja-wishes-2027-11-04-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:ছট পুজো
+DESCRIPTION:বৃহস্পতিবার\, 4 নভেম্বর 20
+ 27: সন্ধ্যা অর্ঘ্য\; শুক্রবার\, 
+ 5 নভেম্বর ভোরে ঊষা অর্ঘ্য (নহ
+ ায়-খায় 2 নভেম্বর\, খরনা 3 নভে
+ ম্বর)\nছট পুজোর শুভেচ্ছা: https://ni
+ vesguru.in/bn/chhath-puja-wishes
+URL:https://nivesguru.in/bn/chhath-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ছট পুজো
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:childrens-day-wishes-2027-11-14-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:শিশু দিবস
+DESCRIPTION:রবিবার\, 14 নভেম্বর 2027: পণ্
+ ডিত জওহরলাল নেহরুর জন্মদিন\n
+ শিশু দিবসের শুভেচ্ছা: https://nivesgur
+ u.in/bn/childrens-day-wishes
+URL:https://nivesguru.in/bn/childrens-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:শিশু দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Children's Day Wishes
+BEGIN:VEVENT
+UID:childrens-day-wishes-2027-11-14-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Children's Day
+DESCRIPTION:Sunday\, 14 November 2027: Pandit Jawaharlal Nehru's birth ann
+ iversary\nChildren's Day Wishes: https://nivesguru.in/childrens-day-wishes
+URL:https://nivesguru.in/childrens-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Children's Day
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

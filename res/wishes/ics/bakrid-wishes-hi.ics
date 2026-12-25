@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:बकरीद (ईद-उल-अज़हा) की मु
+ बारकबाद
+BEGIN:VEVENT
+UID:bakrid-wishes-2027-05-17-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:बकरीद
+DESCRIPTION:भारत में संभावित सोमवा
+ र\, 17 मई 2027 (चांद दिखने पर निर्भ
+ र\; एक दिन आगे-पीछे हो सकती है)\
+ nबकरीद (ईद-उल-अज़हा) की मुबारक
+ बाद: https://nivesguru.in/hi/bakrid-wishes
+URL:https://nivesguru.in/hi/bakrid-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:बकरीद
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:अक्षय तृतीया की शुभकाम
+ नाएं
+BEGIN:VEVENT
+UID:akshaya-tritiya-wishes-2027-05-09-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:अक्षय तृतीया
+DESCRIPTION:रविवार\, 9 मई 2027 (वैशाख शुक
+ ्ल तृतीया\; मुहूर्त का समय शह
+ र के हिसाब से बदलता है\, स्थान
+ ीय पंचांग देखें)\nअक्षय तृती
+ या की शुभकामनाएं: https://nivesguru.in/hi/aksh
+ aya-tritiya-wishes
+URL:https://nivesguru.in/hi/akshaya-tritiya-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अक्षय तृतीया
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

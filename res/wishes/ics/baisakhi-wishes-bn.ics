@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:বৈশাখীর শুভেচ্ছা
+BEGIN:VEVENT
+UID:baisakhi-wishes-2027-04-14-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:বৈশাখী
+DESCRIPTION:বুধবার\, 14 এপ্রিল 2027 (বৈশা
+ খী\; মেষ সংক্রান্তি)\nবৈশাখীর 
+ শুভেচ্ছা: https://nivesguru.in/bn/baisakhi-wishes
+URL:https://nivesguru.in/bn/baisakhi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বৈশাখী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

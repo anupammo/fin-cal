@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:छठ पूजा की शुभकामनाएं
+BEGIN:VEVENT
+UID:chhath-puja-wishes-2027-11-04-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:छठ पूजा
+DESCRIPTION:गुरुवार\, 4 नवंबर 2027: संध्
+ या अर्घ्य\; शुक्रवार\, 5 नवंबर 
+ की सुबह उषा अर्घ्य (नहाय-खाय 2
+  नवंबर\, खरना 3 नवंबर)\nछठ पूजा 
+ की शुभकामनाएं: https://nivesguru.in/hi/chhath-puja
+ -wishes
+URL:https://nivesguru.in/hi/chhath-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छठ पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:महाशिवरात्रि की शुभका
+ मनाएं
+BEGIN:VEVENT
+UID:maha-shivratri-wishes-2027-03-06-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:महाशिवरात्रि
+DESCRIPTION:शनिवार\, 6 मार्च 2027 (रात्र
+ ि पूजा 6 मार्च की रात\; व्रत का 
+ पारण आम तौर पर 7 मार्च की सुबह
+ \; समय शहर के हिसाब से बदलता ह
+ ै)\nमहाशिवरात्रि की शुभकामना
+ एं: https://nivesguru.in/hi/maha-shivratri-wishes
+URL:https://nivesguru.in/hi/maha-shivratri-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:महाशिवरात्रि
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

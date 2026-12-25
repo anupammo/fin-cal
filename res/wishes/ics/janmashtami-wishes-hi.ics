@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:जन्माष्टमी की शुभकामन
+ ाएं
+BEGIN:VEVENT
+UID:janmashtami-wishes-2027-08-25-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:जन्माष्टमी
+DESCRIPTION:बुधवार\, 25 अगस्त 2027 (कुछ पं
+ चांगों और परंपराओं में मंगल
+ वार\, 24 अगस्त\; स्थानीय पंचांग 
+ देखें)\nजन्माष्टमी की शुभकाम
+ नाएं: https://nivesguru.in/hi/janmashtami-wishes
+URL:https://nivesguru.in/hi/janmashtami-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जन्माष्टमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

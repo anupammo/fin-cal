@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mahalaya Wishes
+BEGIN:VEVENT
+UID:mahalaya-wishes-2027-09-29-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Mahalaya
+DESCRIPTION:Wednesday\, 29 September 2027: Mahalaya Amavasya (some calenda
+ rs may differ by a day\; check your local panjika)\nMahalaya Wishes: https
+ ://nivesguru.in/mahalaya-wishes
+URL:https://nivesguru.in/mahalaya-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mahalaya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

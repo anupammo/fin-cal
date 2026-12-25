@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:গান্ধী জয়ন্তীর শুভেচ
+ ্ছা ও বার্তা
+BEGIN:VEVENT
+UID:gandhi-jayanti-wishes-2027-10-02-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:গান্ধী জয়ন্তী
+DESCRIPTION:শনিবার\, 2 অক্টোবর 2027\nগান
+ ্ধী জয়ন্তীর শুভেচ্ছা ও বার
+ ্তা: https://nivesguru.in/bn/gandhi-jayanti-wishes
+URL:https://nivesguru.in/bn/gandhi-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:গান্ধী জয়ন্তী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

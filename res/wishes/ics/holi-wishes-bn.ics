@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:দোলযাত্রা ও হোলির শুভে
+ চ্ছা
+BEGIN:VEVENT
+UID:holi-wishes-2027-03-22-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:দোলযাত্রা
+DESCRIPTION:হোলি সোমবার\, 22 মার্চ 2027\; 
+ দোলযাত্রা পূর্ণিমায়\, সাধা
+ রণত এক দিন আগে (পঞ্জিকা দেখে 
+ নিন)\nদোলযাত্রা ও হোলির শুভে
+ চ্ছা: https://nivesguru.in/bn/holi-wishes
+URL:https://nivesguru.in/bn/holi-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:দোলযাত্রা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

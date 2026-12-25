@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Chhath Puja Wishes
+BEGIN:VEVENT
+UID:chhath-puja-wishes-2027-11-04-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Chhath Puja
+DESCRIPTION:Thursday\, 4 November 2027: Sandhya Arghya at sunset\; Usha Ar
+ ghya at sunrise on Friday\, 5 November (Nahay Khay 2 November\, Kharna 3 N
+ ovember)\nChhath Puja Wishes: https://nivesguru.in/chhath-puja-wishes
+URL:https://nivesguru.in/chhath-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chhath Puja
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

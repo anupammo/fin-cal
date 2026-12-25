@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:বিশ্ব সঞ্চয় দিবসের শু
+ ভেচ্ছা ও বার্তা
+BEGIN:VEVENT
+UID:world-savings-day-wishes-2027-10-30-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:বিশ্ব সঞ্চয় দিবস
+DESCRIPTION:শনিবার\, 30 অক্টোবর 2027 (ভার
+ তে\; বেশিরভাগ দেশে এটি 31 অক্ট
+ োবর পালিত হয়)\nবিশ্ব সঞ্চয় 
+ দিবসের শুভেচ্ছা ও বার্তা: https:
+ //nivesguru.in/bn/world-savings-day-wishes
+URL:https://nivesguru.in/bn/world-savings-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বিশ্ব সঞ্চয় দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:রামনবমীর শুভেচ্ছা
+BEGIN:VEVENT
+UID:ram-navami-wishes-2027-04-15-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:রামনবমী
+DESCRIPTION:বৃহস্পতিবার\, 15 এপ্রিল 2027
+  (চৈত্র নবরাত্রির শেষ দিন)\nরা
+ মনবমীর শুভেচ্ছা: https://nivesguru.in/bn/ram-n
+ avami-wishes
+URL:https://nivesguru.in/bn/ram-navami-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:রামনবমী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

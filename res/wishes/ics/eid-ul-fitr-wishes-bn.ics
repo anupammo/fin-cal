@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ঈদ মোবারক: ঈদুল ফিতরের 
+ শুভেচ্ছা
+BEGIN:VEVENT
+UID:eid-ul-fitr-wishes-2027-03-10-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:ঈদুল ফিতর
+DESCRIPTION:বুধবার\, 10 মার্চ 2027 (সম্ভা
+ ব্য\; চাঁদ দেখার ওপর নির্ভর ক
+ রে\, কিছু ক্যালেন্ডারে মঙ্গল
+ বার\, 9 মার্চ)\nঈদ মোবারক: ঈদুল 
+ ফিতরের শুভেচ্ছা: https://nivesguru.in/bn/eid-u
+ l-fitr-wishes
+URL:https://nivesguru.in/bn/eid-ul-fitr-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ঈদুল ফিতর
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:গুরু পূর্ণিমার শুভেচ্
+ ছা
+BEGIN:VEVENT
+UID:guru-purnima-wishes-2027-07-18-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:গুরু পূর্ণিমা
+DESCRIPTION:রবিবার\, 18 জুলাই 2027 (আষাঢ় 
+ পূর্ণিমা\; পূর্ণিমা তিথি শুর
+ ু 17 জুলাই সন্ধ্যায়\, পঞ্জিকা
+  দেখে নিন)\nগুরু পূর্ণিমার শু
+ ভেচ্ছা: https://nivesguru.in/bn/guru-purnima-wishes
+URL:https://nivesguru.in/bn/guru-purnima-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:গুরু পূর্ণিমা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

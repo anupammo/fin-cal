@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:शिक्षक दिवस की शुभकामन
+ ाएं
+BEGIN:VEVENT
+UID:teachers-day-wishes-2027-09-05-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:शिक्षक दिवस
+DESCRIPTION:रविवार\, 5 सितंबर 2027: डॉ. सर
+ ्वपल्ली राधाकृष्णन की जयंत
+ ी\nशिक्षक दिवस की शुभकामनाएं
+ : https://nivesguru.in/hi/teachers-day-wishes
+URL:https://nivesguru.in/hi/teachers-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:शिक्षक दिवस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

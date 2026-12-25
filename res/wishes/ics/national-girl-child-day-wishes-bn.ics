@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:জাতীয় কন্যাশিশু দিবস
+ ের শুভেচ্ছা
+BEGIN:VEVENT
+UID:national-girl-child-day-wishes-2027-01-24-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:জাতীয় কন্যাশিশু দিবস
+DESCRIPTION:রবিবার\, 24 জানুয়ারি 2027\nজ
+ াতীয় কন্যাশিশু দিবসের শুভ
+ েচ্ছা: https://nivesguru.in/bn/national-girl-child-day-wishes
+URL:https://nivesguru.in/bn/national-girl-child-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:জাতীয় কন্যাশিশু দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

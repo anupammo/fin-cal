@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:বন্ধুত্ব দিবসের শুভেচ
+ ্ছা
+BEGIN:VEVENT
+UID:friendship-day-wishes-2027-08-01-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:বন্ধুত্ব দিবস
+DESCRIPTION:রবিবার\, 1 আগস্ট 2027: ভারতে 
+ আগস্টের প্রথম রবিবার\nবন্ধু
+ ত্ব দিবসের শুভেচ্ছা: https://nivesguru.i
+ n/bn/friendship-day-wishes
+URL:https://nivesguru.in/bn/friendship-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:বন্ধুত্ব দিবস
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

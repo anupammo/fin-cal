@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:সরস্বতী পূজার শুভেচ্ছ
+ া
+BEGIN:VEVENT
+UID:saraswati-puja-wishes-2027-02-11-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:সরস্বতী পূজা
+DESCRIPTION:বৃহস্পতিবার\, 11 ফেব্রুয
+ ়ারি 2027\nসরস্বতী পূজার শুভেচ
+ ্ছা: https://nivesguru.in/bn/saraswati-puja-wishes
+URL:https://nivesguru.in/bn/saraswati-puja-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:সরস্বতী পূজা
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

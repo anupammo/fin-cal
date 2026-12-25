@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:भाई दूज की शुभकामनाएं
+BEGIN:VEVENT
+UID:bhai-dooj-wishes-2027-10-31-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:भाई दूज
+DESCRIPTION:ज़्यादातर पंचांगों में
+  रविवार\, 31 अक्टूबर 2027 (कुछ पंच
+ ांग\, जैसे द्रिक पंचांग\, तिलक
+  का मुहूर्त शनिवार 30 अक्टूबर 
+ बताते हैं\; स्थानीय पंचांग द
+ ेखें)\nभाई दूज की शुभकामनाएं: 
+ https://nivesguru.in/hi/bhai-dooj-wishes
+URL:https://nivesguru.in/hi/bhai-dooj-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:भाई दूज
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

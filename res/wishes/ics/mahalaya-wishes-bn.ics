@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:শুভ মহালয়ার শুভেচ্ছা
+BEGIN:VEVENT
+UID:mahalaya-wishes-2027-09-29-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:মহালয়া
+DESCRIPTION:বুধবার\, 29 সেপ্টেম্বর 2027: 
+ মহালয়া অমাবস্যা (পঞ্জিকাভ
+ েদে এক দিনের তফাত হতে পারে\, স
+ ্থানীয় পঞ্জিকা দেখে নিন)\nশ
+ ুভ মহালয়ার শুভেচ্ছা: https://nivesgur
+ u.in/bn/mahalaya-wishes
+URL:https://nivesguru.in/bn/mahalaya-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:মহালয়া
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:चैत्र नवरात्रि\, गुड़ी 
+ पड़वा और उगादी की शुभकामनाए
+ ं
+BEGIN:VEVENT
+UID:chaitra-navratri-wishes-2027-04-07-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:चैत्र नवरात्रि
+DESCRIPTION:बुधवार\, 7 अप्रैल से गुरु
+ वार\, 15 अप्रैल 2027 (राम नवमी) तक\; 
+ गुड़ी पड़वा और उगादी बुधवार\
+ , 7 अप्रैल को\nचैत्र नवरात्रि\, 
+ गुड़ी पड़वा और उगादी की शुभक
+ ामनाएं: https://nivesguru.in/hi/chaitra-navratri-wishes
+URL:https://nivesguru.in/hi/chaitra-navratri-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:चैत्र नवरात्रि
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

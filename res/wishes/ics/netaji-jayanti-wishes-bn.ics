@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:নেতাজি জয়ন্তী ও পরাক্
+ রম দিবসের শুভেচ্ছা
+BEGIN:VEVENT
+UID:netaji-jayanti-wishes-2027-01-23-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:নেতাজি জয়ন্তী
+DESCRIPTION:শনিবার\, 23 জানুয়ারি 2027: ন
+ েতাজি সুভাষচন্দ্র বসুর জন্
+ মজয়ন্তী (পরাক্রম দিবস)\nনেত
+ াজি জয়ন্তী ও পরাক্রম দিবসে
+ র শুভেচ্ছা: https://nivesguru.in/bn/netaji-jayanti-wishe
+ s
+URL:https://nivesguru.in/bn/netaji-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:নেতাজি জয়ন্তী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

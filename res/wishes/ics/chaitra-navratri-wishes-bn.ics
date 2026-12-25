@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:চৈত্র নবরাত্রি\, গুড়ি 
+ পাড়ওয়া ও উগাদির শুভেচ্ছা
+BEGIN:VEVENT
+UID:chaitra-navratri-wishes-2027-04-07-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:চৈত্র নবরাত্রি
+DESCRIPTION:বুধবার\, 7 এপ্রিল থেকে বৃ
+ হস্পতিবার\, 15 এপ্রিল 2027 (রামনব
+ মী)\; গুড়ি পাড়ওয়া ও উগাদি ব
+ ুধবার\, 7 এপ্রিল\nচৈত্র নবরাত্
+ রি\, গুড়ি পাড়ওয়া ও উগাদির 
+ শুভেচ্ছা: https://nivesguru.in/bn/chaitra-navratri-wishes
+URL:https://nivesguru.in/bn/chaitra-navratri-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:চৈত্র নবরাত্রি
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

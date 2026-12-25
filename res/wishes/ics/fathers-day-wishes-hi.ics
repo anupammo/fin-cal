@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:फादर्स डे की शुभकामनाए
+ ं और संदेश
+BEGIN:VEVENT
+UID:fathers-day-wishes-2027-06-20-hi@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:फादर्स डे
+DESCRIPTION:रविवार\, 20 जून 2027 (जून का त
+ ीसरा रविवार)\nफादर्स डे की शु
+ भकामनाएं और संदेश: https://nivesguru.in/hi/f
+ athers-day-wishes
+URL:https://nivesguru.in/hi/fathers-day-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:फादर्स डे
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bakrid (Eid al-Adha) Wishes
+BEGIN:VEVENT
+UID:bakrid-wishes-2027-05-17-en@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Bakrid
+DESCRIPTION:Expected Monday\, 17 May 2027 in India (depends on moon sighti
+ ng\; may shift by a day)\nBakrid (Eid al-Adha) Wishes: https://nivesguru.i
+ n/bakrid-wishes
+URL:https://nivesguru.in/bakrid-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bakrid
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

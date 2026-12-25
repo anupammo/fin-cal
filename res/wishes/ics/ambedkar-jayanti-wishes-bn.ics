@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Nivesguru//Festival wishes//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:আম্বেদকর জয়ন্তীর শুভ
+ েচ্ছা ও বার্তা
+BEGIN:VEVENT
+UID:ambedkar-jayanti-wishes-2027-04-14-bn@nivesguru.in
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:আম্বেদকর জয়ন্তী
+DESCRIPTION:বুধবার\, 14 এপ্রিল 2027: ডঃ ভী
+ মরাও আম্বেদকরের 136তম জন্মজয
+ ়ন্তী\nআম্বেদকর জয়ন্তীর শু
+ ভেচ্ছা ও বার্তা: https://nivesguru.in/bn/ambedka
+ r-jayanti-wishes
+URL:https://nivesguru.in/bn/ambedkar-jayanti-wishes
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:আম্বেদকর জয়ন্তী
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
