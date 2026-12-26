@@ -63,6 +63,7 @@
         ['HRA Calculator', 'hra-calculator', 'Salary', 'house rent allowance exemption'],
         ['EPF Calculator', 'epf-calculator', 'Retirement', 'pf provident fund'],
         ['Gratuity Calculator', 'gratuity-calculator', 'Salary', 'labour code'],
+        ['EPS Pension Calculator', 'pension-calculator', 'Retirement', 'pension eps 95 epfo monthly pension'],
         ['TDS Calculator', 'tds-calculator', 'Tax', 'tax deducted source'],
         ['Capital Gain Tax Calculator', 'capital-gain-tax-calculator', 'Tax', 'ltcg stcg shares property'],
         ['Service Tax Calculator', 'service-tax-calculator', 'Tax', ''],

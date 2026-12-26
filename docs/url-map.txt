@@ -469,3 +469,4 @@
 /bn/bank-savings-interest-calculator
 /fd-calculator
 /sukanya-samriddhi-
+/pension-calculator
