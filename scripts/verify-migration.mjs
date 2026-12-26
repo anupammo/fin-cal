@@ -21,7 +21,7 @@ const bodyOf = s => {
 };
 
 // Passthrough files are byte-copied, not templated — compare whole-file only.
-const PASSTHROUGH = new Set(["google843786092a7f748f.html", "hdu16dvs7z7j2wf1um4dj8md16j4v0.html"]);
+const PASSTHROUGH = new Set(["google843786092a7f748f.html", "hdu16dvs7z7j2wf1um4dj8md16j4v0.html", "fd-calculator.html", "sukanya-samriddhi-.html"]);
 
 let pass = 0, fail = 0;
 for (const built of walk("_site")) {

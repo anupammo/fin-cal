@@ -458,3 +458,14 @@
 /editorial-policy
 /hi/editorial-policy
 /bn/editorial-policy
+/bank-fd-calculator
+/bank-rd-calculator
+/bank-savings-interest-calculator
+/hi/bank-fd-calculator
+/hi/bank-rd-calculator
+/hi/bank-savings-interest-calculator
+/bn/bank-fd-calculator
+/bn/bank-rd-calculator
+/bn/bank-savings-interest-calculator
+/fd-calculator
+/sukanya-samriddhi-

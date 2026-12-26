@@ -22,6 +22,9 @@ module.exports = function (eleventyConfig) {
   // Verification files must remain byte-exact — never templated.
   eleventyConfig.addPassthroughCopy("google843786092a7f748f.html");
   eleventyConfig.addPassthroughCopy("hdu16dvs7z7j2wf1um4dj8md16j4v0.html");
+  // Redirect stubs for old addresses Google still requests (Search Console 404s)
+  eleventyConfig.addPassthroughCopy("fd-calculator.html");
+  eleventyConfig.addPassthroughCopy("sukanya-samriddhi-.html");
 
   // Full static asset set — _site must be a complete deployable site.
   eleventyConfig.addPassthroughCopy("CNAME");

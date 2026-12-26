@@ -18,7 +18,7 @@ const PAGES = [
   "https://nivesguru.in/income-tax-calculator",
   "https://nivesguru.in/sukanya-samriddhi-yojana-ssy-calculator",
   "https://nivesguru.in/fixed-deposit-fd-calculator",
-  "https://nivesguru.in/sbi-fd-calculator",
+  "https://nivesguru.in/bank-fd-calculator",
   "https://nivesguru.in/national-pension-system-nps-calculator",
   "https://nivesguru.in/gst-calculator"
 ];

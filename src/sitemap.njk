@@ -11,7 +11,7 @@
 {%- set slug = p.url | replace(".html", "") %}
 {%- set display = "/" if slug == "/index" else (slug | replace("/index", "/")) %}
 {#- exclude 404/offline and pages canonicalized to a DIFFERENT url #}
-{%- if p.fileSlug == "404" or p.fileSlug == "offline" or (p.data.canonical and p.data.canonical != display) %}
+{%- if p.fileSlug == "404" or p.fileSlug == "offline" or (p.data.canonical and p.data.canonical != display) or (p.data.robots and "noindex" in p.data.robots) %}
 {%- else %}
 <url>
   <loc>https://nivesguru.in{{ display }}</loc>

@@ -182,3 +182,10 @@ Publish **2 new calculators per week** using the same template as the new pages 
 ## 5. Notes
 - SEO changes usually take **4–12 weeks** to show in rankings. Do not undo changes if week 1 looks flat.
 - Rates used on the new pages (Nov 2026): EPF 8.25% (FY 2025-26), PPF 7.1%, SSY/SCSS 8.2%, NSC 7.7%, KVP 7.5%, MIS 7.4%. Re-check each quarter.
+
+## Search Console clean-up (26 Dec 2026)
+- [x] Merged the 99 per-bank FD/RD/savings pages (11 banks x 3 products x 3 languages) into 3 calculators with a bank picker per language: `bank-fd-calculator`, `bank-rd-calculator`, `bank-savings-interest-calculator`. Google was treating the bank pages as near-duplicates ("Crawled - currently not indexed"). Old pages stay online with `noindex, follow` and a notice; all menus, chips, hubs, search, sitemap and llms point to the new pages (`#hdfc` preselects the bank). Generator: `tools/page-generator/p_bankhub.py`; retirement: `retire_banks.py` (runs last in `build_taxseason.sh`).
+- [x] Redirects for the two 404s Google reported: `/fd-calculator` and `/sukanya-samriddhi-`.
+- [x] Sitemap resubmitted (owner, 26 Dec): read the same day, 451 pages.
+- [ ] Owner: request indexing for `/bank-fd-calculator`, `/money-hub`, `/80c-tax-saving-calculator`, `/hi/income-tax-calculator`, `/wishes`.
+- [ ] Owner: in 3–4 weeks, re-export "Crawled - currently not indexed" to see whether Hindi/Bengali pages start getting indexed.

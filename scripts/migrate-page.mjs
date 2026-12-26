@@ -37,6 +37,7 @@ function extract(srcPath) {
   const ogImage = attr(/property="og:image"[^>]*content="([^"]*)"/) ||
                   attr(/property="og:image"\s*\n?\s*content="([^"]*)"/);
   const canonicalHref = attr(/rel="canonical" href="([^"]*)"/);
+  const robots = attr(/<meta name="robots" content="([^"]*)"/);
 
   // hreflang list, preserving order; ignore x-default (layout emits it)
   const translations = [...head.matchAll(/hreflang="([a-z-]+)"/g)]
@@ -61,6 +62,7 @@ function extract(srcPath) {
   if (bodyAttrs) fm.bodyAttrs = bodyAttrs;
   if (canonicalHref && canonicalHref !== SITE + pageUrl) fm.canonical = canonicalHref.replace(SITE, "");
   if (!translations.length) delete fm.translations;
+  if (robots && /noindex/.test(robots)) fm.robots = robots;
 
   if (styles.length) {
     mkdirSync("src/_includes/styles", { recursive: true });
