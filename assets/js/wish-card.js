@@ -245,7 +245,7 @@
             try { fv = new File([bl], name, { type: bl.type }); } catch (e) { }
             if (fv && navigator.canShare && navigator.canShare({ files: [fv] })) navigator.share({ files: [fv], text: C.wishes[state.wish] }).catch(function () { });
             else { var a = document.createElement('a'); a.href = URL.createObjectURL(bl); a.download = name; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 2000); }
-            track('wish_card_video', { occasion: C.slug, format: ext });
+            track('wish_card_video', { occasion: C.slug, format: ext }); nextStep();
         };
         rec.start();
         (function frame(now) {
@@ -260,7 +260,7 @@
     });
     $('wcDown').addEventListener('click', function () {
         blob(function (b) { var a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = fileName(); document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1500); });
-        track('wish_card_download', { occasion: C.slug, design: state.design, tall: state.tall });
+        track('wish_card_download', { occasion: C.slug, design: state.design, tall: state.tall }); nextStep();
     });
     // Shared links carry UTM tags so GA4 can attribute visits from the share loop (canonical URLs stay clean).
     function link(src, med) { return 'https://nivesguru.in/' + C.path + '?utm_source=' + src + '&utm_medium=' + med + '&utm_campaign=' + C.slug; }
@@ -268,6 +268,7 @@
         var personal = state.to ? '&to=' + encodeURIComponent(state.to) + (state.name ? '&from=' + encodeURIComponent(state.name) : '') + '&w=' + state.wish : '';
         var text = (state.to ? state.to + ', ' : '') + C.wishes[state.wish] + (state.name ? ' — ' + state.name : '') + '\n' + (state.to ? C.labels.openLine : C.shareLine) + ' ' + link('share', state.to ? 'wish_link' : 'wish_card') + personal;
         if (state.to) track('wish_link_create', { occasion: C.slug });
+        nextStep();
         blob(function (b) {
             var f; try { f = new File([b], fileName(), { type: 'image/png' }); } catch (e) { }
             if (f && navigator.canShare && navigator.canShare({ files: [f] })) {
@@ -301,6 +302,15 @@
             var lv = $('wcLive'); if (lv) { lv.textContent = ''; setTimeout(function () { lv.textContent = C.labels.added; }, 50); }
             track('wish_use_on_card', { occasion: C.slug });
         }
+    });
+    // After a card is saved or shared, offer one useful next step on Nivesguru (shown once per visit).
+    function nextStep() { var n = $('wcNext'); if (n && n.hidden) { n.hidden = false; track('wish_next_step_shown', { occasion: C.slug }); } }
+    // Every click from a wish page to a calculator or the Money Hub is tracked with where it came from.
+    document.addEventListener('click', function (e) {
+        var a = e.target.closest('a[href]'); if (!a) return;
+        var h = a.getAttribute('href'); if (!h || h.charAt(0) !== '/' || /-wishes$|\/wishes$|^\/res\//.test(h)) return;
+        var box = a.closest('.wp-money, .wp-tools, .wp-inline, .wp-next, .ng-season');
+        track('wish_to_calculator', { occasion: C.slug, link_url: h, placement: box ? box.className.split(' ')[0].replace('wp-', '') : 'other' });
     });
     var origin = null, RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     if ($('wcBack')) $('wcBack').addEventListener('click', function () {
