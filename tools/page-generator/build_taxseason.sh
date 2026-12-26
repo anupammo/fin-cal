@@ -28,4 +28,5 @@ python3 inject_links_11.py
 python3 inject_links_12.py
 python3 inject_links_13.py
 python3 inject_links_9.py
+python3 seo_snippets.py
 python3 retire_banks.py

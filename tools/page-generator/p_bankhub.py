@@ -160,6 +160,13 @@ def content(prod, lang):
            (href('bank-deposit-calculators', 'en'), L(lang, 'All bank and deposit calculators', 'सभी बैंक और जमा कैलकुलेटर', 'সব ব্যাংক আর জমার ক্যালকুলেটর'))]
     rel = [r for r in rel if os.path.exists(os.path.join(HERE, '..', '..', r[0].lstrip('/') + '.html'))]
     rlinks = ' · '.join(f'<a href="{h}">{esc(n)}</a>' for h, n in rel)
+    from retire_banks_keep import KEEP
+    short = {'sbi': 'SBI', 'pnb': 'PNB', 'bob': L(lang, 'Bank of Baroda', 'बैंक ऑफ़ बड़ौदा', 'ব্যাংক অফ বরোদা'), 'boi': L(lang, 'Bank of India', 'बैंक ऑफ़ इंडिया', 'ব্যাংক অফ ইন্ডিয়া'),
+             'ubi': L(lang, 'Union Bank', 'यूनियन बैंक', 'ইউনিয়ন ব্যাংক')}
+    kept = [b for b in ('sbi', 'pnb', 'bob', 'boi', 'ubi') if (lang, b, prod) in KEEP]
+    if kept:
+        rlinks = L(lang, 'Single-bank pages', 'एक बैंक वाले पेज', 'একটা ব্যাংকের পেজ') + ': ' + ' · '.join(
+            f'<a href="{href(f"{b}-{prod}-calculator", lang)}">{short[b]} {W}</a>' for b in kept) + '<br>' + rlinks
     H = lambda en, hi, bn: f'                    <h2>{L(lang, en, hi, bn)}</h2>\n'
     Pp = lambda en, hi, bn: f'                    <p>{L(lang, en, hi, bn)}</p>\n'
     lw = P['long'][i]

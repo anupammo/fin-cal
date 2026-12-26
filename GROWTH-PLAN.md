@@ -185,6 +185,9 @@ Publish **2 new calculators per week** using the same template as the new pages 
 
 ## Search Console clean-up (26 Dec 2026)
 - [x] Merged the 99 per-bank FD/RD/savings pages (11 banks x 3 products x 3 languages) into 3 calculators with a bank picker per language: `bank-fd-calculator`, `bank-rd-calculator`, `bank-savings-interest-calculator`. Google was treating the bank pages as near-duplicates ("Crawled - currently not indexed"). Old pages stay online with `noindex, follow` and a notice; all menus, chips, hubs, search, sitemap and llms point to the new pages (`#hdfc` preselects the bank). Generator: `tools/page-generator/p_bankhub.py`; retirement: `retire_banks.py` (runs last in `build_taxseason.sh`).
+- [x] Correction, same day: the older English SBI, PNB, Bank of Baroda, Bank of India and Union Bank pages (15) and Hindi SBI FD/RD/savings and PNB RD (4) were indexed and earning search impressions, so they stay indexed with a "compare with 10 other banks" note (`tools/page-generator/retire_banks_keep.py`). The other 80 near-duplicate bank pages stay retired.
+- [x] Search snippets rewritten for the pages with the most impressions and fewest clicks (`seo_snippets.py`): Post Office MIS, SCSS, SGB, bank balance check, the kept bank pages, RD/FD/savings, APY, KVP, PMJJBY, Post Office TD, Bengali compound interest (adds "মুনাফা"), Hindi SGB and SCSS. Fixed: SCSS limit ₹30 lakh (was ₹15 lakh); stale SGB issue text removed; duplicate SCSS page canonical to the main one.
+- [ ] Owner: check every number on `bank-balance-check` against the banks' own sites.
 - [x] Redirects for the two 404s Google reported: `/fd-calculator` and `/sukanya-samriddhi-`.
 - [x] Sitemap resubmitted (owner, 26 Dec): read the same day, 451 pages.
 - [ ] Owner: request indexing for `/bank-fd-calculator`, `/money-hub`, `/80c-tax-saving-calculator`, `/hi/income-tax-calculator`, `/wishes`.

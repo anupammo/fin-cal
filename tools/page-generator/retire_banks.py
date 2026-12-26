@@ -19,6 +19,12 @@ OLD = re.compile(r'^(' + '|'.join(BANKS) + r')-(fd|rd|sb)-calculator$')
 NOTE = ('This page is no longer updated. All 11 banks are now in one calculator:',
         'यह पेज अब अपडेट नहीं होता। सभी 11 बैंक अब एक ही कैलकुलेटर में हैं:',
         'এই পেজ আর আপডেট হয় না। সব 11টা ব্যাংক এখন একটাই ক্যালকুলেটরে:')
+# Pages that Search Console showed were indexed and earning impressions (16-month export, 26 Dec 2026):
+# the older English SBI/PNB/BoB/BoI/Union pages and four Hindi ones. They stay indexed and keep their own links;
+# they get a "compare with other banks" note instead of the retirement notice.
+from retire_banks_keep import KEEP  # noqa: E402
+CMP = ('Compare this bank with 10 others in one calculator:', 'इस बैंक की तुलना 10 दूसरे बैंकों से एक ही कैलकुलेटर में करें:',
+       'এই ব্যাংকের সঙ্গে আরও 10টা ব্যাংকের তুলনা একটাই ক্যালকুলেটরে করুন:')
 stats = {}
 
 
@@ -37,7 +43,11 @@ def target(url, page_lang):
     else:
         lang, slug = page_lang, u
     m = OLD.match(slug)
-    return (lang, m.group(1), m.group(2)) if m else None
+    return (lang, m.group(1), m.group(2)) if m and (lang, m.group(1), m.group(2)) not in KEEP else None
+
+
+def kept_href(lang, b, prod):
+    return '/' + (f'{b}-{prod}-calculator' if lang == 'en' else f'{lang}/{b}-{prod}-calculator')
 
 
 def hub_href(lang, prod):
@@ -75,6 +85,12 @@ def process(f, lang):
             return m.group(0)
         bump('relinked'); return m.group(1) + hub_href(t[0], t[2]) + '#' + t[1] + '"'
     h = re.sub(r'(<a\b[^>]*\shref=")([^"]+)"', link, h)
+    def back(m):
+        lg = m.group(2) or 'en'; prod = {'fd': 'fd', 'rd': 'rd', 'savings-interest': 'sb'}[m.group(3)]
+        if (lg, m.group(4), prod) in KEEP and 'ng-compare' not in m.group(1):
+            bump('restored'); return m.group(1) + kept_href(lg, m.group(4), prod) + '"'
+        return m.group(0)
+    h = re.sub(r'(<a\b[^>]*\shref=")/(?:(hi|bn)/)?bank-(fd|rd|savings-interest)-calculator#([a-z]+)"', back, h)
     # JSON-LD ItemList urls on hub pages
     h = re.sub(r'\{\s*"@type": "ListItem",[^{}]*"url": "https://nivesguru\.in/([^"]+)"[^{}]*\},?', lambda m: '' if target('/' + m.group(1), 'en') else m.group(0), h)
     h = re.sub(r',(\s*\])', r'\1', h) if h != o and '"ItemList"' in h else h
@@ -82,7 +98,17 @@ def process(f, lang):
     # 3. the old page itself
     base = os.path.basename(f)[:-5]
     m = OLD.match(base)
-    if m:
+    if m and (lang, m.group(1), m.group(2)) in KEEP:
+        prod, b = m.group(2), m.group(1)
+        h = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="index, follow, max-image-preview:large">', h, count=1)
+        cmp_ = (f'<p class="ng-compare alert alert-light small mb-3" role="note">{CMP[LI[lang]]} '
+                f'<a class="ng-compare" href="{hub_href(lang, prod)}#{b}"><b>{NAME[prod][LI[lang]]} →</b></a></p>')
+        if 'ng-retired' in h:
+            h = re.sub(r'<p class="ng-retired[^"]*"[^>]*>.*?</p>', cmp_, h, count=1, flags=re.S)
+        elif 'ng-compare' not in h:
+            h = re.sub(r'(<h1\b[^>]*>.*?</h1>)', lambda x: x.group(1) + '\n                        ' + cmp_, h, count=1, flags=re.S)
+        bump('kept')
+    elif m:
         prod, b = m.group(2), m.group(1)
         h = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex, follow">', h, 1)
         if 'name="robots"' not in h:
@@ -101,7 +127,12 @@ for f in sorted(glob.glob('*.html') + glob.glob('hi/*.html') + glob.glob('bn/*.h
 
 # sitemap.xml: drop old pages, add the new ones
 s = open('sitemap.xml', encoding='utf-8').read(); o = s
-s = re.sub(r'<url>\s*<loc>https://nivesguru\.in/(?:(?:hi|bn)/)?(?:' + '|'.join(BANKS) + r')-(?:fd|rd|sb)-calculator</loc>.*?</url>\s*', '', s, flags=re.S)
+s = re.sub(r'<url>\s*<loc>https://nivesguru\.in/((?:hi|bn)/)?(' + '|'.join(BANKS) + r')-(fd|rd|sb)-calculator</loc>.*?</url>\s*',
+           lambda m: m.group(0) if ((m.group(1) or 'en/')[:-1], m.group(2), m.group(3)) in KEEP else '', s, flags=re.S)
+for lang, b, prod in sorted(KEEP):
+    loc = 'https://nivesguru.in' + kept_href(lang, b, prod)
+    if f'<loc>{loc}</loc>' not in s:
+        s = s.replace('</urlset>', f'<url>\n  <loc>{loc}</loc>\n  <lastmod>2026-12-26T20:00:00+05:30</lastmod>\n  <priority>{"0.70" if lang == "en" else "0.60"}</priority>\n</url>\n</urlset>')
 for lang in ('en', 'hi', 'bn'):
     for prod in HUB:
         loc = 'https://nivesguru.in' + hub_href(lang, prod)
