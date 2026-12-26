@@ -8,6 +8,7 @@ are refreshed every season: update DATE / the year in the titles and add a few n
 """
 import glob, importlib, json, os, re, sys
 from base import page, esc, REPO, SITE, TODAY
+from wish_links import tools_for, href as tool_href
 from p_bankfd import L
 
 ALL = ['en', 'hi', 'bn']
@@ -404,6 +405,34 @@ CSS = '''    <style>
         .wp-jump::-webkit-scrollbar { display: none; }
         .wp-jump .ng-chip { flex: none; white-space: nowrap; }
         .wp-jump .ng-chip[aria-current="true"] { background: var(--ng-primary); border-color: var(--ng-primary); color: #fff; }
+        .wp-tools { margin: 2.25rem 0; }
+        .ng-content .wp-tools ul, .wp-tools ul { list-style: none !important; padding-left: 0 !important; }
+        .ng-content .wp-tools li, .wp-tools li { margin: 0 !important; padding: 0 !important; text-align: left; }
+        .wp-tools li::marker, .wp-tools li::before { content: none !important; display: none !important; }
+        .ng-content .wp-tools a, .wp-tools a { text-decoration: none !important; text-align: left; box-shadow: none; }
+        .ng-content .wp-tools small, .wp-tools small { text-align: left; font-size: .85rem; line-height: 1.35; }
+        .ng-content .wp-tools p a.wp-all, .wp-tools p a.wp-all { display: inline-flex; height: auto; padding: 0; border: 0; background: none; font-weight: 650; color: var(--ng-primary); }
+        .ng-content .wp-inline a, .ng-content .wp-next a { text-decoration: none !important; }
+        .ng-content .wp-tools a, .wp-tools a { padding: 1rem 1.15rem 1.05rem !important; }
+        .ng-content .wp-rel, .wp-rel { list-style: none !important; padding-left: 0 !important; }
+        .ng-content .wp-rel li, .wp-rel li { margin: 0 !important; padding: 0 !important; }
+        .wp-rel li::marker, .wp-rel li::before { content: none !important; display: none !important; }
+        .ng-content .wp-rel a, .wp-rel a { text-decoration: none !important; text-align: left; }
+        .ng-content .wp-rel small, .wp-rel small { text-align: left !important; }
+        .ng-content .wp-tools p a.wp-all, .wp-tools p a.wp-all { padding: 0 !important; border: 0 !important; background: none !important; }
+        .wp-tools ul { list-style: none; padding: 0; margin: 0 0 .9rem; display: grid; gap: .7rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
+        .wp-tools a { display: block; height: 100%; padding: .95rem 1.1rem; border-radius: var(--ng-radius); background: var(--ng-surface); border: 1px solid var(--ng-border); text-decoration: none; color: var(--ng-heading); transition: border-color .2s, transform .2s; }
+        .wp-tools a:hover { border-color: var(--ng-primary); transform: translateY(-2px); }
+        .wp-tools b { display: block; font-weight: 700; }
+        .wp-tools small { display: block; color: var(--ng-muted); margin-top: .2rem; }
+        .wp-tools a.is-hub { background: linear-gradient(135deg, var(--ng-primary-soft), var(--ng-green-soft)); }
+        .wp-inline { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; margin: 2rem 0 0; padding: .85rem 1.1rem; border-radius: var(--ng-radius); background: var(--ng-surface-2); border: 1px dashed var(--ng-border-strong, var(--ng-border)); }
+        .wp-inline span { font-weight: 650; color: var(--ng-heading); }
+        .wp-inline a { font-weight: 650; text-decoration: none; min-height: 32px; display: inline-flex; align-items: center; }
+        .wp-next { margin: 1rem 0 0; padding: .85rem 1rem; border-radius: var(--ng-radius-sm, 12px); background: var(--ng-green-soft); display: flex; flex-wrap: wrap; gap: .35rem 1rem; align-items: center; }
+        .wp-next b { width: 100%; color: var(--ng-heading); }
+        .wp-next a { font-weight: 650; text-decoration: none; min-height: 32px; display: inline-flex; align-items: center; }
+        @media (prefers-reduced-motion: reduce) { .wp-tools a { transition: none; } .wp-tools a:hover { transform: none; } }
         .wp-fs { border: 0; border-top: 1px solid var(--ng-border); margin: 0; padding: 1.1rem 0 1.25rem; min-width: 0; }
         .wp-fs legend { float: none; display: flex; align-items: center; font-size: 1rem; font-weight: 700; color: var(--ng-heading); margin-bottom: .75rem; }
         .wp-fs-last { padding-bottom: 0; }
@@ -513,21 +542,24 @@ ICON = {
     'lock': '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:2px"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>',
 }
 EXTRA_UI = {
-    'en': dict(st_personal='Personalise', st_wish='Choose a wish', st_design='Design', st_send='Save or send', all_n='{n} wishes', dock='Your card', back_wish='Back to the wish', added='Wish added to your card', see_card='See card',
+    'en': dict(tools_h='Free money calculators for {n}', tools_all='All free calculators', inline='Planning money around {n}?', next_h='Card ready! One more useful thing:',
+               st_personal='Personalise', st_wish='Choose a wish', st_design='Design', st_send='Save or send', all_n='{n} wishes', dock='Your card', back_wish='Back to the wish', added='Wish added to your card', see_card='See card',
                style='Style', bold='Bold', light='Light', photo='Add photo', logo='Add logo', remove='Remove', video='Video card', recording='Making video…',
                media_note='Your photo or shop logo stays on your device.', to='Send to (optional)', to_ph='e.g. Riya', to_note='Add a name and Share sends a personal link that greets them.',
                greetBoth='{to}, {from} sent you this card', greetFrom='{from} sent you this card', greetTo='{to}, this card is for you', greet_cta='Make your own card and send one back',
                forName='For {to}', openLine='Open your card:', today='Today', tomorrow='Tomorrow', inDays='In {n} days', ics='Add to calendar', ics_all='Add all festival dates to your calendar',
                policy='How we write and check these pages', jump_card='Make a card', jump_money='Money tip', jump_faq='FAQs', wa='WhatsApp', tip='Money tip', open_calc='Open the calculator',
                s1='Your name', s2='Pick a wish', s3='Pick a design', upnext='Coming up next', past='this year'),
-    'hi': dict(st_personal='अपना बनाएं', st_wish='शुभकामना चुनें', st_design='डिज़ाइन', st_send='सेव करें या भेजें', all_n='{n} शुभकामनाएं', dock='आपका कार्ड', back_wish='शुभकामना पर वापस जाएं', added='शुभकामना कार्ड पर लग गई', see_card='कार्ड देखें',
+    'hi': dict(tools_h='{n} पर काम आने वाले मुफ़्त मनी कैलकुलेटर', tools_all='सभी मुफ़्त कैलकुलेटर', inline='{n} पर पैसों की प्लानिंग?', next_h='कार्ड तैयार! एक और काम की चीज़:',
+               st_personal='अपना बनाएं', st_wish='शुभकामना चुनें', st_design='डिज़ाइन', st_send='सेव करें या भेजें', all_n='{n} शुभकामनाएं', dock='आपका कार्ड', back_wish='शुभकामना पर वापस जाएं', added='शुभकामना कार्ड पर लग गई', see_card='कार्ड देखें',
                style='स्टाइल', bold='रंगीन', light='हल्का', photo='फ़ोटो जोड़ें', logo='लोगो जोड़ें', remove='हटाएं', video='वीडियो कार्ड', recording='वीडियो बन रहा है…',
                media_note='आपकी फ़ोटो या दुकान का लोगो आपके फ़ोन में ही रहता है।', to='किसे भेजना है (ज़रूरी नहीं)', to_ph='जैसे रिया', to_note='नाम जोड़ें, तो शेयर करने पर उन्हें उनके नाम वाला लिंक जाएगा।',
                greetBoth='{to}, {from} ने आपको यह कार्ड भेजा है', greetFrom='{from} ने आपको यह कार्ड भेजा है', greetTo='{to}, यह कार्ड आपके लिए है', greet_cta='अपना कार्ड बनाएं और जवाब में भेजें',
                forName='{to} के लिए', openLine='अपना कार्ड खोलें:', today='आज', tomorrow='कल', inDays='{n} दिन बाद', ics='कैलेंडर में जोड़ें', ics_all='सभी त्योहारों की तारीख़ें अपने कैलेंडर में जोड़ें',
                policy='ये पेज हम कैसे लिखते और जांचते हैं', jump_card='कार्ड बनाएं', jump_money='पैसे की बात', jump_faq='सवाल-जवाब', wa='व्हाट्सऐप', tip='पैसे की काम की बात', open_calc='कैलकुलेटर खोलें',
                s1='आपका नाम', s2='शुभकामना चुनें', s3='डिज़ाइन चुनें', upnext='आगे आने वाले त्योहार', past='इस साल'),
-    'bn': dict(st_personal='নিজের মতো করুন', st_wish='শুভেচ্ছা বাছুন', st_design='ডিজাইন', st_send='সেভ করুন বা পাঠান', all_n='{n}টি শুভেচ্ছা', dock='আপনার কার্ড', back_wish='শুভেচ্ছায় ফিরে যান', added='শুভেচ্ছাটি কার্ডে বসানো হয়েছে', see_card='কার্ড দেখুন',
+    'bn': dict(tools_h='{n}-এ কাজে লাগবে এমন বিনামূল্যে টাকার ক্যালকুলেটর', tools_all='সব বিনামূল্যে ক্যালকুলেটর', inline='{n}-এ টাকার পরিকল্পনা?', next_h='কার্ড তৈরি! আরও একটা কাজের জিনিস:',
+               st_personal='নিজের মতো করুন', st_wish='শুভেচ্ছা বাছুন', st_design='ডিজাইন', st_send='সেভ করুন বা পাঠান', all_n='{n}টি শুভেচ্ছা', dock='আপনার কার্ড', back_wish='শুভেচ্ছায় ফিরে যান', added='শুভেচ্ছাটি কার্ডে বসানো হয়েছে', see_card='কার্ড দেখুন',
                style='স্টাইল', bold='রঙিন', light='হালকা', photo='ছবি যোগ করুন', logo='লোগো যোগ করুন', remove='সরান', video='ভিডিও কার্ড', recording='ভিডিও তৈরি হচ্ছে…',
                media_note='আপনার ছবি বা দোকানের লোগো আপনার ফোনেই থাকে।', to='কাকে পাঠাবেন (ঐচ্ছিক)', to_ph='যেমন রিয়া', to_note='নাম লিখলে শেয়ার করার সময় তাঁর নামে একটা লিংক যাবে।',
                greetBoth='{to}, {from} আপনাকে এই কার্ডটা পাঠিয়েছেন', greetFrom='{from} আপনাকে এই কার্ডটা পাঠিয়েছেন', greetTo='{to}, এই কার্ডটা আপনার জন্য', greet_cta='নিজের কার্ড বানিয়ে উত্তরে পাঠান',
@@ -605,7 +637,7 @@ def maker_html(o, lang):
     cfg = dict(slug=o['slug'], path=('' if lang == 'en' else lang + '/') + o['slug'], motif=o['motif'], title=o['card'][i],
                wishes=card_wishes, groups=groups, palettes=o['palettes'], tagline=u['tagline'], shareLine=u['shareLine'],
                iso=o.get('iso', ''), labels=dict(design=u['design'], copied=u['copied'], **{k: x[k] for k in ('greetBoth', 'greetFrom', 'greetTo', 'forName', 'openLine', 'today', 'tomorrow', 'inDays', 'recording', 'dock', 'back_wish', 'added', 'see_card')}, down=u['down'], share=u['share']))
-    img = sample_path(o, lang)
+    img = sample_path(o, lang); tl = tools_for(o, lang)
     return f'''                        <div class="wp-greet" id="wcGreet" hidden><b></b><span>{x['greet_cta']} ↓</span></div>
                         <div class="wp-maker" id="wcMaker">
                             <div class="wp-stage"><img id="wcPoster" class="wc-cv" src="/{img}" width="1080" height="1080" alt="{esc(o['card'][i])}: {esc(card_wishes[0])}" fetchpriority="high" decoding="async"><canvas id="wcCanvas" class="wc-cv" width="1080" height="1080" role="img" tabindex="-1" aria-label="{esc(u['cards_alt'])}: {esc(o['card'][i])}" hidden></canvas><button type="button" class="btn btn-outline-primary rounded-pill wp-back" id="wcBack" hidden>↑ {x['back_wish']}</button><p class="visually-hidden" id="wcLive" aria-live="polite"></p></div>
@@ -629,6 +661,7 @@ def maker_html(o, lang):
                                 </fieldset>
                                 <fieldset class="wp-fs wp-fs-last"><legend><span class="wp-step">4</span>{x['st_send']}</legend>
                                 <div class="wp-actions"><button type="button" class="btn btn-primary rounded-pill" id="wcDown">{ICON['dl']}{u['down']}</button><button type="button" class="btn btn-success rounded-pill" id="wcShare">{ICON['share']}{u['share']}</button><button type="button" class="btn btn-outline-primary rounded-pill" id="wcVideo" hidden>{ICON['video']}<span>{x['video']}</span></button></div>
+                                <div class="wp-next" id="wcNext" hidden><b>{x['next_h']}</b>{''.join(f'<a href="{tool_href(t[0], lang)}">{esc(t[1][i])} →</a>' for t in (tl[0], tl[-1]))}</div>
                                 <p class="wp-private">{ICON['lock']}<span>{u['note']}</span></p>
                                 </fieldset>
                             </div>
@@ -659,11 +692,17 @@ def occ_page(key, lang):
     jump = ''.join([f'<a class="ng-chip" href="#wcMaker">{x["jump_card"]}</a>'] +
                    [f'<a class="ng-chip" href="#w{k + 1}">{esc(h)}</a>' for k, (h, ws) in enumerate(secs)] +
                    [f'<a class="ng-chip" href="#money">{x["jump_money"]}</a>', f'<a class="ng-chip" href="#faq">{x["jump_faq"]}</a>'])
+    tl = tools_for(o, lang); nm0 = o['name'][i]
+    inline = (f'                        <aside class="wp-inline" aria-label="{esc(x["tools_all"])}"><span>{esc(x["inline"].replace("{n}", nm0))}</span>'
+              f'<a href="{tool_href(tl[0][0], lang)}">{esc(tl[0][1][i])} →</a><a href="{tool_href(tl[1][0], lang)}">{esc(tl[1][1][i])} →</a></aside>\n')
     wishes = ''.join(f'''                        <section class="wp-sec" id="w{k + 1}" aria-labelledby="w{k + 1}h">
                             <h2 class="wp-sec-h" id="w{k + 1}h">{esc(h)} <span class="wp-count">{len(ws)}</span></h2>
                             {wish_list(ws, lang, url)}
                         </section>
-''' for k, (h, ws) in enumerate(secs))
+''' + (inline if k == 1 else '') for k, (h, ws) in enumerate(secs))
+    tools = (f'''                    <section class="wp-tools" aria-labelledby="wpToolsH"><h2 id="wpToolsH">{esc(x['tools_h'].replace('{n}', nm0))}</h2><ul>'''
+             + ''.join(f'<li><a href="{tool_href(t[0], lang)}"{" class=\"is-hub\"" if t[0] == "money-hub" else ""}><b>{esc(t[1][i])}</b><small>{esc(t[2][i])}</small></a></li>' for t in tl)
+             + f'''</ul><p class="mb-0"><a class="wp-all" href="{'/' if lang == 'en' else f'/{lang}/'}">{x['tools_all']} →</a></p></section>\n''')
     app = (f'''                        <div class="wp-hero" style="--wp-accent:{accent}"><span class="ng-eyebrow"><i></i>{esc(o['date'][i])}</span>{'' if ev else f'<span class="wp-cd" id="wcCount" hidden></span><a class="ng-chip wp-ics" href="/{ics_path(o["slug"], lang)}" download>{ICON["cal"]}{x["ics"]}</a>'}</div>
                         <nav class="wp-jump" aria-label="{L(lang, 'On this page', 'इस पेज पर', 'এই পাতায়')}">{jump}</nav>
 ''' + maker_html(o, lang) + f'<div style="--wp-accent:{accent}">\n' + wishes + '</div>\n')
@@ -680,7 +719,7 @@ def occ_page(key, lang):
                     {o['money'][lang].strip()}
                     {cta}
                     </div>
-                    <h2>{u["more"]}</h2>
+{tools}                    <h2>{u["more"]}</h2>
                     <ul class="wp-rel">{rel}</ul>
                     <p><a class="btn btn-outline-primary rounded-pill px-4" href="{pre}wishes">{L(lang, "All festival wishes", "सभी त्योहारों की शुभकामनाएं", "সব উৎসবের শুভেচ্ছা")} →</a></p>
 ''')

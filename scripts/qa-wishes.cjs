@@ -43,6 +43,12 @@ for (const l of ['', 'hi/', 'bn/']) for (const f of fs.readdirSync(path.join(SIT
       if (w === 390) {
         const html = fs.readFileSync(path.join(SITE, u + '.html'), 'utf8'); const pm = html.match(/id="wcPoster"[^>]*src="([^"]+)"|src="([^"]+)"[^>]*id="wcPoster"/);
         r.poster = pm && (pm[1] || pm[2]);
+        // Analytics + strategic internal links on every wish page
+        if (!/googletagmanager\.com\/gtag\/js\?id=G-YHX88MXWW4/.test(html) || !/gtag\('config', *'G-YHX88MXWW4'/.test(html)) bad(`${tag}: GA4 tag missing`);
+        const body = html.slice(html.indexOf('<h1'), html.indexOf('<footer'));
+        const calc = new Set((body.match(/href="\/[^"#?]*"/g) || []).map(x => x.slice(6, -1)).filter(x => !/-wishes$|\/wishes$|^\/(hi\/|bn\/)?$|^\/res\/|editorial/.test(x)));
+        if (calc.size < 6) bad(`${tag}: only ${calc.size} calculator links`);
+        if (!/class="wp-tools"/.test(html) || !/class="wp-inline"/.test(html) || !/id="wcNext"/.test(html)) bad(`${tag}: calculator blocks missing`);
         if (!r.poster || !fs.existsSync(path.join(SITE, r.poster))) bad(`${tag}: sample card image missing ${r.poster}`);
         const ics = r.ics && path.join(SITE, r.ics);
         const evergreen = /\/(birthday|anniversary)-wishes$/.test(u) || !/wcCount/.test(html);

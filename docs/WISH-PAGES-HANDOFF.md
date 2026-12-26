@@ -375,8 +375,13 @@ The canonical tag stays clean (no query string), so UTM URLs never become duplic
 | Hub | `/wishes` → every occasion, grouped by month | One strong page that collects link equity |
 | Home | Home "categories" chip → hub; seasonal banner → the next occasion (Section 17) | Fresh seasonal links from the strongest page |
 | Product | Money/tip block → 1–3 product pages in the same language | Converts visitors, adds topical relevance |
+| **Tools block** | After the tip: a grid of 5 product pages chosen for the occasion's money moment + the flagship product (Money Hub), and an "All free calculators" link | The main path from wish traffic to the core product |
+| **Inline link** | After the 2nd wish section: one quiet line ("Planning money around Diwali?") with 2 tools | Catches readers who never reach the bottom |
+| **Next step** | Appears in the card maker right after Download / Share / Video: top tool + flagship product | Highest-intent moment: the visitor has just got value |
 | Language | Language menu → the same occasion in the other languages | hreflang cluster |
 | Footer | The site's standard footer link blocks | Consistent sitewide navigation |
+
+**Choosing the tools (intent map).** Keep a table of tools (slug + name + one-line benefit per language) and map each occasion to the 4 that fit its money moment; fill to 5 with defaults; skip any tool missing in that language; always end with the flagship product. [Ref] `tools/page-generator/wish_links.py`: by month (Jan–Mar tax saving → income tax, old vs new regime, PPF, SIP; Apr → regime, salary, step-up SIP; Oct–Nov festive buying → gold bonds, car and personal loan EMI) with occasion overrides (Raksha Bandhan / Children's Day / Girl Child Day → Sukanya Samriddhi; Mother's / Father's / Teachers' Day → retirement, NPS, EPF; Valentine's / Karva Chauth / Anniversary → goal SIP, home loan; Birthday → Sukanya, SIP, retirement; Dhanteras / Diwali → gold bonds, lump sum, loans). Result: 7–8 distinct calculator links per page instead of 1–3, none of them generic.
 
 **Wiring script contract** (`wire_wishes`): re-runnable. On each run it **removes** every existing wish entry and **re-inserts** all of them in date order into:
 - `sitemap.xml`
@@ -402,9 +407,15 @@ It is idempotent, so a yearly refresh is a single run.
 | `wish_card_share` | occasion, method (`native` / `whatsapp_text`) | Card shared |
 | `wish_card_video` | occasion, format (`mp4` / `webm`) | Animated card made |
 | `wish_use_on_card` | occasion | Wish picked from the list for the card |
+| `wish_to_calculator` | occasion, link_url, placement (`money` / `tools` / `inline` / `next`) | **The key conversion event**: wish visitor → product page |
+| `wish_next_step_shown` | occasion | Next-step nudge shown after a save/share |
 | `wish_card_photo` / `wish_card_logo` / `wish_card_style` | occasion (style) | Card personalised |
 | `wish_link_create` / `wish_link_open` | occasion | Personalised greeting link sent / opened (the share loop's k) |
 | (pageview, UTM) | `utm_source` = share / copy / whatsapp, `utm_medium` = wish_card / wish_text, `utm_campaign` = slug | Visits **from** the share loop |
+
+**Analytics coverage rule:** every wish page and hub carries the site's GA4 tag (one measurement ID). The QA gate fails any page without it.
+
+Mark `wish_to_calculator` as a key event too.
 
 **Core metrics**
 - **Share rate** = (copies + WhatsApp taps + card shares + downloads) ÷ pageviews. A good page is at least 15%.
