@@ -50,7 +50,7 @@
                 "url": "https://anupammondal.in"
             },
             "datePublished": "2023-05-24T10:00:00+05:30",
-            "dateModified": "2026-12-10T10:00:00+05:30",
+            "dateModified": "2026-12-27T10:00:00+05:30",
             "image": [
                 "https://nivesguru.in/nivesguru-investment-calculator-sb.svg"
             ],
@@ -78,25 +78,52 @@
         }
     </script>
     <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": [{
-            "@type": "Question",
-            "name": "How many transactions are allowed in SB account?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The typical range of 3 to 5 transactions per month is the maximum allowed without incurring any fees (financial and non-financial). Every time the cash deposit limit in your savings account surpasses INR 50,000, you must supply your PAN card information."
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "How many transactions are allowed in SB account?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The typical range of 3 to 5 transactions per month is the maximum allowed without incurring any fees (financial and non-financial). Every time the cash deposit limit in your savings account surpasses INR 50,000, you must supply your PAN card information."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Who Cannot open an SB account?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Political parties These Institutions / Organisations are specifically excluded from opening Union Bank of India | UBI SB Accounts with Banks and earn interest thereon and hence branches are prohibited from opening such Accounts."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What are the rules of savings account?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The customer has to maintain minimum balance in the account as maybe prescribed by the Bank from time to time. Failure to maintain such minimum balance in the account will attract penalty as may be levied by the Bank."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How much interest will I get on ₹1 lakh in a Union Bank savings account?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "At 2.5% a year, about ₹2,500 a year (roughly ₹208 a month); at 3%, about ₹3,000. Check Union Bank's current savings rate on its website. The same ₹1 lakh in a 1-year FD at 6.5% earns about ₹6,660."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is interest on a Union Bank savings account taxable?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, but under the old tax regime Section 80TTA lets you deduct up to ₹10,000 a year of savings interest (80TTB allows ₹50,000 of savings and deposit interest for senior citizens). No TDS is cut on savings interest."
+                }
             }
-          }, {
-            "@type": "Question",
-            "name": "Who Cannot open an SB account?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Political parties These Institutions / Organisations are specifically excluded from opening Union Bank of India | UBI SB Accounts with Banks and earn interest thereon and hence branches are prohibited from opening such Accounts."
-            }
-          }]
-        }
+        ]
+    }
     </script>
     <script type="application/ld+json">
         {
@@ -449,53 +476,51 @@
                                 <h1 class="px-5 mb-5 lead fw-bold fs-3">Union Bank of India Savings | UBI SB Calculator
                                     for India</h1>
                         <p class="ng-compare alert alert-light small mb-3" role="note">Compare this bank with 10 others in one calculator: <a class="ng-compare" href="/bank-savings-interest-calculator#ubi"><b>Savings Account Interest Calculator →</b></a></p>
+                        <p class="small text-muted mb-3 px-5" id="bankRateNote">Enter Union Bank's current rate for your tenure from <a href="https://www.unionbankofindia.co.in/" rel="noopener" target="_blank">Union Bank's website</a> (Interest rates section).</p>
                                 <form class="px-5">
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_toti" class="form-label">Total Investment</label>
+                                                <label for="fd_toti" class="form-label">Account balance (₹)</label>
                                             </div>
                                             <div class="col">
-                                                <label class="form-label fw-bold float-end" id="inv-disp">10000</label>
+                                                <label class="form-label fw-bold float-end" id="inv-disp">₹1,00,000</label>
                                             </div>
                                         </div>
-                                        <input type="range" class="form-range" min="1000" max="100000" step="500"
-                                            value="10000" id="fd_toti" onchange="dispInv()">
+                                        <input type="range" class="form-range" min="1000" max="10000000" step="1000" value="100000" id="fd_toti" oninput="dispInv();sbCalc()">
                                         <div class="row">
-                                            <span class="col">1000</span>
-                                            <span class="text-end col">100000</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="fd_roi" class="form-label">Rate of interest</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label fw-bold float-end" id="age-disp">2</label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1" max="15" step=".1" value="2"
-                                            id="fd_roi" onchange="dispROI()">
-                                        <div class="row">
-                                            <span class="col">1</span>
-                                            <span class="text-end col">15</span>
+                                            <span class="col">₹1,000</span>
+                                            <span class="text-end col">₹1,00,00,000</span>
                                         </div>
                                     </div>
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_idur" class="form-label">Time</label>
+                                                <label for="fd_roi" class="form-label">Interest rate (% a year)</label>
                                             </div>
                                             <div class="col">
-                                                <label class="form-label fw-bold float-end" id="dur-disp">5</label>
+                                                <label class="form-label fw-bold float-end" id="age-disp">2.5%</label>
                                             </div>
                                         </div>
-                                        <input type="range" class="form-range" min="1" max="25" step="1" value="5"
-                                            id="fd_idur" onchange="dispTime()">
+                                        <input type="range" class="form-range" min="1" max="8" step="0.05" value="2.5" id="fd_roi" oninput="dispROI();sbCalc()">
+                                        <div class="row">
+                                            <span class="col">1%</span>
+                                            <span class="text-end col">8%</span>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <div class="row">
+                                            <div class="col">
+                                                <label for="fd_idur" class="form-label">Period (years)</label>
+                                            </div>
+                                            <div class="col">
+                                                <label class="form-label fw-bold float-end" id="dur-disp">1</label>
+                                            </div>
+                                        </div>
+                                        <input type="range" class="form-range" min="1" max="10" step="1" value="1" id="fd_idur" oninput="dispTime();sbCalc()">
                                         <div class="row">
                                             <span class="col">1</span>
-                                            <span class="text-end col">25</span>
+                                            <span class="text-end col">10</span>
                                         </div>
                                     </div>
                                     <div class="mb-3">
@@ -699,7 +724,7 @@
             </div>
         </div>
     </section>
-    <section class="mt-5">
+    <section class="mt-5" id="faqs">
         <div class="container">
             <div class="row">
                 <div class="col-12">
@@ -719,10 +744,24 @@
                         prescribed by the Bank from time to time. Failure to maintain such minimum balance in the
                         account will attract penalty as may be levied by the Bank.
                     </p>
+<!-- bank-deep:faq -->
+<p>How much interest will I get on ₹1 lakh in a Union Bank savings account?</p>
+<p class="lead fs-6">At 2.5% a year, about ₹2,500 a year (roughly ₹208 a month); at 3%, about ₹3,000. Check Union Bank's current savings rate on its website. The same ₹1 lakh in a 1-year FD at 6.5% earns about ₹6,660.</p>
+<p>Is interest on a Union Bank savings account taxable?</p>
+<p class="lead fs-6">Yes, but under the old tax regime Section 80TTA lets you deduct up to ₹10,000 a year of savings interest (80TTB allows ₹50,000 of savings and deposit interest for senior citizens). No TDS is cut on savings interest.</p>
+<!-- /bank-deep:faq -->
+
                 </div>
             </div>
         </div>
     </section>
+<!-- bank-deep:ubi-sb-guide -->
+    <section class="my-5" id="ubi-sb-guide">
+        <div class="container"><div class="row"><div class="col-12">
+<div class="card shadow border-0 my-4"><div class="card-body px-4 px-md-5"><h2 class="h3 my-3">Yearly interest on a Union Bank savings balance</h2><p class="small text-muted mb-1">Yearly interest by balance, at sample savings rates, compared with a 1-year FD at 6.5%</p><div class="table-responsive"><table class="table table-sm lead fs-6 align-middle"><thead><tr><th scope="col">Balance</th><th scope="col">At 2.5%</th><th scope="col" class="d-none d-sm-table-cell">At 2.7%</th><th scope="col">At 3%</th><th scope="col">1-year FD at 6.5%</th></tr></thead><tbody><tr><th scope="row" class="text-nowrap">₹25,000</th><td>₹625</td><td class="d-none d-sm-table-cell">₹675</td><td>₹750</td><td>₹1,665</td></tr><tr><th scope="row" class="text-nowrap">₹50,000</th><td>₹1,250</td><td class="d-none d-sm-table-cell">₹1,350</td><td>₹1,500</td><td>₹3,330</td></tr><tr><th scope="row" class="text-nowrap">₹1,00,000</th><td>₹2,500</td><td class="d-none d-sm-table-cell">₹2,700</td><td>₹3,000</td><td>₹6,660</td></tr><tr><th scope="row" class="text-nowrap">₹2,00,000</th><td>₹5,000</td><td class="d-none d-sm-table-cell">₹5,400</td><td>₹6,000</td><td>₹13,320</td></tr><tr><th scope="row" class="text-nowrap">₹5,00,000</th><td>₹12,500</td><td class="d-none d-sm-table-cell">₹13,500</td><td>₹15,000</td><td>₹33,301</td></tr><tr><th scope="row" class="text-nowrap">₹10,00,000</th><td>₹25,000</td><td class="d-none d-sm-table-cell">₹27,000</td><td>₹30,000</td><td>₹66,602</td></tr></tbody></table></div><p class="small text-muted">Banks work out savings interest on your balance at the end of each day and credit it to the account periodically. Union Bank's current savings rate is on <a href="https://www.unionbankofindia.co.in/" rel="noopener" target="_blank">Union Bank's website</a> (Interest rates section).</p></div></div><h2 class="h3 mt-4">Make idle savings earn more</h2><ul class="lead fs-6"><li><b>Keep one to three months of spending</b> in savings for emergencies, and move the rest into an FD or RD.</li><li><b>Auto-sweep:</b> many banks can move money above a set balance into an FD and back when you need it. Ask Union Bank whether your account offers this.</li><li><b>Tax:</b> savings interest is taxable; under the old regime 80TTA covers up to ₹10,000 a year (80TTB up to ₹50,000 for 60+).</li><li><b>Safety:</b> deposits are insured by DICGC up to ₹5 lakh per depositor per bank, savings and deposits together.</li></ul><p class="lead fs-6">Next: <a href="/ubi-fd-calculator">Union Bank FD calculator</a> · <a href="/ubi-rd-calculator">Union Bank RD calculator</a> · <a class="ng-compare" href="/bank-savings-interest-calculator#ubi">Union Bank vs 10 other banks</a> · <a href="/money-hub">Family Money Hub (emergency fund and goals)</a>.</p>
+        </div></div></div>
+    </section>
+<!-- /bank-deep:ubi-sb-guide -->
     <section id="bank-links">
         <div class="container">
             <div class="row">
@@ -959,12 +998,12 @@
     <script>
         function dispInv() {
             let invdisp = document.getElementById("fd_toti").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
+            document.getElementById("inv-disp").innerHTML = "₹" + (+invdisp).toLocaleString("en-IN");
         }
 
         function dispROI() {
             let aged = document.getElementById("fd_roi").value;
-            document.getElementById("age-disp").innerHTML = aged;
+            document.getElementById("age-disp").innerHTML = aged + "%";
         }
 
         function dispTime() {
@@ -972,6 +1011,8 @@
             document.getElementById("dur-disp").innerHTML = invdisp;
         }
 
+        function ngr(x) { return "₹" + Math.round(x).toLocaleString("en-IN"); }
+        document.addEventListener("DOMContentLoaded", function () { sbCalc(); });
         function sbCalc() {
             // let tinv = 0;
             let fdtoti = document.getElementById("fd_toti").value;
@@ -987,7 +1028,7 @@
             // console.log(toti, mamnt);
 
             // Table of Investments 
-            let tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + xtinv + "</td></tr><tr><td>Total Interest</td><th class='text-end'>" + toti + "</td</tr><tr><td>Maturity Value</td><th class='text-end'>" + mamnt + "</td></tr></tbody>";
+            let tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + ngr(xtinv) + "</td></tr><tr><td>Total Interest</td><th class='text-end'>" + ngr(toti) + "</td</tr><tr><td>Maturity Value</td><th class='text-end'>" + ngr(mamnt) + "</td></tr></tbody>";
             document.getElementById("myTbl").innerHTML = tblVal;
             // Table of Investments 
 
@@ -996,7 +1037,7 @@
             var yValues = [xtinv, toti];
             var barColors = ["#03a9f4", "#f50057"];
 
-            new Chart("myChart", {
+            window.ngChart && window.ngChart.destroy(); window.ngChart = new Chart("myChart", {
                 type: "pie",
                 data: {
                     labels: xValues,

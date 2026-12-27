@@ -213,53 +213,51 @@
                                 <h1 class="px-5 mb-5 lead fw-bold fs-3">Bank of Baroda Recurring Deposit BOB RD
                                     Calculator Nivesguru</h1>
                         <p class="ng-compare alert alert-light small mb-3" role="note">Compare this bank with 10 others in one calculator: <a class="ng-compare" href="/bank-rd-calculator#bob"><b>Bank RD Calculator →</b></a></p>
+                        <p class="small text-muted mb-3 px-5" id="bankRateNote">Enter Bank of Baroda's current rate for your tenure from <a href="https://www.bankofbaroda.in/" rel="noopener" target="_blank">Bank of Baroda's website</a> (Interest rates section). Senior citizens: use the senior-citizen rate.</p>
                                 <form class="px-5">
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_toti" class="form-label">Total Investment</label>
+                                                <label for="fd_toti" class="form-label">Monthly instalment (₹)</label>
                                             </div>
                                             <div class="col">
-                                                <label class="form-label fw-bold float-end" id="inv-disp">12000</label>
+                                                <label class="form-label fw-bold float-end" id="inv-disp">₹5,000</label>
                                             </div>
                                         </div>
-                                        <input type="range" class="form-range" min="1000" max="100000" step="500"
-                                            value="12000" id="fd_toti" onchange="dispInv()">
+                                        <input type="range" class="form-range" min="100" max="200000" step="100" value="5000" id="fd_toti" oninput="dispInv();fdCalc()">
                                         <div class="row">
-                                            <span class="col">1000</span>
-                                            <span class="text-end col">100000</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="fd_roi" class="form-label">Rate of interest</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label fw-bold float-end" id="age-disp">5.8</label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1" max="15" step=".1" value="5.8"
-                                            id="fd_roi" onchange="dispROI()">
-                                        <div class="row">
-                                            <span class="col">1</span>
-                                            <span class="text-end col">15</span>
+                                            <span class="col">₹100</span>
+                                            <span class="text-end col">₹2,00,000</span>
                                         </div>
                                     </div>
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_idur" class="form-label">Time</label>
+                                                <label for="fd_roi" class="form-label">Interest rate (% a year)</label>
                                             </div>
                                             <div class="col">
-                                                <label class="form-label fw-bold float-end" id="dur-disp">1</label>
+                                                <label class="form-label fw-bold float-end" id="age-disp">6.5%</label>
                                             </div>
                                         </div>
-                                        <input type="range" class="form-range" min="1" max="25" step="1" value="1"
-                                            id="fd_idur" onchange="dispTime()">
+                                        <input type="range" class="form-range" min="1" max="10" step="0.05" value="6.5" id="fd_roi" oninput="dispROI();fdCalc()">
+                                        <div class="row">
+                                            <span class="col">1%</span>
+                                            <span class="text-end col">10%</span>
+                                        </div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <div class="row">
+                                            <div class="col">
+                                                <label for="fd_idur" class="form-label">Period (years)</label>
+                                            </div>
+                                            <div class="col">
+                                                <label class="form-label fw-bold float-end" id="dur-disp">5</label>
+                                            </div>
+                                        </div>
+                                        <input type="range" class="form-range" min="1" max="10" step="1" value="5" id="fd_idur" oninput="dispTime();fdCalc()">
                                         <div class="row">
                                             <span class="col">1</span>
-                                            <span class="text-end col">25</span>
+                                            <span class="text-end col">10</span>
                                         </div>
                                     </div>
                                     <div class="mb-3">
@@ -454,7 +452,7 @@
             </div>
         </div>
     </section>
-    <section class="mt-5">
+    <section class="mt-5" id="faqs">
         <div class="container">
             <div class="row">
                 <div class="col-12">
@@ -472,10 +470,26 @@
                         deposits offer lower returns than other investment options, such as mutual funds or stocks.
                         While RDs offer a fixed interest rate, the returns on other investment
                         options are not fixed and may be higher than the returns on an RD.</p>
+<!-- bank-deep:faq -->
+<p>How much will I get if I put ₹5,000 a month in a Bank of Baroda RD for 5 years?</p>
+<p class="lead fs-6">You deposit ₹3,00,000. At 6.5% a year you get about ₹3,54,954; at 7% about ₹3,59,664. Enter Bank of Baroda's current rate above for your figure.</p>
+<p>Is the Bank of Baroda RD rate the same as its FD rate?</p>
+<p class="lead fs-6">Banks usually pay the FD rate for the same tenure on recurring deposits, with the extra for senior citizens. Check Bank of Baroda's rate list for the tenure you pick.</p>
+<p>Is TDS cut on Bank of Baroda RD interest?</p>
+<p class="lead fs-6">Yes. RD interest is added to your FD interest at Bank of Baroda for the TDS limit (₹50,000 a year, ₹1 lakh for senior citizens). Form 15G or 15H stops it if your income is below the taxable limit.</p>
+<!-- /bank-deep:faq -->
+
                 </div>
             </div>
         </div>
     </section>
+<!-- bank-deep:bob-rd-guide -->
+    <section class="my-5" id="bob-rd-guide">
+        <div class="container"><div class="row"><div class="col-12">
+<div class="card shadow border-0 my-4"><div class="card-body px-4 px-md-5"><h2 class="h3 my-3">Bank of Baroda RD maturity on ₹5,000 a month at different rates</h2><p class="small text-muted mb-1">Maturity value of ₹5,000 a month, interest compounded quarterly</p><div class="table-responsive"><table class="table table-sm lead fs-6 align-middle"><thead><tr><th scope="col">Rate</th><th scope="col">1 year</th><th scope="col" class="d-none d-sm-table-cell">2 years</th><th scope="col" class="d-none d-sm-table-cell">3 years</th><th scope="col">5 years</th><th scope="col">10 years</th></tr></thead><tbody><tr><th scope="row" class="text-nowrap">6%</th><td>₹61,976</td><td class="d-none d-sm-table-cell">₹1,27,755</td><td class="d-none d-sm-table-cell">₹1,97,571</td><td>₹3,50,318</td><td>₹8,22,145</td></tr><tr><th scope="row" class="text-nowrap">6.25%</th><td>₹62,060</td><td class="d-none d-sm-table-cell">₹1,28,090</td><td class="d-none d-sm-table-cell">₹1,98,345</td><td>₹3,52,627</td><td>₹8,33,447</td></tr><tr><th scope="row" class="text-nowrap">6.5%</th><td>₹62,143</td><td class="d-none d-sm-table-cell">₹1,28,425</td><td class="d-none d-sm-table-cell">₹1,99,122</td><td>₹3,54,954</td><td>₹8,44,940</td></tr><tr><th scope="row" class="text-nowrap">6.75%</th><td>₹62,227</td><td class="d-none d-sm-table-cell">₹1,28,762</td><td class="d-none d-sm-table-cell">₹1,99,902</td><td>₹3,57,300</td><td>₹8,56,626</td></tr><tr><th scope="row" class="text-nowrap">7%</th><td>₹62,311</td><td class="d-none d-sm-table-cell">₹1,29,099</td><td class="d-none d-sm-table-cell">₹2,00,686</td><td>₹3,59,664</td><td>₹8,68,509</td></tr><tr><th scope="row" class="text-nowrap">7.25%</th><td>₹62,395</td><td class="d-none d-sm-table-cell">₹1,29,437</td><td class="d-none d-sm-table-cell">₹2,01,474</td><td>₹3,62,047</td><td>₹8,80,592</td></tr></tbody></table></div><p class="small text-muted">You deposit ₹60,000 a year. Find Bank of Baroda's rate for your tenure on <a href="https://www.bankofbaroda.in/" rel="noopener" target="_blank">Bank of Baroda's website</a> (Interest rates section). For ₹10,000 a month, double the figure; for ₹1,000, divide by 5.</p></div></div><h2 class="h3 mt-4">Bank of Baroda (BOB) RD: rules worth knowing</h2><ul class="lead fs-6"><li><b>Tenure:</b> up to 10 years, in months. The rate is fixed on the day you open the RD.</li><li><b>Instalments:</b> pay the same amount every month; set up auto-debit from your Bank of Baroda account so you don't miss one (late instalments can attract a penalty).</li><li><b>Senior citizens (60+):</b> usually get extra interest, as on FDs, often about 0.50%. Check Bank of Baroda's rate list.</li><li><b>No part-withdrawals:</b> you can't take out part of an RD, but you can usually close it early at a lower rate. Ask Bank of Baroda for its rule.</li><li><b>Tax:</b> interest is added to your income and taxed at your slab rate. Bank of Baroda cuts TDS when a year's interest at the bank crosses ₹50,000 (₹1 lakh for senior citizens); if your total income is below the taxable limit, give Form 15G (15H if 60+).</li><li><b>Safety:</b> deposits are insured by DICGC up to ₹5 lakh per depositor per bank, savings and deposits together.</li></ul><h2 class="h3 mt-4">Bank of Baroda RD or Post Office RD?</h2><p class="lead fs-6">The Post Office RD is fixed at 5 years and backed by the Government of India; a bank RD lets you choose the tenure and usually gives senior citizens a higher rate. Compare: <a href="/post-office-rd-calculator">Post Office RD calculator</a> · <a class="ng-compare" href="/bank-rd-calculator#bob">Bank of Baroda vs 10 other banks</a> · <a href="/bob-fd-calculator">Bank of Baroda FD calculator</a>.</p>
+        </div></div></div>
+    </section>
+<!-- /bank-deep:bob-rd-guide -->
     <section id="bank-links">
         <div class="container">
             <div class="row">
@@ -712,12 +726,12 @@
     <script>
         function dispInv() {
             let invdisp = document.getElementById("fd_toti").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
+            document.getElementById("inv-disp").innerHTML = "₹" + (+invdisp).toLocaleString("en-IN");
         }
 
         function dispROI() {
             let aged = document.getElementById("fd_roi").value;
-            document.getElementById("age-disp").innerHTML = aged;
+            document.getElementById("age-disp").innerHTML = aged + "%";
         }
 
         function dispTime() {
@@ -736,6 +750,8 @@
             return numerator / denominator;
         }
 
+        function ngr(x) { return "₹" + Math.round(x).toLocaleString("en-IN"); }
+        document.addEventListener("DOMContentLoaded", function () { fdCalc(); });
         function fdCalc() {
             let fdtoti = parseInt(document.getElementById("fd_toti").value);
             let fdroi = parseFloat(document.getElementById("fd_roi").value);
@@ -743,14 +759,14 @@
             let time = 4;
             const maturityValue = calculateMaturityValue(fdtoti, fdroi, time, fdidur);
             // document.getElementById("mval").innerHTML = parseInt(maturityValue);
-            // document.getElementById("inte").innerHTML = parseInt(maturityValue) - (fdtoti * 12);
+            // document.getElementById("inte").innerHTML = parseInt(maturityValue) - (fdtoti * 12 * fdidur);
 
-            let xtinv = parseInt(fdtoti * 12);
-            let xtint = parseInt(maturityValue - (fdtoti * 12));
+            let xtinv = parseInt(fdtoti * 12 * fdidur);
+            let xtint = parseInt(maturityValue - (fdtoti * 12 * fdidur));
             let mamnt = parseInt(maturityValue);
 
             // Table of Investments 
-            let tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + xtinv + "</td></tr><tr><td>Total Interest</td><th class='text-end'>" + xtint + "</td</tr><tr><td>Maturity Value</td><th class='text-end'>" + mamnt + "</td></tr></tbody>";
+            let tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + ngr(xtinv) + "</td></tr><tr><td>Total Interest</td><th class='text-end'>" + ngr(xtint) + "</td</tr><tr><td>Maturity Value</td><th class='text-end'>" + ngr(mamnt) + "</td></tr></tbody>";
             document.getElementById("myTbl").innerHTML = tblVal;
             // Table of Investments 
 
@@ -759,7 +775,7 @@
             var yValues = [xtinv, xtint];
             var barColors = ["#03a9f4", "#f50057"];
 
-            new Chart("myChart", {
+            window.ngChart && window.ngChart.destroy(); window.ngChart = new Chart("myChart", {
                 type: "pie",
                 data: {
                     labels: xValues,

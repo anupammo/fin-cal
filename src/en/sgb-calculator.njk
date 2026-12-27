@@ -224,7 +224,7 @@
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="goldp" class="form-label">Gold Price / gram</label>
+                                                <label for="goldp" class="form-label">Issue price / gram (what you paid)</label>
                                             </div>
                                             <div class="col">
                                                 <label class="form-label float-end">
@@ -232,17 +232,17 @@
                                                 </label>
                                             </div>
                                         </div>
-                                        <input type="range" class="form-range" min="5000" max="6500" step="1"
+                                        <input type="range" class="form-range" min="2500" max="6500" step="1"
                                             value="6199" id="goldp" onchange="dispPgold()">
                                         <div class="row">
-                                            <span class="col">₹5000</span>
+                                            <span class="col">₹2500</span>
                                             <span class="text-end col">₹6500</span>
                                         </div>
                                     </div>
                                     <div class="mb-3 form-check">
                                         <input type="checkbox" class="form-check-input shadow-none" id="sgb-disc">
-                                        <label class="text-danger form-check-label lead fs-6" for="sgb-disc">Discounted
-                                            Price for online payment</label>
+                                        <label class="text-danger form-check-label lead fs-6" for="sgb-disc">I bought online at issue
+                                            (₹50/g off)</label>
                                     </div>
                                     <div class="mb-3">
                                         <div class="row">
@@ -300,6 +300,16 @@
             </div>
         </div>
     </header>
+<!-- sgb-deep:a -->
+    <section class="mt-4" id="sgb-redeem-callout">
+        <div class="container">
+            <div class="alert alert-warning border-0 shadow-sm lead fs-6 mb-0" role="note">
+                <b>Redeeming soon?</b> See exactly what RBI will pay and the tax after 1 April 2026 with the
+                <a href="/sgb-redemption-calculator" class="alert-link">SGB redemption calculator</a>.
+            </div>
+        </div>
+    </section>
+<!-- /sgb-deep:a -->
     <section class="mt-5" id="intro">
         <div class="container">
             <div class="row">
@@ -326,7 +336,8 @@
             </div>
             <div class="row">
                 <div class="col-12">
-                    <h2 class="h4 my-5">Sovereign Gold Bond (SGB) issue dates 2023-24</h2>
+                    <h2 class="h4 my-5">The last SGB issues: 2023-24 series (closed)</h2>
+                    <p class="lead fs-6">These were the final four series. No new SGB has been issued since February 2024; this table is a record of past issue prices.</p>
                     <div class="table-responsive mt-3">
                         <table class="table lead fs-6">
                             <thead>
@@ -362,13 +373,13 @@
                                             rel="nofollow" target="_blank">₹6199</a></td>
                                     <td>28th December, 2023</td>
                                 </tr>
-                                <tr class="fw-bold">
+                                <tr>
                                     <th scope="row">4</th>
                                     <td>Series IV (2023-24)</td>
                                     <td>12th Feb - 16th Feb, 2024</td>
                                     <td><a title="Sovereign Gold Bond Scheme 2023-24 Series IV - Issue Price"
                                             href="https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=57299"
-                                            rel="nofollow" target="_blank" class="text-dark">₹6263</a>
+                                            rel="nofollow" target="_blank">₹6263</a>
                                     </td>
                                     <td>21st Feb, 2024</td>
                                 </tr>
@@ -379,24 +390,55 @@
             </div>
             <div class="row">
                 <div class="col-12">
-                    <h2 class="h4 my-4">Sovereign Gold Bond SGB issue price 2023</h2>
+                    <h2 class="h4 my-4">How the SGB issue price was set</h2>
                 </div>
                 <div class="col-md-6 col-12">
-                    <p class="lead fs-6">Discover the exclusive details of Sovereign Gold Bonds (SGB) 2023, where the
-                        issue price is intricately linked to the Indian Rupees and determined by the simple average of
-                        the closing price of 999 purity gold. This vital information is sourced from the India Bullion
-                        and Jewellers Association Limited (IBJA) and is based on the last three working days of the week
-                        preceding the subscription period.</p>
+                    <p class="lead fs-6">Each series had an issue price in rupees per gram. RBI set it as the simple average of the closing price of 999-purity gold published by the India Bullion and Jewellers Association (IBJA) for the last three working days of the week before the subscription window. The same kind of IBJA average is used today to set the redemption price.</p>
                 </div>
                 <div class="col-md-6 col-12">
-                    <p class="lead fs-6">Investors looking to capitalize on this golden opportunity can enjoy a special
-                        incentive. By subscribing online and opting for digital mode payments, they stand to benefit
-                        from a reduced issue price, slashed by ₹50 per gram. Stay informed about SGB 2023 dates and make
-                        the most of this lucrative investment opportunity.</p>
+                    <p class="lead fs-6">People who applied online and paid digitally got ₹50 per gram off the issue price. If you bought that way, your certificate shows the lower price; the 2.5% interest is still worked out on the issue price printed on it. The scheme is now closed to new buyers.</p>
                 </div>
             </div>
         </div>
     </section>
+<!-- sgb-deep:b -->
+    <section class="my-5" id="sgb-when-redeem">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-12">
+                    <div class="card shadow border-0 my-4">
+                        <div class="card-body px-3 px-md-5">
+                            <h2 class="h3 my-3">When can I redeem my SGB?</h2>
+                            <p class="lead fs-6">Every SGB runs for 8 years. You can ask RBI to redeem it early once 5 years have passed. Find the financial year you bought in:</p>
+                            <div class="table-responsive">
+                                <table class="table table-sm lead fs-6 align-middle">
+                                    <thead><tr><th scope="col">Bought in FY</th><th scope="col">Early exit from FY</th><th scope="col">Matures in FY</th><th scope="col" class="d-none d-sm-table-cell">Status (Dec 2026)</th></tr></thead>
+                                    <tbody><tr><th scope="row" class="text-nowrap">2015-16</th><td class="text-nowrap">2020-21</td><td class="text-nowrap">2023-24</td><td class="d-none d-sm-table-cell">Matured</td></tr><tr><th scope="row" class="text-nowrap">2016-17</th><td class="text-nowrap">2021-22</td><td class="text-nowrap">2024-25</td><td class="d-none d-sm-table-cell">Matured</td></tr><tr><th scope="row" class="text-nowrap">2017-18</th><td class="text-nowrap">2022-23</td><td class="text-nowrap">2025-26</td><td class="d-none d-sm-table-cell">Matured</td></tr><tr><th scope="row" class="text-nowrap">2018-19</th><td class="text-nowrap">2023-24</td><td class="text-nowrap">2026-27</td><td class="d-none d-sm-table-cell">Matured or maturing this year</td></tr><tr><th scope="row" class="text-nowrap">2019-20</th><td class="text-nowrap">2024-25</td><td class="text-nowrap">2027-28</td><td class="d-none d-sm-table-cell">Early redemption open</td></tr><tr><th scope="row" class="text-nowrap">2020-21</th><td class="text-nowrap">2025-26</td><td class="text-nowrap">2028-29</td><td class="d-none d-sm-table-cell">Early redemption open</td></tr><tr><th scope="row" class="text-nowrap">2021-22</th><td class="text-nowrap">2026-27</td><td class="text-nowrap">2029-30</td><td class="d-none d-sm-table-cell">Early redemption open or opening this year</td></tr><tr><th scope="row" class="text-nowrap">2022-23</th><td class="text-nowrap">2027-28</td><td class="text-nowrap">2030-31</td><td class="d-none d-sm-table-cell">Early redemption from 2027-28</td></tr><tr><th scope="row" class="text-nowrap">2023-24</th><td class="text-nowrap">2028-29</td><td class="text-nowrap">2031-32</td><td class="d-none d-sm-table-cell">Early redemption from 2028-29</td></tr></tbody>
+                                </table>
+                            </div>
+                            <p class="small text-muted mb-0">Exact dates count from the bond's issue date, printed on your RBI certificate of holding or demat statement, not from the day you paid. Early redemption happens only on the half-yearly interest dates, and you must apply in advance through your bank, post office, broker or RBI Retail Direct. The first SGB series was issued in 2015-16 and the last in 2023-24.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-12">
+                    <div class="card shadow border-0 my-4">
+                        <div class="card-body px-3 px-md-5">
+                            <h2 class="h3 my-3">Total gain on 10 grams by redemption price</h2>
+                            <p class="lead fs-6"><b>Example only:</b> 10 grams bought at an issue price of ₹5,000 per gram (₹50,000 paid), held for the full 8 years. RBI price is the redemption price per gram. Total gain = gold value + interest − ₹50,000. Interest at 2.5% a year on the issue price comes to ₹10,000.</p>
+                            <div class="table-responsive">
+                                <table class="table table-sm lead fs-6 align-middle">
+                                    <thead><tr><th scope="col">RBI price / g</th><th scope="col">Gold value</th><th scope="col">With interest</th><th scope="col">Total gain</th><th scope="col" class="d-none d-md-table-cell">Gain %</th></tr></thead>
+                                    <tbody><tr><th scope="row" class="text-nowrap">₹9,000</th><td>₹90,000</td><td>₹1,00,000</td><td><b>₹50,000</b></td><td class="d-none d-md-table-cell">100%</td></tr><tr><th scope="row" class="text-nowrap">₹11,000</th><td>₹1,10,000</td><td>₹1,20,000</td><td><b>₹70,000</b></td><td class="d-none d-md-table-cell">140%</td></tr><tr><th scope="row" class="text-nowrap">₹13,000</th><td>₹1,30,000</td><td>₹1,40,000</td><td><b>₹90,000</b></td><td class="d-none d-md-table-cell">180%</td></tr><tr><th scope="row" class="text-nowrap">₹15,000</th><td>₹1,50,000</td><td>₹1,60,000</td><td><b>₹1,10,000</b></td><td class="d-none d-md-table-cell">220%</td></tr></tbody>
+                                </table>
+                            </div>
+                            <p class="small text-muted mb-0">Your own issue price is on your certificate; the redemption price is set by RBI as the simple average of IBJA 999 gold prices for the 3 business days before the redemption date. If you bought in the original RBI issue and hold to maturity, the gold gain is tax-free. The 2.5% interest is taxed at your slab every year. Bonds bought on the exchange, and early redemptions, are taxed from 1 April 2026 (12.5% long-term capital gain).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /sgb-deep:b -->
     <section class="my-3" id="internal-link-1">
         <div class="container">
             <div class="row">
@@ -666,17 +708,9 @@
         <div class="container">
             <div class="row">
                 <div class="col-12">
-                    <h2 class="h4 my-4">Essential KYC Documentation for Sovereign Gold Bond (SGB) Investment</h2>
-                    <h3 class="h5">Discover the KYC Requirements for Gold Purchases: Familiarize Yourself with the Norms
-                    </h3>
-                    <p class="lead fs-6">Unlock the key details on Know-Your-Customer (KYC) norms, aligning with the
-                        standards set for physical gold transactions. To facilitate a seamless process, ensure you have
-                        essential KYC documents such as Voter ID, Aadhaar card, PAN or TAN, and Passport. It's
-                        imperative
-                        that every application includes the mandatory 'PAN Number' issued by the Income Tax Department
-                        to
-                        both individuals and entities. Stay informed and compliant for a hassle-free experience in gold
-                        transactions.</p>
+                    <h2 class="h4 my-4">KYC for Sovereign Gold Bond holders</h2>
+                    <h3 class="h5">Keep your PAN and bank details up to date</h3>
+                    <p class="lead fs-6">When SGBs were on sale, every application needed KYC documents (Aadhaar, Voter ID, passport or PAN) and a PAN was compulsory. Interest, early redemption money and the maturity amount are all paid to the bank account recorded against your bond, so if you have changed banks, update it with the bank, post office or depository participant that holds your bonds before the next interest date. Nominee details can be updated the same way.</p>
                 </div>
             </div>
             <div class="row">
@@ -689,8 +723,8 @@
                         compare different investment options, and plan their finances accordingly. Whether you're a gold
                         enthusiast or someone looking for a safe and secure investment option, an SGB investment
                         calculator can help you achieve your financial
-                        goals. So, if you're ready to start investing in gold and take advantage of the benefits offered
-                        by SGB, start using an SGB investment calculator today!
+                        goals. If you already hold SGBs, use it with your issue price to see the interest you will earn, and the
+                        redemption calculator to see what RBI will pay when you exit.
                     </p>
                 </div>
             </div>
@@ -711,11 +745,16 @@
                     <p class="lead fs-6">Although the Sovereign Gold Bond (SGB) has a tenor of 8 years, it can be
                         redeemed prematurely on coupon payment dates after the 5th year from the date of issue. A charge
                         of ₹150 + 18% GST will be imposed for rematerialisation or redemption.</p>
-                    <p>Can I buy SGB multiple times in a year?</p>
-                    <p class="lead fs-6">An investor/trust can buy 4 Kg/20 Kg worth of gold every year as the ceiling
-                        has been fixed on a fiscal year (April-March) basis.</p>
-                    <p>How can I buy SGB now?</p>
-                    <p class="lead fs-6">Only on the secondary market. Listed SGB series trade on NSE and BSE and can be bought through a demat account, usually at a small discount or premium to the market price of gold.</p>
+<!-- sgb-deep:faq -->
+                    <p>When does my Sovereign Gold Bond mature?</p>
+                    <p class="lead fs-6">Exactly 8 years after its issue date. A bond issued in 2018-19 matures in 2026-27, and one issued in 2023-24 matures in 2031-32. RBI pays the maturity amount to your linked bank account automatically; you do not need to apply.</p>
+                    <p>When and how is the 2.5% SGB interest paid?</p>
+                    <p class="lead fs-6">Every six months, at 2.5% a year on the issue price (not on today's gold price). It is credited to the bank account linked to your bond. The last instalment is paid along with the maturity amount. The interest is taxable at your slab every year.</p>
+                    <p>Where can I find my SGB purchase price?</p>
+                    <p class="lead fs-6">On the RBI certificate of holding you received from your bank, post office or broker, or on your demat statement if the bonds are in demat form. RBI also announced the issue price of every series in a press release. If you bought on NSE or BSE, your contract note shows what you paid; the interest is still worked out on the original issue price.</p>
+                    <p>Can I still buy new Sovereign Gold Bonds?</p>
+                    <p class="lead fs-6">No. No new series has been issued since 2023-24 Series IV in February 2024. You can still buy older series that are listed on NSE or BSE through a demat account, at the market price. From 1 April 2026 the gain on bonds bought this way is taxable, even at maturity.</p>
+<!-- /sgb-deep:faq -->
                 </div>
             </div>
         </div>
@@ -1051,13 +1090,8 @@
     <script>
         var checkbox = document.getElementById("sgb-disc");
         checkbox.addEventListener("change", function () {
-            if (checkbox.checked) {
-                document.getElementById("goldp").value = 6149;
-                document.getElementById("disp-goldp").innerHTML = 6149;
-            } else {
-                document.getElementById("goldp").value = 6199;
-                document.getElementById("disp-goldp").innerHTML = 6199;
-            }
+            var g = document.getElementById("goldp"), v = (+g.value || 0) + (checkbox.checked ? -50 : 50);
+            g.value = v; document.getElementById("disp-goldp").innerHTML = g.value;
         });
 
         function dispQgold() {
