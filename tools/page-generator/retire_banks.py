@@ -105,7 +105,7 @@ def process(f, lang):
                 f'<a class="ng-compare" href="{hub_href(lang, prod)}#{b}"><b>{NAME[prod][LI[lang]]} →</b></a></p>')
         if 'ng-retired' in h:
             h = re.sub(r'<p class="ng-retired[^"]*"[^>]*>.*?</p>', cmp_, h, count=1, flags=re.S)
-        elif 'ng-compare' not in h:
+        elif 'class="ng-compare alert' not in h:  # the page's own body may carry ng-compare links
             h = re.sub(r'(<h1\b[^>]*>.*?</h1>)', lambda x: x.group(1) + '\n                        ' + cmp_, h, count=1, flags=re.S)
         bump('kept')
     elif m:

@@ -142,16 +142,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -179,7 +183,8 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="/bank-savings-interest-calculator">Savings Account Interest Calculator</a></li>
+                                    <li><a class="dropdown-item" href="/sbi-sb-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/sbi-sb-calculator">हिंदी</a></li>
                                     <li><a class="dropdown-item" href="/bn/bank-savings-interest-calculator">সেভিংস অ্যাকাউন্ট সুদ ক্যালকুলেটর</a></li>
                                 </ul>
                             </li>
@@ -218,7 +223,7 @@
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="rate" data-sync="rateR"
                 min="0" step="any" value="2.7"><span class="input-group-text">%</span></div>
             <input type="range" class="form-range" id="rateR" data-sync="rate" min="2" max="8" step="0.05" value="2.7" aria-label="बचत खाते की ब्याज दर slider">
-            <div class="form-text">SBI की बचत खाते की दर वेबसाइट या YONO SBI ऐप पर देखें; बड़े सरकारी बैंक आम तौर पर 2.5–3% देते हैं।</div>
+            <div class="form-text">SBI की आज की बचत खाते की दर <a href="https://sbi.co.in/web/interest-rates/deposit-rates" rel="noopener" target="_blank">sbi.co.in → Interest Rates → Deposit Rates</a> पर देखकर डालें। बड़े सरकारी बैंक आम तौर पर 2.5–3% देते हैं।</div>
         </div>
         <div class="mb-3">
             <label class="form-label" for="fd">तुलना के लिए 1 साल की FD दर</label>
@@ -250,7 +255,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-27">अपडेट: 27 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · ब्याज की दर आप ख़ुद डालें; हिसाब औसत बैलेंस पर
                             </div>
@@ -297,10 +302,13 @@
                     <p>SBI देश का सबसे बड़ा बैंक है — मुख्यालय मुंबई में, और देश के लगभग हर ज़िले, क़स्बे और बहुत से गाँवों तक शाखाएँ। पेंशन, सरकारी तनख़्वाह और गाँव के खातों का बड़ा हिस्सा SBI में ही है।</p>
                     <h2>बचत खाते पर ब्याज कैसे बनता है</h2>
                     <p>SBI बचत खाते में हर दिन के आख़िरी बैलेंस पर ब्याज गिना जाता है, और आम तौर पर हर तिमाही खाते में जमा होता है। यानी महीने के बीच में भी पैसा ज़्यादा दिन खाते में रहे तो उसका ब्याज बनता है।</p>
-                    <h2>बचत खाता बनाम FD — एक नज़र में</h2>
-                    <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>₹1 लाख, 1 साल</th><th class="text-end">दर</th><th class="text-end">साल का ब्याज</th></tr></thead><tbody><tr><td>बचत खाते में पड़ा रहे</td><td class="text-end">2.7%</td><td class="text-end">₹2,700</td></tr><tr><td>1 साल की FD में</td><td class="text-end">6.5%</td><td class="text-end">₹6,660</td></tr></tbody></table></div>
-                    <p>फ़र्क़ लगभग ₹4,000 का है — और 5 लाख पड़े हों तो ₹20,000 सालाना। बचत खाते में सिर्फ़ उतना रखें जितना महीने के ख़र्च और इमरजेंसी के लिए तुरंत चाहिए; बाक़ी FD, RD या स्वीप-इन में।</p>
+                    <h2>SBI बचत खाते पर साल भर का ब्याज</h2>
+                    <p>SBI की बचत खाते की दर भी बदलती रहती है, इसलिए नीचे 2.5%, 2.7% और 3% — तीनों दरों पर हिसाब है, साथ में यह भी कि वही पैसा 6.5% की 1 साल की FD में कितना कमाता।</p>
+                    <p class="small text-muted mb-1">बैलेंस के हिसाब से साल का ब्याज</p>
+                    <div class="table-responsive"><table class="table table-bordered table-sm">
+                        <thead><tr><th scope="col">बैलेंस</th><th scope="col" class="text-end">2.5% पर</th><th scope="col" class="text-end d-none d-sm-table-cell">2.7% पर</th><th scope="col" class="text-end">3% पर</th><th scope="col" class="text-end">1 साल की FD (6.5%)</th></tr></thead><tbody><tr><th scope="row" class="text-nowrap">₹25,000</th><td class="text-end">₹625</td><td class="text-end d-none d-sm-table-cell">₹675</td><td class="text-end">₹750</td><td class="text-end">₹1,665</td></tr><tr><th scope="row" class="text-nowrap">₹50,000</th><td class="text-end">₹1,250</td><td class="text-end d-none d-sm-table-cell">₹1,350</td><td class="text-end">₹1,500</td><td class="text-end">₹3,330</td></tr><tr><th scope="row" class="text-nowrap">₹1,00,000</th><td class="text-end">₹2,500</td><td class="text-end d-none d-sm-table-cell">₹2,700</td><td class="text-end">₹3,000</td><td class="text-end">₹6,660</td></tr><tr><th scope="row" class="text-nowrap">₹2,00,000</th><td class="text-end">₹5,000</td><td class="text-end d-none d-sm-table-cell">₹5,400</td><td class="text-end">₹6,000</td><td class="text-end">₹13,320</td></tr><tr><th scope="row" class="text-nowrap">₹5,00,000</th><td class="text-end">₹12,500</td><td class="text-end d-none d-sm-table-cell">₹13,500</td><td class="text-end">₹15,000</td><td class="text-end">₹33,301</td></tr><tr><th scope="row" class="text-nowrap">₹10,00,000</th><td class="text-end">₹25,000</td><td class="text-end d-none d-sm-table-cell">₹27,000</td><td class="text-end">₹30,000</td><td class="text-end">₹66,602</td></tr></tbody></table></div>
+                    <p class="small text-muted">ब्याज हर दिन के आख़िरी बैलेंस पर गिना जाता है और समय-समय पर खाते में जुड़ता है। SBI की आज की दर <a href="https://sbi.co.in/web/interest-rates/deposit-rates" rel="noopener" target="_blank">sbi.co.in → Interest Rates → Deposit Rates</a> पर देखें। मोबाइल पर 2.7% वाला कॉलम छिपा है।</p>
+                    <p>₹1 लाख पर 2.7% वाले बचत खाते और 1 साल की FD में लगभग ₹4,000 का फ़र्क़ है — और 5 लाख पड़े हों तो ₹20,000 सालाना। बचत खाते में सिर्फ़ उतना रखें जितना महीने के ख़र्च और इमरजेंसी के लिए तुरंत चाहिए; बाक़ी FD, RD या स्वीप-इन में।</p>
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
                         <div class="card-body"><p class="fw-semibold mb-1">स्वीप-इन (ऑटो-स्वीप) सुविधा</p><div class="mb-0">बहुत से बैंकों में यह सुविधा है: खाते में एक सीमा (जैसे ₹25,000) से ऊपर का पैसा अपने-आप FD में चला जाता है, और ज़रूरत पड़ने पर वापस खाते में आ जाता है। इससे पैसा हाथ में भी रहता है और FD जितना ब्याज भी मिलता है। अपने बैंक की शाखा या ऐप में "Auto Sweep" या "Flexi Deposit" के बारे में पूछें।</div></div>
                     </div>
@@ -317,8 +325,15 @@
                         <li>KYC समय पर अपडेट रखें, वरना खाते में लेन-देन रुक सकता है।</li>
                         <li>बैंक कभी फ़ोन, SMS या लिंक पर OTP, PIN या पासवर्ड नहीं माँगता — ऐसे किसी कॉल पर कुछ न बताएँ।</li>
                     </ul>
+                    <h2>खाते में पड़े पैसे से ज़्यादा कमाई</h2>
+                    <ul>
+                        <li><b>1 से 3 महीने का ख़र्च</b> इमरजेंसी के लिए बचत खाते में रखें, बाक़ी FD या RD में।</li>
+                        <li><b>ऑटो-स्वीप:</b> SBI का मल्टी ऑप्शन डिपॉज़िट (MOD) एक तय बैलेंस से ऊपर का पैसा FD में डाल देता है और ज़रूरत पर वापस खाते में ले आता है। शर्तें शाखा या YONO ऐप में देखें।</li>
+                        <li><b>पैसा कितना सुरक्षित:</b> DICGC बीमा हर बैंक में एक व्यक्ति की कुल जमा (बचत + FD + RD मिलाकर) ₹5 लाख तक कवर करता है।</li>
+                    </ul>
+                    <p>आगे: <a href="/hi/sbi-fd-calculator">SBI FD कैलकुलेटर</a> · <a href="/hi/sbi-rd-calculator">SBI RD कैलकुलेटर</a> · <a class="ng-compare" href="/hi/bank-savings-interest-calculator#sbi">SBI बनाम 10 दूसरे बैंक</a> · <a href="/hi/post-office-time-deposit-td-calculator">पोस्ट ऑफ़िस TD कैलकुलेटर</a></p>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
-                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a><a class="ng-chip" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a><a class="ng-chip" href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a><a class="ng-chip" href="/hi/rd-calculator">RD कैलकुलेटर</a><a class="ng-chip" href="/hi/post-office-time-deposit-td-calculator">पोस्ट ऑफ़िस TD कैलकुलेटर</a><a class="ng-chip" href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a><a class="ng-chip" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></div>
+                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/sbi-fd-calculator">SBI FD कैलकुलेटर</a><a class="ng-chip" href="/hi/sbi-rd-calculator">SBI RD कैलकुलेटर</a><a class="ng-chip" href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a><a class="ng-chip" href="/hi/rd-calculator">RD कैलकुलेटर</a><a class="ng-chip" href="/hi/post-office-time-deposit-td-calculator">पोस्ट ऑफ़िस TD कैलकुलेटर</a><a class="ng-chip" href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a><a class="ng-chip" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></div>
 
                     <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
                     <h3>SBI बचत खाते पर कितना ब्याज मिलता है?</h3>
@@ -331,6 +346,10 @@
                     <p>हाँ, पर पुरानी व्यवस्था में 80TTA के तहत ₹10,000 तक छूट है (वरिष्ठ नागरिकों को 80TTB में ₹50,000)। इससे ज़्यादा ब्याज आपके स्लैब से टैक्स होता है।</p>
                     <h3>बचत खाते में कितना पैसा रखना ठीक है?</h3>
                     <p>1–2 महीने का ख़र्च और 3–6 महीने का इमरजेंसी फ़ंड — इमरजेंसी वाला हिस्सा स्वीप-इन FD में रखें तो ब्याज भी ज़्यादा मिलेगा।</p>
+                    <h3>SBI बचत खाते में ₹5 लाख रखें तो साल में कितना ब्याज मिलेगा?</h3>
+                    <p>2.5% पर लगभग ₹12,500 और 3% पर लगभग ₹15,000। वही ₹5 लाख 6.5% की 1 साल की FD में हों तो लगभग ₹33,301।</p>
+                    <h3>बैंक को कुछ हो जाए तो बचत खाते का पैसा सुरक्षित है?</h3>
+                    <p>हर बैंक में एक व्यक्ति की कुल जमा (बचत + FD + RD मिलाकर) ₹5 लाख तक DICGC बीमा से सुरक्षित है। इससे ज़्यादा रकम हो तो अलग-अलग बैंकों में बाँट सकते हैं।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>

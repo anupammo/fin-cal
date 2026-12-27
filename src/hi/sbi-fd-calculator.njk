@@ -142,16 +142,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -179,7 +183,8 @@
                                     </span>
                                 </a>
                                 <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="/bank-fd-calculator">Bank FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="/sbi-fd-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/sbi-fd-calculator">हिंदी</a></li>
                                     <li><a class="dropdown-item" href="/bn/bank-fd-calculator">ব্যাংক FD ক্যালকুলেটর</a></li>
                                 </ul>
                             </li>
@@ -212,7 +217,7 @@
             <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="amt" data-sync="amtR"
                 min="0" step="any" value="200000"></div>
             <input type="range" class="form-range" id="amtR" data-sync="amt" min="10000" max="10000000" step="5000" value="200000" aria-label="FD की रकम slider">
-            <div class="form-text">SBI की आज की FD दर उसकी वेबसाइट, YONO SBI ऐप या शाखा से देखकर डालें। 6.5% सिर्फ़ शुरुआती अंदाज़ा है।</div>
+            <div class="form-text">SBI की आज की FD दर <a href="https://sbi.co.in/web/interest-rates/deposit-rates" rel="noopener" target="_blank">sbi.co.in → Interest Rates → Deposit Rates</a> पर देखकर डालें। वरिष्ठ नागरिक (60+) "Senior Citizens" वाला कॉलम देखें। 6.5% सिर्फ़ शुरुआती अंदाज़ा है।</div>
         </div>
         <div class="mb-3">
             <label class="form-label" for="rate">ब्याज दर (सालाना)</label>
@@ -258,7 +263,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-27">अपडेट: 27 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · SBI की दर आप ख़ुद डालें; हिसाब तिमाही चक्रवृद्धि पर
                             </div>
@@ -271,7 +276,7 @@
     <!-- ng-early-calc -->
     <script src="/calc-core.js"></script>
     <script>
-        var T = {"yrs": "साल", "yr_after": "साल पूरे होने पर", "deposited": "कुल जमा", "balance": "खाते में रकम", "interest": "ब्याज की कमाई", "mat": "मैच्योरिटी पर मिलेंगे", "deposits": "आपकी जमा", "interest_leg": "ब्याज", "rate": "ब्याज दर (सालाना)", "ppf_dep": "हर साल कितना जमा करेंगे", "ppf_yrs": "कितने साल (15 साल + 5-5 साल का विस्तार)", "ppf_help": "एक साल में कम से कम ₹500 और ज़्यादा से ज़्यादा ₹1.5 लाख। अक्टूबर–दिसंबर 2026 की दर 7.1% है।", "ssy_dep": "हर साल कितना जमा करेंगे", "ssy_age": "बेटी की आज की उम्र", "ssy_help": "सालाना ₹250 से ₹1.5 लाख तक। पैसा सिर्फ़ पहले 15 साल जमा होता है।", "ssy_age_opt": "{n} साल", "ssy_age_0": "1 साल से कम", "ssy_when": "खाता {y} में मैच्योर होगा — तब बेटी लगभग {a} साल की होगी।", "ssy_note": "16वें से 21वें साल तक कोई जमा नहीं, फिर भी ब्याज जुड़ता रहता है।", "fd_amt": "FD की रकम", "fd_yrs": "कितने साल के लिए", "fd_senior": "मैं 60 साल या उससे ज़्यादा उम्र का हूँ (आमतौर पर +0.5%)", "fd_help": "SBI की आज की FD दर उसकी वेबसाइट, YONO SBI ऐप या शाखा से देखकर डालें। 6.5% सिर्फ़ शुरुआती अंदाज़ा है।", "fd_eff": "असल सालाना कमाई (तिमाही चक्रवृद्धि)", "rd_dep": "हर महीने कितना जमा करेंगे", "rd_yrs": "कितने साल", "rd_help": "SBI की आज की FD दर उसकी वेबसाइट, YONO SBI ऐप या शाखा से देखकर डालें। 6.5% सिर्फ़ शुरुआती अंदाज़ा है।", "mis_amt": "एक बार में कितना जमा करेंगे", "mis_joint": "जॉइंट खाता (पति-पत्नी या 2-3 लोग मिलकर)", "mis_help": "सिंगल खाते में अधिकतम ₹9 लाख, जॉइंट में ₹15 लाख। दर 7.4% (अक्टूबर–दिसंबर 2026)।", "mis_month": "हर महीने मिलेंगे", "mis_year": "साल भर में", "mis_total": "5 साल में कुल ब्याज", "mis_back": "5 साल बाद पूरी रकम वापस", "mis_over": "सिंगल खाते की सीमा ₹9 लाख है — ज़्यादा रकम के लिए जॉइंट खाता चुनें।", "mis_over_j": "जॉइंट खाते की सीमा ₹15 लाख है।", "scss_amt": "कितना जमा करेंगे", "scss_help": "अधिकतम ₹30 लाख (पति-पत्नी के अलग-अलग खाते में कुल ₹60 लाख)। दर 8.2% (अक्टूबर–दिसंबर 2026)।", "scss_q": "हर तिमाही मिलेंगे", "scss_m": "यानी हर महीने लगभग", "scss_y": "साल भर में", "scss_total": "5 साल में कुल ब्याज", "scss_tds": "सालाना ब्याज ₹1 लाख से ज़्यादा है, इसलिए TDS कट सकता है। आय टैक्स के दायरे से कम हो तो बैंक/पोस्ट ऑफिस में फ़ॉर्म 15H जमा करें।", "scss_notds": "सालाना ब्याज ₹1 लाख से कम है, इसलिए वरिष्ठ नागरिकों के लिए TDS नहीं कटेगा।", "title_ppf": "15 साल बाद आपका PPF", "title_ssy": "सुकन्या खाते की मैच्योरिटी", "title_fd": "FD पूरी होने पर", "title_rd": "RD पूरी होने पर", "title_mis": "आपकी पक्की मासिक आमदनी", "title_scss": "आपकी तिमाही पेंशन जैसी आमदनी"};
+        var T = {"yrs": "साल", "yr_after": "साल पूरे होने पर", "deposited": "कुल जमा", "balance": "खाते में रकम", "interest": "ब्याज की कमाई", "mat": "मैच्योरिटी पर मिलेंगे", "deposits": "आपकी जमा", "interest_leg": "ब्याज", "rate": "ब्याज दर (सालाना)", "ppf_dep": "हर साल कितना जमा करेंगे", "ppf_yrs": "कितने साल (15 साल + 5-5 साल का विस्तार)", "ppf_help": "एक साल में कम से कम ₹500 और ज़्यादा से ज़्यादा ₹1.5 लाख। अक्टूबर–दिसंबर 2026 की दर 7.1% है।", "ssy_dep": "हर साल कितना जमा करेंगे", "ssy_age": "बेटी की आज की उम्र", "ssy_help": "सालाना ₹250 से ₹1.5 लाख तक। पैसा सिर्फ़ पहले 15 साल जमा होता है।", "ssy_age_opt": "{n} साल", "ssy_age_0": "1 साल से कम", "ssy_when": "खाता {y} में मैच्योर होगा — तब बेटी लगभग {a} साल की होगी।", "ssy_note": "16वें से 21वें साल तक कोई जमा नहीं, फिर भी ब्याज जुड़ता रहता है।", "fd_amt": "FD की रकम", "fd_yrs": "कितने साल के लिए", "fd_senior": "मैं 60 साल या उससे ज़्यादा उम्र का हूँ (आमतौर पर +0.5%)", "fd_help": "SBI की आज की FD दर <a href=\"https://sbi.co.in/web/interest-rates/deposit-rates\" rel=\"noopener\" target=\"_blank\">sbi.co.in → Interest Rates → Deposit Rates</a> पर देखकर डालें। वरिष्ठ नागरिक (60+) \"Senior Citizens\" वाला कॉलम देखें। 6.5% सिर्फ़ शुरुआती अंदाज़ा है।", "fd_eff": "असल सालाना कमाई (तिमाही चक्रवृद्धि)", "rd_dep": "हर महीने कितना जमा करेंगे", "rd_yrs": "कितने साल", "rd_help": "SBI की आज की FD दर <a href=\"https://sbi.co.in/web/interest-rates/deposit-rates\" rel=\"noopener\" target=\"_blank\">sbi.co.in → Interest Rates → Deposit Rates</a> पर देखकर डालें। वरिष्ठ नागरिक (60+) \"Senior Citizens\" वाला कॉलम देखें। 6.5% सिर्फ़ शुरुआती अंदाज़ा है।", "mis_amt": "एक बार में कितना जमा करेंगे", "mis_joint": "जॉइंट खाता (पति-पत्नी या 2-3 लोग मिलकर)", "mis_help": "सिंगल खाते में अधिकतम ₹9 लाख, जॉइंट में ₹15 लाख। दर 7.4% (अक्टूबर–दिसंबर 2026)।", "mis_month": "हर महीने मिलेंगे", "mis_year": "साल भर में", "mis_total": "5 साल में कुल ब्याज", "mis_back": "5 साल बाद पूरी रकम वापस", "mis_over": "सिंगल खाते की सीमा ₹9 लाख है — ज़्यादा रकम के लिए जॉइंट खाता चुनें।", "mis_over_j": "जॉइंट खाते की सीमा ₹15 लाख है।", "scss_amt": "कितना जमा करेंगे", "scss_help": "अधिकतम ₹30 लाख (पति-पत्नी के अलग-अलग खाते में कुल ₹60 लाख)। दर 8.2% (अक्टूबर–दिसंबर 2026)।", "scss_q": "हर तिमाही मिलेंगे", "scss_m": "यानी हर महीने लगभग", "scss_y": "साल भर में", "scss_total": "5 साल में कुल ब्याज", "scss_tds": "सालाना ब्याज ₹1 लाख से ज़्यादा है, इसलिए TDS कट सकता है। आय टैक्स के दायरे से कम हो तो बैंक/पोस्ट ऑफिस में फ़ॉर्म 15H जमा करें।", "scss_notds": "सालाना ब्याज ₹1 लाख से कम है, इसलिए वरिष्ठ नागरिकों के लिए TDS नहीं कटेगा।", "title_ppf": "15 साल बाद आपका PPF", "title_ssy": "सुकन्या खाते की मैच्योरिटी", "title_fd": "FD पूरी होने पर", "title_rd": "RD पूरी होने पर", "title_mis": "आपकी पक्की मासिक आमदनी", "title_scss": "आपकी तिमाही पेंशन जैसी आमदनी"};
         function show(mat, inv, rows) {
             NG.setText('mat', NG.inr(mat)); NG.setText('inv', NG.inr(inv)); NG.setText('int', NG.inr(mat - inv));
             NG.setHTML('yearRows', rows.map(function (r) { return '<tr><td>' + r[0] + '</td><td class="text-end">' + NG.inr(r[1]) + '</td><td class="text-end">' + NG.inr(r[2]) + '</td></tr>'; }).join(''));
@@ -308,10 +313,12 @@
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>बीमा (DICGC)</small><b>₹5 लाख तक प्रति बैंक</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>TDS</small><b>साल में ₹50,000 से ज़्यादा ब्याज पर</b></div></div>
                     </div>
-                    <h2>उदाहरण: 6.5% पर कितना बनेगा</h2>
-                    <p>नीचे का हिसाब 6.5% सालाना मानकर है, ताकि आपको अंदाज़ा मिले। असली रकम के लिए ऊपर कैलकुलेटर में अपनी मियाद की आज की दर डालें।</p>
-                    <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>जमा</th><th class="text-end">साल</th><th class="text-end">मैच्योरिटी पर</th><th class="text-end">ब्याज</th></tr></thead><tbody><tr><td>₹1,00,000</td><td class="text-end">1</td><td class="text-end">₹1,06,660</td><td class="text-end">₹6,660</td></tr><tr><td>₹2,00,000</td><td class="text-end">3</td><td class="text-end">₹2,42,682</td><td class="text-end">₹42,682</td></tr><tr><td>₹5,00,000</td><td class="text-end">5</td><td class="text-end">₹6,90,210</td><td class="text-end">₹1,90,210</td></tr></tbody></table></div>
+                    <h2>SBI FD: ₹1 लाख कितना बनेगा? (अलग-अलग दरों पर)</h2>
+                    <p>SBI अपनी FD दरें अक्सर बदलता है, इसलिए हम यहाँ कोई एक "आज की दर" नहीं लिखते। नीचे 6% से 7.25% तक की दरों पर ₹1,00,000 की FD का मैच्योरिटी पर मिलने वाला पैसा है। अपनी मियाद की दर <a href="https://sbi.co.in/web/interest-rates/deposit-rates" rel="noopener" target="_blank">sbi.co.in → Interest Rates → Deposit Rates</a> पर देखें और उसी लाइन में पढ़ें।</p>
+                    <p class="small text-muted mb-1">₹1,00,000 की FD — मैच्योरिटी पर कुल रकम (ब्याज हर तिमाही जुड़ता है)</p>
+                    <div class="table-responsive"><table class="table table-bordered table-sm">
+                        <thead><tr><th scope="col">दर (सालाना)</th><th scope="col" class="text-end">1 साल</th><th scope="col" class="text-end d-none d-sm-table-cell">2 साल</th><th scope="col" class="text-end">3 साल</th><th scope="col" class="text-end">5 साल</th><th scope="col" class="text-end d-none d-sm-table-cell">10 साल</th></tr></thead><tbody><tr><th scope="row" class="text-nowrap">6%</th><td class="text-end">₹1,06,136</td><td class="text-end d-none d-sm-table-cell">₹1,12,649</td><td class="text-end">₹1,19,562</td><td class="text-end">₹1,34,686</td><td class="text-end d-none d-sm-table-cell">₹1,81,402</td></tr><tr><th scope="row" class="text-nowrap">6.25%</th><td class="text-end">₹1,06,398</td><td class="text-end d-none d-sm-table-cell">₹1,13,205</td><td class="text-end">₹1,20,448</td><td class="text-end">₹1,36,354</td><td class="text-end d-none d-sm-table-cell">₹1,85,924</td></tr><tr><th scope="row" class="text-nowrap">6.5%</th><td class="text-end">₹1,06,660</td><td class="text-end d-none d-sm-table-cell">₹1,13,764</td><td class="text-end">₹1,21,341</td><td class="text-end">₹1,38,042</td><td class="text-end d-none d-sm-table-cell">₹1,90,556</td></tr><tr><th scope="row" class="text-nowrap">6.75%</th><td class="text-end">₹1,06,923</td><td class="text-end d-none d-sm-table-cell">₹1,14,325</td><td class="text-end">₹1,22,239</td><td class="text-end">₹1,39,750</td><td class="text-end d-none d-sm-table-cell">₹1,95,300</td></tr><tr><th scope="row" class="text-nowrap">7%</th><td class="text-end">₹1,07,186</td><td class="text-end d-none d-sm-table-cell">₹1,14,888</td><td class="text-end">₹1,23,144</td><td class="text-end">₹1,41,478</td><td class="text-end d-none d-sm-table-cell">₹2,00,160</td></tr><tr><th scope="row" class="text-nowrap">7.25%</th><td class="text-end">₹1,07,450</td><td class="text-end d-none d-sm-table-cell">₹1,15,454</td><td class="text-end">₹1,24,055</td><td class="text-end">₹1,43,226</td><td class="text-end d-none d-sm-table-cell">₹2,05,137</td></tr></tbody></table></div>
+                    <p class="small text-muted">₹5 लाख की FD के लिए रकम को 5 से गुणा करें, ₹50,000 के लिए आधा करें। मोबाइल पर 2 और 10 साल के कॉलम छिपे हैं; बड़ी स्क्रीन पर पूरी टेबल दिखती है। 6 महीने से कम की FD पर आम तौर पर साधारण ब्याज मिलता है।</p>
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
                         <div class="card-body"><p class="fw-semibold mb-1">दर कहाँ देखें</p><div class="mb-0">बैंक अपनी FD दरें समय-समय पर बदलते हैं, और अलग-अलग मियाद की दर अलग होती है — कई बार 1–3 साल के बीच की कोई ख़ास मियाद सबसे ज़्यादा ब्याज देती है। SBI की वेबसाइट पर "Interest Rates" या "Deposit Rates" पेज, YONO SBI ऐप, या नज़दीकी शाखा से आज की दर देखें। आपकी FD पर वही दर पूरी मियाद लागू रहेगी जो खोलते दिन थी।</div></div>
                     </div>
@@ -328,8 +335,20 @@
                         <li>कुल आमदनी टैक्स सीमा से कम है तो हर वित्त वर्ष की शुरुआत में फ़ॉर्म 15G (60 से कम उम्र) या 15H (60+) जमा करें।</li>
                         <li>5 साल की टैक्स सेवर FD पुरानी टैक्स व्यवस्था में 80C में छूट देती है, पर 5 साल से पहले तोड़ी नहीं जा सकती।</li>
                     </ul>
+                    <h2>SBI FD के नियम — ध्यान रखने वाली बातें</h2>
+                    <ul>
+                        <li><b>मियाद:</b> 7 दिन से 10 साल। FD खोलते दिन जो दर है, वही पूरी मियाद चलती है।</li>
+                        <li><b>वरिष्ठ नागरिक (60+):</b> आम दर से आम तौर पर लगभग 0.50% ज़्यादा; कुछ मियादों पर इससे भी ज़्यादा। पक्की दर SBI की साइट पर देखें।</li>
+                        <li><b>ब्याज कब मिले:</b> हर महीने या हर तिमाही ले सकते हैं, या जुड़ने दें और मैच्योरिटी पर एक साथ लें (कैलकुलेटर यही मानता है)।</li>
+                        <li><b>टैक्स सेवर FD:</b> 5 साल की FD, जिस पर पुरानी टैक्स व्यवस्था में 80C के तहत साल में ₹1.5 लाख तक छूट मिलती है। यह 5 साल से पहले नहीं टूटती।</li>
+                        <li><b>समय से पहले तोड़ना:</b> आम FD तोड़ सकते हैं, पर ब्याज कुछ कम मिलता है। जुर्माने का मौजूदा नियम SBI की शाखा या साइट से पूछें।</li>
+                        <li><b>पैसा कितना सुरक्षित:</b> DICGC बीमा हर बैंक में एक व्यक्ति की कुल जमा (बचत + FD + RD मिलाकर) ₹5 लाख तक कवर करता है।</li>
+                    </ul>
+                    <h2>SBI FD या पोस्ट ऑफ़िस TD?</h2>
+                    <p>पोस्ट ऑफ़िस की 5 साल की टाइम डिपॉज़िट (TD) पर इस तिमाही 7.5% ब्याज है। इसके पीछे भारत सरकार की गारंटी है (₹5 लाख की कोई सीमा नहीं), और 5 साल वाली TD पर भी 80C छूट मिलती है। SBI FD में आप कोई भी मियाद चुन सकते हैं, हर महीने ब्याज ले सकते हैं और मोबाइल ऐप से घर बैठे खोल सकते हैं। दोनों की आज की दर मिलाकर देखें:</p>
+                    <p><a href="/hi/post-office-time-deposit-td-calculator">पोस्ट ऑफ़िस TD कैलकुलेटर</a> · <a class="ng-compare" href="/hi/bank-fd-calculator#sbi">SBI बनाम 10 दूसरे बैंक</a> · <a href="/hi/senior-citizens-savings-scheme-scss-calculator">60+ के लिए SCSS</a></p>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
-                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a><a class="ng-chip" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a><a class="ng-chip" href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a><a class="ng-chip" href="/hi/post-office-time-deposit-td-calculator">पोस्ट ऑफ़िस TD कैलकुलेटर</a><a class="ng-chip" href="/hi/national-savings-certificate-nsc-calculator">NSC कैलकुलेटर</a><a class="ng-chip" href="/hi/senior-citizens-savings-scheme-scss-calculator">SCSS कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a><a class="ng-chip" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></div>
+                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/sbi-rd-calculator">SBI RD कैलकुलेटर</a><a class="ng-chip" href="/hi/sbi-sb-calculator">SBI बचत खाता कैलकुलेटर</a><a class="ng-chip" href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a><a class="ng-chip" href="/hi/post-office-time-deposit-td-calculator">पोस्ट ऑफ़िस TD कैलकुलेटर</a><a class="ng-chip" href="/hi/national-savings-certificate-nsc-calculator">NSC कैलकुलेटर</a><a class="ng-chip" href="/hi/senior-citizens-savings-scheme-scss-calculator">SCSS कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a><a class="ng-chip" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></div>
 
                     <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
                     <h3>SBI FD पर ब्याज कितना मिलता है?</h3>
@@ -342,6 +361,12 @@
                     <p>हाँ, FD खोलते समय मासिक या तिमाही ब्याज भुगतान चुन सकते हैं — यह पेंशन की तरह काम करता है। मासिक भुगतान में ब्याज थोड़ा कम बनता है, क्योंकि उस पर चक्रवृद्धि नहीं होती।</p>
                     <h3>क्या FD में पैसा सुरक्षित है?</h3>
                     <p>हाँ। हर बैंक में एक व्यक्ति की कुल जमा (बचत, FD, RD मिलाकर) ₹5 लाख तक DICGC बीमा से सुरक्षित है। बड़े सरकारी बैंकों में जोखिम बहुत कम माना जाता है।</p>
+                    <h3>SBI में ₹1 लाख की FD 5 साल में कितनी बनेगी?</h3>
+                    <p>यह FD खोलते दिन की दर पर निर्भर है। 6.5% सालाना पर लगभग ₹1,38,042 और 7% पर लगभग ₹1,41,478 (ब्याज हर तिमाही जुड़ता है)। सही रकम के लिए SBI की आज की दर ऊपर कैलकुलेटर में डालें।</p>
+                    <h3>SBI FD पर TDS कब कटता है?</h3>
+                    <p>जब एक वित्त वर्ष में SBI से मिलने वाला कुल ब्याज (FD + RD) ₹50,000 से ज़्यादा हो जाए (60+ के लिए ₹1 लाख)। आपकी आमदनी टैक्स सीमा से कम है तो फ़ॉर्म 15G या 15H जमा करके TDS रुकवा सकते हैं।</p>
+                    <h3>SBI टैक्स सेवर FD क्या है?</h3>
+                    <p>5 साल की FD, जिसमें जमा रकम पर पुरानी टैक्स व्यवस्था में 80C के तहत साल में ₹1.5 लाख तक छूट मिलती है। यह 5 साल से पहले नहीं टूटती, और इसका ब्याज आम FD की तरह टैक्स के दायरे में आता है। नई टैक्स व्यवस्था में 80C छूट नहीं मिलती।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>

@@ -195,6 +195,7 @@ Publish **2 new calculators per week** using the same template as the new pages 
 - [x] English SCSS (`scss_deep.py`): payout table to ₹30 lakh, deposit-for-income tool (`scss_goal_calc`), 4-way comparison, couple example, FAQs; joint-account wording corrected (spouse only).
 - [x] English SGB (`sgb_deep.py`): redemption call-out, redeem-year table, gain-by-price table, FAQs; text about new issues rewritten (none since Feb 2024); online-discount tick box now subtracts ₹50 from the price entered.
 - [x] PNB/BoB/BoI/Union FD, RD and savings pages (`bank_deep.py`, uses `sbi_deep.py` helpers): live calculators, rate-range tables, generic rules, FAQs; RD 'total investment' bug fixed (was monthly × 12 regardless of years).
+- [x] Hindi SBI FD/RD/savings and PNB RD (`bank_deep_hi.py` via `rc_bank.py`): rate-range tables, rules, tax/TDS, DICGC, Post Office comparison, FAQs. `retire_banks.py` keeps the compare note when body links also use `ng-compare`.
 - [ ] Owner: check every number on `bank-balance-check` against the banks' own sites.
 - [x] Redirects for the two 404s Google reported: `/fd-calculator` and `/sukanya-samriddhi-`.
 - [x] Sitemap resubmitted (owner, 26 Dec): read the same day, 451 pages.
