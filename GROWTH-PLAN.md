@@ -191,6 +191,7 @@ Publish **2 new calculators per week** using the same template as the new pages 
 - [x] SBI FD/RD/savings pages deepened (`tools/page-generator/sbi_deep.py`): calculators now update live with sensible ranges and ₹ formatting; maturity tables across a range of rates (no single quoted SBI rate, since we can't verify sbi.co.in from the build machine); SBI rules, tax/TDS, DICGC, comparisons and FAQs.
 - [x] Bengali compound interest page: "মুনাফা" wording for Bangladesh/school-maths searches, step-by-step চক্রবৃদ্ধি মুনাফা example, growth table, 3 FAQs (`rc_invest.py`).
 - [x] Pipeline fix: `inject_links_8/10/11.py` and `wire_wishes.py` were re-adding content on every run (duplicate bank-link paragraphs, home-page cards, wish search entries). Guards fixed; `dedupe_pipeline.py` runs last and removes leftovers. Running `build_taxseason.sh` twice now gives identical output.
+- [x] Hindi SCSS (`p_scss_hi.py`): title/H1 lead with "वरिष्ठ नागरिक बचत योजना", payout table ₹1–30 lakh, deposit-for-monthly-income guide, SCSS vs MIS vs FD table, SCSS+MIS monthly plan, 2 FAQs. Hindi SGB (`rc_po.py`): "बांड" spelling, redemption-year table, returns-by-price table, 3 FAQs.
 - [ ] Owner: check every number on `bank-balance-check` against the banks' own sites.
 - [x] Redirects for the two 404s Google reported: `/fd-calculator` and `/sukanya-samriddhi-`.
 - [x] Sitemap resubmitted (owner, 26 Dec): read the same day, 451 pages.

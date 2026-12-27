@@ -220,9 +220,12 @@ def note(title, body, kind='primary'):
 '''
 
 
-def table(head, rows):
-    th = ''.join(f'<th{" class=\"text-end\"" if i else ""}>{h}</th>' for i, h in enumerate(head))
-    tr = ''.join('<tr>' + ''.join(f'<td{" class=\"text-end\"" if i else ""}>{c}</td>' for i, c in enumerate(r)) + '</tr>' for r in rows)
+def table(head, rows, hide=None):
+    def cls(i):  # right-align numbers; optionally hide one column on phones
+        c = ('text-end' if i else '') + (' d-none d-sm-table-cell' if i == hide else '')
+        return f' class="{c.strip()}"' if c.strip() else ''
+    th = ''.join(f'<th{cls(i)}>{h}</th>' for i, h in enumerate(head))
+    tr = ''.join('<tr>' + ''.join(f'<td{cls(i)}>{c}</td>' for i, c in enumerate(r)) + '</tr>' for r in rows)
     return f'''                    <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr>{th}</tr></thead><tbody>{tr}</tbody></table></div>
 '''
