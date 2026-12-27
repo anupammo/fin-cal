@@ -41,7 +41,7 @@
                 "https://nivesguru.in/kisan-vikas-patra-kvp-calculator-post-office-scheme-nivesguru.svg"
             ],
             "datePublished": "2023-03-26T10:00:00+05:30",
-            "dateModified": "2026-12-10T10:00:00+05:30",
+            "dateModified": "2026-12-27T10:00:00+05:30",
             "author": {
                 "@type": "Person",
                 "name": "Anupam Mondal",
@@ -71,25 +71,92 @@
         }
     </script>
     <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": [{
-            "@type": "Question",
-            "name": "What is Kisan Vikas Patra?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Kisan Vikas Patra, often referred to as KVP, is a savings scheme offered by the Indian government to promote financial inclusion among the rural and semi-urban population. It provides a safe and guaranteed return on investment, making it an attractive option for risk-averse investors."
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Can I withdraw KVP before maturity?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "You can close Kisan Vikas Patra scheme before maturity. The principal along with the interest can be withdrawn. After 2 years and 6 months period (lock-in period) from the date of issuance, premature withdrawal of KVP is possible."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Kisan Vikas Patra double in how many months?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "115 months (9 years 7 months) at the October–December 2026 rate of 7.5%. For example, ₹10,000 invested in KVP returns ₹20,000 at maturity."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What happens to KVP after death?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Nomination - The purchaser of the certificate, single or joint holder can nominate any person who in the event of the death of the certificate holder shall be entitled to hold the certificate. The maturity amount of the KVP will disbursed to the nominee once scheme matured."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is Kisan Vikas Patra a safe investment?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, Kisan Vikas Patra is a safe and government-backed savings scheme that offers a guaranteed return on investment."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What is the minimum and maximum investment amount for KVP?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The minimum is ₹1,000, in multiples of ₹100. There is no maximum limit, but PAN is needed above ₹50,000 and proof of income source above ₹10 lakh."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Are the interest rates for KVP fixed?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The rate for new certificates is reviewed every quarter, but the rate on the day you buy is fixed for your certificate until it matures."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is the interest earned on KVP taxable?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, at your slab rate. You can show it every year as it accrues or all at once in the year of maturity. No TDS is deducted, so include it in your return yourself."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How much will ₹1 lakh become in Kisan Vikas Patra?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "₹2 lakh. At 7.5% a year (October–December 2026), a KVP doubles in 115 months, so ₹1 lakh becomes ₹2,00,000 and ₹5 lakh becomes ₹10,00,000."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is PAN required for Kisan Vikas Patra?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, for deposits above ₹50,000. For deposits above ₹10 lakh you also need to show proof of the source of the money, such as salary slips, bank statements or an ITR."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Which is better, KVP or NSC?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "NSC pays more (7.7% vs 7.5%) and gives a Section 80C deduction under the old tax regime, but it is locked for 5 years. KVP gives no deduction but can be encashed after 2 years 6 months. Both are backed by the Government of India and the interest on both is taxable."
+                }
             }
-          }, {
-            "@type": "Question",
-            "name": "Can I withdraw KVP before maturity?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A Kisan Vikas Patra scheme can be closed before maturity. The principal along with the interest can be withdrawn. The period for premature withdrawal of KVP is after 2 years and 6 months from the date of issuance, which is also the lock-in period."
-            }
-          }]
-        }
+        ]
+    }
     </script>
     <script type="application/ld+json">
         {
@@ -518,7 +585,7 @@
                                                 </label>
                                             </div>
                                         </div>
-                                        <input type="hidden" class="form-control" id="dage" value="10.25">
+                                        <input type="hidden" class="form-control" id="dage" value="9.5833">
                                     </div>
                                     <div class="my-4">
                                         <button type="button" onclick="kvpCalc();"
@@ -546,6 +613,32 @@
             </div>
         </div>
     </header>
+<!-- apykvp-deep:kvp -->
+    <section class="my-5" id="kvp-maturity">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-12">
+                    <div class="card shadow border-0 my-4">
+                        <div class="card-body px-3 px-md-5">
+                            <h2 class="h3 my-3">KVP maturity table (7.5%, 115 months)</h2>
+                            <p class="lead fs-6">A Kisan Vikas Patra bought in October–December 2026 doubles in 115 months (9 years 7 months).</p>
+                            <div class="table-responsive">
+                                <table class="table table-sm lead fs-6 align-middle">
+                                    <thead><tr><th scope="col">Deposit</th><th scope="col">Value after 115 months</th><th scope="col">Interest earned</th></tr></thead>
+                                    <tbody><tr><th scope="row" class="text-nowrap">₹10,000</th><td><b>₹20,000</b></td><td>₹10,000</td></tr><tr><th scope="row" class="text-nowrap">₹50,000</th><td><b>₹1,00,000</b></td><td>₹50,000</td></tr><tr><th scope="row" class="text-nowrap">₹1 lakh</th><td><b>₹2,00,000</b></td><td>₹1,00,000</td></tr><tr><th scope="row" class="text-nowrap">₹5 lakh</th><td><b>₹10,00,000</b></td><td>₹5,00,000</td></tr><tr><th scope="row" class="text-nowrap">₹10 lakh</th><td><b>₹20,00,000</b></td><td>₹10,00,000</td></tr></tbody>
+                                </table>
+                            </div>
+                            <p class="small text-muted mb-0">Interest is compounded yearly at 7.5% and paid only at maturity. Example: a certificate bought on 1 December 2026 matures on 1 July 2036. The rate and period are fixed on the day you buy; later rate changes do not affect your certificate.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-12">
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5"><h2 class="h3 my-3">Kisan Vikas Patra rules</h2><ul class="lead fs-6 mb-2"><li><b>Amount:</b> minimum ₹1,000, in multiples of ₹100. No maximum.</li><li><b>PAN</b> is needed for deposits above ₹50,000. Above ₹10 lakh you must also show proof of the source of income (salary slip, bank statement, ITR and so on).</li><li><b>Who can buy:</b> a resident adult, singly or jointly (up to 3 adults), or a guardian for a minor.</li><li><b>Early encashment:</b> allowed after 2 years 6 months from the date of issue (earlier only on the holder's death or a court order), at a lower value than maturity.</li><li><b>No Section 80C</b> deduction on the deposit.</li><li><b>Tax:</b> the interest is taxable at your slab. You can declare it every year as it accrues, or all of it in the year of maturity. No TDS is deducted.</li><li><b>Transfer and loans:</b> a certificate can be transferred to another person or post office in specified cases, and can be pledged as security for a loan.</li></ul><p class="small text-muted mb-0">Sold at post offices and designated banks. Check the latest rules with India Post before you buy.</p></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /apykvp-deep:kvp -->
     <section id="intro">
         <div class="container">
             <div class="row">
@@ -638,17 +731,16 @@
                         maximum limit. This makes it suitable for both small and large investors.</p>
                     <h3 class="h5 mb-3"> Tax Benefits</h3>
                     <p class="lead fs-6">Investments made in KVP are <strong>not eligible for tax deductions under
-                            Section 80C</strong> of the <strong>Income Tax Act</strong>. However, the interest earned is
-                        taxable, making it a tax-efficient investment option.</p>
+                            Section 80C</strong> of the <strong>Income Tax Act</strong>, and the interest earned is
+                        taxable at your slab rate.</p>
                 </div>
             </div>
             <div class="row">
                 <div class="col-12">
                     <!-- <h2 class="h4 mb-3">Tax Benifits from your KVP / Kisan Vikas Patra</h2> -->
                     <p class="lead fs-6">KVP / Kisan Vikas Patra scheme don't have any benefit of exemption for the
-                        Income Tax for <strong>Hindu Undivided family (HUF)</strong>. Return amount is taxable but
-                        exemption available from TDS / Tax Deducted at Source after the maturity period on the amount of
-                        return. Only here you can get good interest rate instaed of <strong>Fixed Deposit (FD)</strong>
+                        Income Tax for <strong>Hindu Undivided family (HUF)</strong>. Return amount is taxable, although
+                        no TDS / Tax Deducted at Source is cut from it. Only here you can get good interest rate instaed of <strong>Fixed Deposit (FD)</strong>
                         / <strong>Recurring Deposit (RD)</strong> or from <strong>Savings Acoount (SB)</strong>.</p>
                 </div>
             </div>
@@ -840,10 +932,9 @@
                         By using a KVP investment calculator, investors can determine the impact of different interest
                         rates on their investment returns.</p>
                     <hr class="my-4">
-                    <p class="lead fs-6"><strong>Taking Advantage of Tax Benefits: </strong>KVP offers tax benefits
-                        under Section 80C of the Income Tax Act, which allows investors to claim deductions on their
-                        investments. By using a KVP investment calculator, investors can ensure that they take full
-                        advantage of these tax benefits.</p>
+                    <p class="lead fs-6"><strong>Planning for Tax: </strong>KVP gives no Section 80C deduction and its
+                        interest is taxable. Knowing the interest in advance helps you plan the tax; if you want 80C, compare
+                        with <a href="/national-savings-certificate-nsc-calculator">NSC</a>.</p>
                 </div>
             </div>
         </div>
@@ -964,6 +1055,38 @@
             </div>
         </div>
     </section>
+<!-- apykvp-deep:cmp -->
+    <section class="my-5" id="kvp-vs-nsc-td-fd">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="h3 my-4">KVP vs NSC vs Post Office TD vs bank FD</h2>
+                    <p class="lead fs-6">Four fixed-return options for a lump sum. Rates for October–December 2026.</p>
+                    <div class="table-responsive">
+                        <table class="table table-sm lead fs-6 align-middle">
+                            <thead><tr><th scope="col"></th><th scope="col">KVP</th><th scope="col">NSC</th><th scope="col">Post Office TD (5 years)</th><th scope="col">Bank FD</th></tr></thead>
+                            <tbody>
+                                <tr><th scope="row">Interest</th><td>7.5%, compounded yearly</td><td>7.7%, compounded yearly</td><td>7.5%</td><td>Varies by bank — <a href="/bank-fd-calculator">compare banks</a></td></tr>
+                                <tr><th scope="row">Term</th><td>115 months (doubles)</td><td>5 years</td><td>5 years</td><td>7 days to 10 years</td></tr>
+                                <tr><th scope="row">₹1 lakh becomes</th><td>₹2,00,000 after 115 months</td><td>about ₹1,44,903 after 5 years</td><td>Interest paid out every year</td><td>Depends on rate and tenure</td></tr>
+                                <tr><th scope="row">Early exit</th><td>After 2 years 6 months</td><td>Only on death or court order</td><td>After 6 months, at lower interest</td><td>Usually anytime, with a penalty</td></tr>
+                                <tr><th scope="row">Section 80C</th><td>No</td><td>Yes (old tax regime)</td><td>Yes (old tax regime)</td><td>Only the 5-year tax-saver FD</td></tr>
+                                <tr><th scope="row">Interest taxed</th><td>Yes, at your slab</td><td>Yes, at your slab</td><td>Yes, at your slab</td><td>Yes; TDS above the yearly limit</td></tr>
+                                <tr><th scope="row">Safety</th><td colspan="3">Backed by the Government of India</td><td>Insured up to ₹5 lakh per bank (DICGC)</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <ul class="lead fs-6">
+                        <li><b>You want 80C under the old regime:</b> pick <a href="/national-savings-certificate-nsc-calculator">NSC</a> or the 5-year <a href="/post-office-time-deposit-td-calculator">Post Office TD</a>; KVP gives no deduction.</li>
+                        <li><b>You may need the money in 3 or 4 years:</b> KVP can be encashed after 2 years 6 months, while NSC is locked for 5 years.</li>
+                        <li><b>You want yearly income:</b> the Post Office TD pays interest every year; KVP and NSC pay everything at the end.</li>
+                        <li><b>You want to pick any tenure:</b> a <a href="/fixed-deposit-fd-calculator">bank FD</a> is the most flexible; keep each bank under the ₹5 lakh insurance cover.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /apykvp-deep:cmp -->
     <section id="conclusion">
         <div class="container">
             <div class="row">
@@ -1025,9 +1148,7 @@
                         citizen of India. KVP cannot be purchase by a minor. However, an individual above the age of 18
                         years can purchase KVP certificates on behalf of a minor.</p> -->
                     <h3 class="fs-6">Kisan Vikas Patra double in how many months?</h3>
-                    <p class="lead fs-6">9 years and few months / <strong>115 months : </strong> Kisan Vikas Patra
-                        doubles the single-time investment in a period of 9-10 years. Like, if you invest KVP for
-                        ₹10,000 will return the corpus of ₹20,000 after maturity.</p>
+                    <p class="lead fs-6"><strong>115 months (9 years 7 months)</strong> at the October–December 2026 rate of 7.5%. For example, ₹10,000 invested in KVP returns ₹20,000 at maturity.</p>
                     <p>What happens to KVP after death?</p>
                     <p class="lead fs-6">Nomination - The purchaser of the certificate, single or joint holder can
                         nominate any person who in the event of the death of the certificate holder shall be entitled to
@@ -1040,17 +1161,24 @@
                         offers a guaranteed return on investment.</p>
 
                     <p>What is the minimum and maximum investment amount for KVP?</p>
-                    <p class="lead fs-6">There is no minimum investment amount for KVP, making it accessible to all.
-                        However, there is no maximum limit on the investment amount, allowing you to invest according to
-                        your financial goals.</p>
+                    <p class="lead fs-6">The minimum is ₹1,000, in multiples of ₹100. There is no maximum limit, but PAN is
+                        needed above ₹50,000 and proof of income source above ₹10 lakh.</p>
 
                     <p>Are the interest rates for KVP fixed?</p>
-                    <p class="lead fs-6">No, the interest rates for Kisan Vikas Patra can change, and it's essential
-                        to stay updated on the latest rates before investing.</p>
+                    <p class="lead fs-6">The rate for new certificates is reviewed every quarter, but the rate on the day
+                        you buy is fixed for your certificate until it matures.</p>
 
                     <p>Is the interest earned on KVP taxable?</p>
-                    <p class="lead fs-6">Yes, the interest amount earned from Kisan Vikas Patra is taxable. However, it
-                        remains a tax-efficient investment option for many individuals.</p>
+                    <p class="lead fs-6">Yes, at your slab rate. You can show it every year as it accrues or all at once
+                        in the year of maturity. No TDS is deducted, so include it in your return yourself.</p>
+<!-- apykvp-deep:faq -->
+                    <p>How much will ₹1 lakh become in Kisan Vikas Patra?</p>
+                    <p class="lead fs-6">₹2 lakh. At 7.5% a year (October–December 2026), a KVP doubles in 115 months, so ₹1 lakh becomes ₹2,00,000 and ₹5 lakh becomes ₹10,00,000.</p>
+                    <p>Is PAN required for Kisan Vikas Patra?</p>
+                    <p class="lead fs-6">Yes, for deposits above ₹50,000. For deposits above ₹10 lakh you also need to show proof of the source of the money, such as salary slips, bank statements or an ITR.</p>
+                    <p>Which is better, KVP or NSC?</p>
+                    <p class="lead fs-6">NSC pays more (7.7% vs 7.5%) and gives a Section 80C deduction under the old tax regime, but it is locked for 5 years. KVP gives no deduction but can be encashed after 2 years 6 months. Both are backed by the Government of India and the interest on both is taxable.</p>
+<!-- /apykvp-deep:faq -->
                 </div>
             </div>
             <div class="row">
@@ -1058,7 +1186,7 @@
                     <hr>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item lead fs-6 border-0 py-1 px-0">
-                            <time pubdate="pubdate" datetime="2023-10-27">Modified : Oct 27, 2023</time>
+                            <time pubdate="pubdate" datetime="2026-12-27">Modified : Dec 27, 2026</time>
                         </li>
                         <li class="list-group-item lead pt-0 px-0">
                             Author : <a href="https://anupammondal.in" title="Posts by Anupam Mondal"
@@ -1289,7 +1417,7 @@
             let r = parseFloat(document.getElementById("ssyroi").value).toFixed(2);
             let y = parseFloat(document.getElementById("dage").value).toFixed(2);
 
-            let a = parseInt(p * (Math.pow((1 + r / 100), y)));
+            let a = 2 * p; // KVP pays exactly double the deposit at maturity
             let ci = parseInt(a - p);
 
             let date = new Date().getFullYear();

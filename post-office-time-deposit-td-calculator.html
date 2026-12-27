@@ -46,7 +46,7 @@
             "https://nivesguru.in/post-office-monthly-income-scheme.svg"
           ],
           "datePublished": "2023-09-10T10:00:00+05:30",
-          "dateModified": "2023-11-30T05:50:00+05:30",
+          "dateModified": "2026-12-27T10:00:00+05:30",
           "author": {
             "@type": "Person",
             "name": "Anupam Mondal",
@@ -76,25 +76,76 @@
         }
     </script>
     <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": [{
-            "@type": "Question",
-            "name": "What is the minimum and maximum tenure for a Post Office Time Deposit?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The minimum tenure for a Post Office Time Deposit is 1 year, and the maximum tenure is 5 years."
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What is the minimum and maximum tenure for a Post Office Time Deposit?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The minimum tenure for a Post Office Time Deposit is 1 year, and the maximum tenure is 5 years."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can NRIs invest in the Post Office Time Deposit Scheme?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No, the Post Office Time Deposit scheme is available only to Indian citizens and not open to Non-Resident Indians (NRIs)."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is the interest earned on TD taxable?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, the interest earned on the Post Office Time Deposit is taxable as per the investor's income tax slab."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can I open a joint TD account with another person?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, you can open a joint TD account with another individual. Both account holders must fulfill the eligibility criteria and submit the required documents."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What happens if I fail to renew my TD account after maturity?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "If you fail to renew your TD account after maturity, it will be treated as a regular savings account with the applicable interest rate until you either renew or withdraw the amount."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How much interest will I get on ₹1 lakh in a Post Office TD?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "At October–December 2026 rates, ₹1 lakh earns ₹7,081 a year in a 1-year TD, ₹7,291 a year in a 3-year TD and ₹7,714 a year in a 5-year TD (₹38,570 over 5 years). The interest is paid once a year."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is the 5-year Post Office TD better than the shorter terms?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "It pays the most (7.5% against 6.9% for 1 year) and is the only TD that qualifies for Section 80C under the old tax regime. But you cannot close it in the first 6 months, and closing it early lowers the interest you get."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How is Post Office TD interest calculated?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The rate is compounded every quarter and paid once a year, so the yearly interest is deposit × [(1 + rate ÷ 4)^4 − 1]. At 7.5% that works out to about 7.71% a year."
+                }
             }
-          }, {
-            "@type": "Question",
-            "name": "Can NRIs invest in the Post Office Time Deposit Scheme?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, the Post Office Time Deposit scheme is available only to Indian citizens and not open to Non-Resident Indians (NRIs)."
-            }
-          }]
-        }
+        ]
+    }
     </script>
     <script type="application/ld+json">
         {
@@ -528,11 +579,11 @@
                                                 <label for="fd_roi" class="form-label">Rate of interest</label>
                                             </div>
                                             <div class="col">
-                                                <label class="form-label fw-bold float-end" id="age-disp">7.0</label>
+                                                <label class="form-label fw-bold float-end" id="age-disp">7.1</label>
                                             </div>
                                         </div>
                                         <input type="range" disabled class="form-range" min="6" max="8" step=".1"
-                                            value="7.0" id="fd_roi" onchange="dispROI()">
+                                            value="7.1" id="fd_roi" onchange="dispROI()">
                                         <div class="row">
                                             <span class="col">6</span>
                                             <span class="text-end col">8</span>
@@ -571,6 +622,34 @@
             </div>
         </div>
     </header>
+<!-- potdrd-deep:td-table -->
+    <section class="my-5" id="td-maturity">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow border-0 my-4">
+                        <div class="card-body px-4 px-md-5">
+                            <h2 class="h3 my-3">Post Office TD interest table (October–December 2026)</h2>
+                            <p class="lead fs-6">What ₹1 lakh, ₹5 lakh and ₹10 lakh earn in a 1, 2, 3 and 5-year Post Office Time Deposit at
+                                6.9%, 7%, 7.1% and 7.5%. The interest is paid to you every year and the deposit comes back at maturity.</p>
+                            <div class="table-responsive">
+                                <table class="table table-sm lead fs-6 align-middle">
+                                    <thead><tr><th scope="col">Deposit</th><th scope="col">Term (rate)</th><th scope="col">Interest each year</th><th scope="col" class="d-none d-sm-table-cell">Total interest</th>
+                                    <th scope="col" class="d-none d-sm-table-cell">Effective yearly rate</th><th scope="col" class="d-none d-sm-table-cell">Total received</th></tr></thead>
+                                    <tbody><tr><th scope="row" class="text-nowrap">₹1 lakh</th><td>1 year <span class="small text-muted text-nowrap">(6.9%)</span></td><td>₹7,081</td><td class="d-none d-sm-table-cell">₹7,081</td><td class="d-none d-sm-table-cell">7.08%</td><td class="d-none d-sm-table-cell">₹1,07,081</td></tr><tr><th scope="row" class="text-nowrap">₹1 lakh</th><td>2 years <span class="small text-muted text-nowrap">(7%)</span></td><td>₹7,186</td><td class="d-none d-sm-table-cell">₹14,372</td><td class="d-none d-sm-table-cell">7.19%</td><td class="d-none d-sm-table-cell">₹1,14,372</td></tr><tr><th scope="row" class="text-nowrap">₹1 lakh</th><td>3 years <span class="small text-muted text-nowrap">(7.1%)</span></td><td>₹7,291</td><td class="d-none d-sm-table-cell">₹21,873</td><td class="d-none d-sm-table-cell">7.29%</td><td class="d-none d-sm-table-cell">₹1,21,873</td></tr><tr><th scope="row" class="text-nowrap">₹1 lakh</th><td>5 years <span class="small text-muted text-nowrap">(7.5%)</span></td><td>₹7,714</td><td class="d-none d-sm-table-cell">₹38,570</td><td class="d-none d-sm-table-cell">7.71%</td><td class="d-none d-sm-table-cell">₹1,38,570</td></tr><tr><th scope="row" class="text-nowrap">₹5 lakh</th><td>1 year <span class="small text-muted text-nowrap">(6.9%)</span></td><td>₹35,403</td><td class="d-none d-sm-table-cell">₹35,403</td><td class="d-none d-sm-table-cell">7.08%</td><td class="d-none d-sm-table-cell">₹5,35,403</td></tr><tr><th scope="row" class="text-nowrap">₹5 lakh</th><td>2 years <span class="small text-muted text-nowrap">(7%)</span></td><td>₹35,930</td><td class="d-none d-sm-table-cell">₹71,860</td><td class="d-none d-sm-table-cell">7.19%</td><td class="d-none d-sm-table-cell">₹5,71,860</td></tr><tr><th scope="row" class="text-nowrap">₹5 lakh</th><td>3 years <span class="small text-muted text-nowrap">(7.1%)</span></td><td>₹36,456</td><td class="d-none d-sm-table-cell">₹1,09,368</td><td class="d-none d-sm-table-cell">7.29%</td><td class="d-none d-sm-table-cell">₹6,09,368</td></tr><tr><th scope="row" class="text-nowrap">₹5 lakh</th><td>5 years <span class="small text-muted text-nowrap">(7.5%)</span></td><td>₹38,568</td><td class="d-none d-sm-table-cell">₹1,92,840</td><td class="d-none d-sm-table-cell">7.71%</td><td class="d-none d-sm-table-cell">₹6,92,840</td></tr><tr><th scope="row" class="text-nowrap">₹10 lakh</th><td>1 year <span class="small text-muted text-nowrap">(6.9%)</span></td><td>₹70,806</td><td class="d-none d-sm-table-cell">₹70,806</td><td class="d-none d-sm-table-cell">7.08%</td><td class="d-none d-sm-table-cell">₹10,70,806</td></tr><tr><th scope="row" class="text-nowrap">₹10 lakh</th><td>2 years <span class="small text-muted text-nowrap">(7%)</span></td><td>₹71,859</td><td class="d-none d-sm-table-cell">₹1,43,718</td><td class="d-none d-sm-table-cell">7.19%</td><td class="d-none d-sm-table-cell">₹11,43,718</td></tr><tr><th scope="row" class="text-nowrap">₹10 lakh</th><td>3 years <span class="small text-muted text-nowrap">(7.1%)</span></td><td>₹72,913</td><td class="d-none d-sm-table-cell">₹2,18,739</td><td class="d-none d-sm-table-cell">7.29%</td><td class="d-none d-sm-table-cell">₹12,18,739</td></tr><tr><th scope="row" class="text-nowrap">₹10 lakh</th><td>5 years <span class="small text-muted text-nowrap">(7.5%)</span></td><td>₹77,136</td><td class="d-none d-sm-table-cell">₹3,85,680</td><td class="d-none d-sm-table-cell">7.71%</td><td class="d-none d-sm-table-cell">₹13,85,680</td></tr></tbody>
+                                </table>
+                            </div>
+                            <p class="small text-muted mb-0">How this is worked out: the TD rate is compounded every quarter but paid once a year, so the
+                                interest each year = deposit × [(1 + rate ÷ 4)<sup>4</sup> − 1], rounded to the rupee. Total interest = that yearly amount × the number
+                                of years, because each year's interest is paid out rather than added to the deposit. If you reinvest it (for example in an RD),
+                                you earn a little more. The rate is fixed for the whole term at the rate on the day you open the account.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /potdrd-deep:td-table -->
     <section class="mt-5" id="intro">
         <div class="container">
             <div class="row">
@@ -857,6 +936,58 @@
             </div>
         </div>
     </section>
+<!-- potdrd-deep:td-rules -->
+    <section class="mt-5" id="td-rules">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="h4 mb-3">Post Office TD rules at a glance</h2>
+                    <ul class="lead fs-6">
+                        <li><b>Deposit:</b> at least ₹1,000, then in multiples of ₹100. There is no maximum.</li>
+                        <li><b>Account:</b> single, or joint with up to 3 adults. A guardian can open one for a minor.</li>
+                        <li><b>Terms and rates (October–December 2026):</b> 1 year 6.9%, 2 years 7%, 3 years 7.1%, 5 years 7.5%.</li>
+                        <li><b>Interest:</b> paid once a year. You can have it credited automatically to your Post Office savings account, or use it to fund a <a href="/post-office-rd-calculator">Post Office RD</a>.</li>
+                        <li><b>Tax saving:</b> only the 5-year TD qualifies for Section 80C (up to ₹1.5 lakh a year), and only under the old tax regime.</li>
+                        <li><b>Closing early:</b> not allowed in the first 6 months. Between 6 and 12 months you get only the Post Office savings account rate.
+                            After 1 year, interest is paid at a reduced rate, lower than your TD rate. Check the exact deduction at the post office before you close.</li>
+                        <li><b>Tax on interest:</b> the interest is taxable at your slab rate every year, and TDS can apply when it crosses the yearly limit.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /potdrd-deep:td-rules -->
+<!-- potdrd-deep:td-compare -->
+    <section class="mt-5" id="td-vs-fd-mis-nsc">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="h4 mb-3">Post Office TD vs bank FD vs MIS vs NSC</h2>
+                    <p class="lead fs-6">Four safe places for a lump sum. They differ in how the interest reaches you and how it is taxed.</p>
+                    <div class="table-responsive">
+                        <table class="table table-sm lead fs-6 align-middle">
+                            <thead><tr><th scope="col"></th><th scope="col">Post Office TD</th><th scope="col">Bank FD</th><th scope="col">Post Office MIS</th><th scope="col">NSC</th></tr></thead>
+                            <tbody>
+                                <tr><th scope="row">Interest (October–December 2026)</th><td>6.9–7.5%</td><td>Varies by bank — <a href="/bank-fd-calculator">compare banks</a></td><td>7.4%</td><td>7.7%</td></tr>
+                                <tr><th scope="row">Term</th><td>1, 2, 3 or 5 years</td><td>7 days to 10 years</td><td>5 years</td><td>5 years</td></tr>
+                                <tr><th scope="row">Interest paid</th><td>Every year</td><td>Monthly, quarterly or at maturity</td><td>Every month</td><td>At maturity (added back each year)</td></tr>
+                                <tr><th scope="row">Limit</th><td>No maximum</td><td>No maximum</td><td>₹9 lakh single, ₹15 lakh joint</td><td>No maximum</td></tr>
+                                <tr><th scope="row">Section 80C (old regime)</th><td>5-year TD only</td><td>5-year tax-saver FD only</td><td>No</td><td>Yes</td></tr>
+                                <tr><th scope="row">Safety</th><td>Government of India</td><td>Insured up to ₹5 lakh per bank (DICGC)</td><td>Government of India</td><td>Government of India</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <ul class="lead fs-6">
+                        <li><b>You want yearly income and a short term:</b> a 1 to 3-year TD.</li>
+                        <li><b>You want monthly income:</b> <a href="/post-office-monthly-income-scheme-calculator">Post Office MIS</a>.</li>
+                        <li><b>You want to save tax and don't need the interest now:</b> a 5-year TD or <a href="/national-savings-certificate-nsc-calculator">NSC</a>.</li>
+                        <li><b>You want any tenure, or a bank that pays more:</b> a <a href="/bank-fd-calculator">bank FD</a>; check the <a href="/fixed-deposit-fd-calculator">FD calculator</a>.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /potdrd-deep:td-compare -->
     <section class="mt-5" id="open">
         <div class="container">
             <div class="row">
@@ -1037,6 +1168,14 @@
                     <p class="lead fs-6">If you fail to renew your TD account after maturity, it will be treated as a
                         regular savings account with the applicable interest rate until you either renew or withdraw the
                         amount.</p>
+<!-- potdrd-deep:faq -->
+                    <p>How much interest will I get on ₹1 lakh in a Post Office TD?</p>
+                    <p class="lead fs-6">At October–December 2026 rates, ₹1 lakh earns ₹7,081 a year in a 1-year TD, ₹7,291 a year in a 3-year TD and ₹7,714 a year in a 5-year TD (₹38,570 over 5 years). The interest is paid once a year.</p>
+                    <p>Is the 5-year Post Office TD better than the shorter terms?</p>
+                    <p class="lead fs-6">It pays the most (7.5% against 6.9% for 1 year) and is the only TD that qualifies for Section 80C under the old tax regime. But you cannot close it in the first 6 months, and closing it early lowers the interest you get.</p>
+                    <p>How is Post Office TD interest calculated?</p>
+                    <p class="lead fs-6">The rate is compounded every quarter and paid once a year, so the yearly interest is deposit × [(1 + rate ÷ 4)^4 − 1]. At 7.5% that works out to about 7.71% a year.</p>
+<!-- /potdrd-deep:faq -->
                 </div>
             </div>
             <div class="row">
@@ -1044,7 +1183,7 @@
                     <hr>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item lead fs-6 border-0 py-1 px-0">
-                            <time pubdate="pubdate" datetime="2023-10-04">Modified : Oct 04, 2023</time>
+                            <time pubdate="pubdate" datetime="2026-12-27">Modified : Dec 27, 2026</time>
                         </li>
                         <li class="list-group-item lead pt-0 px-0">
                             Author : <a href="https://anupammondal.in" title="Posts by Anupam Mondal"
@@ -1409,99 +1548,34 @@
             document.getElementById("age-disp").innerHTML = aged;
         }
 
+        /* potdrd-deep:js */
+        var TD_RATES = {"1": 6.9, "2": 7.0, "3": 7.1, "5": 7.5}; // from the rate-check line above; there is no 4-year TD
+        function tdRate(n) { return TD_RATES[n] || TD_RATES[5]; }
         function dispTime() {
-            let invdisp = document.getElementById("fd_idur").value;
-            document.getElementById("dur-disp").innerHTML = invdisp;
-
-            if (invdisp == 1) {
-                document.getElementById("age-disp").innerHTML = 6.9;
-            } else if (invdisp == 2) {
-                document.getElementById("age-disp").innerHTML = 7.0;
-            } else if (invdisp == 3) {
-                document.getElementById("age-disp").innerHTML = 7.0;
-            } else {
-                document.getElementById("age-disp").innerHTML = 7.5;
-            }
+            var el = document.getElementById("fd_idur");
+            if (el.value == 4) el.value = 5;
+            document.getElementById("dur-disp").innerHTML = el.value;
+            document.getElementById("fd_roi").value = tdRate(+el.value);
+            document.getElementById("age-disp").innerHTML = tdRate(+el.value);
         }
 
         function fdCalc() {
-            let fdtoti = 0;
-            let totint = 0;
-            let mamnt = 0;
-
-            let fdidur = document.getElementById("fd_idur").value;
-
-            if (fdidur <= 1) {
-                fdtoti = document.getElementById("fd_toti").value;
-                let fdroi = document.getElementById("fd_roi").value;
-                let fdidur = document.getElementById("fd_idur").value;
-                let toti = (Math.pow(1 + (6.8 / 400), (4 * 1)));
-                let toti1 = (fdtoti * toti);
-                mamnt = (parseInt(toti1));
-                totint = parseInt(toti1 - fdtoti);
-                console.log(mamnt, toti, toti1);
-            } else if (fdidur <= 2) {
-                fdtoti = document.getElementById("fd_toti").value;
-                let fdroi = document.getElementById("fd_roi").value;
-                let fdidur = document.getElementById("fd_idur").value;
-                let toti = (Math.pow(1 + (6.9 / 400), (4 * 2)));
-                let toti1 = (fdtoti * toti);
-                mamnt = (parseInt(toti1));
-                totint = parseInt(toti1 - fdtoti);
-                console.log(mamnt, toti, toti1);
-            } else if (fdidur <= 3) {
-                fdtoti = document.getElementById("fd_toti").value;
-                let fdroi = document.getElementById("fd_roi").value;
-                let fdidur = document.getElementById("fd_idur").value;
-                let toti = (Math.pow(1 + (7 / 400), (4 * 3)));
-                let toti1 = (fdtoti * toti);
-                mamnt = (parseInt(toti1));
-                totint = parseInt(toti1 - fdtoti);
-                console.log(mamnt, toti, toti1);
-            } else {
-                fdtoti = document.getElementById("fd_toti").value;
-                let fdroi = document.getElementById("fd_roi").value;
-                let fdidur = document.getElementById("fd_idur").value;
-                let toti = (Math.pow(1 + (6.6 / 400), (20)));
-                let toti1 = (fdtoti * toti);
-                mamnt = (parseInt(toti1));
-                totint = parseInt(toti1 - fdtoti);
-                console.log(mamnt, toti, toti1);
-            }
-
-            // function dispAnut() {
-            //     let anutdisp = document.getElementById("xtinv").value;
-            // }
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + fdtoti + "</td></tr><tr><td>Total Interest</td><th class='text-end'>" + totint + "</td</tr><tr><td>Maturity Value</td><th class='text-end'>" + mamnt + "</td></tr></tbody>";
+            dispTime();
+            var fdtoti = +document.getElementById("fd_toti").value, n = +document.getElementById("fd_idur").value, r = tdRate(n);
+            // Compounded quarterly, paid out once a year (India Post method)
+            var yearly = Math.round(fdtoti * (Math.pow(1 + r / 400, 4) - 1)), totint = yearly * n, mamnt = fdtoti + totint;
+            function f(x) { return '₹' + Math.round(x).toLocaleString('en-IN'); }
+            var tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + f(fdtoti) + "</th></tr><tr><td>Interest each year (" + r + "%)</td><th class='text-end'>" + f(yearly) +
+                "</th></tr><tr><td>Total Interest (" + n + (n > 1 ? " years" : " year") + ")</td><th class='text-end'>" + f(totint) + "</th></tr><tr><td>Total received</td><th class='text-end'>" + f(mamnt) + "</th></tr></tbody>";
             document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [fdtoti, totint];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
+            if (window.tdChart) window.tdChart.destroy();
+            window.tdChart = new Chart("myChart", {
                 type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
+                data: { labels: ["Total Investment", "Total Interest"], datasets: [{ backgroundColor: ["#03a9f4", "#f50057"], data: [fdtoti, totint] }] },
+                options: { legend: { display: true }, title: { display: true } }
             });
-            // Pie Chart 
         }
+        /* /potdrd-deep:js */
     </script>
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>

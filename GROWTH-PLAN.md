@@ -196,6 +196,10 @@ Publish **2 new calculators per week** using the same template as the new pages 
 - [x] English SGB (`sgb_deep.py`): redemption call-out, redeem-year table, gain-by-price table, FAQs; text about new issues rewritten (none since Feb 2024); online-discount tick box now subtracts ₹50 from the price entered.
 - [x] PNB/BoB/BoI/Union FD, RD and savings pages (`bank_deep.py`, uses `sbi_deep.py` helpers): live calculators, rate-range tables, generic rules, FAQs; RD 'total investment' bug fixed (was monthly × 12 regardless of years).
 - [x] Hindi SBI FD/RD/savings and PNB RD (`bank_deep_hi.py` via `rc_bank.py`): rate-range tables, rules, tax/TDS, DICGC, Post Office comparison, FAQs. `retire_banks.py` keeps the compare note when body links also use `ng-compare`.
+- [x] Post Office TD/RD (`po_td_rd_deep.py`): interest and maturity tables from the rate-check lines, rules, comparisons, FAQs; TD calculator now uses current rates and the yearly-payout method.
+- [x] APY/KVP (`apy_kvp_deep.py`): APY contribution table read from the page's own PFRDA chart, rules, FAQs, taxpayer-rule fixes; KVP doubling table, comparison, wrong 80C claim removed, calculator tenure fixed (115 months).
+- [x] Hindi/Bengali MIS (`p_mis_hi.py`, `p_mis_bn.py`, `mis_rates.py`): payout table ₹1–15 lakh, deposit tool, comparison, couple example, FAQs.
+- [x] SBI savings garbled FAQ rewritten; MSSC FAQ data synced (scheme closed since 31 March 2025 on all languages).
 - [ ] Owner: check every number on `bank-balance-check` against the banks' own sites.
 - [x] Redirects for the two 404s Google reported: `/fd-calculator` and `/sukanya-samriddhi-`.
 - [x] Sitemap resubmitted (owner, 26 Dec): read the same day, 451 pages.
