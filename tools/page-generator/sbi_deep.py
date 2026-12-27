@@ -88,7 +88,7 @@ FD = section('sbi-fd-guide', card('SBI FD maturity on ₹1 lakh at different rat
     + '<h2 class="h3 mt-4">SBI FD or Post Office Time Deposit?</h2>'
     + f'<p class="lead fs-6">The Post Office 5-year Time Deposit pays {TD5:g}% this quarter, is backed by the Government of India with no ₹5 lakh cap, and also qualifies for 80C. '
       'An SBI FD gives any tenure, monthly payout and easy online opening on YONO. Compare: <a href="/post-office-time-deposit-td-calculator">Post Office TD calculator</a> · '
-      '<a href="/bank-fd-calculator#sbi">SBI vs 10 other banks</a> · <a href="/senior-citizens-savings-scheme-scss-calculator">SCSS for 60+</a>.</p>'
+      '<a class="ng-compare" href="/bank-fd-calculator#sbi">SBI vs 10 other banks</a> · <a href="/senior-citizens-savings-scheme-scss-calculator">SCSS for 60+</a>.</p>'
     + '<h2 class="h3 mt-4">SBI FD questions</h2>\n' + faq_html(FD_Q))
 
 # ---------------- RD
@@ -114,7 +114,7 @@ RD = section('sbi-rd-guide', card('SBI RD maturity on ₹5,000 a month at differ
         tax, safe])
     + '<h2 class="h3 mt-4">SBI RD or Post Office RD?</h2>'
     + '<p class="lead fs-6">The Post Office RD is fixed at 5 years and backed by the Government of India; an SBI RD lets you choose 1 to 10 years and gives senior citizens a higher rate. '
-      'Compare: <a href="/post-office-rd-calculator">Post Office RD calculator</a> · <a href="/bank-rd-calculator#sbi">SBI vs 10 other banks</a> · <a href="/sbi-fd-calculator">SBI FD calculator</a>.</p>'
+      'Compare: <a href="/post-office-rd-calculator">Post Office RD calculator</a> · <a class="ng-compare" href="/bank-rd-calculator#sbi">SBI vs 10 other banks</a> · <a href="/sbi-fd-calculator">SBI FD calculator</a>.</p>'
     + '<h2 class="h3 mt-4">SBI RD questions</h2>\n' + faq_html(RD_Q))
 
 # ---------------- Savings
@@ -137,7 +137,7 @@ SB = section('sbi-sb-guide', card('Yearly interest on an SBI savings balance', t
         '<b>Tax:</b> savings interest is taxable; under the old regime 80TTA covers up to ₹10,000 a year (80TTB up to ₹50,000 for 60+).',
         safe])
     + '<p class="lead fs-6">Next: <a href="/sbi-fd-calculator">SBI FD calculator</a> · <a href="/sbi-rd-calculator">SBI RD calculator</a> · '
-      '<a href="/bank-savings-interest-calculator#sbi">SBI vs 10 other banks</a> · <a href="/money-hub">Family Money Hub (emergency fund and goals)</a>.</p>')
+      '<a class="ng-compare" href="/bank-savings-interest-calculator#sbi">SBI vs 10 other banks</a> · <a href="/money-hub">Family Money Hub (emergency fund and goals)</a>.</p>')
 
 PAGES = {
     'sbi-fd-calculator.html': dict(block=FD, faq=FD_Q, calc='fdCalc', ids=('fd_toti', 'fd_roi', 'fd_idur'),

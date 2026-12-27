@@ -48,7 +48,7 @@ s = s[:m.end()] + new + s[m.end():]; wr('src/llms.njk', s)
 
 # assets/js/theme.js search entries
 s = rd('assets/js/theme.js')
-s = re.sub(r"        \['[^']*', '(?:wishes|[a-z0-9-]+-wishes)', 'Wishes', '[^']*'\],\n", '', s)
+s = re.sub(r"        \['(?:[^'\\]|\\.)*', '(?:wishes|[a-z0-9-]+-wishes)', 'Wishes', '[^']*'\],\n", '', s)
 KW = {  # extra search words people type (Hindi/Bengali names in Latin letters)
     'birthday-wishes': 'happy birthday bday janmdin mubarak shubho jonmodin hbd', 'anniversary-wishes': 'happy anniversary wedding marriage salgirah bibaho barshiki work anniversary',
     'pongal-wishes': 'thai pongal bhogi mattu pongal tamil harvest', 'valentines-day-wishes': 'valentine 14 february love propose day',

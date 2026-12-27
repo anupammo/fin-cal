@@ -26,8 +26,11 @@ for f in sorted(glob.glob('*.html') + glob.glob('hi/*.html') + glob.glob('bn/*.h
             if m:
                 h = h[:m.end()] + f'\n{m.group(1)}<li><a class="dropdown-item" href="{s}">{n} {WORD[lang]}</a></li>' + h[m.end():]; bump('menu')
         after = s
+    # an older guard let this paragraph pile up on every run; keep one copy
+    h = re.sub(r'(\n[ \t]*<p><b>(?:Other bank FD calculators|दूसरे बैंकों के FD कैलकुलेटर|অন্য ব্যাংকের FD ক্যালকুলেটর):</b>[^\n]*</p>)(?:\n[ \t]*<p><b>[^<]*FD[^<]*:</b>[^\n]*</p>)+', r'\1', h)
     base = os.path.basename(f)[:-5]
-    if base.replace('-fd-calculator', '') in OLD and 'hdfc-fd-calculator"' not in re.sub(r'<li><a class="dropdown-item"[^\n]*', '', h):
+    body = re.sub(r'<li><a class="dropdown-item"[^\n]*', '', h)
+    if base.replace('-fd-calculator', '') in OLD and 'hdfc-fd-calculator"' not in body and 'bank-fd-calculator#hdfc' not in body:
         links = ' · '.join(f'<a href="{pre}{k}-fd-calculator">{n} FD</a>' for k, n in BANKS)
         if lang == 'en':
             m = re.search(r'\n(\s*)<h2 class="h4 mb-3">Free [A-Z ]*FD Calculator Conclusion:</h2>', h)
@@ -37,7 +40,7 @@ for f in sorted(glob.glob('*.html') + glob.glob('hi/*.html') + glob.glob('bn/*.h
             m = re.search(r'(<h2>(ये कैलकुलेटर भी काम आएँगे|এই ক্যালকুলেটরগুলোও কাজে লাগবে)</h2>\s*<p>)(.*?)(</p>)', h, re.S)
             if m:
                 h = h[:m.start(4)] + ' · ' + links + h[m.start(4):]; bump('related')
-    if f == 'index.html' and 'stretched-link" href="hdfc-fd-calculator"' not in h:
+    if f == 'index.html' and 'stretched-link" href="hdfc-fd-calculator"' not in h and 'stretched-link" href="/bank-fd-calculator#hdfc"' not in h:
         anchor = '            <h2 class="h4 mb-3">New &amp; updated for FY 2026-27</h2>\n            <div class="row g-3">\n'
         card = '''                <div class="col-lg-3 col-md-4 col-6">
                     <div class="card shadow-sm h-100 p-3 border-0">

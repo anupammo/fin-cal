@@ -22,7 +22,7 @@ for f in sorted(glob.glob('*.html') + glob.glob('hi/*.html') + glob.glob('bn/*.h
     base = os.path.basename(f)[:-5]
     if base in [b + '-calculator' if b == 'sb' else b + '-sb-calculator' for b in OLD]:
         body = re.sub(r'<li><a class="dropdown-item"[^\n]*', '', h)
-        if f'{pre}hdfc-sb-calculator"' not in body:
+        if f'{pre}hdfc-sb-calculator"' not in body and 'bank-savings-interest-calculator#hdfc' not in body:
             links = ' · '.join(f'<a href="{pre}{k}-sb-calculator">{n} savings</a>' for k, n in BANKS)
             if lang == 'en':
                 m = re.search(r'\n(\s*)<h2 class="h4 my-3">Free [A-Za-z ]*SB Calculator Conclusion:', h)
