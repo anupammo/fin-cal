@@ -44,7 +44,7 @@
   "applicationCategory": "FinanceApplication",
   "operatingSystem": "Any",
   "inLanguage": "bn-IN",
-  "description": "পোস্ট অফিস টাইম ডিপোজিট (TD) ক্যালকুলেটর: টাকা আর মেয়াদ বাছুন, দেখুন প্রতি বছর কত সুদ পাবেন, আসল বার্ষিক আয় আর সুদ আবার রাখলে মোট কত হবে। অক্টোবর–ডিসেম্বর 2026-এর হার।",
+  "description": "পোস্ট অফিস টাইম ডিপোজিট (TD) ক্যালকুলেটর: টাকা আর মেয়াদ বাছুন, দেখুন প্রতি বছর কত সুদ পাবেন। ₹1, 5 আর 10 লাখের সুদের তালিকা, নিয়ম, আর TD বনাম ব্যাংক FD, MIS, NSC। অক্টোবর–ডিসেম্বর 2026-এর হার।",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -67,7 +67,7 @@
     "https://nivesguru.in/res/meta/post-office-time-deposit-calculator.png"
   ],
   "datePublished": "2023-09-10T10:00:00+05:30",
-  "dateModified": "2026-12-12T10:00:00+05:30",
+  "dateModified": "2026-12-28T10:00:00+05:30",
   "author": {
     "@type": "Person",
     "name": "অনুপম মণ্ডল",
@@ -110,10 +110,26 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "পোস্ট অফিসের 5 বছরের TD-তে কত সুদ?",
+      "name": "পোস্ট অফিস TD-তে ₹1 লাখে কত সুদ পাব?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "অক্টোবর–ডিসেম্বর 2026-এ বছরে 7.5%। ত্রৈমাসিক চক্রবৃদ্ধিতে আসল আয় 7.71% — ₹1 লাখে প্রতি বছর ₹7,714।"
+        "text": "অক্টোবর–ডিসেম্বর 2026-এর হারে ₹1 লাখের 1 বছরের TD-তে ₹7,081, 3 বছরের TD-তে প্রতি বছর ₹7,291 আর 5 বছরের TD-তে প্রতি বছর ₹7,714 সুদ পাবেন (5 বছরে মোট ₹38,570)। সুদ বছরে একবার দেওয়া হয়।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "5 বছরের TD কি ছোট মেয়াদের চেয়ে ভালো?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "এর হার সবচেয়ে বেশি (7.5%, যেখানে 1 বছরে 6.9%) আর শুধু এই TD-তেই পুরনো কর ব্যবস্থায় 80C ছাড় মেলে। তবে প্রথম 6 মাস ভাঙানো যায় না, আর মাঝপথে ভাঙালে সুদ কমে যায়। টাকা তাড়াতাড়ি লাগতে পারে মনে হলে ছোট মেয়াদ বাছুন।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "পোস্ট অফিস TD-র সুদ কীভাবে হিসেব হয়?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "হার প্রতি তিন মাসে যোগ হয় আর সুদ বছরে একবার দেওয়া হয়, তাই প্রতি বছরের সুদ = জমা × [(1 + হার ÷ 4)^4 − 1]। 7.5% হারে এটা বছরে প্রায় 7.71% দাঁড়ায়।"
       }
     },
     {
@@ -121,7 +137,7 @@
       "name": "পোস্ট অফিস TD ভালো না ব্যাংক FD?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "TD-তে পুরো টাকার সরকারি গ্যারান্টি, আর হার প্রায়ই বড় ব্যাংকের সমান বা বেশি। ব্যাংক FD-তে মেয়াদ বাছার স্বাধীনতা বেশি, প্রবীণ নাগরিকেরা বাড়তি সুদও পান।"
+        "text": "TD-তে পুরো টাকার সরকারি গ্যারান্টি। ব্যাংক FD-র হার ব্যাংক অনুযায়ী আলাদা, মেয়াদ বাছার স্বাধীনতা বেশি, প্রবীণ নাগরিকেরা প্রায়ই একটু বেশি সুদ পান; তবে ব্যাংকে বিমা শুধু ₹5 লাখ পর্যন্ত। নিজের ব্যাংকের হারের সঙ্গে মিলিয়ে বাছুন।"
       }
     },
     {
@@ -154,7 +170,7 @@
     <!-- Primary Meta Tags -->
     <title>পোস্ট অফিস TD ক্যালকুলেটর 2026: 1, 2, 3, 5 বছরের FD-তে সুদ | Nivesguru</title>
     <meta name="title" content="পোস্ট অফিস TD ক্যালকুলেটর 2026: 1, 2, 3, 5 বছরের FD-তে সুদ | Nivesguru">
-    <meta name="description" content="পোস্ট অফিস টাইম ডিপোজিট (TD) ক্যালকুলেটর: টাকা আর মেয়াদ বাছুন, দেখুন প্রতি বছর কত সুদ পাবেন, আসল বার্ষিক আয় আর সুদ আবার রাখলে মোট কত হবে। অক্টোবর–ডিসেম্বর 2026-এর হার।">
+    <meta name="description" content="পোস্ট অফিস টাইম ডিপোজিট (TD) ক্যালকুলেটর: টাকা আর মেয়াদ বাছুন, দেখুন প্রতি বছর কত সুদ পাবেন। ₹1, 5 আর 10 লাখের সুদের তালিকা, নিয়ম, আর TD বনাম ব্যাংক FD, MIS, NSC। অক্টোবর–ডিসেম্বর 2026-এর হার।">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
@@ -162,7 +178,7 @@
     <meta property="og:locale" content="bn_IN">
     <meta property="og:url" content="https://nivesguru.in/bn/post-office-time-deposit-td-calculator">
     <meta property="og:title" content="পোস্ট অফিস TD ক্যালকুলেটর 2026: 1, 2, 3, 5 বছরের FD-তে সুদ | Nivesguru">
-    <meta property="og:description" content="পোস্ট অফিস টাইম ডিপোজিট (TD) ক্যালকুলেটর: টাকা আর মেয়াদ বাছুন, দেখুন প্রতি বছর কত সুদ পাবেন, আসল বার্ষিক আয় আর সুদ আবার রাখলে মোট কত হবে। অক্টোবর–ডিসেম্বর 2026-এর হার।">
+    <meta property="og:description" content="পোস্ট অফিস টাইম ডিপোজিট (TD) ক্যালকুলেটর: টাকা আর মেয়াদ বাছুন, দেখুন প্রতি বছর কত সুদ পাবেন। ₹1, 5 আর 10 লাখের সুদের তালিকা, নিয়ম, আর TD বনাম ব্যাংক FD, MIS, NSC। অক্টোবর–ডিসেম্বর 2026-এর হার।">
     <meta property="og:image" content="https://nivesguru.in/res/meta/post-office-time-deposit-calculator.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -170,9 +186,9 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@Nivesguru">
     <meta name="twitter:title" content="পোস্ট অফিস TD ক্যালকুলেটর 2026: 1, 2, 3, 5 বছরের FD-তে সুদ | Nivesguru">
-    <meta name="twitter:description" content="পোস্ট অফিস টাইম ডিপোজিট (TD) ক্যালকুলেটর: টাকা আর মেয়াদ বাছুন, দেখুন প্রতি বছর কত সুদ পাবেন, আসল বার্ষিক আয় আর সুদ আবার রাখলে মোট কত হবে। অক্টোবর–ডিসেম্বর 2026-এর হার।">
+    <meta name="twitter:description" content="পোস্ট অফিস টাইম ডিপোজিট (TD) ক্যালকুলেটর: টাকা আর মেয়াদ বাছুন, দেখুন প্রতি বছর কত সুদ পাবেন। ₹1, 5 আর 10 লাখের সুদের তালিকা, নিয়ম, আর TD বনাম ব্যাংক FD, MIS, NSC। অক্টোবর–ডিসেম্বর 2026-এর হার।">
     <meta name="twitter:image" content="https://nivesguru.in/res/meta/post-office-time-deposit-calculator.png">
-    <meta property="article:modified_time" content="2026-12-12T10:00:00+05:30">
+    <meta property="article:modified_time" content="2026-12-28T10:00:00+05:30">
     <meta name="msapplication-TileColor" content="#ffffff">
     <meta name="msapplication-TileImage" content="ms-icon-144x144.png">
     <meta name="theme-color" content="#ffffff">
@@ -472,7 +488,7 @@
 <p class="ng-ratecheck small text-muted mb-3 mx-auto" style="max-width:48rem">বর্তমান সুদের হার: <b>6.9% (1 বছর), 7.0% (2 বছর), 7.1% (3 বছর), 7.5% (5 বছর)</b> (অক্টোবর–ডিসেম্বর 2026 ত্রৈমাসিক)। অর্থ মন্ত্রকের বিজ্ঞপ্তি মিলিয়ে 13 ডিসেম্বর 2026 তারিখে যাচাই করা · সূত্র: <a href="https://www.nsiindia.gov.in/" rel="noopener" target="_blank">ন্যাশনাল সেভিংস ইনস্টিটিউট</a> · পরের পর্যালোচনা 1 জানুয়ারি 2027।</p>
                                 <p class="text-muted small mb-4">1 বছর 6.9% · 2 বছর 7.0% · 3 বছর 7.1% · 5 বছর 7.5%</p>
                                 <form class="ng-calc" onsubmit="return false">
-        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">চটজলদি বাছুন:</small><button type="button" class="ng-chip" data-for="amt" data-pick="50000">₹50,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="100000">₹1 লাখ</button><button type="button" class="ng-chip" data-for="amt" data-pick="300000">₹3 লাখ</button><button type="button" class="ng-chip" data-for="amt" data-pick="500000">₹5 লাখ</button></div>
+        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">চটজলদি বাছুন:</small><button type="button" class="ng-chip" data-for="amt" data-pick="50000">₹50,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="100000">₹1 লাখ</button><button type="button" class="ng-chip" data-for="amt" data-pick="500000">₹5 লাখ</button><button type="button" class="ng-chip" data-for="amt" data-pick="1000000">₹10 লাখ</button></div>
         <div class="mb-3">
             <label class="form-label" for="amt">কত টাকা রাখবেন</label>
             <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="amt" data-sync="amtR"
@@ -495,7 +511,6 @@
                                 <div class="ng-kpi mb-3"><small>প্রতি বছর সুদ পাবেন</small><span class="ng-big" id="yr">–</span></div>
                                 <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>পুরো মেয়াদে সুদ</small><b id="tot">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>মেয়াদ শেষে ফেরত</small><b id="back">–</b></div></div></div>
                                 <p class="small mb-2" id="eff"></p>
-                                <p class="small mb-2" id="re"></p>
                                 <div class="ng-share mt-4 pt-3 border-top">
                                     <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=%E0%A6%AA%E0%A7%8B%E0%A6%B8%E0%A7%8D%E0%A6%9F%20%E0%A6%85%E0%A6%AB%E0%A6%BF%E0%A6%B8%20TD%20%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%95%E0%A7%81%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A6%B0%20%E2%80%93%20%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A7%87%2C%20%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A7%81%E0%A6%B2%20%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A6%BE%E0%A6%AC%3A%20https%3A//nivesguru.in/bn/post-office-time-deposit-td-calculator" target="_blank" rel="noopener">WhatsApp-এ শেয়ার করুন</a>
                                     <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">প্রিন্ট / PDF সেভ করুন</button>
@@ -508,7 +523,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">আপডেট: 12 ডিসেম্বর 2026</time> · লেখক: <a
+                                <time datetime="2026-12-28">আপডেট: 28 ডিসেম্বর 2026</time> · লেখক: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">অনুপম মণ্ডল</a>
                                 · অক্টোবর–ডিসেম্বর 2026-এর পোস্ট অফিসের হার; সুদ ত্রৈমাসিকে হিসেব, বছরে একবার দেওয়া
                             </div>
@@ -521,7 +536,7 @@
     <!-- ng-early-calc -->
     <script src="/calc-core.js"></script>
     <script>
-        var T = {"rates": {"1": 6.9, "2": 7.0, "3": 7.1, "5": 7.5}, "eff": "সুদ প্রতি তিন মাসে হিসেব হয় কিন্তু বছরে একবার দেওয়া হয়, তাই {r}% হারে আসল বার্ষিক আয় দাঁড়ায় {e}%।", "re": "প্রতি বছরের সুদ আবার TD-তে রেখে দিলে শেষে মোটামুটি {v} হাতে আসবে।"};
+        var T = {"rates": {"1": 6.9, "2": 7.0, "3": 7.1, "5": 7.5}, "eff": "সুদ প্রতি তিন মাসে হিসেব হয় কিন্তু বছরে একবার দেওয়া হয়, তাই {r}% হারে আসল বার্ষিক আয় দাঁড়ায় {e}%।"};
         function bar(a, b) {
             var s = a + b;
             document.getElementById('b1').style.width = (s ? a / s * 100 : 0) + '%';
@@ -534,10 +549,11 @@
         }
         function inr(v) { return NG.inr(Math.round(v)); }
         function calc() {
+            // Compounded quarterly, paid out once a year (India Post method): yearly = P x [(1 + r/4)^4 - 1], rounded to the rupee.
             var P = NG.val('amt'), n = +document.getElementById('ten').value, r = T.rates[n] / 100, e = Math.pow(1 + r / 4, 4) - 1;
-            NG.setText('yr', inr(P * e)); NG.setText('tot', inr(P * e * n)); NG.setText('back', inr(P));
+            var yearly = Math.round(P * e);
+            NG.setText('yr', inr(yearly)); NG.setText('tot', inr(yearly * n)); NG.setText('back', inr(P));
             NG.setText('eff', T.eff.replace('{r}', (r * 100).toFixed(1)).replace('{e}', (e * 100).toFixed(2)));
-            NG.setText('re', T.re.replace('{v}', inr(P * Math.pow(1 + e, n))));
         }
         Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
             b.addEventListener('click', function () {
@@ -554,32 +570,59 @@
                 <div class="col-12 col-lg-10">
                     <h2>পোস্ট অফিস TD — ডাকঘরের ফিক্সড ডিপোজিট</h2>
                     <p>পোস্ট অফিস টাইম ডিপোজিট (TD)-কে চলতি কথায় "ডাকঘরের FD" বলা হয়। 1, 2, 3 বা 5 বছরের জন্য টাকা রাখেন, আর সুদের হার পুরো মেয়াদের জন্য বাঁধা থাকে। টাকার গ্যারান্টি ভারত সরকারের — ব্যাংকের ₹5 লাখের বিমা-সীমার প্রশ্নই নেই।</p>
+                    <p>মনে রাখবেন, এটা ভারতের প্রকল্প — TD খোলা যায় শুধু ভারতের পোস্ট অফিসে (India Post), হিসাব ভারতীয় টাকায় (₹)।</p>
+                    <!-- td-deep -->
+                    <h2>পোস্ট অফিস TD সুদের তালিকা (অক্টোবর–ডিসেম্বর 2026)</h2>
+                    <p>₹1 লাখ, ₹5 লাখ আর ₹10 লাখ 1, 2, 3 ও 5 বছরের TD-তে রাখলে কত সুদ পাবেন — হার 6.9%, 7.0%, 7.1% আর 7.5%। সুদ প্রতি বছর হাতে আসে, আর মেয়াদ শেষে জমার টাকা ফেরত পান।</p>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>মেয়াদ</th><th class="text-end">হার (অক্টো–ডিসে 2026)</th><th class="text-end">₹1 লাখে বছরে সুদ</th><th class="text-end">আসল বার্ষিক আয়</th></tr></thead><tbody><tr><td>1 বছর</td><td class="text-end">6.9%</td><td class="text-end">₹7,081</td><td class="text-end">7.08%</td></tr><tr><td>2 বছর</td><td class="text-end">7.0%</td><td class="text-end">₹7,186</td><td class="text-end">7.19%</td></tr><tr><td>3 বছর</td><td class="text-end">7.1%</td><td class="text-end">₹7,291</td><td class="text-end">7.29%</td></tr><tr><td>5 বছর</td><td class="text-end">7.5%</td><td class="text-end">₹7,714</td><td class="text-end">7.71%</td></tr></tbody></table></div>
-                    <p>সুদ প্রতি তিন মাসে হিসেব হয় কিন্তু হাতে আসে বছরে একবার — তাই 7.5% হারে আসল আয় দাঁড়ায় 7.71%। ₹1 লাখের 5 বছরের TD-তে প্রতি বছর ₹7,714, মানে 5 বছরে মোট ₹38,568 সুদ।</p>
+                        <thead><tr><th>জমা</th><th class="text-end">মেয়াদ (হার)</th><th class="text-end">প্রতি বছর সুদ</th><th class="text-end">মোট সুদ</th><th class="text-end d-none d-sm-table-cell">মোট পাবেন</th></tr></thead><tbody><tr><td>₹1 লাখ</td><td class="text-end">1 বছর (6.9%)</td><td class="text-end"><b>₹7,081</b></td><td class="text-end">₹7,081</td><td class="text-end d-none d-sm-table-cell">₹1,07,081</td></tr><tr><td>₹1 লাখ</td><td class="text-end">2 বছর (7.0%)</td><td class="text-end"><b>₹7,186</b></td><td class="text-end">₹14,372</td><td class="text-end d-none d-sm-table-cell">₹1,14,372</td></tr><tr><td>₹1 লাখ</td><td class="text-end">3 বছর (7.1%)</td><td class="text-end"><b>₹7,291</b></td><td class="text-end">₹21,873</td><td class="text-end d-none d-sm-table-cell">₹1,21,873</td></tr><tr><td>₹1 লাখ</td><td class="text-end">5 বছর (7.5%)</td><td class="text-end"><b>₹7,714</b></td><td class="text-end">₹38,570</td><td class="text-end d-none d-sm-table-cell">₹1,38,570</td></tr><tr><td>₹5 লাখ</td><td class="text-end">1 বছর (6.9%)</td><td class="text-end"><b>₹35,403</b></td><td class="text-end">₹35,403</td><td class="text-end d-none d-sm-table-cell">₹5,35,403</td></tr><tr><td>₹5 লাখ</td><td class="text-end">2 বছর (7.0%)</td><td class="text-end"><b>₹35,930</b></td><td class="text-end">₹71,860</td><td class="text-end d-none d-sm-table-cell">₹5,71,860</td></tr><tr><td>₹5 লাখ</td><td class="text-end">3 বছর (7.1%)</td><td class="text-end"><b>₹36,456</b></td><td class="text-end">₹1,09,368</td><td class="text-end d-none d-sm-table-cell">₹6,09,368</td></tr><tr><td>₹5 লাখ</td><td class="text-end">5 বছর (7.5%)</td><td class="text-end"><b>₹38,568</b></td><td class="text-end">₹1,92,840</td><td class="text-end d-none d-sm-table-cell">₹6,92,840</td></tr><tr><td>₹10 লাখ</td><td class="text-end">1 বছর (6.9%)</td><td class="text-end"><b>₹70,806</b></td><td class="text-end">₹70,806</td><td class="text-end d-none d-sm-table-cell">₹10,70,806</td></tr><tr><td>₹10 লাখ</td><td class="text-end">2 বছর (7.0%)</td><td class="text-end"><b>₹71,859</b></td><td class="text-end">₹1,43,718</td><td class="text-end d-none d-sm-table-cell">₹11,43,718</td></tr><tr><td>₹10 লাখ</td><td class="text-end">3 বছর (7.1%)</td><td class="text-end"><b>₹72,913</b></td><td class="text-end">₹2,18,739</td><td class="text-end d-none d-sm-table-cell">₹12,18,739</td></tr><tr><td>₹10 লাখ</td><td class="text-end">5 বছর (7.5%)</td><td class="text-end"><b>₹77,136</b></td><td class="text-end">₹3,85,680</td><td class="text-end d-none d-sm-table-cell">₹13,85,680</td></tr></tbody></table></div>
+                    <p class="small text-muted">হিসেব কীভাবে: TD-র সুদ প্রতি তিন মাসে যোগ হয় কিন্তু বছরে একবার দেওয়া হয়, তাই
+                        প্রতি বছরের সুদ = জমা × [(1 + হার ÷ 4)<sup>4</sup> − 1], পুরো টাকায়। মোট সুদ = প্রতি বছরের সুদ × বছর, কারণ সুদ
+                        প্রতি বছর আপনার হাতে চলে আসে, জমায় যোগ হয় না। আসল বার্ষিক আয়: 1 বছর 7.08%, 2 বছর 7.19%,
+                        3 বছর 7.29%, 5 বছর 7.71%। অ্যাকাউন্ট খোলার দিনের হার পুরো মেয়াদ বহাল থাকে।</p>
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">5 বছরের TD-তে 80C ছাড়</p><div class="mb-0">শুধু 5 বছরের TD-তে রাখা টাকায় পুরনো কর ব্যবস্থায় 80C ছাড় (₹1.5 লাখ পর্যন্ত) মেলে। সুদ প্রতি বছর করযোগ্য। প্রতি বছরের সুদ সেভিংস অ্যাকাউন্টে এনে RD বা আরেকটা TD-তে রেখে দিলে 5 বছর পরে ₹1 লাখ প্রায় ₹1.45 লাখ হয়ে যায়।</div></div>
+                        <div class="card-body"><p class="fw-semibold mb-1">5 বছরের TD-তে 80C ছাড়</p><div class="mb-0">শুধু 5 বছরের TD-তে রাখা টাকায় পুরনো কর ব্যবস্থায় 80C ছাড় (₹1.5 লাখ পর্যন্ত) মেলে। সুদ প্রতি বছর করযোগ্য। প্রতি বছরের সুদ খরচ না করলে সেটা <a href="/bn/rd-calculator">পোস্ট অফিস RD</a>-তে রেখে দিন — সুদের ওপরও সুদ মিলবে, শেষে টাকা একটু বেশি হবে।</div></div>
                     </div>
-                    <h2>ব্যাংকের FD-র সঙ্গে তুলনা</h2>
+                    <h2>এক নজরে পোস্ট অফিস TD-র নিয়ম</h2>
                     <ul>
-                        <li>বড় সরকারি ব্যাংকের FD-র হার সাধারণত পোস্ট অফিস TD-র থেকে একটু কম বা কাছাকাছি; ছোট ব্যাংক বেশি দিতে পারে, তবে সেখানে গ্যারান্টি শুধু ₹5 লাখ পর্যন্ত (DICGC)।</li>
-                        <li>ব্যাংক FD-তে 7 দিন থেকে 10 বছর যে কোনো মেয়াদ বাছা যায়; TD-তে শুধু 1, 2, 3, 5 বছর।</li>
-                        <li>প্রবীণ নাগরিকেরা ব্যাংক FD-তে 0.25–0.5% বেশি পান; পোস্ট অফিস TD-তে আলাদা হার নেই — তাঁদের জন্য SCSS (8.2%) ভালো।</li>
+                        <li><b>জমা:</b> কমপক্ষে ₹1,000; ওপরে কোনো সীমা নেই।</li>
+                        <li><b>অ্যাকাউন্ট:</b> একা, অথবা সর্বোচ্চ 3 জন প্রাপ্তবয়স্ক মিলে জয়েন্ট অ্যাকাউন্ট।</li>
+                        <li><b>মেয়াদ আর হার (অক্টোবর–ডিসেম্বর 2026):</b> 1 বছর 6.9%, 2 বছর 7.0%, 3 বছর 7.1%, 5 বছর 7.5%।</li>
+                        <li><b>সুদ:</b> বছরে একবার দেওয়া হয়। চাইলে নিজে থেকেই পোস্ট অফিস সেভিংস অ্যাকাউন্টে জমা হতে পারে।</li>
+                        <li><b>কর ছাড়:</b> শুধু 5 বছরের TD-তে 80C (₹1.5 লাখ পর্যন্ত), তাও শুধু পুরনো কর ব্যবস্থায়।</li>
+                        <li><b>মেয়াদের আগে ভাঙানো:</b> 6 মাসের আগে ভাঙানো যায় না। 6 থেকে 12 মাসের মধ্যে ভাঙালে শুধু পোস্ট অফিস সেভিংস অ্যাকাউন্টের হারে সুদ মেলে। 1 বছরের পরে ভাঙালে সুদ কম হারে দেওয়া হয় — কত কাটবে, ভাঙানোর আগে পোস্ট অফিসে জেনে নিন।</li>
+                        <li><b>সুদে কর:</b> সুদ প্রতি বছর আপনার আয়ে যোগ হয়, স্ল্যাব অনুযায়ী কর লাগে।</li>
                     </ul>
-                    <h2>অ্যাকাউন্ট খোলা আর আগে ভাঙানো</h2>
+                    <h2>পোস্ট অফিস TD, ব্যাংক FD, MIS না NSC?</h2>
+                    <p>এককালীন টাকা নিরাপদে রাখার চারটে চেনা জায়গা। তফাত হল সুদ কবে হাতে আসে আর করে কী ছাড় মেলে।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th></th><th class="text-end">পোস্ট অফিস TD</th><th class="text-end">ব্যাংক FD</th><th class="text-end">পোস্ট অফিস MIS</th><th class="text-end">NSC</th></tr></thead><tbody><tr><td>সুদের হার (অক্টোবর–ডিসেম্বর 2026)</td><td class="text-end">6.9%–7.5%</td><td class="text-end">ব্যাংক অনুযায়ী আলাদা — <a href="/bn/bank-fd-calculator">ব্যাংকের হার দেখুন</a></td><td class="text-end">7.4%</td><td class="text-end">7.7%</td></tr><tr><td>মেয়াদ</td><td class="text-end">1, 2, 3 বা 5 বছর</td><td class="text-end">7 দিন থেকে 10 বছর</td><td class="text-end">5 বছর</td><td class="text-end">5 বছর</td></tr><tr><td>সুদ কবে পাবেন</td><td class="text-end">প্রতি বছর</td><td class="text-end">প্রতি মাসে, তিন মাসে বা শেষে</td><td class="text-end">প্রতি মাসে</td><td class="text-end">শেষে (প্রতি বছর আসলে যোগ হয়)</td></tr><tr><td>সর্বোচ্চ জমা</td><td class="text-end">সীমা নেই</td><td class="text-end">সীমা নেই</td><td class="text-end">একক ₹9 লাখ, জয়েন্ট ₹15 লাখ</td><td class="text-end">সীমা নেই</td></tr><tr><td>80C ছাড় (পুরনো কর ব্যবস্থা)</td><td class="text-end">শুধু 5 বছরের TD</td><td class="text-end">শুধু 5 বছরের ট্যাক্স-সেভার FD</td><td class="text-end">না</td><td class="text-end">হ্যাঁ</td></tr><tr><td>নিরাপত্তা</td><td class="text-end">ভারত সরকারের গ্যারান্টি</td><td class="text-end">প্রতি ব্যাংকে ₹5 লাখ পর্যন্ত DICGC বিমা</td><td class="text-end">ভারত সরকারের গ্যারান্টি</td><td class="text-end">ভারত সরকারের গ্যারান্টি</td></tr></tbody></table></div>
+                    <ul>
+                        <li><b>প্রতি বছর সুদ চাই, মেয়াদ ছোট:</b> 1 থেকে 3 বছরের TD।</li>
+                        <li><b>প্রতি মাসে আয় চাই:</b> <a href="/bn/post-office-monthly-income-scheme-mis-calculator">পোস্ট অফিস MIS</a>।</li>
+                        <li><b>কর বাঁচাতে চান, সুদ এখন লাগবে না:</b> 5 বছরের TD বা <a href="/bn/national-savings-certificate-nsc-calculator">NSC</a>।</li>
+                        <li><b>যে কোনো মেয়াদ চাই, বা কোনো ব্যাংক বেশি দিচ্ছে:</b> <a href="/bn/bank-fd-calculator">ব্যাংক FD</a>; হিসেবের জন্য <a href="/bn/fixed-deposit-fd-calculator">FD ক্যালকুলেটর</a>।</li>
+                        <li><b>বয়স 60 বা তার বেশি:</b> পোস্ট অফিস TD-তে প্রবীণদের আলাদা হার নেই; তাঁদের জন্য <a href="/bn/senior-citizens-savings-scheme-scss-calculator">SCSS</a> (8.2%) দেখুন।</li>
+                    </ul>
+                    <!-- /td-deep -->
+                    <h2>অ্যাকাউন্ট কীভাবে খুলবেন</h2>
                     <ol>
-                        <li>যে কোনো পোস্ট অফিসে আধার, PAN, ছবি আর ফর্ম দিয়ে অ্যাকাউন্ট খোলে; কমপক্ষে ₹1,000, ওপরে সীমা নেই। India Post-এর নেট ব্যাংকিং থেকে অনলাইনেও।</li>
-                        <li>TD 6 মাসের আগে ভাঙানো যায় না। 6 থেকে 12 মাসের মধ্যে ভাঙালে সেভিংস অ্যাকাউন্টের (4%) সমান সুদ মেলে।</li>
-                        <li>1 বছরের পরে ভাঙালে সুদ কম হারে ধরা হয়, তাই ঠিক ততদিনের মেয়াদ বাছুন যতদিন টাকার দরকার নেই।</li>
+                        <li>যে কোনো পোস্ট অফিসে ফর্ম ভরে আধার, PAN আর ছবি দিন, চেক বা নগদে টাকা জমা দিন। নমিনির নাম অবশ্যই লেখান।</li>
+                        <li>পোস্ট অফিস সেভিংস অ্যাকাউন্ট আর নেট ব্যাংকিং থাকলে TD অনলাইনেও খোলা যায়।</li>
+                        <li>ঠিক ততদিনের মেয়াদ বাছুন যতদিন টাকার দরকার নেই — মাঝপথে ভাঙালে সুদ কমে যায়।</li>
                     </ol>
                     <h2>এই ক্যালকুলেটরগুলোও কাজে লাগবে</h2>
                     <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/bn/fixed-deposit-fd-calculator">FD ক্যালকুলেটর</a><a class="ng-chip" href="/bn/national-savings-certificate-nsc-calculator">NSC ক্যালকুলেটর</a><a class="ng-chip" href="/bn/kvp-calculator">কিষাণ বিকাশ পত্র ক্যালকুলেটর</a><a class="ng-chip" href="/bn/post-office-monthly-income-scheme-mis-calculator">পোস্ট অফিস MIS ক্যালকুলেটর</a><a class="ng-chip" href="/bn/senior-citizens-savings-scheme-scss-calculator">SCSS ক্যালকুলেটর</a><a class="ng-chip" href="/bn/rd-calculator">RD ক্যালকুলেটর</a><a class="ng-chip" href="/bn/money-hub">ফ্যামিলি মানি হাব</a></div>
 
                     <h2 id="faq">সাধারণ প্রশ্নোত্তর</h2>
-                    <h3>পোস্ট অফিসের 5 বছরের TD-তে কত সুদ?</h3>
-                    <p>অক্টোবর–ডিসেম্বর 2026-এ বছরে 7.5%। ত্রৈমাসিক চক্রবৃদ্ধিতে আসল আয় 7.71% — ₹1 লাখে প্রতি বছর ₹7,714।</p>
+                    <h3>পোস্ট অফিস TD-তে ₹1 লাখে কত সুদ পাব?</h3>
+                    <p>অক্টোবর–ডিসেম্বর 2026-এর হারে ₹1 লাখের 1 বছরের TD-তে ₹7,081, 3 বছরের TD-তে প্রতি বছর ₹7,291 আর 5 বছরের TD-তে প্রতি বছর ₹7,714 সুদ পাবেন (5 বছরে মোট ₹38,570)। সুদ বছরে একবার দেওয়া হয়।</p>
+                    <h3>5 বছরের TD কি ছোট মেয়াদের চেয়ে ভালো?</h3>
+                    <p>এর হার সবচেয়ে বেশি (7.5%, যেখানে 1 বছরে 6.9%) আর শুধু এই TD-তেই পুরনো কর ব্যবস্থায় 80C ছাড় মেলে। তবে প্রথম 6 মাস ভাঙানো যায় না, আর মাঝপথে ভাঙালে সুদ কমে যায়। টাকা তাড়াতাড়ি লাগতে পারে মনে হলে ছোট মেয়াদ বাছুন।</p>
+                    <h3>পোস্ট অফিস TD-র সুদ কীভাবে হিসেব হয়?</h3>
+                    <p>হার প্রতি তিন মাসে যোগ হয় আর সুদ বছরে একবার দেওয়া হয়, তাই প্রতি বছরের সুদ = জমা × [(1 + হার ÷ 4)^4 − 1]। 7.5% হারে এটা বছরে প্রায় 7.71% দাঁড়ায়।</p>
                     <h3>পোস্ট অফিস TD ভালো না ব্যাংক FD?</h3>
-                    <p>TD-তে পুরো টাকার সরকারি গ্যারান্টি, আর হার প্রায়ই বড় ব্যাংকের সমান বা বেশি। ব্যাংক FD-তে মেয়াদ বাছার স্বাধীনতা বেশি, প্রবীণ নাগরিকেরা বাড়তি সুদও পান।</p>
+                    <p>TD-তে পুরো টাকার সরকারি গ্যারান্টি। ব্যাংক FD-র হার ব্যাংক অনুযায়ী আলাদা, মেয়াদ বাছার স্বাধীনতা বেশি, প্রবীণ নাগরিকেরা প্রায়ই একটু বেশি সুদ পান; তবে ব্যাংকে বিমা শুধু ₹5 লাখ পর্যন্ত। নিজের ব্যাংকের হারের সঙ্গে মিলিয়ে বাছুন।</p>
                     <h3>পোস্ট অফিস TD-তে কি TDS কাটে?</h3>
                     <p>নিয়ম অনুযায়ী সীমার বেশি সুদ হলে TDS কাটতে পারে; আয় করের সীমার নিচে হলে ফর্ম 15G/15H জমা দিন। সুদ প্রতি বছর করযোগ্য, রিটার্নে দেখাতে হবে।</p>
                     <h3>TD-র সুদ কবে পাওয়া যায়?</h3>
