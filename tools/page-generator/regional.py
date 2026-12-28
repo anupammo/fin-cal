@@ -241,8 +241,8 @@ def related(calc, lang):
 '''
 
 
-def make(calc, lang, picks=None, **kw):
-    form, result, script = build(calc, lang, picks)
+def make(calc, lang, picks=None, rate_default=None, **kw):
+    form, result, script = build(calc, lang, picks, rate_default=rate_default)
     d = dict(lang=lang, alternates=['en', 'hi', 'bn'], slug=SLUG[calc],
              image=f'https://nivesguru.in/res/meta/{IMG[calc]}.png',
              form=form, result=result, script=script)

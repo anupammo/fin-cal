@@ -1,7 +1,7 @@
 ---json
 {
   "title": "पोस्ट ऑफ़िस TD कैलकुलेटर 2026: 1, 2, 3, 5 साल की FD पर ब्याज | Nivesguru",
-  "description": "पोस्ट ऑफ़िस टाइम डिपॉज़िट (TD) कैलकुलेटर: रकम और मियाद चुनें, देखें हर साल कितना ब्याज मिलेगा, असल सालाना कमाई और ब्याज दोबारा लगाने पर कुल रकम। अक्टूबर–दिसंबर 2026 की दरें।",
+  "description": "पोस्ट ऑफ़िस टाइम डिपॉज़िट (TD) कैलकुलेटर: रकम और मियाद चुनें, देखें हर साल कितना ब्याज मिलेगा। ₹1, 5 और 10 लाख की ब्याज तालिका, नियम, और TD बनाम बैंक FD, MIS, NSC। अक्टूबर–दिसंबर 2026 की दरें।",
   "translations": [
     "en",
     "hi",
@@ -142,16 +142,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -207,7 +211,7 @@
 <p class="ng-ratecheck small text-muted mb-3 mx-auto" style="max-width:48rem">मौजूदा ब्याज दर: <b>6.9% (1 साल), 7.0% (2 साल), 7.1% (3 साल), 7.5% (5 साल)</b> (अक्टूबर–दिसंबर 2026 तिमाही)। वित्त मंत्रालय की अधिसूचना से 13 दिसंबर 2026 को जाँची गई · स्रोत: <a href="https://www.nsiindia.gov.in/" rel="noopener" target="_blank">नेशनल सेविंग्स इंस्टीट्यूट</a> · अगली समीक्षा 1 जनवरी 2027।</p>
                                 <p class="text-muted small mb-4">1 साल 6.9% · 2 साल 7.0% · 3 साल 7.1% · 5 साल 7.5%</p>
                                 <form class="ng-calc" onsubmit="return false">
-        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">झटपट चुनें:</small><button type="button" class="ng-chip" data-for="amt" data-pick="50000">₹50,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="100000">₹1 लाख</button><button type="button" class="ng-chip" data-for="amt" data-pick="300000">₹3 लाख</button><button type="button" class="ng-chip" data-for="amt" data-pick="500000">₹5 लाख</button></div>
+        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">झटपट चुनें:</small><button type="button" class="ng-chip" data-for="amt" data-pick="50000">₹50,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="100000">₹1 लाख</button><button type="button" class="ng-chip" data-for="amt" data-pick="500000">₹5 लाख</button><button type="button" class="ng-chip" data-for="amt" data-pick="1000000">₹10 लाख</button></div>
         <div class="mb-3">
             <label class="form-label" for="amt">कितना जमा करेंगे</label>
             <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="amt" data-sync="amtR"
@@ -230,7 +234,6 @@
                                 <div class="ng-kpi mb-3"><small>हर साल ब्याज मिलेगा</small><span class="ng-big" id="yr">–</span></div>
                                 <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>पूरी मियाद में ब्याज</small><b id="tot">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>मियाद पूरी होने पर वापस</small><b id="back">–</b></div></div></div>
                                 <p class="small mb-2" id="eff"></p>
-                                <p class="small mb-2" id="re"></p>
                                 <div class="ng-share mt-4 pt-3 border-top">
                                     <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=%E0%A4%AA%E0%A5%8B%E0%A4%B8%E0%A5%8D%E0%A4%9F%20%E0%A4%91%E0%A4%AB%E0%A4%BC%E0%A4%BF%E0%A4%B8%20TD%20%E0%A4%95%E0%A5%88%E0%A4%B2%E0%A4%95%E0%A5%81%E0%A4%B2%E0%A5%87%E0%A4%9F%E0%A4%B0%20%E2%80%93%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%9F%E0%A5%80%E0%A4%95%3A%20https%3A//nivesguru.in/hi/post-office-time-deposit-td-calculator" target="_blank" rel="noopener">WhatsApp पर शेयर करें</a>
                                     <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">प्रिंट / PDF सेव करें</button>
@@ -243,7 +246,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-28">अपडेट: 28 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · अक्टूबर–दिसंबर 2026 की पोस्ट ऑफ़िस दरें; ब्याज तिमाही जुड़ता, सालाना मिलता
                             </div>
@@ -256,7 +259,7 @@
     <!-- ng-early-calc -->
     <script src="/calc-core.js"></script>
     <script>
-        var T = {"rates": {"1": 6.9, "2": 7.0, "3": 7.1, "5": 7.5}, "eff": "ब्याज हर तिमाही जुड़ता है पर साल में एक बार मिलता है, इसलिए {r}% की दर पर असल सालाना कमाई {e}% बनती है।", "re": "अगर हर साल का ब्याज फिर से TD में डालते रहें, तो अंत में लगभग {v} हाथ आएँगे।"};
+        var T = {"rates": {"1": 6.9, "2": 7.0, "3": 7.1, "5": 7.5}, "eff": "ब्याज हर तिमाही जुड़ता है पर साल में एक बार मिलता है, इसलिए {r}% की दर पर असल सालाना कमाई {e}% बनती है।"};
         function bar(a, b) {
             var s = a + b;
             document.getElementById('b1').style.width = (s ? a / s * 100 : 0) + '%';
@@ -269,10 +272,11 @@
         }
         function inr(v) { return NG.inr(Math.round(v)); }
         function calc() {
+            // Compounded quarterly, paid out once a year (India Post method): yearly = P x [(1 + r/4)^4 - 1], rounded to the rupee.
             var P = NG.val('amt'), n = +document.getElementById('ten').value, r = T.rates[n] / 100, e = Math.pow(1 + r / 4, 4) - 1;
-            NG.setText('yr', inr(P * e)); NG.setText('tot', inr(P * e * n)); NG.setText('back', inr(P));
+            var yearly = Math.round(P * e);
+            NG.setText('yr', inr(yearly)); NG.setText('tot', inr(yearly * n)); NG.setText('back', inr(P));
             NG.setText('eff', T.eff.replace('{r}', (r * 100).toFixed(1)).replace('{e}', (e * 100).toFixed(2)));
-            NG.setText('re', T.re.replace('{v}', inr(P * Math.pow(1 + e, n))));
         }
         Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
             b.addEventListener('click', function () {
@@ -289,32 +293,58 @@
                 <div class="col-12 col-lg-10">
                     <h2>पोस्ट ऑफ़िस TD — डाकघर की फ़िक्स्ड डिपॉज़िट</h2>
                     <p>पोस्ट ऑफ़िस टाइम डिपॉज़िट (TD) को आम बोलचाल में "डाकघर की FD" कहते हैं। आप 1, 2, 3 या 5 साल के लिए पैसा जमा करते हैं, और ब्याज की दर पूरी मियाद के लिए तय हो जाती है। पैसे पर भारत सरकार की गारंटी है — बैंक की ₹5 लाख वाली बीमा सीमा का सवाल ही नहीं।</p>
+                    <!-- td-deep -->
+                    <h2>पोस्ट ऑफ़िस TD ब्याज तालिका (अक्टूबर–दिसंबर 2026)</h2>
+                    <p>₹1 लाख, ₹5 लाख और ₹10 लाख की 1, 2, 3 और 5 साल की TD पर कितना ब्याज मिलेगा — दरें 6.9%, 7.0%, 7.1% और 7.5%। ब्याज हर साल आपके हाथ में आता है और मियाद पूरी होने पर जमा रकम वापस मिलती है।</p>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>मियाद</th><th class="text-end">दर (अक्टू–दिसं 2026)</th><th class="text-end">₹1 लाख पर हर साल ब्याज</th><th class="text-end">असल सालाना कमाई</th></tr></thead><tbody><tr><td>1 साल</td><td class="text-end">6.9%</td><td class="text-end">₹7,081</td><td class="text-end">7.08%</td></tr><tr><td>2 साल</td><td class="text-end">7.0%</td><td class="text-end">₹7,186</td><td class="text-end">7.19%</td></tr><tr><td>3 साल</td><td class="text-end">7.1%</td><td class="text-end">₹7,291</td><td class="text-end">7.29%</td></tr><tr><td>5 साल</td><td class="text-end">7.5%</td><td class="text-end">₹7,714</td><td class="text-end">7.71%</td></tr></tbody></table></div>
-                    <p>ब्याज हर तिमाही जोड़ा जाता है पर हाथ में साल में एक बार आता है — इसलिए 7.5% की दर पर असल कमाई 7.71% बनती है। ₹1 लाख की 5 साल वाली TD पर हर साल ₹7,714, यानी 5 साल में कुल ₹38,568 ब्याज।</p>
+                        <thead><tr><th>जमा</th><th class="text-end">मियाद (दर)</th><th class="text-end">हर साल ब्याज</th><th class="text-end">कुल ब्याज</th><th class="text-end d-none d-sm-table-cell">कुल मिलेगा</th></tr></thead><tbody><tr><td>₹1 लाख</td><td class="text-end">1 साल (6.9%)</td><td class="text-end"><b>₹7,081</b></td><td class="text-end">₹7,081</td><td class="text-end d-none d-sm-table-cell">₹1,07,081</td></tr><tr><td>₹1 लाख</td><td class="text-end">2 साल (7.0%)</td><td class="text-end"><b>₹7,186</b></td><td class="text-end">₹14,372</td><td class="text-end d-none d-sm-table-cell">₹1,14,372</td></tr><tr><td>₹1 लाख</td><td class="text-end">3 साल (7.1%)</td><td class="text-end"><b>₹7,291</b></td><td class="text-end">₹21,873</td><td class="text-end d-none d-sm-table-cell">₹1,21,873</td></tr><tr><td>₹1 लाख</td><td class="text-end">5 साल (7.5%)</td><td class="text-end"><b>₹7,714</b></td><td class="text-end">₹38,570</td><td class="text-end d-none d-sm-table-cell">₹1,38,570</td></tr><tr><td>₹5 लाख</td><td class="text-end">1 साल (6.9%)</td><td class="text-end"><b>₹35,403</b></td><td class="text-end">₹35,403</td><td class="text-end d-none d-sm-table-cell">₹5,35,403</td></tr><tr><td>₹5 लाख</td><td class="text-end">2 साल (7.0%)</td><td class="text-end"><b>₹35,930</b></td><td class="text-end">₹71,860</td><td class="text-end d-none d-sm-table-cell">₹5,71,860</td></tr><tr><td>₹5 लाख</td><td class="text-end">3 साल (7.1%)</td><td class="text-end"><b>₹36,456</b></td><td class="text-end">₹1,09,368</td><td class="text-end d-none d-sm-table-cell">₹6,09,368</td></tr><tr><td>₹5 लाख</td><td class="text-end">5 साल (7.5%)</td><td class="text-end"><b>₹38,568</b></td><td class="text-end">₹1,92,840</td><td class="text-end d-none d-sm-table-cell">₹6,92,840</td></tr><tr><td>₹10 लाख</td><td class="text-end">1 साल (6.9%)</td><td class="text-end"><b>₹70,806</b></td><td class="text-end">₹70,806</td><td class="text-end d-none d-sm-table-cell">₹10,70,806</td></tr><tr><td>₹10 लाख</td><td class="text-end">2 साल (7.0%)</td><td class="text-end"><b>₹71,859</b></td><td class="text-end">₹1,43,718</td><td class="text-end d-none d-sm-table-cell">₹11,43,718</td></tr><tr><td>₹10 लाख</td><td class="text-end">3 साल (7.1%)</td><td class="text-end"><b>₹72,913</b></td><td class="text-end">₹2,18,739</td><td class="text-end d-none d-sm-table-cell">₹12,18,739</td></tr><tr><td>₹10 लाख</td><td class="text-end">5 साल (7.5%)</td><td class="text-end"><b>₹77,136</b></td><td class="text-end">₹3,85,680</td><td class="text-end d-none d-sm-table-cell">₹13,85,680</td></tr></tbody></table></div>
+                    <p class="small text-muted">हिसाब कैसे होता है: TD का ब्याज हर तिमाही जुड़ता है पर साल में एक बार मिलता है, इसलिए
+                        हर साल का ब्याज = जमा × [(1 + दर ÷ 4)<sup>4</sup> − 1], पूरे रुपये में। कुल ब्याज = हर साल का ब्याज × साल, क्योंकि ब्याज
+                        हर साल आपको मिल जाता है, जमा में नहीं जुड़ता। असल सालाना कमाई: 1 साल 7.08%, 2 साल 7.19%,
+                        3 साल 7.29%, 5 साल 7.71%। खाता खुलने के दिन की दर पूरी मियाद तक लागू रहती है।</p>
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">5 साल वाली TD पर 80C छूट</p><div class="mb-0">सिर्फ़ 5 साल की TD में लगाई रकम पर पुरानी टैक्स व्यवस्था में 80C की छूट (₹1.5 लाख तक) मिलती है। ब्याज हर साल टैक्सेबल है। हर साल का ब्याज बचत खाते में मँगवाकर उसे RD या दूसरी TD में लगा दें, तो 5 साल बाद ₹1 लाख लगभग ₹1.45 लाख बन जाते हैं।</div></div>
+                        <div class="card-body"><p class="fw-semibold mb-1">5 साल वाली TD पर 80C छूट</p><div class="mb-0">सिर्फ़ 5 साल की TD में लगाई रकम पर पुरानी टैक्स व्यवस्था में 80C की छूट (₹1.5 लाख तक) मिलती है। ब्याज हर साल टैक्सेबल है। हर साल का ब्याज ख़र्च न करना हो तो उसे <a href="/hi/rd-calculator">पोस्ट ऑफ़िस RD</a> में लगा दें — ब्याज पर भी ब्याज मिलेगा और आख़िर में रकम थोड़ी और बढ़ जाएगी।</div></div>
                     </div>
-                    <h2>बैंक FD से तुलना</h2>
+                    <h2>पोस्ट ऑफ़िस TD के नियम एक नज़र में</h2>
                     <ul>
-                        <li>बड़े सरकारी बैंकों की FD दर आम तौर पर पोस्ट ऑफ़िस TD से थोड़ी कम या आसपास रहती है; छोटे बैंक ज़्यादा दे सकते हैं पर वहाँ गारंटी सिर्फ़ ₹5 लाख तक (DICGC) है।</li>
-                        <li>बैंक FD में 7 दिन से 10 साल तक कोई भी मियाद चुन सकते हैं; TD में सिर्फ़ 1, 2, 3, 5 साल।</li>
-                        <li>वरिष्ठ नागरिकों को बैंक FD पर 0.25–0.5% ज़्यादा मिलता है; पोस्ट ऑफ़िस TD में यह अलग दर नहीं है — उनके लिए SCSS (8.2%) बेहतर है।</li>
+                        <li><b>जमा:</b> कम से कम ₹1,000; ऊपर कोई सीमा नहीं।</li>
+                        <li><b>खाता:</b> अकेले, या ज़्यादा से ज़्यादा 3 वयस्क मिलकर जॉइंट खाता खोल सकते हैं।</li>
+                        <li><b>मियाद और दरें (अक्टूबर–दिसंबर 2026):</b> 1 साल 6.9%, 2 साल 7.0%, 3 साल 7.1%, 5 साल 7.5%।</li>
+                        <li><b>ब्याज:</b> साल में एक बार मिलता है। चाहें तो यह अपने-आप पोस्ट ऑफ़िस बचत खाते में आता रहे।</li>
+                        <li><b>टैक्स छूट:</b> सिर्फ़ 5 साल वाली TD पर 80C (₹1.5 लाख तक), और वह भी सिर्फ़ पुरानी टैक्स व्यवस्था में।</li>
+                        <li><b>समय से पहले तोड़ना:</b> 6 महीने से पहले नहीं तोड़ सकते। 6 से 12 महीने के बीच तोड़ें तो सिर्फ़ पोस्ट ऑफ़िस बचत खाते की दर से ब्याज मिलता है। 1 साल के बाद तोड़ने पर ब्याज घटी हुई दर से मिलता है — कितना कटेगा, तोड़ने से पहले पोस्ट ऑफ़िस में पूछ लें।</li>
+                        <li><b>ब्याज पर टैक्स:</b> ब्याज हर साल आपकी आय में जुड़ता है और स्लैब के हिसाब से टैक्स लगता है।</li>
                     </ul>
-                    <h2>खाता खोलना और समय से पहले तोड़ना</h2>
+                    <h2>पोस्ट ऑफ़िस TD, बैंक FD, MIS या NSC?</h2>
+                    <p>एकमुश्त पैसा सुरक्षित रखने की चार जानी-पहचानी जगहें। फ़र्क़ इसमें है कि ब्याज कब हाथ आता है और टैक्स में क्या छूट है।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th></th><th class="text-end">पोस्ट ऑफ़िस TD</th><th class="text-end">बैंक FD</th><th class="text-end">पोस्ट ऑफ़िस MIS</th><th class="text-end">NSC</th></tr></thead><tbody><tr><td>ब्याज दर (अक्टूबर–दिसंबर 2026)</td><td class="text-end">6.9%–7.5%</td><td class="text-end">हर बैंक की अलग — <a href="/hi/bank-fd-calculator">बैंकों की दरें देखें</a></td><td class="text-end">7.4%</td><td class="text-end">7.7%</td></tr><tr><td>मियाद</td><td class="text-end">1, 2, 3 या 5 साल</td><td class="text-end">7 दिन से 10 साल</td><td class="text-end">5 साल</td><td class="text-end">5 साल</td></tr><tr><td>ब्याज कब मिलता है</td><td class="text-end">हर साल</td><td class="text-end">हर महीने, हर तिमाही या आख़िर में</td><td class="text-end">हर महीने</td><td class="text-end">आख़िर में (हर साल मूल में जुड़ता है)</td></tr><tr><td>अधिकतम जमा</td><td class="text-end">कोई सीमा नहीं</td><td class="text-end">कोई सीमा नहीं</td><td class="text-end">₹9 लाख अकेले, ₹15 लाख जॉइंट</td><td class="text-end">कोई सीमा नहीं</td></tr><tr><td>80C छूट (पुरानी टैक्स व्यवस्था)</td><td class="text-end">सिर्फ़ 5 साल वाली TD</td><td class="text-end">सिर्फ़ 5 साल की टैक्स-सेवर FD</td><td class="text-end">नहीं</td><td class="text-end">हाँ</td></tr><tr><td>सुरक्षा</td><td class="text-end">भारत सरकार की गारंटी</td><td class="text-end">₹5 लाख तक DICGC बीमा (हर बैंक में)</td><td class="text-end">भारत सरकार की गारंटी</td><td class="text-end">भारत सरकार की गारंटी</td></tr></tbody></table></div>
+                    <ul>
+                        <li><b>हर साल ब्याज चाहिए और मियाद छोटी:</b> 1 से 3 साल की TD।</li>
+                        <li><b>हर महीने आमदनी चाहिए:</b> <a href="/hi/post-office-monthly-income-scheme-mis-calculator">पोस्ट ऑफ़िस MIS</a>।</li>
+                        <li><b>टैक्स बचाना है और ब्याज अभी नहीं चाहिए:</b> 5 साल की TD या <a href="/hi/national-savings-certificate-nsc-calculator">NSC</a>।</li>
+                        <li><b>कोई भी मियाद चाहिए, या कोई बैंक ज़्यादा दे रहा है:</b> <a href="/hi/bank-fd-calculator">बैंक FD</a>; हिसाब के लिए <a href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a>।</li>
+                        <li><b>60 साल या ज़्यादा उम्र:</b> पोस्ट ऑफ़िस TD में वरिष्ठ नागरिकों के लिए अलग दर नहीं है; उनके लिए <a href="/hi/senior-citizens-savings-scheme-scss-calculator">SCSS</a> (8.2%) देखें।</li>
+                    </ul>
+                    <!-- /td-deep -->
+                    <h2>खाता कैसे खोलें</h2>
                     <ol>
-                        <li>किसी भी पोस्ट ऑफ़िस में आधार, PAN, फ़ोटो और फ़ॉर्म के साथ खाता खुलता है; कम से कम ₹1,000, ऊपर कोई सीमा नहीं। India Post की नेट बैंकिंग से ऑनलाइन भी।</li>
-                        <li>TD 6 महीने से पहले नहीं तोड़ी जा सकती। 6 से 12 महीने के बीच तोड़ें तो बचत खाते (4%) जितना ब्याज मिलता है।</li>
-                        <li>1 साल के बाद तोड़ने पर ब्याज कम दर से गिना जाता है, इसलिए वही मियाद चुनें जितने दिन पैसे की ज़रूरत नहीं।</li>
+                        <li>किसी भी पोस्ट ऑफ़िस में फ़ॉर्म भरें, आधार, PAN और फ़ोटो दें, और चेक या नक़द से पैसा जमा करें। नॉमिनी ज़रूर लिखवाएँ।</li>
+                        <li>पोस्ट ऑफ़िस बचत खाता और नेट बैंकिंग है तो TD ऑनलाइन भी खुल सकती है।</li>
+                        <li>वही मियाद चुनें जितने दिन पैसे की ज़रूरत नहीं — बीच में तोड़ने पर ब्याज घट जाता है।</li>
                     </ol>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
                     <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a><a class="ng-chip" href="/hi/national-savings-certificate-nsc-calculator">NSC कैलकुलेटर</a><a class="ng-chip" href="/hi/kvp-calculator">किसान विकास पत्र कैलकुलेटर</a><a class="ng-chip" href="/hi/post-office-monthly-income-scheme-mis-calculator">पोस्ट ऑफ़िस MIS कैलकुलेटर</a><a class="ng-chip" href="/hi/senior-citizens-savings-scheme-scss-calculator">SCSS कैलकुलेटर</a><a class="ng-chip" href="/hi/rd-calculator">RD कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
 
                     <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
-                    <h3>पोस्ट ऑफ़िस 5 साल की TD पर कितना ब्याज मिलता है?</h3>
-                    <p>अक्टूबर–दिसंबर 2026 में 7.5% सालाना। तिमाही चक्रवृद्धि से असल कमाई 7.71% बनती है — ₹1 लाख पर हर साल ₹7,714।</p>
+                    <h3>पोस्ट ऑफ़िस TD में ₹1 लाख पर कितना ब्याज मिलेगा?</h3>
+                    <p>अक्टूबर–दिसंबर 2026 की दरों पर ₹1 लाख की 1 साल वाली TD पर ₹7,081, 3 साल वाली पर हर साल ₹7,291 और 5 साल वाली पर हर साल ₹7,714 ब्याज मिलेगा (5 साल में कुल ₹38,570)। ब्याज साल में एक बार मिलता है।</p>
+                    <h3>क्या 5 साल वाली TD छोटी मियाद से बेहतर है?</h3>
+                    <p>इसकी दर सबसे ज़्यादा है (7.5%, जबकि 1 साल पर 6.9%) और सिर्फ़ यही TD पुरानी टैक्स व्यवस्था में 80C की छूट देती है। पर इसे पहले 6 महीने तोड़ नहीं सकते, और बीच में तोड़ने पर ब्याज घट जाता है। पैसा जल्दी चाहिए हो सकता है तो छोटी मियाद चुनें।</p>
+                    <h3>पोस्ट ऑफ़िस TD का ब्याज कैसे गिना जाता है?</h3>
+                    <p>दर हर तिमाही जुड़ती है और ब्याज साल में एक बार मिलता है, इसलिए हर साल का ब्याज = जमा × [(1 + दर ÷ 4)^4 − 1]। 7.5% की दर पर यह लगभग 7.71% सालाना बनता है।</p>
                     <h3>पोस्ट ऑफ़िस TD बेहतर है या बैंक FD?</h3>
-                    <p>TD पर पूरी रकम की सरकारी गारंटी है और दर अक्सर बड़े बैंकों के बराबर या ज़्यादा होती है। बैंक FD में मियाद चुनने की आज़ादी ज़्यादा है और वरिष्ठ नागरिकों को अतिरिक्त ब्याज मिलता है।</p>
+                    <p>TD पर पूरी रकम की सरकारी गारंटी है। बैंक FD की दर हर बैंक की अलग होती है, मियाद चुनने की आज़ादी ज़्यादा है और वरिष्ठ नागरिकों को अक्सर थोड़ा ज़्यादा ब्याज मिलता है; बैंक में बीमा ₹5 लाख तक ही है। अपने बैंक की दर से तुलना करके चुनें।</p>
                     <h3>क्या पोस्ट ऑफ़िस TD पर TDS कटता है?</h3>
                     <p>नियमों के अनुसार सीमा से ज़्यादा ब्याज होने पर TDS कट सकता है; आमदनी टैक्स सीमा से कम है तो फ़ॉर्म 15G/15H जमा करें। ब्याज हर साल टैक्सेबल है, रिटर्न में दिखाना ज़रूरी।</p>
                     <h3>TD का ब्याज कब मिलता है?</h3>

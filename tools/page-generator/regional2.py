@@ -324,23 +324,26 @@ def build(calc, lang, picks=None, **opt):
         }'''
 
     elif calc == 'td':
-        ten = [('1', X('1 साल — 6.9%', '1 বছর — 6.9%')), ('2', X('2 साल — 7.0%', '2 বছর — 7.0%')),
-               ('3', X('3 साल — 7.1%', '3 বছর — 7.1%')), ('5', X('5 साल — 7.5% (80C छूट)', '5 বছর — 7.5% (80C ছাড়)'))]
+        # Rates and quarter can be passed in (p_td_hi/p_td_bn read them from the English page's rate-check line).
+        rates = {int(k): v for k, v in (opt.get('rates') or {1: 6.9, 2: 7.0, 3: 7.1, 5: 7.5}).items()}
+        qtr = opt.get('quarter') or X('अक्टूबर–दिसंबर 2026', 'অক্টোবর–ডিসেম্বর 2026')
+        yl = X('साल', 'বছর')
+        ten = [(str(n), f'{n} {yl} — {rates[n]:.1f}%' + (X(' (80C छूट)', ' (80C ছাড়)') if n == 5 else '')) for n in (1, 2, 3, 5)]
         form = (field('amt', X('कितना जमा करेंगे', 'কত টাকা রাখবেন'), 100000, 1000, 10000000, 100,
                       help=X('कम से कम ₹1,000; ऊपर कोई सीमा नहीं।', 'কমপক্ষে ₹1,000; ওপরে কোনো সীমা নেই।'))
-                + select('ten', X('मियाद चुनें (अक्टूबर–दिसंबर 2026 की दरें)', 'মেয়াদ বাছুন (অক্টোবর–ডিসেম্বর 2026-এর হার)'), ten, '5'))
+                + select('ten', X(f'मियाद चुनें ({qtr} की दरें)', f'মেয়াদ বাছুন ({qtr}-এর হার)'), ten, '5'))
         result = (kpis(X('पोस्ट ऑफ़िस TD का हिसाब', 'পোস্ট অফিস TD-র হিসেব'), ('yr', X('हर साल ब्याज मिलेगा', 'প্রতি বছর সুদ পাবেন')),
                        [('tot', X('पूरी मियाद में ब्याज', 'পুরো মেয়াদে সুদ')), ('back', X('मियाद पूरी होने पर वापस', 'মেয়াদ শেষে ফেরত'))])
-                  + para('eff') + para('re'))
-        T['rates'] = {'1': 6.9, '2': 7.0, '3': 7.1, '5': 7.5}
+                  + para('eff'))
+        T['rates'] = {str(n): r for n, r in rates.items()}
         T['eff'] = X('ब्याज हर तिमाही जुड़ता है पर साल में एक बार मिलता है, इसलिए {r}% की दर पर असल सालाना कमाई {e}% बनती है।', 'সুদ প্রতি তিন মাসে হিসেব হয় কিন্তু বছরে একবার দেওয়া হয়, তাই {r}% হারে আসল বার্ষিক আয় দাঁড়ায় {e}%।')
-        T['re'] = X('अगर हर साल का ब्याज फिर से TD में डालते रहें, तो अंत में लगभग {v} हाथ आएँगे।', 'প্রতি বছরের সুদ আবার TD-তে রেখে দিলে শেষে মোটামুটি {v} হাতে আসবে।')
         script = r'''
         function calc() {
+            // Compounded quarterly, paid out once a year (India Post method): yearly = P x [(1 + r/4)^4 - 1], rounded to the rupee.
             var P = NG.val('amt'), n = +document.getElementById('ten').value, r = T.rates[n] / 100, e = Math.pow(1 + r / 4, 4) - 1;
-            NG.setText('yr', inr(P * e)); NG.setText('tot', inr(P * e * n)); NG.setText('back', inr(P));
+            var yearly = Math.round(P * e);
+            NG.setText('yr', inr(yearly)); NG.setText('tot', inr(yearly * n)); NG.setText('back', inr(P));
             NG.setText('eff', T.eff.replace('{r}', (r * 100).toFixed(1)).replace('{e}', (e * 100).toFixed(2)));
-            NG.setText('re', T.re.replace('{v}', inr(P * Math.pow(1 + e, n))));
         }'''
 
     elif calc == 'pmjjby':

@@ -200,6 +200,9 @@ Publish **2 new calculators per week** using the same template as the new pages 
 - [x] APY/KVP (`apy_kvp_deep.py`): APY contribution table read from the page's own PFRDA chart, rules, FAQs, taxpayer-rule fixes; KVP doubling table, comparison, wrong 80C claim removed, calculator tenure fixed (115 months).
 - [x] Hindi/Bengali MIS (`p_mis_hi.py`, `p_mis_bn.py`, `mis_rates.py`): payout table ₹1–15 lakh, deposit tool, comparison, couple example, FAQs.
 - [x] SBI savings garbled FAQ rewritten; MSSC FAQ data synced (scheme closed since 31 March 2025 on all languages).
+- [x] Hindi/Bengali Post Office TD and RD (`p_td_hi/bn.py`, `p_rd_hi/bn.py`, `td_rd_rates.py`): interest and maturity tables from the English rate-check lines, rules, comparisons, FAQs; TD calculator uses yearly payout (`regional2.py`).
+- [x] Hindi/Bengali APY and KVP (`p_apy_kvp_hi/bn.py`, `apy_kvp_rates.py`): contribution table from the official chart, doubling table, comparison, rules, FAQs.
+- [x] Hindi/Bengali MIS old text follows live rates (`mis_rates.live`); English SCSS duplicate FAQs removed; English PO RD rule lists merged.
 - [ ] Owner: check every number on `bank-balance-check` against the banks' own sites.
 - [x] Redirects for the two 404s Google reported: `/fd-calculator` and `/sukanya-samriddhi-`.
 - [x] Sitemap resubmitted (owner, 26 Dec): read the same day, 451 pages.
