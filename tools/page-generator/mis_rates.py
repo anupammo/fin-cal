@@ -70,3 +70,35 @@ def goal_js(lang, T):
                     if(i){{i.addEventListener('input',u);u()}}}})();
                     </script>
 '''
+
+
+# --- keep the older hand-written figures on the hi/bn MIS pages in step with the live rates ---
+RD = _rate('post-office-rd-calculator.html', r'Current rate: <b>([\d.]+)%')
+
+
+def rd_value(p, r=None, n=60):
+    """Post Office RD maturity, same method as the RD page's calculator (each instalment compounds quarterly)."""
+    r = RD if r is None else r
+    return sum(p * (1 + r / 400) ** (4 * (n - k + 1) / 12) for k in range(1, n + 1))
+
+
+# Figures the page text was first written with (MIS 7.4%, Oct–Dec 2026). live() swaps each for today's value,
+# so a rate change only needs the English rate-check lines updated and the pages rebuilt.
+_BASE = {'7.4%': lambda: pct(R),
+         '₹5,550': lambda: inr(mo(900000)), '₹66,600': lambda: inr(mo(900000) * 12), '₹3,33,000': lambda: inr(mo(900000) * 60),
+         '₹9,250': lambda: inr(mo(1500000)), '₹1,11,000': lambda: inr(mo(1500000) * 12),
+         '₹3,96,080': lambda: inr(rd_value(round(mo(900000))))}
+_BASE_Q = {'hi': ('अक्टूबर–दिसंबर 2026', 'अक्टू–दिस 2026'), 'bn': ('অক্টোবর–ডিসেম্বর 2026', 'অক্টো–ডিসে 2026')}
+
+
+def live(s, lang):
+    if not isinstance(s, str):
+        return s
+    for old, f in _BASE.items():
+        s = s.replace(old, f())
+    full, short = _BASE_Q[lang]
+    q = quarter(lang)
+    s = s.replace(full, q)
+    if q != full:  # the glance tile uses a short form; once the quarter changes, show the full month names
+        s = s.replace(short, q)
+    return s

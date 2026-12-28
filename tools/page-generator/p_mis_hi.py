@@ -1,5 +1,5 @@
 from regional import make, glance, note, table
-from mis_rates import R, SC, TD5, quarter, inr, pct, mo, need, sc_q, DEPOSITS, GOALS, goal_js
+from mis_rates import live, R, SC, TD5, quarter, inr, pct, mo, need, sc_q, DEPOSITS, GOALS, goal_js
 
 Q = quarter('hi')
 lakh = lambda p: f'₹{p / 100000:g} लाख'
@@ -113,9 +113,11 @@ faqs = [
      'नहीं, बचत खाते में पड़े ब्याज पर सिर्फ़ बचत खाते की दर (लगभग 4%) मिलती है। बेहतर है कि उसे पोस्ट ऑफिस RD में अपने-आप जमा करवाएँ।'),
 ]
 
+content = live(content, 'hi')
+faqs = [tuple(live(x, 'hi') for x in qa) for qa in faqs]
 PAGE = make('mis', 'hi', published='2026-12-11T10:00:00+05:30', picks=('amt', [(500000, '₹5 लाख'), (900000, '₹9 लाख (सिंगल)'), (1500000, '₹15 लाख (जॉइंट)')]),
-            title='पोस्ट ऑफिस MIS कैलकुलेटर 2026: हर महीने कितना ब्याज मिलेगा? | Nivesguru',
-            description='पोस्ट ऑफिस मंथली इनकम स्कीम कैलकुलेटर हिंदी में: जमा रकम डालें और देखें हर महीने कितनी पक्की आमदनी होगी। 7.4% ब्याज, सिंगल ₹9 लाख/जॉइंट ₹15 लाख सीमा, नियम और टैक्स।',
+            title=live('पोस्ट ऑफिस MIS कैलकुलेटर 2026: हर महीने कितना ब्याज मिलेगा? | Nivesguru', 'hi'),
+            description=live('पोस्ट ऑफिस मंथली इनकम स्कीम कैलकुलेटर हिंदी में: जमा रकम डालें और देखें हर महीने कितनी पक्की आमदनी होगी। 7.4% ब्याज, सिंगल ₹9 लाख/जॉइंट ₹15 लाख सीमा, नियम और टैक्स।', 'hi'),
             app_name='पोस्ट ऑफिस MIS कैलकुलेटर', h1='पोस्ट ऑफिस MIS कैलकुलेटर — हर महीने कितनी आमदनी होगी?', crumb='पोस्ट ऑफिस MIS कैलकुलेटर',
-            tagline='7.4% ब्याज (अक्टूबर–दिसंबर 2026) · हर महीने भुगतान · सरकार की गारंटी',
-            basis='राष्ट्रीय बचत योजना की दरें, अक्टूबर–दिसंबर 2026', content=content, faqs=faqs)
+            tagline=live('7.4% ब्याज (अक्टूबर–दिसंबर 2026) · हर महीने भुगतान · सरकार की गारंटी', 'hi'),
+            basis=live('राष्ट्रीय बचत योजना की दरें, अक्टूबर–दिसंबर 2026', 'hi'), content=content, faqs=faqs)

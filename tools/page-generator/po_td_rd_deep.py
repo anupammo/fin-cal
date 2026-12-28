@@ -231,6 +231,7 @@ RD_B = f'''<!-- potdrd-deep:rd-rules -->
                     <h2 id="rd-rules">Post Office RD rules in detail</h2>
                     <ul>
                         <li><b>Deposit:</b> at least ₹100 a month, then in multiples of ₹10. No maximum.</li>
+                        <li><b>Due date:</b> pay by the 15th if the account was opened between the 1st and 15th, otherwise by the end of the month. You can also pay instalments in advance.</li>
                         <li><b>Term:</b> 5 years (60 instalments). At maturity you can extend it once for another 5 years.</li>
                         <li><b>Missed instalments:</b> each late month brings a small default fee. After 4 missed instalments in a row the account is
                             discontinued; you can revive it within 2 months by paying the missed deposits and the fee. Check the current fee at the post office.</li>
@@ -264,8 +265,10 @@ RD_FAQ = [
 ]
 
 s = read(RD)
-s = put(s, 'rd-table', RD_A, '                    <h2>Rules to remember</h2>')
+# The page's older short "Rules to remember" list overlaps the detailed rules below; its two extra points live in RD_B now.
+s = re.sub(r'                    <h2>Rules to remember</h2>\n\s*<ul>.*?</ul>\n\n?', '', s, count=1, flags=re.S)
 s = put(s, 'rd-rules', RD_B, '                    <h2>Related calculators</h2>')
+s = put(s, 'rd-table', RD_A, '<!-- potdrd-deep:rd-rules -->')
 s = re.sub(r'<!-- potdrd-deep:faq -->.*?<!-- /potdrd-deep:faq -->\n', '', s, flags=re.S)
 anchor = '                    <p class="small text-muted mt-5">Disclaimer'
 assert anchor in s
