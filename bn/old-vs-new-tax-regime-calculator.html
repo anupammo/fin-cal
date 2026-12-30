@@ -566,6 +566,7 @@
         </div>
     </header>
     <!-- ng-early-calc -->
+    <script src="/assets/js/tax-rules.js?v=1b54bab8ed"></script>
     <script src="/calc-core.js"></script>
     <script>
 var S = {"cheaper": "<b>{r} ব্যবস্থায় বছরে {d} কম কর</b>।", "new": "নতুন", "old": "পুরনো", "same": "দুই ব্যবস্থাতেই কর সমান।", "have": "আপনার ছাড় {h}; পুরনো ব্যবস্থাকে নতুনের সমান হতে অন্তত {n} লাগবে।", "zero": "নতুন ব্যবস্থায় আপনার কর শূন্য, তাই পুরনো ব্যবস্থা বড়জোর সমান হতে পারে।", "gap": "আরও {g} ছাড় পেলে পুরনো ব্যবস্থা সস্তা হতে শুরু করবে।", "ahead": "আপনি ব্রেক-ইভেনের চেয়ে {g} এগিয়ে, তাই পুরনো ব্যবস্থায় সাশ্রয়।", "never": "প্রযোজ্য নয়", "lakh": "লাখ"};
@@ -579,8 +580,9 @@ var S = {"cheaper": "<b>{r} ব্যবস্থায় বছরে {d} ক�
         function calc() {
             var f = NG.inr, age = document.getElementById('age').value, sal = document.getElementById('salaried').checked;
             var base = { gross: NG.val('gross'), other: NG.val('other'), salaried: sal, ageGroup: age };
-            var ded = Math.min(NG.val('d80c'), 150000) + NG.val('d80d') + NG.val('hra') + Math.min(NG.val('home'), 200000) +
-                Math.min(NG.val('nps'), 50000) + NG.val('oth');
+            var LIM = (NG.rules && NG.rules().limits) || { c80: 150000, ccd1b: 50000, homeLoan: 200000 };
+            var ded = Math.min(NG.val('d80c'), LIM.c80) + NG.val('d80d') + NG.val('hra') + Math.min(NG.val('home'), LIM.homeLoan) +
+                Math.min(NG.val('nps'), LIM.ccd1b) + NG.val('oth');
             var n = NG.computeTax('new', base).total, o = oldTax(base, ded);
             NG.setText('newTax', f(n)); NG.setText('oldTax', f(o));
             var best = n <= o ? 'new' : 'old';
@@ -616,7 +618,9 @@ var S = {"cheaper": "<b>{r} ব্যবস্থায় বছরে {d} ক�
                     <h2>মাইনে অনুযায়ী ব্রেক-ইভেন ছাড় (FY 2026-27, 60-এর কম বয়স)</h2>
                     <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr><th>মাইনে</th><th>নতুন ব্যবস্থায় কর</th><th>পুরনো ব্যবস্থায় সমান হতে ছাড়</th></tr></thead>
+                        <!-- taxrules:be-table -->
                         <tbody><tr><td>₹8 লাখ</td><td>₹0</td><td>₹2,50,000</td></tr><tr><td>₹10 লাখ</td><td>₹0</td><td>₹4,50,000</td></tr><tr><td>₹12.75 লাখ</td><td>₹0</td><td>₹7,25,000</td></tr><tr><td>₹15 লাখ</td><td>₹97,500</td><td>₹5,44,000</td></tr><tr><td>₹18 লাখ</td><td>₹1,50,800</td><td>₹6,42,000</td></tr><tr><td>₹20 লাখ</td><td>₹1,92,400</td><td>₹7,09,000</td></tr><tr><td>₹25 লাখ</td><td>₹3,19,800</td><td>₹8,00,000</td></tr><tr><td>₹30 লাখ</td><td>₹4,75,800</td><td>₹8,00,000</td></tr></tbody>
+                        <!-- /taxrules:be-table -->
                     </table></div>
                     <p class="small">চাকরিজীবী, স্ট্যান্ডার্ড ডিডাকশন ধরা হয়েছে (নতুনে ₹75,000, পুরনোতে ₹50,000), 4% সেস, অন্য আয় নেই।
                         "ছাড়" মানে স্ট্যান্ডার্ড ডিডাকশন বাদে পুরনো ব্যবস্থায় যা কিছু বাদ দেন।</p>

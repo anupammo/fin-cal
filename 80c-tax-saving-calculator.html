@@ -625,25 +625,27 @@
         </div>
     </header>
     <!-- ng-early-calc -->
+    <script src="/assets/js/tax-rules.js?v=1b54bab8ed"></script>
     <script src="/calc-core.js"></script>
     <script>
         function calc() {
             var f = NG.inr, age = document.getElementById('age').value;
             var raw80c = NG.val('epf') + NG.val('ppf') + NG.val('elss') + NG.val('lic') + NG.val('homep') + NG.val('fees') + NG.val('oth');
-            var c80 = Math.min(raw80c, 150000), room = 150000 - c80;
-            var nps = Math.min(NG.val('nps'), 50000);
-            var selfCap = age === 'normal' ? 25000 : 50000;
-            var parCap = document.getElementById('parSen').checked ? 50000 : 25000;
+            var LIM = (NG.rules && NG.rules().limits) || { c80: 150000, ccd1b: 50000, d80Self: 25000, d80SelfSenior: 50000, d80Parents: 25000, d80ParentsSenior: 50000, homeLoan: 200000 };
+            var C80 = LIM.c80, c80 = Math.min(raw80c, C80), room = C80 - c80;
+            var nps = Math.min(NG.val('nps'), LIM.ccd1b);
+            var selfCap = age === 'normal' ? LIM.d80Self : LIM.d80SelfSenior;
+            var parCap = document.getElementById('parSen').checked ? LIM.d80ParentsSenior : LIM.d80Parents;
             var d80 = Math.min(NG.val('hself'), selfCap) + Math.min(NG.val('hpar'), parCap);
             var base = { gross: NG.val('sal'), salaried: true, ageGroup: age, ded80D: d80, nps1B: nps,
                          hra: NG.val('hra'), homeLoan: NG.val('hint') };
             var o = NG.computeTax('old', Object.assign({ ded80C: c80 }, base));
-            var full = NG.computeTax('old', Object.assign({ ded80C: 150000 }, base));
+            var full = NG.computeTax('old', Object.assign({ ded80C: C80 }, base));
             var n = NG.computeTax('new', base);
-            NG.setText('used', f(c80) + ' of ₹ 1,50,000');
-            document.getElementById('bUsed').style.width = (c80 / 150000 * 100) + '%';
-            NG.setText('room', room > 0 ? f(room) + ' of 80C room left' + (raw80c > 150000 ? '' : '.') :
-                (raw80c > 150000 ? 'Limit reached: ' + f(raw80c - 150000) + ' above the cap earns no extra deduction.' : 'Limit fully used.'));
+            NG.setText('used', f(c80) + ' of ' + f(C80));
+            document.getElementById('bUsed').style.width = (c80 / C80 * 100) + '%';
+            NG.setText('room', room > 0 ? f(room) + ' of 80C room left' + (raw80c > C80 ? '' : '.') :
+                (raw80c > C80 ? 'Limit reached: ' + f(raw80c - C80) + ' above the cap earns no extra deduction.' : 'Limit fully used.'));
             NG.setText('newTax', f(n.total)); NG.setText('oldTax', f(o.total));
             var best = n.total <= o.total ? 'new' : 'old';
             document.getElementById('boxNew').classList.toggle('ng-best', best === 'new');
@@ -659,7 +661,7 @@
                 (room > 0 ? 'Extra 80C investment would not reduce your tax further.' : ''));
             function r(l, v) { return '<tr><td>' + l + '</td><td class="text-end">' + f(v) + '</td></tr>'; }
             NG.setHTML('ded', r('Standard deduction', o.stdDeduction) + r('Section 80C', c80) + r('NPS 80CCD(1B)', nps) +
-                r('Section 80D', d80) + r('HRA + home-loan interest', NG.val('hra') + Math.min(NG.val('hint'), 200000)) +
+                r('Section 80D', d80) + r('HRA + home-loan interest', NG.val('hra') + Math.min(NG.val('hint'), LIM.homeLoan)) +
                 '<tr><td><b>Taxable income (old)</b></td><td class="text-end"><b>' + f(o.taxable) + '</b></td></tr>');
         }
         NG.bind(calc);
@@ -703,14 +705,17 @@
                         October–December 2026 and are reviewed every quarter.</p>
 
                     <h2>Beyond ₹1.5 lakh: other deductions</h2>
+                    <!-- taxrules:other-deductions -->
                     <ul>
-                        <li><b>NPS – 80CCD(1B):</b> an extra ₹50,000 for your own NPS contribution, over and above 80C.</li>
-                        <li><b>Health insurance – 80D:</b> up to ₹25,000 for yourself, spouse and children (₹50,000 if you
-                            are 60+), plus up to ₹25,000 for parents (₹50,000 if they are 60+). Preventive health
+                        <li><b>NPS – 80CCD(1B):</b> an extra ₹50,000 for your own NPS contribution, over and above
+                            80C.</li>
+                        <li><b>Health insurance – 80D:</b> up to ₹25,000 for yourself, spouse and children (₹50,000 if
+                            you are 60+), plus up to ₹25,000 for parents (₹50,000 if they are 60+). Preventive health
                             check-ups of up to ₹5,000 count within these limits.</li>
                         <li><b>Employer NPS – 80CCD(2):</b> allowed in both regimes.</li>
                         <li><b>HRA and home-loan interest (24(b)):</b> old regime only.</li>
                     </ul>
+                    <!-- /taxrules:other-deductions -->
 
                     <h2>Example</h2>
                     <p>A salaried person earning ₹15 lakh with ₹72,000 of EPF and ₹25,000 of health insurance pays about
