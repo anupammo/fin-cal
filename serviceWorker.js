@@ -5,7 +5,7 @@
  * - Money Hub: smart notifications via Periodic Background Sync (where supported) and notification clicks.
  * Bump VERSION whenever cached assets change in a way that must reach users at once.
  */
-const VERSION = 'ng-v3-2026-12-30a';
+const VERSION = 'ng-v3-2026-12-30b';
 const STATIC = VERSION + '-static';
 const PAGES = VERSION + '-pages';
 const CORE = [
@@ -17,6 +17,7 @@ const CORE = [
     '/assets/vendor/bootstrap.bundle.min.js',
     '/assets/fonts/inter-var.woff2',
     '/calc-core.js',
+    '/assets/js/tax-rules.js?v=1b54bab8ed',
     '/app.js',
     '/favicon-32x32.png'
 ];

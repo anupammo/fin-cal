@@ -1,5 +1,6 @@
 import os
 import json, re, subprocess, html as H
+import tax_blocks
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 import os, datetime
@@ -119,6 +120,8 @@ def strip_tags(s):
 
 def page(p):
     lang = p.get('lang', 'en')
+    # Tax-rule tables and notes between <!-- taxrules:NAME --> markers come from tax_rules.py
+    p = dict(p, content=tax_blocks.apply(p.get('content', ''), lang))
     L = LABELS[lang]
     P = PIECES[lang]
     prefix = '' if lang == 'en' else lang + '/'

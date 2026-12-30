@@ -330,25 +330,27 @@
         </div>
     </header>
     <!-- ng-early-calc -->
+    <script src="/assets/js/tax-rules.js?v=1b54bab8ed"></script>
     <script src="/calc-core.js"></script>
     <script>
         function calc() {
             var f = NG.inr, age = document.getElementById('age').value;
             var raw80c = NG.val('epf') + NG.val('ppf') + NG.val('elss') + NG.val('lic') + NG.val('homep') + NG.val('fees') + NG.val('oth');
-            var c80 = Math.min(raw80c, 150000), room = 150000 - c80;
-            var nps = Math.min(NG.val('nps'), 50000);
-            var selfCap = age === 'normal' ? 25000 : 50000;
-            var parCap = document.getElementById('parSen').checked ? 50000 : 25000;
+            var LIM = (NG.rules && NG.rules().limits) || { c80: 150000, ccd1b: 50000, d80Self: 25000, d80SelfSenior: 50000, d80Parents: 25000, d80ParentsSenior: 50000, homeLoan: 200000 };
+            var C80 = LIM.c80, c80 = Math.min(raw80c, C80), room = C80 - c80;
+            var nps = Math.min(NG.val('nps'), LIM.ccd1b);
+            var selfCap = age === 'normal' ? LIM.d80Self : LIM.d80SelfSenior;
+            var parCap = document.getElementById('parSen').checked ? LIM.d80ParentsSenior : LIM.d80Parents;
             var d80 = Math.min(NG.val('hself'), selfCap) + Math.min(NG.val('hpar'), parCap);
             var base = { gross: NG.val('sal'), salaried: true, ageGroup: age, ded80D: d80, nps1B: nps,
                          hra: NG.val('hra'), homeLoan: NG.val('hint') };
             var o = NG.computeTax('old', Object.assign({ ded80C: c80 }, base));
-            var full = NG.computeTax('old', Object.assign({ ded80C: 150000 }, base));
+            var full = NG.computeTax('old', Object.assign({ ded80C: C80 }, base));
             var n = NG.computeTax('new', base);
-            NG.setText('used', f(c80) + ' / ₹ 1,50,000');
-            document.getElementById('bUsed').style.width = (c80 / 150000 * 100) + '%';
+            NG.setText('used', f(c80) + ' / ' + f(C80));
+            document.getElementById('bUsed').style.width = (c80 / C80 * 100) + '%';
             NG.setText('room', room > 0 ? '80C में ' + f(room) + ' की गुंजाइश बाकी है।' :
-                (raw80c > 150000 ? 'सीमा पूरी: सीमा से ऊपर के ' + f(raw80c - 150000) + ' पर कोई अतिरिक्त कटौती नहीं मिलती।' : 'सीमा पूरी तरह इस्तेमाल हो चुकी है।'));
+                (raw80c > C80 ? 'सीमा पूरी: सीमा से ऊपर के ' + f(raw80c - C80) + ' पर कोई अतिरिक्त कटौती नहीं मिलती।' : 'सीमा पूरी तरह इस्तेमाल हो चुकी है।'));
             NG.setText('newTax', f(n.total)); NG.setText('oldTax', f(o.total));
             var best = n.total <= o.total ? 'new' : 'old';
             document.getElementById('boxNew').classList.toggle('ng-best', best === 'new');
@@ -364,7 +366,7 @@
                 (room > 0 ? 'और 80C निवेश से आपका टैक्स कम नहीं होगा।' : ''));
             function r(l, v) { return '<tr><td>' + l + '</td><td class="text-end">' + f(v) + '</td></tr>'; }
             NG.setHTML('ded', r('स्टैंडर्ड डिडक्शन', o.stdDeduction) + r('धारा 80C', c80) + r('NPS 80CCD(1B)', nps) +
-                r('धारा 80D', d80) + r('HRA + होम लोन ब्याज', NG.val('hra') + Math.min(NG.val('hint'), 200000)) +
+                r('धारा 80D', d80) + r('HRA + होम लोन ब्याज', NG.val('hra') + Math.min(NG.val('hint'), LIM.homeLoan)) +
                 '<tr><td><b>कर योग्य आय (पुरानी)</b></td><td class="text-end"><b>' + f(o.taxable) + '</b></td></tr>');
         }
         NG.bind(calc);

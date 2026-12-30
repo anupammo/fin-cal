@@ -208,6 +208,8 @@ Publish **2 new calculators per week** using the same template as the new pages 
 - [x] Hub guides on 6 English hubs (`hub_guides.py` via `p_hubs.py`).
 - [x] Investment calculators (`invest_deep.py`): SIP, step-up, lumpsum, SWP, CAGR, XIRR worked tables, comparisons, FAQs; SIP rate parseInt bug fixed; return claims removed. Re-run after rebuilding p_stepup/p_cagr/p_xirr.
 - [x] Article JSON-LD url fixed on 4 pages that pointed at another page.
+- [x] Budget prep: tax rules for FY 2026-27 in `tools/page-generator/tax_rules.py`; `tax_apply.py` (also run by `build_taxseason.sh`) writes `assets/js/tax-rules.js` and the slab/break-even/advance-tax tables on 11 pages; `calc-core.js` reads `window.NG_TAX`. Draft `budget_2027_draft.py` → `tools/page-generator/drafts/budget-2027.html` (not live). Budget-day steps are in the draft's header.
+- [ ] Budget day (1 Feb 2027): owner confirms announced changes; publish the Budget 2027 page; switch calculators only when pages move to FY 2027-28.
 - [ ] Owner: check every number on `bank-balance-check` against the banks' own sites.
 - [x] Redirects for the two 404s Google reported: `/fd-calculator` and `/sukanya-samriddhi-`.
 - [x] Sitemap resubmitted (owner, 26 Dec): read the same day, 451 pages.

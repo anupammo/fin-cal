@@ -320,6 +320,7 @@
         </div>
     </header>
     <!-- ng-early-calc -->
+    <script src="/assets/js/tax-rules.js?v=1b54bab8ed"></script>
     <script src="/calc-core.js"></script>
     <script>
         function row(label, a, b) {
@@ -381,6 +382,7 @@
                     <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr><th>Taxable income</th><th>Tax rate</th></tr></thead>
                         <tbody>
+                            <!-- taxrules:new-slabs -->
                             <tr><td>Up to ₹4,00,000</td><td>Nil</td></tr>
                             <tr><td>₹4,00,001 – ₹8,00,000</td><td>5%</td></tr>
                             <tr><td>₹8,00,001 – ₹12,00,000</td><td>10%</td></tr>
@@ -388,55 +390,70 @@
                             <tr><td>₹16,00,001 – ₹20,00,000</td><td>20%</td></tr>
                             <tr><td>₹20,00,001 – ₹24,00,000</td><td>25%</td></tr>
                             <tr><td>Above ₹24,00,000</td><td>30%</td></tr>
+                            <!-- /taxrules:new-slabs -->
                         </tbody>
                     </table></div>
+                    <!-- taxrules:new-notes -->
                     <ul>
                         <li><b>Standard deduction:</b> ₹75,000 for salaried employees and pensioners.</li>
                         <li><b>Rebate (Section 87A):</b> up to ₹60,000, so there is <b>no tax if taxable income is up
-                            to ₹12 lakh</b>. For salaried people that means zero tax on a salary up to ₹12.75 lakh.</li>
+                            to ₹12 lakh</b>. For salaried people that means zero tax on a salary up to ₹12.75
+                            lakh.</li>
                         <li><b>Marginal relief:</b> if your taxable income is just above ₹12 lakh, your tax cannot be
                             more than the income above ₹12 lakh. Example: on ₹12.10 lakh the slab tax is ₹61,500, but
                             you pay only ₹10,000 + cess.</li>
-                        <li>The new regime is the <b>default</b>. Most deductions (80C, 80D, HRA, home-loan interest on
-                            a self-occupied house) are not allowed; employer NPS contribution under 80CCD(2) is.</li>
+                        <li>The new regime is the <b>default</b>. Most deductions (80C, 80D, HRA, home-loan interest
+                            on a self-occupied house) are not allowed; employer NPS contribution under 80CCD(2)
+                            is.</li>
                     </ul>
+                    <!-- /taxrules:new-notes -->
 
                     <h2>Old tax regime slabs</h2>
                     <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr><th>Taxable income</th><th>Below 60</th><th>60 – 79</th><th>80+</th></tr></thead>
                         <tbody>
+                            <!-- taxrules:old-slabs -->
                             <tr><td>Up to ₹2,50,000</td><td>Nil</td><td>Nil</td><td>Nil</td></tr>
                             <tr><td>₹2,50,001 – ₹3,00,000</td><td>5%</td><td>Nil</td><td>Nil</td></tr>
                             <tr><td>₹3,00,001 – ₹5,00,000</td><td>5%</td><td>5%</td><td>Nil</td></tr>
                             <tr><td>₹5,00,001 – ₹10,00,000</td><td>20%</td><td>20%</td><td>20%</td></tr>
                             <tr><td>Above ₹10,00,000</td><td>30%</td><td>30%</td><td>30%</td></tr>
+                            <!-- /taxrules:old-slabs -->
                         </tbody>
                     </table></div>
-                    <p>Under the old regime the standard deduction is ₹50,000 and the 87A rebate is ₹12,500, so
-                        there is no tax up to ₹5 lakh of taxable income. In exchange you can claim deductions such as
-                        80C (₹1.5 lakh), 80D, HRA, home-loan interest (₹2 lakh), NPS 80CCD(1B) (₹50,000) and more.</p>
+                    <!-- taxrules:old-notes -->
+                    <p>Under the old regime the standard deduction is ₹50,000 and the 87A rebate is ₹12,500, so there
+                        is no tax up to ₹5 lakh of taxable income. In exchange you can claim deductions such as 80C
+                        (₹1.5 lakh), 80D, HRA, home-loan interest (₹2 lakh), NPS 80CCD(1B) (₹50,000) and more.</p>
+                    <!-- /taxrules:old-notes -->
 
                     <h2>Surcharge and cess</h2>
-                    <p>A surcharge applies on high incomes: 10% above ₹50 lakh, 15% above ₹1 crore, 25% above
-                        ₹2 crore, and in the old regime 37% above ₹5 crore (the new regime caps it at 25%). Marginal
+                    <!-- taxrules:surcharge -->
+                    <p>A surcharge applies on high incomes: 10% above ₹50 lakh, 15% above ₹1 crore, 25% above ₹2
+                        crore, and in the old regime 37% above ₹5 crore (the new regime caps it at 25%). Marginal
                         relief on surcharge is applied automatically. A 4% health and education cess is then added on
                         tax plus surcharge.</p>
+                    <!-- /taxrules:surcharge -->
 
                     <h2>Worked example: ₹15 lakh salary</h2>
-                    <p><b>New regime:</b> ₹15,00,000 − ₹75,000 standard deduction = ₹14,25,000 taxable. Tax =
-                        ₹20,000 (4–8L) + ₹40,000 (8–12L) + ₹33,750 (12–14.25L at 15%) = ₹93,750, plus 4% cess
-                        = <b>₹97,500</b>.</p>
+                    <!-- taxrules:example-15l -->
+                    <p><b>New regime:</b> ₹15,00,000 − ₹75,000 standard deduction = ₹14,25,000 taxable. Tax = ₹20,000
+                        (4–8L) + ₹40,000 (8–12L) + ₹33,750 (12–14.25L at 15%) = ₹93,750, plus 4% cess =
+                        <b>₹97,500</b>.</p>
                     <p><b>Old regime</b> with ₹1.5 lakh 80C and ₹25,000 80D: ₹15,00,000 − ₹50,000 − ₹1,75,000 =
                         ₹12,75,000 taxable. Tax = ₹12,500 + ₹1,00,000 + ₹82,500 = ₹1,95,000, plus cess =
                         <b>₹2,02,800</b>. The new regime saves over ₹1 lakh here. The old regime usually wins only
                         when you have large HRA and home-loan deductions.</p>
+                    <!-- /taxrules:example-15l -->
 
                     <h2>Old vs new regime: which should you choose?</h2>
                     <ul>
+                        <!-- taxrules:be-tip -->
                         <li>Break-even deductions (beyond the standard deduction) for a salaried person below 60:
                             about <b>₹5.4 lakh at ₹15 lakh salary and ₹7.1 lakh at ₹20 lakh</b>. If your deductions
-                            are lower than this, the new regime is cheaper. Up to ₹12.75 lakh salary the new regime
-                            is always better because the tax is zero.</li>
+                            are lower than this, the new regime is cheaper. Up to ₹12.75 lakh salary the new regime is
+                            always better because the tax is zero.</li>
+                        <!-- /taxrules:be-tip -->
                         <li>If you pay high rent in a metro and also have a home loan, check both — the calculator
                             shows the exact break-even for your numbers.</li>
                         <li>Salaried employees can switch regime every year when filing the return. Those with business

@@ -24,6 +24,21 @@ python3 inject_links_5.py                              # old vs new regime, rent
 Tax-season pages (all three languages): `./build_taxseason.sh` rebuilds them from `p_taxseason.py` and runs the pipeline.
 After rebuilding any page, mirror it into the Eleventy source with `node scripts/migrate-page.mjs <page.html>`.
 
+### Income tax rules (one settings file)
+
+`tax_rules.py` holds every income tax rule the site uses (FY label, both regimes' slabs, 87A rebate,
+standard deduction, cess, surcharge, 80C/80D/80CCD(1B)/24(b) limits, advance-tax dates and shares).
+After editing it, run `python3 tools/page-generator/tax_apply.py` from the repo root (run it twice: the
+second run must change nothing). It rewrites `assets/js/tax-rules.js` (`window.NG_TAX`, loaded just before
+`calc-core.js` on the income tax, old vs new regime, 80C and advance tax pages), the fallback copy inside
+`calc-core.js` (used by salary, HRA, TDS and other pages that do not load tax-rules.js), the service-worker
+pre-cache entry, and every `<!-- taxrules:NAME -->` block on those pages (slab tables, notes, examples,
+break-even and advance-tax tables). `tax_blocks.py` renders the blocks; `base.page()` fills them too, so
+regenerating a page keeps them current. Run `tax_apply.py` again after any regeneration or pipeline run,
+then `node scripts/migrate-page.mjs` on the pages it lists, and fix the lines it reports as still quoting
+an old value (FAQs and their JSON-LD, form labels, worked examples outside the blocks).
+`budget_2027_draft.py` is the unpublished "Budget 2027: what changed" page; its header lists the Budget-day steps.
+
 ### Hindi and Bengali pages
 
 - `regional.py` holds the shared calculator widgets (form, results, maths) for the six small-savings

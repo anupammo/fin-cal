@@ -5,6 +5,7 @@ rent receipt generator, advance tax calculator, old vs new regime break-even cal
 """
 import json
 from base import field, select, check, page
+import tax_blocks
 
 ALL = ['en', 'hi', 'bn']
 IMG = 'https://nivesguru.in/res/meta/{}.png'
@@ -451,7 +452,11 @@ def advance_page(lang):
         ontime=L(lang, 'No interest so far. Keep paying by the due dates above.', 'अब तक कोई ब्याज नहीं। ऊपर की तारीख़ों तक जमा करते रहें।', 'এ পর্যন্ত কোনো সুদ নেই। ওপরের তারিখগুলোর মধ্যে জমা দিতে থাকুন।'),
         noint=L(lang, 'No interest: your payments are on schedule.', 'कोई ब्याज नहीं: आपका भुगतान समय पर है।', 'কোনো সুদ নেই: আপনার পেমেন্ট সময়মতো।'),
     )
-    script = 'var S = ' + json.dumps(S, ensure_ascii=False) + ';\n' + r'''        var DUE = [new Date(2026, 5, 15, 23, 59), new Date(2026, 8, 15, 23, 59), new Date(2026, 11, 15, 23, 59), new Date(2027, 2, 15, 23, 59)];
+    script = 'var S = ' + json.dumps(S, ensure_ascii=False) + ';\n' + r'''        var ADV = (NG.rules && NG.rules().advance) || null; // due dates and shares: tax_rules.py
+        function day(iso) { var p = iso.split('-'); return new Date(+p[0], p[1] - 1, +p[2], 23, 59); }
+        var DUE = ADV ? ADV.due.map(day) : [new Date(2026, 5, 15, 23, 59), new Date(2026, 8, 15, 23, 59), new Date(2026, 11, 15, 23, 59), new Date(2027, 2, 15, 23, 59)];
+        var FY_END = ADV ? day(ADV.fyEnd) : new Date(2027, 2, 31, 23, 59), MIN = ADV ? ADV.threshold : 10000, RATE = ADV ? ADV.interest : 0.01;
+        if (ADV && ADV.labels[document.documentElement.lang]) S.dates = ADV.labels[document.documentElement.lang];
         function h(x) { return Math.floor(Math.max(0, x) / 100) * 100; }
         function calc() {
             var f = NG.inr, regime = document.getElementById('regime').value, age = document.getElementById('age').value;
@@ -463,24 +468,25 @@ def advance_page(lang):
             NG.setText('tax', f(t)); NG.setText('net', f(net));
             var paid = [NG.val('p1'), NG.val('p2'), NG.val('p3'), NG.val('p4')], cum = [], s = 0;
             paid.forEach(function (x) { s += x; cum.push(s); });
-            var exempt = net < 10000 || (age !== 'normal' && !biz);
+            var exempt = net < MIN || (age !== 'normal' && !biz);
             if (exempt) {
-                NG.setText('next', net < 10000 ? S.none : S.senior);
-                NG.setText('msg', net < 10000 ? S.none_msg : S.senior_msg);
+                NG.setText('next', net < MIN ? S.none : S.senior);
+                NG.setText('msg', net < MIN ? S.none_msg : S.senior_msg);
                 NG.setHTML('sched', ''); NG.setText('int', ''); return;
             }
-            var pct = pres ? [0, 0, 0, 1] : [0.15, 0.45, 0.75, 1], tol = pres ? [0, 0, 0, 1] : [0.12, 0.36, 0.75, 1];
-            var months = [3, 3, 3, 1], c = 0, rows = '', now = new Date(), next = null;
+            var once = ADV ? ADV.presumptive : [0, 0, 0, 1];
+            var pct = pres ? once : (ADV ? ADV.pct : [0.15, 0.45, 0.75, 1]), tol = pres ? once : (ADV ? ADV.safe : [0.12, 0.36, 0.75, 1]);
+            var months = ADV ? ADV.months : [3, 3, 3, 1], c = 0, rows = '', now = new Date(), next = null;
             for (var i = 0; i < 4; i++) {
                 var due = pct[i] * net, ic = 0;
-                if (pct[i] > 0 && now > DUE[i] && cum[i] < tol[i] * net) ic = h(due - cum[i]) * 0.01 * months[i];
+                if (pct[i] > 0 && now > DUE[i] && cum[i] < tol[i] * net) ic = h(due - cum[i]) * RATE * months[i];
                 c += ic;
                 if (pct[i] > 0 && !next && now <= DUE[i] && cum[3] < due) next = { amt: due - Math.max(cum[i - 1] || 0, cum[3]), date: S.dates[i] };
                 if (pct[i] > 0) rows += '<tr><td>' + S.dates[i] + ' (' + Math.round(pct[i] * 100) + '%)</td><td class="text-end">' + f(due) +
                     '</td><td class="text-end">' + f(cum[i]) + '</td><td class="text-end">' + (ic ? f(ic) : '–') + '</td></tr>';
             }
-            var yearOver = now > new Date(2027, 2, 31, 23, 59);
-            var b = yearOver && cum[3] < 0.9 * net ? h(net - cum[3]) * 0.01 * 4 : 0;
+            var yearOver = now > FY_END;
+            var b = yearOver && cum[3] < 0.9 * net ? h(net - cum[3]) * RATE * 4 : 0;
             NG.setHTML('sched', rows);
             if (next && next.amt > 0) NG.setText('next', S.pay.replace('{amt}', f(next.amt)).replace('{date}', next.date));
             else if (cum[3] >= net) NG.setText('next', S.done);
@@ -524,10 +530,12 @@ ADV_CONTENT = {
                     <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr><th>Pay by</th><th>Total paid by then</th><th>44AD / 44ADA</th></tr></thead>
                         <tbody>
+                            <!-- taxrules:advance-schedule -->
                             <tr><td>15 June 2026</td><td>15% of the tax</td><td>–</td></tr>
                             <tr><td>15 September 2026</td><td>45%</td><td>–</td></tr>
                             <tr><td>15 December 2026</td><td>75%</td><td>–</td></tr>
                             <tr><td><b>15 March 2027</b></td><td>100%</td><td>100% in one go</td></tr>
+                            <!-- /taxrules:advance-schedule -->
                         </tbody>
                     </table></div>
                     <p>Anything paid by 31 March 2027 still counts as advance tax for this year, but interest for the
@@ -579,10 +587,12 @@ ADV_CONTENT = {
                     <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr><th>कब तक</th><th>तब तक कुल जमा</th><th>44AD / 44ADA</th></tr></thead>
                         <tbody>
+                            <!-- taxrules:advance-schedule -->
                             <tr><td>15 जून 2026</td><td>टैक्स का 15%</td><td>–</td></tr>
                             <tr><td>15 सितंबर 2026</td><td>45%</td><td>–</td></tr>
                             <tr><td>15 दिसंबर 2026</td><td>75%</td><td>–</td></tr>
                             <tr><td><b>15 मार्च 2027</b></td><td>100%</td><td>पूरा 100% एक बार में</td></tr>
+                            <!-- /taxrules:advance-schedule -->
                         </tbody>
                     </table></div>
                     <p>31 मार्च 2027 तक जमा की गई रकम भी इस साल का एडवांस टैक्स मानी जाती है, लेकिन 15 मार्च के बाद मार्च की कमी
@@ -633,10 +643,12 @@ ADV_CONTENT = {
                     <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr><th>কবের মধ্যে</th><th>তখন পর্যন্ত মোট জমা</th><th>44AD / 44ADA</th></tr></thead>
                         <tbody>
+                            <!-- taxrules:advance-schedule -->
                             <tr><td>15 জুন 2026</td><td>করের 15%</td><td>–</td></tr>
                             <tr><td>15 সেপ্টেম্বর 2026</td><td>45%</td><td>–</td></tr>
                             <tr><td>15 ডিসেম্বর 2026</td><td>75%</td><td>–</td></tr>
                             <tr><td><b>15 মার্চ 2027</b></td><td>100%</td><td>পুরো 100% একবারে</td></tr>
+                            <!-- /taxrules:advance-schedule -->
                         </tbody>
                     </table></div>
                     <p>31 মার্চ 2027-এর মধ্যে জমা টাকাও এ বছরের অ্যাডভান্স ট্যাক্স ধরা হয়, তবে 15 মার্চের পর মার্চের ঘাটতিতে সুদ লাগে।</p>
@@ -776,8 +788,9 @@ def regime_page(lang):
         function calc() {
             var f = NG.inr, age = document.getElementById('age').value, sal = document.getElementById('salaried').checked;
             var base = { gross: NG.val('gross'), other: NG.val('other'), salaried: sal, ageGroup: age };
-            var ded = Math.min(NG.val('d80c'), 150000) + NG.val('d80d') + NG.val('hra') + Math.min(NG.val('home'), 200000) +
-                Math.min(NG.val('nps'), 50000) + NG.val('oth');
+            var LIM = (NG.rules && NG.rules().limits) || { c80: 150000, ccd1b: 50000, homeLoan: 200000 };
+            var ded = Math.min(NG.val('d80c'), LIM.c80) + NG.val('d80d') + NG.val('hra') + Math.min(NG.val('home'), LIM.homeLoan) +
+                Math.min(NG.val('nps'), LIM.ccd1b) + NG.val('oth');
             var n = NG.computeTax('new', base).total, o = oldTax(base, ded);
             NG.setText('newTax', f(n)); NG.setText('oldTax', f(o));
             var best = n <= o ? 'new' : 'old';
@@ -817,20 +830,14 @@ def regime_page(lang):
         form=form, result=result, script=script, content=REG_CONTENT[lang], faqs=REG_FAQ[lang])
 
 
-BE_ROWS = [('₹8 lakh', '₹0', '₹2,50,000'), ('₹10 lakh', '₹0', '₹4,50,000'), ('₹12.75 lakh', '₹0', '₹7,25,000'),
-           ('₹15 lakh', '₹97,500', '₹5,44,000'), ('₹18 lakh', '₹1,50,800', '₹6,42,000'), ('₹20 lakh', '₹1,92,400', '₹7,09,000'),
-           ('₹25 lakh', '₹3,19,800', '₹8,00,000'), ('₹30 lakh', '₹4,75,800', '₹8,00,000')]
-
-
 def be_table(lang):
+    """Break-even table, worked out from tax_rules.CURRENT (tax_blocks refreshes it between the markers)."""
     hd = L(lang, ('Salary', 'New-regime tax', 'Old-regime deductions needed to match'),
            ('सैलरी', 'नई व्यवस्था में टैक्स', 'पुरानी व्यवस्था में बराबरी के लिए कटौती'),
            ('মাইনে', 'নতুন ব্যবস্থায় কর', 'পুরনো ব্যবস্থায় সমান হতে ছাড়'))
-    lk = L(lang, 'lakh', 'लाख', 'লাখ')
-    rows = ''.join(f'<tr><td>{a.replace("lakh", lk)}</td><td>{b}</td><td>{c}</td></tr>' for a, b, c in BE_ROWS)
     return f'''                    <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr><th>{hd[0]}</th><th>{hd[1]}</th><th>{hd[2]}</th></tr></thead>
-                        <tbody>{rows}</tbody>
+{tax_blocks.marked('be-table', lang, ind=' ' * 24)}
                     </table></div>
 '''
 
@@ -843,20 +850,26 @@ REG_CONTENT = {
                         it, the old regime is cheaper; below it, the new regime wins.</p>
 
                     <h2>Break-even deductions by salary (FY 2026-27, below 60)</h2>
-''' + '@@BE@@' + '''                    <p class="small">Salaried, standard deduction included (₹75,000 new, ₹50,000 old), 4% cess, no other income.
-                        "Deductions" means everything you subtract in the old regime besides the standard deduction.</p>
+''' + '@@BE@@' + '''                    <!-- taxrules:be-note -->
+                    <p class="small">Salaried, standard deduction included (₹75,000 new, ₹50,000 old), 4% cess, no
+                        other income. "Deductions" means everything you subtract in the old regime besides the
+                        standard deduction.</p>
+                    <!-- /taxrules:be-note -->
                     <p>Two things stand out. Up to ₹12.75 lakh, the new regime charges no tax at all, so the old regime can only
                         tie. And above ₹24 lakh, both regimes charge 30% at the margin, so the break-even stays at about
                         ₹8 lakh of deductions, which only people with a large HRA plus a home loan reach.</p>
 
                     <h2>How much can you realistically deduct?</h2>
+                    <!-- taxrules:deduction-list -->
                     <ul>
                         <li>Section 80C: up to ₹1,50,000 (EPF often fills much of it on its own)</li>
                         <li>Section 80D: ₹25,000 for your family, plus ₹25,000–₹50,000 for parents</li>
                         <li>NPS 80CCD(1B): ₹50,000</li>
                         <li>Home-loan interest, Section 24(b): up to ₹2,00,000 on a self-occupied home</li>
-                        <li>HRA exemption: depends on rent and salary (use the <a href="hra-calculator">HRA calculator</a>)</li>
+                        <li>HRA exemption: depends on rent and salary (use the <a href="hra-calculator">HRA
+                            calculator</a>)</li>
                     </ul>
+                    <!-- /taxrules:deduction-list -->
                     <p>Without HRA or a home loan, most people top out around ₹2.25–3 lakh, well below the break-even for
                         salaries above ₹12.75 lakh. That is why the new regime is the better choice for most salaried people.</p>
 

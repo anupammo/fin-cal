@@ -305,6 +305,7 @@
         </div>
     </header>
     <!-- ng-early-calc -->
+    <script src="/assets/js/tax-rules.js?v=1b54bab8ed"></script>
     <script src="/calc-core.js"></script>
     <script>
 var S = {"cheaper": "<b>{r} व्यवस्था {d} सालाना सस्ती है</b>।", "new": "नई", "old": "पुरानी", "same": "दोनों व्यवस्थाओं में टैक्स बराबर है।", "have": "आपकी कटौतियाँ {h} हैं; पुरानी व्यवस्था को नई के बराबर आने के लिए कम से कम {n} चाहिए।", "zero": "नई व्यवस्था में आपका टैक्स शून्य है, इसलिए पुरानी व्यवस्था ज़्यादा से ज़्यादा उसके बराबर आ सकती है।", "gap": "अगर {g} और कटौती हो, तो पुरानी व्यवस्था सस्ती पड़ने लगेगी।", "ahead": "आप ब्रेक-ईवन से {g} ऊपर हैं, इसलिए पुरानी व्यवस्था में बचत है।", "never": "लागू नहीं", "lakh": "लाख"};
@@ -318,8 +319,9 @@ var S = {"cheaper": "<b>{r} व्यवस्था {d} सालाना स�
         function calc() {
             var f = NG.inr, age = document.getElementById('age').value, sal = document.getElementById('salaried').checked;
             var base = { gross: NG.val('gross'), other: NG.val('other'), salaried: sal, ageGroup: age };
-            var ded = Math.min(NG.val('d80c'), 150000) + NG.val('d80d') + NG.val('hra') + Math.min(NG.val('home'), 200000) +
-                Math.min(NG.val('nps'), 50000) + NG.val('oth');
+            var LIM = (NG.rules && NG.rules().limits) || { c80: 150000, ccd1b: 50000, homeLoan: 200000 };
+            var ded = Math.min(NG.val('d80c'), LIM.c80) + NG.val('d80d') + NG.val('hra') + Math.min(NG.val('home'), LIM.homeLoan) +
+                Math.min(NG.val('nps'), LIM.ccd1b) + NG.val('oth');
             var n = NG.computeTax('new', base).total, o = oldTax(base, ded);
             NG.setText('newTax', f(n)); NG.setText('oldTax', f(o));
             var best = n <= o ? 'new' : 'old';
@@ -356,7 +358,9 @@ var S = {"cheaper": "<b>{r} व्यवस्था {d} सालाना स�
                     <h2>सैलरी के हिसाब से ब्रेक-ईवन कटौती (FY 2026-27, 60 से कम उम्र)</h2>
                     <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr><th>सैलरी</th><th>नई व्यवस्था में टैक्स</th><th>पुरानी व्यवस्था में बराबरी के लिए कटौती</th></tr></thead>
+                        <!-- taxrules:be-table -->
                         <tbody><tr><td>₹8 लाख</td><td>₹0</td><td>₹2,50,000</td></tr><tr><td>₹10 लाख</td><td>₹0</td><td>₹4,50,000</td></tr><tr><td>₹12.75 लाख</td><td>₹0</td><td>₹7,25,000</td></tr><tr><td>₹15 लाख</td><td>₹97,500</td><td>₹5,44,000</td></tr><tr><td>₹18 लाख</td><td>₹1,50,800</td><td>₹6,42,000</td></tr><tr><td>₹20 लाख</td><td>₹1,92,400</td><td>₹7,09,000</td></tr><tr><td>₹25 लाख</td><td>₹3,19,800</td><td>₹8,00,000</td></tr><tr><td>₹30 लाख</td><td>₹4,75,800</td><td>₹8,00,000</td></tr></tbody>
+                        <!-- /taxrules:be-table -->
                     </table></div>
                     <p class="small">नौकरीपेशा, स्टैंडर्ड डिडक्शन शामिल (नई में ₹75,000, पुरानी में ₹50,000), 4% सेस, कोई और आय नहीं।
                         "कटौती" यानी स्टैंडर्ड डिडक्शन के अलावा पुरानी व्यवस्था में जो कुछ भी घटाते हैं।</p>

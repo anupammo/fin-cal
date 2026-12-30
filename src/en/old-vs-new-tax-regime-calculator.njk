@@ -323,6 +323,7 @@
         </div>
     </header>
     <!-- ng-early-calc -->
+    <script src="/assets/js/tax-rules.js?v=1b54bab8ed"></script>
     <script src="/calc-core.js"></script>
     <script>
 var S = {"cheaper": "<b>The {r} regime is cheaper by {d}</b> a year.", "new": "new", "old": "old", "same": "Both regimes give the same tax.", "have": "You have {h} of deductions; the old regime needs at least {n} to match the new one.", "zero": "Your new-regime tax is zero, so the old regime can at best equal it.", "gap": "Add {g} more deductions and the old regime starts to win.", "ahead": "You are {g} above the break-even, so the old regime saves you money.", "never": "n/a", "lakh": "lakh"};
@@ -336,8 +337,9 @@ var S = {"cheaper": "<b>The {r} regime is cheaper by {d}</b> a year.", "new": "n
         function calc() {
             var f = NG.inr, age = document.getElementById('age').value, sal = document.getElementById('salaried').checked;
             var base = { gross: NG.val('gross'), other: NG.val('other'), salaried: sal, ageGroup: age };
-            var ded = Math.min(NG.val('d80c'), 150000) + NG.val('d80d') + NG.val('hra') + Math.min(NG.val('home'), 200000) +
-                Math.min(NG.val('nps'), 50000) + NG.val('oth');
+            var LIM = (NG.rules && NG.rules().limits) || { c80: 150000, ccd1b: 50000, homeLoan: 200000 };
+            var ded = Math.min(NG.val('d80c'), LIM.c80) + NG.val('d80d') + NG.val('hra') + Math.min(NG.val('home'), LIM.homeLoan) +
+                Math.min(NG.val('nps'), LIM.ccd1b) + NG.val('oth');
             var n = NG.computeTax('new', base).total, o = oldTax(base, ded);
             NG.setText('newTax', f(n)); NG.setText('oldTax', f(o));
             var best = n <= o ? 'new' : 'old';
@@ -374,22 +376,30 @@ var S = {"cheaper": "<b>The {r} regime is cheaper by {d}</b> a year.", "new": "n
                     <h2>Break-even deductions by salary (FY 2026-27, below 60)</h2>
                     <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr><th>Salary</th><th>New-regime tax</th><th>Old-regime deductions needed to match</th></tr></thead>
+                        <!-- taxrules:be-table -->
                         <tbody><tr><td>₹8 lakh</td><td>₹0</td><td>₹2,50,000</td></tr><tr><td>₹10 lakh</td><td>₹0</td><td>₹4,50,000</td></tr><tr><td>₹12.75 lakh</td><td>₹0</td><td>₹7,25,000</td></tr><tr><td>₹15 lakh</td><td>₹97,500</td><td>₹5,44,000</td></tr><tr><td>₹18 lakh</td><td>₹1,50,800</td><td>₹6,42,000</td></tr><tr><td>₹20 lakh</td><td>₹1,92,400</td><td>₹7,09,000</td></tr><tr><td>₹25 lakh</td><td>₹3,19,800</td><td>₹8,00,000</td></tr><tr><td>₹30 lakh</td><td>₹4,75,800</td><td>₹8,00,000</td></tr></tbody>
+                        <!-- /taxrules:be-table -->
                     </table></div>
-                    <p class="small">Salaried, standard deduction included (₹75,000 new, ₹50,000 old), 4% cess, no other income.
-                        "Deductions" means everything you subtract in the old regime besides the standard deduction.</p>
+                    <!-- taxrules:be-note -->
+                    <p class="small">Salaried, standard deduction included (₹75,000 new, ₹50,000 old), 4% cess, no
+                        other income. "Deductions" means everything you subtract in the old regime besides the
+                        standard deduction.</p>
+                    <!-- /taxrules:be-note -->
                     <p>Two things stand out. Up to ₹12.75 lakh, the new regime charges no tax at all, so the old regime can only
                         tie. And above ₹24 lakh, both regimes charge 30% at the margin, so the break-even stays at about
                         ₹8 lakh of deductions, which only people with a large HRA plus a home loan reach.</p>
 
                     <h2>How much can you realistically deduct?</h2>
+                    <!-- taxrules:deduction-list -->
                     <ul>
                         <li>Section 80C: up to ₹1,50,000 (EPF often fills much of it on its own)</li>
                         <li>Section 80D: ₹25,000 for your family, plus ₹25,000–₹50,000 for parents</li>
                         <li>NPS 80CCD(1B): ₹50,000</li>
                         <li>Home-loan interest, Section 24(b): up to ₹2,00,000 on a self-occupied home</li>
-                        <li>HRA exemption: depends on rent and salary (use the <a href="hra-calculator">HRA calculator</a>)</li>
+                        <li>HRA exemption: depends on rent and salary (use the <a href="hra-calculator">HRA
+                            calculator</a>)</li>
                     </ul>
+                    <!-- /taxrules:deduction-list -->
                     <p>Without HRA or a home loan, most people top out around ₹2.25–3 lakh, well below the break-even for
                         salaries above ₹12.75 lakh. That is why the new regime is the better choice for most salaried people.</p>
 

@@ -313,10 +313,15 @@
         </div>
     </header>
     <!-- ng-early-calc -->
+    <script src="/assets/js/tax-rules.js?v=1b54bab8ed"></script>
     <script src="/calc-core.js"></script>
     <script>
 var S = {"dates": ["15 জুন 2026", "15 সেপ্টেম্বর 2026", "15 ডিসেম্বর 2026", "15 মার্চ 2027"], "none": "অ্যাডভান্স ট্যাক্স লাগবে না", "none_msg": "TDS বাদে আপনার কর ₹10,000-এর কম, তাই অ্যাডভান্স ট্যাক্স দিতে হবে না। বাকি টাকা রিটার্ন জমার আগে সেলফ-অ্যাসেসমেন্ট ট্যাক্স হিসেবে দিন।", "senior": "ব্যবসার আয় ছাড়া প্রবীণ নাগরিকদের ছাড়", "senior_msg": "আপনার বয়স 60 বা তার বেশি আর ব্যবসা বা পেশার আয় নেই, তাই অ্যাডভান্স ট্যাক্স দিতে হবে না, 234B/234C-র সুদও লাগবে না। বাকি টাকা রিটার্নের আগে সেলফ-অ্যাসেসমেন্ট ট্যাক্স হিসেবে দিন।", "pay": "{date}-এর মধ্যে {amt} জমা দিন", "done": "সব কিস্তি দেওয়া হয়ে গেছে", "late": "বাকি {amt} যত তাড়াতাড়ি সম্ভব জমা দিন", "msg": "ই-ফাইলিং পোর্টালে অনলাইনে জমা দিন: e-Pay Tax → Advance Tax (100), অ্যাসেসমেন্ট ইয়ার 2027-28।", "int": "এ পর্যন্ত সুদ (234C): {c}। বাকি কর 31 জুলাই 2027-এর মধ্যে রিটার্নের সময় দিলে 234B-র সুদ আরও প্রায় {b}। মোট প্রায় {t}।", "soFar": "বাদ পড়া কিস্তিতে এ পর্যন্ত সুদ (234C): প্রায় {c}। আরও সুদ (234C ও 234B) এড়াতে বাকি টাকা 15 মার্চ 2027-এর মধ্যে জমা দিন।", "ontime": "এ পর্যন্ত কোনো সুদ নেই। ওপরের তারিখগুলোর মধ্যে জমা দিতে থাকুন।", "noint": "কোনো সুদ নেই: আপনার পেমেন্ট সময়মতো।"};
-        var DUE = [new Date(2026, 5, 15, 23, 59), new Date(2026, 8, 15, 23, 59), new Date(2026, 11, 15, 23, 59), new Date(2027, 2, 15, 23, 59)];
+        var ADV = (NG.rules && NG.rules().advance) || null; // due dates and shares: tax_rules.py
+        function day(iso) { var p = iso.split('-'); return new Date(+p[0], p[1] - 1, +p[2], 23, 59); }
+        var DUE = ADV ? ADV.due.map(day) : [new Date(2026, 5, 15, 23, 59), new Date(2026, 8, 15, 23, 59), new Date(2026, 11, 15, 23, 59), new Date(2027, 2, 15, 23, 59)];
+        var FY_END = ADV ? day(ADV.fyEnd) : new Date(2027, 2, 31, 23, 59), MIN = ADV ? ADV.threshold : 10000, RATE = ADV ? ADV.interest : 0.01;
+        if (ADV && ADV.labels[document.documentElement.lang]) S.dates = ADV.labels[document.documentElement.lang];
         function h(x) { return Math.floor(Math.max(0, x) / 100) * 100; }
         function calc() {
             var f = NG.inr, regime = document.getElementById('regime').value, age = document.getElementById('age').value;
@@ -328,24 +333,25 @@ var S = {"dates": ["15 জুন 2026", "15 সেপ্টেম্বর 2026"
             NG.setText('tax', f(t)); NG.setText('net', f(net));
             var paid = [NG.val('p1'), NG.val('p2'), NG.val('p3'), NG.val('p4')], cum = [], s = 0;
             paid.forEach(function (x) { s += x; cum.push(s); });
-            var exempt = net < 10000 || (age !== 'normal' && !biz);
+            var exempt = net < MIN || (age !== 'normal' && !biz);
             if (exempt) {
-                NG.setText('next', net < 10000 ? S.none : S.senior);
-                NG.setText('msg', net < 10000 ? S.none_msg : S.senior_msg);
+                NG.setText('next', net < MIN ? S.none : S.senior);
+                NG.setText('msg', net < MIN ? S.none_msg : S.senior_msg);
                 NG.setHTML('sched', ''); NG.setText('int', ''); return;
             }
-            var pct = pres ? [0, 0, 0, 1] : [0.15, 0.45, 0.75, 1], tol = pres ? [0, 0, 0, 1] : [0.12, 0.36, 0.75, 1];
-            var months = [3, 3, 3, 1], c = 0, rows = '', now = new Date(), next = null;
+            var once = ADV ? ADV.presumptive : [0, 0, 0, 1];
+            var pct = pres ? once : (ADV ? ADV.pct : [0.15, 0.45, 0.75, 1]), tol = pres ? once : (ADV ? ADV.safe : [0.12, 0.36, 0.75, 1]);
+            var months = ADV ? ADV.months : [3, 3, 3, 1], c = 0, rows = '', now = new Date(), next = null;
             for (var i = 0; i < 4; i++) {
                 var due = pct[i] * net, ic = 0;
-                if (pct[i] > 0 && now > DUE[i] && cum[i] < tol[i] * net) ic = h(due - cum[i]) * 0.01 * months[i];
+                if (pct[i] > 0 && now > DUE[i] && cum[i] < tol[i] * net) ic = h(due - cum[i]) * RATE * months[i];
                 c += ic;
                 if (pct[i] > 0 && !next && now <= DUE[i] && cum[3] < due) next = { amt: due - Math.max(cum[i - 1] || 0, cum[3]), date: S.dates[i] };
                 if (pct[i] > 0) rows += '<tr><td>' + S.dates[i] + ' (' + Math.round(pct[i] * 100) + '%)</td><td class="text-end">' + f(due) +
                     '</td><td class="text-end">' + f(cum[i]) + '</td><td class="text-end">' + (ic ? f(ic) : '–') + '</td></tr>';
             }
-            var yearOver = now > new Date(2027, 2, 31, 23, 59);
-            var b = yearOver && cum[3] < 0.9 * net ? h(net - cum[3]) * 0.01 * 4 : 0;
+            var yearOver = now > FY_END;
+            var b = yearOver && cum[3] < 0.9 * net ? h(net - cum[3]) * RATE * 4 : 0;
             NG.setHTML('sched', rows);
             if (next && next.amt > 0) NG.setText('next', S.pay.replace('{amt}', f(next.amt)).replace('{date}', next.date));
             else if (cum[3] >= net) NG.setText('next', S.done);
@@ -376,10 +382,12 @@ var S = {"dates": ["15 জুন 2026", "15 সেপ্টেম্বর 2026"
                     <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr><th>কবের মধ্যে</th><th>তখন পর্যন্ত মোট জমা</th><th>44AD / 44ADA</th></tr></thead>
                         <tbody>
+                            <!-- taxrules:advance-schedule -->
                             <tr><td>15 জুন 2026</td><td>করের 15%</td><td>–</td></tr>
                             <tr><td>15 সেপ্টেম্বর 2026</td><td>45%</td><td>–</td></tr>
                             <tr><td>15 ডিসেম্বর 2026</td><td>75%</td><td>–</td></tr>
                             <tr><td><b>15 মার্চ 2027</b></td><td>100%</td><td>পুরো 100% একবারে</td></tr>
+                            <!-- /taxrules:advance-schedule -->
                         </tbody>
                     </table></div>
                     <p>31 মার্চ 2027-এর মধ্যে জমা টাকাও এ বছরের অ্যাডভান্স ট্যাক্স ধরা হয়, তবে 15 মার্চের পর মার্চের ঘাটতিতে সুদ লাগে।</p>

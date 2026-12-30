@@ -66,6 +66,7 @@ content = '''                    <h2>এই আয়কর ক্যালক�
                     <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr><th>করযোগ্য আয়</th><th>করের হার</th></tr></thead>
                         <tbody>
+                            <!-- taxrules:new-slabs -->
                             <tr><td>₹4,00,000 পর্যন্ত</td><td>শূন্য</td></tr>
                             <tr><td>₹4,00,001 – ₹8,00,000</td><td>5%</td></tr>
                             <tr><td>₹8,00,001 – ₹12,00,000</td><td>10%</td></tr>
@@ -73,6 +74,7 @@ content = '''                    <h2>এই আয়কর ক্যালক�
                             <tr><td>₹16,00,001 – ₹20,00,000</td><td>20%</td></tr>
                             <tr><td>₹20,00,001 – ₹24,00,000</td><td>25%</td></tr>
                             <tr><td>₹24,00,000-এর বেশি</td><td>30%</td></tr>
+                            <!-- /taxrules:new-slabs -->
                         </tbody>
                     </table></div>
                     <ul>
@@ -89,11 +91,13 @@ content = '''                    <h2>এই আয়কর ক্যালক�
                     <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr><th>করযোগ্য আয়</th><th>60-এর কম</th><th>60 – 79</th><th>80+</th></tr></thead>
                         <tbody>
+                            <!-- taxrules:old-slabs -->
                             <tr><td>₹2,50,000 পর্যন্ত</td><td>শূন্য</td><td>শূন্য</td><td>শূন্য</td></tr>
                             <tr><td>₹2,50,001 – ₹3,00,000</td><td>5%</td><td>শূন্য</td><td>শূন্য</td></tr>
                             <tr><td>₹3,00,001 – ₹5,00,000</td><td>5%</td><td>5%</td><td>শূন্য</td></tr>
                             <tr><td>₹5,00,001 – ₹10,00,000</td><td>20%</td><td>20%</td><td>20%</td></tr>
                             <tr><td>₹10,00,000-এর বেশি</td><td>30%</td><td>30%</td><td>30%</td></tr>
+                            <!-- /taxrules:old-slabs -->
                         </tbody>
                     </table></div>
                     <p>পুরনো ব্যবস্থায় স্ট্যান্ডার্ড ডিডাকশন ₹50,000 আর 87A রিবেট ₹12,500, মানে ₹5 লাখ পর্যন্ত করযোগ্য আয়ে কর
