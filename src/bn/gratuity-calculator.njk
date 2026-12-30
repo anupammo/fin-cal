@@ -284,7 +284,7 @@
         function inr(v) { return NG.inr(Math.round(v)); }
         function calc() {
             var sal = NG.val('sal'), y = Math.floor(NG.val('yrs')), mo = Math.floor(NG.val('mos')), cov = document.getElementById('cov').value === 'yes';
-            var years = cov ? y + (mo >= 6 ? 1 : 0) : y, raw = cov ? sal * 15 * years / 26 : sal * 15 * years / 30, g = Math.min(raw, 2000000);
+            var years = cov ? y + (mo > 6 ? 1 : 0) : y, raw = cov ? sal * 15 * years / 26 : sal * 15 * years / 30, g = Math.min(raw, 2000000);
             NG.setText('g', inr(g)); NG.setText('cnt', years + ' ' + C.yrs); NG.setText('raw', inr(raw));
             NG.setHTML('det', '<tr><td>' + T.lab[0] + '</td><td class="text-end">' + (cov ? T.f1 : T.f2) + '</td></tr>' +
                 '<tr><td>' + T.lab[1] + '</td><td class="text-end">₹ 20,00,000</td></tr>');

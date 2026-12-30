@@ -1,10 +1,13 @@
 """Category hub pages in English, Hindi and Bengali: one page per topic listing every calculator on it.
 Names come from each language's menu labels; the one-line summaries from each page's meta description.
+The six English topic hubs also get a 'How to choose' guide and three FAQs from hub_guides.py.
+This script writes the bare page; ./build_taxseason.sh runs it and then the theme/menu pipeline.
 
     cd tools/page-generator && NG_DATE=2026-12-22 python3 p_hubs.py
 """
 import html, json, os, re
 from base import page, esc
+from hub_guides import GUIDES, guide_html, guide_faqs, set_modified
 
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 ALL = ['en', 'hi', 'bn']
@@ -108,13 +111,16 @@ def hub_page(hub, lang, names):
                         <div class="row g-3 mb-4">
 {chr(10).join(cards)}
                         </div>'''
-    content = f'''                    <h2>{L(lang, 'More calculator categories', 'और श्रेणियाँ', 'আরও বিভাগ')}</h2>
+    guide = guide_html(slug) if lang == 'en' and slug in GUIDES else ''
+    content = guide + f'''                    <h2>{L(lang, 'More calculator categories', 'और श्रेणियाँ', 'আরও বিভাগ')}</h2>
                     <p>{others} · <a href="{pre or '/'}money-hub">{L(lang, 'Family Money Hub', 'फ़ैमिली मनी हब', 'ফ্যামিলি মানি হাব')}</a></p>
 '''
     faqs = [(L(lang, f'Are these {t.lower()} free?', f'क्या ये {t} मुफ़्त हैं?', f'এই {t} কি বিনামূল্যে?'),
              L(lang, 'Yes. Every calculator is free, needs no sign-up and runs in your browser; nothing you type is sent anywhere.',
                'हाँ। हर कैलकुलेटर मुफ़्त है, साइन-अप की ज़रूरत नहीं और आपके ब्राउज़र में ही चलता है; आप जो भरते हैं वह कहीं नहीं भेजा जाता।',
                'হ্যাঁ। প্রতিটা ক্যালকুলেটর বিনামূল্যে, সাইন-আপ লাগে না আর আপনার ব্রাউজারেই চলে; আপনি যা লেখেন তা কোথাও পাঠানো হয় না।'))]
+    if guide:
+        faqs += guide_faqs(slug)
     p = dict(lang=lang, alternates=ALL, slug=slug, image=SITE + 'res/meta/' + slug + '.png',
              title=L(lang, f'{t}: {len(listed)} Free Calculators (2026) | Nivesguru', f'{t}: {len(listed)} मुफ़्त कैलकुलेटर (2026) | Nivesguru', f'{t}: {len(listed)}টি বিনামূল্যের ক্যালকুলেটর (2026) | Nivesguru'),
              description=intro[ALL.index(lang)], app_name=t, h1=t, crumb=t,
@@ -147,4 +153,6 @@ if __name__ == '__main__':
             p, listed = hub_page(hub, lang, names)
             page(p)
             fix_schema(lang, hub[0], p['h1'], listed)
+            if lang == 'en' and hub[0] in GUIDES:
+                set_modified(os.path.join(REPO, hub[0] + '.html'))
             print('built', lang, hub[0], len(listed))

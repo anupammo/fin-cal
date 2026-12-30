@@ -270,7 +270,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-11-12">Updated 12 November 2026</time> · Author: <a
+                                <time datetime="2026-12-30">Updated 30 December 2026</time> · Author: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">Anupam Mondal</a>
                                 · Same method as the spreadsheet XIRR function
                             </div>
@@ -315,19 +315,40 @@
                         </tbody>
                     </table></div>
 
+<!-- inv-deep:a -->
+                    <h2>Worked example: XIRR of a 12-month SIP</h2>
+                    <p>Suppose you ran a ₹10,000 SIP on the 5th of every month in 2025 and the units were worth ₹1,30,000 on 5 January 2026. The figures are made up for illustration.</p>
+                    <div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">#</th><th scope="col">Date</th><th scope="col">Amount (₹)</th></tr></thead><tbody><tr><th scope="row">1</th><td>5 Jan 2025</td><td>-₹10,000</td></tr><tr><th scope="row">2</th><td>5 Feb 2025</td><td>-₹10,000</td></tr><tr><th scope="row">3</th><td>5 Mar 2025</td><td>-₹10,000</td></tr><tr><th scope="row">4</th><td>5 Apr 2025</td><td>-₹10,000</td></tr><tr><th scope="row">5</th><td>5 May 2025</td><td>-₹10,000</td></tr><tr><th scope="row">6</th><td>5 Jun 2025</td><td>-₹10,000</td></tr><tr><th scope="row">7</th><td>5 Jul 2025</td><td>-₹10,000</td></tr><tr><th scope="row">8</th><td>5 Aug 2025</td><td>-₹10,000</td></tr><tr><th scope="row">9</th><td>5 Sep 2025</td><td>-₹10,000</td></tr><tr><th scope="row">10</th><td>5 Oct 2025</td><td>-₹10,000</td></tr><tr><th scope="row">11</th><td>5 Nov 2025</td><td>-₹10,000</td></tr><tr><th scope="row">12</th><td>5 Dec 2025</td><td>-₹10,000</td></tr><tr><th scope="row">Value</th><td>5 Jan 2026</td><td>+₹1,30,000</td></tr></tbody></table></div>
+                    <p>You put in ₹1,20,000 and have ₹1,30,000: a gain of ₹10,000, or an absolute return of 8.33%. But the January instalment was invested for a year and the December one for one month; on average the money was in for only about six and a half months. XIRR accounts for each date, giving <b>15.67% a year</b>.</p>
+                    <p class="small text-muted">Check it: click Clear above, enter the 12 dates as −10000 each and 5 Jan 2026 as 130000 (or use "Fill in a SIP automatically" and then change the last row's date to 2026-01-05).</p>
+                    <h2>Why XIRR and CAGR differ for a SIP</h2>
+                    <p>CAGR needs one start date and one amount. Applied to this SIP it treats all ₹1.2 lakh as if it went in on 5 January 2025, so it reports 8.33% — the same as the absolute return, because the period is one year. That understates the real rate: most of the money earned the ₹10,000 gain in much less than a year. XIRR weights each instalment by how long it was invested, which is why fund statements report SIP returns as XIRR. For a single lumpsum with no top-ups, XIRR and the <a href="/cagr-calculator">CAGR</a> are practically the same.</p>
+                    <h2>How to read the XIRR result</h2>
+                    <ul><li><b>XIRR</b> is the yearly rate that makes all your dated investments and withdrawals balance out.</li><li><b>Total invested</b> adds up the negative amounts; <b>Total received / value</b> adds up the positive ones.</li><li><b>Absolute return</b> is the gain as a percentage of what you invested, ignoring time.</li><li>Over periods shorter than a year XIRR annualises the result, so a small gain can show as a big yearly rate. Judge a SIP over several years.</li><li>“Not found” usually means a sign is wrong: investments must be negative and the current value positive.</li></ul>
+                    <h2>Same money, three measures</h2>
+                    <p>Two cases. A: ₹1 lakh invested on 1 Jan 2021, worth ₹2 lakh on 1 Jan 2026. B: a ₹10,000 SIP on the 5th of every month in 2025 (₹1.2 lakh in all), worth ₹1,30,000 on 5 Jan 2026.</p>
+                    <div class="table-responsive"><table class="table table-sm small align-middle mb-1 table-bordered"><thead><tr><th scope="col">Measure</th><th scope="col">A: one lumpsum</th><th scope="col">B: 12-month SIP</th></tr></thead><tbody><tr><th scope="row">Absolute return</th><td>100%</td><td>8.33%</td></tr><tr><th scope="row">CAGR</th><td>14.87%</td><td>8.33% (treats all ₹1.2 lakh as invested on day one — wrong for a SIP)</td></tr><tr><th scope="row">XIRR</th><td>14.86%</td><td><b>15.67%</b></td></tr></tbody></table></div>
+                    <p class="small text-muted">For a single lumpsum, CAGR and XIRR agree (XIRR counts exact days, so it differs in the second decimal). For a SIP, CAGR understates the return because most instalments were invested for only a few months. Absolute return ignores time altogether. Example values are made up for illustration.</p>
                     <h2>Related calculators</h2>
-                    <p><a href="systematic-investment-plan-sip-return-calculator">SIP calculator</a> · <a href="step-up-sip-calculator">Step-up SIP</a> ·
-                        <a href="cagr-calculator">CAGR calculator</a> · <a href="lumpsum-calculator-online">Lumpsum calculator</a></p>
-
+                    <ul><li><a href="/systematic-investment-plan-sip-return-calculator">SIP calculator</a></li><li><a href="/step-up-sip-calculator">Step-up SIP calculator</a></li><li><a href="/lumpsum-calculator-online">Lumpsum calculator</a></li><li><a href="/swp-calculator-online">SWP calculator</a></li><li><a href="/cagr-calculator">CAGR calculator</a></li><li><a href="/goal-sip-calculator">Goal SIP calculator (SIP needed for a target)</a></li><li><a href="/sip-mutual-fund-calculators">All SIP and mutual fund calculators</a></li></ul>
+<!-- /inv-deep:a -->
                     <h2 id="faq">Frequently asked questions</h2>
                     <h3>What is a good XIRR for a mutual fund SIP?</h3>
-                    <p>Over 5 years or more, an XIRR of 10–14% is considered good for an equity fund in India. Over short periods XIRR swings a lot with the market, so judge it over the long term.</p>
+                    <p>There is no fixed number. Compare your XIRR with what the same money would have earned elsewhere over the same dates, such as a fixed deposit or the fund's benchmark index shown in its factsheet. Over short periods XIRR swings a lot with the market, so judge it over 5 years or more.</p>
                     <h3>Why is my XIRR higher than my absolute return?</h3>
                     <p>Absolute return ignores time. If much of your money was invested recently, the same gain was earned in a shorter time, so the yearly rate (XIRR) can be higher than it looks.</p>
                     <h3>How is XIRR different from CAGR?</h3>
                     <p>CAGR assumes one investment and one final value. XIRR handles many investments and withdrawals on different dates, so it is the right measure for SIPs.</p>
                     <h3>Is XIRR the same as Excel&#x27;s XIRR function?</h3>
                     <p>Yes. This calculator uses the same method: it finds the rate at which the present value of all dated cash flows, using a 365-day year, equals zero.</p>
+<!-- inv-deep:faq -->
+                    <h3>What is the XIRR of a ₹10,000 monthly SIP worth ₹1.3 lakh after a year?</h3>
+                    <p>If ₹10,000 went in on the 5th of every month in 2025 and the value was ₹1,30,000 on 5 January 2026, the XIRR is about 15.67% a year, while the absolute return is only 8.33%. XIRR is higher because most instalments were invested for only a few months.</p>
+                    <h3>Can XIRR be negative?</h3>
+                    <p>Yes. If the current value plus everything you withdrew is less than what you invested, XIRR is negative and shows the yearly rate of loss.</p>
+                    <h3>What dates should I enter for XIRR?</h3>
+                    <p>Use the date each instalment was actually invested (your fund statement lists them) and today's date for the current value. Leave out reinvested dividends, because that money never left the fund.</p>
+<!-- /inv-deep:faq -->
                     <p class="small text-muted mt-5">Disclaimer: Results are estimates for planning. Tax and scheme rules
                         change; confirm with official sources or a qualified advisor before acting.</p>
                 </div>

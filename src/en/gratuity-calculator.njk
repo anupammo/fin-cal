@@ -257,7 +257,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-11-06">Updated 6 November 2026</time> · Author: <a
+                                <time datetime="2026-12-30">Updated 30 December 2026</time> · Author: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">Anupam Mondal</a>
                                 · Payment of Gratuity Act / Code on Social Security, 2020
                             </div>
@@ -273,7 +273,7 @@
         function calc() {
             var sal = NG.val('sal'), y = Math.floor(NG.val('yrs')), mo = Math.floor(NG.val('mos'));
             var cov = document.getElementById('cov').value === 'yes';
-            var years = cov ? y + (mo >= 6 ? 1 : 0) : y;
+            var years = cov ? y + (mo > 6 ? 1 : 0) : y;
             var raw = cov ? sal * 15 * years / 26 : sal * 15 * years / 30;
             var g = Math.min(raw, 2000000);
             NG.setText('g', NG.inr(g));
@@ -302,10 +302,24 @@
                         <b>more than six months</b> in the final year is rounded up to a full year. For employers not
                         covered, the divisor is 30 and only completed years count.</p>
 
-                    <h2>Example</h2>
-                    <p>Last basic + DA ₹50,000, service 10 years 7 months → 11 years counted. Gratuity = 15 × 50,000
-                        × 11 ÷ 26 = <b>₹3,17,308</b>.</p>
+<!-- taxa-deep:table -->
+                    <h2>How the formula works</h2>
+                    <p>For an employer covered by the Payment of Gratuity Act (now part of the Code on Social Security), gratuity is <b>last drawn basic + DA × 15 ÷ 26 × completed years of service</b>. You get 15 days' wages for each year, and a month's wages are taken as 26 working days, so 15/26 of a month's salary for every year.</p>
+                    <p><b>Rounding:</b> part of a year that is <b>more than six months</b> counts as a full year. 10 years 7 months counts as 11 years; 10 years 6 months counts as 10. For example, basic + DA of ₹50,000 and 10 years 7 months gives ₹50,000 × 15 ÷ 26 × 11 = <b>₹3,17,308</b>.</p>
+                    <h2>Gratuity table by salary and years of service</h2>
+                    <p>Gratuity in <b>₹ lakh</b> for a covered employer, by last drawn monthly basic + DA:</p>
+                    <div class="table-responsive"><table class="table table-sm ng-table align-middle">
+                        <thead><tr><th scope="col">Service</th><th scope="col" class="text-end">₹30k</th><th scope="col" class="text-end">₹50k</th><th scope="col" class="text-end">₹1 lakh</th><th scope="col" class="text-end">₹2 lakh</th></tr></thead>
+                        <tbody>
+<tr><th scope="row">5 years</th><td class="text-end">0.87</td><td class="text-end">1.44</td><td class="text-end">2.88</td><td class="text-end">5.77</td></tr>
+<tr><th scope="row">10 years</th><td class="text-end">1.73</td><td class="text-end">2.88</td><td class="text-end">5.77</td><td class="text-end">11.54</td></tr>
+<tr><th scope="row">20 years</th><td class="text-end">3.46</td><td class="text-end">5.77</td><td class="text-end">11.54</td><td class="text-end">20.00*</td></tr>
+<tr><th scope="row">30 years</th><td class="text-end">5.19</td><td class="text-end">8.65</td><td class="text-end">17.31</td><td class="text-end">20.00*</td></tr>
+                        </tbody></table></div>
+                    <p class="small text-muted">* The formula gives ₹23,07,692 (₹2,00,000, 20 years), ₹34,61,538 (₹2,00,000, 30 years); the Act caps gratuity at ₹20 lakh, which is also the tax-free limit for non-government employees. An employer may pay more, but the extra is taxed. Example: 2.88 means ₹2,88,462.</p>
+                    <p><b>Employer not covered by the Act?</b> The usual formula is half a month's salary for each completed year: salary × 15 ÷ 30 × years, generally on the average salary of the last 10 months. ₹50,000 for 10 years gives ₹2,50,000, against ₹2,88,462 under the Act.</p>
 
+<!-- /taxa-deep:table -->
                     <h2>Eligibility</h2>
                     <ul>
                         <li><b>Permanent employees:</b> 5 years of continuous service (courts have accepted 4 years and
@@ -320,13 +334,17 @@
                         part of your salary, employers must now count a larger amount as wages — which directly
                         increases gratuity. Enter your revised basic + DA to see the effect.</p>
 
-                    <h2>Tax on gratuity</h2>
+<!-- taxa-deep:rules -->
+                    <h2>Tax on gratuity and other rules</h2>
                     <ul>
-                        <li>Central and state government employees: fully tax-free.</li>
-                        <li>Private-sector employees: tax-free up to <b>₹20 lakh</b> in a lifetime; anything above is
-                            taxed as salary.</li>
+                        <li><b>Five years of service, usually.</b> Permanent employees normally need 5 years of continuous service. On death or disablement there is no minimum, and the gratuity goes to the nominee or legal heirs in case of death.</li>
+                        <li><b>Government employees:</b> gratuity is fully tax-free.</li>
+                        <li><b>Other employees:</b> tax-free up to <b>₹20 lakh</b> over your whole working life, across all employers. Anything above is taxed as salary at your slab rate.</li>
+                        <li><b>Employers not covered by the Act</b> often still pay gratuity; it is worked out at 15/30 (half a month's salary per completed year), and the same ₹20 lakh tax-free limit applies.</li>
+                        <li><b>When it is paid:</b> the employer should pay within 30 days of it becoming due, usually your last working day.</li>
                     </ul>
 
+<!-- /taxa-deep:rules -->
                     <h2>Related calculators</h2>
                     <p><a href="epf-calculator">EPF calculator</a> · <a href="salary-calculator">In-hand salary calculator</a> ·
                         <a href="national-pension-system-nps-calculator">NPS calculator</a> · <a href="leave-encashment-calculator">Leave Encashment Calculator</a> · <a href="da-calculator">DA Calculator (63%)</a></p>
@@ -340,6 +358,14 @@
                     <p>For government employees it is fully exempt. For private-sector employees it is exempt up to ₹20 lakh; any excess is taxed as salary.</p>
                     <h3>What is the maximum gratuity amount?</h3>
                     <p>The ceiling for private-sector employees is ₹20 lakh. Employers may pay more voluntarily, but the excess is taxable.</p>
+<!-- taxa-deep:faq -->
+                    <h3>How much gratuity will I get for 10 years on a ₹50,000 basic?</h3>
+                    <p>₹2,88,462 if your employer is covered by the Act: ₹50,000 × 15 ÷ 26 × 10. If the employer is not covered, the 15/30 formula gives ₹2,50,000. Up to ₹20 lakh is tax-free for non-government employees.</p>
+                    <h3>Does 6 months of extra service count as a full year for gratuity?</h3>
+                    <p>Only if it is more than six months. 9 years 7 months counts as 10 years, but 9 years 6 months counts as 9 years.</p>
+                    <h3>How is gratuity calculated if my employer is not covered by the Gratuity Act?</h3>
+                    <p>Usually as half a month's salary for each completed year (salary × 15 ÷ 30 × years), based on the average salary of the last 10 months. Part-years are not rounded up. The ₹20 lakh tax-free limit still applies.</p>
+<!-- /taxa-deep:faq -->
                     <p class="small text-muted mt-5">Disclaimer: Results are estimates for planning. Tax and scheme rules
                         change; confirm with official sources or a qualified advisor before acting.</p>
                 </div>

@@ -14,7 +14,7 @@ result = '''                                <h2 class="h5 mb-3">Your gratuity</h
 script = r'''        function calc() {
             var sal = NG.val('sal'), y = Math.floor(NG.val('yrs')), mo = Math.floor(NG.val('mos'));
             var cov = document.getElementById('cov').value === 'yes';
-            var years = cov ? y + (mo >= 6 ? 1 : 0) : y;
+            var years = cov ? y + (mo > 6 ? 1 : 0) : y;
             var raw = cov ? sal * 15 * years / 26 : sal * 15 * years / 30;
             var g = Math.min(raw, 2000000);
             NG.setText('g', NG.inr(g));

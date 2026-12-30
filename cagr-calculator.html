@@ -63,7 +63,7 @@
     "https://nivesguru.in/res/meta/cagr-calculator.png"
   ],
   "datePublished": "2026-11-06T10:00:00+05:30",
-  "dateModified": "2026-11-06T10:00:00+05:30",
+  "dateModified": "2026-12-30T10:00:00+05:30",
   "author": {
     "@type": "Person",
     "name": "Anupam Mondal",
@@ -117,7 +117,7 @@
       "name": "What is a good CAGR?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on the asset. Beating inflation (about 4–6% in India) is the minimum; 10–12% over the long term is considered good for equity investments."
+        "text": "It depends on the asset and the risk you took. At the least it should beat inflation over the same years (check with the inflation calculator ), and you can compare it with what a fixed deposit would have paid over the same period. Past returns do not guarantee future returns."
       }
     },
     {
@@ -134,6 +134,30 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Yes. If the final value is lower than the initial value, CAGR is negative, showing the average yearly loss."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What CAGR doubles my money in 5 years?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "About 14.87% a year. Doubling in 7 years needs about 10.41%, and in 10 years about 7.18%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is CAGR the same as the average yearly return?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. If an investment rises 50% one year and falls 50% the next, the simple average is 0%, but ₹1 lakh has become ₹75,000, a CAGR of -13.40%. CAGR reflects what actually happened to your money."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I use CAGR for a holding of less than a year?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Better not. The calculator accepts half years, but annualising a short period can make a small gain or loss look very large. For under a year, look at the absolute return."
       }
     }
   ]
@@ -540,7 +564,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-11-06">Updated 6 November 2026</time> · Author: <a
+                                <time datetime="2026-12-30">Updated 30 December 2026</time> · Author: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">Anupam Mondal</a>
                                 · Standard CAGR formula
                             </div>
@@ -597,27 +621,37 @@
                         </tbody>
                     </table></div>
 
-                    <h2>Typical long-term CAGR in India (for context)</h2>
-                    <ul>
-                        <li>Fixed deposits and small savings schemes: about 6.5–8.2% (PPF 7.1%, SCSS 8.2%).</li>
-                        <li>Gold: historically around 9–11% over long periods.</li>
-                        <li>Large-cap equity indices: historically around 10–13% over 15–20 years.</li>
-                    </ul>
-                    <p>Past returns do not guarantee future returns.</p>
-
+<!-- inv-deep:a -->
+                    <h2>CAGR examples: how fast did the money grow?</h2>
+                    <p>Worked with the formula the calculator above uses. The amounts are examples, not returns of any real fund or index.</p>
+                    <div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">Start</th><th scope="col">End</th><th scope="col">Years</th><th scope="col">CAGR</th><th scope="col" class="d-none d-sm-table-cell">Absolute return</th></tr></thead><tbody><tr><th scope="row">₹1 lakh</th><td>₹2 lakh</td><td>3</td><td>25.99%</td><td class="d-none d-sm-table-cell">100%</td></tr><tr><th scope="row">₹1 lakh</th><td>₹2 lakh</td><td>5</td><td>14.87%</td><td class="d-none d-sm-table-cell">100%</td></tr><tr><th scope="row">₹1 lakh</th><td>₹2 lakh</td><td>7</td><td>10.41%</td><td class="d-none d-sm-table-cell">100%</td></tr><tr><th scope="row">₹1 lakh</th><td>₹2 lakh</td><td>10</td><td>7.18%</td><td class="d-none d-sm-table-cell">100%</td></tr><tr><th scope="row">₹1 lakh</th><td>₹1.5 lakh</td><td>5</td><td>8.45%</td><td class="d-none d-sm-table-cell">50%</td></tr><tr><th scope="row">₹1 lakh</th><td>₹3 lakh</td><td>10</td><td>11.61%</td><td class="d-none d-sm-table-cell">200%</td></tr><tr><th scope="row">₹1 lakh</th><td>₹90,000</td><td>3</td><td>-3.45%</td><td class="d-none d-sm-table-cell">-10%</td></tr></tbody></table></div>
+                    <p class="small text-muted">Check a row: enter ₹1,00,000, ₹2,00,000 and 5 years above and the CAGR is 14.87%. Money doubles in 5 years at about 14.9% a year, in 10 years at about 7.2%.</p>
+                    <h2>How to read the CAGR result</h2>
+                    <ul><li><b>CAGR</b> is the steady yearly rate that turns your starting value into your final value over the period. The real path was almost certainly bumpier.</li><li><b>Absolute return</b> is the total gain as a percentage of what you started with, ignoring how long it took.</li><li><b>Total gain</b> is final value minus initial value, in rupees.</li><li>The <b>doubling time</b> under the result tells you how long money takes to double at that CAGR.</li><li>The <b>year table</b> shows the value each year if growth had been smooth — useful for comparing, not a record of what happened.</li><li>CAGR fits one investment with one start and one end. If you added money or took some out along the way, use the <a href="/xirr-calculator">XIRR calculator</a>.</li></ul>
+                    <h2>Same money, three measures</h2>
+                    <p>Two cases. A: ₹1 lakh invested on 1 Jan 2021, worth ₹2 lakh on 1 Jan 2026. B: a ₹10,000 SIP on the 5th of every month in 2025 (₹1.2 lakh in all), worth ₹1,30,000 on 5 Jan 2026.</p>
+                    <div class="table-responsive"><table class="table table-sm small align-middle mb-1 table-bordered"><thead><tr><th scope="col">Measure</th><th scope="col">A: one lumpsum</th><th scope="col">B: 12-month SIP</th></tr></thead><tbody><tr><th scope="row">Absolute return</th><td>100%</td><td>8.33%</td></tr><tr><th scope="row">CAGR</th><td>14.87%</td><td>8.33% (treats all ₹1.2 lakh as invested on day one — wrong for a SIP)</td></tr><tr><th scope="row">XIRR</th><td>14.86%</td><td><b>15.67%</b></td></tr></tbody></table></div>
+                    <p class="small text-muted">For a single lumpsum, CAGR and XIRR agree (XIRR counts exact days, so it differs in the second decimal). For a SIP, CAGR understates the return because most instalments were invested for only a few months. Absolute return ignores time altogether. Example values are made up for illustration.</p>
                     <h2>Related calculators</h2>
-                    <p><a href="lumpsum-calculator-online">Lumpsum calculator</a> · <a href="step-up-sip-calculator">Step-up SIP calculator</a> ·
-                        <a href="compound-interest-calculator">Compound interest calculator</a> · <a href="inflation-calculator-india">Inflation calculator</a></p>
-
+                    <ul><li><a href="/systematic-investment-plan-sip-return-calculator">SIP calculator</a></li><li><a href="/step-up-sip-calculator">Step-up SIP calculator</a></li><li><a href="/lumpsum-calculator-online">Lumpsum calculator</a></li><li><a href="/swp-calculator-online">SWP calculator</a></li><li><a href="/xirr-calculator">XIRR calculator</a></li><li><a href="/goal-sip-calculator">Goal SIP calculator (SIP needed for a target)</a></li><li><a href="/sip-mutual-fund-calculators">All SIP and mutual fund calculators</a></li><li><a href="/compound-interest-calculator">Compound interest calculator</a></li><li><a href="/inflation-calculator-india">Inflation calculator</a></li></ul>
+<!-- /inv-deep:a -->
                     <h2 id="faq">Frequently asked questions</h2>
                     <h3>How do you calculate CAGR?</h3>
                     <p>Divide the final value by the initial value, raise the result to the power of 1 divided by the number of years, and subtract 1. Multiply by 100 for a percentage.</p>
                     <h3>What is a good CAGR?</h3>
-                    <p>It depends on the asset. Beating inflation (about 4–6% in India) is the minimum; 10–12% over the long term is considered good for equity investments.</p>
+                    <p>It depends on the asset and the risk you took. At the least it should beat inflation over the same years (check with the <a href="/inflation-calculator-india">inflation calculator</a>), and you can compare it with what a fixed deposit would have paid over the same period. Past returns do not guarantee future returns.</p>
                     <h3>What is the difference between CAGR and XIRR?</h3>
                     <p>CAGR works for a single investment and a single end value. XIRR handles many investments and withdrawals on different dates, so it is the right measure for SIPs.</p>
                     <h3>Can CAGR be negative?</h3>
                     <p>Yes. If the final value is lower than the initial value, CAGR is negative, showing the average yearly loss.</p>
+<!-- inv-deep:faq -->
+                    <h3>What CAGR doubles my money in 5 years?</h3>
+                    <p>About 14.87% a year. Doubling in 7 years needs about 10.41%, and in 10 years about 7.18%.</p>
+                    <h3>Is CAGR the same as the average yearly return?</h3>
+                    <p>No. If an investment rises 50% one year and falls 50% the next, the simple average is 0%, but ₹1 lakh has become ₹75,000, a CAGR of -13.40%. CAGR reflects what actually happened to your money.</p>
+                    <h3>Should I use CAGR for a holding of less than a year?</h3>
+                    <p>Better not. The calculator accepts half years, but annualising a short period can make a small gain or loss look very large. For under a year, look at the absolute return.</p>
+<!-- /inv-deep:faq -->
                     <p class="small text-muted mt-5">Disclaimer: Results are estimates for planning. Tax and scheme rules
                         change; confirm with official sources or a qualified advisor before acting.</p>
                 </div>
