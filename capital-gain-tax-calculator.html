@@ -41,7 +41,7 @@
                 "url": "https://anupammondal.in"
             },
             "datePublished": "2024-03-27T10:00:00+05:30",
-            "dateModified": "2024-03-27T03:20:00+05:30",
+            "dateModified": "2026-12-30T10:00:00+05:30",
             "image": [
                 "https://nivesguru.in/capital-gain-tax-calculator.svg",
                 "https://nivesguru.in/capital-gain-tax-calculator-online.svg"
@@ -71,25 +71,92 @@
         }
     </script>
     <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": [{
-            "@type": "Question",
-            "name": "How is long-term capital gain tax calculated?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Long-term capital gain tax is calculated based on the asset's holding period and the prevailing tax rate. Our calculator considers these factors for accurate results."
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "How is long-term capital gain tax calculated?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Long-term capital gain tax is calculated based on the asset's holding period and the prevailing tax rate. Our calculator considers these factors for accurate results."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can I offset capital losses against gains?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, you can offset capital losses against gains, reducing your overall tax liability. Our guide provides insights on maximizing this benefit."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is there a difference in tax rates for property and stocks?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, tax rates vary for different assets. Our calculators factor in these differences, providing tailored results for each asset type."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Are there exemptions available for capital gain tax in India?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, certain exemptions apply. Our India-specific calculator considers these exemptions, ensuring precise calculations."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How often should I review my investment strategy for tax optimization?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Regularly reviewing your investment strategy is crucial for tax optimization. Our expert strategies guide you on when and how to make adjustments."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What documentation is essential for accurate capital gain tax calculation?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Maintaining detailed records of transactions and investments is essential. Our guide outlines the necessary documentation for accurate calculations."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What is the LTCG tax rate on shares and equity mutual funds?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "12.5% on long-term gains above ₹1.25 lakh in a financial year, plus 4% cess, for sales from 23 July 2024. Shares and equity funds are long-term after 12 months. On a ₹3 lakh long-term gain the tax is ₹21,875 (₹22,750 with cess)."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What is the STCG tax rate on shares?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Short-term gains on listed shares and equity mutual funds (sold within 12 months, STT paid) are taxed at 20% plus 4% cess, from 23 July 2024. There is no ₹1.25 lakh exemption for short-term gains."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How is capital gain on property taxed now?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "A house or land held over 24 months gives a long-term gain taxed at 12.5% without indexation. If you are a resident individual or HUF and bought it before 23 July 2024, you can instead pay 20% with indexation if that is lower. Held 24 months or less, the gain is added to your income and taxed at your slab rate."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How are debt mutual funds taxed?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Debt mutual fund units bought on or after 1 April 2023 are taxed at your slab rate however long you hold them; there is no long-term rate or indexation. Units bought before that date follow the older rules."
+                }
             }
-          }, {
-            "@type": "Question",
-            "name": "Can I offset capital losses against gains?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, you can offset capital losses against gains, reducing your overall tax liability. Our guide provides insights on maximizing this benefit."
-            }
-          }]
-        }
+        ]
+    }
     </script>
     <script type="application/ld+json">
         {
@@ -531,11 +598,10 @@
                                             </label>
                                         </div>
                                     </div>
-                                    <div class="mb-3 form-check" id="ltcg-toggle" style="display: none;">
+                                    <div class="mb-3 form-check" id="ltcg-toggle">
                                         <input type="checkbox" class="form-check-input shadow-none" id="ltcg-type"
                                             checked>
-                                        <label class="text-danger form-check-label lead fs-6" for="ltcg-type">For stocks
-                                            & equity mutual funds</label>
+                                        <label class="text-danger form-check-label lead fs-6" for="ltcg-type">Listed shares or equity mutual funds</label>
                                     </div>
                                     <div class="my-4">
                                         <button type="button" onclick="calculateCapitalGainsTax();"
@@ -595,6 +661,45 @@
             </div>
         </div>
     </section> -->
+<!-- taxb-deep:a -->
+    <section class="my-5" id="cg-examples">
+        <div class="container"><div class="row"><div class="col-12">
+
+<div class="card shadow border-0 my-4"><div class="card-body px-4 px-md-5"><h2 class="h3 my-3">Capital gains tax examples on shares and equity mutual funds (rules from 23 July 2024)</h2>
+
+<p class="lead fs-6">Tax on the same gain if you sold after more than 12 months (long-term) or within 12 months (short-term). The first ₹1.25 lakh of long-term gains from equity each financial year is tax-free; short-term gains have no such exemption.</p>
+<div class="table-responsive"><table class="table table-sm lead fs-6 align-middle"><thead><tr><th scope="col">Gain in the year</th><th scope="col">Long-term (held over 12 months)</th><th scope="col">Short-term (12 months or less)</th></tr></thead><tbody>
+<tr><th scope="row">₹1 lakh</th><td>₹0</td><td>₹20,000<br><span class="small text-muted">₹20,800 with cess</span></td></tr>
+<tr><th scope="row">₹3 lakh</th><td>₹21,875<br><span class="small text-muted">₹22,750 with cess</span></td><td>₹60,000<br><span class="small text-muted">₹62,400 with cess</span></td></tr>
+<tr><th scope="row">₹10 lakh</th><td>₹1,09,375<br><span class="small text-muted">₹1,13,750 with cess</span></td><td>₹2,00,000<br><span class="small text-muted">₹2,08,000 with cess</span></td></tr>
+</tbody></table></div>
+<p class="small text-muted mb-0">Long-term: 12.5% of the gain above ₹1.25 lakh. Short-term: 20% of the whole gain. The second line adds the 4% health and education cess on the tax. The ₹1.25 lakh is for all your equity long-term gains in the year together, not per sale. High earners also pay a surcharge, which on these gains is capped at 15%.</p>
+</div></div>
+<div class="card shadow border-0 my-4"><div class="card-body px-4 px-md-5"><h2 class="h3 my-3">Holding period and tax rate by asset</h2>
+
+<p class="lead fs-6">The holding period decides whether a gain is short-term or long-term. Count from the date you bought to the date you sold.</p>
+<div class="table-responsive"><table class="table table-sm small align-middle"><thead><tr><th scope="col">Asset</th><th scope="col">Long-term if held</th><th scope="col">Long-term gain</th><th scope="col">Short-term gain</th></tr></thead><tbody>
+<tr><th scope="row">Listed shares, equity mutual funds (STT paid)</th><td>over 12 months</td><td>12.5% above ₹1.25 lakh a year</td><td>20%</td></tr>
+<tr><th scope="row">Listed bonds, debentures, gold ETFs</th><td>over 12 months</td><td>12.5%, no indexation</td><td>Your slab rate</td></tr>
+<tr><th scope="row">House, flat, land</th><td>over 24 months</td><td>12.5%, no indexation (20% with indexation: see below)</td><td>Your slab rate</td></tr>
+<tr><th scope="row">Physical gold, jewellery, unlisted shares</th><td>over 24 months</td><td>12.5%, no indexation</td><td>Your slab rate</td></tr>
+<tr><th scope="row">Debt mutual funds bought from 1 April 2023</th><td>never long-term</td><td>—</td><td>Your slab rate, whatever the holding period</td></tr>
+</tbody></table></div>
+<p class="small text-muted mb-0">Short-term gains on assets other than equity are added to your income and taxed at your slab rate (<a href="/income-tax-calculator">income tax calculator</a>). The 4% cess applies to every rate in this table. Sovereign Gold Bonds have their own rules: see the <a href="/sgb-redemption-calculator">SGB redemption calculator</a>.</p>
+</div></div>
+<div class="card shadow border-0 my-4"><div class="card-body px-4 px-md-5"><h2 class="h3 my-3">Property bought before 23 July 2024: 12.5% or 20% with indexation</h2>
+
+<p class="lead fs-6">For land or a building bought before 23 July 2024, a resident individual or HUF can pay the lower of two amounts: 12.5% on the plain gain, or 20% on the gain after indexation (cost raised by the Cost Inflation Index). Everyone else, and property bought on or after that date, pays 12.5% without indexation.</p>
+<ul class="lead fs-6"><li>Bought in 2015-16 for ₹40 lakh, sold in 2025-26 for ₹1 crore. Plain gain: ₹60 lakh.</li><li>Without indexation: 12.5% × ₹60 lakh = <b>₹7,50,000</b>.</li><li>With indexation: cost ₹40 lakh × 376 ÷ 254 = ₹59,21,260; gain ₹40,78,740; 20% = <b>₹8,15,748</b>.</li><li>You pay the lower: ₹7,50,000 (without indexation), plus 4% cess.</li></ul>
+<p class="small text-muted mb-0">Indexation usually wins only when the price rose slowly, close to inflation. Cost Inflation Index: 254 for 2015-16, 376 for 2025-26 (CBDT). Improvement costs and brokerage also reduce the gain.</p>
+</div></div>
+<div class="card shadow border-0 my-4"><div class="card-body px-4 px-md-5"><h2 class="h3 my-3">Ways to cut or set off capital gains tax</h2>
+<ul class="lead fs-6"><li><b>Cess and surcharge:</b> 4% health and education cess is added to the tax. A surcharge applies only if your income is above ₹50 lakh.</li><li><b>Section 54 (sell a house, buy a house):</b> long-term gain from selling a residential house is exempt to the extent you reinvest it in another house in India, bought within 1 year before or 2 years after the sale, or built within 3 years. The exemption is capped at ₹10 crore.</li><li><b>Section 54F (sell any other asset, buy a house):</b> long-term gain from shares, gold, land or other assets is exempt if you invest the full sale amount in a residential house within the same time limits; invest part and the exemption is in proportion. You must not own more than one other house on the date of sale.</li><li><b>Section 54EC bonds:</b> long-term gain from land or a building is exempt if invested within 6 months in specified bonds (such as REC, PFC, IRFC), up to ₹50 lakh a year, locked in for 5 years.</li><li><b>Not invested by the return due date?</b> Park the money in the Capital Gains Account Scheme at a bank to keep the 54/54F claim.</li><li><b>Set-off of losses:</b> a short-term capital loss can be set off against short-term or long-term gains; a long-term loss only against long-term gains. Capital losses cannot reduce salary income. Unused losses carry forward for 8 years if you file your return by the due date.</li><li><b>Use the ₹1.25 lakh each year:</b> some investors sell and buy back equity funds before 31 March to book long-term gains within the yearly exemption.</li></ul><p class="small text-muted mb-0">Section numbers are those of the Income-tax Act, 1961; the Income-tax Act, 2025, in force from 1 April 2026, renumbers them. Conditions and limits apply; check with a tax professional for large property deals.</p>
+</div></div>
+
+        </div></div></div>
+    </section>
+<!-- /taxb-deep:a -->
     <section>
         <div class="container">
             <div class="row">
@@ -713,7 +818,7 @@
                 </div>
             </div>
         </div>
-        <div class="container">
+        <div class="container" id="faqs">
             <div class="row">
                 <div class="col-12">
                     <h2 class="h4 my-5">Frequently Asked Questions</h2>
@@ -749,6 +854,16 @@
                     <p class="lead fs-6">Maintaining detailed records of transactions and investments is essential. Our
                         guide outlines the
                         necessary documentation for accurate calculations.</p>
+<!-- taxb-deep:faq -->
+                    <p>What is the LTCG tax rate on shares and equity mutual funds?</p>
+                    <p class="lead fs-6">12.5% on long-term gains above ₹1.25 lakh in a financial year, plus 4% cess, for sales from 23 July 2024. Shares and equity funds are long-term after 12 months. On a ₹3 lakh long-term gain the tax is ₹21,875 (₹22,750 with cess).</p>
+                    <p>What is the STCG tax rate on shares?</p>
+                    <p class="lead fs-6">Short-term gains on listed shares and equity mutual funds (sold within 12 months, STT paid) are taxed at 20% plus 4% cess, from 23 July 2024. There is no ₹1.25 lakh exemption for short-term gains.</p>
+                    <p>How is capital gain on property taxed now?</p>
+                    <p class="lead fs-6">A house or land held over 24 months gives a long-term gain taxed at 12.5% without indexation. If you are a resident individual or HUF and bought it before 23 July 2024, you can instead pay 20% with indexation if that is lower. Held 24 months or less, the gain is added to your income and taxed at your slab rate.</p>
+                    <p>How are debt mutual funds taxed?</p>
+                    <p class="lead fs-6">Debt mutual fund units bought on or after 1 April 2023 are taxed at your slab rate however long you hold them; there is no long-term rate or indexation. Units bought before that date follow the older rules.</p>
+<!-- /taxb-deep:faq -->
                 </div>
             </div>
         </div>
@@ -1077,89 +1192,46 @@
             document.getElementById("roi-disp").innerHTML = aged;
         }
 
-        function divToggle() {
-            // Get the radio buttons and the target div
-            const showRadio = document.getElementById('ltcg');
-            const hideRadio = document.getElementById('stcg');
-            const targetDiv = document.getElementById('ltcg-toggle');
-
-            // Check the state of the radio buttons and toggle div visibility accordingly
-            if (showRadio.checked) {
-                targetDiv.style.display = 'block';
-            } else if (hideRadio.checked) {
-                targetDiv.style.display = 'none';
-            }
-        }
+        /* taxb-deep:cgjs */
+        // Rules for sales from 23 July 2024. Equity: STCG 20%, LTCG 12.5% above ₹1.25 lakh. Other assets: LTCG 12.5%
+        // (no indexation), STCG at slab rate. 4% cess on top.
+        function divToggle() {}
 
         function calculateCapitalGainsTax() {
-            // Get input values
             var purchasePrice = parseFloat(document.getElementById('purchasePrice').value);
             var sellPrice = parseFloat(document.getElementById('sellPrice').value);
-
-            // Validate input
             if (isNaN(purchasePrice) || isNaN(sellPrice)) {
                 alert('Please enter valid numbers for purchase and sell prices.');
                 return;
             }
-
-            // Calculate capital gains
-            var capitalGains = sellPrice - purchasePrice;
-            var capitalGainsTax = 0;
-
+            var gain = Math.max(0, sellPrice - purchasePrice), tax = 0, note = '';
+            var equity = document.getElementById('ltcg-type').checked;
+            var f = function (v) { return '₹ ' + Math.round(v).toLocaleString('en-IN'); };
             if (document.getElementById('stcg').checked) {
-                if ((sellPrice > 300000) && (sellPrice > purchasePrice))  {
-                    // Assuming a fixed tax rate of 15%
-                    var taxRate = 0.15;
-                    capitalGainsTax = capitalGains * taxRate;
-                } else {
-                    capitalGainsTax = 0;
-                }
+                if (equity) { tax = gain * 0.20; note = 'Short-term, equity: 20%'; }
+                else { note = 'Short-term, other assets: added to your income and taxed at your slab rate'; }
+            } else if (equity) {
+                tax = Math.max(0, gain - 125000) * 0.125; note = 'Long-term, equity: 12.5% above ₹1.25 lakh';
             } else {
-                if (sellPrice > purchasePrice) {
-                    if (capitalGains > 100000) {
-                        var chkbox = document.getElementById("ltcg-type").checked;
-                        if (chkbox === true) {
-                            // Assuming a fixed tax rate of 10%
-                            var taxRate = 0.1;
-                            capitalGainsTax = (capitalGains - 100000) * taxRate;
-                        } else {
-                            // Assuming a fixed tax rate of 20%
-                            var taxRate = 0.2;
-                            capitalGainsTax = (capitalGains - 100000) * taxRate;
-                        }
-                    } else {
-                        capitalGainsTax = 0;
-                    }
-                } else {
-                    capitalGainsTax = 0;
-                }
+                tax = gain * 0.125; note = 'Long-term, other assets: 12.5% (no indexation)';
             }
-
-            let tblVal = "<tbody><tr><td>Purchase Price</td><td class='text-end'>₹ <span class='fs-5'>" + purchasePrice + "</span></td></tr><tr><td>Sell Price</td><td class='text-end'>₹ <span class='fs-5'>" + sellPrice + "</span></td</tr><tr><td>Capital Gain Tax</td><td class='text-end'>₹ <span class='fs-5'>" + capitalGainsTax + "</span></td></tr></tbody>";
+            var slab = document.getElementById('stcg').checked && !equity;
+            var tblVal = "<tbody><tr><td>Purchase price</td><td class='text-end'><span class='fs-5'>" + f(purchasePrice) + "</span></td></tr>" +
+                "<tr><td>Sell price</td><td class='text-end'><span class='fs-5'>" + f(sellPrice) + "</span></td></tr>" +
+                "<tr><td>Capital gain</td><td class='text-end'><span class='fs-5'>" + f(gain) + "</span></td></tr>" +
+                "<tr><td>Capital gain tax</td><td class='text-end'><span class='fs-5'>" + (slab ? 'Slab rate' : f(tax)) + "</span></td></tr>" +
+                (slab ? '' : "<tr><td>Tax with 4% cess</td><td class='text-end'><span class='fs-5'>" + f(tax * 1.04) + "</span></td></tr>") +
+                "<tr><td colspan='2' class='small text-muted'>" + note + "</td></tr></tbody>";
             document.getElementById("myTbl").innerHTML = tblVal;
-
-            var xValues = ["Capital Gains", "Capital Gain Tax"];
-            var yValues = [capitalGains, capitalGainsTax];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
+            if (window.cgChart) window.cgChart.destroy();
+            window.cgChart = new Chart("myChart", {
                 type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors, data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
+                data: { labels: ["Capital gain after tax", "Capital gain tax"],
+                        datasets: [{ backgroundColor: ["#03a9f4", "#f50057"], data: [Math.round(gain - tax), Math.round(tax)] }] },
+                options: { legend: { display: true }, title: { display: true } }
             });
         }
+        /* /taxb-deep:cgjs */
     </script>
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>

@@ -45,7 +45,7 @@
                 "https://nivesguru.in/swp-calculator-online.svg"
             ],
             "datePublished": "2023-11-26T10:00:00+05:30",
-            "dateModified": "2023-11-29T14:20:00+05:30",
+            "dateModified": "2026-12-30T10:00:00+05:30",
             "author": {
                 "@type": "Person",
                 "name": "Anupam Mondal",
@@ -108,7 +108,7 @@
                 "name": "What Are the Tax Implications of SWP in India?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "SWP withdrawals may have tax implications. Understanding the tax landscape in India helps in effective tax planning alongside SWP strategies."
+                    "text": "Each SWP withdrawal sells fund units, so only the gain on the units sold is taxed, not the whole amount. For equity mutual funds (from 23 July 2024): gains on units held more than 12 months are long-term and taxed at 12.5% on the part above ₹1.25 lakh a year; gains on units held 12 months or less are short-term and taxed at 20%. Use the capital gains tax calculator for your figure."
                 }
             },
             {
@@ -117,6 +117,30 @@
                 "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "Consider factors like user interface, features, and reviews to choose an SWP calculator that aligns with your financial goals and preferences."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How long will ₹20 lakh last with a ₹20,000 monthly SWP?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "About 13 years 4 months at an assumed 8% a year. At ₹15,000 a month it lasts about 25 years 4 months; at ₹10,000 it does not run out, because ₹20 lakh earns about ₹12,868 a month at that rate. Returns are assumed, not guaranteed."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How much can I withdraw every month from ₹20 lakh for 20 years?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "About ₹16,383 a month at an assumed 8% a year, which uses up the whole amount by the end of year 20. For 10 years it is about ₹23,972 a month."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is SWP income guaranteed?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. The fund units are sold at whatever the NAV is on the day, so the money can last longer or shorter than the calculator shows. If the fund falls, each withdrawal sells more units. For a fixed income, look at Post Office MIS, SCSS or a bank FD with monthly payout."
                 }
             }
         ]
@@ -485,14 +509,14 @@
                                         <input type="range" class="form-range" min="100000" max="5000000" step="100000"
                                             value="1500000" id="totinv" onchange="dispInv()">
                                         <div class="row">
-                                            <span class="col">0</span>
-                                            <span class="text-end col">1000000</span>
+                                            <span class="col">100000</span>
+                                            <span class="text-end col">5000000</span>
                                         </div>
                                     </div>
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_toti" class="form-label">Interest Rate</label>
+                                                <label for="emi-roi" class="form-label">Expected return (% a year)</label>
                                             </div>
                                             <div class="col">
                                                 <label class="form-label float-end">
@@ -569,8 +593,7 @@
                                 <div class="px-5">
                                     <ul class="list-group list-group-flush">
                                         <li class="list-group-item lead fs-6 py-1 px-0 border-0 lead fs-6">
-                                            <time pubdate="pubdate" datetime="2023-11-26">Updated on : Nov 26,
-                                                2023</time>
+                                            <time pubdate="pubdate" datetime="2026-12-30">Updated on : Dec 30, 2026</time>
                                         </li>
                                         <li class="list-group-item lead fs-6 pt-0 px-0">
                                             Author : <a href="https://anupammondal.in" title="Posts by Anupam Mondal"
@@ -585,14 +608,40 @@
             </div>
         </div>
     </header>
+<!-- inv-deep:a -->
+    <section class="my-5" id="swp-table">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h3 my-3">SWP table: how long ₹20 lakh lasts at an assumed 8%</h2>
+<p class="lead fs-6">₹20 lakh invested, a fixed amount taken out every month, the rest growing at an assumed 8% a year. <b>Returns here are assumed, not guaranteed.</b> Mutual fund values rise and fall; no fund earns the same return every month.</p>
+<div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">Monthly withdrawal</th><th scope="col" class="d-none d-sm-table-cell">Per year</th><th scope="col">Money lasts</th><th scope="col">Balance after 20 years</th><th scope="col" class="d-none d-sm-table-cell">Withdrawn in 20 years</th></tr></thead><tbody><tr><th scope="row">₹10,000</th><td class="d-none d-sm-table-cell">₹1,20,000</td><td>Does not run out</td><td>₹36.32 lakh</td><td class="d-none d-sm-table-cell">₹24.00 lakh</td></tr><tr><th scope="row">₹15,000</th><td class="d-none d-sm-table-cell">₹1,80,000</td><td>About 25 years 4 months</td><td>₹7.87 lakh</td><td class="d-none d-sm-table-cell">₹36.00 lakh</td></tr><tr><th scope="row">₹20,000</th><td class="d-none d-sm-table-cell">₹2,40,000</td><td>About 13 years 4 months</td><td>Ran out</td><td class="d-none d-sm-table-cell">₹32.00 lakh</td></tr><tr><th scope="row">₹25,000</th><td class="d-none d-sm-table-cell">₹3,00,000</td><td>About 9 years 4 months</td><td>Ran out</td><td class="d-none d-sm-table-cell">₹28.00 lakh</td></tr></tbody></table></div><p class="small text-muted">Same method as the calculator above: 8% a year is turned into a monthly rate of (1.08)<sup>1/12</sup> − 1 = 0.643%, and each withdrawal is taken at the end of the month. At that rate ₹20 lakh earns about ₹12,868 a month, so a smaller withdrawal never touches the capital.</p>
+<h3 class="h4 mt-4">How much can ₹20 lakh pay every month?</h3>
+<p class="lead fs-6">This is what the calculator above works out: the monthly withdrawal that uses up ₹20 lakh in exactly the period you choose, at an assumed 8%.</p>
+<div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">Money to last</th><th scope="col">Monthly withdrawal</th><th scope="col">Total withdrawn</th></tr></thead><tbody><tr><th scope="row">10 years</th><td>₹23,972</td><td>₹28.77 lakh</td></tr><tr><th scope="row">15 years</th><td>₹18,792</td><td>₹33.83 lakh</td></tr><tr><th scope="row">20 years</th><td>₹16,383</td><td>₹39.32 lakh</td></tr><tr><th scope="row">25 years</th><td>₹15,068</td><td>₹45.20 lakh</td></tr></tbody></table></div><p class="small text-muted">Check a row: set ₹20,00,000, 8% and 20 years above and the calculator shows a monthly withdrawal of ₹16,383.</p>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h3 my-3">How to read the SWP result</h2>
+<ul class="lead fs-6"><li><b>Monthly Withdrawal</b> is the amount you can take every month so that the money runs out exactly at the end of the period, if the assumed return holds.</li><li><b>Total Withdrawal</b> is that amount × the number of months. It is more than you invested because the remaining money keeps earning.</li><li>Withdraw less than the monthly figure and the money lasts longer; withdraw more and it runs out sooner (see the first table).</li><li>Real returns vary. A fall in the early years hurts more, because you sell more units at low prices to pay the same amount. Many retirees keep 1–2 years of withdrawals in a safer fund for this reason.</li><li>Only the gain inside each withdrawal is taxed, not the part that is your own money coming back.</li></ul><p class="lead fs-6 mb-0"><b>Tax on equity mutual fund gains</b> (from 23 July 2024): units held more than 12 months — long-term gains above ₹1.25 lakh a year are taxed at 12.5%; units held 12 months or less — short-term gains are taxed at 20%. Each SIP instalment counts as a separate purchase with its own 12-month clock. Work out your tax with the <a href="/capital-gain-tax-calculator">capital gains tax calculator</a>.</p>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h3 my-3">Related calculators</h2>
+<p class="lead fs-6 mb-2">Build the corpus first with a SIP or a lumpsum, then plan withdrawals here:</p>
+<ul class="lead fs-6"><li><a href="/systematic-investment-plan-sip-return-calculator">SIP calculator</a></li><li><a href="/step-up-sip-calculator">Step-up SIP calculator</a></li><li><a href="/lumpsum-calculator-online">Lumpsum calculator</a></li><li><a href="/cagr-calculator">CAGR calculator</a></li><li><a href="/xirr-calculator">XIRR calculator</a></li><li><a href="/goal-sip-calculator">Goal SIP calculator (SIP needed for a target)</a></li><li><a href="/sip-mutual-fund-calculators">All SIP and mutual fund calculators</a></li></ul><p class="lead fs-6 mt-3 mb-0">For a fixed, government-backed monthly income instead of a market-linked one, compare the <a href="/post-office-monthly-income-scheme-calculator">Post Office MIS calculator</a> and the <a href="/senior-citizens-savings-scheme-scss-calculator">SCSS calculator</a>.</p>
+                    </div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /inv-deep:a -->
     <section>
         <div class="container">
             <div class="row">
                 <div class="col-md-6 col-12">
                     <h2 class="h4 my-5">I. Introduction</h2>
                     <p class="lead fs-6">In the ever-evolving landscape of personal finance, tools like SWP calculators
-                        have become indispensable for individuals looking to make informed investment decisions. **SWP
-                        Calculator Online, SWP Calculator India: Making Informed Financial Decisions** delves into the
+                        have become indispensable for individuals looking to make informed investment decisions. This article delves into the
                         intricacies of SWP calculations, shedding light on its importance, benefits, and practical
                         applications.</p>
                     <h3 class="h5 my-3">Brief Overview of SWP Calculator</h3>
@@ -654,9 +703,7 @@
                 </div>
                 <div class="col-lg-4 col-12">
                     <h3 class="h5 my-3">C. Tax Implications</h3>
-                    <p class="lead fs-6">SWP calculators also factor in tax implications, ensuring investors are aware
-                        of the potential tax liabilities associated with their withdrawal strategies. This foresight
-                        allows for better financial planning.</p>
+                    <p class="lead fs-6">This calculator does not deduct tax, so plan for it separately. Each withdrawal is partly your own money coming back and partly gain; only the gain is taxed, as a capital gain. See the tax note above.</p>
                 </div>
             </div>
             <div class="row">
@@ -788,7 +835,7 @@
                 <div class="col-md-6 col-12">
                     <div class="mb-5 px-5">
                         <img loading="lazy" decoding="async" class="img-fluid" src="swp-calculator-online.svg"
-                            alt="Simple Interest Calculator in Rupees" title="Simple Interest Calculator in Rupees">
+                            alt="SWP Calculator Online" title="SWP Calculator Online">
                     </div>
                 </div>
             </div>
@@ -830,16 +877,22 @@
                         calculators. Reading the fine print ensures transparency in your financial planning.</p>
 
                     <p>What Are the Tax Implications of SWP in India?</p>
-                    <p class="lead fs-6">SWP withdrawals may have tax implications. Understanding the tax landscape in
-                        India helps in effective tax planning alongside SWP strategies.</p>
+                    <p class="lead fs-6">Each SWP withdrawal sells fund units, so only the gain on the units sold is taxed, not the whole amount. For equity mutual funds (from 23 July 2024): gains on units held more than 12 months are long-term and taxed at 12.5% on the part above ₹1.25 lakh a year; gains on units held 12 months or less are short-term and taxed at 20%. Use the <a href="/capital-gain-tax-calculator">capital gains tax calculator</a> for your figure.</p>
                 </div>
                 <div class="col-12">
                     <p>How Can I Choose the Best SWP Calculator for My Needs?</p>
                     <p class="lead fs-6">Consider factors like user interface, features, and reviews to choose an SWP
                         calculator that aligns with your financial goals and preferences.</p>
+<!-- inv-deep:faq -->
+                    <p>How long will ₹20 lakh last with a ₹20,000 monthly SWP?</p>
+                    <p class="lead fs-6">About 13 years 4 months at an assumed 8% a year. At ₹15,000 a month it lasts about 25 years 4 months; at ₹10,000 it does not run out, because ₹20 lakh earns about ₹12,868 a month at that rate. Returns are assumed, not guaranteed.</p>
+                    <p>How much can I withdraw every month from ₹20 lakh for 20 years?</p>
+                    <p class="lead fs-6">About ₹16,383 a month at an assumed 8% a year, which uses up the whole amount by the end of year 20. For 10 years it is about ₹23,972 a month.</p>
+                    <p>Is SWP income guaranteed?</p>
+                    <p class="lead fs-6">No. The fund units are sold at whatever the NAV is on the day, so the money can last longer or shorter than the calculator shows. If the fund falls, each withdrawal sells more units. For a fixed income, look at Post Office MIS, SCSS or a bank FD with monthly payout.</p>
+<!-- /inv-deep:faq -->
 
-                    <p class="lead fs-6">In conclusion, **SWP Calculator Online, SWP Calculator India: Making Informed
-                        Financial Decisions** provides a comprehensive exploration of SWP calculators, from their
+                    <p class="lead fs-6">In conclusion, this article provides a comprehensive exploration of SWP calculators, from their
                         fundamental principles to practical applications. By empowering readers with knowledge and
                         insights, this article aims to guide individuals towards effective financial planning and
                         decision-making.</p>
@@ -1087,10 +1140,10 @@
 
             const result = calculateSWP(investmentAmount, annualReturn, withdrawalFrequency, years);
 
-            let tblVal = "<tbody><tr><td>Total Investment</td><td class='text-end'>₹ <span class='fs-5'>" + investmentAmount + "</span></td></tr><tr><td>Monthly Withdrawl</td><td class='text-end'>₹ <span class='fs-5'>" + result.monthlyWithdrawal + "</span></td</tr><tr><td>Total Withdrawl</td><td class='text-end'>₹ <span class='fs-5'>" + result.totalWithdrawn + "</span></td></tr></tbody>";
+            let tblVal = "<tbody><tr><td>Total Investment</td><td class='text-end'>₹ <span class='fs-5'>" + investmentAmount + "</span></td></tr><tr><td>Monthly Withdrawal</td><td class='text-end'>₹ <span class='fs-5'>" + result.monthlyWithdrawal + "</span></td</tr><tr><td>Total Withdrawal</td><td class='text-end'>₹ <span class='fs-5'>" + result.totalWithdrawn + "</span></td></tr></tbody>";
             document.getElementById("myTbl").innerHTML = tblVal;
 
-            var xValues = ["Total Withdrawl", "Monthly Withdrawl"];
+            var xValues = ["Total Investment", "Monthly Withdrawal"];
             var yValues = [investmentAmount, result.monthlyWithdrawal];
             var barColors = ["#03a9f4", "#f50057"];
 
