@@ -46,7 +46,7 @@
                 "url": "https://anupammondal.in"
             },
             "datePublished": "2023-05-23T10:00:00+05:30",
-            "dateModified": "2026-12-22T10:00:00+05:30",
+            "dateModified": "2026-12-31T10:00:00+05:30",
             "image": [
                 "https://nivesguru.in/national-pension-system-nps-calculator.svg",
                 "https://nivesguru.in/national-pension-system-calculator-nivesguru.svg",
@@ -103,6 +103,38 @@
                 "acceptedAnswer": {
                     "@type": "Answer",
                     "text": "The account stays open and keeps growing even if you stop contributing. If you choose to exit before 60, up to 20% of the corpus can be taken as a lump sum and the rest must buy an annuity, unless the corpus is ₹5 lakh or less, in which case all of it can be withdrawn."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How much will ₹5,000 a month in NPS become by 60?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "It depends on the return, which is not fixed. At an assumed 10% a year, starting at 30 it grows to about ₹1,08,56,605; starting at 40, about ₹37,80,150. Starting 10 years earlier more than doubles the corpus."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How much pension will I get from NPS?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "It depends on the part you use for an annuity and the annuity rate. On a corpus of ₹1,08,56,605, putting 20% into an annuity at an example rate of 6% gives about ₹10,857 a month; putting 40% gives about ₹21,713 a month."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What is the difference between NPS Tier I and Tier II?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Tier I is the pension account: money is locked until 60 and it gets the 80CCD tax deductions in the old regime. Tier II is an optional savings account on top of Tier I: you can withdraw any time, but most people get no tax deduction for it."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is the extra ₹50,000 NPS deduction available in the new tax regime?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. 80CCD(1B), like 80C, is allowed only in the old regime. In the new regime only your employer's contribution under 80CCD(2) is deductible."
                 }
             }
         ]
@@ -509,28 +541,31 @@
                                     Nivesguru</h1>
                                 <form class="px-5">
                                     <div class="mb-3">
-                                        <label for="totinv" class="form-label">Amount of Investment / Year : <strong
-                                                id="inv-disp">12000</strong></label>
+                                        <label for="totinv" class="form-label">Amount of Investment / Year : ₹<strong
+                                                id="inv-disp">60,000</strong></label>
                                         <input type="range" class="form-range" min="1000" max="144000" step="1000"
-                                            value="12000" id="totinv" onchange="dispInv()">
+                                            value="60000" id="totinv" oninput="npsCalc()">
                                         <div class="row">
                                             <span class="col">1000</span>
                                             <span class="text-end col">144000</span>
                                         </div>
                                     </div>
                                     <div class="mb-3">
-                                        <p class="form-label">Rate of interest :
-                                            <strong>9%</strong>
-                                        </p>
-                                        <input type="hidden" class="form-control" id="ssyroi" value="9">
+                                        <label for="ssyroi" class="form-label">Expected return (assumed, not guaranteed) : <strong
+                                                id="ret-disp">10</strong>%</label>
+                                        <input type="range" class="form-range" min="6" max="14" step="0.5" value="10" id="ssyroi" oninput="npsCalc()">
+                                        <div class="row">
+                                            <span class="col">6%</span>
+                                            <span class="text-end col">14%</span>
+                                        </div>
                                     </div>
                                     <div class="row">
                                         <div class="col">
                                             <div class="mb-3">
                                                 <label for="dage" class="form-label">Starting Age: <strong
-                                                        id="age-disp">37</strong></label>
+                                                        id="age-disp">30</strong></label>
                                                 <input type="range" class="form-range" min="18" max="70" step="1"
-                                                    value="37" id="dage" onchange="dispAge()">
+                                                    value="30" id="dage" oninput="npsCalc()">
                                                 <div class="row">
                                                     <span class="col">18</span>
                                                     <span class="text-end col">70</span>
@@ -542,7 +577,7 @@
                                                 <label for="mage" class="form-label">Maturity Age: <strong
                                                         id="mage-disp">60</strong></label>
                                                 <input type="range" class="form-range" min="60" max="75" step="1"
-                                                    value="60" id="mage" onchange="matAge()">
+                                                    value="60" id="mage" oninput="npsCalc()">
                                                 <div class="row">
                                                     <span class="col" id="mdisp">60</span>
                                                     <span class="text-end col">75</span>
@@ -556,7 +591,7 @@
                                                 <label for="anut" class="form-label">Annuity of Corpus <strong
                                                         id="anut-disp">20</strong>%</label>
                                                 <input type="range" class="form-range" min="20" max="100" step="1"
-                                                    value="20" id="anut" onchange="dispAnut()">
+                                                    value="20" id="anut" oninput="npsCalc()">
                                                 <div class="form-text">Rules from December 2025: at least 20% for private-sector
                                                     and self-employed members; government employees keep 40%.</div>
                                                 <div class="row">
@@ -567,10 +602,10 @@
                                         </div>
                                         <div class="col">
                                             <div class="mb-3">
-                                                <label for="arate" class="form-label">Interest on Annuity <strong
-                                                        id="arate-disp">8</strong>%</label>
+                                                <label for="arate" class="form-label">Annuity rate (example) <strong
+                                                        id="arate-disp">6</strong>%</label>
                                                 <input type="range" class="form-range" min="4" max="12" step="1"
-                                                    value="8" id="arate" onchange="dispArate()">
+                                                    value="6" id="arate" oninput="npsCalc()">
                                                 <div class="row">
                                                     <span class="col" id="aratedisp">4</span>
                                                     <span class="text-end col">12</span>
@@ -627,6 +662,43 @@
             </div>
         </div>
     </section> -->
+<!-- savings-deep:a -->
+    <section class="my-5" id="nps-corpus">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow border-0 my-3">
+                        <div class="card-body px-4 px-md-5">
+                            <h2 class="h3 my-3">NPS corpus at 60: ₹5,000 a month at an assumed 10%</h2>
+                            <p class="lead fs-6">NPS has no fixed rate: your money is invested in shares and bonds, so the return is not guaranteed. This table assumes 10% a year to show how much the starting age matters. Change the expected return in the calculator above to try your own figure.</p>
+<div class="table-responsive"><table class="table table-sm lead fs-6 align-middle"><thead><tr><th scope="col">Start at age</th><th scope="col" class="d-none d-sm-table-cell">Years to 60</th><th scope="col">You invest</th><th scope="col">Corpus at 60 (10%, assumed)</th></tr></thead><tbody><tr><th scope="row">25</th><td class="d-none d-sm-table-cell">35</td><td>₹21,00,000</td><td>₹1,78,87,608</td></tr><tr><th scope="row">30</th><td class="d-none d-sm-table-cell">30</td><td>₹18,00,000</td><td><b>₹1,08,56,605</b></td></tr><tr><th scope="row">35</th><td class="d-none d-sm-table-cell">25</td><td>₹15,00,000</td><td>₹64,90,906</td></tr><tr><th scope="row">40</th><td class="d-none d-sm-table-cell">20</td><td>₹12,00,000</td><td>₹37,80,150</td></tr><tr><th scope="row">45</th><td class="d-none d-sm-table-cell">15</td><td>₹9,00,000</td><td>₹20,96,984</td></tr><tr><th scope="row">50</th><td class="d-none d-sm-table-cell">10</td><td>₹6,00,000</td><td>₹10,51,870</td></tr></tbody></table></div>
+                            <p class="small text-muted">₹60,000 a year paid at the start of each year, growing at 10% a year — the same method as the calculator. Fund charges are not deducted.</p>
+                            <h3 class="h4 mt-4">What the corpus turns into (start at 30: ₹1,08,56,605)</h3>
+<div class="table-responsive"><table class="table table-sm lead fs-6 align-middle"><thead><tr><th scope="col">Rule at 60</th><th scope="col">Lump sum</th><th scope="col" class="d-none d-sm-table-cell">Buys a pension</th><th scope="col">Pension a month (example 6% annuity)</th></tr></thead><tbody><tr><th scope="row">Private sector / self-employed: 80% lump sum, 20% pension</th><td>₹86,85,284</td><td class="d-none d-sm-table-cell">₹21,71,321</td><td>₹10,857</td></tr><tr><th scope="row">Government employee: 60% lump sum, 40% pension</th><td>₹65,13,963</td><td class="d-none d-sm-table-cell">₹43,42,642</td><td>₹21,713</td></tr></tbody></table></div>
+                            <p class="small text-muted mb-0">Exit rules as on the site's <a href="/nps-vs-ppf-vs-epf-calculator">NPS vs PPF vs EPF</a> page: since December 2025, private-sector and self-employed members with a corpus above ₹12 lakh can take up to 80% as a lump sum and must use at least 20% for a pension; a corpus of ₹8 lakh or less can be withdrawn in full, and between ₹8 and ₹12 lakh up to ₹6 lakh comes as a lump sum. Government employees keep the 60/40 split. The 6% annuity rate is only an example — the real rate depends on the insurer, the plan and your age when you buy it.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /savings-deep:a -->
+<!-- savings-deep:b -->
+    <section class="my-5" id="nps-tiers-tax">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow border-0 my-3">
+                        <div class="card-body px-4 px-md-5">
+                            <h2 class="h3 my-3">Tier I vs Tier II, and the NPS tax deductions</h2>
+<div class="table-responsive"><table class="table table-sm lead fs-6 align-middle"><thead><tr><th scope="col"></th><th scope="col">Tier I (pension account)</th><th scope="col">Tier II (optional)</th></tr></thead><tbody><tr><th scope="row">Needed?</th><td>Yes, this is NPS</td><td>Optional; you need a Tier I account first</td></tr><tr><th scope="row">Withdraw</th><td>Locked until 60; limited partial withdrawals</td><td>Any time</td></tr><tr><th scope="row">Tax deduction (old regime)</th><td>80CCD(1) within ₹1.5 lakh, plus ₹50,000 more under 80CCD(1B)</td><td>No deduction for most people</td></tr><tr><th scope="row">At the end</th><td>Part lump sum, part pension (rules above)</td><td>All of it is yours to take</td></tr></tbody></table></div><ul class="lead fs-6"><li><b>80CCD(1):</b> your own contribution counts within the same ₹1.5 lakh limit as PPF, EPF, ELSS and other 80C items. Old tax regime only.</li><li><b>80CCD(1B):</b> an extra ₹50,000 for your own NPS contribution, over and above ₹1.5 lakh. Old tax regime only. See the <a href="/80c-tax-saving-calculator">80C planner</a>.</li><li><b>80CCD(2):</b> your employer's contribution to your NPS is deductible in both the old and the new regime, up to a share of your basic salary and DA.</li><li><b>At 60:</b> up to 60% of the corpus taken as a lump sum is tax-free. The pension you receive is taxed as income every year.</li><li><b>Joining:</b> Indian citizens aged 18 to 70, resident or NRI, can open one Tier I account (you get a PRAN). Pay at least ₹1,000 a year to keep it active.</li></ul><p class="lead fs-6 mb-0">Related calculators: <a href="/nps-vs-ppf-vs-epf-calculator">NPS vs PPF vs EPF</a> · <a href="/apy-calculator">Atal Pension Yojana calculator</a> · <a href="/epf-calculator">EPF calculator</a> · <a href="/ppf-calculator">PPF calculator</a> · <a href="/retirement-calculator">Retirement calculator</a> · <a href="/old-vs-new-tax-regime-calculator">Old vs new regime</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /savings-deep:b -->
     <section class="mt-5" id="intro">
         <div class="container">
             <div class="row">
@@ -645,8 +717,7 @@
                         scheme in India. It is a voluntary scheme that allows individuals to save for their retirement
                         and receive a regular income after they retire. A National Pension
                         Scheme investment calculator is a tool that can help investors estimate the amount of money they
-                        can save under the scheme and plan their finances accordingly. is a tool that can help investors
-                        estimate the returns on their PPF investments and plan their finances accordingly.</p>
+                        can save under the scheme and plan their finances accordingly.</p>
                     <p class="lead fs-6">In today's fast-paced world, securing your financial future is more critical
                         than ever. The National Pension System (NPS) is a versatile retirement savings scheme that has
                         gained immense popularity in India. Whether you're a government employee or a private sector
@@ -914,8 +985,7 @@
                     <p class="lead fs-6"><strong>Maturity Period and Duration : </strong> NPS has a lock-in period, and
                         withdrawals are allowed only after the age of 60, ensuring that the funds are used for
                         retirement.</p>
-                    <p class="lead fs-6"><strong>Age Limit for NPS : </strong> NPS can be opened by individuals aged
-                        between 18 and 65 years, making it accessible to a wide range of people.</p>
+                    <p class="lead fs-6"><strong>Age Limit for NPS : </strong> Indian citizens aged 18 to 70 can join, whether resident or NRI.</p>
                 </div>
                 <div class="col-md-6 col-12">
                     <h2 class="h4 my-4">Required Documents and Eligibility</h2>
@@ -937,9 +1007,9 @@
                     <div class="card">
                         <div class="card-body">
                             <ul class="list-group list-group-flush lead fs-6">
-                                <li class="list-group-item">Being a resident of India</li>
-                                <li class="list-group-item">Age between 18 and 65 years</li>
-                                <li class="list-group-item">Not having another NPS account</li>
+                                <li class="list-group-item">Being an Indian citizen (resident or NRI)</li>
+                                <li class="list-group-item">Age between 18 and 70 years</li>
+                                <li class="list-group-item">Only one Tier I account (PRAN) per person</li>
                             </ul>
                         </div>
                     </div>
@@ -1047,9 +1117,7 @@
                     <h2 class="h4 my-4">Investing in NPS</h2>
                     <h3 class="h6 mb-3">To invest in NPS, you need to make regular contributions to your account.
                         Here's how it works:</h3>
-                    <p class="lead fs-6"><strong>Contribution Amount : </strong><br />The minimum contribution amount
-                        for Tier 1 NPS accounts is Rs. 500 per month or Rs. 6,000 per year. For Tier 2 accounts, it
-                        varies based on the fund manager.</p>
+                    <p class="lead fs-6"><strong>Contribution Amount : </strong><br />Pay at least ₹1,000 a year into your Tier I account to keep it active. There is no upper limit; only the tax deduction is capped.</p>
                     <p class="lead fs-6"><strong>Choosing an Investment Plan : </strong><br />Select the investment
                         plan that suits your risk tolerance and financial goals. You can change your investment plan and
                         fund manager if needed.</p>
@@ -1147,9 +1215,7 @@
                     <p class="lead fs-6"><strong>Withdrawal Rules : </strong> NPS allows partial withdrawals under
                         specific conditions, such as for education, marriage, or medical emergencies. At 60, private-sector members must
                         use at least 20% of a corpus above ₹12 lakh for an annuity (40% for government employees).</p>
-                    <p class="lead fs-6"><strong>Disclaimer : </strong>This article provides general information about
-                        the National Pension System and Sukanya Samriddhi Yojana. Please consult a financial advisor or
-                        visit the official websites of NPS and SSY for specific details and updates.</p>
+                    <p class="lead fs-6"><strong>Disclaimer : </strong>This article gives general information about the National Pension System. Rules change; check the PFRDA or NPS Trust website, or a financial advisor, before you decide.</p>
                 </div>
             </div>
             <div class="row">
@@ -1412,23 +1478,16 @@
             </div>
             <div class="row">
                 <div class="col-md-6 col-12">
-                    <p class="lead fs-6">NPS offers attractive tax benefits to encourage retirement savings:</p>
+                    <p class="lead fs-6">NPS gives these tax benefits:</p>
                     <p class="lead fs-6"><strong>Section 80CCD Deductions : </strong> You can claim deductions under
                         Section 80CCD of the Income Tax Act for contributions made to your NPS account, up to a
                         specified limit.</p>
                 </div>
                 <div class="col-md-6 col-12">
-                    <p class="lead fs-6"><strong>Exempt-Exempt-Tax (EET) Regime : </strong> While contributions and
-                        returns are tax-exempt, withdrawals are taxable. However, you can use a portion of your corpus
-                        to purchase an annuity, which provides regular income and is also subject to taxation.</p>
+                    <p class="lead fs-6"><strong>Exempt-Exempt-Tax (EET) Regime : </strong> Contributions can be deducted (old regime), growth inside NPS is not taxed, up to 60% of the corpus taken at 60 is tax-free, and the pension you receive is taxed as income.</p>
                 </div>
                 <div class="col-12">
-                    <p class="lead fs-6">Huge tax benifits can be availed by any Indian citizen on Income Tax deduction
-                        with NPS / National Pension System. Upto ₹2 lakh through u/s 80CCD (1), 80CCD (2) and 80CCD (1B)
-                        who have subscribed for NPS / National Pension System. In 80CCD (1) a subscriber can claim
-                        maximum deduction upto of ₹1.5 lakh in a financial year. Through u/s 80CCD (1B) can also save
-                        extra ₹50,000 on you Income Tax also you can claim 10% exemption on you Basic Salary behalf of
-                        the u/s 80CCD (2). Up to 60% of the corpus withdrawn at retirement is tax-free. But after retirement the annuity amount you'll receive
+                    <p class="lead fs-6">In the old tax regime your own contribution can be deducted under 80CCD(1) within the ₹1.5 lakh 80C limit, and another ₹50,000 under 80CCD(1B), so up to ₹2 lakh in all. Your employer's contribution is deductible separately under 80CCD(2), in both regimes. Up to 60% of the corpus withdrawn at retirement is tax-free. But after retirement the annuity amount you'll receive
                         comes under the Income Tax brackets.</p>
                 </div>
             </div>
@@ -1483,12 +1542,26 @@
                         corpus is ₹5 lakh or less, in which case all of it can be withdrawn.</p>
                 </div>
             </div>
+<!-- savings-deep:faq -->
+            <div class="row">
+                <div class="col-12">
+                    <p>How much will ₹5,000 a month in NPS become by 60?</p>
+                    <p class="lead fs-6">It depends on the return, which is not fixed. At an assumed 10% a year, starting at 30 it grows to about ₹1,08,56,605; starting at 40, about ₹37,80,150. Starting 10 years earlier more than doubles the corpus.</p>
+                    <p>How much pension will I get from NPS?</p>
+                    <p class="lead fs-6">It depends on the part you use for an annuity and the annuity rate. On a corpus of ₹1,08,56,605, putting 20% into an annuity at an example rate of 6% gives about ₹10,857 a month; putting 40% gives about ₹21,713 a month.</p>
+                    <p>What is the difference between NPS Tier I and Tier II?</p>
+                    <p class="lead fs-6">Tier I is the pension account: money is locked until 60 and it gets the 80CCD tax deductions in the old regime. Tier II is an optional savings account on top of Tier I: you can withdraw any time, but most people get no tax deduction for it.</p>
+                    <p>Is the extra ₹50,000 NPS deduction available in the new tax regime?</p>
+                    <p class="lead fs-6">No. 80CCD(1B), like 80C, is allowed only in the old regime. In the new regime only your employer's contribution under 80CCD(2) is deductible.</p>
+                </div>
+            </div>
+<!-- /savings-deep:faq -->
             <div class="row">
                 <div class="col-12">
                     <hr>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item lead fs-6 border-0 py-1 px-0">
-                            <time pubdate="pubdate" datetime="2023-01-10">Modified : Oct 10, 2023</time>
+                            <time datetime="2026-12-31">Modified : Dec 31, 2026</time>
                         </li>
                         <li class="list-group-item lead pt-0 px-0">
                             Author : <a href="https://anupammondal.in" title="Posts by Anupam Mondal"
@@ -1718,106 +1791,43 @@
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
     <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
-        function dispInv() {
-            let invdisp = document.getElementById("totinv").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
+        /* savings-deep:js */
+        function ngInr(x) { return '\u20b9' + Math.round(x).toLocaleString('en-IN'); }
+        function ngRow(k, v) { return "<tr><td>" + k + "</td><th class='text-end'>" + v + "</th></tr>"; }
+        function ngPie(labels, data, colors) {
+            if (window.ngChart) window.ngChart.destroy();
+            window.ngChart = new Chart("myChart", { type: "pie", data: { labels: labels, datasets: [{ backgroundColor: colors, data: data }] },
+                options: { legend: { display: true }, title: { display: false } } });
         }
-
+        function dispInv() { document.getElementById("inv-disp").innerHTML = (+document.getElementById("totinv").value).toLocaleString('en-IN'); }
+        function dispRet() { document.getElementById("ret-disp").innerHTML = document.getElementById("ssyroi").value; }
         function dispAge() {
-            let aged = document.getElementById("dage").value;
-            document.getElementById("age-disp").innerHTML = aged;
-            if (aged >= 60) {
-                document.getElementById("mage").value = parseInt(aged) + 1;
-                document.getElementById("mage").min.value = parseInt(aged) + 1;
-                document.getElementById("mdisp").innerHTML = parseInt(aged) + 1;
-                document.getElementById("mage-disp").innerHTML = parseInt(aged) + 1;
-            } else {
-                document.getElementById("mage").value = 60;
-                document.getElementById("mage").min.value = 60;
-                document.getElementById("mdisp").innerHTML = 60;
-                document.getElementById("mage-disp").innerHTML = 60;
-            }
+            var a = +document.getElementById("dage").value, m = document.getElementById("mage"), lo = a >= 60 ? a + 1 : 60;
+            document.getElementById("age-disp").innerHTML = a;
+            m.min = lo; document.getElementById("mdisp").innerHTML = lo;
+            if (+m.value < lo) m.value = lo;
+            matAge();
         }
-
-        function dispAnut() {
-            let anutdisp = document.getElementById("anut").value;
-            document.getElementById("anut-disp").innerHTML = anutdisp;
-        }
-
-        function dispArate() {
-            let aratedisp = document.getElementById("arate").value;
-            document.getElementById("arate-disp").innerHTML = aratedisp;
-        }
-
-        function matAge() {
-            let mged = document.getElementById("mage").value;
-            document.getElementById("mage-disp").innerHTML = mged;
-        }
-
+        function dispAnut() { document.getElementById("anut-disp").innerHTML = document.getElementById("anut").value; }
+        function dispArate() { document.getElementById("arate-disp").innerHTML = document.getElementById("arate").value; }
+        function matAge() { document.getElementById("mage-disp").innerHTML = document.getElementById("mage").value; }
+        // Yearly contribution at the start of each year, growing at the expected return until the maturity age.
         function npsCalc() {
-            let tinv = parseInt(document.getElementById("totinv").value);
-            let ssyi = parseFloat(document.getElementById("ssyroi").value);
-            let dage = parseInt(document.getElementById("dage").value);
-            // let invy = (70 - dage);
-            let mage = parseInt(document.getElementById("mage").value);
-            let anut = parseInt(document.getElementById("anut").value);
-            let anutirate = parseInt(document.getElementById("arate").value);
-            console.log(mage);
-
-
-            let rinv = tinv;
-            let totali = 0;
-            for (let i = dage; i < mage; i++) {
-                totali = (((rinv / 100) * ssyi) + rinv);
-                rinv = totali + tinv;
-                console.log("Year " + (i + 1) + " - " + parseFloat(totali).toFixed(2));
-            }
-
-            let date = new Date().getFullYear();
-            // document.getElementById("invfrom").innerHTML = date;
-            let xtinv = (tinv * (mage - dage));
-            // document.getElementById("invto").innerHTML = (date + ((mage - dage) - 1));
-            // document.getElementById("myear").innerHTML = (date + (mage - dage));
-            // document.getElementById("totalInterest").innerHTML = parseFloat(totali - (tinv * (mage - dage))).toFixed(0);
-            // document.getElementById("maturityValue").innerHTML = parseFloat(totali).toFixed(0);
-            let anutval = parseFloat((totali * anut) / 100).toFixed(0);
-            let lumsumval = parseFloat(totali - anutval).toFixed(0);
-            let pnsnval = parseFloat(((anutval * anutirate) / 100) / 12).toFixed(0);
-            let xtint = lumsumval;
-            let xmval = pnsnval;
-            // console.log("Maturity value : " + parseFloat(totali).toFixed(0));
-            console.log(pnsnval);
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Lumpsum Amount</td><th class='text-end'>" + lumsumval + "</td></tr><tr><td>Annuity Value</td><th class='text-end'>" + anutval + "</td</tr><tr><td>Pension / month</td><th class='text-end'>" + pnsnval + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Lumpsum Amount", "Annuity Value"];
-            var yValues = [lumsumval, anutval];
-            var barColors = ["#f50057", "#03a9f4"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
+            dispInv(); dispRet(); dispAge(); dispAnut(); dispArate();
+            var p = +document.getElementById("totinv").value, r = +document.getElementById("ssyroi").value,
+                a = +document.getElementById("dage").value, m = +document.getElementById("mage").value,
+                ann = +document.getElementById("anut").value, ar = +document.getElementById("arate").value;
+            var c = 0;
+            for (var i = a; i < m; i++) c = (c + p) * (1 + r / 100);
+            var annv = Math.round(c * ann / 100), lump = Math.round(c) - annv, pen = Math.round(annv * ar / 100 / 12);
+            var note = c <= 800000 ? "<tr><td colspan='2' class='small text-muted'>A corpus of \u20b98 lakh or less can be taken in full (private sector, rules from December 2025).</td></tr>" : "";
+            document.getElementById("myTbl").innerHTML = "<tbody>" + ngRow("You invest (" + (m - a) + (m - a == 1 ? " year)" : " years)"), ngInr(p * (m - a))) +
+                ngRow("Corpus at " + m, ngInr(c)) + ngRow("Lumpsum Amount", ngInr(lump)) + ngRow("Annuity Value", ngInr(annv)) +
+                ngRow("Pension / month", ngInr(pen)) + note + "</tbody>";
+            ngPie(["Lumpsum Amount", "Annuity Value"], [lump, annv], ["#f50057", "#03a9f4"]);
         }
+        npsCalc();
+        /* /savings-deep:js */
     </script>
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>

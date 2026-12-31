@@ -44,7 +44,7 @@
                 "https://nivesguru.in/nivesguru-investment-calculator-sb.svg"
             ],
             "datePublished": "2023-05-23T10:00:00+05:30",
-            "dateModified": "2026-12-10T10:00:00+05:30",
+            "dateModified": "2026-12-31T10:00:00+05:30",
             "author": {
                 "@type": "Person",
                 "name": "Anupam Mondal",
@@ -80,10 +80,10 @@
         "mainEntity": [
             {
                 "@type": "Question",
-                "name": "How do I get a SB / Savings Account?",
+                "name": "How do I open a savings account?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Any Indian citizen have the voting rights can open a savings A/c through Pradhan Mantri Jan-Dhan Yojana (PMJDY) from any SEBI regulated private or public banks, from nearest Indain Post Offices. Also you can open a Savings Account through online without visiting the branch and get benifited by different oppertunities from Governmnet."
+                    "text": "At any bank branch, or online in many banks' apps, with KYC documents (PAN and Aadhaar or another valid ID and address proof). A minor can have an account through a guardian. Jan Dhan (PMJDY) accounts and basic savings accounts need no minimum balance. Post offices also offer savings accounts."
                 }
             },
             {
@@ -91,15 +91,15 @@
                 "name": "How many transactions are allowed in SB account?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "The typical range of 3 to 5 transactions per month is the maximum allowed without incurring any fees (financial and non-financial). Every time the cash deposit limit in your savings account surpasses INR 50,000, you must supply your PAN card information."
+                    "text": "Each bank sets its own number of free ATM withdrawals and branch cash transactions a month and charges for more; see your bank's schedule of charges. Digital payments such as UPI are usually free. You must give your PAN for a cash deposit of more than ₹50,000 in a day."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Who Cannot open an SB account?",
+                "name": "Who can open a savings account?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Political parties These Institutions / Organisations are specifically excluded from opening SB Accounts with Banks and earn interest thereon and hence branches are prohibited from opening such Accounts."
+                    "text": "Savings accounts are meant for individuals — alone, jointly, or a minor through a guardian. A business normally uses a current account instead. Ask the bank if you are opening one for a trust, society or other organisation."
                 }
             },
             {
@@ -107,7 +107,39 @@
                 "name": "What are the rules of savings account?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "The customer has to maintain minimum balance in the account as maybe prescribed by the Bank from time to time. Failure to maintain such minimum balance in the account will attract penalty as may be levied by the Bank. Account holder needs to submit their AADHAAR and PAN details to verify their identity. Also if required 15G/15H to preventing deduction of TDS."
+                    "text": "Keep the minimum balance the bank asks for (zero for basic and Jan Dhan accounts) or pay a charge. Complete KYC with PAN and Aadhaar or another valid ID. Interest is worked out on the daily balance and credited every quarter; it is taxable, but no TDS is deducted."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How much interest will I get on ₹1 lakh in a savings account?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "At an example 2.5% a year, about ₹2,524 in a year; at 3%, about ₹3,034. The bank pays it every quarter on your daily balance."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is TDS deducted on savings account interest?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. Banks do not deduct TDS on savings-account interest, but it is still taxable. Add it to your income when you file your return."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How is savings account interest calculated?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Interest = each day's closing balance × rate ÷ 365, added up and credited to the account every quarter. Money kept in the account for longer, and a higher balance, both earn more."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How much savings interest is tax-free?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Under the old tax regime, up to ₹10,000 a year under section 80TTA (below 60), or up to ₹50,000 under section 80TTB for people aged 60 and above, which also covers FD and RD interest. The new regime has no such deduction."
                 }
             }
         ]
@@ -465,16 +497,16 @@
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_toti" class="form-label">Total Investment</label>
+                                                <label for="amt_ti" class="form-label">Balance (₹)</label>
                                             </div>
                                             <div class="col">
                                                 <!-- <label class="form-label fw-bold float-end" id="inv-disp">10000</label> -->
-                                                <input type="number" class="fw-bold float-end" id="amt_ti" aria-label="Total investment (₹)" value="2000" min="1000" max="100000" oninput="scroll_ti.value=amt_ti.value">
+                                                <input type="number" class="fw-bold float-end" id="amt_ti" aria-label="Total investment (₹)" value="100000" min="1000" max="1000000" oninput="scroll_ti.value=amt_ti.value">
                                             </div>
                                         </div>
                                         <!-- <input type="range" class="form-range" min="1000" max="100000" step="100"
                                             value="10000" id="fd_toti" onchange="dispInv()"> -->
-                                            <input type="range" class="form-range" min="1000" max="100000" step="500" value="2000" id="scroll_ti" oninput="amt_ti.value=scroll_ti.value">
+                                            <input type="range" class="form-range" min="1000" max="1000000" step="1000" value="100000" id="scroll_ti" oninput="amt_ti.value=scroll_ti.value">
                                         <div class="row">
                                             <span class="col">1000</span>
                                             <span class="text-end col">100000</span>
@@ -483,16 +515,16 @@
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_roi" class="form-label">Rate of interest</label>
+                                                <label for="amt_ri" class="form-label">Interest rate (% a year)</label>
                                             </div>
                                             <div class="col">
                                                 <!-- <label class="form-label fw-bold float-end" id="age-disp">2</label> -->
-                                                <input type="number" class="fw-bold float-end" id="amt_ri" aria-label="Rate of interest (%)" value="2" min="1" max="15" oninput="scroll_ri.value=amt_ri.value">
+                                                <input type="number" class="fw-bold float-end" id="amt_ri" aria-label="Rate of interest (%)" value="2.5" min="1" max="15" step="0.1" oninput="scroll_ri.value=amt_ri.value">
                                             </div>
                                         </div>
                                         <!-- <input type="range" class="form-range" min="1" max="15" step=".1" value="2"
                                             id="fd_roi" onchange="dispROI()"> -->
-                                            <input type="range" class="form-range" min="1" max="15" step=".1" value="2" id="scroll_ri" oninput="amt_ri.value=scroll_ri.value">
+                                            <input type="range" class="form-range" min="1" max="15" step=".1" value="2.5" id="scroll_ri" oninput="amt_ri.value=scroll_ri.value">
 
                                         <div class="row">
                                             <span class="col">1</span>
@@ -502,7 +534,7 @@
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_idur" class="form-label">Time</label>
+                                                <label for="amt_tm" class="form-label">Period (years)</label>
                                             </div>
                                             <div class="col">
                                                 <!-- <label class="form-label fw-bold float-end" id="dur-disp">5</label> -->
@@ -559,6 +591,28 @@
             </div>
         </div>
     </section> -->
+<!-- interest-deep:a -->
+    <section class="my-5" id="sb-examples">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">Savings account interest for one year</h2>
+                        <p class="lead fs-6">Interest on a balance that stays the same all year, credited every quarter — the same method as the calculator above.</p>
+                        <div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">Balance</th><th scope="col">At 2.5%</th><th scope="col">At 3%</th><th scope="col">At 4%</th></tr></thead><tbody><tr><th scope="row">₹25,000</th><td>₹631</td><td>₹758</td><td>₹1,015</td></tr><tr><th scope="row">₹50,000</th><td>₹1,262</td><td>₹1,517</td><td>₹2,030</td></tr><tr><th scope="row">₹1 lakh</th><td>₹2,524</td><td>₹3,034</td><td>₹4,060</td></tr><tr><th scope="row">₹2 lakh</th><td>₹5,047</td><td>₹6,068</td><td>₹8,121</td></tr><tr><th scope="row">₹5 lakh</th><td>₹12,618</td><td>₹15,170</td><td>₹20,302</td></tr><tr><th scope="row">₹10 lakh</th><td>₹25,235</td><td>₹30,339</td><td>₹40,604</td></tr></tbody></table></div>
+                        <p class="small text-muted mb-0">Banks work out savings interest on each day's closing balance and credit it every quarter, so a balance that goes up and down earns interest on its daily average. <b>Example rates only</b> — not any bank's current rate. Type your bank's rate into the calculator.</p>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">Savings account or FD for money you do not need soon?</h2>
+                        <p class="lead fs-6">₹1 lakh for one year: about ₹2,524 in savings at an example 2.5%, against about ₹6,660 in a 1-year FD at an example 6.5% — ₹4,136 more.</p>
+                        <ul class="lead fs-6"><li>Keep 3–6 months of expenses in savings for emergencies.</li><li>Put money you will not need for a year or more into an <a href="/fixed-deposit-fd-calculator">FD</a> or save monthly in an <a href="/rd-calculator">RD</a>.</li><li>Some banks offer a sweep-in (auto FD) facility that moves the balance above a limit into an FD and brings it back when you need it; ask your bank.</li></ul>
+                        <p class="small text-muted mb-0"><b>Example rates only</b> — not any bank's current rate. Type your bank's rate into the calculator.</p>
+                    </div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /interest-deep:a -->
     <section class="mt-5" id="intro">
         <div class="container">
             <div class="row">
@@ -599,9 +653,7 @@
                         choose the one that best fits their
                         financial goals. Creating a Savings Plan: It can help individuals create a savings plan and
                         determine the amount of money they need to save each month to achieve their financial goals.
-                        Ensuring a Safe Investment: They are backed
-                        by the government of India and provide guaranteed returns. And the calculator can help
-                        individuals ensure that their investment is safe and secure.
+                        Knowing what is insured: savings in a bank are insured by DICGC up to ₹5 lakh per depositor per bank.
                     </p>
                 </div>
 
@@ -714,19 +766,34 @@
             </div>
         </div>
     </section>
+<!-- interest-deep:b -->
+    <section class="my-5" id="sb-tax">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">Tax on savings account interest</h2>
+                        <p class="lead fs-6">Savings interest is taxable income, but banks do not deduct TDS on it. Show it under "income from other sources" in your return.</p>
+                        <ul class="lead fs-6"><li><b>Old tax regime, below 60:</b> section 80TTA lets you deduct up to ₹10,000 a year of savings-account interest.</li><li><b>Old tax regime, 60 and above:</b> section 80TTB lets you deduct up to ₹50,000 a year of interest from savings, FDs and RDs together (instead of 80TTA).</li><li><b>New tax regime:</b> neither deduction is available; all the interest is taxed at your slab rate.</li></ul>
+                        <p class="lead fs-6">Balance at which a year's interest reaches the ₹10,000 limit of 80TTA: about ₹3,96,000 at 2.5%, ₹3,30,000 at 3%, ₹2,46,000 at 4%.</p>
+                        <p class="lead fs-6">Deposits in a bank are insured by DICGC, a subsidiary of the Reserve Bank of India, up to <b>₹5 lakh per depositor per bank</b>, principal and interest together. Keep larger savings spread across banks.</p>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">Compare banks</h2>
+                        <p class="lead fs-6"><b>Bank savings pages:</b> <a href="/bank-savings-interest-calculator">Savings interest calculator (11 banks)</a> · <a href="/sbi-sb-calculator">SBI savings</a> · <a href="/pnb-sb-calculator">PNB savings</a> · <a href="/bob-sb-calculator">Bank of Baroda savings</a> · <a href="/boi-sb-calculator">Bank of India savings</a> · <a href="/ubi-sb-calculator">Union Bank savings</a></p>
+                        <p class="lead fs-6"><b>Related calculators:</b> <a href="/fixed-deposit-fd-calculator">FD calculator</a> · <a href="/rd-calculator">RD calculator</a> · <a href="/post-office-monthly-income-scheme-calculator">Post Office MIS calculator</a> · <a href="/money-hub">Family Money Hub (emergency fund and goals)</a> · <a href="/bank-deposit-calculators">All bank and deposit calculators</a></p>
+                    </div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /interest-deep:b -->
     <section class="mt-5" id="tax-benifit">
         <div class="container">
             <div class="row">
                 <div class="col-12">
-                    <h2 class="h4 mb-3">Tax benefits on Fixed Deposit / FD Investments </h2>
-                    <p class="lead fs-6">You can get tax exemption on your Bank savings account interest upto ₹10,000
-                        under the ACT of under section 80TTA of the Income Tax Act of India. Also you can deposit upto
-                        ₹10 lakh in a financial year but if exceeds then you could get a notice from Income Tax
-                        department of India. If your bank balance exceeds more than ₹2.5 lakh in a financial year, you
-                        should file ITR (Income Tax Return) if you think your income not taxable please check the Income
-                        Tax slab below. You can deposit maximum ₹1 lakh amount to your bank at once, new regulation by
-                        RBI (Reserve Bank of India). As per Section 19A of the Income Tax Act, 1961, savings account are
-                        exempted. 30% TDS deduction only for NRIs on interest received on NRO accounts.</p>
+                    <h2 class="h4 mb-3">Tax on savings account interest</h2>
+                    <p class="lead fs-6">Savings-account interest is taxable at your slab rate; banks do not deduct TDS on it. Under the old tax regime, section 80TTA makes up to ₹10,000 a year tax-free (section 80TTB, up to ₹50,000, for people aged 60 and above). The new regime has no such deduction. You must quote your PAN for a cash deposit of more than ₹50,000 in a day.</p>
                 </div>
             </div>
         </div>
@@ -755,30 +822,24 @@
             <div class="row">
                 <div class="col-12">
                     <h2 class="h4 mb-3">FAQ - Frequently asked questions</h2>
-                    <p>How do I get a SB / Savings Account?</p>
-                    <p class="lead fs-6">Any Indian citizen have the voting rights can open a savings A/c through
-                        <a href="https://www.pmjdy.gov.in/" target="_blank" nofollow
-                            title="Pradhan Mantri Jan-Dhan Yojana (PMJDY)">Pradhan Mantri Jan-Dhan Yojana (PMJDY)</a>
-                        from any SEBI regulated private or public banks, from
-                        nearest Indain Post Offices. Also you can open a Savings Account through online without visiting
-                        the branch and get benifited by different oppertunities from Governmnet.
-                    </p>
+                    <p>How do I open a savings account?</p>
+                    <p class="lead fs-6">At any bank branch, or online in many banks' apps, with KYC documents (PAN and Aadhaar or another valid ID and address proof). A minor can have an account through a guardian. <a href="https://www.pmjdy.gov.in/" target="_blank" rel="nofollow noopener">Jan Dhan (PMJDY)</a> accounts and basic savings accounts need no minimum balance. Post offices also offer savings accounts.</p>
                     <p>How many transactions are allowed in SB account?</p>
-                    <p class="lead fs-6">The typical range of 3 to 5 transactions per month is the maximum allowed
-                        without incurring any fees (financial and non-financial). Every time the cash deposit limit in
-                        your savings account surpasses INR 50,000, you must supply your
-                        PAN card information.</p>
-                    <p>Who Cannot open an SB account?</p>
-                    <p class="lead fs-6">Political parties These Institutions / Organisations are specifically excluded
-                        from opening SB Accounts with Banks and earn interest thereon and hence branches are prohibited
-                        from opening such Accounts.</p>
+                    <p class="lead fs-6">Each bank sets its own number of free ATM withdrawals and branch cash transactions a month and charges for more; see your bank's schedule of charges. Digital payments such as UPI are usually free. You must give your PAN for a cash deposit of more than ₹50,000 in a day.</p>
+                    <p>Who can open a savings account?</p>
+                    <p class="lead fs-6">Savings accounts are meant for individuals — alone, jointly, or a minor through a guardian. A business normally uses a current account instead. Ask the bank if you are opening one for a trust, society or other organisation.</p>
                     <p>What are the rules of savings account?</p>
-                    <p class="lead fs-6">The customer has to maintain minimum balance in the account as maybe
-                        prescribed by the Bank from time to time. Failure to maintain such minimum balance in the
-                        account will attract penalty as may be levied by the Bank. Account holder needs to submit their
-                        AADHAAR and PAN details to verify their identity. Also if required 15G/15H to preventing
-                        deduction of TDS.
-                    </p>
+                    <p class="lead fs-6">Keep the minimum balance the bank asks for (zero for basic and Jan Dhan accounts) or pay a charge. Complete KYC with PAN and Aadhaar or another valid ID. Interest is worked out on the daily balance and credited every quarter; it is taxable, but no TDS is deducted.</p>
+<!-- interest-deep:faq -->
+                    <p>How much interest will I get on ₹1 lakh in a savings account?</p>
+                    <p class="lead fs-6">At an example 2.5% a year, about ₹2,524 in a year; at 3%, about ₹3,034. The bank pays it every quarter on your daily balance.</p>
+                    <p>Is TDS deducted on savings account interest?</p>
+                    <p class="lead fs-6">No. Banks do not deduct TDS on savings-account interest, but it is still taxable. Add it to your income when you file your return.</p>
+                    <p>How is savings account interest calculated?</p>
+                    <p class="lead fs-6">Interest = each day's closing balance × rate ÷ 365, added up and credited to the account every quarter. Money kept in the account for longer, and a higher balance, both earn more.</p>
+                    <p>How much savings interest is tax-free?</p>
+                    <p class="lead fs-6">Under the old tax regime, up to ₹10,000 a year under section 80TTA (below 60), or up to ₹50,000 under section 80TTB for people aged 60 and above, which also covers FD and RD interest. The new regime has no such deduction.</p>
+<!-- /interest-deep:faq -->
                 </div>
             </div>
         </div>
@@ -1031,72 +1092,34 @@
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
     <script src="/assets/vendor/chart-2.5.0.min.js"></script>
+<!-- interest-deep:js -->
     <script>
-        function dispInv() {
-            let invdisp = document.getElementById("fd_toti").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
+        var ngChart;
+        function ngr(x) { return "₹" + Math.round(x).toLocaleString("en-IN"); }
+        function ngv(id) { var n = parseFloat(document.getElementById(id).value); return isFinite(n) ? n : 0; }
+        function ngSet(id, t) { var e = document.getElementById(id); if (e) e.textContent = t; }
+        function ngTable(rows) {
+            document.getElementById("myTbl").innerHTML = "<tbody>" + rows.map(function (r) {
+                return "<tr><td>" + r[0] + "</td><td class='text-end fw-bold'>" + r[1] + "</td></tr>"; }).join("") + "</tbody>";
         }
-
-        function dispROI() {
-            let aged = document.getElementById("fd_roi").value;
-            document.getElementById("age-disp").innerHTML = aged;
+        function ngPie(labels, vals) {
+            if (ngChart) ngChart.destroy();
+            ngChart = new Chart("myChart", { type: "pie", data: { labels: labels, datasets: [{ backgroundColor: ["#03a9f4", "#f50057"], data: vals }] },
+                options: { legend: { display: true } } });
         }
-
-        function dispTime() {
-            let invdisp = document.getElementById("fd_idur").value;
-            document.getElementById("dur-disp").innerHTML = invdisp;
+        function ngLive(ids, fn) {
+            ids.forEach(function (id) { var e = document.getElementById(id); if (e) e.addEventListener("input", fn); });
         }
-
         function sbCalc() {
-            // let tinv = 0;
-            // let fdtoti = document.getElementById("fd_toti").value;
-            // let fdroi = document.getElementById("fd_roi").value;
-            // let fdidur = document.getElementById("fd_idur").value;
-
-            let fdtoti = document.getElementById("scroll_ti").value;
-            let fdroi = document.getElementById("scroll_ri").value;
-            let fdidur = document.getElementById("scroll_tm").value;
-
-            let toti = Math.round(fdtoti * (Math.pow(1 + fdroi / 400, 4 * fdidur) - 1)); // quarterly compounding, as banks do for cumulative FDs
-            let mamnt = (parseInt(toti) + parseInt(fdtoti));
-            // document.getElementById("inte").innerHTML = toti;
-            // document.getElementById("mval").innerHTML = mamnt;
-            let xtinv = (mamnt - toti);
-            // document.getElementById("inte").innerHTML = "interest earned : ₹" + toti;
-            // document.getElementById("mval").innerHTML = "Maturity Value : ₹" + mamnt;
-            // console.log(toti, mamnt);
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + xtinv + "</td></tr><tr><td>Total Interest</td><th class='text-end'>" + toti + "</td</tr><tr><td>Maturity Value</td><th class='text-end'>" + mamnt + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [xtinv, toti];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
+            var P = ngv("scroll_ti"), r = ngv("scroll_ri"), y = ngv("scroll_tm");
+            var I = Math.round(P * (Math.pow(1 + r / 400, 4 * y) - 1)); // interest credited every quarter
+            ngTable([["Balance", ngr(P)], ["Interest earned", ngr(I)], ["Balance with interest", ngr(P + I)]]);
+            ngPie(["Balance", "Interest earned"], [P, I]);
         }
+        ngLive(["scroll_ti", "amt_ti", "scroll_ri", "amt_ri", "scroll_tm", "amt_tm"], sbCalc);
+        sbCalc();
     </script>
+<!-- /interest-deep:js -->
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>
 </body>

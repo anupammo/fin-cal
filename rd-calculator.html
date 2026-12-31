@@ -49,7 +49,7 @@
                 "url": "https://anupammondal.in"
             },
             "datePublished": "2023-11-26T10:00:00+05:30",
-            "dateModified": "2026-12-10T10:00:00+05:30",
+            "dateModified": "2026-12-31T10:00:00+05:30",
             "publisher": {
                 "@type": "Organization",
                 "name": "Nivesguru"
@@ -74,25 +74,84 @@
         }
     </script>
     <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          "mainEntity": [{
-            "@type": "Question",
-            "name": "How do I get a SB / recurring deposit account?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Any Indian citizen have the voting rights can open a recurring deposit account through Pradhan Mantri Jan-Dhan Yojana (PMJDY) from any SEBI regulated private or public banks, from nearest Indain Post Offices. Also you can open a recurring deposit account through online without visiting the branch and get benifited by different oppertunities from Governmnet."
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "How do I open a recurring deposit account?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Any bank or post office where you have a savings account can open an RD, at the branch or in the bank's app or net banking. You need the usual KYC documents (PAN and Aadhaar or another valid ID and address proof). The instalment is usually debited from your savings account every month. A Jan Dhan (PMJDY) account is a free basic savings account for people who do not have one."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is RD better than SIP?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "They do different jobs. An RD pays a fixed rate and your money is not exposed to the share market; deposits are insured up to ₹5 lakh per bank by DICGC. A SIP in a mutual fund is market-linked: it can earn more over long periods but can also fall. Banks are regulated by the RBI, mutual funds by SEBI. Use an RD for goals in the next few years and compare a SIP for longer goals."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What are the rules for RD?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "RD allows you to earn fixed interests on the amount invested at frequent intervals until the investment matures or a predetermined term ends. The total amount (i.e., the capital invested and the interest accumulated) is disbursed to the investor after the maturity period completes."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can I withdraw RD anytime?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "You cannot take out part of an RD, but most banks let you close it early. You then get interest at a lower rate for the period the money stayed, usually minus a small penalty. Check your bank's premature-closure rule."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What are the disadvantages of recurring deposit?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Lower Returns Compared to Other Investment Options. Finally, recurring deposits offer lower returns than other investment options, such as mutual funds or stocks. While RDs offer a fixed interest rate, the returns on other investment options are not fixed and may be higher than the returns on an RD."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How much will ₹5,000 a month in an RD give after 5 years?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "At an example 7% (compounded quarterly), about ₹3,59,664. You put in ₹3,00,000, so the interest is about ₹59,664."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is an RD or an FD better for the same money?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "If you already have the money, an FD earns more: ₹6 lakh in a 5-year FD at an example 7% grows to ₹8,48,867, while ₹10,000 a month for 5 years grows to ₹7,19,328. An RD suits saving from monthly income."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is TDS deducted on RD interest?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. RD interest counts with your FD interest at the same bank. Once the total crosses ₹50,000 in a financial year (₹1 lakh for 60+), the bank deducts 10% TDS. Form 15G/15H can stop it if your total income is below the taxable limit."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Do senior citizens get a higher RD rate?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Most banks pay depositors aged 60 and above about 0.50% a year more on RDs, as on FDs. Check the bank's rate card for the exact figure."
+                }
             }
-          }, {
-            "@type": "Question",
-            "name": "Why is RD better than SIP?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Recurring Deposit / RD always better than SIP in term of risk. Mutul Funds are linked to share market directly and will impact anytime. But Recurring deposit not directly linked with share market and also monitored by Governmnet institutions like RBI(Reserve Bank of India) or SEBI(Securities and Exchange Board of India). Where you'll get a fixed interest during the tenure of your scheme."
-            }
-          }]
-        }
+        ]
+    }
     </script>
     <script type="application/ld+json">
         {
@@ -475,7 +534,7 @@
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_toti" class="form-label">Total Investment</label>
+                                                <label for="fd_toti" class="form-label">Monthly instalment (₹)</label>
                                             </div>
                                             <div class="col">
                                                 <label class="form-label fw-bold float-end" id="inv-disp">12000</label>
@@ -491,7 +550,7 @@
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_roi" class="form-label">Rate of interest</label>
+                                                <label for="fd_roi" class="form-label">Interest rate (% a year)</label>
                                             </div>
                                             <div class="col">
                                                 <label class="form-label fw-bold float-end" id="age-disp">5.8</label>
@@ -507,7 +566,7 @@
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_idur" class="form-label">Time</label>
+                                                <label for="fd_idur" class="form-label">Period (years)</label>
                                             </div>
                                             <div class="col">
                                                 <label class="form-label fw-bold float-end" id="dur-disp">1</label>
@@ -617,6 +676,22 @@
             </div>
         </div>
     </section>
+<!-- interest-deep:a -->
+    <section class="my-5" id="rd-examples">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">RD maturity at an example 7%</h2>
+                        <p class="lead fs-6">What a fixed monthly instalment grows to, worked out the same way as the calculator above (interest compounded every quarter).</p>
+                        <div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">Every month</th><th scope="col">1 year</th><th scope="col">3 years</th><th scope="col">5 years</th><th scope="col" class="d-none d-sm-table-cell">10 years</th></tr></thead><tbody><tr><th scope="row">₹1,000</th><td>₹12,462</td><td>₹40,137</td><td>₹71,933</td><td class="d-none d-sm-table-cell">₹1,73,702</td></tr><tr><th scope="row">₹2,000</th><td>₹24,924</td><td>₹80,275</td><td>₹1,43,866</td><td class="d-none d-sm-table-cell">₹3,47,403</td></tr><tr><th scope="row">₹5,000</th><td>₹62,311</td><td>₹2,00,686</td><td>₹3,59,664</td><td class="d-none d-sm-table-cell">₹8,68,509</td></tr><tr><th scope="row">₹10,000</th><td>₹1,24,621</td><td>₹4,01,373</td><td>₹7,19,328</td><td class="d-none d-sm-table-cell">₹17,37,017</td></tr><tr><th scope="row">₹25,000</th><td>₹3,11,553</td><td>₹10,03,432</td><td>₹17,98,320</td><td class="d-none d-sm-table-cell">₹43,42,543</td></tr></tbody></table></div>
+                        <p class="small text-muted mb-0">You put in instalment × 12 × years: for ₹5,000 a month over 5 years that is ₹3,00,000, and the interest is ₹59,664. <b>Example rates only</b> — not any bank's current rate. Type your bank's rate into the calculator.</p>
+                    </div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /interest-deep:a -->
     <section class="mt-5">
         <div class="container">
             <div class="row">
@@ -735,6 +810,34 @@
             </div>
         </div>
     </section>
+<!-- interest-deep:b -->
+    <section class="my-5" id="rd-vs-fd">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">RD or FD for the same money?</h2>
+                        <p class="lead fs-6">Same total put in, same example rate of 7%:</p>
+                        <div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">Plan</th><th scope="col" class="d-none d-sm-table-cell">You put in</th><th scope="col">Maturity</th><th scope="col">Interest</th></tr></thead><tbody><tr><th scope="row">FD: ₹1.2 lakh on day one, 1 yr</th><td class="d-none d-sm-table-cell">₹1,20,000</td><td>₹1,28,623</td><td>₹8,623</td></tr><tr><th scope="row">RD: ₹10,000 a month, 1 yr</th><td class="d-none d-sm-table-cell">₹1,20,000</td><td>₹1,24,621</td><td>₹4,621</td></tr><tr><th scope="row">FD: ₹6 lakh on day one, 5 yr</th><td class="d-none d-sm-table-cell">₹6,00,000</td><td>₹8,48,867</td><td>₹2,48,867</td></tr><tr><th scope="row">RD: ₹10,000 a month, 5 yr</th><td class="d-none d-sm-table-cell">₹6,00,000</td><td>₹7,19,328</td><td>₹1,19,328</td></tr></tbody></table></div>
+                        <ul class="lead fs-6"><li>An FD earns more on the same total because all the money works from day one. In an RD, each instalment earns only for the months left, so on average the money is invested for about half the tenure.</li><li>Use an FD for money you already have. Use an RD to save from your monthly income — it builds the habit and still earns FD-like interest.</li><li>Many people start an RD each year and later move the maturity amount into an FD.</li></ul>
+                        <p class="small text-muted mb-0"><b>Example rates only</b> — not any bank's current rate. Type your bank's rate into the calculator.</p>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">Tax, TDS and senior citizens</h2>
+                        <p class="lead fs-6">RD interest is taxed at your slab rate. Banks deduct <b>10% TDS</b> (section 194A) once your FD and RD interest from one bank crosses <b>₹50,000</b> in a financial year (<b>₹1 lakh</b> for senior citizens aged 60 and above). Without a PAN the rate is 20%. If your total income is below the taxable limit, give the bank Form 15G (below 60) or Form 15H (60 and above) at the start of each financial year. TDS is only an advance: the interest is taxed at your slab rate when you file your return, and any extra TDS comes back as a refund. See the <a href="/tds-calculator">TDS calculator</a>.</p>
+                        <p class="lead fs-6">Most banks add about <b>0.50% a year</b> for depositors aged 60 and above; check the senior-citizen column of your bank's rate card. ₹5,000 a month for 5 years: ₹3,59,664 at an example 7.0%, ₹3,64,449 at 7.5%.</p>
+                        <p class="lead fs-6">Before you open an RD, check two bank rules: the charge for a missed or late instalment, and the rate you get if you close the RD early.</p>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">Compare banks and other options</h2>
+                        <p class="lead fs-6"><b>Bank RD pages:</b> <a href="/bank-rd-calculator">Bank RD calculator (11 banks)</a> · <a href="/sbi-rd-calculator">SBI RD</a> · <a href="/pnb-rd-calculator">PNB RD</a> · <a href="/bob-rd-calculator">Bank of Baroda RD</a> · <a href="/boi-rd-calculator">Bank of India RD</a> · <a href="/ubi-rd-calculator">Union Bank RD</a></p>
+                        <p class="lead fs-6"><b>Related calculators:</b> <a href="/post-office-rd-calculator">Post Office RD calculator</a> · <a href="/fixed-deposit-fd-calculator">FD calculator</a> · <a href="/systematic-investment-plan-sip-return-calculator">SIP calculator (market-linked)</a> · <a href="/goal-sip-calculator">Goal SIP calculator</a> · <a href="/inflation-calculator-india">Inflation calculator</a> · <a href="/bank-deposit-calculators">All bank and deposit calculators</a></p>
+                    </div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /interest-deep:b -->
     <section class="mt-5">
         <div class="container">
             <div class="row">
@@ -754,44 +857,37 @@
             </div>
         </div>
     </section>
-    <section class="mt-5">
+    <section class="mt-5" id="faqs">
         <div class="container">
             <div class="row">
                 <div class="col-12">
                     <h2 class="h4 mb-3">FAQ - Frequently asked questions</h2>
-                    <p>How do I get a SB / recurring deposit account?</p>
-                    <p class="lead fs-6">Any Indian citizen have the voting rights can open a recurring deposit account
-                        through <a href="https://www.pmjdy.gov.in/" target="_blank" nofollow
-                            title="Pradhan Mantri Jan-Dhan Yojana (PMJDY)">Pradhan Mantri Jan-Dhan Yojana (PMJDY)</a>
-                        from any SEBI regulated private or public banks, from nearest Indain Post Offices. Also you can
-                        open a recurring deposit account through online without visiting the branch and get benifited by
-                        different oppertunities from Governmnet.
-                    </p>
-                    <p>Why is RD better than SIP?</p>
-                    <p class="lead fs-6">Recurring Deposit / RD always better than SIP in term of risk. Mutul Funds are
-                        linked to share market directly and will impact anytime. But Recurring deposit not directly
-                        linked with share market and also monitored by Governmnet institutions like <a
-                            href="https://www.rbi.org.in/" nofollow>RBI(Reserve Bank of India)</a> or <a
-                            href="https://www.sebi.gov.in/" nofollow>SEBI(Securities and Exchange Board
-                            of India)</a>. Where you'll get a fixed interest during the tenure of your scheme.</p>
+                    <p>How do I open a recurring deposit account?</p>
+                    <p class="lead fs-6">Any bank or post office where you have a savings account can open an RD, at the branch or in the bank's app or net banking. You need the usual KYC documents (PAN and Aadhaar or another valid ID and address proof). The instalment is usually debited from your savings account every month. A <a href="https://www.pmjdy.gov.in/" target="_blank" rel="nofollow noopener">Jan Dhan (PMJDY)</a> account is a free basic savings account for people who do not have one.</p>
+                    <p>Is RD better than SIP?</p>
+                    <p class="lead fs-6">They do different jobs. An RD pays a fixed rate and your money is not exposed to the share market; deposits are insured up to ₹5 lakh per bank by DICGC. A SIP in a mutual fund is market-linked: it can earn more over long periods but can also fall. Banks are regulated by the RBI, mutual funds by SEBI. Use an RD for goals in the next few years and compare a <a href="/systematic-investment-plan-sip-return-calculator">SIP</a> for longer goals.</p>
                     <p>What are the rules for RD?</p>
                     <p class="lead fs-6">RD allows you to earn fixed interests on the amount invested at frequent
                         intervals until the investment matures or a predetermined term ends. The total amount (i.e., the
                         capital invested and the interest accumulated) is disbursed to
                         the investor after the maturity period completes.</p>
                     <p>Can I withdraw RD anytime?</p>
-                    <p class="lead fs-6"> Withdrawals: A Recurring Deposit is like a Fixed Deposit. Once the RD amount
-                        has been deposited, it cannot be withdrawn until maturity.</p>
+                    <p class="lead fs-6">You cannot take out part of an RD, but most banks let you close it early. You then get interest at a lower rate for the period the money stayed, usually minus a small penalty. Check your bank's premature-closure rule.</p>
                     <p>What are the disadvantages of recurring deposit?</p>
                     <p class="lead fs-6"> Lower Returns Compared to Other Investment Options. Finally, recurring
                         deposits offer lower returns than other investment options, such as mutual funds or stocks.
                         While RDs offer a fixed interest rate, the returns on other investment
                         options are not fixed and may be higher than the returns on an RD.</p>
-                    <p>What are the disadvantages of recurring deposit?</p>
-                    <p class="lead fs-6"> Lower Returns Compared to Other Investment Options. Finally, recurring
-                        deposits offer lower returns than other investment options, such as mutual funds or stocks.
-                        While RDs offer a fixed interest rate, the returns on other investment
-                        options are not fixed and may be higher than the returns on an RD.</p>
+<!-- interest-deep:faq -->
+                    <p>How much will ₹5,000 a month in an RD give after 5 years?</p>
+                    <p class="lead fs-6">At an example 7% (compounded quarterly), about ₹3,59,664. You put in ₹3,00,000, so the interest is about ₹59,664.</p>
+                    <p>Is an RD or an FD better for the same money?</p>
+                    <p class="lead fs-6">If you already have the money, an FD earns more: ₹6 lakh in a 5-year FD at an example 7% grows to ₹8,48,867, while ₹10,000 a month for 5 years grows to ₹7,19,328. An RD suits saving from monthly income.</p>
+                    <p>Is TDS deducted on RD interest?</p>
+                    <p class="lead fs-6">Yes. RD interest counts with your FD interest at the same bank. Once the total crosses ₹50,000 in a financial year (₹1 lakh for 60+), the bank deducts 10% TDS. Form 15G/15H can stop it if your total income is below the taxable limit.</p>
+                    <p>Do senior citizens get a higher RD rate?</p>
+                    <p class="lead fs-6">Most banks pay depositors aged 60 and above about 0.50% a year more on RDs, as on FDs. Check the bank's rate card for the exact figure.</p>
+<!-- /interest-deep:faq -->
                 </div>
             </div>
         </div>
@@ -999,77 +1095,43 @@
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
     <script src="/assets/vendor/chart-2.5.0.min.js"></script>
+<!-- interest-deep:js -->
     <script>
-        function dispInv() {
-            let invdisp = document.getElementById("fd_toti").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
+        var ngChart;
+        function ngr(x) { return "₹" + Math.round(x).toLocaleString("en-IN"); }
+        function ngv(id) { var n = parseFloat(document.getElementById(id).value); return isFinite(n) ? n : 0; }
+        function ngSet(id, t) { var e = document.getElementById(id); if (e) e.textContent = t; }
+        function ngTable(rows) {
+            document.getElementById("myTbl").innerHTML = "<tbody>" + rows.map(function (r) {
+                return "<tr><td>" + r[0] + "</td><td class='text-end fw-bold'>" + r[1] + "</td></tr>"; }).join("") + "</tbody>";
         }
-
-        function dispROI() {
-            let aged = document.getElementById("fd_roi").value;
-            document.getElementById("age-disp").innerHTML = aged;
+        function ngPie(labels, vals) {
+            if (ngChart) ngChart.destroy();
+            ngChart = new Chart("myChart", { type: "pie", data: { labels: labels, datasets: [{ backgroundColor: ["#03a9f4", "#f50057"], data: vals }] },
+                options: { legend: { display: true } } });
         }
-
-        function dispTime() {
-            let invdisp = document.getElementById("fd_idur").value;
-            document.getElementById("dur-disp").innerHTML = invdisp;
+        function ngLive(ids, fn) {
+            ids.forEach(function (id) { var e = document.getElementById(id); if (e) e.addEventListener("input", fn); });
         }
-
+        function ngLabels() { ngSet("inv-disp", ngr(ngv("fd_toti"))); ngSet("age-disp", ngv("fd_roi") + "%"); ngSet("dur-disp", ngv("fd_idur") + " yr"); }
+        function dispInv() { fdCalc(); }
+        function dispROI() { fdCalc(); }
+        function dispTime() { fdCalc(); }
         function calculateMaturityValue(monthlyDeposit, annualInterestRate, compoundingFrequency, tenureInYears) {
-            const n = compoundingFrequency;
-            const r = annualInterestRate / 100;
-            const t = tenureInYears;
-
-            const numerator = monthlyDeposit * (Math.pow((1 + r / n), (n * t)) - 1);
-            const denominator = 1 - Math.pow((1 + r / n), -(1 / 3));
-
-            return numerator / denominator;
+            var i = annualInterestRate / 100 / compoundingFrequency;
+            return monthlyDeposit * (Math.pow(1 + i, compoundingFrequency * tenureInYears) - 1) / (1 - Math.pow(1 + i, -1 / 3));
         }
-
         function fdCalc() {
-            let fdtoti = parseInt(document.getElementById("fd_toti").value);
-            let fdroi = parseFloat(document.getElementById("fd_roi").value);
-            let fdidur = parseInt(document.getElementById("fd_idur").value);
-            let time = 4;
-            const maturityValue = calculateMaturityValue(fdtoti, fdroi, time, fdidur);
-            // document.getElementById("mval").innerHTML = parseInt(maturityValue);
-            // document.getElementById("inte").innerHTML = parseInt(maturityValue) - (fdtoti * 12);
-
-            let xtinv = parseInt(fdtoti * 12);
-            let xtint = parseInt(maturityValue - (fdtoti * 12));
-            let mamnt = parseInt(maturityValue);
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + xtinv + "</td></tr><tr><td>Total Interest</td><th class='text-end'>" + xtint + "</td</tr><tr><td>Maturity Value</td><th class='text-end'>" + mamnt + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [xtinv, xtint];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
+            ngLabels();
+            var R = ngv("fd_toti"), r = ngv("fd_roi"), y = ngv("fd_idur");
+            var M = Math.round(calculateMaturityValue(R, r, 4, y)), P = R * 12 * y, I = M - P; // every instalment of the tenure
+            ngTable([["Total Investment", ngr(P)], ["Total Interest", ngr(I)], ["Maturity Value", ngr(M)]]);
+            ngPie(["Total Investment", "Total Interest"], [P, I]);
         }
+        ngLive(["fd_toti", "fd_roi", "fd_idur"], fdCalc);
+        fdCalc();
     </script>
+<!-- /interest-deep:js -->
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>
 </body>
