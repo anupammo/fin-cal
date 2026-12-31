@@ -26,6 +26,12 @@ def _pieces(lang):
     start = tpl.index('<section class="internal-links') if '<section class="internal-links' in tpl else tpl.index('<footer')
     links_footer = tpl[start:tpl.index('</footer>') + len('</footer>')]
     links_footer = re.sub(r'(&copy;?|©)(\s*)20\d\d', lambda m: m.group(1) + m.group(2) + TODAY[:4], links_footer)
+    # Footer credit: the old "Co-sponsored by Wheelguru" line now credits anupammondal.in (en/hi/bn wording)
+    pre, post = {'en': ('A product of ', ''), 'hi': ('', ' की एक पेशकश'), 'bn': ('', '-এর একটি উদ্যোগ')}[lang]
+    links_footer = re.sub(
+        r'(?:&copy;?|©)\s*(20\d\d)\s*\|\s*(?:Co-Sponserd -|Co-sponsored by|सह-प्रायोजक -|সহযোগী -)\s*<a class="([^"]+)" href="https://wheelguru\.in" target="_blank">Wheelguru</a>',
+        lambda m: (f'&copy; <span class="ng-year">{m.group(1)}</span> | {pre}<a class="{m.group(2)}" href="https://anupammondal.in/" target="_blank" '
+                   f'rel="noopener" title="Anupam Mondal: apps, plugins and SaaS products">anupammondal.in</a>{post}'), links_footer)
     if lang != 'en':
         # Sub-folder pages: make root assets absolute so they resolve from /hi/
         fix = lambda t: re.sub(r'\b(href|src)="(?!https?:|/|#|\.\./|\./|mailto:|tel:)([^"]+\.(?:png|ico|json|xml|svg|webp|jpe?g|css|js))"', r'\1="/\2"', t)
