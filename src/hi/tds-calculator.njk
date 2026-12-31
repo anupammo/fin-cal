@@ -1,7 +1,7 @@
 ---json
 {
   "title": "TDS कैलकुलेटर 2026-27: FD ब्याज, किराया, फ़ीस पर कितना TDS कटेगा? | Nivesguru",
-  "description": "TDS कैलकुलेटर हिंदी में: भुगतान का प्रकार और रकम चुनें — तुरंत देखें कितना TDS कटेगा, कौन-सी दर लगेगी और सीमा कितनी है। FD ब्याज, किराया, प्रोफ़ेशनल फ़ीस, कमीशन, डिविडेंड और प्रॉपर्टी ख़रीद पर।",
+  "description": "TDS कैलकुलेटर हिंदी में: भुगतान का प्रकार और रकम चुनें — तुरंत देखें कितना TDS कटेगा, कौन-सी दर लगेगी और सीमा कितनी है। आम धाराओं की तालिका, उदाहरण, फ़ॉर्म 15G/15H, 26AS और रिफ़ंड।",
   "translations": [
     "en",
     "hi",
@@ -142,16 +142,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -244,7 +248,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · वित्त वर्ष 2026-27 की TDS दरें और सीमाएँ (आयकर अधिनियम 2025)
                             </div>
@@ -289,32 +293,51 @@
             <div class="row">
                 <div class="col-12 col-lg-10">
                     <h2>TDS क्या है</h2>
-                    <p>TDS यानी "स्रोत पर टैक्स कटौती"। जो व्यक्ति या कंपनी आपको पैसा दे रही है, वह भुगतान करते समय ही उसका एक हिस्सा काटकर सरकार को जमा कर देती है। यह आपका अंतिम टैक्स नहीं है — रिटर्न भरते समय कटा TDS आपके कुल टैक्स में से घट जाता है, और ज़्यादा कटा हो तो रिफ़ंड मिलता है।</p>
-                    <h2>आम भुगतानों पर TDS — 2026-27</h2>
+                    <p>TDS यानी "स्रोत पर टैक्स कटौती"। जो व्यक्ति या कंपनी आपको पैसा दे रही है, वह भुगतान करते समय ही उसका एक हिस्सा काटकर आपके PAN पर सरकार को जमा कर देती है। यह आपका अंतिम टैक्स नहीं है — रिटर्न भरते समय कटा TDS आपके कुल टैक्स में से घट जाता है, और ज़्यादा कटा हो तो रिफ़ंड मिलता है।</p>
+                    <!-- tds-deep -->
+                    <h2>आम TDS धाराएँ और दरें</h2>
+                    <p>ज़्यादातर लोगों का वास्ता इन्हीं धाराओं से पड़ता है। दरें उन निवासियों के लिए हैं जिन्होंने अपना PAN दिया है।</p>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>भुगतान</th><th class="text-end">इससे ऊपर कटेगा</th><th class="text-end">दर</th></tr></thead><tbody><tr><td>बैंक/पोस्ट ऑफ़िस ब्याज</td><td class="text-end">₹50,000 साल (वरिष्ठ: ₹1 लाख)</td><td class="text-end">10%</td></tr><tr><td>किराया (कंपनी/फ़र्म दे)</td><td class="text-end">₹50,000 महीना</td><td class="text-end">10%</td></tr><tr><td>किराया (कोई व्यक्ति दे)</td><td class="text-end">₹50,000 महीना</td><td class="text-end">2%</td></tr><tr><td>प्रोफ़ेशनल फ़ीस</td><td class="text-end">₹50,000 साल</td><td class="text-end">10%</td></tr><tr><td>टेक्निकल फ़ीस</td><td class="text-end">₹50,000 साल</td><td class="text-end">2%</td></tr><tr><td>कमीशन/ब्रोकरेज</td><td class="text-end">₹20,000 साल</td><td class="text-end">2%</td></tr><tr><td>ठेकेदार</td><td class="text-end">₹30,000 एक बिल / ₹1 लाख साल</td><td class="text-end">1% (व्यक्ति) · 2% (कंपनी)</td></tr><tr><td>डिविडेंड</td><td class="text-end">₹10,000 साल</td><td class="text-end">10%</td></tr><tr><td>मकान/ज़मीन ख़रीद</td><td class="text-end">₹50 लाख या ज़्यादा</td><td class="text-end">1%</td></tr></tbody></table></div>
+                        <thead><tr><th>धारा</th><th class="text-end">भुगतान</th><th class="text-end">TDS दर</th><th class="text-end">कब कटेगा</th></tr></thead><tbody><tr><td>192</td><td class="text-end">सैलरी</td><td class="text-end">आपकी स्लैब दर, साल के अनुमानित टैक्स पर</td><td class="text-end">जब साल का टैक्स शून्य से ज़्यादा हो</td></tr><tr><td>192A</td><td class="text-end">5 साल की नौकरी से पहले EPF निकालना</td><td class="text-end">10%</td><td class="text-end">₹50,000 या ज़्यादा</td></tr><tr><td>194</td><td class="text-end">शेयर का डिविडेंड</td><td class="text-end">10%</td><td class="text-end">एक कंपनी से साल में ₹10,000 से ऊपर</td></tr><tr><td>194A</td><td class="text-end">बैंक, सहकारी बैंक और पोस्ट ऑफ़िस जमा (FD, RD) का ब्याज</td><td class="text-end">10%</td><td class="text-end">हर बैंक से साल में ₹50,000 से ऊपर (वरिष्ठ नागरिक: ₹1 लाख)</td></tr><tr><td>194C</td><td class="text-end">ठेकेदार को भुगतान</td><td class="text-end">1% (व्यक्ति/HUF), 2% (बाक़ी)</td><td class="text-end">एक बिल ₹30,000 से ऊपर, या साल में ₹1 लाख से ऊपर</td></tr><tr><td>194H</td><td class="text-end">कमीशन या ब्रोकरेज</td><td class="text-end">2%</td><td class="text-end">साल में ₹20,000 से ऊपर</td></tr><tr><td>194I</td><td class="text-end">कारोबार या प्रोफ़ेशनल का दिया किराया</td><td class="text-end">10% (ज़मीन, मकान, फ़र्नीचर); 2% (प्लांट, मशीनरी)</td><td class="text-end">₹50,000 महीने से ऊपर</td></tr><tr><td>194IB</td><td class="text-end">आम व्यक्ति या HUF का दिया किराया (194I से बाहर)</td><td class="text-end">2%</td><td class="text-end">₹50,000 महीने से ऊपर</td></tr><tr><td>194J</td><td class="text-end">प्रोफ़ेशनल फ़ीस (डॉक्टर, वकील, CA, कंसल्टेंट)</td><td class="text-end">10% (टेक्निकल सर्विस पर 2%)</td><td class="text-end">साल में ₹50,000 से ऊपर</td></tr><tr><td>194IA</td><td class="text-end">मकान या ज़मीन ख़रीदना (खेती की ज़मीन नहीं)</td><td class="text-end">क़ीमत का 1%, ख़रीदार काटता है</td><td class="text-end">क़ीमत ₹50 लाख या ज़्यादा</td></tr><tr><td>194K</td><td class="text-end">म्यूचुअल फ़ंड यूनिट की आमदनी (IDCW)</td><td class="text-end">10%</td><td class="text-end">साल में ₹10,000 से ऊपर</td></tr></tbody></table></div>
+                    <p class="small text-muted">सीमाएँ 1 अप्रैल 2025 से बदली हुई हैं। बजट के साथ सीमाएँ बदल सकती हैं, इसलिए जिस साल का हिसाब है, उस साल की सीमा देख लें। धाराओं के नंबर आयकर अधिनियम 1961 के हैं; 1 अप्रैल 2026 से लागू आयकर अधिनियम 2025 में इनके नंबर बदल गए हैं।</p>
+                    <h2>कितना TDS कटेगा — उदाहरण</h2>
+                    <p>ऊपर वाला कैलकुलेटर इन्हीं नियमों से हिसाब लगाता है। मान लीजिए किसी बैंक से साल भर में ₹80,000 ब्याज मिला — ₹50,000 की सीमा पार है, इसलिए पूरी रकम पर 10% यानी ₹8,000 कटेंगे। ₹60,000 महीने का किराया कोई कंपनी दे, तो हर महीने ₹6,000।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>भुगतान और रकम</th><th class="text-end">TDS (PAN दिया)</th><th class="text-end">TDS (PAN नहीं)</th></tr></thead><tbody><tr><td>FD-RD ब्याज (साल भर)<br><b>₹80,000</b></td><td class="text-end"><b>₹8,000</b></td><td class="text-end">₹16,000</td></tr><tr><td>FD ब्याज — वरिष्ठ नागरिक (साल भर)<br><b>₹80,000</b></td><td class="text-end"><b>₹0</b></td><td class="text-end">₹0</td></tr><tr><td>किराया, कंपनी या फ़र्म दे (महीना)<br><b>₹60,000</b></td><td class="text-end"><b>₹6,000</b></td><td class="text-end">₹12,000</td></tr><tr><td>किराया, कोई व्यक्ति दे (महीना)<br><b>₹60,000</b></td><td class="text-end"><b>₹1,200</b></td><td class="text-end">₹12,000</td></tr><tr><td>प्रोफ़ेशनल फ़ीस (साल भर)<br><b>₹1,00,000</b></td><td class="text-end"><b>₹10,000</b></td><td class="text-end">₹20,000</td></tr><tr><td>कमीशन (साल भर)<br><b>₹25,000</b></td><td class="text-end"><b>₹500</b></td><td class="text-end">₹5,000</td></tr><tr><td>ठेकेदार (व्यक्ति), एक बिल<br><b>₹50,000</b></td><td class="text-end"><b>₹500</b></td><td class="text-end">₹10,000</td></tr><tr><td>डिविडेंड (साल भर)<br><b>₹15,000</b></td><td class="text-end"><b>₹1,500</b></td><td class="text-end">₹3,000</td></tr><tr><td>मकान/ज़मीन की ख़रीद<br><b>₹60,00,000</b></td><td class="text-end"><b>₹60,000</b></td><td class="text-end">₹12,00,000</td></tr></tbody></table></div>
+                    <p class="small text-muted">PAN न हो तो दर दोगुनी या 20%, जो ज़्यादा हो। वरिष्ठ नागरिक का ₹80,000 ब्याज ₹1 लाख की सीमा से कम है, इसलिए TDS नहीं कटता — पर ब्याज पर टैक्स फिर भी बनता है। सीमा पार होते ही TDS पूरी रकम पर कटता है, सिर्फ़ ऊपर वाले हिस्से पर नहीं।</p>
+                    <h2>TDS आपके लिए कैसे काम करता है</h2>
+                    <ul>
+                        <li><b>PAN नहीं, तो ज़्यादा TDS:</b> भुगतान करने वाले के पास आपका PAN न हो तो TDS आम तौर पर 20% (या दोगुनी दर, जो ज़्यादा हो) कटता है। अपने बैंक और कंपनी को PAN ज़रूर दें।</li>
+                        <li><b>फ़ॉर्म 15G / 15H:</b> कुल आमदनी टैक्स की सीमा से कम हो, तो वित्त वर्ष की शुरुआत में बैंक को फ़ॉर्म 15G (60 साल से कम) या 15H (60 साल या ज़्यादा) दें — ब्याज पर TDS नहीं कटेगा। ग़लत घोषणा करना अपराध है।</li>
+                        <li><b>फ़ॉर्म 26AS और AIS में अपना TDS देखें:</b> आयकर विभाग के आधिकारिक पोर्टल incometax.gov.in पर लॉग-इन करें। फ़ॉर्म 26AS e-File → Income Tax Returns → View Form 26AS में है, और AIS (वार्षिक सूचना विवरण) AIS मेन्यू में। कई बैंक नेट बैंकिंग में भी फ़ॉर्म 26AS दिखाते हैं। Nivesguru कभी आपका पासवर्ड या OTP नहीं माँगता; इन्हें सिर्फ़ आधिकारिक पोर्टल पर डालें।</li>
+                        <li><b>TDS आख़िरी टैक्स नहीं है:</b> यह पहले से जमा किया टैक्स है। रिटर्न भरते समय पूरी आमदनी और टैक्स जोड़ें; TDS टैक्स से ज़्यादा कटा हो तो बाक़ी रिफ़ंड में मिलता है, कम कटा हो तो बाक़ी सेल्फ़-असेसमेंट टैक्स भरना होता है। अपना टैक्स <a href="/hi/income-tax-calculator">इनकम टैक्स कैलकुलेटर</a> से जाँचें।</li>
+                        <li><b>सैलरी वाले: जनवरी–मार्च में ज़्यादा TDS से बचें:</b> निवेश के सबूत (80C, HRA की किराया रसीद, होम लोन) जमा करने पर कंपनी सैलरी का TDS दोबारा गिनती है। समय पर जमा न करें तो साल के आख़िरी महीनों में बड़ा TDS कटता है। अपनी <a href="/hi/salary-calculator">इन-हैंड सैलरी</a> देखें, और दूसरी आमदनी हो तो <a href="/hi/advance-tax-calculator">एडवांस टैक्स</a> भी।</li>
+                        <li><b>कम कटौती का प्रमाणपत्र:</b> असली टैक्स देनदारी कम हो तो आयकर विभाग से कम दर पर TDS का सर्टिफ़िकेट ले सकते हैं।</li>
+                    </ul>
+                    <!-- /tds-deep -->
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-warning) !important">
                         <div class="card-body"><p class="fw-semibold mb-1">नया आयकर क़ानून, वही दरें</p><div class="mb-0">1 अप्रैल 2026 से आयकर अधिनियम 2025 लागू है और TDS के ज़्यादातर नियम एक ही धारा (393) में आ गए हैं। धाराओं के नंबर बदले हैं, पर ऊपर दी गई ज़्यादातर दरें और सीमाएँ वही हैं जो बजट 2025 में तय हुई थीं। किसी बड़े भुगतान से पहले अपने CA से या आयकर विभाग की वेबसाइट पर ताज़ा दर ज़रूर मिलाएँ।</div></div>
                     </div>
-                    <h2>TDS कम कटवाने या बचाने के तरीक़े</h2>
-                    <ul>
-                        <li><b>फ़ॉर्म 15G/15H:</b> कुल आमदनी टैक्स की सीमा से कम हो तो बैंक को यह फ़ॉर्म दें — FD ब्याज पर TDS नहीं कटेगा। 60+ वाले 15H भरते हैं।</li>
-                        <li><b>PAN ज़रूर दें:</b> PAN न देने पर ज़्यादातर भुगतानों पर कम से कम 20% TDS कटता है।</li>
-                        <li><b>कम कटौती का प्रमाणपत्र:</b> असली टैक्स देनदारी कम हो तो आयकर विभाग से कम दर पर TDS का सर्टिफ़िकेट ले सकते हैं।</li>
-                        <li><b>26AS और AIS देखें:</b> हर तिमाही जाँच लें कि कटा TDS आपके PAN में जमा हुआ है।</li>
-                    </ul>
                     <h2>रिटर्न में TDS कैसे वापस मिलता है</h2>
                     <p>मान लीजिए FD ब्याज ₹80,000 हुआ और बैंक ने 10% यानी ₹8,000 काटे। अगर आपकी कुल आमदनी नई व्यवस्था में ₹12 लाख से कम है, तो आपका टैक्स शून्य है — रिटर्न भरते ही पूरे ₹8,000 रिफ़ंड में वापस आ जाएँगे। इसलिए आमदनी कम हो तब भी रिटर्न भरना फ़ायदेमंद है।</p>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
-                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/old-vs-new-tax-regime-calculator">पुरानी बनाम नई कर व्यवस्था</a><a class="ng-chip" href="/hi/rent-receipt-generator">किराया रसीद जनरेटर</a><a class="ng-chip" href="/hi/advance-tax-calculator">एडवांस टैक्स कैलकुलेटर</a><a class="ng-chip" href="/hi/income-tax-calculator">इनकम टैक्स कैलकुलेटर</a><a class="ng-chip" href="/hi/salary-calculator">सैलरी (इन-हैंड) कैलकुलेटर</a><a class="ng-chip" href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a><a class="ng-chip" href="/hi/capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a><a class="ng-chip" href="/hi/gst-calculator">GST कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
+                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/income-tax-calculator">इनकम टैक्स कैलकुलेटर</a><a class="ng-chip" href="/hi/salary-calculator">सैलरी (इन-हैंड) कैलकुलेटर</a><a class="ng-chip" href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a><a class="ng-chip" href="/hi/capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a><a class="ng-chip" href="/hi/gst-calculator">GST कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
 
                     <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
                     <h3>FD ब्याज पर TDS कब कटता है?</h3>
-                    <p>जब एक बैंक से साल भर का कुल ब्याज ₹50,000 (वरिष्ठ नागरिकों के लिए ₹1 लाख) से ज़्यादा हो। तब 10% TDS कटता है, PAN न हो तो 20%।</p>
+                    <p>जब एक बैंक से साल भर का कुल ब्याज ₹50,000 (वरिष्ठ नागरिकों के लिए ₹1 लाख) से ज़्यादा हो। तब धारा 194A में 10% TDS कटता है, PAN न हो तो 20%। TDS सिर्फ़ पहले से जमा टैक्स है; ब्याज पर टैक्स रिटर्न भरते समय आपकी स्लैब दर से बनता है।</p>
+                    <h3>FD ब्याज पर TDS कटने से कैसे रोकें?</h3>
+                    <p>कुल आमदनी टैक्स की सीमा से कम हो तो हर वित्त वर्ष की शुरुआत में बैंक को फ़ॉर्म 15G (60 से कम उम्र) या 15H (60 या ज़्यादा) दें। हर बैंक में ब्याज सीमा से कम रहे तो भी TDS नहीं कटता, पर ब्याज पर टैक्स तो बनता ही है।</p>
                     <h3>किराए पर TDS कब कटता है?</h3>
                     <p>किराया ₹50,000 महीने से ज़्यादा हो तब। कंपनी या फ़र्म 10% काटती है; कोई आम व्यक्ति किराया दे रहा हो तो 2%।</p>
                     <h3>ज़्यादा कटा TDS कैसे वापस मिलेगा?</h3>
-                    <p>इनकम टैक्स रिटर्न भरें। रिटर्न में कटा TDS आपके कुल टैक्स से घटता है, और बचा हुआ रिफ़ंड सीधे बैंक खाते में आता है।</p>
+                    <p>इनकम टैक्स रिटर्न भरें। रिटर्न में आपके कुल टैक्स का मिलान फ़ॉर्म 26AS और AIS में दिखे TDS से होता है, और ज़्यादा कटा हिस्सा आपके पहले से सत्यापित (pre-validated) बैंक खाते में रिफ़ंड होकर आता है, ज़्यादातर मामलों में ब्याज के साथ।</p>
+                    <h3>कटा हुआ TDS कहाँ देखें?</h3>
+                    <p>आयकर विभाग के आधिकारिक पोर्टल incometax.gov.in पर लॉग-इन करके फ़ॉर्म 26AS और AIS में। कई बैंक नेट बैंकिंग में भी फ़ॉर्म 26AS दिखाते हैं। पासवर्ड या OTP सिर्फ़ आधिकारिक पोर्टल पर डालें, किसी को न बताएँ।</p>
+                    <h3>सैलरी पर TDS कैसे तय होता है?</h3>
+                    <p>धारा 192 में कंपनी आपकी चुनी टैक्स व्यवस्था के हिसाब से पूरे साल का अनुमानित टैक्स निकालती है और उसे महीनों में बाँटकर काटती है। साल का टैक्स शून्य बने तो TDS नहीं कटता।</p>
+                    <h3>मकान ख़रीदने पर TDS कौन काटता है?</h3>
+                    <p>ख़रीदार। ₹50 लाख या ज़्यादा क़ीमत के मकान या ज़मीन (खेती की ज़मीन नहीं) पर ख़रीदार क़ीमत का 1% काटकर सरकार को जमा करता है और बाक़ी रकम बेचने वाले को देता है।</p>
                     <h3>फ़ॉर्म 15G और 15H में क्या फ़र्क़ है?</h3>
                     <p>15G 60 साल से कम उम्र के लोगों के लिए है, जिनकी कुल आमदनी टैक्स-फ़्री सीमा से कम हो। 15H 60 साल या ज़्यादा उम्र के लोगों के लिए है, जिनका कुल टैक्स शून्य बनता हो।</p>
                     <h3>PAN न देने पर कितना TDS कटता है?</h3>
