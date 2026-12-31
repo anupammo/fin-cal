@@ -136,9 +136,9 @@ def compute_tax(rules, regime, gross=0, other=0, salaried=True, age='normal', de
 def break_even(rules, gross, other=0, salaried=True, age='normal', exact=False):
     """Same bisection as the old vs new regime page: old-regime deductions that match the new-regime tax.
 
-    The page's calculator rounds the bisection result up to the next ₹1,000, which overshoots by ₹1,000
-    when the true break-even is a round number (₹4,50,000 shows as ₹4,51,000). exact=True steps back
-    to the smallest multiple of ₹1,000 that really matches, as the printed tables do."""
+    Rounds the bisection result up to the next ₹1,000, then steps back when the multiple below already
+    matches (so a round break-even such as ₹4,50,000 is not shown as ₹4,51,000). The page's calculator
+    does the same; exact=False keeps only the round-up, for comparison."""
     n = compute_tax(rules, 'new', gross=gross, other=other, salaried=salaried, age=age)['total']
     old = lambda d: compute_tax(rules, 'old', gross=gross, other=other, salaried=salaried, age=age, otherDed=d)['total']
     lo, hi = 0, gross + other

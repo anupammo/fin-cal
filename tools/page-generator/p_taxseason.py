@@ -783,7 +783,7 @@ def regime_page(lang):
             var n = NG.computeTax('new', base).total, lo = 0, hi = base.gross + base.other;
             if (oldTax(base, hi) > n) return { n: n, d: null };
             for (var i = 0; i < 50; i++) { var m = (lo + hi) / 2; if (oldTax(base, m) <= n) hi = m; else lo = m; }
-            return { n: n, d: Math.ceil(hi / 1000) * 1000 };
+            var d = Math.ceil(hi / 1000) * 1000; if (d >= 1000 && oldTax(base, d - 1000) <= n) d -= 1000; return { n: n, d: d };
         }
         function calc() {
             var f = NG.inr, age = document.getElementById('age').value, sal = document.getElementById('salaried').checked;
