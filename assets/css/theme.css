@@ -895,16 +895,7 @@ header .card-body:has(> table#myTbl):not(:has(> table#myTbl tr))::before {
 [data-bs-theme="dark"] .accordion { --bs-accordion-active-color: #6cb6ff; }
 [data-bs-theme="dark"] .alert-light a { color: #6cb6ff; }
 
-/* 19.6 Wish-card pages (per-page <style>): contrast fixes, same look */
-.ng-chip[aria-current="true"], .ng-chip[aria-current="page"] { background: var(--ng-btn) !important; border-color: var(--ng-btn) !important; color: #fff !important; }
-.wp-actions .btn-success { background: #1d7a37; border-color: #1d7a37; }
-.wp-actions .btn-success:hover, .wp-actions .btn-success:active { background: #186a30; border-color: #186a30; }
-.wp-btns .ng-wa, .wp-btns .ng-wa:hover { color: #1d7a37; }
-.wp-money .wp-tag { color: #a35200; }
-[data-bs-theme="dark"] .wp-money .wp-tag { color: var(--ng-saffron); }
-[data-bs-theme="dark"] .wp-fs .wp-step { color: #6cb6ff; }
-.wh-card.is-past { opacity: 1; }
-.wh-card.is-past .wh-dot { opacity: .55; filter: saturate(.4); }
+/* 19.6 Wish-card page contrast fixes: moved to assets/css/wish.css (section 3) */
 
 /* 19.7 Rent receipt preview is always a white "paper" card */
 .ng-receipt :is(h3, b, strong) { color: #1d1d1f; }
