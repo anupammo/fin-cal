@@ -1,7 +1,7 @@
 ---json
 {
   "title": "EMI Calculator Online: understand your installment",
-  "description": "Calculate bike loan EMI online with our user-friendly calculator. Get accurate results and plan your budget effectively. Try our Bike Loan EMI Calculator now",
+  "description": "EMI calculator for any loan: home, car, bike, personal or education. See your monthly EMI, total interest and a year-by-year schedule, and how tenure and rate change them.",
   "translations": [
     "en",
     "bn",
@@ -211,31 +211,30 @@
                                         </ol>
                                     </nav>
                                 </div>
-                                <h1 class="lead fs-3 mb-5 px-5">Bike Loan EMI Calculator Online : Making Informed
-                                    Decisions</h1>
+                                <h1 class="lead fs-3 mb-5 px-5">EMI Calculator: monthly instalment, interest and schedule for any loan</h1>
                                 <form class="px-5 lead fs-6">
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label class="form-label">Principal Amount </label>
+                                                <label for="totinv" class="form-label">Loan amount</label>
                                             </div>
                                             <div class="col">
                                                 <label for="totinv" class="form-label float-end">₹
-                                                    <span class="fs-4" id="inv-disp">1000000</span>
+                                                    <span class="fs-4" id="inv-disp">10,00,000</span>
                                                 </label>
                                             </div>
                                         </div>
-                                        <input type="range" class="form-range" min="0" max="5000000" step="100000"
+                                        <input type="range" class="form-range" min="10000" max="5000000" step="10000"
                                             value="1000000" id="totinv" onchange="dispInv()">
                                         <div class="row">
-                                            <span class="col">0</span>
-                                            <span class="text-end col">5000000</span>
+                                            <span class="col">₹10,000</span>
+                                            <span class="text-end col">₹50 lakh</span>
                                         </div>
                                     </div>
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_toti" class="form-label">Interest Rate</label>
+                                                <label for="emi-roi" class="form-label">Interest rate (yearly)</label>
                                             </div>
                                             <div class="col">
                                                 <label class="form-label float-end">
@@ -244,17 +243,17 @@
                                                 </label>
                                             </div>
                                         </div>
-                                        <input type="range" class="form-range" min="5" max="15" step=".1" value="10"
+                                        <input type="range" class="form-range" min="5" max="24" step=".1" value="10"
                                             id="emi-roi" onchange="dispROI()">
                                         <div class="row">
-                                            <span class="col">5</span>
-                                            <span class="text-end col">15</span>
+                                            <span class="col">5%</span>
+                                            <span class="text-end col">24%</span>
                                         </div>
                                     </div>
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label class="form-label">EMI Duration</label>
+                                                <label for="dage" class="form-label">Loan tenure</label>
                                             </div>
                                             <div class="col">
                                                 <label class="form-label float-end">
@@ -263,11 +262,11 @@
                                                 </label>
                                             </div>
                                         </div>
-                                        <input type="range" class="form-range" min="1" max="20" step="1" value="5"
+                                        <input type="range" class="form-range" min="1" max="30" step="1" value="5"
                                             id="dage" onchange="dispTime()">
                                         <div class="row">
-                                            <span class="col">1</span>
-                                            <span class="text-end col">20</span>
+                                            <span class="col">1 yr</span>
+                                            <span class="text-end col">30 yr</span>
                                         </div>
                                     </div>
                                     <div class="my-4">
@@ -287,6 +286,13 @@
                                             <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
                                         </div>
                                     </div> <canvas id="myChart"></canvas>
+<!-- loan-deep:sched -->
+                                    <details class="mt-3"><summary class="fw-semibold lead fs-6">Year-by-year schedule</summary>
+                                        <div class="table-responsive mt-2"><table class="table table-sm small align-middle mb-0">
+                                            <thead><tr><th scope="col">Year</th><th scope="col" class="text-end">Principal</th><th scope="col" class="text-end">Interest</th><th scope="col" class="text-end">Balance</th></tr></thead>
+                                            <tbody id="emiYears"></tbody></table></div>
+                                    </details>
+<!-- /loan-deep:sched -->
                                 </div>
                             </div>
                         </div>
@@ -299,8 +305,7 @@
                                 <div class="px-5">
                                     <ul class="list-group list-group-flush">
                                         <li class="list-group-item lead fs-6 py-1 px-0 border-0 lead fs-6">
-                                            <time pubdate="pubdate" datetime="2023-11-26">Updated on : Nov 26,
-                                                2023</time>
+                                            <time pubdate="pubdate" datetime="2026-12-31">Updated on : Dec 31, 2026</time>
                                         </li>
                                         <li class="list-group-item lead fs-6 pt-0 px-0">
                                             Author : <a href="https://anupammondal.in" title="Posts by Anupam Mondal"
@@ -315,409 +320,59 @@
             </div>
         </div>
     </header>
-    <section>
+<!-- loan-deep:article -->
+    <section class="my-5" id="emi-guide">
         <div class="container">
             <div class="row">
                 <div class="col-12">
-                    <h2 class="h4 my-5">Introduction : EMI Calculator</h2>
-
-                    <p class="lead fs-6">In today's fast-paced world, owning a bike has become more than a luxury; it's
-                        a necessity. As the demand for two-wheelers rises, so does the need for efficient financial
-                        planning. One essential tool in this process is the Bike Loan EMI Calculator, a powerful online
-                        resource that empowers individuals to make informed decisions about their bike loans.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Definition of Bike Loan EMI Calculator</h3>
-
-                    <p class="lead fs-6">Before delving into the intricacies of bike loan EMI calculators, let's
-                        understand what they are. A Bike Loan EMI Calculator is an online tool that helps individuals
-                        estimate their Equated Monthly Installments (EMIs) before taking out a bike loan. This tool
-                        takes into account various factors such as the loan amount, interest rate, and tenure.</p>
-
-                    <h3 class="h5 mb-3">Importance of EMI Calculation</h3>
-
-                    <p class="lead fs-6">Calculating EMIs in advance is crucial for anyone considering a bike loan. It
-                        provides a clear picture of the financial commitment one is about to undertake, allowing for
-                        better budgeting and planning. In this article, we will explore the significance of bike loan
-                        EMI calculators and how they contribute to making informed financial decisions.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="px-5">
-                        <img loading="lazy" decoding="async" class="img-fluid px-5" src="bike-loan-emi-calculator.svg"
-                            alt="Bike Loan EMI Calculator Online" title="Bike Loan EMI Calculator Online">
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">Understanding Bike Loans</h2>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Basics of Bike Loans</h3>
-
-                    <p class="lead fs-6">Before utilizing an EMI calculator, it's essential to grasp the basics of bike
-                        loans. These loans typically involve borrowing a specific amount from a financial institution to
-                        purchase a bike. The borrower then repays the borrowed amount along with interest in monthly
-                        installments over a predetermined period.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Factors Influencing Bike Loan EMI</h3>
-
-                    <p class="lead fs-6">Several factors influence the EMI amount, including the loan amount, interest
-                        urate, and tenure. Understanding how these elements interplay is crucial for accurate EMI
-                        calculations and effective financial planning.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">Benefits of Using an Online EMI Calculator</h2>
-                </div>
-                <div class="col-lg-4 col-12">
-                    <h3 class="h5 mb-3">Accuracy and Precision</h3>
-
-                    <p class="lead fs-6">One of the primary benefits of using an online EMI calculator is the accuracy
-                        it provides. Manual calculations are prone to errors, but these tools ensure precision, giving
-                        users confidence in their financial decisions.</p>
-                </div>
-                <div class="col-lg-4 col-12">
-                    <h3 class="h5 mb-3">Time-Saving</h3>
-
-                    <p class="lead fs-6">In a world where time is of the essence, online EMI calculators offer a quick
-                        and efficient way to obtain accurate financial estimates. Users can swiftly adjust variables to
-                        see how they impact the overall repayment structure.</p>
-                </div>
-                <div class="col-lg-4 col-12">
-                    <h3 class="h5 mb-3">Financial Planning</h3>
-
-                    <p class="lead fs-6">Effective financial planning is the cornerstone of a secure financial future.
-                        Bike loan EMI calculators aid in this process by allowing individuals to plan their budgets
-                        effectively, ensuring that the monthly EMI is comfortably accommodated.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">How to Use a Bike Loan EMI Calculator</h2>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Input Variables</h3>
-
-                    <p class="lead fs-6">To get accurate results from an EMI calculator, users need to input specific
-                        variables such as the loan amount, interest rate, and tenure. Understanding the significance of
-                        each variable ensures that the calculated EMI aligns with the individual's financial
-                        capabilities.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Interpretation of Results</h3>
-
-                    <p class="lead fs-6">Interpreting the results generated by the calculator is equally important.
-                        Users should pay attention to the EMI amount, total interest payable, and the overall cost of
-                        the loan. This information forms the basis for sound financial decision-making.</p>
-                </div>
-            </div>
-            <!-- <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">Popular Online Bike Loan EMI Calculators</h2>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">XYZ Calculator</h3>
-
-                    <p class="lead fs-6">XYZ Calculator is renowned for its user-friendly interface and accurate
-                        calculations. Users appreciate its simplicity and the detailed breakdown of repayment
-                        structures.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">ABC Loan EMI Tool</h3>
-
-                    <p class="lead fs-6">The ABC Loan EMI Tool stands out for its versatility, allowing users to model
-                        various loan scenarios. Its flexibility makes it a popular choice among individuals with diverse
-                        financial needs.</p>
-                </div>
-            </div> -->
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">Tips for Effective Use</h2>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Understanding Loan Terms</h3>
-
-                    <p class="lead fs-6">Before using an EMI calculator, it's essential to have a clear understanding of
-                        the loan terms. This includes comprehending the interest rate type (fixed or variable) and any
-                        additional fees associated with the loan.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Adjusting Loan Parameters</h3>
-
-                    <p class="lead fs-6">For a more personalized analysis, users can experiment with different loan
-                        parameters. Adjusting the loan amount, tenure, or interest rate allows individuals to tailor the
-                        EMI to better suit their financial goals.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">Common Mistakes to Avoid</h2>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Incorrect Data Entry</h3>
-
-                    <p class="lead fs-6">One common pitfall when using EMI calculators is entering incorrect data. Users
-                        should double-check all input values to ensure accurate and reliable results.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Neglecting Additional Costs</h3>
-
-                    <p class="lead fs-6">While calculating EMIs, individuals should not overlook additional costs such
-                        as processing fees or insurance. Neglecting these expenses can lead to discrepancies between
-                        calculated and actual EMI amounts.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">Advantages of Calculating Bike Loan EMIs in Advance</h2>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Budgeting and Planning</h3>
-
-                    <p class="lead fs-6">Knowing the EMI in advance enables individuals to budget effectively,
-                        preventing financial strain during the repayment period. It also allows for better allocation of
-                        funds towards other essential expenses.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Avoiding Financial Strain</h3>
-
-                    <p class="lead fs-6">By understanding the financial commitment from the outset, borrowers can avoid
-                        unnecessary stress and ensure a smooth repayment process. This proactive approach contributes to
-                        overall financial well-being.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-12">
-                    <h2 class="h4 my-5">Real-Life Scenarios</h2>
-                    
-                    <h3 class="h5 mb-3">Case Study: John's Bike Loan Journey</h3>
-
-                    <p class="lead fs-6">To illustrate the practical application of EMI calculations, let's consider
-                        John, who used an online EMI calculator before securing a bike loan. The calculator helped him
-                        choose a loan with terms that aligned with his budget, ensuring a hassle-free repayment
-                        experience.</p>
-
-                    <h3 class="h5 mb-3">Lessons Learned</h3>
-
-                    <p class="lead fs-6">John's experience emphasizes the importance of utilizing EMI calculators as a
-                        valuable tool in making well-informed decisions. His proactive approach resulted in a positive
-                        financial outcome.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <div class="my-3 px-5">
-                        <img loading="lazy" decoding="async" class="img-fluid px-5" src="emi-calculator-online.svg"
-                            alt="EMI Calculator Online" title="EMI Calculator Online">
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">Choosing the Right Bike Loan</h2>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Comparing Interest Rates</h3>
-
-                    <p class="lead fs-6">When selecting a bike loan, it's crucial to compare interest rates offered by
-                        different financial institutions. A lower interest rate can significantly reduce the overall
-                        cost of the loan.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Evaluating Terms and Conditions</h3>
-
-                    <p class="lead fs-6">Beyond interest rates, borrowers should carefully review the terms and
-                        conditions of the loan. Understanding clauses related to prepayment penalties or loan
-                        restructuring can prevent surprises down the road.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">Impact of EMI on Personal Finances</h2>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Budget Allocation</h3>
-
-                    <p class="lead fs-6">EMIs form a significant portion of monthly expenses. Understanding their impact
-                        on overall budget allocation is essential for maintaining financial stability.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Long-Term Financial Goals</h3>
-
-                    <p class="lead fs-6">Consistent EMI payments contribute to a positive credit history, which, in
-                        turn, can facilitate the achievement of long-term financial goals such as homeownership or
-                        business ventures.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">Future Trends in Bike Financing</h2>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Technological Advancements</h3>
-
-                    <p class="lead fs-6">The future of bike financing is likely to witness technological advancements,
-                        with more sophisticated EMI calculators and online platforms offering seamless loan processes.
-                    </p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Changing Consumer Preferences</h3>
-
-                    <p class="lead fs-6">As consumer preferences evolve, financial institutions may adapt their loan
-                        offerings to align with the changing needs and expectations of bike enthusiasts.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">Importance of Regular EMI Payments</h2>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Maintaining Credit Score</h3>
-
-                    <p class="lead fs-6">Regular and timely EMI payments positively impact one's credit score. A good
-                        credit score opens doors to better financial opportunities in the future.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Avoiding Penalties</h3>
-
-                    <p class="lead fs-6">Late or missed EMI payments can result in penalties and negatively impact one's
-                        credit history. Understanding the importance of timely payments is crucial for financial
-                        well-being.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">Expert Advice on Bike Loans</h2>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Financial Planners' Insights</h3>
-
-                    <p class="lead fs-6">Seeking advice from financial planners can provide valuable insights into
-                        choosing the right bike loan and managing repayments effectively.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Common Pitfalls to Watch Out For</h3>
-
-                    <p class="lead fs-6">Financial experts often caution against common pitfalls, such as taking loans
-                        with unfavorable terms or neglecting the fine print. Being aware of these pitfalls is key to a
-                        successful loan experience.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">Conclusion</h2>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Recap of Key Points</h3>
-
-                    <p class="lead fs-6">In conclusion, the journey of securing a bike loan is simplified and empowered
-                        by the use of online EMI calculators. From understanding loan basics to making informed
-                        decisions, these tools play a pivotal role in financial planning.</p>
-                </div>
-                <div class="col-md-6 col-12">
-                    <h3 class="h5 mb-3">Encouragement to Utilize Bike Loan EMI Calculators</h3>
-
-                    <p class="lead fs-6">As we navigate the world of bike financing, I encourage readers to leverage the
-                        power of bike loan EMI calculators. Making informed financial decisions ensures a smoother ride
-                        towards owning that dream bike.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="h4 my-5">5 Unique FAQs</h2>
-
-                    <p>Can I trust the results obtained from online EMI calculators?</p>
-                    <p class="lead fs-6">Yes, reputable EMI calculators use accurate algorithms, providing reliable
-                        estimates. However, it's essential to verify and input accurate data for precise results.</p>
-
-                    <p>How does the loan tenure affect the EMI amount?</p>
-                    <p class="lead fs-6">Longer tenures generally result in lower EMIs but may lead to higher overall
-                        interest payments. Shorter tenures result in higher EMIs but lower total interest costs.</p>
-
-                    <p>Are there any hidden costs associated with bike loans?</p>
-                    <p class="lead fs-6">Yes, some loans may have hidden costs like processing fees or insurance. It's
-                        crucial to review the terms and conditions to identify and understand all associated costs.</p>
-
-                    <p>Can I prepay my bike loan to reduce the overall interest cost?</p>
-                    <p class="lead fs-6">Yes, prepaying a loan can reduce the overall interest cost. However, some loans
-                        may have prepayment penalties, so it's advisable to check the terms beforehand.</p>
-
-                    <p>How often should I review my bike loan EMI in light of changing financial circumstances?</p>
-                    <p class="lead fs-6">Regularly reviewing your EMI in light of changing circumstances is prudent.
-                        This ensures that your financial commitments align with your current situation and goals.</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-12">
-                    <!-- <h1></h1>Outline
-
-                    <h2 class="h4 my-5"></h2>I. Introduction
-                    A. Definition of Bike Loan EMI Calculator
-                    B. Importance of EMI Calculation
-
-                    <h2 class="h4 my-5"></h2>II. Understanding Bike Loans
-                    A. Basics of Bike Loans
-                    B. Factors Influencing Bike Loan EMI
-
-                    <h2 class="h4 my-5"></h2>III. Benefits of Using an Online EMI Calculator
-                    A. Accuracy and Precision
-                    B. Time-Saving
-                    C. Financial Planning
-
-                    <h2 class="h4 my-5"></h2>IV. How to Use a Bike Loan EMI Calculator
-                    A. Input Variables
-                    B. Interpretation of Results
-
-                    <h2 class="h4 my-5"></h2>V. Popular Online Bike Loan EMI Calculators
-                    A. XYZ Calculator
-                    B. ABC Loan EMI Tool
-
-                    <h2 class="h4 my-5"></h2>VI. Tips for Effective Use
-                    A. Understanding Loan Terms
-                    B. Adjusting Loan Parameters
-
-                    <h2 class="h4 my-5"></h2>VII. Common Mistakes to Avoid
-                    A. Incorrect Data Entry
-                    B. Neglecting Additional Costs
-
-                    <h2 class="h4 my-5"></h2>VIII. Advantages of Calculating Bike Loan EMIs in Advance
-                    A. Budgeting and Planning
-                    B. Avoiding Financial Strain
-
-                    <h2 class="h4 my-5"></h2>IX. Real-Life Scenarios
-                    A. Case Study: John's Bike Loan Journey
-                    B. Lessons Learned
-
-                    <h2 class="h4 my-5"></h2>X. Choosing the Right Bike Loan
-                    A. Comparing Interest Rates
-                    B. Evaluating Terms and Conditions
-
-                    <h2 class="h4 my-5"></h2>XI. Impact of EMI on Personal Finances
-                    A. Budget Allocation
-                    B. Long-Term Financial Goals
-
-                    <h2 class="h4 my-5"></h2>XII. Future Trends in Bike Financing
-                    A. Technological Advancements
-                    B. Changing Consumer Preferences
-
-                    <h2 class="h4 my-5"></h2>XIII. Importance of Regular EMI Payments
-                    A. Maintaining Credit Score
-                    B. Avoiding Penalties
-
-                    <h2 class="h4 my-5"></h2>XIV. Expert Advice on Bike Loans
-                    A. Financial Planners' Insights
-                    B. Common Pitfalls to Watch Out For
-
-                    <h2 class="h4 my-5"></h2>XV. Conclusion
-                    A. Recap of Key Points
-                    B. Encouragement to Utilize Bike Loan EMI Calculators -->
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">What is an EMI?</h2>
+                        <p class="lead fs-6">An EMI (equated monthly instalment) is the fixed amount you pay every month to repay a loan with interest. It works the same way for a home, car, bike, personal, education or consumer loan: banks and NBFCs charge interest each month on the balance still owed (the reducing-balance method), so early EMIs are mostly interest and later ones mostly principal.</p><p class="ng-formula lead fs-6">EMI = P × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1)<br>P = loan amount, r = yearly rate ÷ 12 ÷ 100, n = number of months</p><p class="lead fs-6 mb-0"><b>Example:</b> ₹10 lakh at 10% (an example rate, not a quote) for 5 years: EMI <b>₹21,247</b>, total interest ₹2,74,823, total paid ₹12,74,823. These are the calculator's default inputs.</p>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">Year-by-year schedule for the example</h2>
+                        <div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">Year</th><th scope="col">Principal repaid</th><th scope="col">Interest paid</th><th scope="col">Balance at year end</th></tr></thead><tbody><tr><th scope="row">1</th><td>₹1,62,268</td><td>₹92,696</td><td>₹8,37,732</td></tr><tr><th scope="row">2</th><td>₹1,79,260</td><td>₹75,705</td><td>₹6,58,472</td></tr><tr><th scope="row">3</th><td>₹1,98,031</td><td>₹56,934</td><td>₹4,60,442</td></tr><tr><th scope="row">4</th><td>₹2,18,767</td><td>₹36,198</td><td>₹2,41,675</td></tr><tr><th scope="row">5</th><td>₹2,41,675</td><td>₹13,290</td><td>₹0</td></tr></tbody></table></div><p class="small text-muted mb-0">Open "Year-by-year schedule" under the calculator: the rows match.</p>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">Effect of tenure and rate</h2>
+                        <p class="lead fs-6">₹10 lakh at the example rate of 10%:</p><div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">Tenure</th><th scope="col">EMI</th><th scope="col">Total interest</th><th scope="col" class="d-none d-sm-table-cell">Total paid</th></tr></thead><tbody><tr><th scope="row">3 years</th><td>₹32,267</td><td>₹1,61,619</td><td class="d-none d-sm-table-cell">₹11,61,619</td></tr><tr class="fw-semibold"><th scope="row">5 years</th><td>₹21,247</td><td>₹2,74,823</td><td class="d-none d-sm-table-cell">₹12,74,823</td></tr><tr><th scope="row">7 years</th><td>₹16,601</td><td>₹3,94,499</td><td class="d-none d-sm-table-cell">₹13,94,499</td></tr><tr><th scope="row">10 years</th><td>₹13,215</td><td>₹5,85,809</td><td class="d-none d-sm-table-cell">₹15,85,809</td></tr></tbody></table></div><p class="lead fs-6 mt-3">₹10 lakh for 5 years at different example rates:</p><div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">Rate</th><th scope="col">EMI</th><th scope="col">Total interest</th><th scope="col" class="d-none d-sm-table-cell">Total paid</th></tr></thead><tbody><tr><th scope="row">8%</th><td>₹20,276</td><td>₹2,16,584</td><td class="d-none d-sm-table-cell">₹12,16,584</td></tr><tr><th scope="row">9%</th><td>₹20,758</td><td>₹2,45,501</td><td class="d-none d-sm-table-cell">₹12,45,501</td></tr><tr class="fw-semibold"><th scope="row">10%</th><td>₹21,247</td><td>₹2,74,823</td><td class="d-none d-sm-table-cell">₹12,74,823</td></tr><tr><th scope="row">11%</th><td>₹21,742</td><td>₹3,04,545</td><td class="d-none d-sm-table-cell">₹13,04,545</td></tr><tr><th scope="row">12%</th><td>₹22,244</td><td>₹3,34,667</td><td class="d-none d-sm-table-cell">₹13,34,667</td></tr><tr><th scope="row">14%</th><td>₹23,268</td><td>₹3,96,095</td><td class="d-none d-sm-table-cell">₹13,96,095</td></tr></tbody></table></div><p class="small text-muted mb-0">Each 1% of rate adds ₹482–₹509 a month here. A longer tenure lowers the EMI but costs more interest in total.</p>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">Before you borrow</h2>
+                        <ul class="lead fs-6 mb-0"><li><b>EMI and take-home pay.</b> A guideline, not a rule: Many lenders check that all your EMIs together (this loan plus any others) stay within roughly 40–50% of your monthly take-home pay; each lender sets its own limit and also looks at your credit score, job and age. Staying near 40% or below leaves room for savings, insurance and emergencies.</li><li><b>Fixed or floating.</b> A floating rate moves with the lender's benchmark (for bank loans, usually an external benchmark such as the RBI repo rate); a fixed rate stays put for the period in the agreement. Bank home loans are usually floating; car, bike and personal loans are often fixed.</li><li><b>Flat vs reducing rate.</b> A quoted "flat" rate charges interest on the full loan all through; 5% flat over 5 years is about 9.2% on the reducing balance. Compare loans on the reducing rate or the APR.</li><li><b>Prepayment.</b> Extra payments go straight to principal. ₹1 lakh paid after 2 years of the ₹10 lakh example, EMI unchanged, closes the loan in 4 years 6 months and saves about ₹31,907 of interest. Floating-rate loans to individuals cannot carry a foreclosure charge under RBI rules; fixed-rate loans may.</li><li><b>Charges to compare besides the rate</b>: a processing fee (a percentage of the loan or a flat amount, with 18% GST), documentation or legal and valuation fees on secured loans, late-payment charges, and part-prepayment or foreclosure charges. Ask for the full list in writing (the key fact statement) before you sign.</li><li><b>Pay on time.</b> A missed EMI brings a late fee and is reported to credit bureaus, which can raise the rate on your next loan.</li></ul>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">Calculators for each kind of loan</h2>
+                        <ul class="lead fs-6 mb-0"><li><a href="/home-loan-emi-calculator">Home loan EMI calculator</a> — with monthly and one-time prepayment</li><li><a href="/car-loan-emi-calculator">Car loan EMI calculator</a> — with down payment and processing fee (use it for a bike loan too)</li><li><a href="/personal-loan-emi-calculator">Personal loan EMI calculator</a> — with processing fee and GST</li><li><a href="/simple-interest-calculator">Simple interest</a> and <a href="/compound-interest-calculator">compound interest</a> calculators</li><li><a href="/loan-emi-calculators">All loan and EMI calculators</a></li></ul>
+                    </div></div>
                 </div>
             </div>
         </div>
     </section>
+    <section class="my-5" id="faqs">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="h4 my-4">Frequently asked questions</h2>
+                    <p>How is EMI calculated?</p>
+                    <p class="lead fs-6">EMI = P × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1), where P is the loan, r the yearly rate ÷ 12 ÷ 100 and n the number of months. ₹10 lakh at an example 10% for 5 years gives ₹21,247.</p>
+                    <p>How does the loan tenure affect the EMI amount?</p>
+                    <p class="lead fs-6">A longer tenure lowers the EMI but raises the total interest; a shorter one does the opposite. On ₹10 lakh at an example 10%, 5 years means ₹21,247 a month and ₹2,74,823 of interest; 10 years means ₹13,215 a month but ₹5,85,809 of interest.</p>
+                    <p>Is the EMI the same every month?</p>
+                    <p class="lead fs-6">Yes, for a fixed rate. Each month the interest part falls and the principal part rises. On a floating-rate loan the EMI or the tenure changes when the rate is reset.</p>
+                    <p>Does the EMI include the processing fee or insurance?</p>
+                    <p class="lead fs-6">No. The processing fee (with 18% GST) is usually taken from the loan when it is paid out, and insurance is a separate cost. Add them to compare the full cost of two loans.</p>
+                    <p>Can I prepay a loan to reduce the total interest?</p>
+                    <p class="lead fs-6">Yes. Paying ₹1 lakh extra after 2 years of the ₹10 lakh example and keeping the EMI saves about ₹31,907 of interest. Floating-rate loans to individuals cannot carry a foreclosure charge under RBI rules; fixed-rate loans may, so check your agreement.</p>
+                    <p>What is the difference between a flat rate and a reducing rate?</p>
+                    <p class="lead fs-6">A flat rate charges interest on the full loan for the whole tenure; a reducing rate charges it on the balance still owed, which is how this calculator works. A 5% flat rate over 5 years equals about 9.2% reducing.</p>
+                    <p>How much of my salary can go to EMIs?</p>
+                    <p class="lead fs-6">A common guideline is to keep all EMIs together within about 40–50% of take-home pay, and nearer 40% to leave room for savings. Lenders set their own limits; it is a guideline, not a rule.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /loan-deep:article -->
     <section class="internal-links py-4">
         <div class="container">
             <div class="row">
@@ -921,65 +576,45 @@
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
     <script src="/assets/vendor/chart-2.5.0.min.js"></script>
+<!-- loan-deep:js -->
     <script>
-        function dispInv() {
-            let invdisp = document.getElementById("totinv").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
-        }
-
-        function dispROI() {
-            let aged = document.getElementById("emi-roi").value;
-            document.getElementById("roi-disp").innerHTML = aged;
-        }
-
-        function dispTime() {
-            let invdisp = document.getElementById("dage").value;
-            document.getElementById("dur-disp").innerHTML = invdisp;
-        }
-
-        function resultEMI() {
-            let principalAmount = document.getElementById("totinv").value;
-            let interestRatePercent = document.getElementById("emi-roi").value;
-            let loanTenureYears = document.getElementById("dage").value;
-
-            function calculateEMI(principal, interestRate, tenure) {
-                const monthlyInterestRate = (interestRate / 12) / 100;
-                const numberOfPayments = tenure * 12;
-                const emi = (principal * monthlyInterestRate) / (1 - Math.pow(1 + monthlyInterestRate, -numberOfPayments));
-                return emi.toFixed(0);
+        (function () {
+            var $ = function (id) { return document.getElementById(id); }, chart;
+            function f(x) { return '₹' + Math.round(x).toLocaleString('en-IN'); }
+            function show() {
+                $('inv-disp').textContent = (+$('totinv').value).toLocaleString('en-IN');
+                $('roi-disp').textContent = $('emi-roi').value;
+                $('dur-disp').textContent = $('dage').value;
             }
-
-            let emi = calculateEMI(principalAmount, interestRatePercent, loanTenureYears);
-
-            let totali = (emi * (loanTenureYears * 12));
-            let totalp = (parseInt(principalAmount) + parseInt(totali));
-
-            let tblVal = "<tbody><tr><td>EMI</td><td class='text-end'>₹ <span class='fs-5'>" + emi + "</span></td></tr><tr><td>Total Interest</td><td class='text-end'>₹ <span class='fs-5'>" + totali + "</span></td</tr><tr><td>Total Payment</td><td class='text-end'>₹ <span class='fs-5'>" + totalp + "</span></td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [emi, totali];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors, data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
+            window.dispInv = window.dispROI = window.dispTime = show;
+            function resultEMI() {
+                show();
+                var p = +$('totinv').value, i = $('emi-roi').value / 1200, n = Math.round($('dage').value * 12);
+                if (!p || !n) { $('myTbl').innerHTML = ''; $('emiYears').innerHTML = ''; return; }
+                var emi = i ? p * i * Math.pow(1 + i, n) / (Math.pow(1 + i, n) - 1) : p / n, total = emi * n, interest = total - p;
+                $('myTbl').innerHTML = '<tbody><tr><td>Monthly EMI</td><td class="text-end"><span class="fs-5">' + f(emi) + '</span></td></tr>' +
+                    '<tr><td>Total interest</td><td class="text-end"><span class="fs-5">' + f(interest) + '</span></td></tr>' +
+                    '<tr><td>Total payment (principal + interest)</td><td class="text-end"><span class="fs-5">' + f(total) + '</span></td></tr></tbody>';
+                var rows = '', b = p;
+                for (var y = 1; y <= Math.ceil(n / 12); y++) {
+                    var yp = 0, yi = 0;
+                    for (var m = 0; m < 12 && b > 0.5; m++) { var it = b * i, pr = Math.min(emi - it, b); b -= pr; yp += pr; yi += it; }
+                    rows += '<tr><td>' + y + '</td><td class="text-end">' + f(yp) + '</td><td class="text-end">' + f(yi) + '</td><td class="text-end">' + f(Math.max(b, 0)) + '</td></tr>';
                 }
-            });
-        }
+                $('emiYears').innerHTML = rows;
+                if (window.Chart) {
+                    if (chart) chart.destroy();
+                    chart = new Chart('myChart', { type: 'pie', data: { labels: ['Principal', 'Total interest'],
+                        datasets: [{ backgroundColor: ['#03a9f4', '#f50057'], data: [Math.round(p), Math.round(interest)] }] },
+                        options: { legend: { display: true } } });
+                }
+            }
+            window.resultEMI = resultEMI;
+            ['totinv', 'emi-roi', 'dage'].forEach(function (id) { $(id).addEventListener('input', resultEMI); });
+            resultEMI();
+        })();
     </script>
+<!-- /loan-deep:js -->
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>
 {% endraw %}

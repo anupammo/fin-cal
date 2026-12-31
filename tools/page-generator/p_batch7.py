@@ -193,8 +193,8 @@ def personal_page(lang):
             + field('fee', L(lang, 'Processing fee', 'प्रोसेसिंग फ़ीस', 'প্রসেসিং ফি'), F, 0, 5, 0.25, prefix='', suffix='%', slider=False))
     content = {
         'en': f'''                    <h2>How personal loan EMI is calculated</h2>
-                    <p>A personal loan is unsecured, so rates are higher than home or car loans: typically 10–16% a year for salaried
-                        borrowers with a good credit score, and higher for others. The EMI uses the reducing-balance formula, and the
+                    <p>A personal loan is unsecured, so rates are higher than home or car loans and depend on your credit score, income and
+                        employer. The EMI uses the reducing-balance formula, and the
                         processing fee (usually 1–3%, plus 18% GST) is cut from the amount you receive.</p>
                     <p><b>Example:</b> ₹5 lakh at 12% for 3 years: EMI about <b>{ex['e']}</b>, interest about {ex['it']}, fee about
                         {ex['fee']}. Total cost about {ex['tot']}. Over 5 years the EMI drops to {ex['e5']} but interest rises to {ex['it5']}.</p>
@@ -249,7 +249,7 @@ def personal_page(lang):
     }[lang]
     faqs = {
         'en': [('What is the EMI on a ₹5 lakh personal loan for 3 years?', f'At 12% a year the EMI is about {ex["e"]} and total interest about {ex["it"]}. Over 5 years the EMI is about {ex["e5"]}.'),
-               ('What is a good personal loan interest rate in 2026?', 'For salaried borrowers with a credit score above 750, banks usually quote about 10–14% a year. Rates depend on your income, employer and credit history.'),
+               ('How is my personal loan interest rate decided?', 'The lender sets it from your credit score, income, employer and existing loans, so rates differ a lot between borrowers and lenders. Get quotes from a few RBI-regulated lenders and compare the APR (rate plus fees), not the headline rate.'),
                ('Is the processing fee included in the EMI?', 'No. It is usually deducted from the loan amount when it is paid out, and 18% GST is charged on it. This calculator adds it to the total cost.'),
                ('Can I close a personal loan early?', 'Most lenders allow it after 6–12 EMIs; a foreclosure charge of 2–5% of the outstanding amount is common. Floating-rate loans to individuals cannot carry a foreclosure charge under RBI rules.')],
         'hi': [('₹5 लाख के पर्सनल लोन की 3 साल की EMI कितनी होगी?', f'12% सालाना पर EMI लगभग {ex["e"]} और कुल ब्याज लगभग {ex["it"]}। 5 साल पर EMI लगभग {ex["e5"]}।'),

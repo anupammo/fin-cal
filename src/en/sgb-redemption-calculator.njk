@@ -265,7 +265,7 @@
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="yrs" data-sync="yrsR"
                 min="0" step="any" value="6.5"><span class="input-group-text">yrs</span></div>
             <input type="range" class="form-range" id="yrsR" data-sync="yrs" min="0.5" max="8" step="0.5" value="6.5" aria-label="Years you held the bond slider">
-            <div class="form-text">Used for interest. At maturity for an original subscriber this is 8.</div>
+            <div class="form-text">Used for interest, and for the 12-month test if you bought on the exchange. At maturity for an original subscriber this is 8.</div>
         </div>
         <div class="mb-3">
             <label class="form-label" for="slab">Your income tax slab</label>
@@ -302,7 +302,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-22">Updated 22 December 2026</time> · Author: <a
+                                <time datetime="2026-12-31">Updated 31 December 2026</time> · Author: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">Anupam Mondal</a>
                                 · Tax rules from 1 April 2026; enter RBI's latest price
                             </div>
@@ -315,18 +315,18 @@
     <!-- ng-early-calc -->
     <script src="/calc-core.js"></script>
     <script>
-var T = {"free": "Original subscriber holding to maturity: the gain is tax-free. Only the interest is taxed, at your slab.", "tax": "From 1 April 2026 this gain is taxable: long-term capital gain at 12.5% plus 4% cess, with no indexation."};
+var T = {"free": "Original subscriber holding to maturity: the gain is tax-free. Only the interest is taxed, at your slab.", "tax": "From 1 April 2026 this gain is taxable: long-term capital gain at 12.5% plus 4% cess, with no indexation.", "st": "Bought on the stock exchange and held 12 months or less: the gain is short-term and taxed at your slab rate plus 4% cess."};
         function calc() {
             var f = NG.inr, g = NG.val('g'), iss = NG.val('iss'), cost = NG.val('cost') || iss, red = NG.val('red'),
                 hold = NG.val('hold'), exit = NG.val('exit'), slab = NG.val('slab') / 100, y = NG.val('yrs');
             if (!g || !iss || !red) return;
             if (hold === 1 && exit === 1) y = 8;
             var amt = red * g, paid = cost * g, interest = iss * g * 0.025 * y, gain = amt - paid;
-            var free = hold === 1 && exit === 1, gtax = free || gain <= 0 ? 0 : gain * 0.125 * 1.04, itax = interest * slab * 1.04;
+            var free = hold === 1 && exit === 1, st = hold === 2 && y <= 1, gtax = free || gain <= 0 ? 0 : gain * (st ? slab : 0.125) * 1.04, itax = interest * slab * 1.04;
             var net = amt + interest - paid - gtax - itax, ann = y > 0 && paid > 0 ? Math.pow((amt + interest - gtax - itax) / paid, 1 / y) - 1 : 0;
             NG.setText('amt', f(amt)); NG.setText('paid', f(paid)); NG.setText('int', f(interest)); NG.setText('gain', f(gain));
             NG.setText('gtax', f(gtax)); NG.setText('itax', f(itax)); NG.setText('net', f(net)); NG.setText('ann', (ann * 100).toFixed(1) + '%');
-            NG.setText('rule', free ? T.free : T.tax);
+            NG.setText('rule', free ? T.free : st ? T.st : T.tax);
         }
         NG.bind(calc);
     </script>
