@@ -192,13 +192,65 @@ def finish(s):
 
 
 FMT_JS = '''        function ngInr(x) { return '\\u20b9' + Math.round(x).toLocaleString('en-IN'); }
-        function ngRow(k, v) { return "<tr><td>" + k + "</td><th class='text-end'>" + v + "</th></tr>"; }
-        function ngPie(labels, data, colors) {
-            if (window.ngChart) window.ngChart.destroy();
-            window.ngChart = new Chart("myChart", { type: "pie", data: { labels: labels, datasets: [{ backgroundColor: colors, data: data }] },
-                options: { legend: { display: true }, title: { display: false } } });
+        function ngSet(id, v) { document.getElementById(id).textContent = v; }
+        // two-part .ng-bar (replaces the old Chart.js pie)
+        function ngBar(a, b) {
+            var t = a + b, w = t > 0 ? a / t * 100 : 50;
+            document.getElementById("barA").style.width = w + "%";
+            document.getElementById("barB").style.width = (100 - w) + "%";
         }
 '''
+
+
+# ---------------------------------------------------------------- modern calculator card (.ng-kpi / .ng-big / .ng-bar)
+RESULT_RE = re.compile(r'<!-- savings-deep:result -->.*?<!-- /savings-deep:result -->'
+                       r'|<div class="card-body[^"]*">\s*<div class="(?:p-5|px-5)">\s*<div class="card border-0">\s*<div class="card-body[^"]*">\s*'
+                       r'<table id="myTbl"[^>]*></table>\s*</div>\s*</div>\s*(?:<canvas id="myChart"></canvas>\s*)?</div>\s*</div>', re.S)
+IND = ' ' * 32
+
+
+def kpi(label, kid, col='col-6'):
+    return f'{IND}    <div class="{col}"><div class="ng-kpi"><small>{label}</small><b id="{kid}">–</b></div></div>\n'
+
+
+def result_card(title, big_label, big_id, kpis, bar=None, note=''):
+    """kpis: [(label, id[, col])]; bar: (label A, label B) for the two-part bar filled by ngBar()."""
+    h = (f'<!-- savings-deep:result -->\n{IND[:-4]}<div class="card-body p-4 p-md-5" aria-live="polite">\n'
+         f'{IND}<h2 class="h5 mb-3">{title}</h2>\n'
+         f'{IND}<div class="ng-kpi mb-3"><small>{big_label}</small><span class="ng-big" id="{big_id}">–</span></div>\n'
+         f'{IND}<div class="row g-2 mb-3">\n' + ''.join(kpi(*k) for k in kpis) + f'{IND}</div>\n')
+    if bar:
+        h += (f'{IND}<div class="ng-bar mb-1" aria-hidden="true"><span id="barA" style="background:var(--ng-chart-1)"></span>'
+              f'<span id="barB" style="background:var(--ng-chart-3)"></span></div>\n'
+              f'{IND}<div class="ng-legend small"><span style="background:var(--ng-chart-1)"></span>{bar[0]} &nbsp;'
+              f'<span style="background:var(--ng-chart-3)"></span>{bar[1]}</div>\n')
+    if note:
+        h += f'{IND}{note}\n'
+    return h + f'{IND[:-4]}</div>\n{IND[:-4]}<!-- /savings-deep:result -->'
+
+
+CHART_JS = '    <script src="/assets/vendor/chart-2.5.0.min.js"></script>\n'
+
+
+def modern_card(s, result, labels=()):
+    """Swap the legacy result table + pie for KPI tiles and tidy the input card (same padding as the modern pages).
+    labels: extra (old, new) replacements inside <header>. Idempotent."""
+    s, n = RESULT_RE.subn(lambda m: result, s, count=1)
+    assert n == 1, 'result card not found'
+    s = s.replace(CHART_JS, '')
+    a = s.index('<header'); b = s.index('</header>', a)
+    h = s[a:b]
+    h = re.sub(r'<div class="card-body">(\s*)<div class="(?:px-5 pt-5|p-5)">(\s*<nav aria-label="breadcrumb">)', r'<div class="card-body p-4 p-md-5">\1<div>\2', h, count=1)
+    h = re.sub(r'<h1 class="([^"]*)">', lambda m: '<h1 class="' + ' '.join(c for c in m.group(1).replace('mb-5', 'mb-2').split() if c != 'px-5') + '">', h, count=1)
+    h = re.sub(r'<form class="(?:px-5 lead fs-6|lead fs-6 px-5|px-5|pt-)">', '<form class="ng-calc" onsubmit="return false">', h, count=1)
+    h = h.replace('<div class="card bg-pattern shadow h-100 border-0">', '<div class="card shadow h-100 border-0">')
+    for old, new in labels:
+        if old in h:
+            h = h.replace(old, new, 1)
+        else:
+            assert new in h, ('label not found', old[:70])
+    assert '<form class="ng-calc"' in h and 'card-body p-4 p-md-5' in h
+    return s[:a] + h + s[b:]
 
 # ==================================================================== PPF
 R_PPF, Q_PPF = rate(PPF), quarter(PPF)
@@ -251,9 +303,8 @@ PPF_JS = FMT_JS + '''        function dispInv() { document.getElementById("inv-d
             dispInv(); dispAge();
             var p = +document.getElementById("totinv").value, r = +document.getElementById("ssyroi").value, n = +document.getElementById("dage").value;
             var m = ppfValue(p, r, n), inv = p * n, intr = m - inv;
-            document.getElementById("myTbl").innerHTML = "<tbody>" + ngRow("Total deposited (" + n + " years)", ngInr(inv)) +
-                ngRow("Total interest", ngInr(intr)) + ngRow("Maturity value", ngInr(m)) + "</tbody>";
-            ngPie(["Total Investment", "Total Interest"], [Math.round(inv), Math.round(intr)], ["#03a9f4", "#f50057"]);
+            ngSet("rYrs", n); ngSet("rInv", ngInr(inv)); ngSet("rInt", ngInr(intr)); ngSet("rMat", ngInr(m));
+            ngBar(inv, intr);
         }
         fdCalc();
 '''
@@ -278,6 +329,13 @@ s = s.replace('<strong class="fs-4" id="inv-disp">500</strong>', '<strong class=
 s = re.sub(r'(<strong class="fs-4" title="PPF interest rate [^"]*">)[\d.]+(</strong>)', rf'\g<1>{R_PPF:g}\g<2>', s)
 s = re.sub(r'value="[\d.]+" id="ssyroi"', f'value="{R_PPF:g}" id="ssyroi"', s)
 s = put_js(s, PPF_JS, 'function fdCalc')
+PPF_READOUT = '''<label for="totinv" class="form-label float-end">₹
+                                                    <strong class="fs-4" id="inv-disp">1,50,000</strong>
+                                                </label>'''
+s = modern_card(s, result_card('Your PPF at maturity', 'Maturity value', 'rMat',
+                               [('Total deposited (<span id="rYrs">15</span> years)', 'rInv'), ('Total interest', 'rInt')], bar=('Deposited', 'Interest')),
+                labels=[(PPF_READOUT, PPF_READOUT.replace('<label for=', '<output for=').replace('</label>', '</output>')),
+                        ('>₹150000</span>', '>₹1,50,000</span>')])
 s = put(s, 'a', PPF_A, '    <section class="mt-5" id="intro">')
 s = put(s, 'b', PPF_B, '    <section class="mt-5" id="intro">')
 s = put_faq(s, PPF_FAQ)
@@ -363,10 +421,9 @@ SSY_JS = FMT_JS + '''        function dispInv() { document.getElementById("inv-d
             var b = 0;
             for (var y = 0; y < 21; y++) b = (b + (y < 15 ? p : 0)) * (1 + r / 100);
             var inv = p * 15, intr = b - inv, yr = new Date().getFullYear() + 21;
-            document.getElementById("myTbl").innerHTML = "<tbody>" + ngRow("Total deposited (15 years)", ngInr(inv)) +
-                ngRow("Total interest", ngInr(intr)) + ngRow("Maturity value (21 years)", ngInr(b)) +
-                ngRow("Her age at maturity", (age + 21) + " (around " + yr + ")") + "</tbody>";
-            ngPie(["Total Investment", "Total Interest"], [Math.round(inv), Math.round(intr)], ["#03a9f4", "#f50057"]);
+            ngSet("rInv", ngInr(inv)); ngSet("rInt", ngInr(intr)); ngSet("rMat", ngInr(b));
+            ngSet("rAge", (age + 21) + " (around " + yr + ")");
+            ngBar(inv, intr);
         }
         fdCalc();
 '''
@@ -380,6 +437,11 @@ s = s.replace('id="inv-disp">250</strong>', 'id="inv-disp">24,000</strong>')
 s = fix(s, 'value="0"\n                                            id="dage" onchange="dispAge()">', 'value="0"\n                                            id="dage" oninput="fdCalc()">')
 s = re.sub(r'value="[\d.]+" id="ssyroi"', f'value="{R_SSY:g}" id="ssyroi"', s)
 s = put_js(s, SSY_JS, 'function fdCalc')
+s = modern_card(s, result_card('Your SSY at maturity', 'Maturity value (21 years)', 'rMat',
+                               [('Total deposited (15 years)', 'rInv'), ('Total interest', 'rInt'), ('Her age at maturity', 'rAge', 'col-12')],
+                               bar=('Deposited', 'Interest')),
+                labels=[('<span class="col">250</span>', '<span class="col">₹250</span>'),
+                        ('<span class="text-end col">150000</span>', '<span class="text-end col">₹1,50,000</span>')])
 s = put(s, 'a', SSY_A, '    <section id="intro">')
 s = put(s, 'b', SSY_B, '    <section id="intro">')
 s = s.replace('<p class="lead fs-6">How many years do I need to pay for Sukanya Samriddhi Yojana?</p>', '<p>How many years do I need to pay for Sukanya Samriddhi Yojana?</p>')
@@ -446,9 +508,8 @@ NSC_JS = FMT_JS + '''        function dispInv() { document.getElementById("inv-d
             dispInv();
             var p = +document.getElementById("totinv").value, r = +document.getElementById("ssyroi").value, y = +document.getElementById("dage").value;
             var a = p * Math.pow(1 + r / 100, y), ci = a - p, c80 = p * Math.pow(1 + r / 100, 4) - p;
-            document.getElementById("myTbl").innerHTML = "<tbody>" + ngRow("Total Investment", ngInr(p)) + ngRow("Total Interest", ngInr(ci)) +
-                ngRow("Maturity Value", ngInr(a)) + ngRow("Interest you can add to 80C, years 1-4 (old regime)", ngInr(c80)) + "</tbody>";
-            ngPie(["Total Investment", "Total Interest"], [Math.round(p), Math.round(ci)], ["#03a9f4", "#f50057"]);
+            ngSet("rInv", ngInr(p)); ngSet("rInt", ngInr(ci)); ngSet("rMat", ngInr(a)); ngSet("r80c", ngInr(c80));
+            ngBar(p, ci);
         }
         kvpCalc();
 '''
@@ -468,6 +529,9 @@ s = s.replace('id="inv-disp">10000</strong>', 'id="inv-disp">10,000</strong>')
 s = re.sub(r'value="[\d.]+" id="ssyroi"', f'value="{R_NSC:g}" id="ssyroi"', s)
 s = re.sub(r'(<p class="form-label">Rate of interest : <strong>)[\d.]+%', rf'\g<1>{R_NSC:g}%', s)
 s = put_js(s, NSC_JS, 'function kvpCalc')
+s = modern_card(s, result_card('Your NSC at maturity (5 years)', 'Maturity value', 'rMat',
+                               [('Total investment', 'rInv'), ('Total interest', 'rInt'),
+                                ('Interest you can add to 80C, years 1-4 (old regime)', 'r80c', 'col-12')], bar=('Investment', 'Interest')))
 s = put(s, 'a', NSC_A, '    <section id="intro">')
 s = put(s, 'b', NSC_B, '    <section id="intro">')
 # broken FAQ markup (<p> ... </h3>) and a row without a column
@@ -591,11 +655,10 @@ NPS_JS = FMT_JS + '''        function dispInv() { document.getElementById("inv-d
             var c = 0;
             for (var i = a; i < m; i++) c = (c + p) * (1 + r / 100);
             var annv = Math.round(c * ann / 100), lump = Math.round(c) - annv, pen = Math.round(annv * ar / 100 / 12);
-            var note = c <= 800000 ? "<tr><td colspan='2' class='small text-muted'>A corpus of \\u20b98 lakh or less can be taken in full (private sector, rules from December 2025).</td></tr>" : "";
-            document.getElementById("myTbl").innerHTML = "<tbody>" + ngRow("You invest (" + (m - a) + (m - a == 1 ? " year)" : " years)"), ngInr(p * (m - a))) +
-                ngRow("Corpus at " + m, ngInr(c)) + ngRow("Lumpsum Amount", ngInr(lump)) + ngRow("Annuity Value", ngInr(annv)) +
-                ngRow("Pension / month", ngInr(pen)) + note + "</tbody>";
-            ngPie(["Lumpsum Amount", "Annuity Value"], [lump, annv], ["#f50057", "#03a9f4"]);
+            document.getElementById("rNote").hidden = c > 800000;
+            ngSet("rYrs", (m - a) + (m - a == 1 ? " year" : " years")); ngSet("rInv", ngInr(p * (m - a)));
+            ngSet("rAt", m); ngSet("rMat", ngInr(c)); ngSet("rLump", ngInr(lump)); ngSet("rAnn", ngInr(annv)); ngSet("rPen", ngInr(pen));
+            ngBar(lump, annv);
         }
         npsCalc();
 '''
@@ -624,6 +687,12 @@ s = s.replace('''<label for="arate" class="form-label">Interest on Annuity <stro
                                                         id="arate-disp">{ANN_R}</strong>%</label>''')
 s = s.replace('>Amount of Investment / Year : <strong', '>Amount of Investment / Year : ₹<strong')
 s = put_js(s, NPS_JS, 'function npsCalc')
+s = modern_card(s, result_card('Your NPS estimate', 'Corpus at <span id="rAt">60</span>', 'rMat',
+                               [('You invest (<span id="rYrs">30 years</span>)', 'rInv'), ('Pension / month', 'rPen'),
+                                ('Lumpsum Amount', 'rLump'), ('Annuity Value', 'rAnn')], bar=('Lumpsum', 'Annuity'),
+                               note='<p class="small text-muted mt-3 mb-0" id="rNote" hidden>A corpus of ₹8 lakh or less can be taken in full (private sector, rules from December 2025).</p>'),
+                labels=[('<span class="col">1000</span>', '<span class="col">₹1,000</span>'),
+                        ('<span class="text-end col">144000</span>', '<span class="text-end col">₹1,44,000</span>')])
 s = put(s, 'a', NPS_A, '    <section class="mt-5" id="intro">')
 s = put(s, 'b', NPS_B, '    <section class="mt-5" id="intro">')
 s = put_faq(s, NPS_FAQ)
@@ -709,14 +778,16 @@ JJ_JS = FMT_JS + '''        function dispRate() {
             dispRate(); dispAge();
             var first = +document.getElementById("prmumrate").value, age = +document.getElementById("dage").value, yrs = 55 - age;
             var total = first + 436 * (yrs - 1);
-            document.getElementById("myTbl").innerHTML = "<tbody>" + ngRow("First-year premium", ngInr(first)) + ngRow("Premium every year after that", ngInr(436)) +
-                ngRow("Life cover (death from any cause)", ngInr(200000)) + ngRow("Years of cover until 55 (about)", yrs) +
-                ngRow("Total premium if you renew until 55", ngInr(total)) + "</tbody>";
+            ngSet("rFirst", ngInr(first)); ngSet("rNext", ngInr(436)); ngSet("rCover", ngInr(200000)); ngSet("rYrs", yrs);
+            ngSet("rTotal", ngInr(total));
         }
         pmjjbyCalc();
 '''
 
 s = put_js(s, JJ_JS, 'function pmjjbyCalc')
+s = modern_card(s, result_card('Your PMJJBY cover', 'Life cover (death from any cause)', 'rCover',
+                               [('First-year premium', 'rFirst'), ('Premium every year after that', 'rNext'),
+                                ('Years of cover until 55 (about)', 'rYrs'), ('Total premium if you renew until 55', 'rTotal')]))
 s = s.replace('onchange="dispRate();"', 'onchange="pmjjbyCalc();"')
 s = s.replace('''<input type="range" class="form-range" min="18" max="50" step="1" value="37"
                                             id="dage" onchange="dispAge()">''', '''<input type="range" class="form-range" min="18" max="50" step="1" value="30"
@@ -791,15 +862,17 @@ SB_JS = FMT_JS + '''        function dispAge() { document.getElementById("age-di
         function pmsbyCalc() {
             dispAge();
             var age = +document.getElementById("dage").value, yrs = Math.max(70 - age, 1);
-            document.getElementById("myTbl").innerHTML = "<tbody>" + ngRow("Premium / Year", ngInr(20)) + ngRow("Accidental death or total disability", ngInr(200000)) +
-                ngRow("Partial permanent disability", ngInr(100000)) + ngRow("Years of cover until 70 (about)", yrs) +
-                ngRow("Total premium if you renew until 70", ngInr(20 * yrs)) + "</tbody>";
+            ngSet("rPrem", ngInr(20)); ngSet("rCover", ngInr(200000)); ngSet("rPart", ngInr(100000)); ngSet("rYrs", yrs);
+            ngSet("rTotal", ngInr(20 * yrs));
         }
         pmsbyCalc();
 '''
 
 s = read(SB)
 s = put_js(s, SB_JS, 'function pmsbyCalc')
+s = modern_card(s, result_card('Your PMSBY cover', 'Accidental death or total disability', 'rCover',
+                               [('Premium / Year', 'rPrem'), ('Partial permanent disability', 'rPart'),
+                                ('Years of cover until 70 (about)', 'rYrs'), ('Total premium if you renew until 70', 'rTotal')]))
 s = s.replace('''<input type="range" class="form-range" min="18" max="70" step="1" value="37"
                                                 id="dage" onchange="dispAge()">''', '''<input type="range" class="form-range" min="18" max="70" step="1" value="30"
                                                 id="dage" oninput="pmsbyCalc()">''')

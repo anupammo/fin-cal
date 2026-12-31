@@ -492,8 +492,8 @@
                 <div class="row">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow border-0">
-                            <div class="card-body">
-                                <div class="p-5">
+                            <div class="card-body p-4 p-md-5">
+                                <div>
                                     <nav aria-label="breadcrumb">
                                         <ol class="breadcrumb">
                                             <li class="breadcrumb-item"><a href="./">Home</a></li>
@@ -503,9 +503,9 @@
                                                 Calculator</li>
                                         </ol>
                                     </nav>
-                                    <h1 class="lead fw-bold mb-5 fs-3">Free Pradhan Mantri Suraksha Bima Yojana / PMSBY
+                                    <h1 class="lead fw-bold mb-2 fs-3">Free Pradhan Mantri Suraksha Bima Yojana / PMSBY
                                         Calculator</h1>
-                                    <form class="pt-">
+                                    <form class="ng-calc" onsubmit="return false">
                                         <div class="mb-3">
                                             <label for="dage" class="form-label">Starting Age: <strong class="fs-3"
                                                     id="age-disp">30</strong></label>
@@ -541,15 +541,18 @@
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div>
+                            <!-- savings-deep:result -->
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">Your PMSBY cover</h2>
+                                <div class="ng-kpi mb-3"><small>Accidental death or total disability</small><span class="ng-big" id="rCover">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small>Premium / Year</small><b id="rPrem">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Partial permanent disability</small><b id="rPart">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Years of cover until 70 (about)</small><b id="rYrs">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Total premium if you renew until 70</small><b id="rTotal">–</b></div></div>
                                 </div>
                             </div>
+                            <!-- /savings-deep:result -->
                         </div>
                     </div>
                 </div>
@@ -1106,24 +1109,23 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
         /* savings-deep:js */
         function ngInr(x) { return '\u20b9' + Math.round(x).toLocaleString('en-IN'); }
-        function ngRow(k, v) { return "<tr><td>" + k + "</td><th class='text-end'>" + v + "</th></tr>"; }
-        function ngPie(labels, data, colors) {
-            if (window.ngChart) window.ngChart.destroy();
-            window.ngChart = new Chart("myChart", { type: "pie", data: { labels: labels, datasets: [{ backgroundColor: colors, data: data }] },
-                options: { legend: { display: true }, title: { display: false } } });
+        function ngSet(id, v) { document.getElementById(id).textContent = v; }
+        // two-part .ng-bar (replaces the old Chart.js pie)
+        function ngBar(a, b) {
+            var t = a + b, w = t > 0 ? a / t * 100 : 50;
+            document.getElementById("barA").style.width = w + "%";
+            document.getElementById("barB").style.width = (100 - w) + "%";
         }
         function dispAge() { document.getElementById("age-disp").innerHTML = document.getElementById("dage").value; }
         // ₹20 every year; cover can be renewed until 70.
         function pmsbyCalc() {
             dispAge();
             var age = +document.getElementById("dage").value, yrs = Math.max(70 - age, 1);
-            document.getElementById("myTbl").innerHTML = "<tbody>" + ngRow("Premium / Year", ngInr(20)) + ngRow("Accidental death or total disability", ngInr(200000)) +
-                ngRow("Partial permanent disability", ngInr(100000)) + ngRow("Years of cover until 70 (about)", yrs) +
-                ngRow("Total premium if you renew until 70", ngInr(20 * yrs)) + "</tbody>";
+            ngSet("rPrem", ngInr(20)); ngSet("rCover", ngInr(200000)); ngSet("rPart", ngInr(100000)); ngSet("rYrs", yrs);
+            ngSet("rTotal", ngInr(20 * yrs));
         }
         pmsbyCalc();
         /* /savings-deep:js */

@@ -201,8 +201,8 @@
                 <div class="row">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
+                            <div class="card-body p-4 p-md-5">
+                                <div>
                                     <nav aria-label="breadcrumb">
                                         <ol class="breadcrumb">
                                             <li class="breadcrumb-item"><a href="./">Home</a></li>
@@ -212,18 +212,18 @@
                                         </ol>
                                     </nav>
                                 </div>
-                                <h1 class="px-5 mb-5 lead fw-bold fs-3">Free Sukanya Samriddhi Yojana / SSY Calculator
+                                <h1 class="mb-2 lead fw-bold fs-3">Free Sukanya Samriddhi Yojana / SSY Calculator
                                     by Nivesguru</h1>
 <p class="ng-ratecheck small text-muted mb-3 mx-auto" style="max-width:48rem">Current rate: <b>8.2% a year</b> for October–December 2026. Last checked 13 December 2026 against the Ministry of Finance notification · Source: <a href="https://www.nsiindia.gov.in/" rel="noopener" target="_blank">National Savings Institute</a> · Next review 1 January 2027.</p>
-                                <form class="px-5">
+                                <form class="ng-calc" onsubmit="return false">
                                     <div class="mb-3">
                                         <label for="totinv" class="form-label">Amount of Investment / Year : <strong
                                                 id="inv-disp">24,000</strong></label>
                                         <input type="range" class="form-range" min="250" max="150000" step="250"
                                             value="24000" id="totinv" oninput="fdCalc()">
                                         <div class="row">
-                                            <span class="col">250</span>
-                                            <span class="text-end col">150000</span>
+                                            <span class="col">₹250</span>
+                                            <span class="text-end col">₹1,50,000</span>
                                         </div>
                                     </div>
                                     <div class="mb-3">
@@ -251,16 +251,19 @@
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="p-5">
-                                    <div class="card border-0">
-                                        <div class="card-body">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div>
-                                    <canvas id="myChart"></canvas>
+                            <!-- savings-deep:result -->
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">Your SSY at maturity</h2>
+                                <div class="ng-kpi mb-3"><small>Maturity value (21 years)</small><span class="ng-big" id="rMat">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small>Total deposited (15 years)</small><b id="rInv">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Total interest</small><b id="rInt">–</b></div></div>
+                                    <div class="col-12"><div class="ng-kpi"><small>Her age at maturity</small><b id="rAge">–</b></div></div>
                                 </div>
+                                <div class="ng-bar mb-1" aria-hidden="true"><span id="barA" style="background:var(--ng-chart-1)"></span><span id="barB" style="background:var(--ng-chart-3)"></span></div>
+                                <div class="ng-legend small"><span style="background:var(--ng-chart-1)"></span>Deposited &nbsp;<span style="background:var(--ng-chart-3)"></span>Interest</div>
                             </div>
+                            <!-- /savings-deep:result -->
                         </div>
                     </div>
                 </div>
@@ -891,15 +894,15 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
         /* savings-deep:js */
         function ngInr(x) { return '\u20b9' + Math.round(x).toLocaleString('en-IN'); }
-        function ngRow(k, v) { return "<tr><td>" + k + "</td><th class='text-end'>" + v + "</th></tr>"; }
-        function ngPie(labels, data, colors) {
-            if (window.ngChart) window.ngChart.destroy();
-            window.ngChart = new Chart("myChart", { type: "pie", data: { labels: labels, datasets: [{ backgroundColor: colors, data: data }] },
-                options: { legend: { display: true }, title: { display: false } } });
+        function ngSet(id, v) { document.getElementById(id).textContent = v; }
+        // two-part .ng-bar (replaces the old Chart.js pie)
+        function ngBar(a, b) {
+            var t = a + b, w = t > 0 ? a / t * 100 : 50;
+            document.getElementById("barA").style.width = w + "%";
+            document.getElementById("barB").style.width = (100 - w) + "%";
         }
         function dispInv() { document.getElementById("inv-disp").innerHTML = (+document.getElementById("totinv").value).toLocaleString('en-IN'); }
         function dispAge() { document.getElementById("age-disp").innerHTML = document.getElementById("dage").value; }
@@ -910,10 +913,9 @@
             var b = 0;
             for (var y = 0; y < 21; y++) b = (b + (y < 15 ? p : 0)) * (1 + r / 100);
             var inv = p * 15, intr = b - inv, yr = new Date().getFullYear() + 21;
-            document.getElementById("myTbl").innerHTML = "<tbody>" + ngRow("Total deposited (15 years)", ngInr(inv)) +
-                ngRow("Total interest", ngInr(intr)) + ngRow("Maturity value (21 years)", ngInr(b)) +
-                ngRow("Her age at maturity", (age + 21) + " (around " + yr + ")") + "</tbody>";
-            ngPie(["Total Investment", "Total Interest"], [Math.round(inv), Math.round(intr)], ["#03a9f4", "#f50057"]);
+            ngSet("rInv", ngInr(inv)); ngSet("rInt", ngInr(intr)); ngSet("rMat", ngInr(b));
+            ngSet("rAge", (age + 21) + " (around " + yr + ")");
+            ngBar(inv, intr);
         }
         fdCalc();
         /* /savings-deep:js */

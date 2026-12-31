@@ -213,8 +213,8 @@
                 <div class="row">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
+                            <div class="card-body p-4 p-md-5">
+                                <div>
                                     <nav aria-label="breadcrumb">
                                         <ol class="breadcrumb">
                                             <li class="breadcrumb-item"><a href="./">Home</a></li>
@@ -224,9 +224,9 @@
                                         </ol>
                                     </nav>
                                 </div>
-                                <h1 class="lead fw-bold px-5 mb-5 fs-3">Pradhan Mantri Jeevan Jyoti Bima Yojana | PMJJBY
+                                <h1 class="lead fw-bold mb-2 fs-3">Pradhan Mantri Jeevan Jyoti Bima Yojana | PMJJBY
                                     Calculator</h1>
-                                <form class="lead fs-6 px-5">
+                                <form class="ng-calc" onsubmit="return false">
                                     <div class="row">
                                         <div class="col">
                                             <div class="mb-3">
@@ -289,15 +289,18 @@
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div>
+                            <!-- savings-deep:result -->
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">Your PMJJBY cover</h2>
+                                <div class="ng-kpi mb-3"><small>Life cover (death from any cause)</small><span class="ng-big" id="rCover">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small>First-year premium</small><b id="rFirst">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Premium every year after that</small><b id="rNext">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Years of cover until 55 (about)</small><b id="rYrs">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Total premium if you renew until 55</small><b id="rTotal">–</b></div></div>
                                 </div>
                             </div>
+                            <!-- /savings-deep:result -->
                         </div>
                         <!-- <div class="p-5">
                             <lottie-player src="https://assets4.lottiefiles.com/packages/lf20_06a6pf9i.json"
@@ -934,15 +937,15 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
         /* savings-deep:js */
         function ngInr(x) { return '\u20b9' + Math.round(x).toLocaleString('en-IN'); }
-        function ngRow(k, v) { return "<tr><td>" + k + "</td><th class='text-end'>" + v + "</th></tr>"; }
-        function ngPie(labels, data, colors) {
-            if (window.ngChart) window.ngChart.destroy();
-            window.ngChart = new Chart("myChart", { type: "pie", data: { labels: labels, datasets: [{ backgroundColor: colors, data: data }] },
-                options: { legend: { display: true }, title: { display: false } } });
+        function ngSet(id, v) { document.getElementById(id).textContent = v; }
+        // two-part .ng-bar (replaces the old Chart.js pie)
+        function ngBar(a, b) {
+            var t = a + b, w = t > 0 ? a / t * 100 : 50;
+            document.getElementById("barA").style.width = w + "%";
+            document.getElementById("barB").style.width = (100 - w) + "%";
         }
         function dispRate() {
             var v = document.getElementById("mnths").value;
@@ -955,9 +958,8 @@
             dispRate(); dispAge();
             var first = +document.getElementById("prmumrate").value, age = +document.getElementById("dage").value, yrs = 55 - age;
             var total = first + 436 * (yrs - 1);
-            document.getElementById("myTbl").innerHTML = "<tbody>" + ngRow("First-year premium", ngInr(first)) + ngRow("Premium every year after that", ngInr(436)) +
-                ngRow("Life cover (death from any cause)", ngInr(200000)) + ngRow("Years of cover until 55 (about)", yrs) +
-                ngRow("Total premium if you renew until 55", ngInr(total)) + "</tbody>";
+            ngSet("rFirst", ngInr(first)); ngSet("rNext", ngInr(436)); ngSet("rCover", ngInr(200000)); ngSet("rYrs", yrs);
+            ngSet("rTotal", ngInr(total));
         }
         pmjjbyCalc();
         /* /savings-deep:js */

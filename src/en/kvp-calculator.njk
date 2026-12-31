@@ -201,8 +201,8 @@
                 <div class="row">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
+                            <div class="card-body p-4 p-md-5">
+                                <div>
                                     <nav aria-label="breadcrumb">
                                         <ol class="breadcrumb">
                                             <li class="breadcrumb-item"><a href="./">Home</a></li>
@@ -211,36 +211,36 @@
                                         </ol>
                                     </nav>
                                 </div>
-                                <h1 class="lead fw-bold fs-3 mb-5 px-5">KVP Calculator - Kisan Vikas Patra free web app
+                                <h1 class="lead fw-bold fs-3 mb-2">KVP Calculator - Kisan Vikas Patra free web app
                                     by Nivesguru</h1>
 <p class="ng-ratecheck small text-muted mb-3 mx-auto" style="max-width:48rem">Current rate: <b>7.5% a year (money doubles in 115 months)</b> for October–December 2026. Last checked 13 December 2026 against the Ministry of Finance notification · Source: <a href="https://www.nsiindia.gov.in/" rel="noopener" target="_blank">National Savings Institute</a> · Next review 1 January 2027.</p>
-                                <form class="px-5 lead fs-6">
+                                <form class="ng-calc" onsubmit="return false">
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label class="form-label">Amount of Investment </label>
+                                                <label for="totinv" class="form-label">Amount of Investment </label>
                                             </div>
                                             <div class="col">
-                                                <label for="totinv" class="form-label float-end">
-                                                    ₹<strong class="fs-4" id="inv-disp">10000</strong>
-                                                </label>
+                                                <output for="totinv" class="form-label float-end">
+                                                    ₹<strong class="fs-4" id="inv-disp">10,000</strong>
+                                                </output>
                                             </div>
                                         </div>
                                         <input type="range" class="form-range" min="1000" max="50000" step="1000"
-                                            value="10000" id="totinv" onchange="dispInv()">
+                                            value="10000" id="totinv" oninput="kvpCalc()">
                                         <div class="row">
-                                            <span class="col">₹1000</span>
-                                            <span class="text-end col">₹50000</span>
+                                            <span class="col">₹1,000</span>
+                                            <span class="text-end col">₹50,000</span>
                                         </div>
                                     </div>
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label class="form-label">Interest Rate </label>
+                                                <span class="form-label d-inline-block">Interest Rate </span>
                                             </div>
                                             <div class="col">
-                                                <label class="form-label float-end"><strong
-                                                        class="fs-4">7.5</strong>%</label>
+                                                <span class="form-label float-end"><strong
+                                                        class="fs-4">7.5</strong>%</span>
                                             </div>
                                         </div>
                                         <input type="hidden" class="form-control" id="ssyroi" value="7.5">
@@ -248,12 +248,12 @@
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label class="form-label">Tenure </label>
+                                                <span class="form-label d-inline-block">Tenure </span>
                                             </div>
                                             <div class="col">
-                                                <label class="form-label float-end">
+                                                <span class="form-label float-end">
                                                     <strong class="fs-4" id="age-disp">115</strong> months
-                                                </label>
+                                                </span>
                                             </div>
                                         </div>
                                         <input type="hidden" class="form-control" id="dage" value="9.5833">
@@ -268,15 +268,15 @@
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body pb-0">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div>
-                                    <canvas id="myChart"></canvas>
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">Your KVP at maturity</h2>
+                                <div class="ng-kpi mb-3"><small>Maturity value</small><span class="ng-big" id="rMat">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small>Total investment</small><b id="rInv">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Total interest</small><b id="rInt">–</b></div></div>
                                 </div>
+                                <div class="ng-bar mb-1" aria-hidden="true"><span id="barA" style="background:var(--ng-chart-1)"></span><span id="barB" style="background:var(--ng-chart-3)"></span></div>
+                                <div class="ng-legend small"><span style="background:var(--ng-chart-1)"></span>Investment &nbsp;<span style="background:var(--ng-chart-3)"></span>Interest</div>
                             </div>
                         </div>
                     </div>
@@ -1070,11 +1070,11 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
+        function ngInr(x) { return '\u20b9' + Math.round(x).toLocaleString('en-IN'); }
         function dispInv() {
             let invdisp = document.getElementById("totinv").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
+            document.getElementById("inv-disp").innerHTML = (+invdisp).toLocaleString('en-IN');
         }
 
         function dispAge() {
@@ -1083,58 +1083,18 @@
         }
 
         function kvpCalc() {
-
+            dispInv();
             let p = parseInt(document.getElementById("totinv").value);
-            let r = parseFloat(document.getElementById("ssyroi").value).toFixed(2);
-            let y = parseFloat(document.getElementById("dage").value).toFixed(2);
-
             let a = 2 * p; // KVP pays exactly double the deposit at maturity
             let ci = parseInt(a - p);
-
-            let date = new Date().getFullYear();
-            let mdate = (parseInt(date) + parseInt(y))
-            // document.getElementById("invfrom").innerHTML = date;
-            // document.getElementById("invto").innerHTML = (date);
-            // document.getElementById("myear").innerHTML = (mdate);
-            // document.getElementById("totalInvestment").innerHTML = p;
-            // document.getElementById("totalInterest").innerHTML = p;
-            // document.getElementById("maturityValue").innerHTML = parseFloat(p * 2).toFixed(0);
-
-            // console.log("Maturity value : " + parseFloat(totali).toFixed(0));
-            // console.log(date);
-            // console.log(p, r, y, ci, a, (date + y));
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + p + "</td></tr><tr><td>Total Interest</td><th class='text-end'>" + ci + "</td</tr><tr><td>Maturity Value</td><th class='text-end'>" + a + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [p, ci];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
-
+            document.getElementById("rInv").textContent = ngInr(p);
+            document.getElementById("rInt").textContent = ngInr(ci);
+            document.getElementById("rMat").textContent = ngInr(a);
+            // two-part bar (was a Chart.js pie)
+            document.getElementById("barA").style.width = (p / a * 100) + "%";
+            document.getElementById("barB").style.width = (ci / a * 100) + "%";
         }
+        kvpCalc();
     </script>
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>

@@ -496,8 +496,8 @@
                 <div class="row">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow mb-3 h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
+                            <div class="card-body p-4 p-md-5">
+                                <div>
                                     <nav aria-label="breadcrumb">
                                         <ol class="breadcrumb">
                                             <li class="breadcrumb-item"><a href="./">Home </a></li>
@@ -506,27 +506,27 @@
                                         </ol>
                                     </nav>
                                 </div>
-                                <h1 class="lead fw-bold px-5 mb-5 fs-3">APY Calculator online for Atal Pension Yojana by
+                                <h1 class="lead fw-bold mb-2 fs-3">APY Calculator online for Atal Pension Yojana by
                                     Nivesguru</h1>
-                                <form class="px-5 lead fs-6">
+                                <form class="ng-calc" onsubmit="return false">
                                     <div class="row">
                                         <div class="col">
                                             <label for="totinv" class="form-label">Pension/month</label>
                                         </div>
                                         <div class="col">
-                                            <label for="totinv" class="form-label float-end">₹
-                                                <strong class="fs-4" id="inv-disp">1000</strong>
-                                            </label>
+                                            <output for="totinv" class="form-label float-end">₹
+                                                <strong class="fs-4" id="inv-disp">1,000</strong>
+                                            </output>
                                         </div>
                                     </div>
                                     <div class="row">
                                         <div class="col">
                                             <div class="mb-3">
                                                 <input type="range" class="form-range" min="1000" max="5000" step="1000"
-                                                    value="1000" id="totinv" onchange="dispInv()">
+                                                    value="1000" id="totinv" oninput="npsCalc()">
                                                 <div class="row">
-                                                    <span class="col">₹1000</span>
-                                                    <span class="text-end col">₹5000</span>
+                                                    <span class="col">₹1,000</span>
+                                                    <span class="text-end col">₹5,000</span>
                                                 </div>
                                             </div>
                                         </div>
@@ -536,26 +536,22 @@
                                             <label for="dage" class="form-label">Starting Age </label>
                                         </div>
                                         <div class="col">
-                                            <label for="dage" class="form-label float-end">
+                                            <output for="dage" class="form-label float-end">
                                                 <strong class="fs-4" id="age-disp">37</strong>
-                                            </label>
+                                            </output>
                                         </div>
                                     </div>
                                     <div class="row">
                                         <div class="col">
                                             <div class="mb-3">
                                                 <input type="range" class="form-range" min="18" max="40" step="1"
-                                                    value="37" id="dage" onchange="dispAge()">
+                                                    value="37" id="dage" oninput="npsCalc()">
                                                 <div class="row">
                                                     <span class="col">18</span>
                                                     <span class="text-end col">40</span>
                                                 </div>
                                             </div>
                                         </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <label class="form-label">Monthly investment : ₹<strong
-                                                id="pminv"></strong></label>
                                     </div>
                                     <div class="my-4">
                                         <button type="button" onclick="npsCalc();"
@@ -566,21 +562,17 @@
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
-                        <div class="card bg-pattern shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div>
-                                    <canvas id="myChart"></canvas>
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">Your Atal Pension Yojana plan</h2>
+                                <div class="ng-kpi mb-3"><small>Monthly contribution</small><span class="ng-big" id="pminv">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small>Pension / month</small><b id="rPen">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Years you pay (until 60)</small><b id="rYrs">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Total you pay until 60</small><b id="rTotal">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Corpus returned to nominee</small><b id="rCorpus">–</b></div></div>
                                 </div>
                             </div>
-                        </div>
-                        <div class="p-5">
-                            <lottie-player src="https://assets4.lottiefiles.com/packages/lf20_06a6pf9i.json"
-                                background="transparent" speed="1" class="img-fluid" loop autoplay></lottie-player>
                         </div>
                     </div>
                 </div>
@@ -1849,11 +1841,11 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
+        function ngInr(x) { return '\u20b9' + Math.round(x).toLocaleString('en-IN'); }
         function dispInv() {
             let invdisp = document.getElementById("totinv").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
+            document.getElementById("inv-disp").innerHTML = (+invdisp).toLocaleString('en-IN');
         }
 
         function dispAge() {
@@ -1862,6 +1854,7 @@
         }
 
         function npsCalc() {
+            dispInv(); dispAge();
             let invdisp = document.getElementById("totinv").value;
             let age = document.getElementById("dage").value;
             let invpm = 0;
@@ -2116,41 +2109,14 @@
                     invpm = 0;
                 }
             }
-            document.getElementById("pminv").innerHTML = invpm;
-            // document.getElementById("dpstpm").innerHTML = invpm;
-            // document.getElementById("pnsnval").innerHTML = invdisp;
-            // console.log(aged);
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Investment / month</td><th class='text-end'>" + invpm + "</td></tr><tr><td>Pension / month</td><th class='text-end'>" + invdisp + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [invpm, invdisp];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
+            document.getElementById("pminv").innerHTML = ngInr(invpm);
+            // Contributions run until 60; the corpus returned to the nominee is ₹1.7 lakh per ₹1,000 of pension (Government chart).
+            document.getElementById("rPen").textContent = ngInr(invdisp);
+            document.getElementById("rYrs").textContent = 60 - age;
+            document.getElementById("rTotal").textContent = ngInr(invpm * 12 * (60 - age));
+            document.getElementById("rCorpus").textContent = ngInr(invdisp * 170);
         }
+        npsCalc();
     </script>
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>
