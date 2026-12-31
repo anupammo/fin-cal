@@ -251,7 +251,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · ब्याज की दर आप ख़ुद डालें; हिसाब औसत बैलेंस पर
                             </div>
@@ -277,8 +277,8 @@
         }
         function inr(v) { return NG.inr(Math.round(v)); }
         function calc() {
-            var P = NG.val('amt'), y = P * NG.val('rate') / 100, f = P * (Math.pow(1 + NG.val('fd') / 400, 4) - 1);
-            NG.setText('yr', inr(y)); NG.setText('q', inr(y / 4)); NG.setText('fdv', inr(f));
+            var P = NG.val('amt'), y = P * (Math.pow(1 + NG.val('rate') / 400, 4) - 1), f = P * (Math.pow(1 + NG.val('fd') / 400, 4) - 1);
+            NG.setText('yr', inr(y)); NG.setText('q', inr(P * NG.val('rate') / 400)); NG.setText('fdv', inr(f));
             NG.setText('diff', f > y ? T.diff.replace('{d}', inr(f - y)) : ''); NG.setText('tax', T.tax1);
         }
         Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
@@ -298,7 +298,7 @@
                     <p>अपने बैंक बचत खाते में हर दिन के आख़िरी बैलेंस पर ब्याज गिना जाता है, और आम तौर पर हर तिमाही खाते में जमा होता है। यानी महीने के बीच में भी पैसा ज़्यादा दिन खाते में रहे तो उसका ब्याज बनता है।</p>
                     <h2>बचत खाता बनाम FD — एक नज़र में</h2>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>₹1 लाख, 1 साल</th><th class="text-end">दर</th><th class="text-end">साल का ब्याज</th></tr></thead><tbody><tr><td>बचत खाते में पड़ा रहे</td><td class="text-end">2.7%</td><td class="text-end">₹2,700</td></tr><tr><td>1 साल की FD में</td><td class="text-end">6.5%</td><td class="text-end">₹6,660</td></tr></tbody></table></div>
+                        <thead><tr><th>₹1 लाख, 1 साल</th><th class="text-end">दर</th><th class="text-end">साल का ब्याज</th></tr></thead><tbody><tr><td>बचत खाते में पड़ा रहे</td><td class="text-end">2.7%</td><td class="text-end">₹2,727</td></tr><tr><td>1 साल की FD में</td><td class="text-end">6.5%</td><td class="text-end">₹6,660</td></tr></tbody></table></div>
                     <p>फ़र्क़ लगभग ₹4,000 का है — और 5 लाख पड़े हों तो ₹20,000 सालाना। बचत खाते में सिर्फ़ उतना रखें जितना महीने के ख़र्च और इमरजेंसी के लिए तुरंत चाहिए; बाक़ी FD, RD या स्वीप-इन में।</p>
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
                         <div class="card-body"><p class="fw-semibold mb-1">स्वीप-इन (ऑटो-स्वीप) सुविधा</p><div class="mb-0">बहुत से बैंकों में यह सुविधा है: खाते में एक सीमा (जैसे ₹25,000) से ऊपर का पैसा अपने-आप FD में चला जाता है, और ज़रूरत पड़ने पर वापस खाते में आ जाता है। इससे पैसा हाथ में भी रहता है और FD जितना ब्याज भी मिलता है। अपने बैंक की शाखा या ऐप में "Auto Sweep" या "Flexi Deposit" के बारे में पूछें।</div></div>
@@ -316,6 +316,19 @@
                         <li>KYC समय पर अपडेट रखें, वरना खाते में लेन-देन रुक सकता है।</li>
                         <li>बैंक कभी फ़ोन, SMS या लिंक पर OTP, PIN या पासवर्ड नहीं माँगता — ऐसे किसी कॉल पर कुछ न बताएँ।</li>
                     </ul>
+<!-- interest-hibn:a -->
+                    <h2>बचत खाते पर एक साल का ब्याज (उदाहरण की दरें)</h2>
+                    <p>पूरे साल बैलेंस एक-सा रहे और ब्याज हर तिमाही खाते में जुड़े — ऊपर के कैलकुलेटर का यही तरीक़ा है।</p>
+                    <div class="table-responsive"><table class="table table-bordered table-sm align-middle mb-1"><thead><tr><th scope="col">बैलेंस</th><th scope="col" class="text-end">2.5% पर</th><th scope="col" class="text-end">3% पर</th><th scope="col" class="text-end">4% पर</th></tr></thead><tbody><tr><th scope="row">₹25,000</th><td class="text-end">₹631</td><td class="text-end">₹758</td><td class="text-end">₹1,015</td></tr><tr><th scope="row">₹50,000</th><td class="text-end">₹1,262</td><td class="text-end">₹1,517</td><td class="text-end">₹2,030</td></tr><tr><th scope="row">₹1 लाख</th><td class="text-end">₹2,524</td><td class="text-end">₹3,034</td><td class="text-end">₹4,060</td></tr><tr><th scope="row">₹2 लाख</th><td class="text-end">₹5,047</td><td class="text-end">₹6,068</td><td class="text-end">₹8,121</td></tr><tr><th scope="row">₹5 लाख</th><td class="text-end">₹12,618</td><td class="text-end">₹15,170</td><td class="text-end">₹20,302</td></tr><tr><th scope="row">₹10 लाख</th><td class="text-end">₹25,235</td><td class="text-end">₹30,339</td><td class="text-end">₹40,604</td></tr></tbody></table></div>
+                    <p class="small text-muted">साल का ब्याज = बैलेंस × ((1 + दर ÷ 400)<sup>4</sup> − 1)। जाँच के लिए कैलकुलेटर में ₹1 लाख और 3% डालें: ₹3,034 दिखेगा। बैंक हर दिन के आख़िरी बैलेंस पर ब्याज गिनते हैं, इसलिए ऊपर-नीचे होते बैलेंस पर औसत बैलेंस के हिसाब से ब्याज बनता है। <b>ये सिर्फ़ उदाहरण की दरें हैं</b> — किसी बैंक की आज की दर नहीं। अपने बैंक की दर कैलकुलेटर में डालें।</p>
+                    <h2>टैक्स: 80TTA की ₹10,000 सीमा कितने बैलेंस पर पूरी होती है</h2>
+                    <ul><li><b>पुरानी व्यवस्था, 60 से कम:</b> धारा 80TTA में बचत खाते के ब्याज पर साल में ₹10,000 तक छूट।</li><li><b>पुरानी व्यवस्था, 60 और ऊपर:</b> 80TTA की जगह 80TTB — बचत, FD और RD के ब्याज पर मिलाकर ₹50,000 तक।</li><li><b>नई व्यवस्था:</b> इनमें से कोई छूट नहीं; पूरा ब्याज स्लैब से टैक्स होता है।</li><li>बचत खाते के ब्याज पर बैंक TDS नहीं काटता, फिर भी यह टैक्सेबल आय है — रिटर्न में "अन्य स्रोतों से आय" में दिखाएँ।</li></ul>
+                    <p>एक-से बैलेंस पर साल का ब्याज ₹10,000 तक पहुँचता है: 2.5% पर लगभग ₹3,96,000, 3% पर लगभग ₹3,30,000, 4% पर लगभग ₹2,46,000। एक दिन में ₹50,000 से ज़्यादा नक़द जमा करने पर PAN देना ज़रूरी है।</p>
+                    <p>बैंक में जमा पैसा DICGC (RBI की सहायक संस्था) के बीमे में है: <b>हर बैंक में हर जमाकर्ता के ₹5 लाख तक</b>, मूल और ब्याज मिलाकर। इससे ज़्यादा बचत हो तो उसे अलग-अलग बैंकों में बाँटें।</p>
+                    <h2>नतीजा कैसे पढ़ें</h2>
+                    <ul><li><b>साल भर में ब्याज:</b> हर तिमाही जुड़ा ब्याज अगली तिमाही में ख़ुद भी ब्याज कमाता है, यह जोड़कर।</li><li><b>हर तिमाही जुड़ेगा:</b> पहली तिमाही में खाते में आने वाला ब्याज (बैलेंस × दर ÷ 400)।</li><li><b>FD में रखते तो साल में:</b> वही पैसा 1 साल की FD में, आपकी डाली FD दर पर। जो पैसा 3–6 महीने के ख़र्च से ज़्यादा है, उसके लिए यही फ़र्क़ देखें।</li></ul>
+                    <p><b>और हिसाब लगाएँ:</b> <a href="/hi/bank-savings-interest-calculator">बैंक बचत खाता ब्याज कैलकुलेटर (11 बैंक)</a> · <a href="/hi/sbi-sb-calculator">SBI बचत खाता कैलकुलेटर</a> · <a href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a> · <a href="/hi/rd-calculator">RD कैलकुलेटर</a> · <a href="/hi/post-office-monthly-income-scheme-mis-calculator">पोस्ट ऑफ़िस MIS कैलकुलेटर</a> · <a href="/hi/bank-deposit-calculators">सभी बैंक और जमा कैलकुलेटर</a></p>
+<!-- /interest-hibn:a -->
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
                     <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a><a class="ng-chip" href="/hi/rd-calculator">RD कैलकुलेटर</a><a class="ng-chip" href="/hi/post-office-time-deposit-td-calculator">पोस्ट ऑफ़िस TD कैलकुलेटर</a><a class="ng-chip" href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a><a class="ng-chip" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></div>
 
@@ -325,11 +338,21 @@
                     <h3>बचत खाते का ब्याज कब जमा होता है?</h3>
                     <p>ब्याज रोज़ के बैलेंस पर गिना जाता है और आम तौर पर हर तिमाही खाते में जमा होता है। पासबुक या स्टेटमेंट में "Int. Pd" या "Interest Credit" लिखा दिखता है।</p>
                     <h3>₹1 लाख बचत खाते में रखें तो साल में कितना ब्याज?</h3>
-                    <p>2.7% पर लगभग ₹2,700। वही पैसा 6.5% की 1 साल की FD में हो तो लगभग ₹6,660।</p>
+                    <p>2.7% पर लगभग ₹2,727। वही पैसा 6.5% की 1 साल की FD में हो तो लगभग ₹6,660।</p>
                     <h3>क्या बचत खाते के ब्याज पर टैक्स लगता है?</h3>
                     <p>हाँ, पर पुरानी व्यवस्था में 80TTA के तहत ₹10,000 तक छूट है (वरिष्ठ नागरिकों को 80TTB में ₹50,000)। इससे ज़्यादा ब्याज आपके स्लैब से टैक्स होता है।</p>
                     <h3>बचत खाते में कितना पैसा रखना ठीक है?</h3>
                     <p>1–2 महीने का ख़र्च और 3–6 महीने का इमरजेंसी फ़ंड — इमरजेंसी वाला हिस्सा स्वीप-इन FD में रखें तो ब्याज भी ज़्यादा मिलेगा।</p>
+<!-- interest-hibn:faq -->
+                    <h3>बचत खाते का ब्याज कैसे गिना जाता है?</h3>
+                    <p>हर दिन का आख़िरी बैलेंस × दर ÷ 365, पूरी तिमाही का जोड़कर, हर तिमाही खाते में जमा होता है। ज़्यादा बैलेंस और ज़्यादा दिन खाते में रहा पैसा, दोनों से ब्याज बढ़ता है।</p>
+                    <h3>क्या बचत खाते के ब्याज पर TDS कटता है?</h3>
+                    <p>नहीं। बैंक बचत खाते के ब्याज पर TDS नहीं काटते, पर यह टैक्सेबल है। रिटर्न भरते समय इसे अपनी आय में जोड़ें।</p>
+                    <h3>कितने बैलेंस पर 80TTA की ₹10,000 की सीमा पूरी हो जाती है?</h3>
+                    <p>एक-सा बैलेंस हो तो 2.5% पर लगभग ₹3,96,000 और 3% पर लगभग ₹3,30,000। इससे ऊपर का ब्याज पुरानी व्यवस्था में भी स्लैब से टैक्स होता है।</p>
+                    <h3>क्या नई टैक्स व्यवस्था में बचत खाते के ब्याज पर कोई छूट है?</h3>
+                    <p>नहीं। 80TTA (₹10,000) और 80TTB (60+ के लिए ₹50,000) सिर्फ़ पुरानी व्यवस्था में हैं। नई व्यवस्था में पूरा ब्याज आपकी आय में जुड़कर टैक्स होता है।</p>
+<!-- /interest-hibn:faq -->
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>
