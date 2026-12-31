@@ -58,6 +58,7 @@
         ['অ্যাডভান্স ট্যাক্স ক্যালকুলেটর (বাংলা)', 'bn/advance-tax-calculator', 'Tax', 'advance tax bengali bangla'],
         ['इनकम टैक्स कैलकुलेटर (हिंदी)', 'hi/income-tax-calculator', 'Tax', 'income tax hindi aaykar'],
         ['80C टैक्स बचत प्लानर (हिंदी)', 'hi/80c-tax-saving-calculator', 'Tax', '80c hindi tax saving'],
+        ['80C কর সাশ্রয় প্ল্যানার (বাংলা)', 'bn/80c-tax-saving-calculator', 'Tax', '80c bengali bangla tax saving'],
         ['In-Hand Salary Calculator', 'salary-calculator', 'Salary', 'ctc take home net pay'],
         ['GST Calculator', 'gst-calculator', 'Tax', 'gst 2.0 cgst sgst igst'],
         ['HRA Calculator', 'hra-calculator', 'Salary', 'house rent allowance exemption'],
@@ -311,6 +312,105 @@
         }
     }
 
+    /* ---------- Install the app (PWA) ----------
+     * Chrome/Edge/Samsung: catch beforeinstallprompt and offer our own button + card.
+     * iPhone/iPad Safari, Firefox and in-app browsers (no prompt API): the card shows short steps instead.
+     * Shown once the visitor has engaged (2nd page or 25 s), never when already installed,
+     * and not again for 21 days after "Not now". */
+    var NGI = {
+        en: { t: 'Install the Nivesguru app', d: 'Free · works offline · opens from your home screen, no app store needed.', go: 'Install', no: 'Not now', btn: 'Install app', how: 'How to install',
+              ios: 'Tap the <b>Share</b> button <span aria-hidden="true">⎋</span> at the bottom of Safari, then <b>Add to Home Screen</b>.',
+              inapp: 'You are inside another app\'s browser. Tap <b>⋮</b> or <b>…</b> and choose <b>Open in Chrome</b> (or your browser), then install from there.',
+              other: 'Open your browser menu <b>⋮</b> and choose <b>Install app</b> or <b>Add to Home screen</b>.', done: 'Installed. Find Nivesguru on your home screen.' },
+        hi: { t: 'Nivesguru ऐप इंस्टॉल करें', d: 'मुफ़्त · ऑफ़लाइन भी चलता है · होम स्क्रीन से खुलता है, ऐप स्टोर की ज़रूरत नहीं।', go: 'इंस्टॉल करें', no: 'अभी नहीं', btn: 'ऐप इंस्टॉल करें', how: 'कैसे इंस्टॉल करें',
+              ios: 'Safari में नीचे <b>Share</b> बटन <span aria-hidden="true">⎋</span> दबाएँ, फिर <b>Add to Home Screen</b> चुनें।',
+              inapp: 'आप किसी दूसरे ऐप के ब्राउज़र में हैं। <b>⋮</b> या <b>…</b> दबाकर <b>Open in Chrome</b> चुनें, फिर वहाँ से इंस्टॉल करें।',
+              other: 'ब्राउज़र मेन्यू <b>⋮</b> खोलें और <b>Install app</b> या <b>Add to Home screen</b> चुनें।', done: 'इंस्टॉल हो गया। Nivesguru आपकी होम स्क्रीन पर है।' },
+        bn: { t: 'Nivesguru অ্যাপ ইনস্টল করুন', d: 'বিনামূল্যে · অফলাইনেও চলে · হোম স্ক্রিন থেকে খোলে, অ্যাপ স্টোর লাগে না।', go: 'ইনস্টল করুন', no: 'এখন নয়', btn: 'অ্যাপ ইনস্টল', how: 'কীভাবে ইনস্টল করবেন',
+              ios: 'Safari-র নিচে <b>Share</b> বোতাম <span aria-hidden="true">⎋</span> টিপুন, তারপর <b>Add to Home Screen</b> বেছে নিন।',
+              inapp: 'আপনি অন্য একটি অ্যাপের ব্রাউজারে আছেন। <b>⋮</b> বা <b>…</b> টিপে <b>Open in Chrome</b> বেছে নিন, তারপর সেখান থেকে ইনস্টল করুন।',
+              other: 'ব্রাউজারের মেনু <b>⋮</b> খুলে <b>Install app</b> বা <b>Add to Home screen</b> বেছে নিন।', done: 'ইনস্টল হয়ে গেছে। Nivesguru আপনার হোম স্ক্রিনে আছে।' }
+    };
+    function track(name, extra) { try { if (window.gtag) gtag('event', name, extra || {}); } catch (e) { } }
+    function installApp() {
+        var L = NGI[(root.getAttribute('lang') || 'en').slice(0, 2)] || NGI.en;
+        var ua = navigator.userAgent || '';
+        var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+        if (standalone) { if (!read('ng-pwa-installed')) { store('ng-pwa-installed', '1'); track('pwa_launch_installed'); } return; }
+        var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+        var inapp = /FBAN|FBAV|Instagram|Line\/|GSA\/|; wv\)|WhatsApp|Snapchat|LinkedInApp|Twitter/i.test(ua);
+        var mobile = /Android|iPhone|iPad|iPod|Mobile/i.test(ua) || (navigator.maxTouchPoints > 1 && innerWidth < 900);
+        var deferred = null, card = null, btn = null;
+
+        var views = (+read('ng-pwa-views') || 0) + 1; store('ng-pwa-views', String(views));
+        var snooze = +read('ng-pwa-snooze') || 0, snoozed = Date.now() < snooze;
+
+        function makeBtn() {
+            if (btn) return;
+            var host = doc.querySelector('.ng-actions');
+            if (!host) return;
+            btn = doc.createElement('button');
+            btn.type = 'button'; btn.className = 'ng-icon-btn ng-install-btn';
+            btn.setAttribute('aria-label', L.btn); btn.title = L.btn;
+            btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span class="ng-install-label">' + L.btn + '</span>';
+            btn.addEventListener('click', function () { track('pwa_install_click', { place: 'navbar' }); deferred ? prompt() : showCard(true); });
+            host.insertBefore(btn, host.firstChild);
+        }
+        function prompt() {
+            if (!deferred) return;
+            var ev = deferred; deferred = null;
+            ev.prompt();
+            ev.userChoice.then(function (r) {
+                track('pwa_prompt_result', { outcome: r && r.outcome });
+                if (r && r.outcome === 'accepted') hideCard(); else store('ng-pwa-snooze', String(Date.now() + 21 * 864e5));
+            }).catch(function () { });
+        }
+        function hideCard() { if (card) { card.classList.remove('ng-in'); var c = card; card = null; setTimeout(function () { c.remove(); }, 250); } }
+        function showCard(force) {
+            if (card || (!force && snoozed)) return;
+            var mode = deferred ? 'prompt' : ios ? 'ios' : inapp ? 'inapp' : 'other';
+            if (!force && mode !== 'prompt' && !mobile) return;   // desktop without the API: the navbar button is enough
+            card = doc.createElement('div');
+            card.className = 'ng-install'; card.setAttribute('role', 'dialog'); card.setAttribute('aria-labelledby', 'ngInstT');
+            var body = mode === 'prompt' ? '<p class="ng-install-d">' + L.d + '</p>'
+                : '<p class="ng-install-d">' + L.d + '</p><p class="ng-install-how"><b>' + L.how + ':</b> ' + L[mode] + '</p>';
+            card.innerHTML = '<img src="/maskable_icon_x96.png" width="48" height="48" alt="" class="ng-install-icon">'
+                + '<div class="ng-install-txt"><p class="ng-install-t" id="ngInstT">' + L.t + '</p>' + body
+                + '<div class="ng-install-acts">' + (mode === 'prompt' ? '<button type="button" class="btn btn-primary btn-sm" data-act="go">' + L.go + '</button>' : '')
+                + '<button type="button" class="btn btn-link btn-sm" data-act="no">' + L.no + '</button></div></div>'
+                + '<button type="button" class="ng-install-x" data-act="no" aria-label="' + L.no + '">×</button>';
+            card.addEventListener('click', function (e) {
+                var a = e.target.closest('[data-act]'); if (!a) return;
+                if (a.getAttribute('data-act') === 'go') { track('pwa_install_click', { place: 'card' }); prompt(); }
+                else { store('ng-pwa-snooze', String(Date.now() + 21 * 864e5)); snoozed = true; track('pwa_card_dismiss', { mode: mode }); hideCard(); }
+            });
+            doc.body.appendChild(card);
+            requestAnimationFrame(function () { requestAnimationFrame(function () { if (card) card.classList.add('ng-in'); }); });
+            track('pwa_card_shown', { mode: mode });
+        }
+        function whenEngaged(fn) {
+            if (views >= 2) return setTimeout(fn, 4000);
+            var done = false, go = function () { if (!done) { done = true; fn(); } };
+            setTimeout(go, 25000);
+            addEventListener('scroll', function sc() { if (scrollY > innerHeight * 1.5) { removeEventListener('scroll', sc); setTimeout(go, 3000); } }, { passive: true });
+        }
+
+        addEventListener('beforeinstallprompt', function (e) {
+            e.preventDefault(); deferred = e; makeBtn();
+            if (!snoozed) whenEngaged(function () { showCard(false); });
+        });
+        addEventListener('appinstalled', function () {
+            deferred = null; store('ng-pwa-installed', '1'); track('pwa_installed');
+            if (btn) { btn.remove(); btn = null; }
+            if (card) { card.querySelector('.ng-install-txt').innerHTML = '<p class="ng-install-t">' + L.done + '</p>'; setTimeout(hideCard, 3500); }
+        });
+        // Browsers with no install prompt API: offer steps on phones
+        if (ios || inapp || (mobile && !('onbeforeinstallprompt' in window))) {
+            if (ios || inapp) makeBtn();
+            if (!snoozed && !read('ng-pwa-installed')) whenEngaged(function () { if (!deferred) showCard(false); });
+        }
+    }
+
     /* ---------- Init ---------- */
     function init() {
         applyTheme(root.getAttribute('data-bs-theme') || 'light');
@@ -334,6 +434,7 @@
             else if (e.key === '/' && !typing) { e.preventDefault(); openPalette(''); }
         });
         buildLang();
+        installApp();
         a11y();
         reveal();
         var ranges = doc.querySelectorAll('input[type="range"]');
