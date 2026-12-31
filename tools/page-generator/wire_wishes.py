@@ -128,9 +128,9 @@ for l in ALL:
     f = 'index.html' if l == 'en' else f'{l}/index.html'
     h = rd(f)
     h = re.sub(r'<!--ng-season-->.*?<!--/ng-season-->', '', h, flags=re.S)
-    if l == 'en':
-        a = '<div class="ng-chips" aria-label="Popular calculators">'
-        assert a in h; h = h.replace(a, blk + '\n                ' + a, 1)
+    a = re.search(r'<div class="ng-chips" aria-label="[^"]*">', h)   # .ng-hero (English, and hi/bn since static_hibn.hero)
+    if a:
+        h = h[:a.start()] + blk + '\n                ' + h[a.start():]
     else:
         m = re.search(r'(<h1 class="lead fw-bold fs-3">.*?</h1>\s*<hr class="w-50">\s*<p class="lead fs-6">.*?</p>)', h, re.S)
         assert m; h = h[:m.end()] + blk + h[m.end():]

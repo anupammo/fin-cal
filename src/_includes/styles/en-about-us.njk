@@ -158,5 +158,36 @@
         #section3 {
             padding: 10px;
         }
+        /* ng-sp: v3 layout for the static pages (theme tokens only) */
+        .ng-sp-head { padding: clamp(1.75rem, 1.2rem + 2.5vw, 3.25rem) 0 clamp(1rem, .8rem + 1vw, 1.75rem); }
+        .ng-sp-intro { max-width: 860px; }
+        .ng-sp-grid .ng-sp-intro { max-width: none; }
+        .ng-sp-grid .ng-sp-intro > * { max-width: 860px; }
+        .ng-sp-head h1 { font-size: clamp(1.75rem, 1.3rem + 1.9vw, 2.6rem); font-weight: 800; letter-spacing: -.025em; line-height: 1.15; color: var(--ng-heading); margin: .25rem 0 1rem; }
+        .ng-sp-head .lead { font-size: 1.075rem !important; line-height: 1.7; color: var(--ng-muted); margin-bottom: 0; }
+        body > section:not(.internal-links) { margin-top: 0 !important; margin-bottom: 0 !important; padding: clamp(1.25rem, 1rem + 1.2vw, 2.25rem) 0; }
+        body > section > .container, body > section > .wave1 > .container { padding-top: 0 !important; padding-bottom: 0 !important; margin-top: 0 !important; margin-bottom: 0 !important; }
+        body > section h2:not(.fs-6) { font-size: clamp(1.35rem, 1.1rem + .9vw, 1.85rem); font-weight: 750; letter-spacing: -.02em; text-align: left !important; margin: 0 0 .9rem !important; color: var(--ng-heading); }
+        body > section p.lead { font-size: 1rem !important; line-height: 1.75; max-width: 75ch; text-align: left !important; color: var(--ng-text); }
+        body > section .ng-sp-feat .card-body { padding: 1.25rem 1.25rem 1.4rem; }
+        .ng-sp-ico { display: inline-grid; place-items: center; width: 48px; height: 48px; margin: 1.25rem 0 0 1.25rem; border-radius: 14px; background: var(--ng-primary-soft); color: var(--ng-primary); }
+        .ng-sp-ico svg { width: 24px; height: 24px; }
+        .ng-sp-feat h3, .ng-sp-feat .card-title { font-size: 1.1rem !important; font-weight: 700; text-align: left !important; color: var(--ng-heading); margin: 0 0 .5rem; }
+        .ng-sp-feat .lead { max-width: none; font-size: .95rem !important; color: var(--ng-muted) !important; }
+        .ng-sp-feat a.stretched-link { font-weight: 600; }
+        #section1 { height: calc(100% - 1rem); }
+        .ng-sp-feat .text-end { text-align: left !important; }
+        #section2 .card { height: calc(100% - 1rem); margin-bottom: 1rem; box-shadow: var(--ng-shadow-sm); text-align: center; }
+        #section2 .card img.rounded-circle { width: 112px; height: 112px; object-fit: cover; margin-top: 1.5rem !important; }
+        #section2 .card-body p.text-center a { font-size: 1.1rem !important; font-weight: 700; color: var(--ng-heading) !important; }
+        #section2 .card-text { color: var(--ng-muted) !important; font-size: .9rem; }
+        #section2 .nav-link { color: var(--ng-muted) !important; font-size: 1rem !important; }
+        #section2 .nav-link:hover { color: var(--ng-primary) !important; }
+        #section2 .nav-link svg { width: 20px; height: 20px; }
+        #section2 .nav-link small { display: block; font-size: .72rem; }
+        #section3 .list-group { margin: .35rem 0 !important; }
+        #section3 .list-group-item { background: transparent; padding: .35rem 0; }
+        .ng-sp-info { margin: .4rem 0; font-size: 1.05rem; font-weight: 600; color: var(--ng-text); overflow-wrap: anywhere; }
+        body > section iframe { display: block; border-radius: var(--ng-radius-lg); box-shadow: var(--ng-shadow-sm); }
     </style>
 {% endraw %}

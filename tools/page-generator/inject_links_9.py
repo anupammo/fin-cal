@@ -18,10 +18,11 @@ for lang in ALL:
         <div class="d-flex flex-wrap gap-2">{chips}</div>
     </section>
 '''
-    anchor = '            <h2 class="h4 mb-3">New &amp; updated for FY 2026-27</h2>' if lang == 'en' else '    <section class="my-5" id="salary-tax">'
-    i = h.index(anchor)
     if lang == 'en':  # place before the enclosing section/div of the "New & updated" block
+        i = h.index('            <h2 class="h4 mb-3">New &amp; updated for FY 2026-27</h2>')
         i = h.rfind('\n    <', 0, i) + 1
+    else:             # directly under the hero, as on the English page
+        i = h.index('</header>') + len('</header>\n')
     h = h[:i] + block + h[i:]
     open(f, 'w', encoding='utf-8', newline='').write(h); n += 1
 print('home pages', n)

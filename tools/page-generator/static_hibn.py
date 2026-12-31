@@ -1,7 +1,7 @@
 """Rewrite the Hindi/Bengali static pages (home, about, contact, FAQ, services) in natural language.
 
 The page shell (head assets, nav, footer, team cards, map) is kept; the head text, the hero text and the
-prose between </header> and <footer> are replaced. Run from tools/page-generator, then run the usual pipeline."""
+prose between </header> and <footer> are replaced. The home pages get the whole English-style hero (hero()). Run from tools/page-generator, then run the usual pipeline."""
 import json, os, re, html
 from base import REPO
 from rmake import REG, name
@@ -43,8 +43,13 @@ def swap_hero(doc, h1, intro):
     head = doc[a:e]
     head = re.sub(r'(<h1[^>]*>).*?(</h1>)', lambda m: m.group(1) + h1 + m.group(2), head, count=1, flags=re.S)
     k = head.find('</h1>')
-    tail = re.sub(r'(<p class="lead fs-6">).*?(</p>)', lambda m: m.group(1) + intro + m.group(2), head[k:], count=1, flags=re.S)
+    tail = re.sub(r'(<p class="(?:lead fs-6|ng-sub)">).*?(</p>)', lambda m: m.group(1) + intro + m.group(2), head[k:], count=1, flags=re.S)
     return doc[:a] + head[:k] + tail + doc[e:]
+
+
+def swap_header(doc, new):
+    a = doc.find('<header'); e = doc.find('</header>') + len('</header>')
+    return doc[:a] + new + doc[e:]
 
 
 def region(doc):
@@ -146,7 +151,7 @@ HOME = {
     'hi': dict(
         title='निवेश कैलकुलेटर हिंदी में: PPF, SIP, FD, NPS, टैक्स | Nivesguru',
         desc='Nivesguru पर आसान हिंदी में मुफ़्त कैलकुलेटर: PPF, सुकन्या, SIP, FD, RD, NPS, अटल पेंशन, पोस्ट ऑफ़िस योजनाएँ और इनकम टैक्स। अक्टूबर–दिसंबर 2026 की सरकारी दरों के साथ, बिना साइन-अप।',
-        h1='बचत और निवेश का हिसाब — आसान हिंदी में',
+        h1='बचत और निवेश का हिसाब — <em>आसान हिंदी में</em>',
         intro='PPF में कितना जमा होगा, FD पर कितना ब्याज मिलेगा, SIP से 20 साल में कितना बनेगा, NPS से कितनी पेंशन — '
               'यहाँ हर सवाल का जवाब एक छोटे कैलकुलेटर में है। रकम डालिए, नतीजा तुरंत देखिए। न साइन-अप, न कोई फ़ीस, और आपकी कोई जानकारी हमारे पास नहीं जाती।',
         sections=[
@@ -170,7 +175,7 @@ HOME = {
     'bn': dict(
         title='বিনিয়োগ ক্যালকুলেটর বাংলায়: PPF, SIP, FD, NPS, পোস্ট অফিস | Nivesguru',
         desc='Nivesguru-তে সহজ বাংলায় বিনামূল্যে ক্যালকুলেটর: PPF, সুকন্যা, SIP, FD, RD, NPS, অটল পেনশন আর পোস্ট অফিসের প্রকল্প। অক্টোবর–ডিসেম্বর 2026-এর সরকারি হারে, কোনো সাইন-আপ ছাড়াই।',
-        h1='সঞ্চয় আর বিনিয়োগের হিসেব — সহজ বাংলায়',
+        h1='সঞ্চয় আর বিনিয়োগের হিসেব — <em>সহজ বাংলায়</em>',
         intro='PPF-এ কত জমবে, FD-তে কত সুদ পাবেন, SIP-এ 20 বছরে কত দাঁড়াবে, NPS-এ কত পেনশন — '
               'সব প্রশ্নের উত্তর এখানে একটা ছোট্ট ক্যালকুলেটরে। টাকার অঙ্ক বসান, ফল সঙ্গে সঙ্গে দেখুন। সাইন-আপ নেই, খরচ নেই, আর আপনার কোনো তথ্য আমাদের কাছে আসে না।',
         sections=[
@@ -199,13 +204,96 @@ def home(lang):
     for sid, title, intro, keys in c['sections']:
         out += section(h(title) + p(intro) + group(lang, keys), sid)
     out += section(h(c['bank_h']) + p(c['bank_p']) + group(lang, ['fd', 'rd', 'sb']) + bank_grid(lang), 'bank-deposit')
-    out += section(f'''{I}<div class="card border-0 shadow-sm"><div class="card-body p-4">
-{I}    <h2 class="h4">{c['hub_h']}</h2><p>{c['hub_p']}</p>
-{I}    <div class="d-flex flex-wrap gap-2"><a class="btn btn-primary" href="/money-hub">{c['hub_btn']}</a><a class="btn btn-outline-primary" href="/{lang}/bank-balance-check">{c['bal']}</a></div>
-{I}</div></div>
-''')
+    out += network(lang)   # the Money Hub card moved into the hero (hero()), as on the English home page
     out += section(h(c['why_h']) + ul(c['why']) + p(f'<small class="text-body-secondary">{c["note"]}</small>'), 'why')
     return out
+
+
+# Home hero: same layout as the English index.html (.ng-hero: eyebrow, h1, search, chips, Money Hub promo, stats).
+HERO = {
+    'hi': dict(crumb='होम', eyebrow='सरकारी दरें, हर तिमाही अपडेट', ph='कैलकुलेटर खोजें — जैसे “टैक्स”, “PPF” या “EMI”',
+               aria='कैलकुलेटर खोजें', btn='खोजें', chips_aria='लोकप्रिय कैलकुलेटर',
+               chips=[('income-tax-calculator', 'इनकम टैक्स'), ('old-vs-new-tax-regime-calculator', 'पुरानी बनाम नई व्यवस्था'),
+                      ('salary-calculator', 'इन-हैंड सैलरी'), ('systematic-investment-plan-sip-return-calculator', 'SIP'),
+                      ('ppf-calculator', 'PPF'), ('fixed-deposit-fd-calculator', 'FD'), ('emi-calculator-online', 'EMI'),
+                      ('sukanya-samriddhi-yojana-ssy-calculator', 'सुकन्या'), ('post-office-monthly-income-scheme-mis-calculator', 'डाकघर MIS')],
+               stats=[('70+', 'मुफ़्त कैलकुलेटर'), ('3', 'भाषाएँ: English, हिंदी, বাংলা'), ('0', 'साइन-अप, कोई डेटा सेव नहीं')],
+               net_h='Nivesguru से और भी'),
+    'bn': dict(crumb='হোম', eyebrow='সরকারি হার, প্রতি ত্রৈমাসিকে আপডেট', ph='ক্যালকুলেটর খুঁজুন — যেমন “আয়কর”, “PPF” বা “EMI”',
+               aria='ক্যালকুলেটর খুঁজুন', btn='খুঁজুন', chips_aria='জনপ্রিয় ক্যালকুলেটর',
+               chips=[('income-tax-calculator', 'আয়কর'), ('old-vs-new-tax-regime-calculator', 'পুরনো বনাম নতুন কর ব্যবস্থা'),
+                      ('salary-calculator', 'হাতে পাওয়া বেতন'), ('systematic-investment-plan-sip-return-calculator', 'SIP'),
+                      ('ppf-calculator', 'PPF'), ('fixed-deposit-fd-calculator', 'FD'), ('emi-calculator-online', 'EMI'),
+                      ('sukanya-samriddhi-yojana-ssy-calculator', 'সুকন্যা'), ('post-office-monthly-income-scheme-mis-calculator', 'ডাকঘর MIS')],
+               stats=[('70+', 'বিনামূল্যের ক্যালকুলেটর'), ('3', 'ভাষা: English, हिंदी, বাংলা'), ('0', 'সাইন-আপ, কোনো তথ্য জমা থাকে না')],
+               net_h='Nivesguru থেকে আরও'),
+}
+SEARCH_SVG = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">'
+              '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>')
+
+
+def hub_icons():
+    """The three Money Hub icons, copied from the English home page so both stay identical."""
+    en = open(os.path.join(REPO, 'index.html'), encoding='utf-8').read()
+    m = re.search(r'<span class="ng-hub-promo-icons" aria-hidden="true">.*?</svg></span>', en, re.S)
+    return m.group(0) if m else ''
+
+
+def hero(lang, doc):
+    c, x = HOME[lang], HERO[lang]
+    m = re.search(r'<!--ng-season-->.*?<!--/ng-season-->', doc, re.S)   # wire_wishes.py owns this block: keep it
+    season = f'\n                {m.group(0)}' if m else ''
+    for s, _ in x['chips']:
+        assert os.path.exists(os.path.join(REPO, lang, s + '.html')), f'{lang}/{s}'
+    chips = ''.join(f'\n                    <a class="ng-chip" href="/{lang}/{s}">{t}</a>' for s, t in x['chips'])
+    stats = ''.join(f'\n                    <span><b>{n}</b> {t}</span>' for n, t in x['stats'])
+    return f'''<header>
+        <div class="wave1">
+            <div class="container ng-hero">
+                <nav aria-label="breadcrumb" class="visually-hidden">
+                    <ol class="breadcrumb"><li class="breadcrumb-item active" aria-current="page">{x['crumb']}</li></ol>
+                </nav>
+                <span class="ng-eyebrow"><i></i>{x['eyebrow']}</span>
+                <h1>{c['h1']}</h1>
+                <p class="ng-sub">{c['intro']}</p>
+                <div class="ng-hero-search" role="search">
+                    {SEARCH_SVG}
+                    <input id="ngHeroSearch" type="search" placeholder="{esc(x['ph'])}" aria-label="{esc(x['aria'])}" autocomplete="off">
+                    <button type="button" id="ngHeroBtn" class="btn btn-primary rounded-pill px-4">{x['btn']}</button>
+                </div>{season}
+                <div class="ng-chips" aria-label="{esc(x['chips_aria'])}">{chips}
+                </div>
+                <a class="ng-hub-promo" href="/{lang}/money-hub">
+                    {hub_icons()}
+                    <span class="ng-hub-promo-text"><b>{c['hub_h']}</b><small>{c['hub_p']}</small></span>
+                    <span class="btn btn-primary rounded-pill px-3">{c['hub_btn']}</span>
+                </a>
+                <div class="ng-stats">{stats}
+                </div>
+            </div>
+        </div>
+    </header>'''
+
+
+NETWORK = [('https://wheelguru.in', 'https://wheelguru.in/wheelguru-logo-130x130.webp', 'Wheelguru'),
+           ('https://sundarban-tour.com', 'https://sundarban-tour.com/ms-icon-150x150.png', 'Sundarban Tour'),
+           ('https://anupammo.github.io/zodiac/', 'https://anupammo.github.io/zodiac/apple-icon-152x152.png', 'Zodiac')]
+
+
+def network(lang):
+    """"More from Nivesguru" strip, as on the English home page (was the right-hand header card)."""
+    card = ('                <div class="col-md-3 col-6"><div class="card h-100 p-3"><a href="{0}"{3} class="stretched-link d-flex align-items-center gap-2">'
+            '<img src="{1}" width="44" height="44" loading="lazy" decoding="async" alt=""><span class="fw-semibold">{2}</span></a></div></div>\n')
+    cols = card.format(f'/{lang}/bank-balance-check', '/res/icon/bank-balance-check.webp', HOME[lang]['bal'], '')
+    cols += ''.join(card.format(u, img, t, ' rel="sponsored noopener"') for u, img, t in NETWORK)
+    return f'''    <section class="ng-network py-2">
+        <div class="container">
+            <h2 class="h5">{HERO[lang]['net_h']}</h2>
+            <div class="row g-3">
+{cols}            </div>
+        </div>
+    </section>
+'''
 
 
 # ================================================================ ABOUT
@@ -498,14 +586,11 @@ def run():
             else:
                 new = fn(lang, doc)
             doc = swap_region(doc, new)
-            doc = swap_hero(doc, c['h1'], c['intro'])
+            doc = swap_header(doc, hero(lang, doc)) if slug == 'index' else swap_hero(doc, c['h1'], c['intro'])
             doc = swap_head(doc, c['title'], c['desc'])
             doc = swap_ld(doc, c['title'], c['desc'], faq_all(lang) if slug == 'faq-page' else None)
             for w in ('নিভেসগুরু', 'নিবেশগুরু', 'निवेसगुरु', 'निवेशगुरु', 'निवासगुरु'):
                 doc = doc.replace(w, 'Nivesguru')
-            if slug == 'index':   # header tiles sit before the first h2: keep the outline in order
-                a, e = doc.find('<header'), doc.find('</header>')
-                doc = doc[:a] + re.sub(r'<h3( class="[^"]*\bh4\b[^"]*")>(.*?)</h3>', r'<h2\1>\2</h2>', doc[a:e], flags=re.S) + doc[e:]
             open(path, 'w', encoding='utf-8').write(doc)
             print('rewrote', lang + '/' + slug)
 

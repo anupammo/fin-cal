@@ -229,6 +229,37 @@
         #section3 {
             padding: 10px;
         }
+        /* ng-sp: v3 layout for the static pages (theme tokens only) */
+        .ng-sp-head { padding: clamp(1.75rem, 1.2rem + 2.5vw, 3.25rem) 0 clamp(1rem, .8rem + 1vw, 1.75rem); }
+        .ng-sp-intro { max-width: 860px; }
+        .ng-sp-grid .ng-sp-intro { max-width: none; }
+        .ng-sp-grid .ng-sp-intro > * { max-width: 860px; }
+        .ng-sp-head h1 { font-size: clamp(1.75rem, 1.3rem + 1.9vw, 2.6rem); font-weight: 800; letter-spacing: -.025em; line-height: 1.15; color: var(--ng-heading); margin: .25rem 0 1rem; }
+        .ng-sp-head .lead { font-size: 1.075rem !important; line-height: 1.7; color: var(--ng-muted); margin-bottom: 0; }
+        body > section:not(.internal-links) { margin-top: 0 !important; margin-bottom: 0 !important; padding: clamp(1.25rem, 1rem + 1.2vw, 2.25rem) 0; }
+        body > section > .container, body > section > .wave1 > .container { padding-top: 0 !important; padding-bottom: 0 !important; margin-top: 0 !important; margin-bottom: 0 !important; }
+        body > section h2:not(.fs-6) { font-size: clamp(1.35rem, 1.1rem + .9vw, 1.85rem); font-weight: 750; letter-spacing: -.02em; text-align: left !important; margin: 0 0 .9rem !important; color: var(--ng-heading); }
+        body > section p.lead { font-size: 1rem !important; line-height: 1.75; max-width: 75ch; text-align: left !important; color: var(--ng-text); }
+        body > section .ng-sp-feat .card-body { padding: 1.25rem 1.25rem 1.4rem; }
+        .ng-sp-ico { display: inline-grid; place-items: center; width: 48px; height: 48px; margin: 1.25rem 0 0 1.25rem; border-radius: 14px; background: var(--ng-primary-soft); color: var(--ng-primary); }
+        .ng-sp-ico svg { width: 24px; height: 24px; }
+        .ng-sp-feat h3, .ng-sp-feat .card-title { font-size: 1.1rem !important; font-weight: 700; text-align: left !important; color: var(--ng-heading); margin: 0 0 .5rem; }
+        .ng-sp-feat .lead { max-width: none; font-size: .95rem !important; color: var(--ng-muted) !important; }
+        .ng-sp-feat a.stretched-link { font-weight: 600; }
+        #section1 { height: calc(100% - 1rem); }
+        .ng-sp-feat .text-end { text-align: left !important; }
+        #section2 .card { height: calc(100% - 1rem); margin-bottom: 1rem; box-shadow: var(--ng-shadow-sm); text-align: center; }
+        #section2 .card img.rounded-circle { width: 112px; height: 112px; object-fit: cover; margin-top: 1.5rem !important; }
+        #section2 .card-body p.text-center a { font-size: 1.1rem !important; font-weight: 700; color: var(--ng-heading) !important; }
+        #section2 .card-text { color: var(--ng-muted) !important; font-size: .9rem; }
+        #section2 .nav-link { color: var(--ng-muted) !important; font-size: 1rem !important; }
+        #section2 .nav-link:hover { color: var(--ng-primary) !important; }
+        #section2 .nav-link svg { width: 20px; height: 20px; }
+        #section2 .nav-link small { display: block; font-size: .72rem; }
+        #section3 .list-group { margin: .35rem 0 !important; }
+        #section3 .list-group-item { background: transparent; padding: .35rem 0; }
+        .ng-sp-info { margin: .4rem 0; font-size: 1.05rem; font-weight: 600; color: var(--ng-text); overflow-wrap: anywhere; }
+        body > section iframe { display: block; border-radius: var(--ng-radius-lg); box-shadow: var(--ng-shadow-sm); }
     </style>
     <link rel="stylesheet" href="/assets/css/theme.css?v=5">
 </head>
@@ -407,40 +438,13 @@
                 </div>
             </nav>
     <span id="main"></span>
-    <header>
-        <div class="wave1">
-            
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-6 col-12">
-                        <div class="card shadow border-0 mt-5">
-                            <div class="card-body">
-                                <div class="p-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="./">घर</a></li>
-                                            <li class="breadcrumb-item active" aria-current="about-us">हमारे बारे में
-                                            </li>
-                                        </ol>
-                                    </nav>
-                                    <h1 class="h2">हमारे बारे में</h1>
-                                    <p class="lead fs-6">Nivesguru की शुरुआत एक सीधे सवाल से हुई: आम परिवार को PPF, FD या पेंशन का हिसाब समझने के लिए अंग्रेज़ी के भारी-भरकम पन्ने क्यों पढ़ने पड़ें? हम कोलकाता की एक छोटी टीम हैं, और हमारा काम है पैसे के ज़रूरी हिसाब को आसान भाषा और आसान कैलकुलेटर में आप तक पहुँचाना — मुफ़्त।</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-lg-6 col-12">
-                        <div class="">
-                            <div class="float-end">
-                                <img class="img-fluid shadow-none my-5 py-5" width="400" height="400" loading="lazy"
-                                    class="my-5" src="../nivesguru-investment-calculator-about-us-1st.svg"
-                                    alt="About Nivesguru free Investment Calculator"
-                                    title="About Nivesguru free Investment Calculator">
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <header class="ng-sp-head ng-sp-grid">
+        <div class="container">
+            <div class="row justify-content-center"><div class="col-lg-10 col-12 ng-sp-intro">
+                <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./">होम</a></li><li class="breadcrumb-item active" aria-current="about-us">हमारे बारे में </li></ol></nav>
+                <h1>हमारे बारे में</h1>
+                <p class="lead fs-6">Nivesguru की शुरुआत एक सीधे सवाल से हुई: आम परिवार को PPF, FD या पेंशन का हिसाब समझने के लिए अंग्रेज़ी के भारी-भरकम पन्ने क्यों पढ़ने पड़ें? हम कोलकाता की एक छोटी टीम हैं, और हमारा काम है पैसे के ज़रूरी हिसाब को आसान भाषा और आसान कैलकुलेटर में आप तक पहुँचाना — मुफ़्त।</p>
+            </div></div>
         </div>
     </header>
     <section class="my-5" id="about">
@@ -743,7 +747,7 @@
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-4 col-12">
-                    <div class="card text-white border-0">
+                    <div class="card border-0">
                         <img loading="lazy" decoding="async" src="../anupam.webp" width="200" height="200"
                             class="img-fluid rounded-circle d-block mx-auto mt-4"
                             alt="anupam-mondal-developer-founder-nivesguru">
@@ -752,7 +756,7 @@
                                 <a href="https://anupammondal.in" target="_blank" class="text-center text-dark h4">अनुपम
                                     एम</a>
                             </p>
-                            <p class="card-text text-center text-dark mb-2">संस्थापक | PM | डेवलपर</p>
+                            <p class="card-text text-center mb-2">संस्थापक | PM | डेवलपर</p>
                             <ul class="nav nav-fill mt-3">
                                 <li class="nav-item float-start">
                                     <a class="nav-link text-dark fs-3 px-2"
