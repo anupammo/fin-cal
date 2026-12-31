@@ -1,0 +1,224 @@
+<!doctype html>
+<!-- Nivesguru share image template (1200x630). Driven by render.cjs: window.ngRender(spec).
+     Crop safety: the logo and the category icon sit inside the central 630x630 square
+     (WhatsApp/Telegram square thumbnails); all text stays inside a 60px margin. -->
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Inter"; src: url("../../assets/fonts/inter-var.woff2") format("woff2"); font-weight: 100 900; }
+@font-face { font-family: "NotoDeva"; src: url("fonts/noto-sans-devanagari-devanagari-500-normal.woff2") format("woff2"); font-weight: 400 600; }
+@font-face { font-family: "NotoDeva"; src: url("fonts/noto-sans-devanagari-devanagari-700-normal.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "NotoDeva"; src: url("fonts/noto-sans-devanagari-devanagari-800-normal.woff2") format("woff2"); font-weight: 800 900; }
+@font-face { font-family: "NotoBeng"; src: url("fonts/noto-sans-bengali-bengali-500-normal.woff2") format("woff2"); font-weight: 400 600; }
+@font-face { font-family: "NotoBeng"; src: url("fonts/noto-sans-bengali-bengali-700-normal.woff2") format("woff2"); font-weight: 700; }
+@font-face { font-family: "NotoBeng"; src: url("fonts/noto-sans-bengali-bengali-800-normal.woff2") format("woff2"); font-weight: 800 900; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1200px; height: 630px; overflow: hidden; }
+body { font-family: "Inter", "NotoDeva", "NotoBeng", sans-serif; -webkit-font-smoothing: antialiased; }
+#c { position: relative; width: 1200px; height: 630px; overflow: hidden; }
+
+/* ---------- shared pieces ---------- */
+.bar { position: absolute; left: 0; right: 0; top: 0; height: 8px; z-index: 5;
+       background: linear-gradient(90deg, #ff9933 0 33.33%, #ffffff 33.33% 66.66%, #138808 66.66% 100%); }
+.bar::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; background: rgba(15,23,42,.08); }
+.bg, .deco { position: absolute; inset: 0; }
+.main { position: absolute; left: 60px; right: 60px; top: 8px; bottom: 96px; padding: 34px 0 30px;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.tile { width: 92px; height: 92px; border-radius: 26px; display: grid; place-items: center; flex: none; }
+.tile svg { width: 50px; height: 50px; }
+.eyebrow { margin-top: 20px; font-size: 22px; font-weight: 700; letter-spacing: .02em; line-height: 1.3; white-space: nowrap; }
+.title { margin-top: 12px; max-width: 1040px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.1;
+         text-wrap: balance; overflow-wrap: normal; word-break: keep-all; hyphens: none; }
+.title.indic { letter-spacing: -0.005em; line-height: 1.28; }
+.support { margin-top: 18px; max-width: 980px; font-size: 29px; font-weight: 500; line-height: 1.35; text-wrap: balance; }
+.support b { font-weight: 750; }
+.foot { position: absolute; left: 0; right: 0; bottom: 0; height: 96px; display: flex; align-items: center; padding: 0 60px; }
+.foot .l, .foot .r { flex: 1 1 0; display: flex; align-items: center; min-width: 0; }
+.foot .r { justify-content: flex-end; }
+.brand { display: flex; align-items: center; gap: 12px; flex: none; }
+.brand .mark { width: 50px; height: 50px; border-radius: 14px; background: #fff; display: grid; place-items: center;
+               box-shadow: 0 1px 2px rgba(0,0,0,.08), 0 4px 14px rgba(15,23,42,.12); }
+.brand .mark img { width: 40px; height: 40px; }
+.brand .word { font-size: 30px; font-weight: 800; letter-spacing: -0.02em; }
+.chips { display: flex; gap: 8px; flex-wrap: nowrap; }
+.chip { font-size: 19px; font-weight: 650; padding: 7px 14px; border-radius: 999px; white-space: nowrap; line-height: 1.2; }
+.chip::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 8px; vertical-align: 2px; background: currentColor; opacity: .85; }
+.v-light .chip { background: #eef7f1; color: #14532d; border: 1px solid rgba(22,101,52,.16); }
+.v-light .chip::before { background: #16a34a; }
+.v-brand .chip { background: rgba(255,255,255,.10); color: #fff; border: 1px solid rgba(255,255,255,.22); }
+.v-brand .chip::before { background: #4ade80; }
+.url { font-size: 24px; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap; }
+
+/* ---------- light (calculators, guides) ---------- */
+.v-light { background: #f7f8fb; color: #0f172a; }
+.v-light .bg { background:
+    radial-gradient(620px 420px at 6% 8%, rgba(40,72,214,.11), transparent 70%),
+    radial-gradient(560px 420px at 98% 18%, rgba(255,140,26,.12), transparent 70%),
+    radial-gradient(640px 380px at 70% 108%, rgba(19,138,62,.09), transparent 70%); }
+.v-light .deco { background-image: radial-gradient(rgba(15,23,42,.10) 1.3px, transparent 1.6px); background-size: 26px 26px;
+    -webkit-mask-image: linear-gradient(90deg, #000 0, rgba(0,0,0,.55) 18%, transparent 34%, transparent 66%, rgba(0,0,0,.55) 82%, #000 100%); }
+.v-light .title { color: #0b1220; }
+.v-light .support { color: #3f4a5c; }
+.v-light .foot { background: rgba(255,255,255,.92); border-top: 1px solid rgba(15,23,42,.08); }
+.v-light .brand .word { color: #0b1220; }
+.v-light .url { color: #0b57b7; }
+
+/* ---------- brand (home, hubs, site pages) ---------- */
+.v-brand { background: #0b1b44; color: #fff; }
+.v-brand .bg { background:
+    radial-gradient(700px 480px at 0% 0%, rgba(58,0,192,.55), transparent 70%),
+    radial-gradient(600px 460px at 100% 10%, rgba(0,102,204,.55), transparent 70%),
+    radial-gradient(520px 340px at 92% 112%, rgba(255,153,51,.22), transparent 70%),
+    radial-gradient(520px 340px at 6% 112%, rgba(19,136,8,.22), transparent 70%),
+    linear-gradient(160deg, #0d1d4f 0%, #0a1638 100%); }
+.v-brand .deco { background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size: 42px 42px; -webkit-mask-image: radial-gradient(900px 520px at 50% 40%, transparent 30%, #000 100%); }
+.v-brand .title { color: #fff; }
+.v-brand .support { color: #d6e2ff; }
+.v-brand .foot { background: rgba(4,10,30,.38); border-top: 1px solid rgba(255,255,255,.10); }
+.v-brand .brand .word, .v-brand .url { color: #fff; }
+
+/* ---------- festive (wish pages) ---------- */
+.v-festive { color: #fff; }
+.v-festive .title { color: #fff; text-shadow: 0 2px 18px rgba(0,0,0,.18); }
+.v-festive .support { color: rgba(255,255,255,.94); }
+.v-festive .foot { background: rgba(0,0,0,.26); border-top: 1px solid rgba(255,255,255,.14); }
+.v-festive .brand .word, .v-festive .url { color: #fff; }
+.v-festive .chip { background: rgba(255,255,255,.16); color: #fff; border: 1px solid rgba(255,255,255,.28); }
+.v-festive .tile { background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35); box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+.v-festive .tile svg { width: 62px; height: 62px; }
+.side { position: absolute; top: 50%; width: 300px; height: 300px; margin-top: -190px; opacity: .2; }
+.side.l { left: -60px; transform: rotate(-12deg); }
+.side.r { right: -60px; transform: rotate(12deg); }
+.side svg { width: 100%; height: 100%; }
+.side.plain { opacity: 1; width: 340px; height: 340px; margin-top: -205px; }
+.side.plain.l { left: -90px; } .side.plain.r { right: -90px; }
+.spark { position: absolute; border-radius: 50%; }
+</style>
+</head>
+<body>
+<div id="c"></div>
+<script>
+// ---- category icons (24x24 stroke icons, drawn for this template) ----
+const ICONS = {
+  investment: '<path d="M3 20h18"/><path d="M4 16l5-5 4 4 7-8"/><path d="M15 7h5v5"/>',
+  savings: '<ellipse cx="12" cy="6" rx="7" ry="2.6"/><path d="M5 6v4c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6V6"/><path d="M5 10v4c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6v-4"/><path d="M5 14v4c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6v-4"/>',
+  postoffice: '<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/>',
+  bank: '<path d="M3 9.5L12 4l9 5.5"/><path d="M4 21h16"/><path d="M6 10.5v7.5M10 10.5v7.5M14 10.5v7.5M18 10.5v7.5"/><path d="M3.5 18h17"/>',
+  loan: '<path d="M3 11l9-7 9 7"/><path d="M5 9.5V20h14V9.5"/><path d="M9.5 17l5-5"/><circle cx="10" cy="12.5" r="1"/><circle cx="14" cy="16.5" r="1"/>',
+  tax: '<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9.5 14.5l5-5"/><circle cx="9.8" cy="9.8" r="1"/><circle cx="14.2" cy="14.2" r="1"/>',
+  salary: '<rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7"/><path d="M3 12.5h18"/><path d="M11 12.5v2h2v-2"/>',
+  retirement: '<path d="M12 3a9 9 0 0 1 9 9H3a9 9 0 0 1 9-9z"/><path d="M12 12v6.5a2 2 0 0 0 4 0"/>',
+  insurance: '<path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+  hub: '<rect x="3.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.8"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.8"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5"/><path d="M12 7.6h.01"/>',
+  home: '<rect x="5" y="3" width="14" height="18" rx="2.5"/><rect x="8" y="6" width="8" height="3.5" rx=".8"/><path d="M8.5 13h.01M12 13h.01M15.5 13h.01M8.5 17h.01M12 17h.01M15.5 17h.01"/>',
+  wishes: '<rect x="3.5" y="9" width="17" height="11.5" rx="2"/><path d="M3 9h18M12 9v11.5"/><path d="M12 9c-1.5-3.5-5.5-4-5.5-1.5S10 9 12 9zM12 9c1.5-3.5 5.5-4 5.5-1.5S14 9 12 9z"/>',
+};
+function icon(name, color, sw) {
+  return `<svg viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="${sw || 1.9}" stroke-linecap="round" stroke-linejoin="round">${ICONS[name] || ICONS.home}</svg>`;
+}
+
+// ---- festive motifs (100x100) ----
+function motif(name, acc) {
+  const W = '#ffffff';
+  const M = {
+    sun: `<circle cx="50" cy="50" r="19" fill="${acc}"/>` + Array.from({length: 12}, (_, i) => {
+      const a = i * Math.PI / 6, x1 = 50 + 27 * Math.cos(a), y1 = 50 + 27 * Math.sin(a), x2 = 50 + 40 * Math.cos(a), y2 = 50 + 40 * Math.sin(a);
+      return `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${acc}" stroke-width="6" stroke-linecap="round"/>`; }).join(''),
+    heart: `<path d="M50 84C22 64 12 49 12 34c0-11 8.5-19 19-19 8 0 14 4.5 19 11 5-6.5 11-11 19-11 10.5 0 19 8 19 19 0 15-10 30-38 50z" fill="${acc}"/>`,
+    diya: `<path d="M50 14c8 12 11 19 11 25a11 11 0 0 1-22 0c0-6 3-13 11-25z" fill="${acc}"/><path d="M50 30c3 5 4 8 4 10a4 4 0 0 1-8 0c0-2 1-5 4-10z" fill="${W}" opacity=".9"/><path d="M12 56h76c-3 15-18 26-38 26S15 71 12 56z" fill="${acc}"/><path d="M30 82h40" stroke="${acc}" stroke-width="6" stroke-linecap="round"/>`,
+    lotus: `<path d="M50 18c10 12 13 27 0 50-13-23-10-38 0-50z" fill="${acc}"/><path d="M18 36c16 2 27 12 32 32-21-3-31-15-32-32z" fill="${acc}" opacity=".85"/><path d="M82 36c-16 2-27 12-32 32 21-3 31-15 32-32z" fill="${acc}" opacity=".85"/><path d="M10 62c14-4 28 0 40 8-14 8-28 6-40-8zM90 62c-14-4-28 0-40 8 14 8 28 6 40-8z" fill="${acc}" opacity=".65"/><path d="M24 80h52" stroke="${acc}" stroke-width="5" stroke-linecap="round"/>`,
+    moon: `<path d="M60 12A38 38 0 1 0 88 66 30 30 0 1 1 60 12z" fill="${acc}"/><path d="M74 20l3 8 8 .5-6.3 5 2.2 8-6.9-4.5-6.9 4.5 2.2-8-6.3-5 8-.5z" fill="${acc}"/>`,
+    flower: Array.from({length: 6}, (_, i) => `<ellipse cx="50" cy="27" rx="12" ry="20" fill="${acc}" opacity=".9" transform="rotate(${i * 60} 50 50)"/>`).join('') + `<circle cx="50" cy="50" r="11" fill="${W}"/><circle cx="50" cy="50" r="6" fill="${acc}"/>`,
+    book: `<path d="M50 28c-10-7-24-9-38-7v54c14-2 28 0 38 7z" fill="${acc}"/><path d="M50 28c10-7 24-9 38-7v54c-14-2-28 0-38 7z" fill="${acc}" opacity=".8"/><path d="M50 30v52" stroke="${W}" stroke-width="2.5"/>`,
+    confetti: `<path d="M50 10l6 18 19 1-15 11 5 18-15-10-15 10 5-18-15-11 19-1z" fill="${acc}"/><circle cx="18" cy="66" r="6" fill="${acc}"/><circle cx="84" cy="70" r="5" fill="${W}"/><rect x="26" y="80" width="12" height="6" rx="2" fill="${W}" transform="rotate(-25 32 83)"/><rect x="62" y="82" width="12" height="6" rx="2" fill="${acc}" transform="rotate(30 68 85)"/><circle cx="50" cy="76" r="4" fill="${acc}"/><rect x="80" y="40" width="10" height="5" rx="2" fill="${acc}" transform="rotate(40 85 42)"/><rect x="8" y="38" width="10" height="5" rx="2" fill="${W}" transform="rotate(-40 13 40)"/>`,
+    flag: `<path d="M20 10v82" stroke="${W}" stroke-width="5" stroke-linecap="round"/><rect x="23" y="14" width="62" height="14" fill="#ff9933"/><rect x="23" y="28" width="62" height="14" fill="#ffffff"/><rect x="23" y="42" width="62" height="14" fill="#138808"/><circle cx="54" cy="35" r="5.2" fill="none" stroke="#000080" stroke-width="1.6"/>`,
+    kite: `<path d="M50 8L80 42 50 76 20 42z" fill="${acc}"/><path d="M50 8v68M20 42h60" stroke="${W}" stroke-width="2.5" opacity=".9"/><path d="M50 76c-6 6 6 10 0 16" stroke="${W}" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M44 84l6 3-6 3zM56 90l-6 2 6 3z" fill="${acc}"/>`,
+    star: `<path d="M50 8l11 27 29 2-22 19 7 28-25-15-25 15 7-28-22-19 29-2z" fill="${acc}"/>`,
+    holi: `<circle cx="36" cy="38" r="20" fill="#f472b6"/><circle cx="64" cy="36" r="18" fill="#facc15"/><circle cx="52" cy="62" r="20" fill="#22d3ee"/><circle cx="26" cy="70" r="9" fill="#a3e635"/><circle cx="80" cy="66" r="8" fill="#fb923c"/>`,
+    rakhi: `<path d="M6 52c20-6 30-6 44 0s24 6 44 0" stroke="${acc}" stroke-width="5" fill="none" stroke-linecap="round"/>` + Array.from({length: 8}, (_, i) => `<ellipse cx="50" cy="34" rx="7" ry="13" fill="${acc}" opacity=".9" transform="rotate(${i * 45} 50 50)"/>`).join('') + `<circle cx="50" cy="50" r="10" fill="${W}"/><circle cx="50" cy="50" r="5" fill="${acc}"/>`,
+  };
+  return `<svg viewBox="0 0 100 100">${M[name] || M.star}</svg>`;
+}
+
+// hyphenated words ("al-Adha", "2026-27", "साइन-अप") never break at the hyphen
+function keepWords(s) { return esc(s).split(' ').map(w => w.includes('-') ? `<span style="white-space:nowrap">${w}</span>` : w).join(' '); }
+function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+// deterministic pseudo-random from a string seed
+function rng(seed) { let h = 2166136261; for (const ch of seed) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return () => { h ^= h << 13; h ^= h >>> 17; h ^= h << 5; return ((h >>> 0) % 10000) / 10000; }; }
+
+window.ngRender = function (s) {
+  const c = document.getElementById('c');
+  const indic = s.lang !== 'en';
+  const chips = (s.chips || []).map(t => `<span class="chip">${esc(t)}</span>`).join('');
+  let bg = '', tile = '';
+  if (s.variant === 'festive') {
+    const [a, b, , acc] = s.palette;
+    const r = rng(s.key);
+    let sparks = '';
+    for (let i = 0; i < 26; i++) {
+      const left = r() < .5, x = left ? 20 + r() * 230 : 950 + r() * 230, y = 30 + r() * 480, d = 4 + r() * 9;
+      sparks += `<span class="spark" style="left:${x.toFixed(0)}px;top:${y.toFixed(0)}px;width:${d.toFixed(0)}px;height:${d.toFixed(0)}px;background:${r() < .55 ? acc : '#fff'};opacity:${(.35 + r() * .5).toFixed(2)}"></span>`;
+    }
+    bg = `<div class="bg" style="background:radial-gradient(520px 380px at 50% 38%, rgba(255,255,255,.14), transparent 70%),radial-gradient(500px 400px at 0% 100%, ${acc}33, transparent 70%),radial-gradient(500px 400px at 100% 0%, ${acc}2e, transparent 70%),linear-gradient(135deg, ${a} 0%, ${b} 100%)"></div>
+      <div class="deco"><div class="side l">${motif(s.motif, acc)}</div><div class="side r">${motif(s.motif, acc)}</div>${sparks}</div>`;
+    tile = `<div class="tile">${motif(s.motif, acc)}</div>`;
+  } else {
+    const [t1, t2] = s.tileGrad;
+    const sc = s.variant === 'brand' ? 'rgba(255,255,255,.07)' : t1 + '1c';
+    bg = `<div class="bg"></div><div class="deco"></div><div class="side l plain">${icon(s.icon, sc, 1.2)}</div><div class="side r plain">${icon(s.icon, sc, 1.2)}</div>`;
+    tile = `<div class="tile" style="background:linear-gradient(145deg, ${t1}, ${t2});box-shadow:0 12px 28px ${t2}40, inset 0 1px 0 rgba(255,255,255,.35)">${icon(s.icon, '#fff')}</div>`;
+  }
+  c.className = 'v-' + s.variant;
+  c.innerHTML = `<div class="bar"></div>${bg}
+    <div class="main">${tile}
+      <div class="eyebrow" style="color:${s.eyebrowColor}">${esc(s.eyebrow)}</div>
+      <div class="title${indic ? ' indic' : ''}" id="t"></div>
+      <div class="support" id="s"></div>
+    </div>
+    <div class="foot"><div class="l"><div class="chips">${chips}</div></div>
+      <div class="brand"><div class="mark"><img src="../../icons-vector.svg" alt=""></div><div class="word">Nivesguru</div></div>
+      <div class="r"><div class="url">nivesguru.in</div></div></div>`;
+  return fit(s);
+};
+
+// Pick the first title/support candidate that fits; shrink type until it does. Never clips or ellipsises.
+function fit(s) {
+  const main = document.querySelector('.main'), t = document.getElementById('t'), sp = document.getElementById('s');
+  const avail = main.clientHeight;
+  const lines = (el, lh) => Math.round(el.scrollHeight / lh);
+  const fitsWidth = el => el.scrollWidth <= el.clientWidth + 1;
+  let best = null;
+  const supports = (s.supports && s.supports.length) ? s.supports : [''];
+  outer:
+  for (const title of s.titles) {
+    for (const sup of supports) {
+      t.innerHTML = keepWords(title); sp.innerHTML = sup; sp.style.display = sup ? '' : 'none';
+      // two lines at a large size reads better than three; allow three only below 58px
+      for (let fs = s.maxTitle || 80; fs >= (s.minTitle || 46); fs -= 2) {
+        t.style.fontSize = fs + 'px';
+        const lh = parseFloat(getComputedStyle(t).lineHeight);
+        if (lines(t, lh) > (fs >= 58 ? 2 : 3) || !fitsWidth(t)) continue;
+        // support: up to 2 lines, 29px down to 24px
+        let ok = !sup;
+        for (let ss = 29; sup && ss >= 24; ss -= 1) {
+          sp.style.fontSize = ss + 'px';
+          const sl = parseFloat(getComputedStyle(sp).lineHeight);
+          if (lines(sp, sl) <= 2 && fitsWidth(sp)) { ok = true; break; }
+        }
+        if (!ok) break;               // this support line is too long at any size: try the next one
+        if (main.scrollHeight <= avail + 1) { best = { title, sup, fs }; break outer; }
+      }
+    }
+  }
+  if (!best) return { ok: false };
+  // chips must not collide with the centred brand lock-up
+  const l = document.querySelector('.foot .l'), ch = document.querySelector('.chips');
+  while (ch.children.length && ch.scrollWidth > l.clientWidth - 16) ch.removeChild(ch.lastElementChild);
+  return { ok: true, title: best.title, support: best.sup, fs: best.fs, chips: ch.children.length };
+}
+</script>
+</body>
+</html>
