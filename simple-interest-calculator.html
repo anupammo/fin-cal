@@ -552,105 +552,53 @@
     <header id="calculator">
         <div class="wave1">
             
-            <div class="container pt-5">
-                <div class="row">
+            <div class="container py-5">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
-                        <div class="card shadow h-100 border-0 mb-3">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a title="Home" href="./">🏠 Home</a>
-                                            </li>
-                                            <li class="breadcrumb-item active"
-                                                aria-current="simple-interest-calculator">
-                                                Simple Interest Calculator</li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="lead fs-3 my-4 px-5">Simple Interest Calculator in Rupees: for
-                                    Financial Clarity</h1>
-                                <form class="px-5 lead fs-6">
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a title="Home" href="./">🏠 Home</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">Simple Interest Calculator</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fw-bold fs-3 mb-4">Simple Interest Calculator in Rupees: for Financial Clarity</h1>
+                                <form class="ng-calc" onsubmit="return false">
                                     <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="totinv" class="form-label">Principal Amount </label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">₹
-                                                    <span class="fs-4" id="inv-disp">1,00,000</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="10000" max="1000000" step="10000"
-                                            value="100000" id="totinv" onchange="dispInv()">
-                                        <div class="row">
-                                            <span class="col">₹10,000</span>
-                                            <span class="text-end col">₹10,00,000</span>
-                                        </div>
+                                        <label class="form-label" for="totinv">Principal Amount</label>
+                                        <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="totinv" data-sync="totinvR"
+                                            min="10000" step="any" value="100000"></div>
+                                        <input type="range" class="form-range" id="totinvR" data-sync="totinv" min="10000" max="1000000" step="10000" value="100000" aria-label="Principal Amount slider">
                                     </div>
                                     <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="emi-roi" class="form-label">Interest Rate (% a year)</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">
-                                                    <span id="roi-disp" class="fs-4">8</span>
-                                                    <span>%</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1" max="36" step=".1" value="8"
-                                            id="emi-roi" onchange="dispROI()">
-                                        <div class="row">
-                                            <span class="col">1%</span>
-                                            <span class="text-end col">36%</span>
-                                        </div>
+                                        <label class="form-label" for="emi-roi">Interest Rate (% a year)</label>
+                                        <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="emi-roi" data-sync="emi-roiR"
+                                            min="1" step="any" value="8"><span class="input-group-text">%</span></div>
+                                        <input type="range" class="form-range" id="emi-roiR" data-sync="emi-roi" min="1" max="36" step=".1" value="8" aria-label="Interest Rate (% a year) slider">
                                     </div>
                                     <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="dage" class="form-label">Duration (years)</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">
-                                                    <span class="fs-4" id="dur-disp">5</span>
-                                                    <span>Yr</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1" max="25" step="1" value="10"
-                                            id="dage" onchange="dispTime()">
-                                        <div class="row">
-                                            <div class="col">
-                                                <span>1</span>
-                                            </div>
-                                            <div class="col">
-                                                <span class="float-end">25</span>
-                                            </div>
-                                        </div>
+                                        <label class="form-label" for="dage">Duration</label>
+                                        <div class="input-group"><input type="number" inputmode="numeric" class="form-control" id="dage" data-sync="dageR"
+                                            min="1" step="1" value="10"><span class="input-group-text">years</span></div>
+                                        <input type="range" class="form-range" id="dageR" data-sync="dage" min="1" max="25" step="1" value="10" aria-label="Duration slider">
                                     </div>
-                                    <div class="my-4">
-                                        <button type="button" onclick="simpleInterestCalculator();"
-                                            class="btn btn-primary rounded-pill shadow-none px-5">Calculate</button>
-                                    </div>
+                                    <button class="btn btn-primary rounded-pill shadow-none px-5 mt-2" type="button" onclick="simpleInterestCalculator();">Calculate</button>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
-                        <div class="card shadow h-100 border-0 mb-3">
-                            <div class="card-body py-0">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body pb-0">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mt-5 mb-0">
-                                            </table>
-                                        </div>
-                                    </div>
-                                    <canvas id="myChart"></canvas>
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">Simple interest</h2>
+                                <div class="ng-kpi mb-3"><small id="ng-l2">Total Amount</small><span class="ng-big" id="ng-k2">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small id="ng-l0">Principal</small><b id="ng-k0">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small id="ng-l1">Total Interest</small><b id="ng-k1">–</b></div></div>
                                 </div>
+                                <div class="ng-bar mb-1" aria-hidden="true"><span id="ng-b0" style="background:var(--ng-chart-1);width:50%"></span><span id="ng-b1" style="background:var(--ng-chart-2);width:50%"></span></div>
+                                <div class="ng-legend small"><span style="background:var(--ng-chart-1)"></span>Principal &nbsp; <span style="background:var(--ng-chart-2)"></span>Total Interest</div>
                             </div>
                         </div>
                     </div>
@@ -1282,37 +1230,34 @@
     </footer>
     <!-- Option 1: Bootstrap Bundle with Popper -->
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
 <!-- interest-deep:js -->
     <script>
-        var ngChart;
-        function ngr(x) { return "₹" + Math.round(x).toLocaleString("en-IN"); }
+        function ngr(x) { return isFinite(x) ? "₹" + Math.round(x).toLocaleString("en-IN") : "–"; }
         function ngv(id) { var n = parseFloat(document.getElementById(id).value); return isFinite(n) ? n : 0; }
         function ngSet(id, t) { var e = document.getElementById(id); if (e) e.textContent = t; }
-        function ngTable(rows) {
-            document.getElementById("myTbl").innerHTML = "<tbody>" + rows.map(function (r) {
-                return "<tr><td>" + r[0] + "</td><td class='text-end fw-bold'>" + r[1] + "</td></tr>"; }).join("") + "</tbody>";
+        function ngTable(rows) {   // result tiles: label ng-l<k>, value ng-k<k>
+            rows.forEach(function (r, k) { ngSet("ng-l" + k, r[0]); ngSet("ng-k" + k, r[1]); });
         }
-        function ngPie(labels, vals) {
-            if (ngChart) ngChart.destroy();
-            ngChart = new Chart("myChart", { type: "pie", data: { labels: labels, datasets: [{ backgroundColor: ["#03a9f4", "#f50057"], data: vals }] },
-                options: { legend: { display: true } } });
+        function ngBar(vals) {   // two-part .ng-bar (replaces the old pie chart)
+            var a = Math.max(vals[0], 0) || 0, b = Math.max(vals[1], 0) || 0, t = a + b;
+            [a, b].forEach(function (v, k) { var e = document.getElementById("ng-b" + k); if (e) e.style.width = (t ? v / t * 100 : 0) + "%"; });
         }
-        function ngLive(ids, fn) {
-            ids.forEach(function (id) { var e = document.getElementById(id); if (e) e.addEventListener("input", fn); });
+        function ngSync(fn) {   // number box <-> slider pairs (data-sync), recalculate on every change
+            document.querySelectorAll("[data-sync]").forEach(function (el) {
+                el.addEventListener("input", function () {
+                    var o = document.getElementById(el.dataset.sync);
+                    if (o && el.value !== "") { o.value = el.value; if (o.type === "range") o.dispatchEvent(new Event("change")); }
+                    fn();
+                });
+            });
         }
-        function ngLabels() { ngSet("inv-disp", Math.round(ngv("totinv")).toLocaleString("en-IN")); ngSet("roi-disp", ngv("emi-roi")); ngSet("dur-disp", ngv("dage")); }
-        function dispInv() { simpleInterestCalculator(); }
-        function dispROI() { simpleInterestCalculator(); }
-        function dispTime() { simpleInterestCalculator(); }
         function simpleInterestCalculator() {
-            ngLabels();
             var P = ngv("totinv"), r = ngv("emi-roi"), t = ngv("dage");
             var I = Math.round(P * r * t / 100);
             ngTable([["Principal", ngr(P)], ["Total Interest", ngr(I)], ["Total Amount", ngr(P + I)]]);
-            ngPie(["Principal", "Total Interest"], [P, I]);
+            ngBar([P, I]);
         }
-        ngLive(["totinv", "emi-roi", "dage"], simpleInterestCalculator);
+        ngSync(simpleInterestCalculator);
         simpleInterestCalculator();
     </script>
 <!-- /interest-deep:js -->

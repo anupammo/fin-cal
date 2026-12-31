@@ -198,96 +198,52 @@
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="./">Home</a></li>
-                                            <li class="breadcrumb-item active" aria-current="lumpsum-calculator">Lumpsum
-                                                Calculator</li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="lead fs-3 mb-5 px-5">Lumpsum Calculator Online: Making Financial Planning
-                                    Breeze</h1>
-                                <form class="px-5 lead fs-6">
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">Home</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">Lumpsum Calculator</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fw-bold fs-3 mb-4">Lumpsum Calculator Online: Making Financial Planning Breeze</h1>
+                                <form class="ng-calc" onsubmit="return false">
                                     <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label class="form-label">Principal Amount </label>
-                                            </div>
-                                            <div class="col">
-                                                <label for="totinv" class="form-label float-end">₹
-                                                    <span class="fs-4" id="inv-disp">400000</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="0" max="1000000" step="50000"
-                                            value="400000" id="totinv" onchange="dispInv()">
-                                        <div class="row">
-                                            <span class="col">0</span>
-                                            <span class="text-end col">1000000</span>
-                                        </div>
+                                        <label class="form-label" for="totinv">Principal Amount</label>
+                                        <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="totinv" data-sync="totinvR"
+                                            min="0" step="any" value="400000"></div>
+                                        <input type="range" class="form-range" id="totinvR" data-sync="totinv" min="0" max="1000000" step="50000" value="400000" aria-label="Principal Amount slider">
                                     </div>
                                     <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="emi-roi" class="form-label">Expected return (% a year)</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">
-                                                    <span id="roi-disp" class="fs-4">9</span>
-                                                    <span>%</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="5" max="15" step=".1" value="9"
-                                            id="emi-roi" onchange="dispROI()">
-                                        <div class="row">
-                                            <span class="col">5</span>
-                                            <span class="text-end col">15</span>
-                                        </div>
+                                        <label class="form-label" for="emi-roi">Expected return (% a year)</label>
+                                        <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="emi-roi" data-sync="emi-roiR"
+                                            min="5" step="any" value="9"><span class="input-group-text">%</span></div>
+                                        <input type="range" class="form-range" id="emi-roiR" data-sync="emi-roi" min="5" max="15" step=".1" value="9" aria-label="Expected return (% a year) slider">
                                     </div>
                                     <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label class="form-label">Duration</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">
-                                                    <span class="fs-4" id="dur-disp">10</span>
-                                                    <span>Yr</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1" max="25" step="1" value="10"
-                                            id="dage" onchange="dispTime()">
-                                        <div class="row">
-                                            <span class="col">1</span>
-                                            <span class="text-end col">25</span>
-                                        </div>
+                                        <label class="form-label" for="dage">Duration</label>
+                                        <div class="input-group"><input type="number" inputmode="numeric" class="form-control" id="dage" data-sync="dageR"
+                                            min="1" step="1" value="10"><span class="input-group-text">years</span></div>
+                                        <input type="range" class="form-range" id="dageR" data-sync="dage" min="1" max="25" step="1" value="10" aria-label="Duration slider">
                                     </div>
-                                    <div class="my-4">
-                                        <button type="button" onclick="resultLumpsum();"
-                                            class="btn btn-primary rounded-pill shadow-none px-5">Calculate</button>
-                                    </div>
+                                    <button class="btn btn-primary rounded-pill shadow-none px-5 mt-2" type="button" onclick="resultLumpsum();">Calculate</button>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="p-5">
-                                    <div class="card border-0">
-                                        <div class="card-body pb-0">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div> <canvas id="myChart"></canvas>
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">Your lumpsum returns</h2>
+                                <div class="ng-kpi mb-3"><small id="ng-l2">Matured Amount</small><span class="ng-big" id="ng-k2">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small id="ng-l0">Total Investment</small><b id="ng-k0">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small id="ng-l1">Estimated returns</small><b id="ng-k1">–</b></div></div>
                                 </div>
+                                <div class="ng-bar mb-1" aria-hidden="true"><span id="ng-b0" style="background:var(--ng-chart-1);width:50%"></span><span id="ng-b1" style="background:var(--ng-chart-2);width:50%"></span></div>
+                                <div class="ng-legend small"><span style="background:var(--ng-chart-1)"></span>Total Investment &nbsp; <span style="background:var(--ng-chart-2)"></span>Estimated returns</div>
                             </div>
                         </div>
                     </div>
@@ -794,21 +750,21 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
-        function dispInv() {
-            let invdisp = document.getElementById("totinv").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
+        function ngr(x) { x = Number(x); return isFinite(x) ? "₹" + Math.round(x).toLocaleString("en-IN") : "–"; }
+        function ngSet(id, t) { var e = document.getElementById(id); if (e) e.textContent = t; }
+        function ngBar(vals) {   // two-part .ng-bar (replaces the old pie chart)
+            var a = Math.max(Number(vals[0]), 0) || 0, b = Math.max(Number(vals[1]), 0) || 0, t = a + b;
+            [a, b].forEach(function (v, k) { var e = document.getElementById("ng-b" + k); if (e) e.style.width = (t ? v / t * 100 : 0) + "%"; });
         }
-
-        function dispROI() {
-            let aged = document.getElementById("emi-roi").value;
-            document.getElementById("roi-disp").innerHTML = aged;
-        }
-
-        function dispTime() {
-            let invdisp = document.getElementById("dage").value;
-            document.getElementById("dur-disp").innerHTML = invdisp;
+        function ngSync(fn) {   // number box <-> slider pairs (data-sync), recalculate on every change
+            document.querySelectorAll("[data-sync]").forEach(function (el) {
+                el.addEventListener("input", function () {
+                    var o = document.getElementById(el.dataset.sync);
+                    if (o && el.value !== "") { o.value = el.value; if (o.type === "range") o.dispatchEvent(new Event("change")); }
+                    fn();
+                });
+            });
         }
 
         function resultLumpsum() {
@@ -818,7 +774,7 @@
 
             function calculateLumpsum(principal, interestRate, timePeriod) {
                 if (isNaN(principal) || isNaN(interestRate) || isNaN(timePeriod)) {
-                    return "Please enter valid numerical values.";
+                    return NaN;
                 }
                 const decimalInterestRate = interestRate / 100;
                 const finalAmount = principal * Math.pow(1 + decimalInterestRate, timePeriod);
@@ -829,31 +785,13 @@
             let result = calculateLumpsum(principalAmount, interestRatePercent, timeInYears);
             let totali = (result - principalAmount);
 
-            let tblVal = "<tbody><tr><td>Total Investment</td><td class='text-end'>₹ <span class='fs-5'>" + principalAmount + "</span></td></tr><tr><td>Estimated returns</td><td class='text-end'>₹ <span class='fs-5'>" + totali + "</span></td</tr><tr><td>Matured Amount</td><td class='text-end'>₹ <span class='fs-5'>" + result + "</span></td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-
-            var xValues = ["Total Investment", "Estimated returns"];
-            var yValues = [principalAmount, totali];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors, data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
+            ngSet("ng-k0", ngr(principalAmount));
+            ngSet("ng-k1", ngr(totali));
+            ngSet("ng-k2", ngr(result));
+            ngBar([principalAmount, totali]);
         }
+        ngSync(resultLumpsum);
+        resultLumpsum();
     </script>
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>

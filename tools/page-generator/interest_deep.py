@@ -22,6 +22,9 @@ Calculator fixes (legacy pages):
   compound  "Quarterly" option compounded 3 times a year instead of 4; rate slider moved in whole percent only
   inflation  value in today's money used amount x (1 - i)^years; the right formula is amount / (1 + i)^years
   FD, SB  deposit/balance slider stopped at ₹1 lakh (now ₹10 lakh)
+  results (v3 layout)  the header markup is .ng-kpi tiles (ids ng-l<k> / ng-k<k>, filled by ngTable in row order) and a
+          two-part .ng-bar (ng-b0 / ng-b1, ngBar) instead of the #myTbl table and Chart.js pie; inputs are number box +
+          slider pairs kept in step by ngSync (data-sync). The header itself is page HTML, not written here.
 
 Idempotent: blocks sit between <!-- interest-deep:* --> markers and are replaced on every run; text fixes match
 only the old text. Ends by running tools/sync-faq-schema.py --fix on the legacy pages; the generated pages'
@@ -220,21 +223,24 @@ def check_dupes(f, s):
 
 
 # ---------------------------------------------------------------- calculator scripts (legacy pages)
-JS_HEAD = '''        var ngChart;
-        function ngr(x) { return "₹" + Math.round(x).toLocaleString("en-IN"); }
+JS_HEAD = '''        function ngr(x) { return isFinite(x) ? "₹" + Math.round(x).toLocaleString("en-IN") : "–"; }
         function ngv(id) { var n = parseFloat(document.getElementById(id).value); return isFinite(n) ? n : 0; }
         function ngSet(id, t) { var e = document.getElementById(id); if (e) e.textContent = t; }
-        function ngTable(rows) {
-            document.getElementById("myTbl").innerHTML = "<tbody>" + rows.map(function (r) {
-                return "<tr><td>" + r[0] + "</td><td class='text-end fw-bold'>" + r[1] + "</td></tr>"; }).join("") + "</tbody>";
+        function ngTable(rows) {   // result tiles: label ng-l<k>, value ng-k<k>
+            rows.forEach(function (r, k) { ngSet("ng-l" + k, r[0]); ngSet("ng-k" + k, r[1]); });
         }
-        function ngPie(labels, vals) {
-            if (ngChart) ngChart.destroy();
-            ngChart = new Chart("myChart", { type: "pie", data: { labels: labels, datasets: [{ backgroundColor: ["#03a9f4", "#f50057"], data: vals }] },
-                options: { legend: { display: true } } });
+        function ngBar(vals) {   // two-part .ng-bar (replaces the old pie chart)
+            var a = Math.max(vals[0], 0) || 0, b = Math.max(vals[1], 0) || 0, t = a + b;
+            [a, b].forEach(function (v, k) { var e = document.getElementById("ng-b" + k); if (e) e.style.width = (t ? v / t * 100 : 0) + "%"; });
         }
-        function ngLive(ids, fn) {
-            ids.forEach(function (id) { var e = document.getElementById(id); if (e) e.addEventListener("input", fn); });
+        function ngSync(fn) {   // number box <-> slider pairs (data-sync), recalculate on every change
+            document.querySelectorAll("[data-sync]").forEach(function (el) {
+                el.addEventListener("input", function () {
+                    var o = document.getElementById(el.dataset.sync);
+                    if (o && el.value !== "") { o.value = el.value; if (o.type === "range") o.dispatchEvent(new Event("change")); }
+                    fn();
+                });
+            });
         }
 '''
 
@@ -244,91 +250,63 @@ def js_block(body):
 
 
 JS = {
-    FD_F: ('fdCalc', '''        function ngLabels() { ngSet("inv-disp", ngr(ngv("fd_toti"))); ngSet("age-disp", ngv("fd_roi") + "%"); ngSet("dur-disp", ngv("fd_idur") + " yr"); }
-        function dispInv() { fdCalc(); }
-        function dispROI() { fdCalc(); }
-        function dispTime() { fdCalc(); }
-        function fdCalc() {
-            ngLabels();
+    FD_F: ('fdCalc', '''        function fdCalc() {
             var P = ngv("fd_toti"), r = ngv("fd_roi"), y = ngv("fd_idur");
             var I = Math.round(P * (Math.pow(1 + r / 400, 4 * y) - 1)); // quarterly compounding, as banks do for cumulative FDs
             ngTable([["Total Investment", ngr(P)], ["Total Interest", ngr(I)], ["Maturity Value", ngr(P + I)]]);
-            ngPie(["Total Investment", "Total Interest"], [P, I]);
+            ngBar([P, I]);
         }
-        ngLive(["fd_toti", "fd_roi", "fd_idur"], fdCalc);
+        ngSync(fdCalc);
         fdCalc();
 '''),
-    RD_F: ('fdCalc', '''        function ngLabels() { ngSet("inv-disp", ngr(ngv("fd_toti"))); ngSet("age-disp", ngv("fd_roi") + "%"); ngSet("dur-disp", ngv("fd_idur") + " yr"); }
-        function dispInv() { fdCalc(); }
-        function dispROI() { fdCalc(); }
-        function dispTime() { fdCalc(); }
-        function calculateMaturityValue(monthlyDeposit, annualInterestRate, compoundingFrequency, tenureInYears) {
+    RD_F: ('fdCalc', '''        function calculateMaturityValue(monthlyDeposit, annualInterestRate, compoundingFrequency, tenureInYears) {
             var i = annualInterestRate / 100 / compoundingFrequency;
             return monthlyDeposit * (Math.pow(1 + i, compoundingFrequency * tenureInYears) - 1) / (1 - Math.pow(1 + i, -1 / 3));
         }
         function fdCalc() {
-            ngLabels();
             var R = ngv("fd_toti"), r = ngv("fd_roi"), y = ngv("fd_idur");
             var M = Math.round(calculateMaturityValue(R, r, 4, y)), P = R * 12 * y, I = M - P; // every instalment of the tenure
             ngTable([["Total Investment", ngr(P)], ["Total Interest", ngr(I)], ["Maturity Value", ngr(M)]]);
-            ngPie(["Total Investment", "Total Interest"], [P, I]);
+            ngBar([P, I]);
         }
-        ngLive(["fd_toti", "fd_roi", "fd_idur"], fdCalc);
+        ngSync(fdCalc);
         fdCalc();
 '''),
     SB_F: ('sbCalc', '''        function sbCalc() {
-            var P = ngv("scroll_ti"), r = ngv("scroll_ri"), y = ngv("scroll_tm");
+            var P = ngv("amt_ti"), r = ngv("amt_ri"), y = ngv("amt_tm");
             var I = Math.round(P * (Math.pow(1 + r / 400, 4 * y) - 1)); // interest credited every quarter
             ngTable([["Balance", ngr(P)], ["Interest earned", ngr(I)], ["Balance with interest", ngr(P + I)]]);
-            ngPie(["Balance", "Interest earned"], [P, I]);
+            ngBar([P, I]);
         }
-        ngLive(["scroll_ti", "amt_ti", "scroll_ri", "amt_ri", "scroll_tm", "amt_tm"], sbCalc);
+        ngSync(sbCalc);
         sbCalc();
 '''),
-    CI_F: ('vDisp', '''        var NG_FREQ = { "1": "Yearly", "2": "Half-yearly", "4": "Quarterly", "12": "Monthly" };
-        function ngLabels() { ngSet("inv-disp", Math.round(ngv("p")).toLocaleString("en-IN")); ngSet("age-disp", ngv("i")); ngSet("dur-disp", ngv("t"));
-            ngSet("freq-disp", NG_FREQ[document.getElementById("f").value] || ""); }
-        function dispP() { vDisp(); }
-        function dispI() { vDisp(); }
-        function dispT() { vDisp(); }
-        function dispF() { vDisp(); }
-        function vDisp() {
-            ngLabels();
+    CI_F: ('vDisp', '''        function vDisp() {
             var P = ngv("p"), r = ngv("i") / 100, t = ngv("t"), n = parseInt(document.getElementById("f").value, 10) || 1;
             var A = Math.round(P * Math.pow(1 + r / n, n * t)), I = A - P;
             ngTable([["Total Investment", ngr(P)], ["Total Interest", ngr(I)], ["Maturity Value", ngr(A)]]);
-            ngPie(["Total Investment", "Total Interest"], [P, I]);
+            ngBar([P, I]);
         }
-        ngLive(["p", "i", "t", "f"], vDisp);
+        ngSync(vDisp);
         document.getElementById("f").addEventListener("change", vDisp);
         vDisp();
 '''),
-    SI_F: ('simpleInterestCalculator', '''        function ngLabels() { ngSet("inv-disp", Math.round(ngv("totinv")).toLocaleString("en-IN")); ngSet("roi-disp", ngv("emi-roi")); ngSet("dur-disp", ngv("dage")); }
-        function dispInv() { simpleInterestCalculator(); }
-        function dispROI() { simpleInterestCalculator(); }
-        function dispTime() { simpleInterestCalculator(); }
-        function simpleInterestCalculator() {
-            ngLabels();
+    SI_F: ('simpleInterestCalculator', '''        function simpleInterestCalculator() {
             var P = ngv("totinv"), r = ngv("emi-roi"), t = ngv("dage");
             var I = Math.round(P * r * t / 100);
             ngTable([["Principal", ngr(P)], ["Total Interest", ngr(I)], ["Total Amount", ngr(P + I)]]);
-            ngPie(["Principal", "Total Interest"], [P, I]);
+            ngBar([P, I]);
         }
-        ngLive(["totinv", "emi-roi", "dage"], simpleInterestCalculator);
+        ngSync(simpleInterestCalculator);
         simpleInterestCalculator();
 '''),
-    INF_F: ('fdCalc', '''        function ngLabels() { ngSet("inv-disp", ngr(ngv("fd_toti"))); ngSet("age-disp", ngv("fd_roi") + "%"); ngSet("dur-disp", ngv("fd_idur") + " yr"); }
-        function dispInv() { fdCalc(); }
-        function dispROI() { fdCalc(); }
-        function dispTime() { fdCalc(); }
-        function fdCalc() {
-            ngLabels();
+    INF_F: ('fdCalc', '''        function fdCalc() {
             var A = ngv("fd_toti"), i = ngv("fd_roi") / 100, y = ngv("fd_idur");
             var V = Math.round(A / Math.pow(1 + i, y)), C = Math.round(A * Math.pow(1 + i, y)); // buying power, and the future price of the same things
             ngTable([["Amount today", ngr(A)], ["Worth in today's money after " + y + " yr", ngr(V)], ["Buying power lost", ngr(A - V)], ["Cost of the same things then", ngr(C)]]);
-            ngPie(["Worth in today's money", "Lost to inflation"], [V, A - V]);
+            ngBar([V, A - V]);
         }
-        ngLive(["fd_toti", "fd_roi", "fd_idur"], fdCalc);
+        ngSync(fdCalc);
         fdCalc();
 '''),
 }

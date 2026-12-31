@@ -493,94 +493,52 @@
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="./">Home</a></li>
-                                            <li class="breadcrumb-item active" aria-current="emi-calculator">EMI
-                                                Calculator</li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="lead fs-3 mb-5 px-5">EMI Calculator: monthly instalment, interest and schedule for any loan</h1>
-                                <form class="px-5 lead fs-6">
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">Home</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">EMI Calculator</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fw-bold fs-3 mb-4">EMI Calculator: monthly instalment, interest and schedule for any loan</h1>
+                                <form class="ng-calc" onsubmit="return false">
                                     <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="totinv" class="form-label">Loan amount</label>
-                                            </div>
-                                            <div class="col">
-                                                <label for="totinv" class="form-label float-end">₹
-                                                    <span class="fs-4" id="inv-disp">10,00,000</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="10000" max="5000000" step="10000"
-                                            value="1000000" id="totinv" onchange="dispInv()">
-                                        <div class="row">
-                                            <span class="col">₹10,000</span>
-                                            <span class="text-end col">₹50 lakh</span>
-                                        </div>
+                                        <label class="form-label" for="totinv">Loan amount</label>
+                                        <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="totinv" data-sync="totinvR"
+                                            min="10000" step="any" value="1000000"></div>
+                                        <input type="range" class="form-range" id="totinvR" data-sync="totinv" min="10000" max="5000000" step="10000" value="1000000" aria-label="Loan amount slider">
                                     </div>
                                     <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="emi-roi" class="form-label">Interest rate (yearly)</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">
-                                                    <span id="roi-disp" class="fs-4">10</span>
-                                                    <span>%</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="5" max="24" step=".1" value="10"
-                                            id="emi-roi" onchange="dispROI()">
-                                        <div class="row">
-                                            <span class="col">5%</span>
-                                            <span class="text-end col">24%</span>
-                                        </div>
+                                        <label class="form-label" for="emi-roi">Interest rate (yearly)</label>
+                                        <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="emi-roi" data-sync="emi-roiR"
+                                            min="5" step="any" value="10"><span class="input-group-text">%</span></div>
+                                        <input type="range" class="form-range" id="emi-roiR" data-sync="emi-roi" min="5" max="24" step=".1" value="10" aria-label="Interest rate (yearly) slider">
                                     </div>
                                     <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="dage" class="form-label">Loan tenure</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">
-                                                    <span class="fs-4" id="dur-disp">5</span>
-                                                    <span>Yr</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1" max="30" step="1" value="5"
-                                            id="dage" onchange="dispTime()">
-                                        <div class="row">
-                                            <span class="col">1 yr</span>
-                                            <span class="text-end col">30 yr</span>
-                                        </div>
+                                        <label class="form-label" for="dage">Loan tenure</label>
+                                        <div class="input-group"><input type="number" inputmode="numeric" class="form-control" id="dage" data-sync="dageR"
+                                            min="1" step="1" value="5"><span class="input-group-text">years</span></div>
+                                        <input type="range" class="form-range" id="dageR" data-sync="dage" min="1" max="30" step="1" value="5" aria-label="Loan tenure slider">
                                     </div>
-                                    <div class="my-4">
-                                        <button type="button" onclick="resultEMI();"
-                                            class="btn btn-primary rounded-pill shadow-none px-5">Calculate</button>
-                                    </div>
+                                    <button class="btn btn-primary rounded-pill shadow-none px-5 mt-2" type="button" onclick="resultEMI();">Calculate</button>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body pb-0">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div> <canvas id="myChart"></canvas>
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">Your EMI</h2>
+                                <div class="ng-kpi mb-3"><small id="ng-l0">Monthly EMI</small><span class="ng-big" id="ng-k0">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small id="ng-l1">Total interest</small><b id="ng-k1">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small id="ng-l2">Total payment (principal + interest)</small><b id="ng-k2">–</b></div></div>
+                                </div>
+                                <div class="ng-bar mb-1" aria-hidden="true"><span id="ng-b0" style="background:var(--ng-chart-1);width:50%"></span><span id="ng-b1" style="background:var(--ng-chart-3);width:50%"></span></div>
+                                <div class="ng-legend small"><span style="background:var(--ng-chart-1)"></span>Principal &nbsp; <span style="background:var(--ng-chart-3)"></span>Total interest</div>
 <!-- loan-deep:sched -->
                                     <details class="mt-3"><summary class="fw-semibold lead fs-6">Year-by-year schedule</summary>
                                         <div class="table-responsive mt-2"><table class="table table-sm small align-middle mb-0">
@@ -588,7 +546,6 @@
                                             <tbody id="emiYears"></tbody></table></div>
                                     </details>
 <!-- /loan-deep:sched -->
-                                </div>
                             </div>
                         </div>
                     </div>
@@ -870,26 +827,18 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
 <!-- loan-deep:js -->
     <script>
         (function () {
-            var $ = function (id) { return document.getElementById(id); }, chart;
-            function f(x) { return '₹' + Math.round(x).toLocaleString('en-IN'); }
-            function show() {
-                $('inv-disp').textContent = (+$('totinv').value).toLocaleString('en-IN');
-                $('roi-disp').textContent = $('emi-roi').value;
-                $('dur-disp').textContent = $('dage').value;
-            }
-            window.dispInv = window.dispROI = window.dispTime = show;
+            var $ = function (id) { return document.getElementById(id); };
+            function f(x) { return isFinite(x) ? '₹' + Math.round(x).toLocaleString('en-IN') : '–'; }
             function resultEMI() {
-                show();
                 var p = +$('totinv').value, i = $('emi-roi').value / 1200, n = Math.round($('dage').value * 12);
-                if (!p || !n) { $('myTbl').innerHTML = ''; $('emiYears').innerHTML = ''; return; }
+                if (!p || !n) { ['ng-k0', 'ng-k1', 'ng-k2'].forEach(function (k) { $(k).textContent = '–'; }); $('emiYears').innerHTML = ''; return; }
                 var emi = i ? p * i * Math.pow(1 + i, n) / (Math.pow(1 + i, n) - 1) : p / n, total = emi * n, interest = total - p;
-                $('myTbl').innerHTML = '<tbody><tr><td>Monthly EMI</td><td class="text-end"><span class="fs-5">' + f(emi) + '</span></td></tr>' +
-                    '<tr><td>Total interest</td><td class="text-end"><span class="fs-5">' + f(interest) + '</span></td></tr>' +
-                    '<tr><td>Total payment (principal + interest)</td><td class="text-end"><span class="fs-5">' + f(total) + '</span></td></tr></tbody>';
+                $('ng-k0').textContent = f(emi);
+                $('ng-k1').textContent = f(interest);
+                $('ng-k2').textContent = f(total);
                 var rows = '', b = p;
                 for (var y = 1; y <= Math.ceil(n / 12); y++) {
                     var yp = 0, yi = 0;
@@ -897,15 +846,18 @@
                     rows += '<tr><td>' + y + '</td><td class="text-end">' + f(yp) + '</td><td class="text-end">' + f(yi) + '</td><td class="text-end">' + f(Math.max(b, 0)) + '</td></tr>';
                 }
                 $('emiYears').innerHTML = rows;
-                if (window.Chart) {
-                    if (chart) chart.destroy();
-                    chart = new Chart('myChart', { type: 'pie', data: { labels: ['Principal', 'Total interest'],
-                        datasets: [{ backgroundColor: ['#03a9f4', '#f50057'], data: [Math.round(p), Math.round(interest)] }] },
-                        options: { legend: { display: true } } });
-                }
+                var a = Math.round(p), c = Math.max(Math.round(interest), 0), t = a + c;   // principal vs interest bar (was a pie chart)
+                $('ng-b0').style.width = (t ? a / t * 100 : 0) + '%';
+                $('ng-b1').style.width = (t ? c / t * 100 : 0) + '%';
             }
             window.resultEMI = resultEMI;
-            ['totinv', 'emi-roi', 'dage'].forEach(function (id) { $(id).addEventListener('input', resultEMI); });
+            document.querySelectorAll('[data-sync]').forEach(function (el) {   // number box <-> slider pairs
+                el.addEventListener('input', function () {
+                    var o = $(el.dataset.sync);
+                    if (o && el.value !== '') { o.value = el.value; if (o.type === 'range') o.dispatchEvent(new Event('change')); }
+                    resultEMI();
+                });
+            });
             resultEMI();
         })();
     </script>

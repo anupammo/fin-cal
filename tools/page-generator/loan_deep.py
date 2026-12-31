@@ -526,22 +526,15 @@ EMI_SCHED = '''<!-- loan-deep:sched -->
 EMI_JS = r'''<!-- loan-deep:js -->
     <script>
         (function () {
-            var $ = function (id) { return document.getElementById(id); }, chart;
-            function f(x) { return '₹' + Math.round(x).toLocaleString('en-IN'); }
-            function show() {
-                $('inv-disp').textContent = (+$('totinv').value).toLocaleString('en-IN');
-                $('roi-disp').textContent = $('emi-roi').value;
-                $('dur-disp').textContent = $('dage').value;
-            }
-            window.dispInv = window.dispROI = window.dispTime = show;
+            var $ = function (id) { return document.getElementById(id); };
+            function f(x) { return isFinite(x) ? '₹' + Math.round(x).toLocaleString('en-IN') : '–'; }
             function resultEMI() {
-                show();
                 var p = +$('totinv').value, i = $('emi-roi').value / 1200, n = Math.round($('dage').value * 12);
-                if (!p || !n) { $('myTbl').innerHTML = ''; $('emiYears').innerHTML = ''; return; }
+                if (!p || !n) { ['ng-k0', 'ng-k1', 'ng-k2'].forEach(function (k) { $(k).textContent = '–'; }); $('emiYears').innerHTML = ''; return; }
                 var emi = i ? p * i * Math.pow(1 + i, n) / (Math.pow(1 + i, n) - 1) : p / n, total = emi * n, interest = total - p;
-                $('myTbl').innerHTML = '<tbody><tr><td>Monthly EMI</td><td class="text-end"><span class="fs-5">' + f(emi) + '</span></td></tr>' +
-                    '<tr><td>Total interest</td><td class="text-end"><span class="fs-5">' + f(interest) + '</span></td></tr>' +
-                    '<tr><td>Total payment (principal + interest)</td><td class="text-end"><span class="fs-5">' + f(total) + '</span></td></tr></tbody>';
+                $('ng-k0').textContent = f(emi);
+                $('ng-k1').textContent = f(interest);
+                $('ng-k2').textContent = f(total);
                 var rows = '', b = p;
                 for (var y = 1; y <= Math.ceil(n / 12); y++) {
                     var yp = 0, yi = 0;
@@ -549,15 +542,18 @@ EMI_JS = r'''<!-- loan-deep:js -->
                     rows += '<tr><td>' + y + '</td><td class="text-end">' + f(yp) + '</td><td class="text-end">' + f(yi) + '</td><td class="text-end">' + f(Math.max(b, 0)) + '</td></tr>';
                 }
                 $('emiYears').innerHTML = rows;
-                if (window.Chart) {
-                    if (chart) chart.destroy();
-                    chart = new Chart('myChart', { type: 'pie', data: { labels: ['Principal', 'Total interest'],
-                        datasets: [{ backgroundColor: ['#03a9f4', '#f50057'], data: [Math.round(p), Math.round(interest)] }] },
-                        options: { legend: { display: true } } });
-                }
+                var a = Math.round(p), c = Math.max(Math.round(interest), 0), t = a + c;   // principal vs interest bar (was a pie chart)
+                $('ng-b0').style.width = (t ? a / t * 100 : 0) + '%';
+                $('ng-b1').style.width = (t ? c / t * 100 : 0) + '%';
             }
             window.resultEMI = resultEMI;
-            ['totinv', 'emi-roi', 'dage'].forEach(function (id) { $(id).addEventListener('input', resultEMI); });
+            document.querySelectorAll('[data-sync]').forEach(function (el) {   // number box <-> slider pairs
+                el.addEventListener('input', function () {
+                    var o = $(el.dataset.sync);
+                    if (o && el.value !== '') { o.value = el.value; if (o.type === 'range') o.dispatchEvent(new Event('change')); }
+                    resultEMI();
+                });
+            });
             resultEMI();
         })();
     </script>
@@ -628,8 +624,8 @@ def do_emi():
         s = s[:m.start()] + EMI_JS + s[m.end():]
     # schedule under the result
     s = strip(s, 'sched')
-    a = '                                    </div> <canvas id="myChart"></canvas>\n'
-    assert a in s, 'canvas'
+    a = '                                <div class="ng-legend small"><span style="background:var(--ng-chart-1)"></span>Principal &nbsp; <span style="background:var(--ng-chart-3)"></span>Total interest</div>\n'
+    assert a in s, 'result legend'
     s = s.replace(a, a + EMI_SCHED, 1)
     # inputs: sensible ranges, live display, label fix
     for old, new in [
