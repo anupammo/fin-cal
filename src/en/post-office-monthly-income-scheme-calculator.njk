@@ -250,18 +250,8 @@
                 <div class="row">
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <ul class="list-group list-group-flush">
-                                        <li class="list-group-item lead fs-6 py-1 px-0 border-0 lead fs-6">
-                                            <time pubdate="pubdate" datetime="2024-05-29">Posted May 29, 2024</time>
-                                        </li>
-                                        <li class="list-group-item lead fs-6 pt-0 px-0">
-                                            Author : <a href="https://anupammondal.in" title="Posts by Anupam Mondal"
-                                                rel="author">Anupam Mondal</a>
-                                        </li>
-                                    </ul>
-                                </div>
+                            <div class="card-body px-4 px-md-5 small">
+                                <time pubdate="pubdate" datetime="2024-05-29">Posted May 29, 2024</time> · Author: <a href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">Anupam Mondal</a>
                             </div>
                         </div>
                     </div>
@@ -297,9 +287,9 @@
                     <div class="card shadow border-0 my-4">
                         <div class="card-body px-4 px-md-5">
                             <h2 class="h3 my-3">Post Office MIS monthly income table (7.4%, October–December 2026)</h2>
-                            <p class="lead fs-6">What each deposit pays you every month. You get the full deposit back after 5 years.</p>
+                            <p>What each deposit pays you every month. You get the full deposit back after 5 years.</p>
                             <div class="table-responsive">
-                                <table class="table table-sm lead fs-6 align-middle">
+                                <table class="table table-sm align-middle">
                                     <thead><tr><th scope="col">Deposit</th><th scope="col">Monthly income</th><th scope="col">Yearly income</th><th scope="col">Interest in 5 years</th><th scope="col" class="d-none d-md-table-cell">Total received</th><th scope="col" class="d-none d-md-table-cell">Account</th></tr></thead>
                                     <tbody><tr><th scope="row" class="text-nowrap">₹1 lakh</th><td>₹617</td><td>₹7,400</td><td>₹37,000</td><td class="d-none d-md-table-cell">₹1,37,000</td><td class="d-none d-md-table-cell">Single or joint</td></tr><tr><th scope="row" class="text-nowrap">₹2 lakh</th><td>₹1,233</td><td>₹14,800</td><td>₹74,000</td><td class="d-none d-md-table-cell">₹2,74,000</td><td class="d-none d-md-table-cell">Single or joint</td></tr><tr><th scope="row" class="text-nowrap">₹3 lakh</th><td>₹1,850</td><td>₹22,200</td><td>₹1,11,000</td><td class="d-none d-md-table-cell">₹4,11,000</td><td class="d-none d-md-table-cell">Single or joint</td></tr><tr><th scope="row" class="text-nowrap">₹5 lakh</th><td>₹3,083</td><td>₹37,000</td><td>₹1,85,000</td><td class="d-none d-md-table-cell">₹6,85,000</td><td class="d-none d-md-table-cell">Single or joint</td></tr><tr><th scope="row" class="text-nowrap">₹7 lakh</th><td>₹4,317</td><td>₹51,800</td><td>₹2,59,000</td><td class="d-none d-md-table-cell">₹9,59,000</td><td class="d-none d-md-table-cell">Single or joint</td></tr><tr><th scope="row" class="text-nowrap">₹9 lakh</th><td>₹5,550</td><td>₹66,600</td><td>₹3,33,000</td><td class="d-none d-md-table-cell">₹12,33,000</td><td class="d-none d-md-table-cell">Single or joint</td></tr><tr><th scope="row" class="text-nowrap">₹10 lakh</th><td>₹6,167</td><td>₹74,000</td><td>₹3,70,000</td><td class="d-none d-md-table-cell">₹13,70,000</td><td class="d-none d-md-table-cell">Joint only</td></tr><tr><th scope="row" class="text-nowrap">₹12 lakh</th><td>₹7,400</td><td>₹88,800</td><td>₹4,44,000</td><td class="d-none d-md-table-cell">₹16,44,000</td><td class="d-none d-md-table-cell">Joint only</td></tr><tr><th scope="row" class="text-nowrap">₹15 lakh</th><td>₹9,250</td><td>₹1,11,000</td><td>₹5,55,000</td><td class="d-none d-md-table-cell">₹20,55,000</td><td class="d-none d-md-table-cell">Joint only</td></tr></tbody>
                                 </table>
@@ -314,9 +304,9 @@
                             <h2 class="h3 my-3">How much to deposit for the income you need</h2>
                             <label for="misGoal" class="form-label">Monthly income you want (₹)</label>
                             <input type="number" id="misGoal" class="form-control fs-5" min="100" max="100000" step="100" value="5000" inputmode="numeric">
-                            <p class="lead fs-6 mt-3 mb-1" id="misGoalOut" aria-live="polite"></p>
+                            <p class="mt-3 mb-1" id="misGoalOut" aria-live="polite"></p>
                             <p class="small text-muted" id="misGoalNote"></p>
-                            <ul class="lead fs-6 ps-3 mb-0"><li><b>₹2,000 a month</b>: deposit about ₹3,24,000</li><li><b>₹3,000 a month</b>: deposit about ₹4,86,000</li><li><b>₹5,000 a month</b>: deposit about ₹8,11,000</li><li><b>₹8,000 a month</b>: deposit about ₹12,97,000 (joint account)</li><li><b>₹10,000 a month</b>: deposit about ₹16,22,000 — above the ₹15 lakh MIS limit; see the retiree plan below</li></ul>
+                            <ul class="ps-3 mb-0"><li><b>₹2,000 a month</b>: deposit about ₹3,24,000</li><li><b>₹3,000 a month</b>: deposit about ₹4,86,000</li><li><b>₹5,000 a month</b>: deposit about ₹8,11,000</li><li><b>₹8,000 a month</b>: deposit about ₹12,97,000 (joint account)</li><li><b>₹10,000 a month</b>: deposit about ₹16,22,000 — above the ₹15 lakh MIS limit; see the retiree plan below</li></ul>
                         </div>
                     </div>
                 </div>
@@ -335,10 +325,10 @@
     <section class="mt-5" id="introduction">
         <div class="container">
             <div class="row">
-                <div class="col-md-8 col-12">
+                <div class="col-12">
                     <h2 class="h2 mb-4">Post Office Monthly Income Scheme Calculator helps you to Unlock Financial
                         Clarity</h2>
-                    <p class="lead fs-6">Utilize the Post Office Monthly Income Scheme Calculator, also known as the MIS
+                    <p>Utilize the Post Office Monthly Income Scheme Calculator, also known as the MIS
                         Calculator, to gain insights into your MIS investments. This handy tool simplifies the process
                         of understanding your potential returns. With an attractive interest rate for MIS in Post Office
                         set at 7.4%, you can start investing with as little as ₹1000, and go up to ₹9 lakh for
@@ -349,12 +339,6 @@
                         seasoned one, the Post Office MIS Calculator serves as a reliable companion in navigating the
                         intricacies of the Monthly Income Scheme, ensuring your financial objectives are met
                         effectively.</p>
-                </div>
-                <div class="col-md-4 col-12">
-                    <div class="my-3">
-                        <img loading="lazy" decoding="async" class="float-end" src="res/image/post-office-monthly-income-scheme-calculator.svg"
-                            alt="Post Office MIS Calculator" title="Post Office MIS Calculator">
-                    </div>
                 </div>
             </div>
         </div>
@@ -367,7 +351,7 @@
                         <div class="card-body px-5">
                             <h2 class="h3 my-3">Post Office MIS interest rate history</h2>
                             <div class="table-responsive">
-                                <table class="table table-sm lead fs-6">
+                                <table class="table table-sm">
                                     <tr>
                                         <th>Year</th>
                                         <th>Month</th>
@@ -458,9 +442,9 @@
                         <div class="card-body">
                             <h2 class="h3 my-4 ps-4">How to open Post Office Monthly Income Scheme Plan</h2>
                             <h3 class="h4 ps-4 my-3">Submission Process:</h3>
-                            <p class="lead fs-6 ps-4">To open an account, please complete and sign the following
+                            <p class="ps-4">To open an account, please complete and sign the following
                                 forms/documents and submit them at your preferred Post Office:</p>
-                            <ul class="lead fs-6">
+                            <ul>
                                 <li>Account Opening Form</li>
                                 <li>KYC Form (For new customers or modifications in KYC details)</li>
                                 <li>PAN Card</li>
@@ -489,20 +473,20 @@
     <section>
         <div class="container">
             <div class="row">
-                <div class="col-md-8 col-12">
+                <div class="col-12">
                     <h2 class="h4 my-5">Post Office MIS Calculator : Return, Maturity Value &amp; Formula</h2>
 
-                    <p class="lead fs-6">The formula for calculating POMIS (Post Office Monthly Income Scheme) Monthly
+                    <p>The formula for calculating POMIS (Post Office Monthly Income Scheme) Monthly
                         Interest is: <br />
                         <strong>POMIS Monthly Interest = (Amount Invested x Annual Interest Rate) / 12</strong>
                     </p>
 
-                    <p class="lead fs-6">For example, if you invest ₹1,00,000 at an annual interest rate of 7.4%, the
+                    <p>For example, if you invest ₹1,00,000 at an annual interest rate of 7.4%, the
                         monthly interest payout would be: <br />
                         Monthly Interest = <sup>₹</sup><sub><sup>1,00,000</sup> x <span
                                 style="white-space:nowrap;">7.4%</span></sub>/<sub>12</sub> = ₹617</p>
 
-                    <p class="lead fs-6">This means, over the course of a year, you would receive ₹7,400 in interest,
+                    <p>This means, over the course of a year, you would receive ₹7,400 in interest,
                         paid out monthly. The principal amount remains intact and is returned upon maturity. The
                         <strong>maturity value</strong> of the investment is essentially the sum of all monthly
                         interests plus the initial principal amount. For a 5-year term, the maturity value
@@ -511,38 +495,19 @@
                         Using the same example: <br />Maturity Value = ₹1,00,000 + (617 x 12 x 5) = ₹1,37,000
                     </p>
                 </div>
-                <div class="col-md-4 col-12">
-                    <div id="carouselExampleSlidesOnly" class="carousel slide carousel-fade my-4"
-                        data-bs-ride="carousel">
-                        <div class="carousel-inner">
-                            <div class="carousel-item card active">
-                                <img loading="lazy" decoding="async" src="res/image/post-office-monthly-income-scheme-calculator.webp"
-                                    class="img-fluid d-block mx-auto my-5"
-                                    alt="Post Office Monthly Income Scheme Calculator"
-                                    title="Post Office Monthly Income Scheme Calculator">
-                            </div>
-                            <div class="carousel-item card">
-                                <img loading="lazy" decoding="async" src="res/image/post-office-monthly-income-scheme-calculator-pie-chart.webp"
-                                    class="img-fluid d-block mx-auto my-5"
-                                    alt="Post Office Monthly Income Scheme Calculator Chart"
-                                    title="Post Office Monthly Income Scheme Calculator Chart">
-                            </div>
-                        </div>
-                    </div>
-                </div>
             </div>
             <div class="row">
                 <div class="col-12 py-4">
-                    <p class="lead fs-6">The <strong>Post Office Monthly Income Scheme (POMIS)</strong> is a popular
+                    <p>The <strong>Post Office Monthly Income Scheme (POMIS)</strong> is a popular
                         investment option in India, offering a reliable source of monthly income, particularly for those
                         seeking a fixed return. The scheme is backed by the Government of India, ensuring safety and
                         consistency in returns.</p>
 
-                    <p class="lead fs-6">To calculate the maturity value and monthly returns of POMIS, investors can use
+                    <p>To calculate the maturity value and monthly returns of POMIS, investors can use
                         the <strong>Post Office MIS Calculator</strong>. This tool simplifies the process of estimating
                         the returns on your investment. The formula used by the calculator is:</p>
 
-                    <p class="lead fs-6">The Post Office MIS Calculator is an invaluable tool for investors to plan
+                    <p>The Post Office MIS Calculator is an invaluable tool for investors to plan
                         their finances and understand the potential returns from their investment in POMIS. It's
                         user-friendly and accessible online, making it easier for individuals to manage their
                         investments effectively.</p>
@@ -554,7 +519,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-lg-3 col-md-4 col-12">
-                    <ul class="list-group list-group-flush lead fw-bold fs-6">
+                    <ul class="list-group list-group-flush fw-bold">
                         <li class="list-group-item border-0">
                             <a href="fixed-deposit-fd-calculator"><span class="fs-5">🪙</span> FD Calculator</a>
                         </li>
@@ -608,28 +573,28 @@
                 </div>
                 <div class="col-lg-9 col-md-8 col-12">
                     <h2 class="h4 mb-3 ps-3">What is Post Office Monthly Income Scheme?</h2>
-                    <p class="lead fs-6 ps-3">Post Office Monthly Income Scheme (POMIS) is backed by Indian government.
+                    <p class="ps-3">Post Office Monthly Income Scheme (POMIS) is backed by Indian government.
                         This savings scheme provides or returns a stable and fixed monthly income to the investors. Post
                         Office Monthly Income Scheme Calculator helps to understand MIS Investment. Interest rate 7.4% &
                         start ₹1000 - ₹9 lakh or ₹15 lakh for single or joint accounts.
                     </p>
                     <h2 class="h4 mb-3 ps-3">Eligibility Criteria for Investing in MIS</h2>
-                    <p class="lead fs-6 ps-3">To open an MIS account, an individual must meet certain
+                    <p class="ps-3">To open an MIS account, an individual must meet certain
                         eligibility criteria. The scheme is available to resident Indian individuals above 18
                         years of age. Minors can also invest, but the account must be opened in their guardian's
                         name. Additionally, joint accounts can be opened with a maximum of three adults.</p>
                     <h2 class="h4 mb-3 ps-3">Key Features of the Post Office MIS</h2>
-                    <p class="lead fs-6 ps-3"><strong>Investment Limit :</strong> The maximum investment allowed
+                    <p class="ps-3"><strong>Investment Limit :</strong> The maximum investment allowed
                         for a single account is ₹9 lakhs, while the maximum for a joint account is ₹15 lakhs.
                     </p>
-                    <p class="lead fs-6 ps-3"><strong>Tenure :</strong> The MIS has a fixed tenure of 5 years,
+                    <p class="ps-3"><strong>Tenure :</strong> The MIS has a fixed tenure of 5 years,
                         providing stable returns over the investment period.</p>
-                    <p class="lead fs-6 ps-3"><strong>Interest Rate :</strong> As of Apr 2024, the
+                    <p class="ps-3"><strong>Interest Rate :</strong> As of Apr 2024, the
                         interest rate for the Post Office MIS is 7.4% per annum, payable
                         monthly.</p>
-                    <p class="lead fs-6 ps-3"><strong>Interest Payment :</strong> The interest is paid out
+                    <p class="ps-3"><strong>Interest Payment :</strong> The interest is paid out
                         monthly and can be automatically credited to the investor's savings account.</p>
-                    <p class="lead fs-6 ps-3"><strong>Maturity Amount :</strong> Upon maturity, the principal
+                    <p class="ps-3"><strong>Maturity Amount :</strong> Upon maturity, the principal
                         amount is returned to the investor.</p>
                 </div>
             </div>
@@ -638,23 +603,19 @@
     <section class="my-5">
         <div class="container">
             <div class="row">
-                <div class="col-md-8 col-12">
+                <div class="col-12">
                     <h2 class="h4 my-4">Advantages of Investing in MIS</h2>
-                    <p class="lead fs-6"><strong>High Interest Rate :</strong> High rate of return where 7.4%
+                    <p><strong>High Interest Rate :</strong> High rate of return where 7.4%
                         interest rate that's bitting inflation having almost no risk Invest oppertunity by Post office
                         MIS Plan backed by Government.</p>
-                    <p class="lead fs-6"><strong>Regular Payouts :</strong> The monthly interest payouts
+                    <p><strong>Regular Payouts :</strong> The monthly interest payouts
                         are beneficial for retirees and individuals seeking supplemental income.</p>
-                    <p class="lead fs-6"><strong>Guaranteed Income :</strong> The Post Office MIS provides
+                    <p><strong>Guaranteed Income :</strong> The Post Office MIS provides
                         a steady income stream, ensuring financial stability.</p>
-                    <p class="lead fs-6"><strong>Easy Accessibility :</strong> With numerous post offices
+                    <p><strong>Easy Accessibility :</strong> With numerous post offices
                         across the country, opening and managing an MIS account is convenient.</p>
-                    <p class="lead fs-6"><strong>Low Risk :</strong> Being a government-backed scheme, the
+                    <p><strong>Low Risk :</strong> Being a government-backed scheme, the
                         risk associated with the investment is minimal.</p>
-                </div>
-                <div class="col-md-4 col-12">
-                    <img loading="lazy" decoding="async" class="float-end" src="res/image/post-office-mis-calculator-nivesguru.svg"
-                        alt="Post Office Monthly Income Scheme" title="Post Office Monthly Income Scheme">
                 </div>
             </div>
         </div>
@@ -665,9 +626,9 @@
             <div class="row">
                 <div class="col-12">
                     <h2 class="h3 my-4">MIS vs SCSS vs Post Office TD vs bank FD</h2>
-                    <p class="lead fs-6">All four suit someone who wants steady income. They differ in who can open them, how often they pay and how they are taxed.</p>
+                    <p>All four suit someone who wants steady income. They differ in who can open them, how often they pay and how they are taxed.</p>
                     <div class="table-responsive">
-                        <table class="table table-sm lead fs-6 align-middle">
+                        <table class="table table-sm align-middle">
                             <thead><tr><th scope="col"></th><th scope="col">Post Office MIS</th><th scope="col">SCSS</th><th scope="col">Post Office TD (5 years)</th><th scope="col">Bank FD</th></tr></thead>
                             <tbody>
                                 <tr><th scope="row">Interest (October–December 2026)</th><td>7.4%</td><td>8.2%</td><td>7.5%</td><td>Varies by bank — <a href="/bank-fd-calculator">compare 11 banks</a></td></tr>
@@ -682,7 +643,7 @@
                         </table>
                     </div>
                     <h3 class="h4 mt-4">Which one to pick</h3>
-                    <ul class="lead fs-6">
+                    <ul>
                         <li><b>You need money every month and are under 60:</b> MIS is the simplest government-backed choice.</li>
                         <li><b>You are 60 or older:</b> SCSS usually pays more and gives 80C under the old regime; it pays quarterly, so pair it with MIS for monthly cash.</li>
                         <li><b>You don't need the income now:</b> an RD or a <a href="/post-office-time-deposit-td-calculator">Post Office TD</a> lets interest build up instead of paying it out. Many people send MIS interest into a <a href="/post-office-rd-calculator">Post Office RD</a>.</li>
@@ -691,7 +652,7 @@
                     <div class="card shadow border-0 my-4">
                         <div class="card-body px-4 px-md-5">
                             <h3 class="h4 my-2">Example: a retired couple with ₹30 lakh</h3>
-                            <ul class="lead fs-6 mb-2">
+                            <ul class="mb-2">
                                 <li>₹15 lakh in a joint MIS: <b>₹9,250 every month</b>.</li>
                                 <li>₹15 lakh in SCSS (in one spouse's name): <b>₹30,750 every quarter</b>, about ₹10,250 a month.</li>
                                 <li>Together: about <b>₹19,500 a month</b>, with all ₹30 lakh returned after 5 years.</li>
@@ -709,7 +670,7 @@
             <div class="row">
                 <div class="col-12">
                     <h2 class="h4 mb-3">Tax Benifits for MIS / Monthly Income Scheme</h2>
-                    <p class="lead fs-6">Post Office Monthly Income Scheme don't have any tax exemption like 80C or
+                    <p>Post Office Monthly Income Scheme don't have any tax exemption like 80C or
                         80CCD, no benefit for the scheme. TDS also deducted on your interest earning from POMIS.</p>
                 </div>
             </div>
@@ -943,7 +904,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-4 col-12">
-                    <ul class="list-group lead my-3 fs-6">
+                    <ul class="list-group my-3">
                         <li class="list-group-item bg-light fw-bold">FD Calculators</li>
                         <li class="list-group-item border-bottom-0 py-1">
                             <a href="fixed-deposit-fd-calculator">FD Calculator</a>
@@ -951,7 +912,7 @@
                     </ul>
                 </div>
                 <div class="col-md-4 col-12">
-                    <ul class="list-group lead my-3 fs-6">
+                    <ul class="list-group my-3">
                         <li class="list-group-item bg-light fw-bold">RD Calculators</li>
                         <li class="list-group-item border-bottom-0 py-1">
                             <a href="rd-calculator">RD Calculator</a>
@@ -959,7 +920,7 @@
                     </ul>
                 </div>
                 <div class="col-md-4 col-12">
-                    <ul class="list-group lead my-3 fs-6">
+                    <ul class="list-group my-3">
                         <li class="list-group-item bg-light fw-bold">SB Calculators</li>
                         <li class="list-group-item border-bottom-0 py-1">
                             <a href="sb-calculator">SB Calculator</a>
