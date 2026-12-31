@@ -59,6 +59,8 @@
         ['इनकम टैक्स कैलकुलेटर (हिंदी)', 'hi/income-tax-calculator', 'Tax', 'income tax hindi aaykar'],
         ['80C टैक्स बचत प्लानर (हिंदी)', 'hi/80c-tax-saving-calculator', 'Tax', '80c hindi tax saving'],
         ['80C কর সাশ্রয় প্ল্যানার (বাংলা)', 'bn/80c-tax-saving-calculator', 'Tax', '80c bengali bangla tax saving'],
+        ['XIRR कैलकुलेटर (हिंदी)', 'hi/xirr-calculator', 'Mutual funds', 'xirr hindi sip return'],
+        ['XIRR ক্যালকুলেটর (বাংলা)', 'bn/xirr-calculator', 'Mutual funds', 'xirr bengali bangla sip return'],
         ['In-Hand Salary Calculator', 'salary-calculator', 'Salary', 'ctc take home net pay'],
         ['GST Calculator', 'gst-calculator', 'Tax', 'gst 2.0 cgst sgst igst'],
         ['HRA Calculator', 'hra-calculator', 'Salary', 'house rent allowance exemption'],
