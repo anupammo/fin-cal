@@ -148,7 +148,7 @@ PAGES = {
     'sbi-sb-calculator.html': dict(block=SB, faq=SB_Q, calc='sbCalc', ids=('fd_toti', 'fd_roi', 'fd_idur'),
         amt=('Account balance', 1000, 10000000, 1000, 100000), rate=(1, 8, 0.05, 2.5)),
 }
-NOTE = f'<p class="small text-muted mb-3 px-5" id="sbiRateNote">Enter SBI\'s current rate for your tenure from {SBI}. Senior citizens: use the senior-citizen column.</p>'
+NOTE = f'<p class="small text-muted mb-3" id="sbiRateNote">Enter SBI\'s current rate for your tenure from {SBI}. Senior citizens: use the senior-citizen column.</p>'
 
 
 def lab(n):
@@ -160,35 +160,36 @@ def main():
         s = open(f, encoding='utf-8').read()
         a, r, d = c['ids']; fn = c['calc']
         name, lo, hi, st, dv = c['amt']; rlo, rhi, rst, rdv = c['rate']
-        # calculator: ranges, defaults, labels, live update
-        s = re.sub(rf'<input type="range" class="form-range" min="[\d.]+" max="[\d.]+" step="[\d.]+"\s+value="[\d.]+" id="{a}" on\w+="[^"]*">',
-                   f'<input type="range" class="form-range" min="{lo}" max="{hi}" step="{st}" value="{dv}" id="{a}" oninput="dispInv();{fn}()">', s)
-        s = re.sub(rf'<input type="range" class="form-range" min="[\d.]+" max="[\d.]+" step="[\d.]+" value="[\d.]+"\s+id="{r}" on\w+="[^"]*">',
-                   f'<input type="range" class="form-range" min="{rlo}" max="{rhi}" step="{rst}" value="{rdv}" id="{r}" oninput="dispROI();{fn}()">', s)
-        s = re.sub(rf'<input type="range" class="form-range" min="1" max="25" step="1" value="5"\s+id="{d}" on\w+="[^"]*">',
-                   f'<input type="range" class="form-range" min="1" max="10" step="1" value="5" id="{d}" oninput="dispTime();{fn}()">', s)
-        s = re.sub(rf'(<label for="{a}" class="form-label">)[^<]*', rf'\g<1>{name} (₹)', s)
-        s = re.sub(rf'(<label for="{r}" class="form-label">)[^<]*', r'\g<1>Interest rate (% a year)', s)
-        s = re.sub(rf'(<label for="{d}" class="form-label">)[^<]*', r'\g<1>Period (years)', s)
-        s = re.sub(r'(id="inv-disp">)[^<]*', rf'\g<1>{inr(dv)}', s)
-        s = re.sub(r'(id="age-disp">)[^<]*', rf'\g<1>{rdv:g}%', s)
-        s = re.sub(rf'(id="{a}" oninput="[^"]*">\s*<div class="row">\s*<span class="col">)[^<]*(</span>\s*<span class="text-end col">)[^<]*',
-                   rf'\g<1>₹{lab(lo)}\g<2>₹{lab(hi)}', s)
-        s = re.sub(rf'(id="{r}" oninput="[^"]*">\s*<div class="row">\s*<span class="col">)[^<]*(</span>\s*<span class="text-end col">)[^<]*',
-                   rf'\g<1>{rlo:g}%\g<2>{rhi:g}%', s)
-        s = re.sub(rf'(id="{d}" oninput="[^"]*">\s*<div class="row">\s*<span class="col">)[^<]*(</span>\s*<span class="text-end col">)[^<]*',
-                   r'\g<1>1\g<2>10', s)
-        s = s.replace('document.getElementById("inv-disp").innerHTML = invdisp;', 'document.getElementById("inv-disp").innerHTML = "₹" + (+invdisp).toLocaleString("en-IN");')
-        s = s.replace('document.getElementById("age-disp").innerHTML = aged;', 'document.getElementById("age-disp").innerHTML = aged + "%";')
-        s = re.sub(r'(let tblVal = "[^\n]*?)" \+ (xtinv|toti|mamnt) \+ "', lambda m: m.group(1) + '" + ngr(' + m.group(2) + ') + "', s)
-        while re.search(r'let tblVal = "[^\n]*?" \+ (xtinv|toti|mamnt) \+ "', s):
+        # calculator: ranges, defaults, labels, live update (legacy layout only; the v3 layout is page HTML)
+        if 'class="ng-calc"' not in s:
+            s = re.sub(rf'<input type="range" class="form-range" min="[\d.]+" max="[\d.]+" step="[\d.]+"\s+value="[\d.]+" id="{a}" on\w+="[^"]*">',
+                       f'<input type="range" class="form-range" min="{lo}" max="{hi}" step="{st}" value="{dv}" id="{a}" oninput="dispInv();{fn}()">', s)
+            s = re.sub(rf'<input type="range" class="form-range" min="[\d.]+" max="[\d.]+" step="[\d.]+" value="[\d.]+"\s+id="{r}" on\w+="[^"]*">',
+                       f'<input type="range" class="form-range" min="{rlo}" max="{rhi}" step="{rst}" value="{rdv}" id="{r}" oninput="dispROI();{fn}()">', s)
+            s = re.sub(rf'<input type="range" class="form-range" min="1" max="25" step="1" value="5"\s+id="{d}" on\w+="[^"]*">',
+                       f'<input type="range" class="form-range" min="1" max="10" step="1" value="5" id="{d}" oninput="dispTime();{fn}()">', s)
+            s = re.sub(rf'(<label for="{a}" class="form-label">)[^<]*', rf'\g<1>{name} (₹)', s)
+            s = re.sub(rf'(<label for="{r}" class="form-label">)[^<]*', r'\g<1>Interest rate (% a year)', s)
+            s = re.sub(rf'(<label for="{d}" class="form-label">)[^<]*', r'\g<1>Period (years)', s)
+            s = re.sub(r'(id="inv-disp">)[^<]*', rf'\g<1>{inr(dv)}', s)
+            s = re.sub(r'(id="age-disp">)[^<]*', rf'\g<1>{rdv:g}%', s)
+            s = re.sub(rf'(id="{a}" oninput="[^"]*">\s*<div class="row">\s*<span class="col">)[^<]*(</span>\s*<span class="text-end col">)[^<]*',
+                       rf'\g<1>₹{lab(lo)}\g<2>₹{lab(hi)}', s)
+            s = re.sub(rf'(id="{r}" oninput="[^"]*">\s*<div class="row">\s*<span class="col">)[^<]*(</span>\s*<span class="text-end col">)[^<]*',
+                       rf'\g<1>{rlo:g}%\g<2>{rhi:g}%', s)
+            s = re.sub(rf'(id="{d}" oninput="[^"]*">\s*<div class="row">\s*<span class="col">)[^<]*(</span>\s*<span class="text-end col">)[^<]*',
+                       r'\g<1>1\g<2>10', s)
+            s = s.replace('document.getElementById("inv-disp").innerHTML = invdisp;', 'document.getElementById("inv-disp").innerHTML = "₹" + (+invdisp).toLocaleString("en-IN");')
+            s = s.replace('document.getElementById("age-disp").innerHTML = aged;', 'document.getElementById("age-disp").innerHTML = aged + "%";')
             s = re.sub(r'(let tblVal = "[^\n]*?)" \+ (xtinv|toti|mamnt) \+ "', lambda m: m.group(1) + '" + ngr(' + m.group(2) + ') + "', s)
-        s = re.sub(r'(?:window\.ngChart && window\.ngChart\.destroy\(\); window\.ngChart = )*new Chart\("myChart",',
-                   'window.ngChart && window.ngChart.destroy(); window.ngChart = new Chart("myChart",', s)
-        if 'function ngr(' not in s:
-            s = s.replace(f'        function {fn}() {{', f'        function ngr(x) {{ return "₹" + Math.round(x).toLocaleString("en-IN"); }}\n        document.addEventListener("DOMContentLoaded", function () {{ {fn}(); }});\n        function {fn}() {{', 1)
+            while re.search(r'let tblVal = "[^\n]*?" \+ (xtinv|toti|mamnt) \+ "', s):
+                s = re.sub(r'(let tblVal = "[^\n]*?)" \+ (xtinv|toti|mamnt) \+ "', lambda m: m.group(1) + '" + ngr(' + m.group(2) + ') + "', s)
+            s = re.sub(r'(?:window\.ngChart && window\.ngChart\.destroy\(\); window\.ngChart = )*new Chart\("myChart",',
+                       'window.ngChart && window.ngChart.destroy(); window.ngChart = new Chart("myChart",', s)
+            if 'function ngr(' not in s:
+                s = s.replace(f'        function {fn}() {{', f'        function ngr(x) {{ return "₹" + Math.round(x).toLocaleString("en-IN"); }}\n        document.addEventListener("DOMContentLoaded", function () {{ {fn}(); }});\n        function {fn}() {{', 1)
         if 'id="sbiRateNote"' not in s:
-            s = re.sub(r'(<p class="ng-compare alert[^\n]*</p>\n)', lambda m: m.group(1) + '                        ' + NOTE + '\n', s, count=1)
+            s = re.sub(r'(<p class="ng-compare alert[^\n]*</p>\n)', lambda m: m.group(1) + ' ' * (32 if 'class="ng-calc"' in s else 24) + NOTE + '\n', s, count=1)
         # content block
         s = re.sub(r'<!-- sbi-deep:(?!faq )[\w-]+ -->.*?<!-- /sbi-deep:[\w-]+ -->\n', '', s, flags=re.S)
         s = s.replace('    <section id="bank-links">', c['block'] + '    <section id="bank-links">', 1)

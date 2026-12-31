@@ -920,6 +920,12 @@ body:has([data-custom-class]) table td { border-color: var(--ng-border-strong) !
 .ng-lang-wrap { position: relative; display: inline-flex; align-items: center; }
 .ng-lang-pill { display: none; }
 @media (max-width: 575.98px) {
+    /* Reserve the switch's space from first paint (pages with translations, and the 404 page),
+       so adding it by script does not shift the layout */
+    html:has(link[rel="alternate"][hreflang="hi"]) .ng-nav #ngLang, .ng-nav #ngLang[data-ng-home-langs] {
+        display: inline-flex !important; position: relative; align-items: center; width: 64px; height: var(--ng-tap, 44px); flex: none;
+    }
+    .ng-nav #ngLang .ng-lang-pill { width: 100%; justify-content: center; padding: 0 .4rem; }
     .ng-lang-pill {
         display: inline-flex; align-items: center; gap: .3rem; height: var(--ng-tap, 44px); padding: 0 .7rem;
         border-radius: 999px; background-color: var(--ng-fill-1); color: var(--ng-text); font: 600 .85rem/1 var(--ng-font);
@@ -930,6 +936,7 @@ body:has([data-custom-class]) table td { border-color: var(--ng-border-strong) !
     .ng-lang-wrap:focus-within .ng-lang-pill { outline: 2px solid var(--ng-primary); outline-offset: 2px; }
 }
 @media (max-width: 399.98px) {
+    html:has(link[rel="alternate"][hreflang="hi"]) .ng-nav #ngLang, .ng-nav #ngLang[data-ng-home-langs] { width: var(--ng-tap, 44px); }
     .ng-lang-pill { padding: 0; min-width: var(--ng-tap, 44px); justify-content: center; }
     .ng-lang-pill svg { display: none; }
     .ng-actions { gap: .15rem; }
@@ -937,3 +944,10 @@ body:has([data-custom-class]) table td { border-color: var(--ng-border-strong) !
     .ng-nav .navbar-toggler { padding-left: .3rem; padding-right: .3rem; }
 }
 @media (max-width: 359.98px) { .ng-nav #ngTheme { display: none; } }
+/* Install button on phones: takes the theme button's slot (same size) so the bar never wraps or shifts.
+   Under 360px there is no room, so the bottom install card offers it instead. */
+@media (max-width: 575.98px) {
+    .ng-nav .ng-install-btn { width: var(--ng-tap, 44px); min-width: var(--ng-tap, 44px); }
+    .ng-actions:has(.ng-install-btn:not([hidden])) #ngTheme { display: none; }
+}
+@media (max-width: 359.98px) { .ng-nav .ng-install-btn { display: none !important; } }

@@ -159,7 +159,9 @@ def apply(f, key, prod):
     problems = []
     c = CALC[prod]; fn = c['calc']; a, r, d = IDS
     name, lo, hi, st, dv = c['amt']; rlo, rhi, rst, rdv = c['rate']; yd = c['yrs']
-    if not re.search(rf'^        function {fn}\(\) \{{', s, re.M):
+    if 'class="ng-calc"' in s:
+        pass  # v3 layout (number box + slider, .ng-kpi tiles, .ng-bar) is page HTML now; the legacy fixes below don't apply
+    elif not re.search(rf'^        function {fn}\(\) \{{', s, re.M):
         problems.append(f'function {fn}() not found; calculator left alone')
     else:
         s = slider(s, a, f'min="{lo}" max="{hi}" step="{st}" value="{dv}"', f'dispInv();{fn}()', problems)
@@ -189,11 +191,11 @@ def apply(f, key, prod):
             s = re.sub(rf'^        function {fn}\(\) \{{', lambda m: f'        function ngr(x) {{ return "₹" + Math.round(x).toLocaleString("en-IN"); }}\n'
                        f'        document.addEventListener("DOMContentLoaded", function () {{ {fn}(); }});\n' + m.group(0), s, count=1, flags=re.M)
     b = BANKS[key]
-    note = (f'<p class="small text-muted mb-3 px-5" id="bankRateNote">Enter {b["short"]}\'s current rate for your tenure from '
+    note = (f'<p class="small text-muted mb-3" id="bankRateNote">Enter {b["short"]}\'s current rate for your tenure from '
             f'<a href="{b["url"]}" rel="noopener" target="_blank">{b["short"]}\'s website</a> (Interest rates section).'
             + (' Senior citizens: use the senior-citizen rate.' if prod != 'sb' else '') + '</p>')
-    s = re.sub(r'[ \t]*<p class="small text-muted mb-3 px-5" id="bankRateNote">.*?</p>\n', '', s)
-    s, n = re.subn(r'(<p class="ng-compare alert[^\n]*</p>\n)', lambda m: m.group(1) + '                        ' + note + '\n', s, count=1)
+    s = re.sub(r'[ \t]*<p class="small text-muted mb-3(?: px-5)?" id="bankRateNote">.*?</p>\n', '', s)
+    s, n = re.subn(r'(<p class="ng-compare alert[^\n]*</p>\n)', lambda m: m.group(1) + ' ' * (32 if 'class="ng-calc"' in s else 24) + note + '\n', s, count=1)
     if not n:
         problems.append('compare note not found; rate note not added')
 
