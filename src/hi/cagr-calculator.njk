@@ -1,7 +1,7 @@
 ---json
 {
   "title": "CAGR कैलकुलेटर: निवेश हर साल औसतन कितना बढ़ा? | Nivesguru",
-  "description": "CAGR कैलकुलेटर हिंदी में: शुरुआती रकम, आज की वैल्यू और साल डालें — तुरंत देखें सालाना चक्रवृद्धि बढ़त (CAGR), कुल रिटर्न और पैसा कितने साल में दोगुना होगा।",
+  "description": "CAGR कैलकुलेटर हिंदी में: शुरुआती रकम, आज की वैल्यू और साल डालें — देखें सालाना चक्रवृद्धि बढ़त (CAGR), कुल रिटर्न और दोगुना होने का समय। उदाहरण तालिका और CAGR, ऐब्सोल्यूट रिटर्न व XIRR की तुलना।",
   "translations": [
     "en",
     "hi",
@@ -142,16 +142,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -249,7 +253,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · CAGR = (आख़िरी वैल्यू ÷ शुरुआती रकम)^(1/साल) − 1
                             </div>
@@ -293,32 +297,55 @@
                 <div class="col-12 col-lg-10">
                     <h2>CAGR क्या बताता है</h2>
                     <p>CAGR यानी चक्रवृद्धि सालाना बढ़त दर। अगर ₹1 लाख 5 साल में ₹2 लाख हो गया, तो कुल रिटर्न 100% है — पर यह 5 साल में हुआ। CAGR बताता है कि हर साल औसतन कितना बढ़ा, ताकि आप FD, म्यूचुअल फ़ंड, सोना या प्रॉपर्टी की बराबरी से तुलना कर सकें। इस उदाहरण में CAGR 14.87% है।</p>
+                    <h2>CAGR के उदाहरण: पैसा कितनी तेज़ी से बढ़ा?</h2>
+                    <p>नीचे के आँकड़े ऊपर वाले कैलकुलेटर के फ़ॉर्मूले से निकाले गए हैं। रकमें सिर्फ़ उदाहरण हैं, किसी असली फ़ंड या इंडेक्स का रिटर्न नहीं।</p>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>शुरुआती रकम</th><th class="text-end">आख़िरी वैल्यू</th><th class="text-end">साल</th><th class="text-end">CAGR</th><th class="text-end">दोगुना होने में</th></tr></thead><tbody><tr><td>₹1 लाख</td><td class="text-end">₹2 लाख</td><td class="text-end">5</td><td class="text-end">14.87%</td><td class="text-end">5 साल</td></tr><tr><td>₹1 लाख</td><td class="text-end">₹3 लाख</td><td class="text-end">10</td><td class="text-end">11.61%</td><td class="text-end">6.3 साल</td></tr><tr><td>₹5 लाख</td><td class="text-end">₹8 लाख</td><td class="text-end">4</td><td class="text-end">12.47%</td><td class="text-end">5.9 साल</td></tr></tbody></table></div>
+                        <thead><tr><th>शुरुआत</th><th class="text-end">आख़िर</th><th class="text-end">साल</th><th class="text-end">CAGR</th><th class="text-end d-none d-sm-table-cell">ऐब्सोल्यूट रिटर्न</th></tr></thead><tbody><tr><td>₹1 लाख</td><td class="text-end">₹2 लाख</td><td class="text-end">3</td><td class="text-end">25.99%</td><td class="text-end d-none d-sm-table-cell">100%</td></tr><tr><td>₹1 लाख</td><td class="text-end">₹2 लाख</td><td class="text-end">5</td><td class="text-end">14.87%</td><td class="text-end d-none d-sm-table-cell">100%</td></tr><tr><td>₹1 लाख</td><td class="text-end">₹2 लाख</td><td class="text-end">7</td><td class="text-end">10.41%</td><td class="text-end d-none d-sm-table-cell">100%</td></tr><tr><td>₹1 लाख</td><td class="text-end">₹2 लाख</td><td class="text-end">10</td><td class="text-end">7.18%</td><td class="text-end d-none d-sm-table-cell">100%</td></tr><tr><td>₹1 लाख</td><td class="text-end">₹1.5 लाख</td><td class="text-end">5</td><td class="text-end">8.45%</td><td class="text-end d-none d-sm-table-cell">50%</td></tr><tr><td>₹1 लाख</td><td class="text-end">₹3 लाख</td><td class="text-end">10</td><td class="text-end">11.61%</td><td class="text-end d-none d-sm-table-cell">200%</td></tr><tr><td>₹1 लाख</td><td class="text-end">₹90,000</td><td class="text-end">3</td><td class="text-end">-3.45%</td><td class="text-end d-none d-sm-table-cell">-10%</td></tr></tbody></table></div>
+                    <p class="small text-muted">जाँच लें: ऊपर ₹1,00,000, ₹2,00,000 और 5 साल डालें — CAGR 14.87% आएगा। पैसा 5 साल में दोगुना होने के लिए लगभग 14.9% सालाना चाहिए, 10 साल में दोगुना होने के लिए लगभग 7.2%।</p>
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
                         <div class="card-body"><p class="fw-semibold mb-1">72 का नियम</p><div class="mb-0">72 को CAGR से भाग दें — पैसा लगभग इतने साल में दोगुना होगा। 12% पर 72 ÷ 12 = 6 साल, 8% पर 9 साल। जल्दी से अंदाज़ा लगाने का आसान तरीक़ा।</div></div>
                     </div>
+                    <h2>CAGR का नतीजा कैसे पढ़ें</h2>
+                    <ul>
+                        <li><b>CAGR</b> वह एक जैसी सालाना दर है जो शुरुआती रकम को आख़िरी वैल्यू तक पहुँचाती है। असली रास्ता लगभग हमेशा ज़्यादा ऊबड़-खाबड़ रहा होगा।</li>
+                        <li><b>कुल (ऐब्सोल्यूट) रिटर्न</b>: शुरुआती रकम पर कुल फ़ायदा प्रतिशत में, इस बात से बेपरवाह कि कितना समय लगा।</li>
+                        <li><b>कुल कमाई</b>: आख़िरी वैल्यू − शुरुआती रकम, रुपये में।</li>
+                        <li>नतीजे के नीचे की लाइन बताती है कि इस CAGR पर पैसा <b>कितने साल में दोगुना</b> होता है।</li>
+                        <li><b>साल-दर-साल तालिका</b> दिखाती है कि बढ़त एक जैसी होती तो हर साल वैल्यू कितनी होती — तुलना के लिए, असली इतिहास नहीं।</li>
+                        <li>CAGR एक निवेश के लिए है जिसकी एक शुरुआत और एक अंत हो। बीच में पैसा जोड़ा या निकाला हो, तो <a href="/xirr-calculator">XIRR कैलकुलेटर</a> (अंग्रेज़ी में) इस्तेमाल करें।</li>
+                    </ul>
+                    <h2>एक ही पैसा, तीन पैमाने</h2>
+                    <p>दो उदाहरण। A: 1 जनवरी 2021 को ₹1 लाख लगाए, 1 जनवरी 2026 को ₹2 लाख हो गए। B: 2025 में हर महीने की 5 तारीख़ को ₹10,000 की SIP (कुल ₹1.2 लाख), 5 जनवरी 2026 को वैल्यू ₹1,30,000।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>पैमाना</th><th class="text-end">A: एक लमसम</th><th class="text-end">B: 12 महीने की SIP</th></tr></thead><tbody><tr><td>ऐब्सोल्यूट रिटर्न</td><td class="text-end">100%</td><td class="text-end">8.33%</td></tr><tr><td>CAGR</td><td class="text-end">14.87%</td><td class="text-end">8.33% (पूरे ₹1.2 लाख को पहले दिन लगा मानता है — SIP के लिए ग़लत)</td></tr><tr><td>XIRR</td><td class="text-end">14.86%</td><td class="text-end"><b>15.67%</b></td></tr></tbody></table></div>
+                    <p class="small text-muted">एक लमसम के लिए CAGR और XIRR लगभग बराबर आते हैं (XIRR असली दिन गिनता है, इसलिए दूसरे दशमलव में फ़र्क़ है)। SIP के लिए CAGR रिटर्न को कम दिखाता है, क्योंकि ज़्यादातर किस्तें कुछ ही महीने लगी रहीं। ऐब्सोल्यूट रिटर्न समय को देखता ही नहीं। उदाहरण की रकमें समझाने के लिए गढ़ी गई हैं।</p>
                     <h2>CAGR का इस्तेमाल कब करें, कब नहीं</h2>
                     <ul>
                         <li><b>एकमुश्त निवेश</b> (लमसम, शेयर, प्रॉपर्टी) के लिए CAGR सही पैमाना है।</li>
                         <li><b>SIP</b> में पैसा अलग-अलग तारीख़ों पर लगता है, इसलिए वहाँ XIRR देखें — फ़ंड का स्टेटमेंट यह बताता है।</li>
-                        <li>CAGR उतार-चढ़ाव नहीं दिखाता — 15% CAGR वाले फ़ंड में भी किसी साल −20% हो सकता है।</li>
-                        <li>असली कमाई जानने के लिए CAGR में से महँगाई घटाएँ: 11% CAGR और 6% महँगाई = लगभग 5% असली बढ़त।</li>
+                        <li>CAGR उतार-चढ़ाव नहीं दिखाता — 15% CAGR वाले निवेश में भी किसी साल −20% हो सकता है।</li>
+                        <li>असली कमाई जानने के लिए CAGR की तुलना उन्हीं सालों की महँगाई से करें: मान लें 11% CAGR और 6% महँगाई, तो असली बढ़त लगभग 5% (<a href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a>)।</li>
                     </ul>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
-                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/lumpsum-calculator-online">लमसम कैलकुलेटर</a><a class="ng-chip" href="/hi/step-up-sip-calculator">स्टेप-अप SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a><a class="ng-chip" href="/hi/capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
+                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/step-up-sip-calculator">स्टेप-अप SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/lumpsum-calculator-online">लमसम कैलकुलेटर</a><a class="ng-chip" href="/hi/swp-calculator-online">SWP कैलकुलेटर</a><a class="ng-chip" href="/hi/goal-sip-calculator">गोल SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/sip-mutual-fund-calculators">सारे SIP और म्यूचुअल फ़ंड कैलकुलेटर</a><a class="ng-chip" href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a><a class="ng-chip" href="/hi/compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a><a class="ng-chip" href="/hi/capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
 
                     <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
                     <h3>CAGR कैसे निकालते हैं?</h3>
                     <p>CAGR = (आख़िरी वैल्यू ÷ शुरुआती रकम)^(1 ÷ साल) − 1। ₹1 लाख से ₹2 लाख, 5 साल में: 2^(0.2) − 1 = 14.87%।</p>
                     <h3>CAGR और ऐब्सोल्यूट रिटर्न में क्या फ़र्क़ है?</h3>
-                    <p>ऐब्सोल्यूट रिटर्न कुल बढ़त है, समय की परवाह किए बिना। CAGR उसे सालाना औसत में बदलता है, ताकि अलग-अलग अवधि के निवेश की तुलना हो सके।</p>
+                    <p>ऐब्सोल्यूट रिटर्न कुल बढ़त है, समय की परवाह किए बिना। CAGR उसे सालाना दर में बदलता है, ताकि अलग-अलग अवधि के निवेश की तुलना हो सके।</p>
                     <h3>अच्छा CAGR कितना माना जाए?</h3>
-                    <p>महँगाई (5–6%) से ऊपर कुछ भी असली बढ़त है। FD लगभग 6.5–7%, इक्विटी फ़ंड लंबे समय में 10–12% देते आए हैं। पर पिछला रिटर्न आगे की गारंटी नहीं।</p>
+                    <p>यह निवेश और उसमें लिए गए जोखिम पर निर्भर है। कम से कम यह उन्हीं सालों की महँगाई से ऊपर होना चाहिए (<a href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a> से देखें), और आप इसकी तुलना इससे कर सकते हैं कि उसी अवधि में FD कितना देती। पिछला रिटर्न आगे की गारंटी नहीं।</p>
                     <h3>CAGR और XIRR में क्या फ़र्क़ है?</h3>
                     <p>CAGR एक बार के निवेश के लिए है। XIRR तब, जब पैसा कई बार अलग-अलग तारीख़ों पर लगा या निकला हो, जैसे SIP।</p>
                     <h3>क्या CAGR में डिविडेंड शामिल होता है?</h3>
                     <p>तभी, जब आप आख़िरी वैल्यू में मिला डिविडेंड भी जोड़ें। म्यूचुअल फ़ंड के ग्रोथ विकल्प में यह पहले से NAV में शामिल रहता है।</p>
+                    <h3>5 साल में पैसा दोगुना करने के लिए कितना CAGR चाहिए?</h3>
+                    <p>लगभग 14.87% सालाना। 7 साल में दोगुना होने के लिए लगभग 10.41%, और 10 साल में लगभग 7.18%।</p>
+                    <h3>क्या CAGR और सालाना रिटर्न का औसत एक ही है?</h3>
+                    <p>नहीं। मान लें कोई निवेश एक साल 50% बढ़ा और अगले साल 50% गिरा। साधारण औसत 0% है, पर ₹1 लाख घटकर ₹75,000 रह गए — यानी CAGR -13.40%। CAGR बताता है कि असल में आपके पैसे के साथ क्या हुआ।</p>
+                    <h3>एक साल से कम के निवेश के लिए CAGR देखें?</h3>
+                    <p>बेहतर है न देखें। कैलकुलेटर आधे साल भी लेता है, पर छोटी अवधि को सालाना दर में बदलने से छोटा फ़ायदा या नुक़सान बहुत बड़ा दिख सकता है। एक साल से कम के लिए ऐब्सोल्यूट रिटर्न देखें।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>

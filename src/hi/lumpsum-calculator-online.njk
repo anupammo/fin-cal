@@ -1,7 +1,7 @@
 ---json
 {
   "title": "लमसम कैलकुलेटर: एक साथ लगाया पैसा कितना बढ़ेगा? | Nivesguru",
-  "description": "लमसम (एकमुश्त) निवेश कैलकुलेटर हिंदी में: रकम, रिटर्न और साल डालें और देखें म्यूचुअल फ़ंड में एक साथ लगाया पैसा कितना बनेगा, कितने साल में दोगुना होगा।",
+  "description": "लमसम (एकमुश्त) निवेश कैलकुलेटर हिंदी में: रकम, अनुमानित रिटर्न और साल डालें और देखें एक साथ लगाया पैसा कितना बन सकता है। ₹1 लाख से ₹10 लाख की तालिका, लमसम बनाम SIP और टैक्स।",
   "translations": [
     "en",
     "hi",
@@ -142,16 +142,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -218,7 +222,7 @@
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="ret" data-sync="retR"
                 min="0" step="any" value="12"><span class="input-group-text">%</span></div>
             <input type="range" class="form-range" id="retR" data-sync="ret" min="1" max="30" step="0.5" value="12" aria-label="अनुमानित रिटर्न (सालाना) slider">
-            <div class="form-text">डेट फ़ंड 6–7%, बैलेंस्ड 9–10%, इक्विटी 11–12% — ये लंबे समय के मोटे अनुमान हैं।</div>
+            <div class="form-text">यह आपका अनुमान है, गारंटी नहीं। 8%, 10% और 12% जैसे कुछ अनुमान डालकर देखें और कम वाले से योजना बनाएँ।</div>
         </div>
         <div class="mb-3">
             <label class="form-label" for="yrs">कितने साल रखेंगे</label>
@@ -253,7 +257,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · म्यूचुअल फ़ंड पर अनुमानित रिटर्न; असली रिटर्न बाज़ार पर निर्भर
                             </div>
@@ -301,46 +305,68 @@
                     <p>जब आप पूरी रकम एक ही बार में लगाते हैं — जैसे बोनस, ज़मीन बेचकर मिला पैसा, PF या ग्रेच्युटी — तो उसे लमसम (एकमुश्त)
                         निवेश कहते हैं। SIP में पैसा महीने-दर-महीने जाता है, यहाँ पहले दिन से पूरा पैसा काम पर लग जाता है।</p>
                     <div class="row g-2 my-3">
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>सबसे अच्छा कब</small><b>जब हाथ में बड़ी रकम हो</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>सबसे ठीक कब</small><b>जब हाथ में बड़ी रकम हो</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ख़तरा</small><b>ग़लत समय पर लगाने का</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>उपाय</small><b>STP से 6–12 महीने में बाँटें</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>इक्विटी पर अनुमान</small><b>10–12% सालाना</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>डेट फ़ंड पर अनुमान</small><b>6–7% सालाना</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>रिटर्न</small><b>तय नहीं, बाज़ार से जुड़ा</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>टैक्स</small><b>बेचने पर, सिर्फ़ फ़ायदे पर</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>नियम 72</small><b>72 ÷ रिटर्न = दोगुना होने के साल</b></div></div>
                     </div>
 
-                    <h2>₹1 लाख कितना बनेगा?</h2>
+                    <h2>लमसम रिटर्न तालिका: ₹1 लाख, ₹5 लाख और ₹10 लाख — अनुमानित 10% और 12% पर</h2>
+                    <p>एक बार लगाया पैसा 5, 10 और 20 साल बाद कितना हो सकता है। <b>यहाँ रिटर्न अनुमान है, गारंटी नहीं।</b> म्यूचुअल फ़ंड की वैल्यू ऊपर-नीचे होती रहती है; कोई भी फ़ंड हर महीने एक जैसा रिटर्न नहीं देता।</p>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>रिटर्न</th><th class="text-end">10 साल बाद</th><th class="text-end">20 साल बाद</th></tr></thead><tbody><tr><td>7% (डेट फ़ंड / FD जैसा)</td><td class="text-end">₹1,96,715</td><td class="text-end">₹3,86,968</td></tr><tr><td>12% (इक्विटी फ़ंड का अनुमान)</td><td class="text-end">₹3,10,585</td><td class="text-end"><b>₹9,64,629</b></td></tr></tbody></table></div>
-                    <p>12% पर पैसा हर 6 साल में लगभग दोगुना होता है (72 ÷ 12 = 6)। यानी 20 साल में ₹1 लाख सिर्फ़ दोगुना नहीं, लगभग
-                        साढ़े नौ गुना हो सकता है। पर यह तभी, जब आप बीच की गिरावट में घबराकर पैसा न निकालें।</p>
+                        <thead><tr><th>लगाया, रिटर्न</th><th class="text-end">5 साल</th><th class="text-end">10 साल</th><th class="text-end">20 साल</th></tr></thead><tbody><tr><td>₹1 लाख, 10%</td><td class="text-end">₹1.61 लाख</td><td class="text-end">₹2.59 लाख</td><td class="text-end">₹6.73 लाख</td></tr><tr><td>₹1 लाख, 12%</td><td class="text-end">₹1.76 लाख</td><td class="text-end">₹3.11 लाख</td><td class="text-end">₹9.65 लाख</td></tr><tr><td>₹5 लाख, 10%</td><td class="text-end">₹8.05 लाख</td><td class="text-end">₹12.97 लाख</td><td class="text-end">₹33.64 लाख</td></tr><tr><td>₹5 लाख, 12%</td><td class="text-end">₹8.81 लाख</td><td class="text-end">₹15.53 लाख</td><td class="text-end">₹48.23 लाख</td></tr><tr><td>₹10 लाख, 10%</td><td class="text-end">₹16.11 लाख</td><td class="text-end">₹25.94 लाख</td><td class="text-end">₹67.28 लाख</td></tr><tr><td>₹10 लाख, 12%</td><td class="text-end">₹17.62 लाख</td><td class="text-end">₹31.06 लाख</td><td class="text-end">₹96.46 लाख</td></tr></tbody></table></div>
+                    <p class="small text-muted">ऊपर वाले कैलकुलेटर का ही तरीक़ा: वैल्यू = रकम × (1 + रिटर्न)<sup>साल</sup>, साल में एक बार चक्रवृद्धि। जाँच लें: ₹5,00,000, 12% और 10 साल डालें — "अंत में अनुमानित रकम" ₹15,52,924 आएगी।</p>
+                    <p>अनुमानित 12% पर पैसा लगभग 6 साल में दोगुना होता है (₹1 लाख → ₹1.97 लाख), और 10% पर लगभग 7 साल में
+                        (₹1.95 लाख)। इसी रफ़्तार से 20 साल में ₹1 लाख लगभग ₹9.65 लाख हो सकता है — पर असल में तभी, जब बाज़ार
+                        सचमुच ऐसा रिटर्न दे और आप बीच की गिरावट में घबराकर पैसा न निकालें।</p>
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
                         <div class="card-body"><p class="fw-semibold mb-1">बड़ी रकम एक साथ इक्विटी में डालने से डर लगता है?</p><div class="mb-0">पूरा पैसा पहले किसी लिक्विड या अल्ट्रा-शॉर्ट डेट फ़ंड में रखें और वहाँ से STP (सिस्टमैटिक ट्रांसफ़र प्लान) से 6–12 महीने में इक्विटी फ़ंड में भेजें। इससे बाज़ार के ऊँचे-नीचे का जोखिम बँट जाता है और बीच में पैसा बेकार भी नहीं बैठता।</div></div>
                     </div>
-
-                    <h2>लमसम या SIP — कौन बेहतर?</h2>
+                    <h2>लमसम का नतीजा कैसे पढ़ें</h2>
                     <ul>
-                        <li><b>पैसा हाथ में है</b> और 7+ साल नहीं चाहिए → लमसम (या STP) ठीक है, क्योंकि पैसा ज़्यादा समय तक बढ़ता है।</li>
+                        <li><b>आपका लगाया पैसा</b> वह रकम है जो आपने एक बार में लगाई।</li>
+                        <li><b>कमाई (रिटर्न)</b> = अंत की अनुमानित रकम − लगाया पैसा। यह पूरी तरह आपके माने हुए रिटर्न पर टिका है।</li>
+                        <li><b>अंत में अनुमानित रकम</b> वह है जो तब बनेगी जब पैसा हर साल ठीक माने हुए रिटर्न से बढ़े। इक्विटी फ़ंड ऐसा नहीं करते; किसी-किसी साल रिटर्न माइनस में भी होता है।</li>
+                        <li>नीचे की लाइन बताती है कि इस दर पर पैसा <b>कितने साल में दोगुना</b> होगा, और <b>साल-दर-साल तालिका</b> हर साल की वैल्यू और उस साल की कमाई।</li>
+                        <li>FD की ब्याज दर खाता खोलते समय तय हो जाती है, म्यूचुअल फ़ंड का रिटर्न नहीं। तय दर से तुलना के लिए <a href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a> देखें।</li>
+                        <li>आपके अपने निवेश ने असल में सालाना कितना कमाया, यह उसकी शुरुआती और आज की वैल्यू <a href="/hi/cagr-calculator">CAGR कैलकुलेटर</a> में डालकर देखें।</li>
+                    </ul>
+                    <h2>SIP बनाम लमसम</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th></th><th class="text-end">SIP</th><th class="text-end">लमसम</th></tr></thead><tbody><tr><td>कैसे लगाते हैं</td><td class="text-end">हर महीने तय रकम</td><td class="text-end">पूरा पैसा एक ही दिन</td></tr><tr><td>उदाहरण: 10 साल में ₹6 लाख, अनुमानित 12%</td><td class="text-end">₹5,000 महीना → लगभग <b>₹11.62 लाख</b></td><td class="text-end">पहले दिन ₹6 लाख → लगभग <b>₹18.64 लाख</b></td></tr><tr><td>फ़र्क़ क्यों</td><td class="text-end">बाद की किस्तें कम समय तक लगी रहती हैं</td><td class="text-end">हर रुपया पूरे 10 साल लगा रहता है</td></tr><tr><td>समय का जोखिम</td><td class="text-end">बँटा हुआ: कई अलग-अलग क़ीमतों पर ख़रीद</td><td class="text-end">एक ही क़ीमत पर; तुरंत बाद गिरावट आई तो पूरी रकम पर असर</td></tr><tr><td>किसके लिए ठीक</td><td class="text-end">हर महीने की आमदनी, जैसे तनख़्वाह</td><td class="text-end">हाथ में आई रकम: बोनस, मैच्योरिटी, किसी चीज़ की बिक्री</td></tr></tbody></table></div>
+                    <p class="small text-muted">अनुमानित 12% सालाना, गारंटी नहीं। SIP का आँकड़ा <a href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a> के तरीक़े से है (हर किस्त महीने की शुरुआत में, 1% महीना); लमसम का आँकड़ा <a href="/hi/lumpsum-calculator-online">लमसम कैलकुलेटर</a> के तरीक़े से (साल में एक बार चक्रवृद्धि)। लमसम तभी आगे निकलता है जब बाज़ार पहले दिन से वही रिटर्न दे; उतनी ही आसानी से पहले गिरावट भी आ सकती है। रकम हाथ में है पर सही समय की चिंता है, तो उसे कुछ महीनों में हिस्सों में इक्विटी फ़ंड में डाल सकते हैं।</p>
+                    <h3>तो कौन-सा चुनें?</h3>
+                    <ul>
+                        <li><b>पैसा हाथ में है</b> और 7+ साल नहीं चाहिए → लमसम (या STP) ठीक है, क्योंकि पैसा ज़्यादा समय तक लगा रहता है।</li>
                         <li><b>पैसा हर महीने आता है</b> (तनख़्वाह) → SIP ही स्वाभाविक रास्ता है।</li>
                         <li><b>3 साल के अंदर ज़रूरत</b> है → इक्विटी नहीं; FD, डेट फ़ंड या पोस्ट ऑफ़िस योजना चुनें।</li>
                     </ul>
+                    <p>हर महीने की SIP का हिसाब <a href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a> में, और किसी लक्ष्य के लिए कितनी SIP चाहिए यह <a href="/hi/goal-sip-calculator">गोल SIP कैलकुलेटर</a> में देखें।</p>
                     <h2>टैक्स</h2>
-                    <p>इक्विटी फ़ंड 1 साल से ज़्यादा रखकर बेचें तो साल में ₹1.25 लाख तक का लाभ टैक्स-फ़्री, उससे ऊपर 12.5%। 1 साल से पहले बेचें तो
-                        20%। अप्रैल 2023 के बाद ख़रीदे डेट फ़ंड का लाभ आपकी आय में जुड़कर स्लैब के हिसाब से टैक्स होता है।</p>
+                    <p><b>इक्विटी म्यूचुअल फ़ंड के फ़ायदे पर टैक्स</b> (23 जुलाई 2024 से): 12 महीने से ज़्यादा रखी यूनिट — साल में ₹1.25 लाख से ऊपर के लॉन्ग-टर्म फ़ायदे पर 12.5%; 12 महीने या उससे कम रखी यूनिट — शॉर्ट-टर्म फ़ायदे पर 20%। हर SIP किस्त अलग ख़रीद मानी जाती है, और उसकी 12 महीने की गिनती अलग चलती है। अपना टैक्स <a href="/hi/capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a> से निकालें।</p>
+                    <p>अप्रैल 2023 के बाद ख़रीदे डेट फ़ंड का फ़ायदा आपकी आय में जुड़कर स्लैब के हिसाब से टैक्स होता है, चाहे कितने भी समय रखें।</p>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
-                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/swp-calculator-online">SWP कैलकुलेटर</a><a class="ng-chip" href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a><a class="ng-chip" href="/hi/compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a><a class="ng-chip" href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a><a class="ng-chip" href="/hi/kvp-calculator">किसान विकास पत्र कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
+                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/step-up-sip-calculator">स्टेप-अप SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/swp-calculator-online">SWP कैलकुलेटर</a><a class="ng-chip" href="/hi/cagr-calculator">CAGR कैलकुलेटर</a><a class="ng-chip" href="/hi/goal-sip-calculator">गोल SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/sip-mutual-fund-calculators">सारे SIP और म्यूचुअल फ़ंड कैलकुलेटर</a><a class="ng-chip" href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a><a class="ng-chip" href="/hi/compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a><a class="ng-chip" href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a><a class="ng-chip" href="/hi/capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
 
                     <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
                     <h3>₹1 लाख एक साथ लगाएँ तो 10 साल में कितना होगा?</h3>
-                    <p>12% सालाना रिटर्न पर लगभग ₹3.1 लाख, और 7% पर लगभग ₹1.97 लाख। इक्विटी का रिटर्न तय नहीं होता, इसलिए इसे अनुमान ही मानें।</p>
+                    <p>अनुमानित 10% सालाना पर लगभग ₹2.59 लाख और अनुमानित 12% पर लगभग ₹3.11 लाख, साल में एक बार चक्रवृद्धि मानकर, जैसा यह कैलकुलेटर करता है। इक्विटी का रिटर्न तय नहीं होता, इसलिए इसे अनुमान ही मानें।</p>
                     <h3>पैसा कितने साल में दोगुना होगा?</h3>
-                    <p>"नियम 72" से मोटा अंदाज़ा लगाएँ: 72 को सालाना रिटर्न से भाग दें। 12% पर 6 साल, 8% पर 9 साल, 6% पर 12 साल।</p>
+                    <p>"नियम 72" से मोटा अंदाज़ा लगाएँ: 72 को सालाना रिटर्न से भाग दें। 12% पर 6 साल, 8% पर 9 साल, 6% पर 12 साल। कैलकुलेटर नतीजे के नीचे सही आँकड़ा दिखाता है।</p>
                     <h3>बाज़ार ऊँचाई पर हो तो लमसम लगाना चाहिए?</h3>
                     <p>अगर लक्ष्य 7–10 साल दूर है, तो आज का स्तर उतना मायने नहीं रखता। फिर भी मन न माने तो STP से पैसा 6–12 महीने में बाँटकर लगाएँ।</p>
                     <h3>लमसम निवेश पर टैक्स कैसे लगता है?</h3>
-                    <p>इक्विटी फ़ंड: 1 साल बाद ₹1.25 लाख से ऊपर के सालाना लाभ पर 12.5%, 1 साल से पहले 20%। डेट फ़ंड (अप्रैल 2023 के बाद ख़रीदे): आपके इनकम टैक्स स्लैब से।</p>
+                    <p>टैक्स सिर्फ़ फ़ायदे पर, और यूनिट बेचते समय लगता है। इक्विटी म्यूचुअल फ़ंड में (23 जुलाई 2024 से) 12 महीने से ज़्यादा रखी यूनिट का फ़ायदा लॉन्ग-टर्म है: साल में ₹1.25 लाख से ऊपर के हिस्से पर 12.5% टैक्स। 12 महीने या उससे कम रखी यूनिट का फ़ायदा शॉर्ट-टर्म है: 20% टैक्स। डेट फ़ंड (अप्रैल 2023 के बाद ख़रीदे): आपके इनकम टैक्स स्लैब से। अपना आँकड़ा <a href="/hi/capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a> से निकालें।</p>
                     <h3>बोनस या PF का पैसा कहाँ लगाएँ?</h3>
                     <p>पहले देखें कि 6 महीने का इमरजेंसी फ़ंड और हेल्थ इंश्योरेंस है या नहीं। फिर पैसा कब चाहिए उसके हिसाब से बाँटें: 3 साल के अंदर — FD/डेट फ़ंड; 5 साल से ज़्यादा — इक्विटी फ़ंड में STP से।</p>
+                    <h3>लमसम बेहतर है या SIP?</h3>
+                    <p>हमेशा नहीं। अगर बाज़ार पहले दिन से अनुमानित 12% दे, तो एक साथ लगाए ₹6 लाख 10 साल में लगभग ₹18.64 लाख बनते हैं और ₹5,000 महीने की SIP लगभग ₹11.62 लाख, क्योंकि पूरा पैसा ज़्यादा समय लगा रहता है। पर लमसम के तुरंत बाद गिरावट आए तो पूरी रकम पर असर पड़ता है; SIP यह जोखिम बाँट देती है। वही तरीक़ा चुनें जो आपके पैसे के आने के ढंग से मेल खाए।</p>
+                    <h3>कैलकुलेटर का नतीजा और मेरे फ़ंड की असली वैल्यू अलग क्यों है?</h3>
+                    <p>कैलकुलेटर मानता है कि पैसा हर साल ठीक एक ही दर से बढ़ा। असली फ़ंड किसी साल ज़्यादा, किसी साल कम और किसी साल माइनस में भी जाता है, इसलिए असली वैल्यू अनुमान से ऊपर या नीचे रहती है। कैलकुलेटर का हिसाब बिल्कुल सही है; अनिश्चित सिर्फ़ वह रिटर्न है जो आप मानकर डालते हैं।</p>
+                    <h3>मेरे लमसम निवेश ने असल में सालाना कितना कमाया, कैसे जानें?</h3>
+                    <p>लगाई रकम, आज की वैल्यू और कितने साल हुए — ये तीनों <a href="/hi/cagr-calculator">CAGR कैलकुलेटर</a> में डालें। अगर बीच में और पैसा लगाया या निकाला है, तो CAGR की जगह <a href="/xirr-calculator">XIRR कैलकुलेटर</a> (अंग्रेज़ी में) इस्तेमाल करें।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>

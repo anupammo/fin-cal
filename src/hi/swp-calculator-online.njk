@@ -1,7 +1,7 @@
 ---json
 {
   "title": "SWP कैलकुलेटर: म्यूचुअल फ़ंड से हर महीने कितना निकाल सकते हैं? | Nivesguru",
-  "description": "SWP कैलकुलेटर हिंदी में: जमा रकम, हर महीने की निकासी और रिटर्न डालें। देखें पैसा कितने साल चलेगा, आख़िर में कितना बचेगा — रिटायरमेंट की मासिक आमदनी की योजना के लिए।",
+  "description": "SWP कैलकुलेटर हिंदी में: जमा रकम, हर महीने की निकासी और अनुमानित रिटर्न डालें। देखें पैसा कितने साल चलेगा, आख़िर में कितना बचेगा, और ₹20 लाख से कितनी मासिक निकासी हो सकती है।",
   "translations": [
     "en",
     "hi",
@@ -142,16 +142,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -224,7 +228,7 @@
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="ret" data-sync="retR"
                 min="0" step="any" value="8"><span class="input-group-text">%</span></div>
             <input type="range" class="form-range" id="retR" data-sync="ret" min="1" max="20" step="0.5" value="8" aria-label="अनुमानित रिटर्न (सालाना) slider">
-            <div class="form-text">SWP के लिए ज़्यादातर लोग हाइब्रिड या डेट फ़ंड चुनते हैं — 7–9% मानना ठीक रहता है।</div>
+            <div class="form-text">यह आपका अनुमान है, गारंटी नहीं। कम दर डालकर भी देखें कि पैसा कितने साल चलता है।</div>
         </div>
         <div class="mb-3">
             <label class="form-label" for="yrs">कितने साल तक निकालेंगे</label>
@@ -243,6 +247,7 @@
                                 <div class="ng-kpi mb-3"><small>आख़िर में फ़ंड में बचेगा</small><span class="ng-big" id="end">–</span></div>
                                 <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>कुल निकाला</small><b id="tw">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>हर महीने मिलेगा</small><b id="tm">–</b></div></div></div>
                                 <p class="small mb-2" id="note"></p>
+                                <p class="small mb-2" id="pay"></p>
                                 <div class="table-responsive" style="max-height:330px"><table class="table table-sm ng-table">
                                     <thead><tr><th>साल</th><th class="text-end">उस साल निकाला</th><th class="text-end">साल के अंत में बचा</th></tr></thead><tbody id="yearRows"></tbody></table></div>
                                 <div class="ng-share mt-4 pt-3 border-top">
@@ -257,7 +262,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · म्यूचुअल फ़ंड पर अनुमानित रिटर्न; असली रिटर्न बाज़ार पर निर्भर
                             </div>
@@ -270,7 +275,7 @@
     <!-- ng-early-calc -->
     <script src="/calc-core.js"></script>
     <script>
-        var T = {"ok": "पैसा पूरी अवधि चलेगा। हर महीने की निकासी रिटर्न से {c} है, इसलिए मूल रकम {d}।", "less": "कम", "more": "ज़्यादा", "grow": "बढ़ती रहेगी", "shrink": "धीरे-धीरे घटेगी", "out": "ध्यान दें: इस रफ़्तार से फ़ंड {y} साल {m} महीने में ख़त्म हो जाएगा। निकासी घटाएँ या रकम बढ़ाएँ।"};
+        var T = {"pay": "{n} साल में पूरा पैसा ख़त्म करने वाली मासिक निकासी: {p}", "ok": "पैसा पूरी अवधि चलेगा। हर महीने की निकासी रिटर्न से {c} है, इसलिए मूल रकम {d}।", "less": "कम", "more": "ज़्यादा", "grow": "बढ़ती रहेगी", "shrink": "धीरे-धीरे घटेगी", "out": "ध्यान दें: इस रफ़्तार से फ़ंड {y} साल {m} महीने में ख़त्म हो जाएगा। निकासी घटाएँ या रकम बढ़ाएँ।"};
         function bar(a, b) {
             var s = a + b;
             document.getElementById('b1').style.width = (s ? a / s * 100 : 0) + '%';
@@ -283,7 +288,7 @@
         }
         function inr(v) { return NG.inr(Math.round(v)); }
         function calc() {
-            var v = NG.val('amt'), w = NG.val('wd'), i = NG.val('ret') / 1200, n = Math.round(NG.val('yrs')), tw = 0, out = [], gone = 0;
+            var v = NG.val('amt'), w = NG.val('wd'), i = Math.pow(1 + NG.val('ret') / 100, 1 / 12) - 1, n = Math.round(NG.val('yrs')), tw = 0, out = [], gone = 0;
             for (var y = 1; y <= n; y++) {
                 var yw = 0;
                 for (var m = 1; m <= 12; m++) {
@@ -295,6 +300,7 @@
             NG.setText('end', inr(v)); NG.setText('tw', inr(tw)); NG.setText('tm', inr(w));
             NG.setText('note', gone ? T.out.replace('{y}', Math.floor(gone / 12)).replace('{m}', gone % 12)
                 : T.ok.replace('{c}', w < NG.val('amt') * i ? T.less : T.more).replace('{d}', w < NG.val('amt') * i ? T.grow : T.shrink));
+            NG.setText('pay', i > 0 && n > 0 ? T.pay.replace('{n}', n).replace('{p}', inr(NG.val('amt') * i / (1 - Math.pow(1 + i, -n * 12)))) : '');
             rows(out);
         }
         Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
@@ -312,46 +318,68 @@
                 <div class="col-12 col-lg-10">
                     <h2>SWP — अपनी पेंशन ख़ुद बनाइए</h2>
                     <p>SWP (सिस्टमैटिक विदड्रॉल प्लान) SIP का उल्टा है। SIP में हर महीने पैसा फ़ंड में जाता है, SWP में हर महीने तय रकम फ़ंड से
-                        आपके बैंक खाते में आती है। बाक़ी पैसा फ़ंड में बढ़ता रहता है। रिटायर लोग इसे पेंशन की तरह इस्तेमाल करते हैं।</p>
+                        आपके बैंक खाते में आती है। बाक़ी पैसा फ़ंड में लगा रहता है। रिटायर लोग इसे पेंशन की तरह इस्तेमाल करते हैं।</p>
                     <div class="row g-2 my-3">
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>किसके लिए</small><b>रिटायर लोग, मासिक आमदनी चाहने वाले</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>कौन-सा फ़ंड</small><b>हाइब्रिड / बैलेंस्ड एडवांटेज / डेट</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>सुरक्षित निकासी</small><b>साल में 6–7% तक</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>मूल रकम कब बची रहती है</small><b>जब निकासी कमाई से कम हो</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>टैक्स</small><b>सिर्फ़ लाभ वाले हिस्से पर</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>लचीलापन</small><b>रकम कभी भी बदलें</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ख़तरा</small><b>ज़्यादा निकासी से फ़ंड जल्दी ख़त्म</b></div></div>
                     </div>
 
-                    <h2>₹10 लाख से कितना निकालें?</h2>
-                    <p>8% सालाना रिटर्न मानकर, 10 साल बाद फ़ंड में कितना बचेगा:</p>
+                    <h2>SWP तालिका: अनुमानित 8% पर ₹20 लाख कितने समय चलेगा</h2>
+                    <p>₹20 लाख लगाए, हर महीने तय रकम निकाली, और बाक़ी पैसा अनुमानित 8% सालाना से बढ़ता रहा। <b>यहाँ रिटर्न अनुमान है, गारंटी नहीं।</b> म्यूचुअल फ़ंड की वैल्यू ऊपर-नीचे होती रहती है; कोई भी फ़ंड हर महीने एक जैसा रिटर्न नहीं देता।</p>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>हर महीने निकासी</th><th class="text-end">साल में कुल</th><th class="text-end">10 साल बाद बचेगा</th></tr></thead><tbody><tr><td>₹6,000</td><td class="text-end">₹72,000</td><td class="text-end">₹11,21,964 (मूल रकम बढ़ गई)</td></tr><tr><td>₹8,000</td><td class="text-end">₹96,000</td><td class="text-end">₹7,56,072</td></tr><tr><td>₹10,000</td><td class="text-end">₹1,20,000</td><td class="text-end">₹3,90,180</td></tr></tbody></table></div>
-                    <p>₹6,000 महीना निकालने पर भी मूल रकम बढ़ती रही, क्योंकि निकासी (7.2% सालाना) रिटर्न से कम है। ₹10,000 पर पैसा
-                        तेज़ी से घटता है और कुछ साल बाद ख़त्म हो जाएगा। <b>नियम:</b> साल में जमा रकम के 6–7% से ज़्यादा न निकालें।</p>
+                        <thead><tr><th>हर महीने निकासी</th><th class="text-end">पैसा कब तक चलेगा</th><th class="text-end">20 साल बाद बचेगा</th><th class="text-end d-none d-sm-table-cell">20 साल में कुल निकाला</th></tr></thead><tbody><tr><td>₹10,000</td><td class="text-end">ख़त्म नहीं होता</td><td class="text-end">₹36.32 लाख</td><td class="text-end d-none d-sm-table-cell">₹24.00 लाख</td></tr><tr><td>₹15,000</td><td class="text-end">लगभग 25 साल 5 महीने</td><td class="text-end">₹7.87 लाख</td><td class="text-end d-none d-sm-table-cell">₹36.00 लाख</td></tr><tr><td>₹20,000</td><td class="text-end">लगभग 13 साल 5 महीने</td><td class="text-end">ख़त्म</td><td class="text-end d-none d-sm-table-cell">₹32.16 लाख</td></tr><tr><td>₹25,000</td><td class="text-end">लगभग 9 साल 5 महीने</td><td class="text-end">ख़त्म</td><td class="text-end d-none d-sm-table-cell">₹28.18 लाख</td></tr></tbody></table></div>
+                    <p class="small text-muted">ऊपर वाले कैलकुलेटर का ही तरीक़ा: 8% सालाना को मासिक दर (1.08)<sup>1/12</sup> − 1 = 0.643% में बदला जाता है, और हर निकासी महीने के अंत में होती है। इस दर पर ₹20 लाख हर महीने लगभग ₹12,868 कमाते हैं, इसलिए इससे कम निकासी से मूल रकम नहीं घटती। जाँच लें: ₹20,00,000, ₹15,000, 8% और 20 साल डालें — "आख़िर में फ़ंड में बचेगा" ₹7,86,928 आएगा। "पैसा कब तक चलेगा" के लिए कैलकुलेटर में 40 साल डालें; जिस महीने पैसा ख़त्म होता है, उस महीने की निकासी अधूरी रहती है।</p>
+                    <h3>₹20 लाख से हर महीने कितना मिल सकता है?</h3>
+                    <p>नीचे वह मासिक निकासी है जो अनुमानित 8% पर ₹20 लाख को ठीक चुनी हुई अवधि में ख़त्म कर देती है। कैलकुलेटर यह आँकड़ा नतीजे के नीचे भी दिखाता है।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>पैसा कितने साल चले</th><th class="text-end">हर महीने निकासी</th><th class="text-end">कुल निकाला</th></tr></thead><tbody><tr><td>10 साल</td><td class="text-end">₹23,972</td><td class="text-end">₹28.77 लाख</td></tr><tr><td>15 साल</td><td class="text-end">₹18,792</td><td class="text-end">₹33.83 लाख</td></tr><tr><td>20 साल</td><td class="text-end">₹16,383</td><td class="text-end">₹39.32 लाख</td></tr><tr><td>25 साल</td><td class="text-end">₹15,068</td><td class="text-end">₹45.20 लाख</td></tr></tbody></table></div>
+                    <p class="small text-muted">जाँच लें: ₹20,00,000, 8% और 20 साल डालें — कैलकुलेटर "20 साल में पूरा पैसा ख़त्म करने वाली मासिक निकासी: ₹16,383" दिखाएगा। निकासी वाले खाने में यही रकम डालें तो 20 साल बाद फ़ंड में लगभग कुछ नहीं बचता।</p>
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">महँगाई को मत भूलिए</p><div class="mb-0">आज ₹30,000 में घर चलता है तो 6% महँगाई पर 12 साल बाद लगभग ₹60,000 लगेंगे। इसलिए SWP की रकम हर 2–3 साल में थोड़ी बढ़ानी पड़ेगी — शुरुआत कम निकासी से करें।</div></div>
+                        <div class="card-body"><p class="fw-semibold mb-1">महँगाई को मत भूलिए</p><div class="mb-0">मान लें आज ₹30,000 में घर चलता है। अगर महँगाई 6% सालाना रहे, तो 12 साल बाद उतने ही ख़र्च के लिए लगभग ₹60,000 लगेंगे। इसलिए SWP की रकम हर 2–3 साल में थोड़ी बढ़ानी पड़ सकती है — शुरुआत कम निकासी से करें। अपना आँकड़ा <a href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a> से देखें।</div></div>
                     </div>
-
+                    <h2>SWP का नतीजा कैसे पढ़ें</h2>
+                    <ul>
+                        <li><b>आख़िर में फ़ंड में बचेगा</b>: चुने हुए साल पूरे होने पर फ़ंड में कितना पैसा रहेगा, अगर माना हुआ रिटर्न हर महीने मिलता रहे।</li>
+                        <li><b>कुल निकाला</b>: इन सालों में आपके खाते में आई कुल रकम। यह लगाई रकम से ज़्यादा हो सकती है, क्योंकि बचा पैसा कमाता रहता है।</li>
+                        <li><b>हर महीने मिलेगा</b>: वह निकासी जो आपने डाली।</li>
+                        <li>नीचे की लाइन बताती है कि मूल रकम बढ़ेगी या धीरे-धीरे घटेगी, या पैसा कितने साल-महीने में ख़त्म होगा। उसके नीचे वह मासिक निकासी है जो पैसे को ठीक चुने हुए सालों में ख़त्म करती है — अंग्रेज़ी SWP कैलकुलेटर यही आँकड़ा दिखाता है।</li>
+                        <li>असली रिटर्न ऊपर-नीचे होता है। शुरुआती सालों की गिरावट ज़्यादा चोट करती है, क्योंकि उतनी ही रकम के लिए सस्ते में ज़्यादा यूनिट बेचनी पड़ती हैं। इसलिए कई रिटायर लोग 1–2 साल की निकासी किसी सुरक्षित फ़ंड या FD में अलग रखते हैं।</li>
+                        <li>टैक्स सिर्फ़ हर निकासी के फ़ायदे वाले हिस्से पर लगता है, आपकी अपनी लौटती रकम पर नहीं। यह कैलकुलेटर टैक्स नहीं घटाता।</li>
+                    </ul>
                     <h2>SWP बनाम FD का ब्याज</h2>
                     <ul>
                         <li><b>टैक्स:</b> FD का पूरा ब्याज हर साल टैक्स होता है। SWP में हर निकासी का ज़्यादातर हिस्सा आपकी ही मूल रकम होती है, टैक्स सिर्फ़ लाभ वाले हिस्से पर।</li>
-                        <li><b>रिटर्न:</b> FD पक्का, SWP बाज़ार से जुड़ा। हाइब्रिड फ़ंड में उतार-चढ़ाव कम होता है।</li>
+                        <li><b>रिटर्न:</b> FD पक्का, SWP बाज़ार से जुड़ा। हाइब्रिड फ़ंड में उतार-चढ़ाव आम तौर पर इक्विटी फ़ंड से कम होता है, पर ख़त्म नहीं होता।</li>
                         <li><b>संतुलन:</b> कई लोग 2–3 साल का ख़र्च FD/SCSS में रखते हैं और बाक़ी पैसा SWP वाले फ़ंड में।</li>
                     </ul>
+                    <h2>टैक्स</h2>
+                    <p><b>इक्विटी म्यूचुअल फ़ंड के फ़ायदे पर टैक्स</b> (23 जुलाई 2024 से): 12 महीने से ज़्यादा रखी यूनिट — साल में ₹1.25 लाख से ऊपर के लॉन्ग-टर्म फ़ायदे पर 12.5%; 12 महीने या उससे कम रखी यूनिट — शॉर्ट-टर्म फ़ायदे पर 20%। हर SIP किस्त अलग ख़रीद मानी जाती है, और उसकी 12 महीने की गिनती अलग चलती है। अपना टैक्स <a href="/hi/capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a> से निकालें।</p>
+                    <p>हर SWP निकासी में फ़ंड की कुछ यूनिट बिकती हैं, इसलिए टैक्स सिर्फ़ उन यूनिट के फ़ायदे पर लगता है, पूरी निकासी पर नहीं।</p>
+                    <p>SWP के लिए पैसा पहले <a href="/hi/systematic-investment-plan-sip-return-calculator">SIP</a> या <a href="/hi/lumpsum-calculator-online">लमसम</a> से जोड़ें, फिर यहाँ निकासी की योजना बनाएँ। बाज़ार से नहीं, सरकार की गारंटी वाली तय मासिक आमदनी चाहिए तो <a href="/hi/post-office-monthly-income-scheme-mis-calculator">पोस्ट ऑफ़िस MIS कैलकुलेटर</a> और <a href="/hi/senior-citizens-savings-scheme-scss-calculator">SCSS कैलकुलेटर</a> से तुलना करें।</p>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
-                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/lumpsum-calculator-online">लमसम कैलकुलेटर</a><a class="ng-chip" href="/hi/senior-citizens-savings-scheme-scss-calculator">SCSS कैलकुलेटर</a><a class="ng-chip" href="/hi/post-office-monthly-income-scheme-mis-calculator">पोस्ट ऑफ़िस MIS कैलकुलेटर</a><a class="ng-chip" href="/hi/national-pension-system-nps-calculator">NPS कैलकुलेटर</a><a class="ng-chip" href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
+                    <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/step-up-sip-calculator">स्टेप-अप SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/lumpsum-calculator-online">लमसम कैलकुलेटर</a><a class="ng-chip" href="/hi/cagr-calculator">CAGR कैलकुलेटर</a><a class="ng-chip" href="/hi/goal-sip-calculator">गोल SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/sip-mutual-fund-calculators">सारे SIP और म्यूचुअल फ़ंड कैलकुलेटर</a><a class="ng-chip" href="/hi/post-office-monthly-income-scheme-mis-calculator">पोस्ट ऑफ़िस MIS कैलकुलेटर</a><a class="ng-chip" href="/hi/senior-citizens-savings-scheme-scss-calculator">SCSS कैलकुलेटर</a><a class="ng-chip" href="/hi/retirement-calculator">रिटायरमेंट कैलकुलेटर</a><a class="ng-chip" href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a><a class="ng-chip" href="/hi/capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
 
                     <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
-                    <h3>₹10 लाख पर हर महीने कितनी SWP सुरक्षित है?</h3>
-                    <p>8% रिटर्न मानें तो ₹5,000–6,000 महीना ऐसी रकम है जिससे मूल पैसा लगभग बचा रहता है। ₹8,000 पर 10 साल बाद लगभग ₹7.5 लाख बचते हैं।</p>
+                    <h3>₹10 लाख से हर महीने कितना निकालूँ कि मूल रकम न घटे?</h3>
+                    <p>अनुमानित 8% सालाना पर ₹10 लाख हर महीने लगभग ₹6,434 कमाते हैं। इससे कम निकालें तो, अगर रिटर्न सचमुच इतना रहे, मूल रकम नहीं घटती। ₹8,000 महीना निकालें तो 10 साल बाद लगभग ₹7.18 लाख बचते हैं। रिटर्न अनुमान है, गारंटी नहीं।</p>
                     <h3>SWP पर टैक्स कैसे लगता है?</h3>
-                    <p>हर निकासी में आपकी मूल रकम और लाभ दोनों होते हैं; टैक्स सिर्फ़ लाभ वाले हिस्से पर लगता है। इक्विटी फ़ंड में 1 साल बाद ₹1.25 लाख से ऊपर के सालाना लाभ पर 12.5%।</p>
+                    <p>हर निकासी में आपकी मूल रकम और फ़ायदा दोनों होते हैं; टैक्स सिर्फ़ फ़ायदे वाले हिस्से पर लगता है। इक्विटी म्यूचुअल फ़ंड में (23 जुलाई 2024 से) 12 महीने से ज़्यादा रखी यूनिट का फ़ायदा लॉन्ग-टर्म है: साल में ₹1.25 लाख से ऊपर के हिस्से पर 12.5% टैक्स। 12 महीने या उससे कम रखी यूनिट का फ़ायदा शॉर्ट-टर्म है: 20% टैक्स। अपना आँकड़ा <a href="/hi/capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a> से निकालें।</p>
                     <h3>SWP के लिए कौन-सा फ़ंड अच्छा है?</h3>
-                    <p>ज़्यादातर लोग बैलेंस्ड एडवांटेज, कंज़र्वेटिव हाइब्रिड या शॉर्ट-ड्यूरेशन डेट फ़ंड चुनते हैं, ताकि बाज़ार गिरने पर भी निकासी के लिए यूनिट सस्ते में न बेचनी पड़ें।</p>
+                    <p>ज़्यादातर लोग बैलेंस्ड एडवांटेज, कंज़र्वेटिव हाइब्रिड या शॉर्ट-ड्यूरेशन डेट फ़ंड चुनते हैं, ताकि बाज़ार गिरने पर भी निकासी के लिए यूनिट बहुत सस्ते में न बेचनी पड़ें।</p>
                     <h3>क्या SWP की रकम बदल या बंद कर सकते हैं?</h3>
-                    <p>हाँ, कभी भी। फ़ंड हाउस को फ़ॉर्म या ऐप से अनुरोध दें — अगली तारीख़ से बदलाव लागू हो जाता है।</p>
+                    <p>हाँ, कभी भी। फ़ंड हाउस को फ़ॉर्म या ऐप से अनुरोध दें — आम तौर पर अगली तारीख़ से बदलाव लागू हो जाता है।</p>
                     <h3>SWP बेहतर है या SCSS / MIS?</h3>
-                    <p>SCSS (8.2%) और MIS (7.4%) में रकम पक्की है पर सीमा है (₹30 लाख और ₹9 लाख)। SWP में सीमा नहीं और टैक्स कम, पर रिटर्न तय नहीं। रिटायर लोग अक्सर दोनों का मिश्रण रखते हैं।</p>
+                    <p>SCSS और पोस्ट ऑफ़िस MIS में ब्याज दर खाता खोलते समय तय हो जाती है और सरकार की गारंटी है, पर जमा की सीमा है (SCSS में ₹30 लाख, MIS में सिंगल खाते में ₹9 लाख)। SWP में कोई सीमा नहीं और टैक्स सिर्फ़ फ़ायदे पर, पर रकम कितने साल चलेगी यह तय नहीं। रिटायर लोग अक्सर दोनों का मिश्रण रखते हैं। आज की दरें <a href="/hi/senior-citizens-savings-scheme-scss-calculator">SCSS</a> और <a href="/hi/post-office-monthly-income-scheme-mis-calculator">MIS</a> कैलकुलेटर पर देखें।</p>
+                    <h3>₹20,000 महीने की SWP से ₹20 लाख कितने समय चलेंगे?</h3>
+                    <p>अनुमानित 8% सालाना पर लगभग 13 साल 5 महीने। ₹15,000 महीना निकालें तो लगभग 25 साल 5 महीने; ₹10,000 पर पैसा ख़त्म नहीं होता, क्योंकि इस दर पर ₹20 लाख हर महीने लगभग ₹12,868 कमाते हैं। रिटर्न अनुमान है, गारंटी नहीं।</p>
+                    <h3>₹20 लाख से 20 साल तक हर महीने कितना निकाल सकते हैं?</h3>
+                    <p>अनुमानित 8% सालाना पर लगभग ₹16,383 महीना — इससे पूरी रकम ठीक 20वें साल के अंत तक ख़त्म होती है। 10 साल के लिए यह लगभग ₹23,972 महीना है।</p>
+                    <h3>क्या SWP की आमदनी पक्की है?</h3>
+                    <p>नहीं। हर निकासी के लिए यूनिट उस दिन की NAV पर बिकती हैं, इसलिए पैसा कैलकुलेटर के अनुमान से ज़्यादा या कम समय चल सकता है। फ़ंड गिरे तो हर निकासी में ज़्यादा यूनिट बिकती हैं। तय आमदनी चाहिए तो पोस्ट ऑफ़िस MIS, SCSS या हर महीने ब्याज देने वाली बैंक FD देखें।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>
