@@ -323,12 +323,6 @@
             transition: none;
         }
 
-        #myChart {
-            display: block;
-            margin: auto;
-            width: 100%;
-            max-width: 340px
-        }
 
         .blink {
             animation: blink-animation 1s steps(5, start) infinite;
@@ -345,6 +339,7 @@
         }
     </style>
     <link rel="stylesheet" href="/assets/css/theme.css?v=5">
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
 </head>
 
 <body onload="scssCalculator()">
@@ -539,94 +534,49 @@
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
-                        <div class="card shadow h-100 border-0 mb-3">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a title="Home" href="./">🏠 Home</a></li>
-                                            <li class="breadcrumb-item active" aria-current="scss-calculator">
-                                                SCSS Calculator</li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="lead fs-3 mb-5 px-5">SCSS interest rate Calculator: Senior Citizens Savings
-                                    Scheme</h1>
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a title="Home" href="./">🏠 Home</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">SCSS Calculator</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">SCSS interest rate Calculator: Senior Citizens Savings Scheme</h1>
 <p class="ng-ratecheck small text-muted mb-3 mx-auto" style="max-width:48rem">Current rate: <b>8.2% a year, paid quarterly</b> for October–December 2026. Last checked 13 December 2026 against the Ministry of Finance notification · Source: <a href="https://www.nsiindia.gov.in/" rel="noopener" target="_blank">National Savings Institute</a> · Next review 1 January 2027.</p>
-                                <form class="lead fs-6 px-5">
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="fd_toti" class="form-label">Total Investment</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">₹ <span class="fs-5"
-                                                        id="inv-disp">100000</span></label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1000" max="3000000" step="1000"
-                                            value="100000" id="fd_toti" onchange="dispInv()">
-                                        <div class="row">
-                                            <span class="col">1,000</span>
-                                            <span class="text-end col">30,00,000</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="fd_toti" class="form-label">Interest Rate</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end"><span class="fs-5"
-                                                        id="age-disp">8.2</span>%</label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="5" max="12" step=".1" value="8.2"
-                                            id="fd_roi" disabled>
-                                        <div class="row">
-                                            <span class="col">5</span>
-                                            <span class="text-end col">12</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label class="form-label">Investment Duration</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end"><span class="fs-5"
-                                                        id="dur-disp">5</span> Years</label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="5" max="8" step="3" value="5"
-                                            id="fd_idur" onchange="dispTime()">
-                                        <div class="row">
-                                            <span class="col">5</span>
-                                            <span class="text-end col">8</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <button class="btn btn-primary rounded-pill shadow-none px-5" type="button"
-                                            onclick="scssCalculator();">Calculate</button>
-                                    </div>
+                                <form class="ng-calc mt-4" onsubmit="return false">
+        <div class="mb-3">
+            <label class="form-label" for="fd_toti">Total investment</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="fd_toti" data-sync="fd_totiR"
+                min="1000" max="3000000" step="any" value="100000"></div>
+            <input type="range" class="form-range" id="fd_totiR" data-sync="fd_toti" min="1000" max="3000000" step="1000" value="100000" aria-label="Total investment slider">
+            <div class="form-text">₹1,000 to ₹30,00,000</div>
+        </div>
+        <p class="mb-3 small text-muted">Interest rate: <b><span id="age-disp">8.2</span>% a year</b>, paid every quarter<input type="hidden" id="fd_roi" value="8.2"></p>
+        <div class="mb-3">
+            <label class="form-label" for="fd_idur">Investment duration</label>
+            <select class="form-select" id="fd_idur"><option value="5" selected>5 years</option><option value="8">8 years (5 + 3-year extension)</option></select>
+        </div>
+        <button class="btn btn-primary rounded-pill shadow-none px-5" type="button" onclick="scssCalculator();">Calculate</button>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
-                        <div class="card shadow h-100 border-0 mb-3">
-                            <div class="card-body py-0">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body pb-0">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mt-5 mb-0">
-                                            </table>
-                                        </div>
-                                    </div>
-                                    <canvas id="myChart"></canvas>
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <!-- ng-modern-calc -->
+                                <h2 class="h5 mb-3">Your SCSS returns</h2>
+                                <div class="ng-kpi mb-3"><small>Maturity value</small><span class="ng-big" id="mat">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small>Total investment</small><b id="inv">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Total interest</small><b id="int">–</b></div></div>
+                                    <div class="col-12"><div class="ng-kpi"><small>Quarterly interest</small><b id="qtr">–</b></div></div>
                                 </div>
+                                <div class="ng-bar mb-1" aria-hidden="true"><span id="b1" style="background:var(--ng-chart-1)"></span><span id="b2" style="background:var(--ng-chart-2)"></span></div>
+                                <div class="ng-legend small mb-0"><span style="background:var(--ng-chart-1)"></span>Investment &nbsp;<span style="background:var(--ng-chart-2)"></span>Interest</div>
                             </div>
                         </div>
                     </div>
@@ -634,6 +584,25 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function ngF(x) { x = +x; return isFinite(x) ? '₹ ' + x.toLocaleString('en-IN', { maximumFractionDigits: 2 }) : '–'; }
+        function ngBar(a, b) { a = +a; b = +b; var t = a + b, ok = isFinite(t) && t > 0;
+            document.getElementById('b1').style.width = (ok ? a / t * 100 : 0) + '%'; document.getElementById('b2').style.width = (ok ? b / t * 100 : 0) + '%'; }
+        function scssCalculator() {
+            var fdtoti = document.getElementById("fd_toti").value;
+            var fdroi = document.getElementById("fd_roi").value;
+            var fdidur = document.getElementById("fd_idur").value;
+            var toti = Math.round((fdtoti * fdroi * fdidur) / 100);
+            var mamnt = (parseInt(toti) + parseInt(fdtoti));
+            NG.setText("inv", ngF(fdtoti)); NG.setText("int", ngF(toti)); NG.setText("mat", ngF(mamnt));
+            NG.setText("qtr", ngF(toti / (4 * fdidur)));
+            ngBar(fdtoti, toti);
+        }
+        NG.bind(scssCalculator);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
 <!-- scss-deep:a -->
     <section class="my-5" id="scss-payout">
         <div class="container">
@@ -1413,67 +1382,6 @@
     </footer>
     <!-- Option 1: Bootstrap Bundle with Popper -->
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
-    <!-- Optional JavaScript; choose one of the two! -->
-    <script>
-        function dispInv() {
-            let invdisp = document.getElementById("fd_toti").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
-            scssCalculator();
-        }
-
-        function dispROI() {
-            let aged = document.getElementById("fd_roi").value;
-            document.getElementById("age-disp").innerHTML = aged;
-            scssCalculator();
-        }
-
-        function dispTime() {
-            let invdisp = document.getElementById("fd_idur").value;
-            document.getElementById("dur-disp").innerHTML = invdisp;
-            scssCalculator();
-        }
-
-        function scssCalculator() {
-            // let tinv = 0;
-            let fdtoti = document.getElementById("fd_toti").value;
-            let fdroi = document.getElementById("fd_roi").value;
-            let fdidur = document.getElementById("fd_idur").value;
-            let toti = Math.round((fdtoti * fdroi * fdidur) / 100);
-            let mamnt = (parseInt(toti) + parseInt(fdtoti));
-            let xtinv = (mamnt - toti);
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Total Investment</td><td class='text-end'>₹<span class='fs-5'>" + fdtoti + "</span></td></tr><tr><td>Total Interest</td><td class='text-end'>₹<span class='fs-5'>" + toti + "</span></td></tr><tr><td>Maturity Value</td><td class='text-end'>₹<span class='fs-5'>" + mamnt + "</span></td></tr> <tr><td>Quarterly Interest</td><td class='text-end'>₹<span class='fs-5'>" + (toti / (4 * fdidur)) + "</span></td></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [fdtoti, toti];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
-        }
-    </script>
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>
 </body>

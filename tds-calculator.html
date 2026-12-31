@@ -290,14 +290,9 @@
             transition: none;
         }
 
-        #myChart {
-            display: block;
-            margin: auto;
-            width: 100%;
-            max-width: 340px
-        }
     </style>
     <link rel="stylesheet" href="/assets/css/theme.css?v=5">
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
 </head>
 
 <body>
@@ -486,173 +481,109 @@
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="./">Home</a></li>
-                                            <li class="breadcrumb-item active" aria-current="emi-calculator">TDS
-                                                Calculator</li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="lead fs-3 mb-5 px-5">Unveiling Mysteries of TDS Calculators: Your Ultimate
-                                    Guide</h1>
-                                <form class="px-5 lead fs-6">
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label class="form-label">Amount of Payment</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">₹
-                                                    <span class="fs-4" id="priceDisp">30000</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="0" max="500000" step="1000"
-                                            value="30000" id="pAmount" onchange="dipsPrice()">
-                                        <div class="row">
-                                            <span class="col">0 </span>
-                                            <span class="text-end col">500000</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <label class="form-label">Section | Payment type </label>
-                                        <select class="form-select shadow-none lead fs-6" id="usType">
-                                            <option class="lead fs-6" value="192">192 | Salaries</option>
-                                            <option class="lead fs-6" value="192A">192A | Premature EPF withdrawal
-                                            </option>
-                                            <option class="lead fs-6" value="193">193 | TDS on interest on securities
-                                            </option>
-                                            <option class="lead fs-6" value="194">194 | Payment of dividend</option>
-                                            <option class="lead fs-6" value="194A">194A | Interest on deposits by
-                                                Banks/Post Offices</option>
-                                            <option class="lead fs-6" value="194A">194A | Interest by others apart from
-                                                on securities</option>
-                                            <option class="lead fs-6" value="194B">194B | Amounts from lotteries,
-                                                puzzles or games</option>
-                                            <option class="lead fs-6" value="194BB">194BB | Amounts from horse races
-                                            </option>
-                                            <option class="lead fs-6" value="194C">194C | Payments to
-                                                Ccontractor/Sub-contractor(Single Payments)</option>
-                                            <option class="lead fs-6" value="194C">194C | Payments to
-                                                Contractor/Sub-contractor(Aggregate Payments)</option>
-                                            <option class="lead fs-6" value="194D">194D | Payment of insurance
-                                                commission to domestic companies</option>
-                                            <option class="lead fs-6" value="194D">194D | Payment of insurance
-                                                commission to companies other than domestic ones</option>
-                                            <option class="lead fs-6" value="194DA">194DA | Maturity of Life Insurance
-                                                Policy</option>
-                                            <option class="lead fs-6" value="194EE">194EE | Payment of an amount
-                                                standing to the credit of an individual under NSS(National Savings
-                                                Scheme)</option>
-                                            <option class="lead fs-6" value="194F">194F | Payment of repurchase of unit
-                                                by UTI (Unit Trust of India) or any mutual fund</option>
-                                            <option class="lead fs-6" value="194G">194G | Payments or commission on sale
-                                                of lottery tickets</option>
-                                            <option class="lead fs-6" value="194H">194H | Commission or brokerage
-                                            </option>
-                                            <option class="lead fs-6" value="194I">194I | Rent of land, building, or
-                                                furniture</option>
-                                            <option class="lead fs-6" value="194I">194I | Rent of plant and machinery
-                                            </option>
-                                            <option class="lead fs-6" value="194IA">194IA | Payment for transfer of
-                                                immovable property other than agricultural land</option>
-                                            <option class="lead fs-6" value="194IB">194IB | Rent payment that is made by
-                                                an individual or HUF not covered under payment 194I</option>
-                                            <option class="lead fs-6" value="194IC">194IC | Payment that are made under
-                                                Joint Development Agreement (JDA) to Individual/HUF</option>
-                                            <option class="lead fs-6" value="194J">194J | Fees paid for professional
-                                                services</option>
-                                            <option class="lead fs-6" value="194J">194J | Amount paid for technical
-                                                services</option>
-                                            <option class="lead fs-6" value="194J">194J | Amounts paid as royalty for
-                                                sale/distribution/exhibition of cinematographic films</option>
-                                            <option class="lead fs-6" value="194K">194K | Payment of income for units of
-                                                a mutual fund, for example- dividends</option>
-                                            <option class="lead fs-6" value="194LA">194LA | Payment made for
-                                                compensation for acquiring certain immovable property</option>
-                                            <option class="lead fs-6" value="194LB">194LB | Payment of interest on
-                                                infrastructure bonds to Non-Resident Indians</option>
-                                            <option class="lead fs-6" value="194LBA(1)">194LBA(1) | Certain income
-                                                distributed by a business trust among its unit holder</option>
-                                            <option class="lead fs-6" value="194LD">194LD | Payment of interest on
-                                                rupee-denominated bonds, municipal debt security, and government
-                                                securities</option>
-                                            <option class="lead fs-6" value="194M">194M | Amounts paid for contract,
-                                                brokerage, commission or professional fee (other than 194C, 194H, 194J)
-                                            </option>
-                                            <option class="lead fs-6" value="194N">194N | In case cash withdrawal over a
-                                                certain amount takes place from the bank, and ITR is filed</option>
-                                            <option class="lead fs-6" value="194N">194N | In case cash withdrawal takes
-                                                place from a bank and one does not file ITR</option>
-                                            <option class="lead fs-6" value="194O">194O | Amount paid for the sale of
-                                                products/services by e-commerce service providers via their digital
-                                                platform</option>
-                                            <option class="lead fs-6" value="194Q">194Q | Payments made for the purchase
-                                                of goods</option>
-                                            <option class="lead fs-6" value="194S">194S | TDS on the payment of any
-                                                crypto or other virtual asset</option>
-                                            <option class="lead fs-6" value="206AA">206AA | TDS for non-availability of
-                                                PAN</option>
-                                        </select>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label class="form-label">PAN available </label><br />
-                                                <div class="form-check form-check-inline">
-                                                    <input class="form-check-input" type="radio" name="pan" id="pan1"
-                                                        value="Yes" checked>
-                                                    <label class="form-check-label" for="pan1">Yes</label>
-                                                </div>
-                                                <div class="form-check form-check-inline">
-                                                    <input class="form-check-input" type="radio" name="pan" id="pan0"
-                                                        value="No">
-                                                    <label class="form-check-label" for="pan0">No</span></label>
-                                                </div>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label my-2">TDS Rate <strong id="sgb-roi"
-                                                        class="fs-4">10</strong> %</label>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <label class="form-label">Taxpayer type </label><br />
-                                        <div class="form-check form-check-inline">
-                                            <input class="form-check-input" type="radio" name="taxpayee" id="individual"
-                                                value="Individual" checked>
-                                            <label class="form-check-label" for="individual">Individual / HUF</label>
-                                        </div>
-                                        <div class="form-check form-check-inline">
-                                            <input class="form-check-input" type="radio" name="taxpayee" id="others"
-                                                value="Others">
-                                            <label class="form-check-label" for="others">Others</label>
-                                        </div>
-                                    </div>
-                                    <div class="my-4">
-                                        <button type="button" onclick="calculateTax();"
-                                            class="btn btn-primary rounded-pill shadow-none px-5">Calculate</button>
-                                    </div>
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">Home</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">TDS Calculator</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">Unveiling Mysteries of TDS Calculators: Your Ultimate Guide</h1>
+                                <form class="ng-calc mt-4" onsubmit="return false">
+        <div class="mb-3">
+            <label class="form-label" for="pAmount">Amount of payment</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="pAmount" data-sync="pAmountR"
+                min="0" max="500000" step="any" value="30000"></div>
+            <input type="range" class="form-range" id="pAmountR" data-sync="pAmount" min="0" max="500000" step="1000" value="30000" aria-label="Amount of payment slider">
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="usType">Section | Payment type</label>
+            <select class="form-select" id="usType">
+                <option value="192">192 | Salaries</option>
+                <option value="192A">192A | Premature EPF withdrawal</option>
+                <option value="193">193 | TDS on interest on securities</option>
+                <option value="194">194 | Payment of dividend</option>
+                <option value="194A">194A | Interest on deposits by Banks/Post Offices</option>
+                <option value="194A">194A | Interest by others apart from on securities</option>
+                <option value="194B">194B | Amounts from lotteries, puzzles or games</option>
+                <option value="194BB">194BB | Amounts from horse races</option>
+                <option value="194C">194C | Payments to Ccontractor/Sub-contractor(Single Payments)</option>
+                <option value="194C">194C | Payments to Contractor/Sub-contractor(Aggregate Payments)</option>
+                <option value="194D">194D | Payment of insurance commission to domestic companies</option>
+                <option value="194D">194D | Payment of insurance commission to companies other than domestic ones</option>
+                <option value="194DA">194DA | Maturity of Life Insurance Policy</option>
+                <option value="194EE">194EE | Payment of an amount standing to the credit of an individual under NSS(National Savings Scheme)</option>
+                <option value="194F">194F | Payment of repurchase of unit by UTI (Unit Trust of India) or any mutual fund</option>
+                <option value="194G">194G | Payments or commission on sale of lottery tickets</option>
+                <option value="194H">194H | Commission or brokerage</option>
+                <option value="194I">194I | Rent of land, building, or furniture</option>
+                <option value="194I">194I | Rent of plant and machinery</option>
+                <option value="194IA">194IA | Payment for transfer of immovable property other than agricultural land</option>
+                <option value="194IB">194IB | Rent payment that is made by an individual or HUF not covered under payment 194I</option>
+                <option value="194IC">194IC | Payment that are made under Joint Development Agreement (JDA) to Individual/HUF</option>
+                <option value="194J">194J | Fees paid for professional services</option>
+                <option value="194J">194J | Amount paid for technical services</option>
+                <option value="194J">194J | Amounts paid as royalty for sale/distribution/exhibition of cinematographic films</option>
+                <option value="194K">194K | Payment of income for units of a mutual fund, for example- dividends</option>
+                <option value="194LA">194LA | Payment made for compensation for acquiring certain immovable property</option>
+                <option value="194LB">194LB | Payment of interest on infrastructure bonds to Non-Resident Indians</option>
+                <option value="194LBA(1)">194LBA(1) | Certain income distributed by a business trust among its unit holder</option>
+                <option value="194LD">194LD | Payment of interest on rupee-denominated bonds, municipal debt security, and government securities</option>
+                <option value="194M">194M | Amounts paid for contract, brokerage, commission or professional fee (other than 194C, 194H, 194J)</option>
+                <option value="194N">194N | In case cash withdrawal over a certain amount takes place from the bank, and ITR is filed</option>
+                <option value="194N">194N | In case cash withdrawal takes place from a bank and one does not file ITR</option>
+                <option value="194O">194O | Amount paid for the sale of products/services by e-commerce service providers via their digital platform</option>
+                <option value="194Q">194Q | Payments made for the purchase of goods</option>
+                <option value="194S">194S | TDS on the payment of any crypto or other virtual asset</option>
+                <option value="206AA">206AA | TDS for non-availability of PAN</option>
+            </select>
+        </div>
+        <fieldset class="mb-3">
+            <legend class="form-label fs-6 mb-1">PAN available</legend>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="pan" id="pan1" value="Yes" checked>
+                <label class="form-check-label" for="pan1">Yes</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="pan" id="pan0" value="No">
+                <label class="form-check-label" for="pan0">No</label>
+            </div>
+        </fieldset>
+        <fieldset class="mb-3">
+            <legend class="form-label fs-6 mb-1">Taxpayer type</legend>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="taxpayee" id="individual" value="Individual" checked>
+                <label class="form-check-label" for="individual">Individual / HUF</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="taxpayee" id="others" value="Others">
+                <label class="form-check-label" for="others">Others</label>
+            </div>
+        </fieldset>
+        <button class="btn btn-primary rounded-pill shadow-none px-5" type="button" onclick="calculateTax();">Calculate</button>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body pb-0">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div> <canvas id="myChart"></canvas>
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <!-- ng-modern-calc -->
+                                <h2 class="h5 mb-3">Your TDS</h2>
+                                <div id="tdsKpis">
+                                <div class="ng-kpi mb-3"><small>TDS amount</small><span class="ng-big" id="tdsAmt">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small>Assessment amount</small><b id="tdsBase">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>TDS rate</small><b id="sgb-roi">–</b></div></div>
+                                    <div class="col-12"><div class="ng-kpi"><small>Amount after TDS</small><b id="tdsNet">–</b></div></div>
                                 </div>
+                                <div class="ng-bar mb-1" aria-hidden="true"><span id="b1" style="background:var(--ng-chart-1)"></span><span id="b2" style="background:var(--ng-chart-3)"></span></div>
+                                <div class="ng-legend small mb-0"><span style="background:var(--ng-chart-1)"></span>Amount after TDS &nbsp;<span style="background:var(--ng-chart-3)"></span>TDS</div>
+                                </div>
+                                <p class="mb-0" id="tdsNote" hidden></p>
                             </div>
                         </div>
                     </div>
@@ -680,6 +611,397 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function ngF(x) { x = +x; return isFinite(x) ? '₹ ' + x.toLocaleString('en-IN', { maximumFractionDigits: 2 }) : '–'; }
+        function ngBar(a, b) { a = +a; b = +b; var t = a + b, ok = isFinite(t) && t > 0;
+            document.getElementById('b1').style.width = (ok ? a / t * 100 : 0) + '%'; document.getElementById('b2').style.width = (ok ? b / t * 100 : 0) + '%'; }
+        function tdsShow(r, note) {
+            var n = document.getElementById("tdsNote");
+            n.hidden = !note; n.innerHTML = note || "";
+            var ok = r && isFinite(r.amount);
+            document.getElementById("tdsKpis").hidden = !r;
+            NG.setText("tdsAmt", ok ? ngF(r.tax) : "–"); NG.setText("tdsBase", ok ? ngF(r.amount) : "–");
+            NG.setText("sgb-roi", ok ? r.rate + "%" : "–"); NG.setText("tdsNet", ok ? ngF(r.amount - r.tax) : "–");
+            ngBar(ok ? r.amount - r.tax : 0, ok ? r.tax : 0);
+        }
+        let amont, selectBox, selectedValue, payee, pan, taxPayee, panStatus, exemptLimit, taxRate, totalTax;
+
+        const jsonData = {
+            "tdsrates": [
+                {
+                    "id": 1,
+                    "section": "192",
+                    "paymenttype": "Salaries",
+                    "threshold": 250000,
+                    "individual": 5,
+                    "others": 0
+                },
+                {
+                    "id": 2,
+                    "section": "192A",
+                    "paymenttype": "Premature EPF withdrawal",
+                    "threshold": 50000,
+                    "individual": 10,
+                    "others": 10
+                },
+                {
+                    "id": 3,
+                    "section": "193",
+                    "paymenttype": "TDS on interest on securities",
+                    "threshold": 10000,
+                    "individual": 10,
+                    "others": 10
+                },
+                {
+                    "id": 4,
+                    "section": "194",
+                    "paymenttype": "Payment of dividend",
+                    "threshold": 10000,
+                    "individual": 10,
+                    "others": 10
+                },
+                {
+                    "id": 5,
+                    "section": "194A",
+                    "paymenttype": "Interest issued by banks or post offices on deposits",
+                    "threshold": 50000,
+                    "individual": 10,
+                    "others": 10
+                },
+                {
+                    "id": 6,
+                    "section": "194A",
+                    "paymenttype": "Interest by others apart from on securities",
+                    "threshold": 10000,
+                    "individual": 10,
+                    "others": 10
+                },
+                {
+                    "id": 7,
+                    "section": "194B",
+                    "paymenttype": "Amounts that someone has won through lotteries, puzzles, or games",
+                    "threshold": 10000,
+                    "individual": 30,
+                    "others": 30
+                },
+                {
+                    "id": 8,
+                    "section": "194BB",
+                    "paymenttype": "Amounts that someone has won from horse races",
+                    "threshold": 10000,
+                    "individual": 30,
+                    "others": 30
+                },
+                {
+                    "id": 9,
+                    "section": "194C",
+                    "paymenttype": "Payments to contractor or sub-contractor - Single Payments",
+                    "threshold": 30000,
+                    "individual": 1,
+                    "others": 2
+                },
+                {
+                    "id": 10,
+                    "section": "194C",
+                    "paymenttype": "Payments to contractor/sub-contractor - Aggregate Payments",
+                    "threshold": 100000,
+                    "individual": 1,
+                    "others": 2
+                },
+                {
+                    "id": 11,
+                    "section": "194D",
+                    "paymenttype": "Payment of insurance commission to domestic companies",
+                    "threshold": 20000,
+                    "individual": 0,
+                    "others": 10
+                },
+                {
+                    "id": 12,
+                    "section": "194D",
+                    "paymenttype": "Payment of insurance commission to companies other than domestic ones",
+                    "threshold": 20000,
+                    "individual": 5,
+                    "others": 0
+                },
+                {
+                    "id": 13,
+                    "section": "194DA",
+                    "paymenttype": "Maturity of Life Insurance Policy",
+                    "threshold": 100000,
+                    "individual": 5,
+                    "others": 5
+                },
+                {
+                    "id": 14,
+                    "section": "194EE",
+                    "paymenttype": "Payment of an amount standing to the credit of an individual under NSS (National Savings Scheme)",
+                    "threshold": 2500,
+                    "individual": 10,
+                    "others": 10
+                },
+                {
+                    "id": 15,
+                    "section": "194F",
+                    "paymenttype": "Payment of repurchase of unit by UTI (Unit Trust of India) or any mutual fund",
+                    "threshold": "No Limit",
+                    "individual": 20,
+                    "others": 20
+                },
+                {
+                    "id": 16,
+                    "section": "194G",
+                    "paymenttype": "Payments or commission on sale of lottery tickets",
+                    "threshold": 20000,
+                    "individual": 2,
+                    "others": 2
+                },
+                {
+                    "id": 17,
+                    "section": "194H",
+                    "paymenttype": "Commission or brokerage",
+                    "threshold": 20000,
+                    "individual": 2,
+                    "others": 2
+                },
+                {
+                    "id": 18,
+                    "section": "194I",
+                    "paymenttype": "Rent of land, building, or furniture (per month)",
+                    "threshold": 50000,
+                    "individual": 10,
+                    "others": 10
+                },
+                {
+                    "id": 19,
+                    "section": "194I",
+                    "paymenttype": "Rent of plant and machinery (per month)",
+                    "threshold": 50000,
+                    "individual": 2,
+                    "others": 2
+                },
+                {
+                    "id": 20,
+                    "section": "194IA",
+                    "paymenttype": "Payment for transfer of immovable property other than agricultural land",
+                    "threshold": 5000000,
+                    "individual": 1,
+                    "others": 1
+                },
+                {
+                    "id": 21,
+                    "section": "194IB",
+                    "paymenttype": "Rent payment that is made by an individual or HUF not covered under payment 194I",
+                    "threshold": "50000 (per month)",
+                    "individual": 2,
+                    "others": 0
+                },
+                {
+                    "id": 22,
+                    "section": "194IC",
+                    "paymenttype": "Payment that are made under Joint Development Agreement (JDA) to Individual/HUF",
+                    "threshold": 0,
+                    "individual": 10,
+                    "others": 10
+                },
+                {
+                    "id": 23,
+                    "section": "194J",
+                    "paymenttype": "Fees paid for professional services",
+                    "threshold": 50000,
+                    "individual": 10,
+                    "others": 10
+                },
+                {
+                    "id": 24,
+                    "section": "194J",
+                    "paymenttype": "Amount paid for technical services",
+                    "threshold": 50000,
+                    "individual": 2,
+                    "others": 2
+                },
+                {
+                    "id": 25,
+                    "section": "194J",
+                    "paymenttype": "Amounts paid as royalty for sale/distribution/exhibition of cinematographic films",
+                    "threshold": 50000,
+                    "individual": 2,
+                    "others": 2
+                },
+                {
+                    "id": 26,
+                    "section": "194K",
+                    "paymenttype": "Payment of income for units of a mutual fund, for example- dividends",
+                    "threshold": 10000,
+                    "individual": 10,
+                    "others": 10
+                },
+                {
+                    "id": 27,
+                    "section": "194LA",
+                    "paymenttype": "Payment made for compensation for acquiring certain immovable property",
+                    "threshold": 500000,
+                    "individual": 10,
+                    "others": 10
+                },
+                {
+                    "id": 28,
+                    "section": "194LB",
+                    "paymenttype": "Payment of interest on infrastructure bonds to Non-Resident Indians",
+                    "threshold": 0,
+                    "individual": 5,
+                    "others": 5
+                },
+                {
+                    "id": 29,
+                    "section": "194LBA(1)",
+                    "paymenttype": "Certain income distributed by a business trust among its unit holder",
+                    "threshold": 0,
+                    "individual": 10,
+                    "others": 10
+                },
+                {
+                    "id": 30,
+                    "section": "194LD",
+                    "paymenttype": "Payment of interest on rupee-denominated bonds, municipal debt security, and government securities",
+                    "threshold": 0,
+                    "individual": 5,
+                    "others": 5
+                },
+                {
+                    "id": 31,
+                    "section": "194M",
+                    "paymenttype": "Amounts paid for contract, brokerage, commission or professional fee (other than 194C, 194H, 194J)",
+                    "threshold": 5000000,
+                    "individual": 5,
+                    "others": 5
+                },
+                {
+                    "id": 32,
+                    "section": "194N",
+                    "paymenttype": "In case cash withdrawal over a certain amount takes place from the bank, and ITR is filed",
+                    "threshold": 10000000,
+                    "individual": 2,
+                    "others": 2
+                },
+                {
+                    "id": 33,
+                    "section": "194N",
+                    "paymenttype": "In case cash withdrawal takes place from a bank and one does not file ITR",
+                    "threshold": 2000000,
+                    "individual": 2,
+                    "others": 2
+                },
+                {
+                    "id": 34,
+                    "section": "194O",
+                    "paymenttype": "Amount paid for the sale of products/services by e-commerce service providers via their digital platform",
+                    "threshold": 500000,
+                    "individual": 1,
+                    "others": 1
+                },
+                {
+                    "id": 35,
+                    "section": "194Q",
+                    "paymenttype": "Payments made for the purchase of goods",
+                    "threshold": 5000000,
+                    "individual": 0.1,
+                    "others": 0.1
+                },
+                {
+                    "id": 36,
+                    "section": "194S",
+                    "paymenttype": "TDS on the payment of any crypto or other virtual asset",
+                    "threshold": 0,
+                    "individual": 1,
+                    "others": 1
+                },
+                {
+                    "id": 37,
+                    "section": "206AA",
+                    "paymenttype": "TDS for non-availability of PAN",
+                    "threshold": 0,
+                    "individual": 20,
+                    "others": 20
+                },
+                {
+                    "id": 38,
+                    "section": "206AB",
+                    "paymenttype": "TDS on non-filers of Income tax return",
+                    "threshold": 0,
+                    "individual": 5,
+                    "others": 0
+                }
+            ]
+        };
+
+        function calculateTax() {
+
+            amont = parseFloat(document.getElementById("pAmount").value);
+            selectBox = document.getElementById("usType");
+            selectedValue = selectBox.options[selectBox.selectedIndex].value;
+            payee = document.querySelector('input[name="taxpayee"]:checked');
+            pan = document.querySelector('input[name="pan"]:checked');
+
+            if (payee) {
+                taxPayee = payee.value;
+            }
+
+            if (pan) {
+                panStatus = pan.value;
+            }
+
+            /* taxb-deep:tdsjs */ const filteredtdsrates = [jsonData.tdsrates[selectBox.selectedIndex]];
+            if (selectedValue === "192") { tdsShow(null, "Salary TDS (section 192) is your estimated tax for the whole year at slab rates, spread over the months. Use the <a href='/income-tax-calculator'>income tax calculator</a> or the <a href='/salary-calculator'>salary calculator</a>."); return; } /* /taxb-deep:tdsjs */
+
+            filteredtdsrates.forEach(trate => {
+                if (taxPayee === "Individual") {
+                    if (panStatus === 'Yes') {
+                        taxRate = trate.individual;
+                        exemptLimit = trate.threshold;
+                        if (amont > exemptLimit) {
+                            totalTax = ((amont * taxRate) / 100);
+                        } else {
+                            totalTax = 0;
+                        }
+                    } else {
+                        taxRate = 20;
+                        exemptLimit = trate.threshold;
+                        if (amont > exemptLimit) {
+                            totalTax = ((amont * taxRate) / 100);
+                        } else {
+                            totalTax = 0;
+                        }
+                    }
+                } else {
+                    if (panStatus === 'Yes') {
+                        taxRate = trate.others;
+                        exemptLimit = trate.threshold;
+                        if (amont > exemptLimit) {
+                            totalTax = ((amont * taxRate) / 100);
+                        } else {
+                            totalTax = 0;
+                        }
+                    } else {
+                        taxRate = 20;
+                        exemptLimit = trate.threshold;
+                        if (amont > exemptLimit) {
+                            totalTax = ((amont * taxRate) / 100);
+                        } else {
+                            totalTax = 0;
+                        }
+                    }
+                }
+                tdsShow({ amount: amont, rate: taxRate, tax: totalTax });
+                // console.log(amont, trate.section, panStatus, taxPayee, trate.threshold, taxRate);
+                // console.log(amont, trate.section, panStatus, taxPayee, trate.threshold, trate.individual, trate.others);
+            });
+        }
+        NG.bind(calculateTax);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section>
         <div class="container">
             <div class="row">
@@ -1193,417 +1515,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
-    <script>
-        let amont, selectBox, selectedValue, payee, pan, taxPayee, panStatus, exemptLimit, taxRate, totalTax;
-
-        function dipsPrice() {
-            let invdisp = document.getElementById("pAmount").value;
-            document.getElementById("priceDisp").innerHTML = invdisp;
-        }
-
-        const jsonData = {
-            "tdsrates": [
-                {
-                    "id": 1,
-                    "section": "192",
-                    "paymenttype": "Salaries",
-                    "threshold": 250000,
-                    "individual": 5,
-                    "others": 0
-                },
-                {
-                    "id": 2,
-                    "section": "192A",
-                    "paymenttype": "Premature EPF withdrawal",
-                    "threshold": 50000,
-                    "individual": 10,
-                    "others": 10
-                },
-                {
-                    "id": 3,
-                    "section": "193",
-                    "paymenttype": "TDS on interest on securities",
-                    "threshold": 10000,
-                    "individual": 10,
-                    "others": 10
-                },
-                {
-                    "id": 4,
-                    "section": "194",
-                    "paymenttype": "Payment of dividend",
-                    "threshold": 10000,
-                    "individual": 10,
-                    "others": 10
-                },
-                {
-                    "id": 5,
-                    "section": "194A",
-                    "paymenttype": "Interest issued by banks or post offices on deposits",
-                    "threshold": 50000,
-                    "individual": 10,
-                    "others": 10
-                },
-                {
-                    "id": 6,
-                    "section": "194A",
-                    "paymenttype": "Interest by others apart from on securities",
-                    "threshold": 10000,
-                    "individual": 10,
-                    "others": 10
-                },
-                {
-                    "id": 7,
-                    "section": "194B",
-                    "paymenttype": "Amounts that someone has won through lotteries, puzzles, or games",
-                    "threshold": 10000,
-                    "individual": 30,
-                    "others": 30
-                },
-                {
-                    "id": 8,
-                    "section": "194BB",
-                    "paymenttype": "Amounts that someone has won from horse races",
-                    "threshold": 10000,
-                    "individual": 30,
-                    "others": 30
-                },
-                {
-                    "id": 9,
-                    "section": "194C",
-                    "paymenttype": "Payments to contractor or sub-contractor - Single Payments",
-                    "threshold": 30000,
-                    "individual": 1,
-                    "others": 2
-                },
-                {
-                    "id": 10,
-                    "section": "194C",
-                    "paymenttype": "Payments to contractor/sub-contractor - Aggregate Payments",
-                    "threshold": 100000,
-                    "individual": 1,
-                    "others": 2
-                },
-                {
-                    "id": 11,
-                    "section": "194D",
-                    "paymenttype": "Payment of insurance commission to domestic companies",
-                    "threshold": 20000,
-                    "individual": 0,
-                    "others": 10
-                },
-                {
-                    "id": 12,
-                    "section": "194D",
-                    "paymenttype": "Payment of insurance commission to companies other than domestic ones",
-                    "threshold": 20000,
-                    "individual": 5,
-                    "others": 0
-                },
-                {
-                    "id": 13,
-                    "section": "194DA",
-                    "paymenttype": "Maturity of Life Insurance Policy",
-                    "threshold": 100000,
-                    "individual": 5,
-                    "others": 5
-                },
-                {
-                    "id": 14,
-                    "section": "194EE",
-                    "paymenttype": "Payment of an amount standing to the credit of an individual under NSS (National Savings Scheme)",
-                    "threshold": 2500,
-                    "individual": 10,
-                    "others": 10
-                },
-                {
-                    "id": 15,
-                    "section": "194F",
-                    "paymenttype": "Payment of repurchase of unit by UTI (Unit Trust of India) or any mutual fund",
-                    "threshold": "No Limit",
-                    "individual": 20,
-                    "others": 20
-                },
-                {
-                    "id": 16,
-                    "section": "194G",
-                    "paymenttype": "Payments or commission on sale of lottery tickets",
-                    "threshold": 20000,
-                    "individual": 2,
-                    "others": 2
-                },
-                {
-                    "id": 17,
-                    "section": "194H",
-                    "paymenttype": "Commission or brokerage",
-                    "threshold": 20000,
-                    "individual": 2,
-                    "others": 2
-                },
-                {
-                    "id": 18,
-                    "section": "194I",
-                    "paymenttype": "Rent of land, building, or furniture (per month)",
-                    "threshold": 50000,
-                    "individual": 10,
-                    "others": 10
-                },
-                {
-                    "id": 19,
-                    "section": "194I",
-                    "paymenttype": "Rent of plant and machinery (per month)",
-                    "threshold": 50000,
-                    "individual": 2,
-                    "others": 2
-                },
-                {
-                    "id": 20,
-                    "section": "194IA",
-                    "paymenttype": "Payment for transfer of immovable property other than agricultural land",
-                    "threshold": 5000000,
-                    "individual": 1,
-                    "others": 1
-                },
-                {
-                    "id": 21,
-                    "section": "194IB",
-                    "paymenttype": "Rent payment that is made by an individual or HUF not covered under payment 194I",
-                    "threshold": "50000 (per month)",
-                    "individual": 2,
-                    "others": 0
-                },
-                {
-                    "id": 22,
-                    "section": "194IC",
-                    "paymenttype": "Payment that are made under Joint Development Agreement (JDA) to Individual/HUF",
-                    "threshold": 0,
-                    "individual": 10,
-                    "others": 10
-                },
-                {
-                    "id": 23,
-                    "section": "194J",
-                    "paymenttype": "Fees paid for professional services",
-                    "threshold": 50000,
-                    "individual": 10,
-                    "others": 10
-                },
-                {
-                    "id": 24,
-                    "section": "194J",
-                    "paymenttype": "Amount paid for technical services",
-                    "threshold": 50000,
-                    "individual": 2,
-                    "others": 2
-                },
-                {
-                    "id": 25,
-                    "section": "194J",
-                    "paymenttype": "Amounts paid as royalty for sale/distribution/exhibition of cinematographic films",
-                    "threshold": 50000,
-                    "individual": 2,
-                    "others": 2
-                },
-                {
-                    "id": 26,
-                    "section": "194K",
-                    "paymenttype": "Payment of income for units of a mutual fund, for example- dividends",
-                    "threshold": 10000,
-                    "individual": 10,
-                    "others": 10
-                },
-                {
-                    "id": 27,
-                    "section": "194LA",
-                    "paymenttype": "Payment made for compensation for acquiring certain immovable property",
-                    "threshold": 500000,
-                    "individual": 10,
-                    "others": 10
-                },
-                {
-                    "id": 28,
-                    "section": "194LB",
-                    "paymenttype": "Payment of interest on infrastructure bonds to Non-Resident Indians",
-                    "threshold": 0,
-                    "individual": 5,
-                    "others": 5
-                },
-                {
-                    "id": 29,
-                    "section": "194LBA(1)",
-                    "paymenttype": "Certain income distributed by a business trust among its unit holder",
-                    "threshold": 0,
-                    "individual": 10,
-                    "others": 10
-                },
-                {
-                    "id": 30,
-                    "section": "194LD",
-                    "paymenttype": "Payment of interest on rupee-denominated bonds, municipal debt security, and government securities",
-                    "threshold": 0,
-                    "individual": 5,
-                    "others": 5
-                },
-                {
-                    "id": 31,
-                    "section": "194M",
-                    "paymenttype": "Amounts paid for contract, brokerage, commission or professional fee (other than 194C, 194H, 194J)",
-                    "threshold": 5000000,
-                    "individual": 5,
-                    "others": 5
-                },
-                {
-                    "id": 32,
-                    "section": "194N",
-                    "paymenttype": "In case cash withdrawal over a certain amount takes place from the bank, and ITR is filed",
-                    "threshold": 10000000,
-                    "individual": 2,
-                    "others": 2
-                },
-                {
-                    "id": 33,
-                    "section": "194N",
-                    "paymenttype": "In case cash withdrawal takes place from a bank and one does not file ITR",
-                    "threshold": 2000000,
-                    "individual": 2,
-                    "others": 2
-                },
-                {
-                    "id": 34,
-                    "section": "194O",
-                    "paymenttype": "Amount paid for the sale of products/services by e-commerce service providers via their digital platform",
-                    "threshold": 500000,
-                    "individual": 1,
-                    "others": 1
-                },
-                {
-                    "id": 35,
-                    "section": "194Q",
-                    "paymenttype": "Payments made for the purchase of goods",
-                    "threshold": 5000000,
-                    "individual": 0.1,
-                    "others": 0.1
-                },
-                {
-                    "id": 36,
-                    "section": "194S",
-                    "paymenttype": "TDS on the payment of any crypto or other virtual asset",
-                    "threshold": 0,
-                    "individual": 1,
-                    "others": 1
-                },
-                {
-                    "id": 37,
-                    "section": "206AA",
-                    "paymenttype": "TDS for non-availability of PAN",
-                    "threshold": 0,
-                    "individual": 20,
-                    "others": 20
-                },
-                {
-                    "id": 38,
-                    "section": "206AB",
-                    "paymenttype": "TDS on non-filers of Income tax return",
-                    "threshold": 0,
-                    "individual": 5,
-                    "others": 0
-                }
-            ]
-        };
-
-        function calculateTax() {
-
-            amont = parseFloat(document.getElementById("pAmount").value);
-            selectBox = document.getElementById("usType");
-            selectedValue = selectBox.options[selectBox.selectedIndex].value;
-            payee = document.querySelector('input[name="taxpayee"]:checked');
-            pan = document.querySelector('input[name="pan"]:checked');
-
-            if (payee) {
-                taxPayee = payee.value;
-            }
-
-            if (pan) {
-                panStatus = pan.value;
-            }
-
-            /* taxb-deep:tdsjs */ const filteredtdsrates = [jsonData.tdsrates[selectBox.selectedIndex]];
-            if (selectedValue === "192") { document.getElementById("myTbl").innerHTML = "<tbody><tr><td>Salary TDS (section 192) is your estimated tax for the whole year at slab rates, spread over the months. Use the <a href='/income-tax-calculator'>income tax calculator</a> or the <a href='/salary-calculator'>salary calculator</a>.</td></tr></tbody>"; return; } /* /taxb-deep:tdsjs */
-
-            filteredtdsrates.forEach(trate => {
-                if (taxPayee === "Individual") {
-                    if (panStatus === 'Yes') {
-                        taxRate = trate.individual;
-                        exemptLimit = trate.threshold;
-                        if (amont > exemptLimit) {
-                            totalTax = ((amont * taxRate) / 100);
-                        } else {
-                            totalTax = 0;
-                        }
-                    } else {
-                        taxRate = 20;
-                        exemptLimit = trate.threshold;
-                        if (amont > exemptLimit) {
-                            totalTax = ((amont * taxRate) / 100);
-                        } else {
-                            totalTax = 0;
-                        }
-                    }
-                } else {
-                    if (panStatus === 'Yes') {
-                        taxRate = trate.others;
-                        exemptLimit = trate.threshold;
-                        if (amont > exemptLimit) {
-                            totalTax = ((amont * taxRate) / 100);
-                        } else {
-                            totalTax = 0;
-                        }
-                    } else {
-                        taxRate = 20;
-                        exemptLimit = trate.threshold;
-                        if (amont > exemptLimit) {
-                            totalTax = ((amont * taxRate) / 100);
-                        } else {
-                            totalTax = 0;
-                        }
-                    }
-                }
-                document.getElementById("sgb-roi").innerHTML = taxRate;
-
-                // Table of Investments 
-                let tblVal = `<tbody><tr><td>Assessment Amount</td><th class='text-end'>${amont}</td></tr><tr><td>TDS Rate</td><th class='text-end'>${taxRate}</td</tr><tr><td>TDS Amount</td><th class='text-end'>${totalTax}</td></tr></tr></tbody>`;
-                document.getElementById("myTbl").innerHTML = tblVal;
-                // Table of Investments 
-
-                // Pie Chart 
-                var xValues = ["Total Investment", "Total Interest"];
-                var yValues = [amont, totalTax];
-                var barColors = ["#03a9f4", "#f50057"];
-
-                new Chart("myChart", {
-                    type: "pie",
-                    data: {
-                        labels: xValues,
-                        datasets: [{
-                            backgroundColor: barColors,
-                            data: yValues
-                        }]
-                    },
-                    options: {
-                        legend: {
-                            display: true
-                        },
-                        title: {
-                            display: true
-                        }
-                    }
-                });
-                // Pie Chart 
-                // console.log(amont, trate.section, panStatus, taxPayee, trate.threshold, taxRate);
-                // console.log(amont, trate.section, panStatus, taxPayee, trate.threshold, trate.individual, trate.others);
-            });
-        }
-    </script>
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>
 </body>

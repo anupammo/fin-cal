@@ -140,7 +140,7 @@ for P in (VAT, ST):
     s = re.sub(r'(<meta property="og:description"\s+content=")[^"]*', lambda m: m.group(1) + d, s, count=1)
     s = re.sub(r'(<meta name="twitter:description"\s+content=")[^"]*', lambda m: m.group(1) + d, s, count=1)
     s = re.sub(r'("headline": ")[^"]*', lambda m: m.group(1) + P['h1'][0].upper() + P['h1'][1:], s, count=1)
-    s = re.sub(r'(<h1 class="lead fs-3 mb-5 px-5">).*?(</h1>)', lambda m: m.group(1) + P['h1'][0].upper() + P['h1'][1:] + m.group(2), s, count=1, flags=re.S)
+    s = re.sub(r'(<h1 class="lead fs-3 mb-(?:5 px-5|2)">).*?(</h1>)', lambda m: m.group(1) + P['h1'][0].upper() + P['h1'][1:] + m.group(2), s, count=1, flags=re.S)
     s = re.sub(r'"dateModified": "[^"]*"', f'"dateModified": "{MOD}"', s)
     # calculator: correct labels, and show a real result on load instead of the placeholder ₹5400
     s = s.replace("<td>Total GST</td>", f"<td>{P['label']}</td>").replace('["Total Investment", "Total Interest"]', f'["Price", "{P["label"]}"]')

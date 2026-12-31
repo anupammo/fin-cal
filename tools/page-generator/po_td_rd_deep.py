@@ -168,30 +168,17 @@ def faq_p(qa):
 TD_JS = '''        /* potdrd-deep:js */
         var TD_RATES = %s; // from the rate-check line above; there is no 4-year TD
         function tdRate(n) { return TD_RATES[n] || TD_RATES[5]; }
-        function dispTime() {
-            var el = document.getElementById("fd_idur");
-            if (el.value == 4) el.value = 5;
-            document.getElementById("dur-disp").innerHTML = el.value;
-            document.getElementById("fd_roi").value = tdRate(+el.value);
-            document.getElementById("age-disp").innerHTML = tdRate(+el.value);
-        }
-
         function fdCalc() {
-            dispTime();
             var fdtoti = +document.getElementById("fd_toti").value, n = +document.getElementById("fd_idur").value, r = tdRate(n);
+            document.getElementById("fd_roi").value = r;
+            document.getElementById("age-disp").innerHTML = r;
             // Compounded quarterly, paid out once a year (India Post method)
             var yearly = Math.round(fdtoti * (Math.pow(1 + r / 400, 4) - 1)), totint = yearly * n, mamnt = fdtoti + totint;
-            function f(x) { return '₹' + Math.round(x).toLocaleString('en-IN'); }
-            var tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + f(fdtoti) + "</th></tr><tr><td>Interest each year (" + r + "%%)</td><th class='text-end'>" + f(yearly) +
-                "</th></tr><tr><td>Total Interest (" + n + (n > 1 ? " years" : " year") + ")</td><th class='text-end'>" + f(totint) + "</th></tr><tr><td>Total received</td><th class='text-end'>" + f(mamnt) + "</th></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            if (window.tdChart) window.tdChart.destroy();
-            window.tdChart = new Chart("myChart", {
-                type: "pie",
-                data: { labels: ["Total Investment", "Total Interest"], datasets: [{ backgroundColor: ["#03a9f4", "#f50057"], data: [fdtoti, totint] }] },
-                options: { legend: { display: true }, title: { display: true } }
-            });
+            NG.setText("inv", ngF(fdtoti)); NG.setText("yr", ngF(yearly)); NG.setText("int", ngF(totint)); NG.setText("mat", ngF(mamnt));
+            NG.setText("yrLbl", "Interest each year (" + r + "%%)"); NG.setText("totLbl", "Total interest (" + n + (n > 1 ? " years" : " year") + ")");
+            ngBar(fdtoti, totint);
         }
+        NG.bind(fdCalc);
         /* /potdrd-deep:js */''' % json.dumps({str(k): v for k, v in TDR.items()})
 
 s = read(TD)

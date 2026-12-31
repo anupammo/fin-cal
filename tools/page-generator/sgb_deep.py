@@ -135,13 +135,7 @@ FIXES = [
                         from a reduced issue price, slashed by ₹50 per gram. Stay informed about SGB 2023 dates and make
                         the most of this lucrative investment opportunity.</p>''',
      '''<p class="lead fs-6">People who applied online and paid digitally got ₹50 per gram off the issue price. If you bought that way, your certificate shows the lower price; the 2.5% interest is still worked out on the issue price printed on it. The scheme is now closed to new buyers.</p>'''),
-    ('<label for="goldp" class="form-label">Gold Price / gram</label>', '<label for="goldp" class="form-label">Issue price / gram (what you paid)</label>'),
-    ('''for="sgb-disc">Discounted
-                                            Price for online payment</label>''',
-     '''for="sgb-disc">I bought online at issue
-                                            (₹50/g off)</label>'''),
-    ('min="5000" max="6500" step="1"\n                                            value="6199" id="goldp"', 'min="2500" max="6500" step="1"\n                                            value="6199" id="goldp"'),
-    ('<span class="col">₹5000</span>\n                                            <span class="text-end col">₹6500</span>', '<span class="col">₹2500</span>\n                                            <span class="text-end col">₹6500</span>'),
+    # (The calculator's label/slider fixes that used to be here are now part of the rebuilt .ng-calc form in the page itself.)
     ('<h2 class="h4 my-4">Essential KYC Documentation for Sovereign Gold Bond (SGB) Investment</h2>', '<h2 class="h4 my-4">KYC for Sovereign Gold Bond holders</h2>'),
     ('''<h3 class="h5">Discover the KYC Requirements for Gold Purchases: Familiarize Yourself with the Norms
                     </h3>''', '<h3 class="h5">Keep your PAN and bank details up to date</h3>'),

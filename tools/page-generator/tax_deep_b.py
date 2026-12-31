@@ -156,16 +156,17 @@ def cg_page():
     s = s.replace('id="ltcg-toggle" style="display: none;"', 'id="ltcg-toggle"')
     s = s.replace('for="ltcg-type">For stocks\n                                            & equity mutual funds</label>',
                   'for="ltcg-type">Listed shares or equity mutual funds</label>')
+    # Calculator: modern .ng-kpi result panel, live on input (NG.bind from calc-core.js); the block sits between the markers.
     js = r'''/* taxb-deep:cgjs */
         // Rules for sales from 23 July 2024. Equity: STCG 20%, LTCG 12.5% above ₹1.25 lakh. Other assets: LTCG 12.5%
         // (no indexation), STCG at slab rate. 4% cess on top.
-        function divToggle() {}
-
         function calculateCapitalGainsTax() {
             var purchasePrice = parseFloat(document.getElementById('purchasePrice').value);
             var sellPrice = parseFloat(document.getElementById('sellPrice').value);
+            var ids = ['cgBuy', 'cgSell', 'cgGain', 'cgTax', 'cgCess'];
             if (isNaN(purchasePrice) || isNaN(sellPrice)) {
-                alert('Please enter valid numbers for purchase and sell prices.');
+                ids.forEach(function (id) { NG.setText(id, '–'); });
+                NG.setText('cgNote', 'Enter the purchase and sell prices.'); ngBar(0, 0);
                 return;
             }
             var gain = Math.max(0, sellPrice - purchasePrice), tax = 0, note = '';
@@ -180,29 +181,15 @@ def cg_page():
                 tax = gain * 0.125; note = 'Long-term, other assets: 12.5% (no indexation)';
             }
             var slab = document.getElementById('stcg').checked && !equity;
-            var tblVal = "<tbody><tr><td>Purchase price</td><td class='text-end'><span class='fs-5'>" + f(purchasePrice) + "</span></td></tr>" +
-                "<tr><td>Sell price</td><td class='text-end'><span class='fs-5'>" + f(sellPrice) + "</span></td></tr>" +
-                "<tr><td>Capital gain</td><td class='text-end'><span class='fs-5'>" + f(gain) + "</span></td></tr>" +
-                "<tr><td>Capital gain tax</td><td class='text-end'><span class='fs-5'>" + (slab ? 'Slab rate' : f(tax)) + "</span></td></tr>" +
-                (slab ? '' : "<tr><td>Tax with 4% cess</td><td class='text-end'><span class='fs-5'>" + f(tax * 1.04) + "</span></td></tr>") +
-                "<tr><td colspan='2' class='small text-muted'>" + note + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            if (window.cgChart) window.cgChart.destroy();
-            window.cgChart = new Chart("myChart", {
-                type: "pie",
-                data: { labels: ["Capital gain after tax", "Capital gain tax"],
-                        datasets: [{ backgroundColor: ["#03a9f4", "#f50057"], data: [Math.round(gain - tax), Math.round(tax)] }] },
-                options: { legend: { display: true }, title: { display: true } }
-            });
+            NG.setText('cgBuy', f(purchasePrice)); NG.setText('cgSell', f(sellPrice)); NG.setText('cgGain', f(gain));
+            NG.setText('cgTax', slab ? 'Slab rate' : f(tax)); NG.setText('cgCess', slab ? 'Slab rate' : f(tax * 1.04));
+            NG.setText('cgNote', note);
+            ngBar(Math.round(gain - tax), Math.round(tax));
         }
-        /* /taxb-deep:cgjs */
-    </script>
-    <script src="app.js">'''
-    if '/* taxb-deep:cgjs */' in s:
-        s = re.sub(r'/\* taxb-deep:cgjs \*/.*?<script src="app.js">', lambda m: js, s, flags=re.S)
-    else:
-        s, n = re.subn(r'function divToggle\(\) \{.*?</script>\n    <script src="app.js">', lambda m: js, s, flags=re.S)
-        assert n == 1
+        NG.bind(calculateCapitalGainsTax);
+        /* /taxb-deep:cgjs */'''
+    assert '/* taxb-deep:cgjs */' in s, 'capital gains calculator markers missing'
+    s = re.sub(r'/\* taxb-deep:cgjs \*/.*?/\* /taxb-deep:cgjs \*/', lambda m: js, s, count=1, flags=re.S)
     open(F, 'w', encoding='utf-8').write(date(s))
 
 
@@ -267,7 +254,7 @@ def tds_page():
     # Several rows share a section (194A, 194C, 194I, 194J...): look the row up by option index, not by section.
     old = 'const filteredtdsrates = jsonData.tdsrates.filter(trate => trate.section === selectedValue);'
     new = ('/* taxb-deep:tdsjs */ const filteredtdsrates = [jsonData.tdsrates[selectBox.selectedIndex]];\n'
-           '            if (selectedValue === "192") { document.getElementById("myTbl").innerHTML = "<tbody><tr><td>Salary TDS (section 192) is your estimated tax for the whole year at slab rates, spread over the months. Use the <a href=\'/income-tax-calculator\'>income tax calculator</a> or the <a href=\'/salary-calculator\'>salary calculator</a>.</td></tr></tbody>"; return; } /* /taxb-deep:tdsjs */')
+           '            if (selectedValue === "192") { tdsShow(null, "Salary TDS (section 192) is your estimated tax for the whole year at slab rates, spread over the months. Use the <a href=\'/income-tax-calculator\'>income tax calculator</a> or the <a href=\'/salary-calculator\'>salary calculator</a>."); return; } /* /taxb-deep:tdsjs */')
     s = re.sub(r'/\* taxb-deep:tdsjs \*/.*?/\* /taxb-deep:tdsjs \*/', lambda m: new, s, flags=re.S) if 'taxb-deep:tdsjs' in s else s.replace(old, new, 1)
     assert 'taxb-deep:tdsjs' in s
     open(F, 'w', encoding='utf-8').write(date(s))

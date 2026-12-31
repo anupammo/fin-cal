@@ -318,12 +318,6 @@
             transition: none;
         }
 
-        #myChart {
-            display: block;
-            margin: auto;
-            width: 100%;
-            max-width: 340px
-        }
 
         .blink {
             animation: blink-animation 1s steps(5, start) infinite;
@@ -345,6 +339,7 @@
         }
     </style>
     <link rel="stylesheet" href="/assets/css/theme.css?v=5">
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
 </head>
 
 <body onload="sgbCalc()">
@@ -533,112 +528,52 @@
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
-                        <div class="card bg-light shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="./">Home</a></li>
-                                            <li class="breadcrumb-item active"
-                                                aria-current="sovereign-gold-bond-calculator">Sovereign Gold Bond
-                                                Calculator</li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="lead px-5 mb-4 fs-3">Sovereign Gold Bond Calculator: SGB Investment &
-                                    Returns</h1>
-                                <form class="px-5 lead fs-6">
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label class="form-label text-danger my-0">Gold Bond Interest Rate
-                                                    <strong id="sgb-roi" class="fs-4">2.5</strong> %</label>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="goldp" class="form-label my-2">Gold Bond Price /
-                                                    gram</label>
-                                            </div>
-                                            <div class="col">
-                                                <div class="d-block float-end">
-                                                    <input class="text-end d-inline-block fs-5 border-0" type="number"
-                                                        value="6263" style="width: 70px;" id="disp-goldp" aria-label="Gold bond price per gram (₹)"
-                                                        onchange="goldpChange()">
-                                                    <span class="text-end d-inline-block">₹</span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="2000" max="7000" step="1"
-                                            value="6263" id="goldp" onchange="dispPgold()">
-                                        <div class="row">
-                                            <span class="col">₹2000</span>
-                                            <span class="text-end col">₹7000</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="qgold" class="form-label my-2">Quantity of Gold</label>
-                                            </div>
-                                            <div class="col">
-                                                <div class="d-block float-end">
-                                                    <input class="text-end d-inline-block fs-5 border-0" type="number"
-                                                        value="1" style="width: 70px;" id="disp-qgold" aria-label="Quantity of gold (grams)"
-                                                        onchange="goldqChange()">
-                                                    <span class="text-end d-inline-block">g</span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1" max="4000" step="1" value="1"
-                                            id="qgold" onchange="dispQgold()">
-                                        <div class="row">
-                                            <span class="col">1g</span>
-                                            <span class="text-end col">4000g</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label class="form-label my-2">SGB lock in period</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">
-                                                    <span class="fs-4" id="dur-disp">8</span>
-                                                    <span>Yr</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="5" max="8" step="1" value="8"
-                                            id="sgb-period" onchange="dispTime()">
-                                        <div class="row">
-                                            <span class="col">5 <small>[Premature]</small></span>
-                                            <span class="text-end col">8</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <button class="btn btn-primary rounded-pill shadow-none px-5" type="button"
-                                            onclick="sgbCalc();">Calculate</button>
-                                    </div>
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">Home</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">Sovereign Gold Bond Calculator</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">Sovereign Gold Bond Calculator: SGB Investment & Returns</h1>
+                                <form class="ng-calc mt-4" onsubmit="return false">
+        <p class="mb-3 small text-muted">Gold bond interest rate: <b><span id="sgb-roi">2.5</span>% a year</b></p>
+        <div class="mb-3">
+            <label class="form-label" for="goldp">Gold bond price / gram</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="goldp" data-sync="goldpR"
+                min="2000" max="7000" step="any" value="6263"></div>
+            <input type="range" class="form-range" id="goldpR" data-sync="goldp" min="2000" max="7000" step="1" value="6263" aria-label="Gold bond price / gram slider">
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="qgold">Quantity of gold</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="qgold" data-sync="qgoldR"
+                min="1" max="4000" step="any" value="1"><span class="input-group-text">g</span></div>
+            <input type="range" class="form-range" id="qgoldR" data-sync="qgold" min="1" max="4000" step="1" value="1" aria-label="Quantity of gold slider">
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="sgb-period">SGB lock-in period</label>
+            <select class="form-select" id="sgb-period"><option value="5">5 years (premature)</option><option value="6">6 years</option><option value="7">7 years</option><option value="8" selected>8 years</option></select>
+        </div>
+        <button class="btn btn-primary rounded-pill shadow-none px-5" type="button" onclick="sgbCalc();">Calculate</button>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="p-5">
-                                    <div class="card border-0">
-                                        <div class="card-body">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div>
-                                    <canvas id="myChart"></canvas>
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <!-- ng-modern-calc -->
+                                <h2 class="h5 mb-3">Your SGB interest</h2>
+                                <div class="ng-kpi mb-3"><small>Total interest</small><span class="ng-big" id="int">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small>Total investment</small><b id="inv">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Year (duration)</small><b id="dur">–</b></div></div>
                                 </div>
+                                <div class="ng-bar mb-1" aria-hidden="true"><span id="b1" style="background:var(--ng-chart-1)"></span><span id="b2" style="background:var(--ng-chart-2)"></span></div>
+                                <div class="ng-legend small mb-0"><span style="background:var(--ng-chart-1)"></span>Investment &nbsp;<span style="background:var(--ng-chart-2)"></span>Interest</div>
                             </div>
                         </div>
                     </div>
@@ -646,6 +581,28 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function ngF(x) { x = +x; return isFinite(x) ? '₹ ' + x.toLocaleString('en-IN', { maximumFractionDigits: 2 }) : '–'; }
+        function ngBar(a, b) { a = +a; b = +b; var t = a + b, ok = isFinite(t) && t > 0;
+            document.getElementById('b1').style.width = (ok ? a / t * 100 : 0) + '%'; document.getElementById('b2').style.width = (ok ? b / t * 100 : 0) + '%'; }
+        function intCalc(principal, rate, time) {
+            const simpleInterest = (principal * rate * time) / 100;
+            return simpleInterest;
+        }
+        function sgbCalc() {
+            var sgbprice = document.getElementById("goldp").value, sgbgunits = document.getElementById("qgold").value;
+            var principal = (sgbprice * sgbgunits);
+            var rate = 2.5;
+            var time = document.getElementById("sgb-period").value;
+            const interest = intCalc(principal, rate, time);
+            NG.setText("inv", ngF(principal)); NG.setText("int", ngF(interest)); NG.setText("dur", time + " years");
+            ngBar(principal, interest);
+        }
+        NG.bind(sgbCalc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <section class="my-5">
         <div class="container">
             <div class="row">
@@ -2110,82 +2067,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
-
-    <script>
-        let sgbprice = parseInt(document.getElementById("goldp").value);
-        let sgbgunits = parseInt(document.getElementById("qgold").value);
-        let sgbtenure = document.getElementById("sgb-period").value;
-
-        function goldpChange() {
-            sgbprice = document.getElementById("disp-goldp").value;
-            document.getElementById("goldp").value = sgbprice;
-            sgbCalc();
-        }
-
-        function dispPgold() {
-            let pgold = document.getElementById("goldp").value;
-            document.getElementById("disp-goldp").value = pgold;
-            sgbCalc();
-        }
-
-        function goldqChange() {
-            sgbgunits = document.getElementById("disp-qgold").value;
-            document.getElementById("qgold").value = sgbgunits;
-            sgbCalc();
-        }
-
-        function dispQgold() {
-            sgbgunits = document.getElementById("qgold").value;
-            document.getElementById("disp-qgold").value = sgbgunits;
-            sgbCalc();
-        }
-
-        function dispTime() {
-            sgbtenure = document.getElementById("sgb-period").value;
-            document.getElementById("dur-disp").innerHTML = sgbtenure;
-            sgbCalc();
-        }
-
-        function intCalc(principal, rate, time) {
-            const simpleInterest = (principal * rate * time) / 100;
-            return simpleInterest;
-        }
-
-
-        function sgbCalc() {
-
-            let principal = (sgbprice * sgbgunits);
-            let rate = 2.5;
-            let time = sgbtenure;
-            const interest = intCalc(principal, rate, time);
-            let tblVal = `<tbody><tr><td>Total Investment</td><th class='text-end'>₹${principal}</td></tr><tr><td>Total Interest</td><th class='text-end'>₹${interest}</td</tr><tr><td>Year (Duration)</td><th class='text-end'>${time} year</td></tr></tr></tbody>`;
-            document.getElementById("myTbl").innerHTML = tblVal;
-
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [principal, interest];
-            var barColors = ["#ffca2c", "#dc3545"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-        }
-    </script>
     <!-- <script src="app.js"></script> -->
     <script src="/assets/js/theme.js?v=5" defer></script>
 </body>

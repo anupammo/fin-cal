@@ -4,7 +4,7 @@ AGE = [('normal', 'Below 60 years'), ('senior', '60 to 79 years'), ('super', '80
 
 form = (field('sal', 'Annual salary (gross)', 1500000, 300000, 5000000, 10000)
         + select('age', 'Your age', AGE, 'normal')
-        + '''        <h3 class="h6 mt-4 mb-2">Section 80C investments this year (limit ₹1.5 lakh)</h3>
+        + '''        <h2 class="h6 mt-4 mb-2">Section 80C investments this year (limit ₹1.5 lakh)</h2>
 ''' + field('epf', 'Your EPF / VPF contribution', 72000, 0, 300000, 1000, slider=False,
                 help='Usually 12% of basic pay; see your salary slip.')
         + field('ppf', 'PPF deposit', 0, 0, 150000, 5000, slider=False)
@@ -13,7 +13,7 @@ form = (field('sal', 'Annual salary (gross)', 1500000, 300000, 5000000, 10000)
         + field('homep', 'Home-loan principal repaid', 0, 0, 300000, 5000, slider=False)
         + field('fees', "Children's tuition fees (up to 2 children)", 0, 0, 300000, 5000, slider=False)
         + field('oth', 'NSC, tax-saver FD, SSY, SCSS and others', 0, 0, 300000, 5000, slider=False)
-        + '''        <h3 class="h6 mt-4 mb-2">Beyond 80C</h3>
+        + '''        <h2 class="h6 mt-4 mb-2">Beyond 80C</h2>
 ''' + field('nps', 'Own NPS contribution – 80CCD(1B), extra ₹50,000', 0, 0, 50000, 1000, slider=False)
         + field('hself', 'Health insurance for self, spouse, children – 80D', 0, 0, 50000, 1000, slider=False)
         + field('hpar', 'Health insurance for parents – 80D', 0, 0, 50000, 1000, slider=False)

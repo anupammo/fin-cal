@@ -408,7 +408,7 @@ def advance_page(lang):
                            'ফর্ম 26AS বা AIS দেখুন, আর HR-কে জিজ্ঞেস করুন মার্চ পর্যন্ত মাইনেতে কত TDS কাটবে।'))
             + check('biz', L(lang, 'I have business or professional income', 'मेरी व्यवसाय या प्रोफ़ेशन से आय है', 'আমার ব্যবসা বা পেশা থেকে আয় আছে'), False)
             + check('presumptive', L(lang, 'Presumptive scheme (44AD / 44ADA): one instalment', 'अनुमानित आय योजना (44AD / 44ADA): एक ही किस्त', 'আনুমানিক আয় প্রকল্প (44AD / 44ADA): একটাই কিস্তি'), False)
-            + f'''        <h3 class="h6 mt-4 mb-2">{L(lang, 'Advance tax already paid', 'अब तक जमा एडवांस टैक्स', 'এ পর্যন্ত জমা অ্যাডভান্স ট্যাক্স')}</h3>
+            + f'''        <h2 class="h6 mt-4 mb-2">{L(lang, 'Advance tax already paid', 'अब तक जमा एडवांस टैक्स', 'এ পর্যন্ত জমা অ্যাডভান্স ট্যাক্স')}</h2>
 '''
             + field('p1', L(lang, 'Paid by 15 June 2026', '15 जून 2026 तक जमा', '15 জুন 2026 পর্যন্ত জমা'), 0, 0, 3000000, 1000, slider=False)
             + field('p2', L(lang, 'Paid 16 June – 15 September', '16 जून – 15 सितंबर के बीच', '16 জুন – 15 সেপ্টেম্বরের মধ্যে'), 0, 0, 3000000, 1000, slider=False)
@@ -740,7 +740,7 @@ def regime_page(lang):
             + check('salaried', L(lang, 'Salaried or pensioner (standard deduction)', 'वेतनभोगी / पेंशनभोगी (स्टैंडर्ड डिडक्शन)', 'চাকরিজীবী / পেনশনভোগী (স্ট্যান্ডার্ড ডিডাকশন)'), True)
             + field('gross', L(lang, 'Annual salary (gross)', 'सालाना वेतन (ग्रॉस)', 'বছরের মাইনে (গ্রস)'), 1500000, 300000, 5000000, 10000)
             + field('other', L(lang, 'Other income (interest, rent…)', 'अन्य आय (ब्याज, किराया…)', 'অন্য আয় (সুদ, ভাড়া…)'), 0, 0, 2000000, 5000, slider=False)
-            + f'''        <h3 class="h6 mt-4 mb-2">{L(lang, 'Your deductions (count only in the old regime)', 'आपकी कटौतियाँ (सिर्फ़ पुरानी व्यवस्था में)', 'আপনার ছাড় (শুধু পুরনো ব্যবস্থায়)')}</h3>
+            + f'''        <h2 class="h6 mt-4 mb-2">{L(lang, 'Your deductions (count only in the old regime)', 'आपकी कटौतियाँ (सिर्फ़ पुरानी व्यवस्था में)', 'আপনার ছাড় (শুধু পুরনো ব্যবস্থায়)')}</h2>
 '''
             + field('d80c', L(lang, 'Section 80C (EPF, PPF, ELSS, LIC…) – max ₹1.5 lakh', 'धारा 80C (EPF, PPF, ELSS, LIC…) – अधिकतम ₹1.5 लाख', 'ধারা 80C (EPF, PPF, ELSS, LIC…) – সর্বোচ্চ ₹1.5 লাখ'), 150000, 0, 150000, 5000)
             + field('d80d', L(lang, 'Section 80D – health insurance', 'धारा 80D – स्वास्थ्य बीमा', 'ধারা 80D – স্বাস্থ্য বিমা'), 25000, 0, 100000, 1000, slider=False)
