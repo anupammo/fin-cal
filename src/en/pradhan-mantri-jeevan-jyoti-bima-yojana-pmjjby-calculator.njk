@@ -232,7 +232,7 @@
                                             <div class="mb-3">
                                                 <label for="mnths" class="form-label mt-2">Premium for Months</label>
                                                 <select class="form-select shadow-none mt-2" id="mnths"
-                                                    onchange="dispRate();">
+                                                    onchange="pmjjbyCalc();">
                                                     <option value="436">Jun - Aug</option>
                                                     <option value="342">Sep - Nov</option>
                                                     <option value="228">Dec - Feb</option>
@@ -255,9 +255,9 @@
                                     </div>
                                     <div class="mb-3">
                                         <label for="dage" class="form-label">Starting Age: <strong
-                                                id="age-disp">37</strong></label>
-                                        <input type="range" class="form-range" min="18" max="50" step="1" value="37"
-                                            id="dage" onchange="dispAge()">
+                                                id="age-disp">30</strong></label>
+                                        <input type="range" class="form-range" min="18" max="50" step="1" value="30"
+                                            id="dage" oninput="pmjjbyCalc()">
                                         <div class="row">
                                             <span class="col">18 Year</span>
                                             <span class="text-end col">50 Year</span>
@@ -296,7 +296,6 @@
                                             <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
                                         </div>
                                     </div>
-                                    <canvas id="myChart"></canvas>
                                 </div>
                             </div>
                         </div>
@@ -309,6 +308,45 @@
             </div>
         </div>
     </header>
+<!-- savings-deep:a -->
+    <section class="my-5" id="pmjjby-table">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow border-0 my-3">
+                        <div class="card-body px-4 px-md-5">
+                            <h2 class="h3 my-3">PMJJBY premium and cover at a glance</h2>
+                            <p class="lead fs-6">₹436 a year buys ₹2 lakh of life cover for death from any cause. The cover year runs from 1 June to 31 May. If you join later in the year you pay less for the first year:</p>
+<div class="table-responsive"><table class="table table-sm lead fs-6 align-middle"><thead><tr><th scope="col">You join in</th><th scope="col">First-year premium</th></tr></thead><tbody><tr><th scope="row">June – August</th><td>₹436</td></tr><tr><th scope="row">September – November</th><td>₹342</td></tr><tr><th scope="row">December – February</th><td>₹228</td></tr><tr><th scope="row">March – May</th><td>₹114</td></tr></tbody></table></div>
+                            <h3 class="h4 mt-4">What you pay if you renew every year until 55</h3>
+<div class="table-responsive"><table class="table table-sm lead fs-6 align-middle"><thead><tr><th scope="col">Join at age</th><th scope="col">Years of cover (about)</th><th scope="col">Total premium at ₹436</th><th scope="col" class="d-none d-sm-table-cell">Life cover</th></tr></thead><tbody><tr><th scope="row">18</th><td>37</td><td>₹16,132</td><td class="d-none d-sm-table-cell">₹2 lakh</td></tr><tr><th scope="row">25</th><td>30</td><td>₹13,080</td><td class="d-none d-sm-table-cell">₹2 lakh</td></tr><tr><th scope="row">30</th><td>25</td><td>₹10,900</td><td class="d-none d-sm-table-cell">₹2 lakh</td></tr><tr><th scope="row">35</th><td>20</td><td>₹8,720</td><td class="d-none d-sm-table-cell">₹2 lakh</td></tr><tr><th scope="row">40</th><td>15</td><td>₹6,540</td><td class="d-none d-sm-table-cell">₹2 lakh</td></tr><tr><th scope="row">45</th><td>10</td><td>₹4,360</td><td class="d-none d-sm-table-cell">₹2 lakh</td></tr><tr><th scope="row">50</th><td>5</td><td>₹2,180</td><td class="d-none d-sm-table-cell">₹2 lakh</td></tr></tbody></table></div>
+                            <p class="small text-muted">Assumes you join in June–August and renew every year; cover ends at 55. There is no maturity amount: nothing is paid back if the cover ends without a claim.</p>
+                            <h3 class="h4 mt-4">PMJJBY and PMSBY together</h3>
+<div class="table-responsive"><table class="table table-sm lead fs-6 align-middle"><thead><tr><th scope="col"></th><th scope="col">PMJJBY</th><th scope="col">PMSBY</th><th scope="col">Both together</th></tr></thead><tbody><tr><th scope="row">Premium a year</th><td>₹436</td><td>₹20</td><td>₹456</td></tr><tr><th scope="row">Death from illness or any other cause</th><td>₹2 lakh</td><td>—</td><td>₹2 lakh</td></tr><tr><th scope="row">Death in an accident</th><td>₹2 lakh</td><td>₹2 lakh</td><td>₹4 lakh</td></tr><tr><th scope="row">Total permanent disability from an accident</th><td>—</td><td>₹2 lakh</td><td>₹2 lakh</td></tr><tr><th scope="row">Partial permanent disability from an accident</th><td>—</td><td>₹1 lakh</td><td>₹1 lakh</td></tr><tr><th scope="row">Join at</th><td>18 to 50 (cover up to 55)</td><td>18 to 70</td><td></td></tr></tbody></table></div>
+                            <p class="small text-muted mb-0">PMJJBY pays on death from any cause, so in an accident both schemes pay. ₹2 lakh is a small cover for most families; it is a useful base, not a full replacement for a term plan. Also see the <a href="/pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">PMSBY calculator</a>.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /savings-deep:a -->
+<!-- savings-deep:b -->
+    <section class="my-5" id="pmjjby-rules">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow border-0 my-3">
+                        <div class="card-body px-4 px-md-5">
+                            <h2 class="h3 my-3">PMJJBY rules in one place</h2>
+<ul class="lead fs-6"><li><b>Who can join:</b> anyone aged 18 to 50 with a savings account at a bank or post office who agrees to auto-debit. If you join before 50 you can renew every year until 55.</li><li><b>Premium:</b> ₹436 a year, auto-debited from your account on or before 31 May. Keep enough balance on that date, or the cover lapses for the year.</li><li><b>Cover:</b> ₹2 lakh to your nominee if you die from any cause while the cover is active. There is no maturity, surrender or disability benefit.</li><li><b>Waiting period:</b> no claim is paid for a death (other than by accident) within 30 days of joining or rejoining.</li><li><b>One policy per person:</b> even if you have several bank accounts. Extra policies are cancelled and their premium refunded. Other life insurance you hold does not stop you from joining.</li><li><b>Claim:</b> the nominee gives the claim form, death certificate and discharge receipt to the bank or post office where the account is.</li><li><b>Tax:</b> the premium can count for Section 80C in the old tax regime, within the ₹1.5 lakh limit.</li><li>Join only through your own bank or post office — at the branch, in net banking or in the bank's app. Nobody needs your PIN, OTP or password to enrol you; ignore calls that ask for them.</li></ul><p class="lead fs-6 mb-0">Related calculators: <a href="/pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">PMSBY calculator</a> · <a href="/apy-calculator">Atal Pension Yojana calculator</a> · <a href="/80c-tax-saving-calculator">80C tax-saving planner</a> · <a href="/retirement-pension-calculators">Retirement and pension calculators</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /savings-deep:b -->
     <section id="intro">
         <div class="container">
             <div class="row">
@@ -326,8 +364,7 @@
                     <p class="lead fs-6">Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) is a government-backed life
                         insurance scheme that provides life insurance coverage with affordable premium. The scheme is
                         available to individuals between the ages of 18 and 50 and provides a death benefit to the
-                        nominee of the policyholder in the event of the policyholder's death. An investment calculator
-                        for PMJJBY can help investors estimate the premium amount and the sum assured under the scheme.
+                        nominee of the policyholder in the event of the policyholder's death. You can join until 50 and keep the cover until 55. The calculator shows your first-year premium and what you pay if you renew every year.
                     </p>
                 </div>
             </div>
@@ -374,20 +411,18 @@
                 <div class="col-md-6 col-12">
                     <p class="lead fs-6"><strong>7. Risk Coverage : </strong>PMJJBY offers a death benefit only. There
                         is no maturity or surrender benefit.</p>
-                    <p class="lead fs-6"><strong>8. Enrollment Period : </strong>Individuals can enroll in the scheme
-                        during specified enrollment periods. Usually, it's between June 1 and May 31 each year.</p>
+                    <p class="lead fs-6"><strong>8. Enrollment Period : </strong>You can join at any time. The cover year runs from 1 June to 31 May, and joining later in the year costs less for the first year.</p>
                     <p class="lead fs-6"><strong>9. Claim Process : </strong>To claim the insurance amount, the nominee
                         or legal heir needs to provide the death certificate of the insured person and the required
                         claim forms to the bank where the policy is held.</p>
                 </div>
                 <div class="col-md-6 col-12">
                     <p class="lead fs-6"><strong>10. No Medical Examination : </strong>PMJJBY is a no-frills insurance
-                        scheme, and it oes not require a medical examination for enrollment.</p>
+                        scheme, and it does not require a medical examination for enrollment.</p>
                     <p class="lead fs-6"><strong>11. Government-Backed : </strong>PMJJBY is a government-backed scheme,
                         and it is administered by the Life Insurance Corporation of India (LIC) and other insurance
                         companies.</p>
-                    <p class="lead fs-6"><strong>12. Tax Benefits : </strong>Premiums paid under PMJJBY are eligible for
-                        tax benefits under Section 80C of the Income Tax Act.</p>
+                    <p class="lead fs-6"><strong>12. Tax Benefits : </strong>Premiums paid under PMJJBY can be claimed under Section 80C in the old tax regime.</p>
                 </div>
             </div>
             <div class="row">
@@ -446,7 +481,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-12">
-                    <h2 class="h4 my-5">Who is Eligible for PMSBY?</h2>
+                    <h2 class="h4 my-5">Who is Eligible for PMJJBY?</h2>
                 </div>
                 <div class="col-md-6 col-12">
                     <p class="lead fs-6">The eligibility criteria for Pradhan
@@ -461,19 +496,14 @@
                         of the premium from your bank account.</p>
                 </div>
                 <div class="col-md-6 col-12">
-                    <p class="lead fs-6"><strong>4. Enrollment Period : </strong>You can enroll in the scheme during
-                        specific enrollment periods. Usually, the enrollment period is between June 1 and May 31 each
-                        year. It's essential to enroll during this period to be eligible.</p>
-                    <p class="lead fs-6"><strong>5. Existing Life Insurance : </strong>You should not already have an
-                        existing life insurance policy under the same scheme. If you have a similar life insurance
-                        policy, you may not be eligible for PMJJBY.</p>
+                    <p class="lead fs-6"><strong>4. Enrollment Period : </strong>You can join at any time of the year. The cover runs from 1 June to 31 May and is renewed by auto-debit each year.</p>
+                    <p class="lead fs-6"><strong>5. Existing Life Insurance : </strong>You can hold only one PMJJBY policy, even if you have several bank accounts. Other life insurance you hold does not stop you from joining.</p>
                     <p class="lead fs-6">It's important to note that the eligibility criteria for government schemes can
                         change, so it's advisable to check with the relevant authorities or the official website for the
-                        most up-to-date information and eligibility criteria for PMJJBY. Additionally, there may be
-                        changes and updates to the program after my last knowledge update in September 2021.</p>
+                        most up-to-date information and eligibility criteria for PMJJBY. </p>
                 </div>
                 <div class="col-12">
-                    <h2 class="h4 my-5">Claim Process for PMSBY</h2>
+                    <h2 class="h4 my-5">Claim Process for PMJJBY</h2>
                 </div>
                 <div class="col-md-6 col-12">
                     <!-- <p class="lead fs-6">The claim process for Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) involves
@@ -526,11 +556,7 @@
             <div class="row">
                 <div class="col-12">
                     <h2 class="h4 my-5">How Does a Pradhan Mantri Jeevan Jyoti Bima Yojana Calculator Work?</h2>
-                    <p class="lead fs-6">A PMJJBY investment calculator is a tool that takes into account two main
-                        inputs: the age of the investor and the sum assured. Based on these inputs, the calculator
-                        estimates the premium amount that the investor will need to pay to receive the chosen sum
-                        assured. To calculate the premium amount for a PMJJBY policy, the calculator uses a formula that
-                        takes into account the age of the investor, the sum assured, and the mortality rate.</p>
+                    <p class="lead fs-6">The premium does not depend on your age: everyone pays ₹436 a year for ₹2 lakh of cover. The calculator takes the months you join in (for the first-year premium) and your age (for how many years you can renew until 55), and adds up what you would pay.</p>
                 </div>
             </div>
             <div class="row">
@@ -591,21 +617,10 @@
                     <p class="lead fs-6"><strong>Estimating the Premium Amount : </strong>By using a PMJJBY investment
                         calculator, investors can estimate the premium amount they will need to pay to receive their
                         desired life insurance coverage.</p>
-                    <p class="lead fs-6"><strong>Understanding the Impact of Age : </strong>The age of the investor can
-                        have a significant impact on the premium amount and the sum assured under PMJJBY. By using a
-                        PMJJBY investment calculator, investors can determine the impact of different ages on their
-                        premium and coverage.</p>
-                    <p class="lead fs-6"><strong>Choosing the Right Sum Assured : </strong>The PMJJBY scheme offers
-                        different sum assured options that investors can choose from. By using a PMJJBY investment
-                        calculator, investors can compare the premium required for different sum assured amounts and
-                        choose the one that best fits their financial goals.</p>
                     <p class="lead fs-6"><strong>Planning for the Future : </strong>By using a PMJJBY investment
                         calculator, investors can plan for their future and ensure that they have sufficient life
                         insurance coverage to protect their loved ones in the event of their untimely death.</p>
-                    <p class="lead fs-6"><strong>Taking Advantage of Tax Benefits : </strong>PMJJBY offers tax benefits
-                        under Section 80C of the Income Tax Act, which allows investors to claim deductions on the
-                        premium amount paid for the scheme. By using a PMJJBY investment calculator, investors can
-                        ensure that they take full advantage of these tax benefits.</p>
+                    <p class="lead fs-6"><strong>Taking Advantage of Tax Benefits : </strong>In the old tax regime the premium can be claimed under Section 80C.</p>
                 </div>
             </div>
         </div>
@@ -617,7 +632,7 @@
                     <h2 class="h4 my-5">How the PMJJBY premium works</h2>
                     <p class="lead fs-6">There is no formula: the government fixes the premium at ₹436 a year for life cover of ₹2 lakh for death from any cause. It is auto-debited
                         from your bank or post office savings account every year, and there is no maturity amount — the
-                        cover is pure insurance, paid to your nominee (or to you, for disability) if a claim arises.
+                        cover is pure insurance, paid to your nominee if you die while covered.
                     </p>
                     <div class="my-5">
                         <a href="#calculator" title="Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) Calculator"
@@ -637,15 +652,7 @@
             <div class="row">
                 <div class="col-12">
                     <h2 class="h4 my-5">Conclusion: </h2>
-                    <p class="lead fs-6">A fixed deposit investment calculator is a valuable tool for anyone looking to
-                        plan for their financial future. By using a fixed deposit investment calculator, individuals can
-                        estimate the amount of money they can save over time and
-                        make informed decisions about their investments. Whether you're planning for future expenses,
-                        comparing different investment options, determining the impact of interest rates, creating a
-                        savings plan, or ensuring a safe investment,
-                        a fixed deposit investment calculator can help you achieve your financial goals. So if you're
-                        ready to take control of your finances and plan for your future, start using a fixed deposit
-                        investment calculator today!
+                    <p class="lead fs-6">PMJJBY gives ₹2 lakh of life cover for ₹436 a year with no medical test. It is a low-cost base cover for anyone aged 18 to 50 with a savings account. Add PMSBY for ₹20 more to double the payout on accidental death, and check whether your family needs a larger term plan on top.
                     </p>
                 </div>
             </div>
@@ -683,10 +690,7 @@
                     </p>
 
                     <p>How many days after death we can claim PMJJBY?</p>
-                    <p class="lead fs-6"> member shall be one who is a legal heir and submits a succession certificate
-                        or legal heir certificate issued by a competent court or authority. visible means. No claim
-                        shall be payable in case of death occurring within 30 days from the date of joining/rejoining
-                        the policy, except in case of death due to accident.</p>
+                    <p class="lead fs-6"> Inform the bank as soon as you can and submit the claim form with the death certificate. If there is no nominee, the legal heir claims with a succession or legal heir certificate. No claim is paid for a death within 30 days of joining or rejoining, unless it is due to an accident.</p>
 
                     <p>Who is not eligible for PMJJBY?</p>
                     <p class="lead fs-6">The PMJJBY is available to people in the age group of 18 to 50 years having a
@@ -698,12 +702,26 @@
                         coverage will be offered for such plans. The premium must be paid as per the requirement.</p>
                 </div>
             </div>
+<!-- savings-deep:faq -->
+            <div class="row">
+                <div class="col-12">
+                    <p>What is the PMJJBY premium if I join in the middle of the year?</p>
+                    <p class="lead fs-6">The cover year runs from 1 June to 31 May. Join in June–August and you pay ₹436; September–November ₹342; December–February ₹228; March–May ₹114. From the next 1 June you pay the full ₹436.</p>
+                    <p>Up to what age does PMJJBY cover me?</p>
+                    <p class="lead fs-6">You can join between 18 and 50 and keep renewing every year until 55. Join at 30 and renew every year, and you pay about ₹10,900 in premiums over 25 years for ₹2 lakh of cover.</p>
+                    <p>Can I have both PMJJBY and PMSBY?</p>
+                    <p class="lead fs-6">Yes. Together they cost ₹456 a year. Death from illness pays ₹2 lakh (PMJJBY); death in an accident pays ₹4 lakh, because both schemes pay.</p>
+                    <p>Does PMJJBY pay anything back if there is no claim?</p>
+                    <p class="lead fs-6">No. It is pure life cover for one year at a time, with no maturity or surrender value. The premium buys protection for that year only.</p>
+                </div>
+            </div>
+<!-- /savings-deep:faq -->
             <div class="row">
                 <div class="col-12">
                     <hr>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item lead fs-6 border-0 py-1 px-0">
-                            <time pubdate="pubdate" datetime="2023-10-13">Modified : Oct 13, 2023</time>
+                            <time datetime="2026-12-31">Modified : Dec 31, 2026</time>
                         </li>
                         <li class="list-group-item lead pt-0 px-0">
                             Author : <a href="https://anupammondal.in" title="Posts by Anupam Mondal"
@@ -918,56 +936,31 @@
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
     <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
+        /* savings-deep:js */
+        function ngInr(x) { return '\u20b9' + Math.round(x).toLocaleString('en-IN'); }
+        function ngRow(k, v) { return "<tr><td>" + k + "</td><th class='text-end'>" + v + "</th></tr>"; }
+        function ngPie(labels, data, colors) {
+            if (window.ngChart) window.ngChart.destroy();
+            window.ngChart = new Chart("myChart", { type: "pie", data: { labels: labels, datasets: [{ backgroundColor: colors, data: data }] },
+                options: { legend: { display: true }, title: { display: false } } });
+        }
         function dispRate() {
-            let mnthRate = document.getElementById("mnths").value;
-            document.getElementById("prmumrate").value = mnthRate;
-            document.getElementById("prmumrate-disp").innerHTML = mnthRate;
+            var v = document.getElementById("mnths").value;
+            document.getElementById("prmumrate").value = v;
+            document.getElementById("prmumrate-disp").innerHTML = v;
         }
-
-        function dispInv() {
-            let invdisp = document.getElementById("totinv").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
-        }
-
-        function dispAge() {
-            let aged = document.getElementById("dage").value;
-            document.getElementById("age-disp").innerHTML = aged;
-        }
-
+        function dispAge() { document.getElementById("age-disp").innerHTML = document.getElementById("dage").value; }
+        // First year at the pro-rata premium for the months chosen, then ₹436 every year; cover ends at 55.
         function pmjjbyCalc() {
-            let permonth = document.getElementById("prmumrate").value;
-            let coverage = 200000;
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Premium / Year</td><th class='text-end'>" + permonth + "</td></tr><tr><td>Sum Assured</td><th class='text-end'>" + coverage + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Premium / Year", "Sum Assured"];
-            var yValues = [permonth, coverage];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
+            dispRate(); dispAge();
+            var first = +document.getElementById("prmumrate").value, age = +document.getElementById("dage").value, yrs = 55 - age;
+            var total = first + 436 * (yrs - 1);
+            document.getElementById("myTbl").innerHTML = "<tbody>" + ngRow("First-year premium", ngInr(first)) + ngRow("Premium every year after that", ngInr(436)) +
+                ngRow("Life cover (death from any cause)", ngInr(200000)) + ngRow("Years of cover until 55 (about)", yrs) +
+                ngRow("Total premium if you renew until 55", ngInr(total)) + "</tbody>";
         }
+        pmjjbyCalc();
+        /* /savings-deep:js */
     </script>
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>

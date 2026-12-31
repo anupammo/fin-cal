@@ -34,5 +34,7 @@ python3 seo_snippets.py
 python3 retire_banks.py
 python3 loan_deep.py >/dev/null
 python3 misc_deep.py >/dev/null
+python3 interest_deep.py
+python3 savings_deep.py
 python3 tax_apply.py
 python3 dedupe_pipeline.py

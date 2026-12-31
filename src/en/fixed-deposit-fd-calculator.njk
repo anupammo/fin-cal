@@ -217,29 +217,29 @@
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_toti" class="form-label">Total Investment</label>
+                                                <label for="fd_toti" class="form-label">Deposit amount (₹)</label>
                                             </div>
                                             <div class="col">
-                                                <label class="form-label fw-bold float-end" id="inv-disp">10000</label>
+                                                <label class="form-label fw-bold float-end" id="inv-disp">₹1,00,000</label>
                                             </div>
                                         </div>
-                                        <input type="range" class="form-range" min="1000" max="100000" step="500"
-                                            value="10000" id="fd_toti" onchange="dispInv()">
+                                        <input type="range" class="form-range" min="1000" max="1000000" step="1000"
+                                            value="100000" id="fd_toti" onchange="dispInv()">
                                         <div class="row">
-                                            <span class="col">1000</span>
-                                            <span class="text-end col">100000</span>
+                                            <span class="col">₹1,000</span>
+                                            <span class="text-end col">₹10,00,000</span>
                                         </div>
                                     </div>
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_roi" class="form-label">Rate of interest</label>
+                                                <label for="fd_roi" class="form-label">Interest rate (% a year)</label>
                                             </div>
                                             <div class="col">
-                                                <label class="form-label fw-bold float-end" id="age-disp">2</label>
+                                                <label class="form-label fw-bold float-end" id="age-disp">7%</label>
                                             </div>
                                         </div>
-                                        <input type="range" class="form-range" min="1" max="15" step=".1" value="2"
+                                        <input type="range" class="form-range" min="1" max="15" step=".1" value="7"
                                             id="fd_roi" onchange="dispROI()">
                                         <div class="row">
                                             <span class="col">1</span>
@@ -249,10 +249,10 @@
                                     <div class="mb-3">
                                         <div class="row">
                                             <div class="col">
-                                                <label for="fd_idur" class="form-label">Time</label>
+                                                <label for="fd_idur" class="form-label">Period (years)</label>
                                             </div>
                                             <div class="col">
-                                                <label class="form-label fw-bold float-end" id="dur-disp">5</label>
+                                                <label class="form-label fw-bold float-end" id="dur-disp">5 yr</label>
                                             </div>
                                         </div>
                                         <input type="range" class="form-range" min="1" max="25" step="1" value="5"
@@ -295,6 +295,34 @@
             </div>
         </div>
     </header>
+<!-- interest-deep:a -->
+    <section class="my-5" id="fd-examples">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">FD maturity on ₹1 lakh at example rates</h2>
+                        <p class="lead fs-6">What ₹1 lakh grows to with interest added every quarter (a cumulative FD), worked out the same way as the calculator above.</p>
+                        <div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">Rate</th><th scope="col">1 year</th><th scope="col">3 years</th><th scope="col">5 years</th><th scope="col" class="d-none d-sm-table-cell">10 years</th></tr></thead><tbody><tr><th scope="row">6.0%</th><td>₹1,06,136</td><td>₹1,19,562</td><td>₹1,34,686</td><td class="d-none d-sm-table-cell">₹1,81,402</td></tr><tr><th scope="row">6.5%</th><td>₹1,06,660</td><td>₹1,21,341</td><td>₹1,38,042</td><td class="d-none d-sm-table-cell">₹1,90,556</td></tr><tr><th scope="row">7.0%</th><td>₹1,07,186</td><td>₹1,23,144</td><td>₹1,41,478</td><td class="d-none d-sm-table-cell">₹2,00,160</td></tr><tr><th scope="row">7.5%</th><td>₹1,07,714</td><td>₹1,24,972</td><td>₹1,44,995</td><td class="d-none d-sm-table-cell">₹2,10,235</td></tr><tr><th scope="row">8.0%</th><td>₹1,08,243</td><td>₹1,26,824</td><td>₹1,48,595</td><td class="d-none d-sm-table-cell">₹2,20,804</td></tr></tbody></table></div>
+                        <p class="small text-muted mb-0">Maturity = deposit × (1 + rate ÷ 400)<sup>4 × years</sup>, rounded to the rupee. For any other amount, scale in proportion: ₹5 lakh is five times these figures. <b>Example rates only</b> — not any bank's current rate. Type your bank's rate into the calculator.</p>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">How often interest is added changes the result</h2>
+                        <p class="lead fs-6">₹1 lakh for 5 years at an example 7% a year. The rate is the same in every row; only the compounding changes.</p>
+                        <div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">Interest added</th><th scope="col">Maturity</th><th scope="col">Interest</th><th scope="col" class="d-none d-sm-table-cell">Yearly yield</th></tr></thead><tbody><tr><th scope="row">Yearly (once a year)</th><td>₹1,40,255</td><td>₹40,255</td><td class="d-none d-sm-table-cell">7.00%</td></tr><tr><th scope="row">Half-yearly</th><td>₹1,41,060</td><td>₹41,060</td><td class="d-none d-sm-table-cell">7.12%</td></tr><tr><th scope="row">Quarterly — what banks use</th><td>₹1,41,478</td><td>₹41,478</td><td class="d-none d-sm-table-cell">7.19%</td></tr><tr><th scope="row">Monthly</th><td>₹1,41,763</td><td>₹41,763</td><td class="d-none d-sm-table-cell">7.23%</td></tr><tr><th scope="row">None (simple interest, interest paid out)</th><td>₹1,35,000</td><td>₹35,000</td><td class="d-none d-sm-table-cell">7.00%</td></tr></tbody></table></div>
+                        <p class="small text-muted mb-0">Yearly yield is what the rate works out to over one full year after compounding. Bank FDs of 6 months and more compound every quarter, which is why a bank may quote a 7% FD with an "annualised yield" of about 7.19%.</p>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">Cumulative FD or a payout FD?</h2>
+                        <p class="lead fs-6">Same ₹5 lakh for 5 years at an example 7%:</p>
+                        <div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">Option</th><th scope="col">What you receive</th><th scope="col">Interest in 5 years</th></tr></thead><tbody><tr><th scope="row">Cumulative (interest added to the FD)</th><td>₹7,07,389 at maturity</td><td>₹2,07,389</td></tr><tr><th scope="row">Quarterly payout</th><td>₹8,750 every quarter</td><td>₹1,75,000</td></tr><tr><th scope="row">Monthly payout</th><td>₹2,900 every month</td><td>₹1,73,989</td></tr></tbody></table></div>
+                        <p class="small text-muted mb-0">With a payout FD you get your deposit back at maturity. Paid-out interest does not compound, so the total is lower than a cumulative FD; monthly payout is a little less than a third of the quarterly payout because the bank pays it earlier.</p>
+                    </div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /interest-deep:a -->
     <section class="mt-5" id="intro">
         <div class="container">
             <div class="row">
@@ -334,10 +362,7 @@
                         Rates: Interest rates can have a significant impact on the amount of money earned on an
                         investment.It can help individuals determine the impact of different interest rates on their
                         investments. Creating a Savings Plan: And determine
-                        the amount of money they need to save each month to achieve their financial goals. Ensuring a
-                        Safe Investment: Fd are considered a safe investment option as they are backed by the government
-                        of India and provide guaranteed returns.
-                        Thus can help individuals ensure that their investment is safe and secure.
+                        the amount of money they need to save each month to achieve their financial goals. Knowing what is insured: bank deposits are insured by DICGC up to ₹5 lakh per depositor per bank, so you can see how much to keep in each bank.
                     </p>
                 </div>
             </div>
@@ -431,30 +456,45 @@
             <div class="row">
                 <div class="col-12">
                     <h2 class="h4 mb-3">Tax benefits on Fixed Deposit / FD Investments </h2>
-                    <p class="lead fs-6">You can get the oppertunity to save tax through ITR / Income Tax Return
-                        <strong>under section 80C</strong> of the Income Tax Act of 1961. You can get tax benefits for
-                        your fixed deposit / FD investment. There are lots of plans available to invest but all of them
-                        don't have the tax benefit options. You need to invest for at least 5 years to avail the
-                        benifits from your FD / Fixed deposit investments and maximum of ₹ 1.5 lakh can be tax exempted
-                        for you not more than that.
-                    </p>
-                    <p class="lead fs-6"><strong>TDS (Tax Deducted at Source)</strong> benifits are also another option
-                        where you need to submit 15G/15H as decleartion that your income for the year not more than ₹
-                        2.5 lakh. Then bank ensure that your income does not fell into tax slabs and not liable to pay
-                        tax so deduction should not be made on the account.
-                    </p>
-                    <p class="lead fs-6">Fixed Deposits are used as <strong>emergency funds</strong> and could be encash
-                        it before maturity by paying a minimal fine. To settle up your needs like medical emergency,
-                        instant payment of bills or any other occurances. Also can benefit from <strong>tax saving
-                            investment</strong> if you invest it for 5 years. Also you can expect a <strong>loan from
-                            your FD</strong> investment and could easily get 75 - 90 % of you invested amount. Can ask a
-                        <strong>Credit Card behalf of your FD</strong> from your bank and bank will issues your new
-                        credit card without delay.
-                    </p>
+                    <p class="lead fs-6">FD interest is added to your income and taxed at your slab rate, in both the old and the new tax regime. Only a <strong>5-year tax-saver FD</strong> qualifies for the <strong>section 80C</strong> deduction (up to ₹1.5 lakh a year together with your other 80C investments, old regime only), and it cannot be closed before 5 years.</p>
+                    <p class="lead fs-6"><strong>TDS (Tax Deducted at Source):</strong> the bank deducts 10% once your interest from it crosses ₹50,000 in a financial year (₹1 lakh for senior citizens). If your total income is below the taxable limit, submit Form 15G (below 60) or Form 15H (60 and above) so the bank does not deduct it.</p>
+                    <p class="lead fs-6">An FD can be closed before maturity if you need the money; the bank then pays the rate for the period the money actually stayed, usually less a small penalty. Most banks also give a <strong>loan or overdraft against an FD</strong>, which can be cheaper than breaking it. Ask your bank for its premature-withdrawal rules.</p>
                 </div>
             </div>
         </div>
     </section>
+<!-- interest-deep:b -->
+    <section class="my-5" id="fd-tds">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">TDS on FD interest</h2>
+                        <p class="lead fs-6">Banks deduct <b>10% TDS</b> (section 194A) once your FD and RD interest from one bank crosses <b>₹50,000</b> in a financial year (<b>₹1 lakh</b> for senior citizens aged 60 and above). Without a PAN the rate is 20%. If your total income is below the taxable limit, give the bank Form 15G (below 60) or Form 15H (60 and above) at the start of each financial year. TDS is only an advance: the interest is taxed at your slab rate when you file your return, and any extra TDS comes back as a refund. See the <a href="/tds-calculator">TDS calculator</a>.</p>
+                        <p class="lead fs-6">TDS depends on the interest, not the deposit. This is roughly how large a 1-year FD at one bank can be before its interest reaches the limit:</p>
+                        <div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">Example rate</th><th scope="col">Below 60 (₹50,000 limit)</th><th scope="col">60 and above (₹1 lakh limit)</th></tr></thead><tbody><tr><th scope="row">6.0%</th><td>₹8,15,000</td><td>₹16,30,000</td></tr><tr><th scope="row">6.5%</th><td>₹7,51,000</td><td>₹15,01,000</td></tr><tr><th scope="row">7.0%</th><td>₹6,96,000</td><td>₹13,92,000</td></tr><tr><th scope="row">7.5%</th><td>₹6,48,000</td><td>₹12,96,000</td></tr><tr><th scope="row">8.0%</th><td>₹6,07,000</td><td>₹12,13,000</td></tr></tbody></table></div>
+                        <p class="small text-muted mb-0">Deposit = limit ÷ one year's interest per rupee (quarterly compounding), rounded to the nearest ₹1,000. All your FDs and RDs at the same bank count together. <b>Example rates only</b> — not any bank's current rate. Type your bank's rate into the calculator.</p>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">Senior citizens</h2>
+                        <p class="lead fs-6">Most banks add about <b>0.50% a year</b> for depositors aged 60 and above; check the senior-citizen column of your bank's rate card. On ₹5 lakh for 5 years, an example 7% grows to ₹7,07,389; at 7.5% it becomes ₹7,24,974 — ₹17,585 more.</p>
+                        <ul class="lead fs-6"><li>TDS starts only above ₹1 lakh of interest a year from one bank, and Form 15H can stop it if your tax on total income is nil.</li><li>Under the old tax regime, section 80TTB lets people aged 60 and above deduct up to ₹50,000 a year of interest from deposits (FD, RD and savings together). The new regime has no such deduction.</li><li>For a fixed quarterly income, compare a quarterly-payout FD with the <a href="/senior-citizens-savings-scheme-scss-calculator">Senior Citizens Savings Scheme</a>.</li></ul>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">Is an FD safe?</h2>
+                        <p class="lead fs-6">Deposits in a bank are insured by DICGC, a subsidiary of the Reserve Bank of India, up to <b>₹5 lakh per depositor per bank</b>, principal and interest together. Keep larger savings spread across banks.</p>
+                        <p class="lead fs-6">Interest on an FD is taxed at your slab rate in both the old and the new tax regime. Only a 5-year tax-saver FD qualifies for section 80C (old regime), and it cannot be closed before 5 years.</p>
+                    </div></div>
+                    <div class="card shadow border-0 my-4"><div class="card-body px-3 px-md-5">
+                        <h2 class="h4 my-3">Compare banks and other deposits</h2>
+                        <p class="lead fs-6"><b>Bank FD pages:</b> <a href="/bank-fd-calculator">Bank FD calculator (11 banks)</a> · <a href="/sbi-fd-calculator">SBI FD</a> · <a href="/pnb-fd-calculator">PNB FD</a> · <a href="/bob-fd-calculator">Bank of Baroda FD</a> · <a href="/boi-fd-calculator">Bank of India FD</a> · <a href="/ubi-fd-calculator">Union Bank FD</a></p>
+                        <p class="lead fs-6"><b>Related calculators:</b> <a href="/rd-calculator">RD calculator</a> · <a href="/post-office-time-deposit-td-calculator">Post Office TD calculator</a> · <a href="/compound-interest-calculator">Compound interest calculator</a> · <a href="/inflation-calculator-india">Inflation calculator (real return)</a> · <a href="/senior-citizens-savings-scheme-scss-calculator">SCSS calculator</a> · <a href="/tds-calculator">TDS calculator</a> · <a href="/bank-deposit-calculators">All bank and deposit calculators</a></p>
+                    </div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /interest-deep:b -->
     <section class="mt-5" id="formula">
         <div class="container">
             <div class="row">
@@ -465,6 +505,7 @@
                         amount (investment amount) <br> r = interest rate (in decimal) <br> n = compounding frequency
                         (annually, semi-annually, quarterly, or monthly)
                         <br> t = tenure of the investment (in years)
+                        <br> The calculator above uses n = 4 (quarterly), as banks do for cumulative FDs.
                     </p>
                     <div class="my-4">
                         <a href="#calculator" title="Fixed Deposit FD Calculator"
@@ -506,25 +547,23 @@
                 <div class="col-12">
                     <h2 class="h4 mb-3">FAQ - Frequently asked questions</h2>
                     <p>How much interest is exempted for TDS of FD?</p>
-                    <p class="lead fs-6">The cons of investing in an FD are discussed below. The returns in an FD are
-                        guaranteed but the FD rates are low as compared to other market-linked investments. If you
-                        withdraw the FD before its maturity date, you will have to pay
-                        a penalty charge.</p>
+                    <p class="lead fs-6">Banks deduct TDS only when your FD and RD interest from one bank crosses ₹50,000 in a financial year (₹1 lakh for senior citizens). Below that no TDS is deducted, but the interest is still taxable income.</p>
                     <p>What is the disadvantage of FD?</p>
-                    <p class="lead fs-6">The cons of investing in an FD are discussed below. The returns in an FD are
-                        guaranteed but the FD rates are low as compared to other market-linked investments. If you
-                        withdraw the FD before its maturity date, you will have to pay
-                        a penalty charge.</p>
+                    <p class="lead fs-6">The rate is fixed, so after tax and inflation the real return can be small. Breaking an FD early usually costs a penalty on the interest, and the interest is fully taxable at your slab rate.</p>
                     <p>What happens if we break FD before time?</p>
-                    <p class="lead fs-6">For example, the interest rate for a 4-year FD maybe 7.60%, whereas a 1-year
-                        FD would offer you 7.15% If you wish to prematurely withdraw your FD, you will be charged
-                        interest as per the rate on the day of opening your account for
-                        the actual period your account was open.</p>
+                    <p class="lead fs-6">The bank pays interest at the rate that applied to the period your money actually stayed (not the rate you booked), usually minus a small penalty. Tax-saver FDs cannot be broken before 5 years.</p>
                     <p>What are the rules for FD?</p>
-                    <p class="lead fs-6">If the interest on your FD is less than the interest being received on the
-                        savings account, then you will keep getting the interest with FD. If the interest earned on FD
-                        is more than the interest earned on the savings account, then
-                        you will get the interest on the savings account after maturity.</p>
+                    <p class="lead fs-6">Banks offer FDs from 7 days to 10 years. The rate is fixed on the day you open the FD and depends on the tenure. You choose whether interest is added to the deposit (cumulative) or paid out monthly or quarterly. Deposits are insured up to ₹5 lakh per bank by DICGC.</p>
+<!-- interest-deep:faq -->
+                    <p>How much will ₹1 lakh grow to in an FD in 5 years?</p>
+                    <p class="lead fs-6">At an example 7% with quarterly compounding, ₹1 lakh becomes about ₹1,41,478 in 5 years (interest ₹41,478). At 6.5% it becomes ₹1,38,042. Use your bank's actual rate in the calculator.</p>
+                    <p>Which pays more: cumulative, quarterly payout or monthly payout FD?</p>
+                    <p class="lead fs-6">Cumulative pays the most because interest is added to the deposit and earns interest. On ₹5 lakh for 5 years at an example 7%, cumulative interest is about ₹2,07,389, quarterly payout about ₹1,75,000 and monthly payout about ₹1,73,989.</p>
+                    <p>Is FD interest taxable under the new tax regime?</p>
+                    <p class="lead fs-6">Yes. FD interest is added to your income and taxed at your slab rate in both regimes. The 80C deduction for a 5-year tax-saver FD and the 80TTB deduction for senior citizens are available only in the old regime.</p>
+                    <p>How much can I keep in an FD without TDS?</p>
+                    <p class="lead fs-6">TDS depends on interest, not on the deposit: 10% is deducted once your interest from one bank crosses ₹50,000 in a financial year (₹1 lakh for 60+). At an example 7%, that is roughly a 1-year deposit of ₹6,96,000 (or ₹13,92,000 for senior citizens), counting all your deposits at that bank.</p>
+<!-- /interest-deep:faq -->
                 </div>
             </div>
         </div>
@@ -762,64 +801,39 @@
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
     <script src="/assets/vendor/chart-2.5.0.min.js"></script>
+<!-- interest-deep:js -->
     <script>
-        function dispInv() {
-            let invdisp = document.getElementById("fd_toti").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
+        var ngChart;
+        function ngr(x) { return "₹" + Math.round(x).toLocaleString("en-IN"); }
+        function ngv(id) { var n = parseFloat(document.getElementById(id).value); return isFinite(n) ? n : 0; }
+        function ngSet(id, t) { var e = document.getElementById(id); if (e) e.textContent = t; }
+        function ngTable(rows) {
+            document.getElementById("myTbl").innerHTML = "<tbody>" + rows.map(function (r) {
+                return "<tr><td>" + r[0] + "</td><td class='text-end fw-bold'>" + r[1] + "</td></tr>"; }).join("") + "</tbody>";
         }
-
-        function dispROI() {
-            let aged = document.getElementById("fd_roi").value;
-            document.getElementById("age-disp").innerHTML = aged;
+        function ngPie(labels, vals) {
+            if (ngChart) ngChart.destroy();
+            ngChart = new Chart("myChart", { type: "pie", data: { labels: labels, datasets: [{ backgroundColor: ["#03a9f4", "#f50057"], data: vals }] },
+                options: { legend: { display: true } } });
         }
-
-        function dispTime() {
-            let invdisp = document.getElementById("fd_idur").value;
-            document.getElementById("dur-disp").innerHTML = invdisp;
+        function ngLive(ids, fn) {
+            ids.forEach(function (id) { var e = document.getElementById(id); if (e) e.addEventListener("input", fn); });
         }
-
+        function ngLabels() { ngSet("inv-disp", ngr(ngv("fd_toti"))); ngSet("age-disp", ngv("fd_roi") + "%"); ngSet("dur-disp", ngv("fd_idur") + " yr"); }
+        function dispInv() { fdCalc(); }
+        function dispROI() { fdCalc(); }
+        function dispTime() { fdCalc(); }
         function fdCalc() {
-            // let tinv = 0;
-            let fdtoti = document.getElementById("fd_toti").value;
-            let fdroi = document.getElementById("fd_roi").value;
-            let fdidur = document.getElementById("fd_idur").value;
-            let toti = Math.round(fdtoti * (Math.pow(1 + fdroi / 400, 4 * fdidur) - 1)); // quarterly compounding, as banks do for cumulative FDs
-            let mamnt = (parseInt(toti) + parseInt(fdtoti));
-            let xtinv = (mamnt - toti);
-            // document.getElementById("inte").innerHTML = "interest earned : ₹" + toti;
-            // document.getElementById("mval").innerHTML = "Maturity Value : ₹" + mamnt;
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + xtinv + "</td></tr><tr><td>Total Interest</td><th class='text-end'>" + toti + "</td</tr><tr><td>Maturity Value</td><th class='text-end'>" + mamnt + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [xtinv, toti];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
+            ngLabels();
+            var P = ngv("fd_toti"), r = ngv("fd_roi"), y = ngv("fd_idur");
+            var I = Math.round(P * (Math.pow(1 + r / 400, 4 * y) - 1)); // quarterly compounding, as banks do for cumulative FDs
+            ngTable([["Total Investment", ngr(P)], ["Total Interest", ngr(I)], ["Maturity Value", ngr(P + I)]]);
+            ngPie(["Total Investment", "Total Interest"], [P, I]);
         }
+        ngLive(["fd_toti", "fd_roi", "fd_idur"], fdCalc);
+        fdCalc();
     </script>
+<!-- /interest-deep:js -->
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>
 {% endraw %}

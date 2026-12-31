@@ -222,12 +222,12 @@
                                             </div>
                                             <div class="col">
                                                 <label for="totinv" class="form-label float-end">₹
-                                                    <strong class="fs-4" id="inv-disp">500</strong>
+                                                    <strong class="fs-4" id="inv-disp">1,50,000</strong>
                                                 </label>
                                             </div>
                                         </div>
                                         <input type="range" class="form-range" min="500" max="150000" step="500"
-                                            value="500" id="totinv" onchange="dispInv()">
+                                            value="150000" id="totinv" oninput="fdCalc()">
                                         <div class="row">
                                             <span class="col"
                                                 title="Minimum investment on PPF(Public Provident Fund)">₹500</span>
@@ -242,13 +242,13 @@
                                         <input type="hidden" class="form-control" id="ssyroi" value="7.1">
                                     </div>
                                     <div class="mb-3">
-                                        <label for="dage" class="form-label">Year of Contribution : <strong
-                                                id="age-disp" class="fs-4">1</strong></label>
-                                        <input type="range" class="form-range" min="1" max="15" step="1" value="0"
-                                            id="dage" onchange="dispAge()">
+                                        <label for="dage" class="form-label">Years (15, then 5-year extensions) : <strong
+                                                id="age-disp" class="fs-4">15</strong></label>
+                                        <input type="range" class="form-range" min="15" max="50" step="5" value="15"
+                                            id="dage" oninput="fdCalc()">
                                         <div class="row">
-                                            <span class="col">1</span>
-                                            <span class="text-end col">15</span>
+                                            <span class="col">15</span>
+                                            <span class="text-end col">50</span>
                                         </div>
                                     </div>
                                     <div class="my-4">
@@ -284,6 +284,45 @@
             </div>
         </div>
     </header>
+<!-- savings-deep:a -->
+    <section class="my-5" id="ppf-year-by-year">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow border-0 my-3">
+                        <div class="card-body px-4 px-md-5">
+                            <h2 class="h3 my-3">PPF year-by-year table: ₹1.5 lakh a year at 7.1%</h2>
+                            <p class="lead fs-6">How a PPF account grows if you deposit the maximum ₹1,50,000 at the start of every financial year, at the October–December 2026 rate of 7.1%. These are the figures the calculator above shows.</p>
+<div class="table-responsive"><table class="table table-sm lead fs-6 align-middle"><thead><tr><th scope="col">Year</th><th scope="col">Deposited so far</th><th scope="col" class="d-none d-sm-table-cell">Interest that year</th><th scope="col">Balance at year end</th></tr></thead><tbody><tr><th scope="row">1</th><td>₹1,50,000</td><td class="d-none d-sm-table-cell">₹10,650</td><td>₹1,60,650</td></tr><tr><th scope="row">2</th><td>₹3,00,000</td><td class="d-none d-sm-table-cell">₹22,056</td><td>₹3,32,706</td></tr><tr><th scope="row">3</th><td>₹4,50,000</td><td class="d-none d-sm-table-cell">₹34,272</td><td>₹5,16,978</td></tr><tr><th scope="row">4</th><td>₹6,00,000</td><td class="d-none d-sm-table-cell">₹47,355</td><td>₹7,14,334</td></tr><tr><th scope="row">5</th><td>₹7,50,000</td><td class="d-none d-sm-table-cell">₹61,368</td><td>₹9,25,701</td></tr><tr><th scope="row">6</th><td>₹9,00,000</td><td class="d-none d-sm-table-cell">₹76,375</td><td>₹11,52,076</td></tr><tr><th scope="row">7</th><td>₹10,50,000</td><td class="d-none d-sm-table-cell">₹92,447</td><td>₹13,94,524</td></tr><tr><th scope="row">8</th><td>₹12,00,000</td><td class="d-none d-sm-table-cell">₹1,09,661</td><td>₹16,54,185</td></tr><tr><th scope="row">9</th><td>₹13,50,000</td><td class="d-none d-sm-table-cell">₹1,28,097</td><td>₹19,32,282</td></tr><tr><th scope="row">10</th><td>₹15,00,000</td><td class="d-none d-sm-table-cell">₹1,47,842</td><td>₹22,30,124</td></tr><tr><th scope="row">11</th><td>₹16,50,000</td><td class="d-none d-sm-table-cell">₹1,68,989</td><td>₹25,49,113</td></tr><tr><th scope="row">12</th><td>₹18,00,000</td><td class="d-none d-sm-table-cell">₹1,91,637</td><td>₹28,90,750</td></tr><tr><th scope="row">13</th><td>₹19,50,000</td><td class="d-none d-sm-table-cell">₹2,15,893</td><td>₹32,56,643</td></tr><tr><th scope="row">14</th><td>₹21,00,000</td><td class="d-none d-sm-table-cell">₹2,41,872</td><td>₹36,48,515</td></tr><tr><th scope="row">15</th><td>₹22,50,000</td><td class="d-none d-sm-table-cell">₹2,69,695</td><td><b>₹40,68,209</b></td></tr></tbody></table></div>
+                            <p class="small text-muted">Each year's deposit is added on 1 April and the whole balance earns 7.1% for the year, rounded to the rupee. In a real account interest is worked out every month on the lowest balance between the 5th and the end of the month and added once a year on 31 March, so deposit before the 5th (best, before 5 April) to match this table. The rate can change every quarter; your figures will change with it.</p>
+                            <h3 class="h4 mt-4">Different yearly amounts</h3>
+<div class="table-responsive"><table class="table table-sm lead fs-6 align-middle"><thead><tr><th scope="col">Yearly deposit</th><th scope="col" class="d-none d-sm-table-cell">Per month</th><th scope="col">After 15 years</th><th scope="col">After 25 years</th></tr></thead><tbody><tr><th scope="row">₹12,000</th><td class="d-none d-sm-table-cell">₹1,000</td><td>₹3,25,457</td><td>₹8,24,641</td></tr><tr><th scope="row">₹24,000</th><td class="d-none d-sm-table-cell">₹2,000</td><td>₹6,50,913</td><td>₹16,49,282</td></tr><tr><th scope="row">₹50,000</th><td class="d-none d-sm-table-cell">₹4,167</td><td>₹13,56,070</td><td>₹34,36,005</td></tr><tr><th scope="row">₹1,00,000</th><td class="d-none d-sm-table-cell">₹8,333</td><td>₹27,12,139</td><td>₹68,72,010</td></tr><tr><th scope="row">₹1,50,000</th><td class="d-none d-sm-table-cell">₹12,500</td><td>₹40,68,209</td><td>₹1,03,08,015</td></tr></tbody></table></div>
+                            <h3 class="h4 mt-4">If you extend after 15 years (₹1.5 lakh a year, deposits continue)</h3>
+<div class="table-responsive"><table class="table table-sm lead fs-6 align-middle"><thead><tr><th scope="col">Years</th><th scope="col">Total deposited</th><th scope="col">Balance</th><th scope="col" class="d-none d-sm-table-cell">Interest earned</th></tr></thead><tbody><tr><th scope="row">15</th><td>₹22,50,000</td><td><b>₹40,68,209</b></td><td class="d-none d-sm-table-cell">₹18,18,209</td></tr><tr><th scope="row">20</th><td>₹30,00,000</td><td><b>₹66,58,288</b></td><td class="d-none d-sm-table-cell">₹36,58,288</td></tr><tr><th scope="row">25</th><td>₹37,50,000</td><td><b>₹1,03,08,015</b></td><td class="d-none d-sm-table-cell">₹65,58,015</td></tr><tr><th scope="row">30</th><td>₹45,00,000</td><td><b>₹1,54,50,911</b></td><td class="d-none d-sm-table-cell">₹1,09,50,911</td></tr></tbody></table></div>
+                            <p class="small text-muted mb-0">Extensions are in blocks of 5 years. Set the "Years" slider in the calculator to 20, 25 or 30 to see your own amount. All of it is tax-free.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /savings-deep:a -->
+<!-- savings-deep:b -->
+    <section class="my-5" id="ppf-rules">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow border-0 my-3">
+                        <div class="card-body px-4 px-md-5">
+                            <h2 class="h3 my-3">PPF rules in one place</h2>
+<ul class="lead fs-6"><li><b>Who can open:</b> any resident Indian, one account per person. A parent or guardian can open one for a minor. NRIs cannot open a new account.</li><li><b>Deposit:</b> at least ₹500 and at most ₹1,50,000 in a financial year, in multiples of ₹50. Pay in one go or in as many instalments as you like.</li><li><b>Term:</b> 15 full financial years after the year you open it. After that you can extend in blocks of 5 years, any number of times.</li><li><b>Missed a year:</b> if you deposit less than ₹500 in a year, the account becomes discontinued. To revive it, pay ₹500 for every missed year plus a ₹50 fee for each.</li><li><b>Loan:</b> from the 3rd to the 6th financial year, up to 25% of the balance at the end of the second year before the year you apply. The interest is 1% more than the PPF rate.</li><li><b>Partial withdrawal:</b> once a year from the 7th financial year (counting the year you open it as the first). You can take up to 50% of the balance at the end of the 4th year before, or of the previous year, whichever is lower.</li><li><b>Closing early:</b> allowed after 5 years only for serious illness, higher education or moving abroad, and 1% less interest is paid for the whole period.</li><li><b>At 15 years:</b> close it and take everything; let it run without new deposits (interest continues); or submit the extension form within one year of maturity and keep depositing for another 5 years.</li><li><b>Tax:</b> deposits count for Section 80C (up to ₹1.5 lakh together with EPF, ELSS, life insurance and others), but only in the old tax regime. Interest and the maturity amount are tax-free in both regimes.</li></ul><p class="lead fs-6 mb-0">Related calculators: <a href="/80c-tax-saving-calculator">80C tax-saving planner</a> · <a href="/nps-vs-ppf-vs-epf-calculator">NPS vs PPF vs EPF</a> · <a href="/sukanya-samriddhi-yojana-ssy-calculator">SSY calculator</a> · <a href="/national-savings-certificate-nsc-calculator">NSC calculator</a> · <a href="/epf-calculator">EPF calculator</a> · <a href="/national-pension-system-nps-calculator">NPS calculator</a> · <a href="/retirement-calculator">Retirement calculator</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- /savings-deep:b -->
     <section class="mt-5" id="intro">
         <div class="container">
             <div class="row">
@@ -303,10 +342,8 @@
             <div class="row">
                 <div class="col-12">
                     <p class="lead fs-6">PPF Calculator : Public Provident Fund interest rate 7.1% (Oct-Dec 2026) by
-                        Government of India. A retirement scheme start from ₹500 - ₹150000 / year for Indian citezens.
-                        Account holder can enjoy tax free interset on maturity. Account holder also get tax benifits
-                        under section 80C upto ₹1.5 lacs. Scheme can be extended after 15 years. Premature withdrawl /
-                        closure also possible for the scheme. In today's uncertain financial landscape, having a
+                        Government of India. Deposit ₹500 to ₹1,50,000 a year, for resident Indians.
+                        The interest and maturity amount are tax-free, and deposits count for Section 80C (up to ₹1.5 lakh, old tax regime). Scheme can be extended after 15 years. Partial withdrawal and, in some cases, early closure are allowed. In today's uncertain financial landscape, having a
                         reliable savings tool is essential. The Public Provident Fund (PPF) stands out as a popular
                         choice for individuals looking to secure their financial future. In this comprehensive guide,
                         we'll delve into the intricacies of the PPF, discussing its benefits, features, interest rates,
@@ -318,9 +355,7 @@
                     <h3 class="h5 mb-3">What is PPF account?</h3>
                     <p class="lead fs-6">A Public Provident Fund, commonly referred to as PPF, is a
                         government-backed savings scheme designed to encourage long-term savings and provide a
-                        secure financial cushion during retirement. It offers attractive interest rates along
-                        with tax benefits, making it a preferred choice for individuals seeking a low-risk
-                        investment avenue.</p>
+                        secure financial cushion during retirement. It pays a fixed rate set by the government every quarter, and the interest is tax-free.</p>
                 </div>
                 <div class="col-md-6 col-12">
                     <h3 class="h5 mb-3">How Does a PPF Work?</h3>
@@ -415,9 +450,7 @@
             <div class="row">
                 <div class="col-md-6 col-12">
                     <h3 class="h4 my-3">Interest Rate</h3>
-                    <p class="lead fs-6">The interest rate on PPF is reviewed and set by the government annually.
-                        Historically, PPF has offered higher interest rates compared to other fixed-income instruments,
-                        making it an appealing choice for conservative investors.</p>
+                    <p class="lead fs-6">The Ministry of Finance reviews the PPF rate every quarter. It is 7.1% for October–December 2026.</p>
                 </div>
                 <div class="col-md-6 col-12">
                     <h3 class="h4 my-3">Tenure</h3>
@@ -443,10 +476,7 @@
                 </div>
                 <div class="col-md-6 col-12">
                     <h3 class="h4 my-3">PPF for NRI</h3>
-                    <p class="lead fs-6">If you are a Non-Resident Indian (NRI) looking for secure investment options in
-                        India, PPF is an excellent choice. NRIs are allowed to open and operate a PPF account, subject
-                        to certain conditions. This allows them to benefit from the scheme's attractive interest rates
-                        and tax benefits.</p>
+                    <p class="lead fs-6">NRIs cannot open a new PPF account. If you opened one while you lived in India and later became an NRI, you can keep depositing until it matures after 15 years, but you cannot extend it.</p>
                 </div>
             </div>
         </div>
@@ -467,14 +497,11 @@
                 </div>
                 <div class="col-md-6 col-12">
                     <h3 class="h4 my-3">Fixed Returns</h3>
-                    <p class="lead fs-6">PPF offers competitive interest rates that are typically
-                        higher than regular savings accounts. The interest rates are revised periodically by the
-                        government, safeguarding investors against inflation.</p>
+                    <p class="lead fs-6">The rate is set by the government every quarter and applies to the whole balance. It is not linked to the stock market.</p>
                 </div>
                 <div class="col-md-6 col-12">
                     <h3 class="h4 my-3">Withdrawals / Partial Withdrawals Rule</h3>
-                    <p class="lead fs-6">While PPF is designed as a long-term investment, it offers partial withdrawal
-                        facilities from the 7th year. This feature provides liquidity in case of emergencies.</p>
+                    <p class="lead fs-6">While PPF is designed as a long-term investment, it offers partial withdrawal once a year from the 7th financial year. This feature provides liquidity in case of emergencies.</p>
                 </div>
                 <div class="col-md-6 col-12">
                     <h3 class="h4 my-3">PPF Loan Facility</h3>
@@ -489,12 +516,7 @@
             <div class="row">
                 <div class="col-12">
                     <h2 class="h4 mb-3">Tax Benifits for PPF / Public Provident Fund.</h2>
-                    <p class="lead fs-6">Indian citizens are enjoying the investment for retirement, risk free, tax
-                        free interest and tax exmption benifits from 1968. Huge tax benifit you can claim income
-                        deduction upto ₹1.5 lakh under the Income Tax law 80C in a financial year for your Public
-                        Provident Fund (PPF). Your deposited amount to PPF account are tax exmpted upto ₹1.5 lakh for
-                        every financial year but not more than that. Also the inerest earning from your PPF are tax free
-                        to you and don't comes under any tax slabs.</p>
+                    <p class="lead fs-6">PPF has been available since 1968. In the old tax regime, your deposits (up to ₹1.5 lakh a financial year) can be deducted from your income under Section 80C, together with your other 80C items. The new regime gives no 80C deduction. In both regimes the interest and the maturity amount are tax-free and do not fall under any tax slab.</p>
                 </div>
             </div>
         </div>
@@ -508,25 +530,20 @@
                         individuals can avail its benefits by meeting the following criteria:</p>
                     <ul class="lead fs-6 ps-0">
                         <li class="list-group-item border-0 py-1">
-                            <strong>1. Indian Citizen :</strong> Must be an Indian citizen to open a PPF account for
-                            themselves or on behalf of a minor. NRIs (Non resident Indians) are not eligible to open
-                            Public Provident Fund.
+                            <strong>1. Resident Indian :</strong> Must be a resident Indian to open a PPF account for themselves or on behalf of a minor. NRIs cannot open a new account.
                         </li>
                         <li class="list-group-item border-0 py-1">
-                            <strong>2. Single Aaccount :</strong> An Individual only run single account contribute to
-                            his Public Provident Fund (PPF) A/c and not eligible for another one.
+                            <strong>2. Single Account :</strong> One person can hold only one PPF account (plus accounts opened as guardian for minors).
                         </li>
                         <li class="list-group-item border-0 py-1">
-                            <strong>3. Age :</strong> The account can be opened by an individual (18 year) or on behalf
-                            of a minor with gurdians.
+                            <strong>3. Age :</strong> An adult opens it in their own name; a parent or guardian opens one for a minor.
                         </li>
                     </ul>
                     <p class="lead fs-6">Once your application is processed, you will receive your PPF account
                         number and other relevant information.</p>
                     <h2 class="h4 my-3">Keeping Your PPF Account Active</h2>
                     <p class="lead fs-6">To keep your PPF account active, it's essential to make a minimum contribution
-                        of ₹500 each year. Failing to do so could lead to account deactivation. However, reactivation
-                        is possible by paying a penalty.</p>
+                        of ₹500 each year. If you miss a year the account becomes discontinued; revive it by paying ₹500 for each missed year plus ₹50 a year as a fee.</p>
                 </div>
                 <div class="col-md-5 col-12">
                     <img loading="lazy" src="public-provident-fund-ppf-calculator.svg"
@@ -699,8 +716,7 @@
                 </div>
                 <div class="col-md-6 col-12">
                     <h2 class="h4 my-3">PPF Interest Rate: How is it Calculated?</h2>
-                    <p class="lead fs-6">The interest rate on a PPF account is determined by the government and
-                        is subject to change every quarter. The interest is compounded annually, which means
+                    <p class="lead fs-6">The interest rate on a PPF account is set by the government and can change every quarter. The interest is compounded annually, which means
                         that your investments earn interest on the principal amount as well as the interest
                         accumulated in the previous years. This compounding effect contributes significantly to
                         the growth of your PPF corpus over time.</p>
@@ -729,8 +745,7 @@
                             hold the PPF investment.
                         </li>
                         <li class="list-group-item border-0">
-                            <strong>Contribution Frequency :</strong> You can contribute to your PPF account
-                            either on a monthly or annual basis.
+                            <strong>Contribution Frequency :</strong> You can deposit once a year or in several instalments; this calculator assumes one deposit at the start of each year.
                         </li>
                     </ul>
                     <p class="lead fs-6">M = P × [((1 + r)<sup>n</sup> − 1) ÷ r] × (1 + r)
@@ -982,7 +997,7 @@
 
                     <p>Is there a penalty for not contributing to my PPF account regularly?</p>
                     <p class="lead fs-6">Yes, if you fail to make the minimum annual contribution of ₹500, your PPF
-                        account may be deactivated. However, you can reactivate it by paying a penalty of ₹50.</p>
+                        account may be deactivated. You can revive it by paying ₹500 for each missed year plus a ₹50 fee for each.</p>
 
                     <p>How can I calculate my potential PPF returns?</p>
                     <p class="lead fs-6">You can use a PPF calculator to estimate your returns based on your
@@ -996,24 +1011,34 @@
                         withdrawn freely and the account can be closed.</p>
 
                     <p>How to withdraw money from ppf account?</p>
-                    <p class="lead fs-6">Partial withdrawals from PPF can be made from the 6th financial year after the
-                        account is opened. For instance, if the account was opened on Feb 1, 2020, a withdrawal can be
-                        made from the financial year 2025-26 onwards. There is no tax on partial/premature withdrawals
-                        from the PPF account.</p>
+                    <p class="lead fs-6">Partial withdrawals are allowed once a year from the 7th financial year, counting the year you open the account as the first. For instance, if the account was opened on 1 February 2020 (FY 2019-20), you can withdraw from FY 2025-26 onwards, up to 50% of the eligible balance. There is no tax on PPF withdrawals.</p>
 
                     <p>How many times we can put money in PPF?</p>
                     <p class="lead fs-6">Earlier, you could deposit funds in your PPF account only twelve times during a
                         financial year. However, per the new PPF rules, there is no restriction on the number of
-                        deposits. You can deposit funds in multiples of ₹50, but, per usual, your maximum annual
-                        deposits cannot exceed ₹150,000.</p>
+                        deposits. You can deposit funds in multiples of ₹50, but, per usual, your total deposits in a financial year cannot exceed ₹1,50,000.</p>
                 </div>
             </div>
+<!-- savings-deep:faq -->
+            <div class="row">
+                <div class="col-12">
+                    <p>How much will ₹1.5 lakh a year in PPF give after 15 years?</p>
+                    <p class="lead fs-6">About ₹40,68,209 at 7.1%, if you deposit at the start of every year. You put in ₹22,50,000, so about ₹18,18,209 is interest, and all of it is tax-free.</p>
+                    <p>How much will ₹1,000 a month in PPF become in 15 years?</p>
+                    <p class="lead fs-6">₹1,000 a month is ₹12,000 a year. At 7.1% it grows to about ₹3,25,457 in 15 years on deposits of ₹1,80,000. Monthly deposits made before the 5th of each month earn almost the same.</p>
+                    <p>Can I extend my PPF account after 15 years?</p>
+                    <p class="lead fs-6">Yes, in blocks of 5 years, as many times as you want. To keep depositing, submit the extension form at your bank or post office within one year of maturity. If you do nothing, the account continues without deposits and still earns interest.</p>
+                    <p>Can I take a loan against my PPF account?</p>
+                    <p class="lead fs-6">Yes, from the 3rd to the 6th financial year. You can borrow up to 25% of the balance at the end of the second year before the year you apply, at 1% above the PPF rate. From the 7th year, partial withdrawals take the place of loans.</p>
+                </div>
+            </div>
+<!-- /savings-deep:faq -->
             <div class="row">
                 <div class="col-12">
                     <hr>
                     <ul class="list-group list-group-flush">
                         <li class="list-group-item lead fs-6 border-0 py-1 px-0">
-                            <time datetime="2026-11-06">Modified : Nov 06, 2026</time>
+                            <time datetime="2026-12-31">Modified : Dec 31, 2026</time>
                         </li>
                         <li class="list-group-item lead pt-0 px-0">
                             Author : <a href="https://anupammondal.in" title="Posts by Anupam Mondal"
@@ -1228,69 +1253,28 @@
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
     <script src="/assets/vendor/chart-2.5.0.min.js"></script>
     <script>
-        function dispInv() {
-            let invdisp = document.getElementById("totinv").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
+        /* savings-deep:js */
+        function ngInr(x) { return '\u20b9' + Math.round(x).toLocaleString('en-IN'); }
+        function ngRow(k, v) { return "<tr><td>" + k + "</td><th class='text-end'>" + v + "</th></tr>"; }
+        function ngPie(labels, data, colors) {
+            if (window.ngChart) window.ngChart.destroy();
+            window.ngChart = new Chart("myChart", { type: "pie", data: { labels: labels, datasets: [{ backgroundColor: colors, data: data }] },
+                options: { legend: { display: true }, title: { display: false } } });
         }
-
-        function dispAge() {
-            let aged = document.getElementById("dage").value;
-            document.getElementById("age-disp").innerHTML = aged;
-        }
-
+        function dispInv() { document.getElementById("inv-disp").innerHTML = (+document.getElementById("totinv").value).toLocaleString('en-IN'); }
+        function dispAge() { document.getElementById("age-disp").innerHTML = document.getElementById("dage").value; }
+        // Deposit at the start of every year; interest compounded once a year.
+        function ppfValue(p, r, n) { var b = 0; for (var i = 0; i < n; i++) b = (b + p) * (1 + r / 100); return b; }
         function fdCalc() {
-            let tinv = parseInt(document.getElementById("totinv").value);
-            let ssyi = parseFloat(document.getElementById("ssyroi").value);
-            let dage = parseInt(document.getElementById("dage").value);
-            // let ycont = (15 - dage);
-            let rinv = tinv;
-            let totali = 0;
-            for (let i = 0; i < 15; i++) {
-                totali = (((rinv / 100) * ssyi) + rinv);
-                rinv = totali + tinv;
-                // console.log("Year " + (i + 1) + " - " + parseFloat(totali).toFixed(2));
-            }
-
-            let date = new Date().getFullYear();
-            // document.getElementById("invfrom").innerHTML = date;
-            // document.getElementById("invto").innerHTML = (date + 14);
-            // document.getElementById("myear").innerHTML = (date + 15);
-            let xtinv = (tinv * 15);
-            let xtint = parseFloat(totali - (tinv * 15)).toFixed(0);
-            let xmval = parseFloat(totali).toFixed(0);
-            // console.log("Maturity value : " + parseFloat(totali).toFixed(0));
-            // console.log(date);
-
-            // Table of Investments 
-            let tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + xtinv + "</td></tr><tr><td>Total Interest</td><th class='text-end'>" + xtint + "</td</tr><tr><td>Maturity Value</td><th class='text-end'>" + xmval + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            // Table of Investments 
-
-            // Pie Chart 
-            var xValues = ["Total Investment", "Total Interest"];
-            var yValues = [xtint, xtinv];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors,
-                        data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-            // Pie Chart 
+            dispInv(); dispAge();
+            var p = +document.getElementById("totinv").value, r = +document.getElementById("ssyroi").value, n = +document.getElementById("dage").value;
+            var m = ppfValue(p, r, n), inv = p * n, intr = m - inv;
+            document.getElementById("myTbl").innerHTML = "<tbody>" + ngRow("Total deposited (" + n + " years)", ngInr(inv)) +
+                ngRow("Total interest", ngInr(intr)) + ngRow("Maturity value", ngInr(m)) + "</tbody>";
+            ngPie(["Total Investment", "Total Interest"], [Math.round(inv), Math.round(intr)], ["#03a9f4", "#f50057"]);
         }
+        fdCalc();
+        /* /savings-deep:js */
     </script>
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>
