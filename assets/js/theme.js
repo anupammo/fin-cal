@@ -457,3 +457,36 @@
     }
     if (doc.readyState === 'loading') doc.addEventListener('DOMContentLoaded', init); else init();
 })();
+
+/* ---------- Legacy harmonisation: Chart.js palette (v3) ----------
+ * Older calculators draw Chart.js 2.5 pies in the Material palette (#03a9f4/#f50057…).
+ * Map those to the theme's --ng-chart-* colours, match fonts and slice borders to the
+ * card surface, and redraw when the theme changes. No-op on pages without Chart.js. */
+(function () {
+    if (!window.Chart || !Chart.defaults || !Chart.plugins) return;
+    var root = document.documentElement, MAP = {
+        '#03a9f4': 1, '#2848d6': 1, '#0071e3': 1, '#00c853': 2, '#138808': 2, '#1d7a37': 2,
+        '#f50057': 3, '#dc3545': 3, '#ff9933': 4, '#ffca2c': 4, '#6c757d': 5
+    };
+    function tok(n) { return getComputedStyle(root).getPropertyValue(n).trim(); }
+    function defaults() {
+        var g = Chart.defaults.global;
+        g.defaultFontFamily = tok('--ng-font') || g.defaultFontFamily;
+        g.defaultFontColor = tok('--ng-muted') || g.defaultFontColor;
+    }
+    function paint(chart) {
+        var surface = tok('--ng-surface') || '#fff';
+        defaults();
+        [chart.options.legend, chart.legend && chart.legend.options].forEach(function (l) { if (l && l.labels) l.labels.boxWidth = 12; });
+        (chart.data.datasets || []).forEach(function (d) {
+            if (!d._ngBg) d._ngBg = [].concat(d.backgroundColor || []);
+            var out = d._ngBg.map(function (c) { var k = MAP[String(c).toLowerCase()]; return k ? tok('--ng-chart-' + k) || c : c; });
+            d.backgroundColor = Array.isArray(d.backgroundColor) || out.length > 1 ? out : out[0];
+            if (/pie|doughnut/.test(chart.config.type)) { d.borderColor = surface; d.borderWidth = 2; }
+        });
+    }
+    Chart.plugins.register({ beforeUpdate: paint });
+    function all() { defaults(); for (var id in Chart.instances) { try { paint(Chart.instances[id]); Chart.instances[id].update(0); } catch (e) { } } }
+    all();
+    if (window.MutationObserver) new MutationObserver(all).observe(root, { attributes: true, attributeFilter: ['data-bs-theme'] });
+})();

@@ -833,3 +833,85 @@ code { color: #b3165a; }
 .ng-install-x:hover, .ng-install-x:focus-visible { background: var(--bs-tertiary-bg); }
 @media (prefers-reduced-motion: reduce) { .ng-install { transition: none; } }
 @media print { .ng-install, .ng-install-btn { display: none !important; } }
+
+/* =====================================================================
+ * 19. Legacy harmonisation (v3) — BEGIN
+ * Restyles older page markup (Chart.js pies, Material-colour bar swatches,
+ * px-5/p-5 calculator cards, #myTbl result tables, per-page wish/receipt
+ * styles) to the v3 look. Every rule is scoped to legacy markup only, so
+ * pages already built with .ng-calc / .ng-kpi are unaffected.
+ * Prefer fixing the page markup; delete a rule here once no page needs it.
+ * ===================================================================== */
+
+/* 19.1 Data-viz palette (also read by the Chart.js block in theme.js).
+   Light values are >= 3:1 on white; dark values >= 4.5:1 on #1c1c1e. */
+:root, [data-bs-theme="light"] {
+    --ng-chart-1: #0071e3; --ng-chart-2: #1d7a37; --ng-chart-3: #d30f45; --ng-chart-4: #d96a00; --ng-chart-5: #8e8e93;
+}
+[data-bs-theme="dark"] {
+    --ng-chart-1: #2997ff; --ng-chart-2: #30d158; --ng-chart-3: #ff375f; --ng-chart-4: #ff9f0a; --ng-chart-5: #98989d;
+}
+
+/* 19.2 .ng-bar / .ng-legend swatches still coloured inline with the old Material palette.
+   Page JS rewrites style="" when it sets widths, so match both the hex and the rgb() form. */
+:is(.ng-bar, .ng-legend) span:is([style*="#03a9f4" i], [style*="rgb(3, 169, 244)"], [style*="#2848d6" i], [style*="rgb(40, 72, 214)"]) { background: var(--ng-chart-1) !important; }
+:is(.ng-bar, .ng-legend) span:is([style*="#00c853" i], [style*="rgb(0, 200, 83)"], [style*="#138808" i], [style*="rgb(19, 136, 8)"]) { background: var(--ng-chart-2) !important; }
+:is(.ng-bar, .ng-legend) span:is([style*="#f50057" i], [style*="rgb(245, 0, 87)"], [style*="#dc3545" i], [style*="rgb(220, 53, 69)"]) { background: var(--ng-chart-3) !important; }
+:is(.ng-bar, .ng-legend) span:is([style*="#ff9933" i], [style*="rgb(255, 153, 51)"], [style*="#ffca2c" i], [style*="rgb(255, 202, 44)"]) { background: var(--ng-chart-4) !important; }
+:is(.ng-bar, .ng-legend) span:is([style*="#6c757d" i], [style*="rgb(108, 117, 125)"]) { background: var(--ng-chart-5) !important; }
+
+/* 19.3 Legacy calculator cards: card-body > .px-5 / form.px-5 / .p-5 wrappers gave 64px+ side
+   padding and left the rate note and alerts misaligned. Normalise to the modern p-4 p-md-5 rhythm. */
+header .card > .card-body:has(> .px-5, > .p-5, > form.px-5) { padding: 1.5rem !important; }
+@media (min-width: 768px) { header .card > .card-body:has(> .px-5, > .p-5, > form.px-5) { padding: 3rem !important; } }
+header .card > .card-body:has(> .px-5, > .p-5, > form.px-5) > :is(.px-5, form.px-5) { padding-left: 0 !important; padding-right: 0 !important; }
+header .card > .card-body:has(> .px-5, > .p-5, > form.px-5) > .pt-5 { padding-top: 0 !important; }
+header .card > .card-body:has(> .px-5, > .p-5, > form.px-5) > .p-5 { padding: 0 !important; }
+header .card > .card-body:has(> .px-5, > .p-5, > form.px-5) > .ng-ratecheck { margin-left: 0 !important; margin-right: 0 !important; }
+/* the result table sat in a second, invisible card: flatten it */
+header .card > .card-body > :is(.px-5, .p-5) > .card.border-0 { background: transparent; }
+header .card > .card-body > :is(.px-5, .p-5) > .card.border-0 > .card-body { padding: 0; }
+
+/* 19.4 #myTbl result tables → grouped-inset list (v3 KPI look); the last row is the headline total */
+header table#myTbl:has(td, th) { background: var(--ng-surface-2); border-radius: 14px; overflow: hidden; border-collapse: separate; border-spacing: 0; margin-top: 0 !important; }
+header table#myTbl > :not(caption) > tr > :is(td, th) { background: transparent; color: var(--ng-text); padding: .8rem 1rem; font-size: 1rem; line-height: 1.35;
+    border-bottom: .5px solid var(--ng-separator) !important; vertical-align: middle; }
+header table#myTbl > :not(caption) > tr > th { color: var(--ng-heading); font-weight: 700; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+header table#myTbl > :not(caption) > tr > td { color: var(--ng-muted); }
+header table#myTbl > :not(caption) > tr:last-child > :is(td, th) { border-bottom: 0 !important; }
+header table#myTbl > :not(caption) > tr:last-child > td { color: var(--ng-heading); font-weight: 600; }
+header table#myTbl > :not(caption) > tr:last-child > th { font-size: 1.3rem; font-weight: 750; letter-spacing: -.02em; }
+header canvas#myChart { margin-top: 1.25rem !important; }
+/* empty state: a few calculators only fill results after "Calculate" */
+header .card-body:has(> table#myTbl):not(:has(> table#myTbl tr))::before {
+    content: "Enter your details and press Calculate to see your result.";
+    display: block; padding: 2.5rem 1rem; text-align: center; color: var(--ng-muted); background: var(--ng-surface-2); border-radius: 14px; font-size: .95rem;
+}
+:lang(hi) header .card-body:has(> table#myTbl):not(:has(> table#myTbl tr))::before { content: "अपनी जानकारी भरें और नतीजा देखने के लिए बटन दबाएँ।"; }
+:lang(bn) header .card-body:has(> table#myTbl):not(:has(> table#myTbl tr))::before { content: "তথ্য দিন, ফল দেখতে বোতাম টিপুন।"; }
+
+/* 19.5 Callouts: Bootstrap alert-light was a grey #343a40 box in dark mode (link 3.8:1) */
+.alert-light { --bs-alert-bg: var(--ng-surface-2); --bs-alert-border-color: transparent; --bs-alert-color: var(--ng-text); --bs-alert-link-color: var(--ng-primary); border-radius: var(--ng-radius-sm); }
+[data-bs-theme="dark"] .accordion { --bs-accordion-active-color: #6cb6ff; }
+[data-bs-theme="dark"] .alert-light a { color: #6cb6ff; }
+
+/* 19.6 Wish-card pages (per-page <style>): contrast fixes, same look */
+.ng-chip[aria-current="true"], .ng-chip[aria-current="page"] { background: var(--ng-btn) !important; border-color: var(--ng-btn) !important; color: #fff !important; }
+.wp-actions .btn-success { background: #1d7a37; border-color: #1d7a37; }
+.wp-actions .btn-success:hover, .wp-actions .btn-success:active { background: #186a30; border-color: #186a30; }
+.wp-btns .ng-wa, .wp-btns .ng-wa:hover { color: #1d7a37; }
+.wp-money .wp-tag { color: #a35200; }
+[data-bs-theme="dark"] .wp-money .wp-tag { color: var(--ng-saffron); }
+[data-bs-theme="dark"] .wp-fs .wp-step { color: #6cb6ff; }
+.wh-card.is-past { opacity: 1; }
+.wh-card.is-past .wh-dot { opacity: .55; filter: saturate(.4); }
+
+/* 19.7 Rent receipt preview is always a white "paper" card */
+.ng-receipt :is(h3, b, strong) { color: #1d1d1f; }
+
+/* 19.8 Hard-coded fonts in old standalone pages (404, offline) */
+body:not(:has(.ng-nav)) :is(h1, p):not(.ng-formula):not(.font-monospace) { font-family: var(--ng-font); }
+
+/* 19.9 Policy pages: their generator's table uses black inline borders */
+body:has([data-custom-class]) table td { border-color: var(--ng-border-strong) !important; padding: .5rem .75rem; vertical-align: top; }
+/* Legacy harmonisation — END */
