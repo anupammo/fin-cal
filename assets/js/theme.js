@@ -567,6 +567,8 @@
         });
         buildLang();
         installApp();
+        var yr = doc.querySelectorAll('.ng-year'), y = String(new Date().getFullYear());
+        for (var yi = 0; yi < yr.length; yi++) if (yr[yi].textContent < y) yr[yi].textContent = y;
         shareKit();
         a11y();
         reveal();
