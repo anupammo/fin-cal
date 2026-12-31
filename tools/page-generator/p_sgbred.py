@@ -6,9 +6,14 @@ bonds bought on the exchange, is taxed as long-term capital gain at 12.5% (+4% c
 taxed at slab, with no TDS. Default redemption price is the RBI price reported for the 16 Dec 2026 premature window
 (2020-21 Series III, Rs 12,624/g; issue price Rs 4,627/g online).
 
-    cd tools/page-generator && NG_DATE=2026-12-22 python3 p_sgbred.py
+    cd tools/page-generator && NG_DATE=2026-12-22 python3 p_sgbred.py en && NG_DATE=2026-12-31 python3 p_sgbred.py hi bn
+
+Hindi/Bengali fix (Dec 2026): the calculator charged 12.5% in every taxable case, but a bond bought on the exchange and held
+12 months or less is a short-term gain taxed at the slab rate (as the page text says). The English page gets the same fix
+from misc_deep.py (SGB_FIX) after this generator runs, so the English output here is left as it was; HIBN_SCRIPT below is
+the English script after that fix.
 """
-import json
+import json, sys
 from base import field, select, page
 from p_bankfd import L, inr
 
@@ -28,6 +33,11 @@ SCRIPT = r'''        function calc() {
             NG.setText('rule', free ? T.free : T.tax);
         }
         NG.bind(calc);'''
+# misc_deep.SGB_FIX, applied here to the hi/bn script
+HIBN_SCRIPT = (SCRIPT.replace('var free = hold === 1 && exit === 1, gtax = free || gain <= 0 ? 0 : gain * 0.125 * 1.04,',
+                              'var free = hold === 1 && exit === 1, st = hold === 2 && y <= 1, gtax = free || gain <= 0 ? 0 : gain * (st ? slab : 0.125) * 1.04,')
+               .replace("NG.setText('rule', free ? T.free : T.tax);", "NG.setText('rule', free ? T.free : st ? T.st : T.tax);"))
+assert 'st ? slab : 0.125' in HIBN_SCRIPT and 'T.st' in HIBN_SCRIPT
 
 
 def sgb_page(lang):
@@ -41,6 +51,9 @@ def sgb_page(lang):
              tax=L(lang, 'From 1 April 2026 this gain is taxable: long-term capital gain at 12.5% plus 4% cess, with no indexation.',
                    '1 अप्रैल 2026 से यह मुनाफ़ा टैक्सेबल है: 12.5% लॉन्ग-टर्म कैपिटल गेन टैक्स और 4% सेस, बिना इंडेक्सेशन।',
                    '1 এপ্রিল 2026 থেকে এই লাভ করযোগ্য: 12.5% দীর্ঘমেয়াদি মূলধনী লাভ কর আর 4% সেস, ইনডেক্সেশন ছাড়া।'))
+    if lang != 'en':
+        T['st'] = L(lang, '', 'स्टॉक एक्सचेंज से ख़रीदा और 12 महीने या उससे कम रखा: मुनाफ़ा शॉर्ट-टर्म है, आपके स्लैब और 4% सेस से टैक्स।',
+                    'স্টক এক্সচেঞ্জ থেকে কেনা আর 12 মাস বা তার কম রাখা: লাভ স্বল্পমেয়াদি, আপনার স্ল্যাব আর 4% সেসে কর।')
     form = (field('g', L(lang, 'Grams you hold', 'आपके पास कितने ग्राम', 'আপনার কাছে কত গ্রাম'), G, 1, 4000, 1, prefix='', suffix='g')
             + field('iss', L(lang, 'Issue price per gram', 'प्रति ग्राम इश्यू प्राइस', 'প্রতি গ্রাম ইস্যু মূল্য'), ISSUE, 2500, 6500, 1, slider=False,
                     help=L(lang, 'Printed on your SGB holding statement. Interest is paid on this price.', 'आपके SGB स्टेटमेंट पर लिखा होता है। ब्याज इसी पर मिलता है।', 'আপনার SGB স্টেটমেন্টে লেখা থাকে। সুদ এর ওপরেই হয়।'))
@@ -56,7 +69,9 @@ def sgb_page(lang):
             + select('exit', L(lang, 'When you redeem with RBI', 'RBI से कब रिडीम', 'RBI-তে কখন রিডিম'),
                      [(2, L(lang, 'Early (after 5 years, on an interest date)', 'जल्दी (5 साल बाद, ब्याज की तारीख़ पर)', 'আগে (5 বছর পর, সুদের তারিখে)')), (1, L(lang, 'At maturity (8 years)', 'मैच्योरिटी पर (8 साल)', 'মেয়াদ শেষে (8 বছর)'))], 2)
             + field('yrs', L(lang, 'Years you held the bond', 'कितने साल रखा', 'কত বছর রেখেছেন'), YRS, 0.5, 8, 0.5, prefix='', suffix=L(lang, 'yrs', 'साल', 'বছর'),
-                    help=L(lang, 'Used for interest. At maturity for an original subscriber this is 8.', 'ब्याज के लिए। मूल ख़रीदार की मैच्योरिटी पर यह 8 है।', 'সুদের জন্য। মূল গ্রাহকের মেয়াদ শেষে এটা 8।'))
+                    help=L(lang, 'Used for interest. At maturity for an original subscriber this is 8.',
+                           'ब्याज के लिए, और एक्सचेंज से ख़रीदा हो तो 12 महीने की जाँच के लिए। मूल ख़रीदार की मैच्योरिटी पर यह 8 है।',
+                           'সুদের জন্য, আর এক্সচেঞ্জ থেকে কিনলে 12 মাসের হিসাবের জন্য। মূল গ্রাহকের মেয়াদ শেষে এটা 8।'))
             + select('slab', L(lang, 'Your income tax slab', 'आपका इनकम टैक्स स्लैब', 'আপনার আয়কর স্ল্যাব'), [(0, '0%'), (5, '5%'), (10, '10%'), (15, '15%'), (20, '20%'), (25, '25%'), (30, '30%')], 30))
     result = f'''                                <h2 class="h5 mb-3">{L(lang, 'Your SGB redemption', 'आपका SGB रिडेम्पशन', 'আপনার SGB রিডেম্পশন')}</h2>
                                 <div class="ng-kpi mb-3"><small>{L(lang, 'RBI pays you', 'RBI आपको देगा', 'RBI আপনাকে দেবে')}</small><span class="ng-big" id="amt">–</span></div>
@@ -70,7 +85,7 @@ def sgb_page(lang):
                                     <div class="col-12"><div class="ng-kpi ng-best ng-nolabel"><small>{L(lang, 'Profit after tax', 'टैक्स के बाद मुनाफ़ा', 'কর বাদে লাভ')}</small><b id="net">–</b></div></div>
                                 </div>
                                 <p class="small mb-0" id="rule"></p>'''
-    script = 'var T = ' + json.dumps(T, ensure_ascii=False) + ';\n' + SCRIPT
+    script = 'var T = ' + json.dumps(T, ensure_ascii=False) + ';\n' + (SCRIPT if lang == 'en' else HIBN_SCRIPT)
     links = (f'<a href="{pre}sgb-calculator">' + L(lang, 'SGB calculator', 'SGB कैलकुलेटर', 'SGB ক্যালকুলেটর') + '</a>'
              + (' · <a href="sovereign-gold-bond-calculator">Sovereign gold bond returns</a>' if lang == 'en' else '')
              + f' · <a href="{pre}income-tax-calculator">' + L(lang, 'Income tax calculator', 'इनकम टैक्स कैलकुलेटर', 'আয়কর ক্যালকুলেটর') + '</a>'
@@ -135,6 +150,7 @@ def sgb_page(lang):
                         <li><b>সুদ</b> (ইস্যু মূল্যে বছরে 2.5%, প্রতি ছয় মাসে) সবসময় স্ল্যাবে করযোগ্য। TDS কাটে না, তাই রিটার্নে দেখান।</li>
                     </ul>
                     <p>এই নিয়ম Finance Act 2026-এর খবরের ভিত্তিতে। বড় অঙ্ক রিডিমের আগে কর পরামর্শদাতাকে জিজ্ঞেস করুন।</p>
+                    <p class="small text-muted">এখানের সব নিয়ম ভারতের: RBI-র সভরেন গোল্ড বন্ড প্রকল্প আর ভারতের আয়কর।</p>
                     <h2>একটা উদাহরণ</h2>
                     <p>ইস্যুতে প্রতি গ্রাম ₹{ISSUE:,}-এ 10 গ্রাম ({ex['paid']}), ₹{RED:,}-এ আগে রিডিম করলে {ex['amt']} পাবেন, টাকা {ex['x']} গুণ।
                         {ex['gain']} লাভে এখন প্রায় {ex['gtax']} কর। {YRS} বছরে প্রায় {ex['intr']} সুদও পেয়েছেন।
@@ -157,7 +173,7 @@ def sgb_page(lang):
                ('SGB কখন আগে রিডিম করা যায়?', 'ইস্যুর তারিখ থেকে 5 বছর পর, প্রতি ছয় মাসের সুদের তারিখে। উইন্ডো বন্ধের আগে ব্যাংক, পোস্ট অফিস, ব্রোকার বা RBI Retail Direct-এ আবেদন করুন।'),
                ('SGB-র সুদে কি কর লাগে?', 'হ্যাঁ। বছরে 2.5% সুদ আয়ে যোগ হয় আর স্ল্যাবে কর লাগে। TDS কাটে না।')],
     }[lang]
-    return dict(lang=lang, alternates=ALL, slug='sgb-redemption-calculator', image='https://nivesguru.in/res/meta/sgb-redemption-calculator.png',
+    return dict(lang=lang, alternates=ALL, published='2026-12-22T10:00:00+05:30', slug='sgb-redemption-calculator', image='https://nivesguru.in/res/meta/sgb-redemption-calculator.png',
                 title=L(lang, 'SGB Redemption Calculator 2026: Premature Redemption Value & Tax | Nivesguru',
                         'SGB रिडेम्पशन कैलकुलेटर 2026: जल्दी रिडीम पर कितना पैसा और टैक्स | Nivesguru',
                         'SGB রিডেম্পশন ক্যালকুলেটর 2026: আগে রিডিমে কত টাকা আর কর | Nivesguru'),
@@ -173,5 +189,5 @@ def sgb_page(lang):
 
 
 if __name__ == '__main__':
-    for lang in ALL:
+    for lang in sys.argv[1:] or ALL:     # build_taxseason.sh builds en and hi/bn separately (different NG_DATE)
         p = sgb_page(lang); page(p); print('built', lang, p['slug'])

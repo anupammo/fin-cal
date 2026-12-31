@@ -6,11 +6,11 @@ NG_DATE="${NG_DATE:-2026-12-21}" python3 p_taxseason.py
 NG_DATE=2026-12-22 python3 p_compare.py
 NG_DATE=2026-12-22 python3 build.py p_tax_bn
 NG_DATE=2026-12-31 python3 build.py p_80c_bn
-NG_DATE=2026-12-22 python3 p_batch7.py
+NG_DATE=2026-12-22 python3 p_batch7.py en && NG_DATE=2026-12-31 python3 p_batch7.py hi bn
 NG_DATE=2026-12-22 python3 p_bankfd.py
 NG_DATE=2026-12-22 python3 p_bankrd.py
 NG_DATE=2026-12-22 python3 p_banksb.py
-NG_DATE=2026-12-22 python3 p_sgbred.py
+NG_DATE=2026-12-22 python3 p_sgbred.py en && NG_DATE=2026-12-31 python3 p_sgbred.py hi bn
 NG_DATE=2026-12-25 python3 p_wishes.py && NG_DATE=2026-12-25 python3 p_editorial.py && NG_DATE=2026-12-25 python3 wire_wishes.py >/dev/null
 NG_DATE=2026-12-26 python3 p_bankhub.py
 NG_DATE=2026-12-31 python3 build.py p_xirr_hi p_xirr_bn >/dev/null

@@ -247,7 +247,7 @@
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="yrs" data-sync="yrsR"
                 min="0" step="any" value="6.5"><span class="input-group-text">বছর</span></div>
             <input type="range" class="form-range" id="yrsR" data-sync="yrs" min="0.5" max="8" step="0.5" value="6.5" aria-label="কত বছর রেখেছেন slider">
-            <div class="form-text">সুদের জন্য। মূল গ্রাহকের মেয়াদ শেষে এটা 8।</div>
+            <div class="form-text">সুদের জন্য, আর এক্সচেঞ্জ থেকে কিনলে 12 মাসের হিসাবের জন্য। মূল গ্রাহকের মেয়াদ শেষে এটা 8।</div>
         </div>
         <div class="mb-3">
             <label class="form-label" for="slab">আপনার আয়কর স্ল্যাব</label>
@@ -284,7 +284,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-22">আপডেট: 22 ডিসেম্বর 2026</time> · লেখক: <a
+                                <time datetime="2026-12-31">আপডেট: 31 ডিসেম্বর 2026</time> · লেখক: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">অনুপম মণ্ডল</a>
                                 · 1 এপ্রিল 2026-এর কর নিয়ম; RBI-র সর্বশেষ দর বসান
                             </div>
@@ -297,18 +297,18 @@
     <!-- ng-early-calc -->
     <script src="/calc-core.js"></script>
     <script>
-var T = {"free": "মূল গ্রাহক, মেয়াদ পর্যন্ত: লাভ করমুক্ত। শুধু সুদে আপনার স্ল্যাব অনুযায়ী কর।", "tax": "1 এপ্রিল 2026 থেকে এই লাভ করযোগ্য: 12.5% দীর্ঘমেয়াদি মূলধনী লাভ কর আর 4% সেস, ইনডেক্সেশন ছাড়া।"};
+var T = {"free": "মূল গ্রাহক, মেয়াদ পর্যন্ত: লাভ করমুক্ত। শুধু সুদে আপনার স্ল্যাব অনুযায়ী কর।", "tax": "1 এপ্রিল 2026 থেকে এই লাভ করযোগ্য: 12.5% দীর্ঘমেয়াদি মূলধনী লাভ কর আর 4% সেস, ইনডেক্সেশন ছাড়া।", "st": "স্টক এক্সচেঞ্জ থেকে কেনা আর 12 মাস বা তার কম রাখা: লাভ স্বল্পমেয়াদি, আপনার স্ল্যাব আর 4% সেসে কর।"};
         function calc() {
             var f = NG.inr, g = NG.val('g'), iss = NG.val('iss'), cost = NG.val('cost') || iss, red = NG.val('red'),
                 hold = NG.val('hold'), exit = NG.val('exit'), slab = NG.val('slab') / 100, y = NG.val('yrs');
             if (!g || !iss || !red) return;
             if (hold === 1 && exit === 1) y = 8;
             var amt = red * g, paid = cost * g, interest = iss * g * 0.025 * y, gain = amt - paid;
-            var free = hold === 1 && exit === 1, gtax = free || gain <= 0 ? 0 : gain * 0.125 * 1.04, itax = interest * slab * 1.04;
+            var free = hold === 1 && exit === 1, st = hold === 2 && y <= 1, gtax = free || gain <= 0 ? 0 : gain * (st ? slab : 0.125) * 1.04, itax = interest * slab * 1.04;
             var net = amt + interest - paid - gtax - itax, ann = y > 0 && paid > 0 ? Math.pow((amt + interest - gtax - itax) / paid, 1 / y) - 1 : 0;
             NG.setText('amt', f(amt)); NG.setText('paid', f(paid)); NG.setText('int', f(interest)); NG.setText('gain', f(gain));
             NG.setText('gtax', f(gtax)); NG.setText('itax', f(itax)); NG.setText('net', f(net)); NG.setText('ann', (ann * 100).toFixed(1) + '%');
-            NG.setText('rule', free ? T.free : T.tax);
+            NG.setText('rule', free ? T.free : st ? T.st : T.tax);
         }
         NG.bind(calc);
     </script>
@@ -331,6 +331,7 @@ var T = {"free": "মূল গ্রাহক, মেয়াদ পর্য�
                         <li><b>সুদ</b> (ইস্যু মূল্যে বছরে 2.5%, প্রতি ছয় মাসে) সবসময় স্ল্যাবে করযোগ্য। TDS কাটে না, তাই রিটার্নে দেখান।</li>
                     </ul>
                     <p>এই নিয়ম Finance Act 2026-এর খবরের ভিত্তিতে। বড় অঙ্ক রিডিমের আগে কর পরামর্শদাতাকে জিজ্ঞেস করুন।</p>
+                    <p class="small text-muted">এখানের সব নিয়ম ভারতের: RBI-র সভরেন গোল্ড বন্ড প্রকল্প আর ভারতের আয়কর।</p>
                     <h2>একটা উদাহরণ</h2>
                     <p>ইস্যুতে প্রতি গ্রাম ₹4,627-এ 10 গ্রাম (₹46,270), ₹12,624-এ আগে রিডিম করলে ₹1,26,240 পাবেন, টাকা 2.73 গুণ।
                         ₹79,970 লাভে এখন প্রায় ₹10,396 কর। 6.5 বছরে প্রায় ₹7,519 সুদও পেয়েছেন।

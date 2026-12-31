@@ -1,10 +1,14 @@
 """Batch 7: car loan EMI, personal loan EMI, DA / 8th Pay Commission salary and leave encashment calculators,
 each in English, Hindi and Bengali. Worked examples are computed here so the text always matches the calculator.
 
-    cd tools/page-generator && NG_DATE=2026-12-22 python3 p_batch7.py
+    cd tools/page-generator && NG_DATE=2026-12-22 python3 p_batch7.py en && NG_DATE=2026-12-31 python3 p_batch7.py hi bn
+
+The Hindi and Bengali pages also get the worked tables, rules and FAQs that loan_deep.py and misc_deep.py add to the
+English pages (same figures; see batch7_hibn.py). English output is unchanged by that.
 """
-import json
+import json, sys
 from base import field, select, page
+import batch7_hibn as H
 
 ALL = ['en', 'hi', 'bn']
 
@@ -101,7 +105,7 @@ def car_page(lang):
                         <li><b>Keep the tenure short.</b> 3–5 years is a sensible limit. The 20/4/10 rule of thumb: 20% down, at most
                             4 years, and all car costs (EMI, fuel, insurance) under 10% of monthly income.</li>
                         <li><b>Compare the full cost</b>, not just the rate: processing fee (with 18% GST), documentation charges and
-                            foreclosure charges. Fixed-rate car loans often charge 2–5% for closing early.</li>
+                            foreclosure charges. Fixed-rate car loans often charge a fee for closing early; the loan agreement states it.</li>
                         <li>A good credit score (750+) usually gets the lowest rate.</li>
                     </ul>
                     <h2>Tax on a car loan</h2>
@@ -123,14 +127,14 @@ def car_page(lang):
                         <li><b>अवधि छोटी रखें।</b> 3–5 साल ठीक है। 20/4/10 नियम: 20% डाउन, ज़्यादा से ज़्यादा 4 साल, और कार का पूरा ख़र्च
                             (EMI, पेट्रोल, बीमा) महीने की आमदनी के 10% से कम।</li>
                         <li><b>पूरी लागत देखें</b>, सिर्फ़ ब्याज दर नहीं: प्रोसेसिंग फ़ीस (18% GST के साथ), दस्तावेज़ शुल्क और जल्दी बंद
-                            करने का चार्ज। फ़िक्स्ड रेट कार लोन पर अक्सर 2–5% फ़ोरक्लोज़र चार्ज लगता है।</li>
+                            करने का चार्ज। फ़िक्स्ड रेट कार लोन पर अक्सर फ़ोरक्लोज़र चार्ज लगता है; यह लोन एग्रीमेंट में लिखा होता है।</li>
                         <li>अच्छा क्रेडिट स्कोर (750+) हो तो आम तौर पर सबसे कम दर मिलती है।</li>
                     </ul>
                     <h2>कार लोन पर टैक्स</h2>
                     <p>नौकरीपेशा लोगों को निजी कार लोन पर कोई टैक्स छूट नहीं मिलती। कार को काम में लेने वाले व्यापारी या प्रोफ़ेशनल
                         ब्याज और डेप्रिसिएशन को कारोबारी ख़र्च में दिखा सकते हैं।</p>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
-                    <p>{rel(lang, [('personal-loan-emi-calculator', 'पर्सनल लोन EMI'), ('home-loan-emi-calculator', 'होम लोन EMI'), ('salary-calculator', 'इन-हैंड सैलरी')])}</p>
+                    <p>{rel(lang, [('personal-loan-emi-calculator', 'पर्सनल लोन EMI'), ('home-loan-emi-calculator', 'होम लोन EMI'), ('emi-calculator-online', 'EMI कैलकुलेटर'), ('salary-calculator', 'इन-हैंड सैलरी')])}</p>
 ''',
         'bn': f'''                    <h2>গাড়ির ঋণের EMI কীভাবে হিসাব হয়</h2>
                     <p>ব্যাংক অন-রোড দাম থেকে আপনার ডাউন পেমেন্ট বাদ দিয়ে ঋণ দেয়, সাধারণত এক্স-শোরুম দামের 85–100% পর্যন্ত।
@@ -144,31 +148,36 @@ def car_page(lang):
                         <li><b>মেয়াদ ছোট রাখুন।</b> 3–5 বছর ঠিক আছে। 20/4/10 নিয়ম: 20% ডাউন, সর্বোচ্চ 4 বছর, আর গাড়ির সব খরচ
                             (EMI, জ্বালানি, বিমা) মাসিক আয়ের 10%-এর কম।</li>
                         <li><b>পুরো খরচ দেখুন</b>, শুধু সুদের হার নয়: প্রসেসিং ফি (18% GST সহ), নথির খরচ আর আগে বন্ধ করার চার্জ।
-                            ফিক্সড রেটের গাড়ির ঋণে প্রায়ই 2–5% ফোরক্লোজার চার্জ থাকে।</li>
+                            ফিক্সড রেটের গাড়ির ঋণে প্রায়ই ফোরক্লোজার চার্জ থাকে; ঋণের চুক্তিতে তা লেখা থাকে।</li>
                         <li>ভালো ক্রেডিট স্কোর (750+) থাকলে সাধারণত সবচেয়ে কম হার মেলে।</li>
                     </ul>
                     <h2>গাড়ির ঋণে কর</h2>
                     <p>চাকরিজীবীরা ব্যক্তিগত গাড়ির ঋণে কোনো করছাড় পান না। ব্যবসা বা পেশার কাজে গাড়ি ব্যবহার করলে সুদ আর অবচয়
                         ব্যবসার খরচ হিসেবে দেখানো যায়।</p>
                     <h2>এই ক্যালকুলেটরগুলোও কাজে লাগবে</h2>
-                    <p>{rel(lang, [('personal-loan-emi-calculator', 'পার্সোনাল লোন EMI'), ('home-loan-emi-calculator', 'হোম লোন EMI'), ('salary-calculator', 'হাতে-পাওয়া বেতন')])}</p>
+                    <p>{rel(lang, [('personal-loan-emi-calculator', 'পার্সোনাল লোন EMI'), ('home-loan-emi-calculator', 'হোম লোন EMI'), ('emi-calculator-online', 'EMI ক্যালকুলেটর'), ('salary-calculator', 'হাতে-পাওয়া বেতন')])}</p>
 ''',
     }[lang]
     faqs = {
         'en': [(f'What is the EMI on an ₹8 lakh car loan for 5 years?', f'At 9% a year the EMI is about {ex["e"]} and total interest about {ex["it"]}. Each 1% change in the rate moves the EMI by roughly ₹390.'),
                ('How much down payment should I make on a car?', 'At least 20% of the on-road price is a good rule. It lowers the EMI and interest and keeps the loan below what the car is worth as it loses value.'),
-               ('Can I prepay a car loan?', 'Usually yes, often after 6–12 EMIs. Fixed-rate car loans commonly charge 2–5% of the outstanding amount for foreclosure; check your loan agreement.'),
+               ('Can I prepay a car loan?', 'Usually yes, often after 6–12 EMIs. Fixed-rate car loans commonly charge a percentage of the outstanding amount for foreclosure; check your loan agreement.'),
                ('Is a 7-year car loan a good idea?', f'It lowers the EMI but costs much more interest: on ₹8 lakh at 9%, about {ex["d"]} more than a 5-year loan, and you may owe more than the car is worth for years.')],
         'hi': [('₹8 लाख के कार लोन की 5 साल की EMI कितनी होगी?', f'9% सालाना पर EMI लगभग {ex["e"]} और कुल ब्याज लगभग {ex["it"]}। दर में 1% के बदलाव से EMI लगभग ₹390 बदलती है।'),
                ('कार पर कितना डाउन पेमेंट करना चाहिए?', 'ऑन-रोड क़ीमत का कम से कम 20% अच्छा नियम है। इससे EMI और ब्याज कम होते हैं और लोन कार की घटती क़ीमत से ऊपर नहीं जाता।'),
-               ('क्या कार लोन पहले चुका सकते हैं?', 'आम तौर पर हाँ, अक्सर 6–12 EMI के बाद। फ़िक्स्ड रेट कार लोन पर बचे लोन का 2–5% फ़ोरक्लोज़र चार्ज लग सकता है; अपना लोन एग्रीमेंट देखें।'),
+               ('क्या कार लोन पहले चुका सकते हैं?', 'आम तौर पर हाँ, अक्सर 6–12 EMI के बाद। फ़िक्स्ड रेट कार लोन पर बचे लोन के कुछ प्रतिशत का फ़ोरक्लोज़र चार्ज लग सकता है; अपना लोन एग्रीमेंट देखें।'),
                ('क्या 7 साल का कार लोन ठीक है?', f'EMI घटती है पर ब्याज बहुत बढ़ता है: ₹8 लाख पर 9% में 5 साल के लोन से लगभग {ex["d"]} ज़्यादा।')],
         'bn': [('₹8 লাখের গাড়ির ঋণে 5 বছরের EMI কত?', f'বছরে 9% হারে EMI প্রায় {ex["e"]} আর মোট সুদ প্রায় {ex["it"]}। হার 1% বদলালে EMI প্রায় ₹390 বদলায়।'),
                ('গাড়িতে কত ডাউন পেমেন্ট দেওয়া উচিত?', 'অন-রোড দামের অন্তত 20% ভালো নিয়ম। এতে EMI আর সুদ কমে, আর ঋণ গাড়ির কমতে-থাকা দামের ওপরে যায় না।'),
-               ('গাড়ির ঋণ কি আগে শোধ করা যায়?', 'সাধারণত হ্যাঁ, প্রায়ই 6–12টা EMI-র পরে। ফিক্সড রেটের ঋণে বাকি টাকার 2–5% ফোরক্লোজার চার্জ লাগতে পারে; ঋণের চুক্তি দেখুন।'),
+               ('গাড়ির ঋণ কি আগে শোধ করা যায়?', 'সাধারণত হ্যাঁ, প্রায়ই 6–12টা EMI-র পরে। ফিক্সড রেটের ঋণে বাকি টাকার কিছু শতাংশ ফোরক্লোজার চার্জ লাগতে পারে; ঋণের চুক্তি দেখুন।'),
                ('7 বছরের গাড়ির ঋণ কি ভালো?', f'EMI কমে কিন্তু সুদ অনেক বাড়ে: ₹8 লাখে 9%-এ 5 বছরের তুলনায় প্রায় {ex["d"]} বেশি।')],
     }[lang]
-    return dict(lang=lang, alternates=ALL, slug='car-loan-emi-calculator', image='https://nivesguru.in/res/meta/car-loan-emi-calculator.png',
+    if lang != 'en':
+        content = H.insert(content, lang, H.car_block(lang))
+        content = H.replace(content, L(lang, '', 'कारोबारी ख़र्च में दिखा सकते हैं।</p>', 'ব্যবসার খরচ হিসেবে দেখানো যায়।</p>'),
+                            L(lang, '', 'कारोबारी ख़र्च में दिखा सकते हैं।', 'ব্যবসার খরচ হিসেবে দেখানো যায়।') + H.car_tax(lang) + '</p>')
+        faqs = faqs + H.car_faq(lang)
+    return dict(lang=lang, alternates=ALL, published=H.PUBLISHED, slug='car-loan-emi-calculator', image='https://nivesguru.in/res/meta/car-loan-emi-calculator.png',
                 title=L(lang, 'Car Loan EMI Calculator 2026: EMI, Interest & Total Cost | Nivesguru', 'कार लोन EMI कैलकुलेटर 2026: EMI, ब्याज और कुल लागत | Nivesguru', 'গাড়ির ঋণ EMI ক্যালকুলেটর 2026: EMI, সুদ আর মোট খরচ | Nivesguru'),
                 description=L(lang, 'Car loan EMI calculator with down payment, processing fee and a year-by-year schedule. See how tenure and rate change your EMI and total interest.',
                               'डाउन पेमेंट, प्रोसेसिंग फ़ीस और साल-दर-साल हिसाब के साथ कार लोन EMI कैलकुलेटर। देखें अवधि और दर से EMI और कुल ब्याज कैसे बदलते हैं।',
@@ -202,7 +211,7 @@ def personal_page(lang):
                     <ul>
                         <li><b>Keep all EMIs under about 40% of take-home pay.</b> Lenders check this, and it keeps the budget safe.</li>
                         <li><b>Compare the APR</b>, not just the headline rate. A low rate with a high fee can cost more.</li>
-                        <li><b>Check foreclosure terms.</b> Many lenders allow prepayment after 6–12 EMIs with a 2–5% charge.</li>
+                        <li><b>Check foreclosure terms.</b> Many lenders allow prepayment after 6–12 EMIs with a charge set in the loan agreement.</li>
                         <li><b>Look at cheaper options first:</b> a loan against FD, gold, PPF or mutual funds, or a top-up on a home loan
                             usually costs less.</li>
                         <li>Avoid unregistered instant-loan apps; borrow only from RBI-regulated banks and NBFCs.</li>
@@ -214,54 +223,54 @@ def personal_page(lang):
                     <p>{rel(lang, [('car-loan-emi-calculator', 'Car loan EMI'), ('home-loan-emi-calculator', 'Home loan EMI'), ('emi-calculator-online', 'EMI calculator'), ('salary-calculator', 'In-hand salary')])}</p>
 ''',
         'hi': f'''                    <h2>पर्सनल लोन की EMI कैसे निकलती है</h2>
-                    <p>पर्सनल लोन बिना गारंटी का होता है, इसलिए दर होम या कार लोन से ज़्यादा होती है: अच्छे क्रेडिट स्कोर वाले
-                        नौकरीपेशा लोगों के लिए आम तौर पर 10–16% सालाना, बाक़ी के लिए ज़्यादा। प्रोसेसिंग फ़ीस (आम तौर पर 1–3%, ऊपर से
-                        18% GST) मिलने वाली रकम से कट जाती है।</p>
+                    <p>{H.PL_BODY_FIX['hi']}</p>
                     <p><b>उदाहरण:</b> ₹5 लाख 12% पर 3 साल: EMI लगभग <b>{ex['e']}</b>, ब्याज लगभग {ex['it']}, फ़ीस लगभग {ex['fee']}।
                         कुल लागत लगभग {ex['tot']}। 5 साल पर EMI {ex['e5']} रह जाती है पर ब्याज {ex['it5']} हो जाता है।</p>
                     <h2>पर्सनल लोन लेने से पहले</h2>
                     <ul>
                         <li><b>सारी EMI मिलाकर हाथ में आने वाली सैलरी के लगभग 40% से कम रखें।</b></li>
                         <li><b>सिर्फ़ ब्याज दर नहीं, पूरी लागत (APR) देखें।</b> कम दर और ज़्यादा फ़ीस महँगी पड़ सकती है।</li>
-                        <li><b>फ़ोरक्लोज़र की शर्तें देखें।</b> कई लोन 6–12 EMI के बाद 2–5% चार्ज पर बंद हो सकते हैं।</li>
+                        <li><b>फ़ोरक्लोज़र की शर्तें देखें।</b> कई लोन 6–12 EMI के बाद एग्रीमेंट में लिखे चार्ज पर बंद हो सकते हैं।</li>
                         <li><b>पहले सस्ते विकल्प देखें:</b> FD, सोने, PPF या म्यूचुअल फ़ंड पर लोन, या होम लोन टॉप-अप आम तौर पर सस्ते पड़ते हैं।</li>
                         <li>बिना रजिस्ट्रेशन वाले इंस्टेंट लोन ऐप से बचें; सिर्फ़ RBI से नियंत्रित बैंक और NBFC से उधार लें।</li>
                     </ul>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
-                    <p>{rel(lang, [('car-loan-emi-calculator', 'कार लोन EMI'), ('home-loan-emi-calculator', 'होम लोन EMI'), ('salary-calculator', 'इन-हैंड सैलरी')])}</p>
+                    <p>{rel(lang, [('car-loan-emi-calculator', 'कार लोन EMI'), ('home-loan-emi-calculator', 'होम लोन EMI'), ('emi-calculator-online', 'EMI कैलकुलेटर'), ('salary-calculator', 'इन-हैंड सैलरी')])}</p>
 ''',
         'bn': f'''                    <h2>পার্সোনাল লোনের EMI কীভাবে হিসাব হয়</h2>
-                    <p>পার্সোনাল লোনে জামানত লাগে না, তাই হার হোম বা গাড়ির ঋণের চেয়ে বেশি: ভালো ক্রেডিট স্কোরের চাকরিজীবীদের জন্য
-                        সাধারণত বছরে 10–16%, অন্যদের আরও বেশি। প্রসেসিং ফি (সাধারণত 1–3%, সঙ্গে 18% GST) হাতে পাওয়া টাকা থেকে কাটে।</p>
+                    <p>{H.PL_BODY_FIX['bn']}</p>
                     <p><b>উদাহরণ:</b> ₹5 লাখ 12%-এ 3 বছর: EMI প্রায় <b>{ex['e']}</b>, সুদ প্রায় {ex['it']}, ফি প্রায় {ex['fee']}।
                         মোট খরচ প্রায় {ex['tot']}। 5 বছরে EMI কমে {ex['e5']} কিন্তু সুদ বেড়ে {ex['it5']}।</p>
                     <h2>পার্সোনাল লোন নেওয়ার আগে</h2>
                     <ul>
                         <li><b>সব EMI মিলিয়ে হাতে-পাওয়া বেতনের প্রায় 40%-এর কম রাখুন।</b></li>
                         <li><b>শুধু সুদের হার নয়, পুরো খরচ (APR) দেখুন।</b> কম হার কিন্তু বেশি ফি হলে খরচ বেশি পড়তে পারে।</li>
-                        <li><b>ফোরক্লোজারের শর্ত দেখুন।</b> অনেক ঋণ 6–12টা EMI-র পরে 2–5% চার্জে বন্ধ করা যায়।</li>
+                        <li><b>ফোরক্লোজারের শর্ত দেখুন।</b> অনেক ঋণ 6–12টা EMI-র পরে চুক্তিতে লেখা চার্জে বন্ধ করা যায়।</li>
                         <li><b>আগে সস্তা বিকল্প দেখুন:</b> FD, সোনা, PPF বা মিউচুয়াল ফান্ডের ওপর ঋণ, বা হোম লোন টপ-আপ সাধারণত সস্তা।</li>
                         <li>রেজিস্ট্রেশন-হীন ইনস্ট্যান্ট লোন অ্যাপ এড়িয়ে চলুন; শুধু RBI-নিয়ন্ত্রিত ব্যাংক আর NBFC থেকে ধার নিন।</li>
                     </ul>
                     <h2>এই ক্যালকুলেটরগুলোও কাজে লাগবে</h2>
-                    <p>{rel(lang, [('car-loan-emi-calculator', 'কার লোন EMI'), ('home-loan-emi-calculator', 'হোম লোন EMI'), ('salary-calculator', 'হাতে-পাওয়া বেতন')])}</p>
+                    <p>{rel(lang, [('car-loan-emi-calculator', 'কার লোন EMI'), ('home-loan-emi-calculator', 'হোম লোন EMI'), ('emi-calculator-online', 'EMI ক্যালকুলেটর'), ('salary-calculator', 'হাতে-পাওয়া বেতন')])}</p>
 ''',
     }[lang]
     faqs = {
         'en': [('What is the EMI on a ₹5 lakh personal loan for 3 years?', f'At 12% a year the EMI is about {ex["e"]} and total interest about {ex["it"]}. Over 5 years the EMI is about {ex["e5"]}.'),
                ('How is my personal loan interest rate decided?', 'The lender sets it from your credit score, income, employer and existing loans, so rates differ a lot between borrowers and lenders. Get quotes from a few RBI-regulated lenders and compare the APR (rate plus fees), not the headline rate.'),
                ('Is the processing fee included in the EMI?', 'No. It is usually deducted from the loan amount when it is paid out, and 18% GST is charged on it. This calculator adds it to the total cost.'),
-               ('Can I close a personal loan early?', 'Most lenders allow it after 6–12 EMIs; a foreclosure charge of 2–5% of the outstanding amount is common. Floating-rate loans to individuals cannot carry a foreclosure charge under RBI rules.')],
+               ('Can I close a personal loan early?', 'Most lenders allow it after 6–12 EMIs; a foreclosure charge (a percentage of the outstanding amount) is common on fixed-rate loans. Floating-rate loans to individuals cannot carry a foreclosure charge under RBI rules.')],
         'hi': [('₹5 लाख के पर्सनल लोन की 3 साल की EMI कितनी होगी?', f'12% सालाना पर EMI लगभग {ex["e"]} और कुल ब्याज लगभग {ex["it"]}। 5 साल पर EMI लगभग {ex["e5"]}।'),
-               ('2026 में पर्सनल लोन की अच्छी ब्याज दर क्या है?', '750 से ऊपर क्रेडिट स्कोर वाले नौकरीपेशा लोगों को बैंक आम तौर पर लगभग 10–14% सालाना देते हैं। दर आपकी आमदनी, कंपनी और क्रेडिट इतिहास पर निर्भर है।'),
+               H.PL_RATE_FAQ['hi'],
                ('क्या प्रोसेसिंग फ़ीस EMI में शामिल होती है?', 'नहीं। यह आम तौर पर लोन देते समय रकम से काट ली जाती है, और इस पर 18% GST लगता है। यह कैलकुलेटर इसे कुल लागत में जोड़ता है।'),
-               ('क्या पर्सनल लोन जल्दी बंद कर सकते हैं?', 'ज़्यादातर लोन 6–12 EMI के बाद बंद हो सकते हैं; बचे लोन का 2–5% चार्ज आम है। RBI नियमों में व्यक्तियों के फ़्लोटिंग रेट लोन पर फ़ोरक्लोज़र चार्ज नहीं लग सकता।')],
+               ('क्या पर्सनल लोन जल्दी बंद कर सकते हैं?', 'ज़्यादातर लोन 6–12 EMI के बाद बंद हो सकते हैं; फ़िक्स्ड रेट लोन पर बचे लोन के कुछ प्रतिशत का चार्ज आम है। RBI नियमों में व्यक्तियों के फ़्लोटिंग रेट लोन पर फ़ोरक्लोज़र चार्ज नहीं लग सकता।')],
         'bn': [('₹5 লাখের পার্সোনাল লোনে 3 বছরের EMI কত?', f'বছরে 12% হারে EMI প্রায় {ex["e"]} আর মোট সুদ প্রায় {ex["it"]}। 5 বছরে EMI প্রায় {ex["e5"]}।'),
-               ('2026-এ পার্সোনাল লোনের ভালো সুদের হার কত?', '750-এর বেশি ক্রেডিট স্কোরের চাকরিজীবীদের ব্যাংক সাধারণত বছরে প্রায় 10–14% দেয়। হার আপনার আয়, প্রতিষ্ঠান আর ক্রেডিট ইতিহাসের ওপর নির্ভর করে।'),
+               H.PL_RATE_FAQ['bn'],
                ('প্রসেসিং ফি কি EMI-তে ধরা থাকে?', 'না। সাধারণত ঋণ দেওয়ার সময় টাকা থেকে কেটে নেওয়া হয়, আর তার ওপর 18% GST লাগে। এই ক্যালকুলেটর সেটা মোট খরচে যোগ করে।'),
-               ('পার্সোনাল লোন কি আগে বন্ধ করা যায়?', 'বেশিরভাগ ঋণ 6–12টা EMI-র পরে বন্ধ করা যায়; বাকি টাকার 2–5% চার্জ সাধারণ। RBI-র নিয়মে ব্যক্তিদের ফ্লোটিং রেটের ঋণে ফোরক্লোজার চার্জ লাগানো যায় না।')],
+               ('পার্সোনাল লোন কি আগে বন্ধ করা যায়?', 'বেশিরভাগ ঋণ 6–12টা EMI-র পরে বন্ধ করা যায়; ফিক্সড রেটের ঋণে বাকি টাকার কিছু শতাংশ চার্জ সাধারণ। RBI-র নিয়মে ব্যক্তিদের ফ্লোটিং রেটের ঋণে ফোরক্লোজার চার্জ লাগানো যায় না।')],
     }[lang]
-    return dict(lang=lang, alternates=ALL, slug='personal-loan-emi-calculator', image='https://nivesguru.in/res/meta/personal-loan-emi-calculator.png',
+    if lang != 'en':
+        content = H.insert(content, lang, H.pl_block(lang))
+        faqs = faqs + H.pl_faq(lang)
+    return dict(lang=lang, alternates=ALL, published=H.PUBLISHED, slug='personal-loan-emi-calculator', image='https://nivesguru.in/res/meta/personal-loan-emi-calculator.png',
                 title=L(lang, 'Personal Loan EMI Calculator 2026: EMI, Interest & Fees | Nivesguru', 'पर्सनल लोन EMI कैलकुलेटर 2026: EMI, ब्याज और फ़ीस | Nivesguru', 'পার্সোনাল লোন EMI ক্যালকুলেটর 2026: EMI, সুদ আর ফি | Nivesguru'),
                 description=L(lang, 'Personal loan EMI calculator with processing fee and GST, total cost and a year-by-year schedule. Compare tenures and rates before you borrow.',
                               'प्रोसेसिंग फ़ीस और GST, कुल लागत और साल-दर-साल हिसाब के साथ पर्सनल लोन EMI कैलकुलेटर। उधार लेने से पहले अवधि और दरों की तुलना करें।',
@@ -394,7 +403,10 @@ def da_page(lang):
                ('অষ্টম বেতন কমিশনের পরে কি DA শূন্য হয়ে যাবে?', 'হ্যাঁ। নতুন বেতনক্রম শুরু হলে জমা DA ফিটমেন্ট ফ্যাক্টরের মাধ্যমে নতুন বেসিকে মিশে যায় আর DA 0% থেকে আবার শুরু হয়।'),
                ('DA-তে কি কর লাগে?', 'হ্যাঁ, DA বেতনের অংশ, দুই কর ব্যবস্থাতেই পুরোপুরি করযোগ্য।')],
     }[lang]
-    return dict(lang=lang, alternates=ALL, slug='da-calculator', image='https://nivesguru.in/res/meta/da-calculator.png',
+    if lang != 'en':
+        content = H.insert(content, lang, H.da_block(lang))
+        faqs = faqs + H.da_faq(lang)
+    return dict(lang=lang, alternates=ALL, published=H.PUBLISHED, slug='da-calculator', image='https://nivesguru.in/res/meta/da-calculator.png',
                 title=L(lang, f'DA Calculator 2026: {DA_NOW}% DA, Arrears & 8th Pay Commission Salary | Nivesguru', f'DA कैलकुलेटर 2026: {DA_NOW}% DA, एरियर और 8वें वेतन आयोग की सैलरी | Nivesguru', f'DA ক্যালকুলেটর 2026: {DA_NOW}% DA, এরিয়ার আর অষ্টম বেতন কমিশনের বেতন | Nivesguru'),
                 description=L(lang, f'Calculate dearness allowance at {DA_NOW}% (from July 2026), the monthly increase and arrears, HRA, and an 8th Pay Commission salary estimate for any fitment factor.',
                               f'{DA_NOW}% (जुलाई 2026 से) पर महँगाई भत्ता, हर महीने की बढ़त और एरियर, HRA, और किसी भी फ़िटमेंट फ़ैक्टर पर 8वें वेतन आयोग की सैलरी का अनुमान निकालें।',
@@ -485,7 +497,7 @@ def leave_page(lang):
                         सीमाएँ {ex['got']}, ₹25 लाख, {ex['ten']} (10 महीने) और {ex['got']} (छुट्टी का मूल्य), इसलिए {ex['exm']} टैक्स-फ़्री और
                         {ex['tax']} टैक्सेबल सैलरी में जुड़ता है।</p>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
-                    <p>{rel(lang, [('gratuity-calculator', 'ग्रेच्युटी'), ('da-calculator', 'DA कैलकुलेटर'), ('income-tax-calculator', 'इनकम टैक्स'), ('salary-calculator', 'इन-हैंड सैलरी')])}</p>
+                    <p>{rel(lang, [('gratuity-calculator', 'ग्रेच्युटी'), ('da-calculator', 'DA कैलकुलेटर'), ('income-tax-calculator', 'इनकम टैक्स'), ('salary-calculator', 'इन-हैंड सैलरी'), ('retirement-calculator', 'रिटायरमेंट')])}</p>
 ''',
         'bn': f'''                    <h2>লিভ এনক্যাশমেন্ট কীভাবে হিসাব হয়</h2>
                     <p>বেশিরভাগ নিয়োগকর্তা না-নেওয়া অর্জিত ছুটির টাকা দেন <b>প্রতি দিনে বেসিক + DA ÷ 30</b> হারে (কেউ কেউ 26 কর্মদিবস ধরে;
@@ -504,7 +516,7 @@ def leave_page(lang):
                         {ex['got']}, ₹25 লাখ, {ex['ten']} (10 মাস) আর {ex['got']} (ছুটির মূল্য), তাই {ex['exm']} করমুক্ত আর {ex['tax']}
                         করযোগ্য বেতনে যোগ হয়।</p>
                     <h2>এই ক্যালকুলেটরগুলোও কাজে লাগবে</h2>
-                    <p>{rel(lang, [('gratuity-calculator', 'গ্র্যাচুইটি'), ('da-calculator', 'DA ক্যালকুলেটর'), ('income-tax-calculator', 'আয়কর'), ('salary-calculator', 'হাতে-পাওয়া বেতন')])}</p>
+                    <p>{rel(lang, [('gratuity-calculator', 'গ্র্যাচুইটি'), ('da-calculator', 'DA ক্যালকুলেটর'), ('income-tax-calculator', 'আয়কর'), ('salary-calculator', 'হাতে-পাওয়া বেতন'), ('retirement-calculator', 'অবসর')])}</p>
 ''',
     }[lang]
     faqs = {
@@ -521,7 +533,10 @@ def leave_page(lang):
                ('লিভ এনক্যাশমেন্ট কীভাবে হিসাব হয়?', 'সাধারণত (বেসিক + DA) ÷ 30 × ছুটির দিন। কিছু প্রতিষ্ঠান 26 দিয়ে ভাগ করে। আপনার ছুটির নিয়ম দেখুন।'),
                ('₹25 লাখের সীমা কি প্রতি নিয়োগকর্তার জন্য আলাদা?', 'না। সারা চাকরিজীবনে সব নিয়োগকর্তা মিলিয়ে মোট ছাড়।')],
     }[lang]
-    return dict(lang=lang, alternates=ALL, slug='leave-encashment-calculator', image='https://nivesguru.in/res/meta/leave-encashment-calculator.png',
+    if lang != 'en':
+        content = H.insert(content, lang, H.le_block(lang))
+        faqs = faqs + H.le_faq(lang)
+    return dict(lang=lang, alternates=ALL, published=H.PUBLISHED, slug='leave-encashment-calculator', image='https://nivesguru.in/res/meta/leave-encashment-calculator.png',
                 title=L(lang, 'Leave Encashment Calculator 2026: Amount & Tax Exemption (₹25 Lakh) | Nivesguru', 'लीव एनकैशमेंट कैलकुलेटर 2026: रकम और टैक्स छूट (₹25 लाख) | Nivesguru', 'লিভ এনক্যাশমেন্ট ক্যালকুলেটর 2026: টাকা আর করছাড় (₹25 লাখ) | Nivesguru'),
                 description=L(lang, 'Calculate leave encashment and how much is tax-free: full exemption for government staff, ₹25 lakh limit and the four-part rule for private employees.',
                               'लीव एनकैशमेंट और उसमें कितना टैक्स-फ़्री है, निकालें: सरकारी कर्मचारियों को पूरी छूट, प्राइवेट कर्मचारियों के लिए ₹25 लाख सीमा और चार शर्तों वाला नियम।',
@@ -537,6 +552,7 @@ def leave_page(lang):
 PAGES = [car_page, personal_page, da_page, leave_page]
 
 if __name__ == '__main__':
+    langs = sys.argv[1:] or ALL          # build_taxseason.sh builds en and hi/bn separately (different NG_DATE)
     for fn in PAGES:
-        for lang in ALL:
+        for lang in langs:
             p = fn(lang); page(p); print('built', lang, p['slug'])
