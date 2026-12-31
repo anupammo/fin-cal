@@ -85,7 +85,8 @@ async function head(url, opts) {
       const inp = [...document.querySelectorAll('input[type=number], input[type=range]')].find(e => e.offsetParent);
       if (!inp) return 'no input';
       const main = document.querySelector('main') || document.body, before = main.innerText;
-      const v = Number(inp.value || 0); inp.value = String(v ? Math.round(v * 1.25) : 50000);
+      const v = Number(inp.value || 0), mx = inp.max === '' ? Infinity : Number(inp.max);
+      inp.value = String(!v ? 50000 : v * 1.25 > mx ? Math.round(v * 0.8) : Math.round(v * 1.25));   // step down when already at the maximum
       inp.dispatchEvent(new Event('input', { bubbles: true })); inp.dispatchEvent(new Event('change', { bubbles: true }));
       await new Promise(r => setTimeout(r, 300));
       if (main.innerText === before) {          // calculators with a Calculate button

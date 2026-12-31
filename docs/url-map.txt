@@ -185,6 +185,8 @@
 /ubi-sb-calculator
 /vat-calculator
 /xirr-calculator
+/hi/xirr-calculator
+/bn/xirr-calculator
 /goal-sip-calculator
 /hi/goal-sip-calculator
 /bn/goal-sip-calculator

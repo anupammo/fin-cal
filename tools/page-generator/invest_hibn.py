@@ -95,7 +95,7 @@ def a(key, text, lang):
     return f'<a href="/{lang}/{SLUG.get(key) or REG[key][0]}">{text}</a>'
 
 
-XIRR_EN = '/xirr-calculator'     # no Hindi/Bengali XIRR page yet: link the English one and say so
+XIRR_EN = '/xirr-calculator'     # English page; hi/bn pages now link /hi/ and /bn/xirr-calculator
 
 
 def related(me, lang, extra=()):

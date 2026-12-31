@@ -130,6 +130,7 @@
                                     <li><a class="dropdown-item" href="retirement-calculator">रिटायरमेंट कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="step-up-sip-calculator">स्टेप-अप SIP कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="cagr-calculator">CAGR कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="xirr-calculator">XIRR कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -215,9 +216,9 @@
                         <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/hra-calculator">
                             <div class="card-body"><h2 class="h6 mb-1">HRA छूट कैलकुलेटर</h2><p class="small text-body-secondary mb-0">HRA छूट कैलकुलेटर हिंदी में: बेसिक सैलरी, HRA, किराया और शहर डालें — तीन नियमों से तुरंत देखें कितना HRA टैक्स-फ़्री है।</p></div></a></div>
                         <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/epf-calculator">
-                            <div class="card-body"><h2 class="h6 mb-1">EPF (PF) कैलकुलेटर</h2><p class="small text-body-secondary mb-0">EPF कैलकुलेटर हिंदी में: बेसिक सैलरी, उम्र और मौजूदा बैलेंस डालें — 8.25% ब्याज पर देखें रिटायरमेंट तक PF में कितना जमा होगा, आपका और कंपनी का हिस्सा, और साल-दर-साल…</p></div></a></div>
+                            <div class="card-body"><h2 class="h6 mb-1">EPF (PF) कैलकुलेटर</h2><p class="small text-body-secondary mb-0">EPF कैलकुलेटर हिंदी में: बेसिक सैलरी, उम्र और मौजूदा बैलेंस डालें — 8.25% ब्याज पर देखें रिटायरमेंट तक PF में कितना जमा होगा, आपका और कंपनी का हिस्सा, और साल-दर-साल बैलेंस।</p></div></a></div>
                         <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/gratuity-calculator">
-                            <div class="card-body"><h2 class="h6 mb-1">ग्रेच्युटी कैलकुलेटर</h2><p class="small text-body-secondary mb-0">ग्रेच्युटी कैलकुलेटर हिंदी में: आख़िरी बेसिक सैलरी और नौकरी के साल डालें — 15/26 फ़ॉर्मूले से तुरंत देखें कितनी ग्रेच्युटी मिलेगी, 5 साल का नियम और ₹20 लाख की…</p></div></a></div>
+                            <div class="card-body"><h2 class="h6 mb-1">ग्रेच्युटी कैलकुलेटर</h2><p class="small text-body-secondary mb-0">ग्रेच्युटी कैलकुलेटर हिंदी में: आख़िरी बेसिक सैलरी और नौकरी के साल डालें — 15/26 फ़ॉर्मूले से तुरंत देखें कितनी ग्रेच्युटी मिलेगी, 5 साल का नियम और ₹20 लाख की टैक्स-फ़्री सीमा।</p></div></a></div>
                         <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/leave-encashment-calculator">
                             <div class="card-body"><h2 class="h6 mb-1">लीव एनकैशमेंट कैलकुलेटर</h2><p class="small text-body-secondary mb-0">लीव एनकैशमेंट और उसमें कितना टैक्स-फ़्री है, निकालें: सरकारी कर्मचारियों को पूरी छूट, प्राइवेट कर्मचारियों के लिए ₹25 लाख सीमा और चार शर्तों वाला नियम।</p></div></a></div>
                         <div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/hi/income-tax-calculator">
@@ -229,7 +230,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-22">अपडेट: 22 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · FY 2026-27 के नियम और दरें
                             </div>
@@ -246,12 +247,43 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 col-lg-10">
+                    <h2 id="how-to-choose">सही सैलरी कैलकुलेटर कैसे चुनें</h2>
+                    <p>ऑफ़र लेटर में CTC लिखा होता है, पर बैंक खाते में इन-हैंड सैलरी आती है। दोनों के बीच का फ़र्क़ एम्प्लॉयर के ख़र्च, कटौतियों और टैक्स से बनता है, और नीचे का हर कैलकुलेटर इसका एक हिस्सा समझाता है।</p>
+                    <h3>मुझे कौन-सा कैलकुलेटर चाहिए?</h3>
+                    <ul>
+                        <li><b>मेरी CTC से हर महीने असल में कितना हाथ में आएगा?</b> <a href="/hi/salary-calculator">सैलरी कैलकुलेटर</a></li>
+                        <li><b>DA बढ़ने या एरियर से सैलरी कितनी बढ़ेगी?</b> <a href="/hi/da-calculator">DA कैलकुलेटर</a></li>
+                        <li><b>मेरे HRA का कितना हिस्सा टैक्स-फ़्री है?</b> <a href="/hi/hra-calculator">HRA कैलकुलेटर</a></li>
+                        <li><b>रिटायरमेंट तक मेरा PF बैलेंस कितना होगा?</b> <a href="/hi/epf-calculator">EPF कैलकुलेटर</a></li>
+                        <li><b>नौकरी छोड़ने पर कितनी ग्रेच्युटी मिलेगी?</b> <a href="/hi/gratuity-calculator">ग्रेच्युटी कैलकुलेटर</a></li>
+                        <li><b>बची छुट्टियों का कितना पैसा मिलेगा, और उस पर टैक्स लगेगा या नहीं?</b> <a href="/hi/leave-encashment-calculator">लीव एनकैशमेंट कैलकुलेटर</a></li>
+                        <li><b>मेरी सैलरी से कितना इनकम टैक्स कटेगा?</b> <a href="/hi/income-tax-calculator">इनकम टैक्स कैलकुलेटर</a></li>
+                    </ul>
+                    <div class="table-responsive">
+                        <table class="table table-sm align-middle">
+                            <caption class="small">आपकी CTC कहाँ जाती है</caption>
+                            <thead><tr><th scope="col">CTC का हिस्सा</th><th scope="col">हाथ में आता है?</th><th scope="col">कैलकुलेटर</th></tr></thead>
+                            <tbody>
+                            <tr><th scope="row">बेसिक, DA, HRA, बाक़ी भत्ते</th><td>हाँ, कटौतियों के बाद</td><td><a href="/hi/salary-calculator">सैलरी</a></td></tr>
+                            <tr><th scope="row">एम्प्लॉयर का EPF योगदान</th><td>नहीं, आपके PF खाते में जाता है</td><td><a href="/hi/epf-calculator">EPF</a></td></tr>
+                            <tr><th scope="row">ग्रेच्युटी का प्रावधान</th><td>नहीं, नौकरी छोड़ने पर मिलता है</td><td><a href="/hi/gratuity-calculator">ग्रेच्युटी</a></td></tr>
+                            <tr><th scope="row">इनकम टैक्स (TDS) और प्रोफ़ेशनल टैक्स</th><td>नहीं, हर महीने कटता है</td><td><a href="/hi/income-tax-calculator">इनकम टैक्स</a></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>बाक़ी ज़्यादातर चीज़ें बेसिक पे से तय होती हैं: DA बेसिक का प्रतिशत है, EPF बेसिक + DA पर बनता है, और ग्रेच्युटी व लीव एनकैशमेंट आख़िरी बेसिक + DA पर। इसलिए बेसिक बढ़ने से ये सब बढ़ते हैं।</p>
                     <h2>और श्रेणियाँ</h2>
                     <p><a href="/hi/tax-calculators">टैक्स कैलकुलेटर</a> · <a href="/hi/loan-emi-calculators">लोन और EMI कैलकुलेटर</a> · <a href="/hi/bank-deposit-calculators">बैंक FD, RD और बचत खाता कैलकुलेटर</a> · <a href="/hi/post-office-scheme-calculators">पोस्ट ऑफ़िस और छोटी बचत योजना कैलकुलेटर</a> · <a href="/hi/retirement-pension-calculators">रिटायरमेंट और पेंशन कैलकुलेटर</a> · <a href="/hi/sip-mutual-fund-calculators">SIP और म्यूचुअल फ़ंड कैलकुलेटर</a> · <a href="/hi/money-hub">फ़ैमिली मनी हब</a></p>
 
                     <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
                     <h3>क्या ये सैलरी और भत्ता कैलकुलेटर मुफ़्त हैं?</h3>
                     <p>हाँ। हर कैलकुलेटर मुफ़्त है, साइन-अप की ज़रूरत नहीं और आपके ब्राउज़र में ही चलता है; आप जो भरते हैं वह कहीं नहीं भेजा जाता।</p>
+                    <h3>मेरी इन-हैंड सैलरी CTC से इतनी कम क्यों है?</h3>
+                    <p>CTC में वे चीज़ें भी गिनी जाती हैं जो हर महीने हाथ में नहीं आतीं, जैसे एम्प्लॉयर का EPF हिस्सा और ग्रेच्युटी; और आपकी सैलरी से आपका EPF हिस्सा, प्रोफ़ेशनल टैक्स और TDS कटता है। <a href="/hi/salary-calculator">सैलरी कैलकुलेटर</a> हर लाइन अलग दिखाता है।</p>
+                    <h3>क्या नई टैक्स व्यवस्था में HRA क्लेम कर सकते हैं?</h3>
+                    <p>नहीं। HRA छूट सिर्फ़ पुरानी व्यवस्था में मिलती है, और वह भी तभी जब आप किराया देते हों। इससे फ़ैसला बदलता है या नहीं, यह <a href="/hi/old-vs-new-tax-regime-calculator">पुरानी बनाम नई कर व्यवस्था कैलकुलेटर</a> में देखें।</p>
+                    <h3>क्या ग्रेच्युटी हर महीने की सैलरी का हिस्सा है?</h3>
+                    <p>नहीं। यह एकमुश्त रकम है जो एम्प्लॉयर ज़रूरी सालों की सेवा के बाद नौकरी छोड़ने या रिटायर होने पर देता है। <a href="/hi/gratuity-calculator">ग्रेच्युटी कैलकुलेटर</a> इसे आपकी आख़िरी बेसिक और DA से निकालता है।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>

@@ -1,6 +1,7 @@
 """Category hub pages in English, Hindi and Bengali: one page per topic listing every calculator on it.
 Names come from each language's menu labels; the one-line summaries from each page's meta description.
-The six English topic hubs also get a 'How to choose' guide and three FAQs from hub_guides.py.
+The six topic hubs also get a 'How to choose' guide and three FAQs: English from hub_guides.py, Hindi and Bengali
+from hub_guides_hibn.py (which links only /hi/ or /bn/ pages that exist, so build new hi/bn pages first).
 This script writes the bare page; ./build_taxseason.sh runs it and then the theme/menu pipeline.
 
     cd tools/page-generator && NG_DATE=2026-12-22 python3 p_hubs.py
@@ -8,6 +9,7 @@ This script writes the bare page; ./build_taxseason.sh runs it and then the them
 import html, json, os, re
 from base import page, esc
 from hub_guides import GUIDES, guide_html, guide_faqs, set_modified
+import hub_guides_hibn
 
 REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
 ALL = ['en', 'hi', 'bn']
@@ -81,9 +83,25 @@ def summary(path):
     h = open(path, encoding='utf-8').read()
     m = re.search(r'name="description"\s+content="([^"]*)"', h)
     d = re.sub(r'\s+', ' ', html.unescape(m.group(1))).strip() if m else ''
-    parts = re.split(r'(?<=[.।])\s', d)
-    first = parts[0] if len(parts[0]) >= 40 or len(parts) == 1 else parts[0] + ' ' + parts[1]
-    return first if len(first) <= 170 else first[:165].rsplit(' ', 1)[0] + '…'
+    parts = re.split(r'(?<=[.।?!])\s', d)
+    first = parts[0]
+    if len(parts) > 1 and len(first) < 40:   # a very short first sentence takes the next one with it
+        first += ' ' + parts[1]
+    if len(first) > 190 and len(parts[0]) <= 190:
+        first = parts[0]
+    return first if len(first) <= 190 else clip(parts[0])
+
+
+CONJ = re.compile(r'(?:\s+(?:and|or|&|और|या|আর|বা|ও|एवं|तथा))+$', re.I)
+
+
+def clip(t, lo=90, hi=170):
+    """Shorten one long sentence at the last clause boundary (', ', ' — ', ': ', '; ') between lo and hi characters,
+    drop a trailing 'and/or' word and end with '…'; if there is no boundary, cut at the last word before hi."""
+    cuts = [m.start() for m in re.finditer(r', | — | – |: |; ', t[:hi]) if m.start() >= lo]
+    head = t[:cuts[-1]] if cuts else t[:hi].rsplit(' ', 1)[0]
+    head = CONJ.sub('', head.rstrip(' ,;:—–-')).rstrip(' ,;:—–-')
+    return head + '…'
 
 
 def h1(path):
@@ -111,7 +129,10 @@ def hub_page(hub, lang, names):
                         <div class="row g-3 mb-4">
 {chr(10).join(cards)}
                         </div>'''
-    guide = guide_html(slug) if lang == 'en' and slug in GUIDES else ''
+    if slug not in GUIDES:
+        guide = ''
+    else:
+        guide = guide_html(slug) if lang == 'en' else hub_guides_hibn.guide_html(lang, slug)
     content = guide + f'''                    <h2>{L(lang, 'More calculator categories', 'और श्रेणियाँ', 'আরও বিভাগ')}</h2>
                     <p>{others} · <a href="{pre or '/'}money-hub">{L(lang, 'Family Money Hub', 'फ़ैमिली मनी हब', 'ফ্যামিলি মানি হাব')}</a></p>
 '''
@@ -120,7 +141,7 @@ def hub_page(hub, lang, names):
                'हाँ। हर कैलकुलेटर मुफ़्त है, साइन-अप की ज़रूरत नहीं और आपके ब्राउज़र में ही चलता है; आप जो भरते हैं वह कहीं नहीं भेजा जाता।',
                'হ্যাঁ। প্রতিটা ক্যালকুলেটর বিনামূল্যে, সাইন-আপ লাগে না আর আপনার ব্রাউজারেই চলে; আপনি যা লেখেন তা কোথাও পাঠানো হয় না।'))]
     if guide:
-        faqs += guide_faqs(slug)
+        faqs += guide_faqs(slug) if lang == 'en' else hub_guides_hibn.guide_faqs(lang, slug)
     p = dict(lang=lang, alternates=ALL, slug=slug, image=SITE + 'res/meta/' + slug + '.png',
              title=L(lang, f'{t}: {len(listed)} Free Calculators (2026) | Nivesguru', f'{t}: {len(listed)} मुफ़्त कैलकुलेटर (2026) | Nivesguru', f'{t}: {len(listed)}টি বিনামূল্যের ক্যালকুলেটর (2026) | Nivesguru'),
              description=intro[ALL.index(lang)], app_name=t, h1=t, crumb=t,
@@ -153,6 +174,9 @@ if __name__ == '__main__':
             p, listed = hub_page(hub, lang, names)
             page(p)
             fix_schema(lang, hub[0], p['h1'], listed)
-            if lang == 'en' and hub[0] in GUIDES:
-                set_modified(os.path.join(REPO, hub[0] + '.html'))
+            if hub[0] in GUIDES:
+                if lang == 'en':
+                    set_modified(os.path.join(REPO, hub[0] + '.html'))
+                else:
+                    hub_guides_hibn.set_modified(os.path.join(REPO, lang, hub[0] + '.html'), lang)
             print('built', lang, hub[0], len(listed))

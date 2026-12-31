@@ -155,6 +155,7 @@ faqs = [
 ]
 
 PAGE = dict(
+    alternates=['en', 'hi', 'bn'],  # hi/bn pages: p_xirr_lang.py
     slug='xirr-calculator',
     title='XIRR Calculator: SIP & Mutual Fund Returns Online | Nivesguru',
     description='Free XIRR calculator for SIPs, lump sums and withdrawals on different dates. Auto-fill SIP cash flows and get your true annualised mutual fund return.',

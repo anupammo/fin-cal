@@ -113,7 +113,7 @@
     "https://nivesguru.in/res/meta/retirement-pension-calculators.png"
   ],
   "datePublished": "2026-12-22T10:00:00+05:30",
-  "dateModified": "2026-12-22T10:00:00+05:30",
+  "dateModified": "2026-12-31T10:00:00+05:30",
   "author": {
     "@type": "Person",
     "name": "অনুপম মণ্ডল",
@@ -161,6 +161,30 @@
         "@type": "Answer",
         "text": "হ্যাঁ। প্রতিটা ক্যালকুলেটর বিনামূল্যে, সাইন-আপ লাগে না আর আপনার ব্রাউজারেই চলে; আপনি যা লেখেন তা কোথাও পাঠানো হয় না।"
       }
+    },
+    {
+      "@type": "Question",
+      "name": "অবসরের জন্য কত টাকা লাগবে?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "এটা নির্ভর করে আপনার খরচ, মূল্যবৃদ্ধি, কোন বয়সে কাজ থামাবেন আর টাকা কত বছর চলতে হবে তার ওপর। অবসর পরিকল্পনা ক্যালকুলেটর দরকারি তহবিল আর সেখানে পৌঁছতে মাসে কত জমাতে হবে তা হিসেব করে।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "অটল পেনশন যোজনা আর NPS কি একই?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "না। APY-তে যোগ দেওয়ার সময় বেছে নেওয়া নির্দিষ্ট মাসিক পেনশনের প্রতিশ্রুতি থাকে, আর এটা অসংগঠিত ক্ষেত্রের সেই কর্মীদের জন্য যাঁরা আয়কর দেন না; NPS-এর রিটার্ন বাজারের ওপর নির্ভর করে। আপনার বয়সে কত অবদান লাগবে, দেখুন APY ক্যালকুলেটরে।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "SCSS আর NPS দুটোতেই কি বিনিয়োগ করা যায়?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "হ্যাঁ, দুটো আলাদা প্রকল্প। NPS চাকরির সময় তহবিল গড়ে; SCSS সেই প্রবীণ নাগরিকদের জন্য, যাঁরা অবসরের পর নিরাপদ, নিয়মিত আয় চান। SCSS-এর এখনকার আয় দেখুন SCSS ক্যালকুলেটরে।"
+      }
     }
   ]
 }
@@ -186,7 +210,7 @@
     <meta name="twitter:title" content="অবসর আর পেনশন ক্যালকুলেটর: 9টি বিনামূল্যের ক্যালকুলেটর (2026) | Nivesguru">
     <meta name="twitter:description" content="অবসরের তহবিল আর পেনশনের পরিকল্পনা: NPS, EPF, PPF, অটল পেনশন যোজনা, SCSS আর গ্র্যাচুইটি।">
     <meta name="twitter:image" content="https://nivesguru.in/res/meta/retirement-pension-calculators.png">
-    <meta property="article:modified_time" content="2026-12-22T10:00:00+05:30">
+    <meta property="article:modified_time" content="2026-12-31T10:00:00+05:30">
     <meta name="msapplication-TileColor" content="#ffffff">
     <meta name="msapplication-TileImage" content="ms-icon-144x144.png">
     <meta name="theme-color" content="#ffffff">
@@ -407,6 +431,7 @@
                                     <li><a class="dropdown-item" href="retirement-calculator">অবসর পরিকল্পনা ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="step-up-sip-calculator">স্টেপ-আপ SIP ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="cagr-calculator">CAGR ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="xirr-calculator">XIRR ক্যালকুলেটর</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -508,7 +533,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-22">আপডেট: 22 ডিসেম্বর 2026</time> · লেখক: <a
+                                <time datetime="2026-12-31">আপডেট: 31 ডিসেম্বর 2026</time> · লেখক: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">অনুপম মণ্ডল</a>
                                 · FY 2026-27-এর নিয়ম আর হার
                             </div>
@@ -525,12 +550,43 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 col-lg-10">
+                    <h2 id="how-to-choose">ঠিক অবসর ক্যালকুলেটর কীভাবে বাছবেন</h2>
+                    <p>অবসরের পরিকল্পনার দুটো ভাগ: চাকরির সময় তহবিল গড়া, আর কাজ থামলে সেটাকে আয়ে বদলানো। আগে বড় অঙ্কটা ঠিক করুন, তারপর যে প্রকল্পগুলো তাতে যোগ হয় সেগুলো একে একে দেখুন।</p>
+                    <h3>আমার কোন ক্যালকুলেটর দরকার?</h3>
+                    <ul>
+                        <li><b>কত বড় তহবিল লাগবে, আর প্রতি মাসে কত জমাব?</b> <a href="/bn/retirement-calculator">অবসর পরিকল্পনা ক্যালকুলেটর</a></li>
+                        <li><b>NPS থেকে কত পেনশন আর এককালীন টাকা মিলতে পারে?</b> <a href="/bn/national-pension-system-nps-calculator">NPS ক্যালকুলেটর</a></li>
+                        <li><b>বাড়তি সঞ্চয় NPS, PPF না EPF-এ রাখব?</b> <a href="/bn/nps-vs-ppf-vs-epf-calculator">NPS বনাম PPF বনাম EPF ক্যালকুলেটর</a></li>
+                        <li><b>অবসরের সময় আমার PF ব্যালান্স কত হবে?</b> <a href="/bn/epf-calculator">EPF ক্যালকুলেটর</a></li>
+                        <li><b>অসংগঠিত ক্ষেত্রে কাজ করি; কত পেনশন পাকা করা যায়?</b> <a href="/bn/apy-calculator">অটল পেনশন যোজনা ক্যালকুলেটর</a></li>
+                        <li><b>অবসর নিয়েছি; SCSS থেকে প্রতি ত্রৈমাসিকে কত আয় হবে?</b> <a href="/bn/senior-citizens-savings-scheme-scss-calculator">SCSS ক্যালকুলেটর</a></li>
+                        <li><b>কত গ্র্যাচুইটি আর লিভ এনক্যাশমেন্ট পাব?</b> <a href="/bn/gratuity-calculator">গ্র্যাচুইটি</a> আর <a href="/bn/leave-encashment-calculator">লিভ এনক্যাশমেন্ট</a></li>
+                        <li><b>প্রতি মাসে তুললে তহবিল কতদিন চলবে?</b> <a href="/bn/swp-calculator-online">SWP ক্যালকুলেটর</a></li>
+                    </ul>
+                    <div class="table-responsive">
+                        <table class="table table-sm align-middle">
+                            <caption class="small">NPS, PPF আর EPF-এর তুলনা</caption>
+                            <thead><tr><th scope="col">প্রকল্প</th><th scope="col">রিটার্ন</th><th scope="col" class="d-none d-sm-table-cell">কারা যোগ দিতে পারেন</th><th scope="col">টাকা কখন মেলে</th></tr></thead>
+                            <tbody>
+                            <tr><th scope="row"><a href="/bn/national-pension-system-nps-calculator">NPS</a></th><td>বাজারের সঙ্গে যুক্ত</td><td class="d-none d-sm-table-cell">বেশিরভাগ ভারতীয় নাগরিক</td><td>বেশিরভাগটা 60 বছরে, কিছুটা পেনশন হিসেবে</td></tr>
+                            <tr><th scope="row"><a href="/bn/ppf-calculator">PPF</a></th><td>সরকার প্রতি ত্রৈমাসিকে ঠিক করে</td><td class="d-none d-sm-table-cell">যেকোনো বাসিন্দা ব্যক্তি</td><td>লম্বা লক-ইন, পরে আংশিক তোলা</td></tr>
+                            <tr><th scope="row"><a href="/bn/epf-calculator">EPF</a></th><td>প্রতি বছর ঘোষিত</td><td class="d-none d-sm-table-cell">বেতনভোগী কর্মী</td><td>অবসরে, কিছুটা আগেও তোলা যায়</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>অনেকেই একাধিক প্রকল্প রাখেন: চাকরির সূত্রে EPF, নিরাপদ করমুক্ত বৃদ্ধির জন্য PPF, আর বাজারের অংশের জন্য NPS। অবসরের পর SCSS আর তহবিল থেকে SWP সঞ্চয়কে মাসিক বা ত্রৈমাসিক আয়ে বদলে দিতে পারে।</p>
                     <h2>আরও বিভাগ</h2>
                     <p><a href="/bn/tax-calculators">কর ক্যালকুলেটর</a> · <a href="/bn/loan-emi-calculators">ঋণ আর EMI ক্যালকুলেটর</a> · <a href="/bn/bank-deposit-calculators">ব্যাংক FD, RD আর সেভিংস ক্যালকুলেটর</a> · <a href="/bn/post-office-scheme-calculators">পোস্ট অফিস আর ক্ষুদ্র সঞ্চয় ক্যালকুলেটর</a> · <a href="/bn/salary-calculators">বেতন আর ভাতা ক্যালকুলেটর</a> · <a href="/bn/sip-mutual-fund-calculators">SIP আর মিউচুয়াল ফান্ড ক্যালকুলেটর</a> · <a href="/bn/money-hub">ফ্যামিলি মানি হাব</a></p>
 
                     <h2 id="faq">সাধারণ প্রশ্নোত্তর</h2>
                     <h3>এই অবসর আর পেনশন ক্যালকুলেটর কি বিনামূল্যে?</h3>
                     <p>হ্যাঁ। প্রতিটা ক্যালকুলেটর বিনামূল্যে, সাইন-আপ লাগে না আর আপনার ব্রাউজারেই চলে; আপনি যা লেখেন তা কোথাও পাঠানো হয় না।</p>
+                    <h3>অবসরের জন্য কত টাকা লাগবে?</h3>
+                    <p>এটা নির্ভর করে আপনার খরচ, মূল্যবৃদ্ধি, কোন বয়সে কাজ থামাবেন আর টাকা কত বছর চলতে হবে তার ওপর। <a href="/bn/retirement-calculator">অবসর পরিকল্পনা ক্যালকুলেটর</a> দরকারি তহবিল আর সেখানে পৌঁছতে মাসে কত জমাতে হবে তা হিসেব করে।</p>
+                    <h3>অটল পেনশন যোজনা আর NPS কি একই?</h3>
+                    <p>না। APY-তে যোগ দেওয়ার সময় বেছে নেওয়া নির্দিষ্ট মাসিক পেনশনের প্রতিশ্রুতি থাকে, আর এটা অসংগঠিত ক্ষেত্রের সেই কর্মীদের জন্য যাঁরা আয়কর দেন না; NPS-এর রিটার্ন বাজারের ওপর নির্ভর করে। আপনার বয়সে কত অবদান লাগবে, দেখুন <a href="/bn/apy-calculator">APY ক্যালকুলেটরে</a>।</p>
+                    <h3>SCSS আর NPS দুটোতেই কি বিনিয়োগ করা যায়?</h3>
+                    <p>হ্যাঁ, দুটো আলাদা প্রকল্প। NPS চাকরির সময় তহবিল গড়ে; SCSS সেই প্রবীণ নাগরিকদের জন্য, যাঁরা অবসরের পর নিরাপদ, নিয়মিত আয় চান। SCSS-এর এখনকার আয় দেখুন <a href="/bn/senior-citizens-savings-scheme-scss-calculator">SCSS ক্যালকুলেটরে</a>।</p>
                     <p class="small text-muted mt-5">সতর্কতা: এখানে দেখানো ফল পরিকল্পনার জন্য আনুমানিক হিসাব। সুদের হার ও প্রকল্পের নিয়ম বদলায়; কোনো সিদ্ধান্ত নেওয়ার আগে পোস্ট অফিস, ব্যাংক বা যোগ্য পরামর্শদাতার কাছ থেকে মিলিয়ে নিন।</p>
                 </div>
             </div>

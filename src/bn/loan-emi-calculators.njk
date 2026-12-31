@@ -131,6 +131,7 @@
                                     <li><a class="dropdown-item" href="retirement-calculator">অবসর পরিকল্পনা ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="step-up-sip-calculator">স্টেপ-আপ SIP ক্যালকুলেটর</a></li>
                                     <li><a class="dropdown-item" href="cagr-calculator">CAGR ক্যালকুলেটর</a></li>
+                                    <li><a class="dropdown-item" href="xirr-calculator">XIRR ক্যালকুলেটর</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -226,7 +227,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-22">আপডেট: 22 ডিসেম্বর 2026</time> · লেখক: <a
+                                <time datetime="2026-12-31">আপডেট: 31 ডিসেম্বর 2026</time> · লেখক: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">অনুপম মণ্ডল</a>
                                 · FY 2026-27-এর নিয়ম আর হার
                             </div>
@@ -243,12 +244,41 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 col-lg-10">
+                    <h2 id="how-to-choose">ঠিক লোন ক্যালকুলেটর কীভাবে বাছবেন</h2>
+                    <p>এখানকার সব লোন ক্যালকুলেটর EMI-র একই সূত্র ব্যবহার করে; তফাত শুধু লোনের ধরন অনুযায়ী সাধারণ সুদের হার, মেয়াদ আর তার সঙ্গে জুড়ে থাকা অন্য বিষয়গুলোয়। আগে ঠিক করুন আপনি কোন প্রশ্নের উত্তর খুঁজছেন, তারপর নিচ থেকে ক্যালকুলেটর বাছুন।</p>
+                    <h3>আমার কোন ক্যালকুলেটর দরকার?</h3>
+                    <ul>
+                        <li><b>যেকোনো লোনের মাসিক EMI কত হবে?</b> <a href="/bn/emi-calculator-online">EMI ক্যালকুলেটর</a></li>
+                        <li><b>হোম লোনের EMI সাধ্যের মধ্যে কি না, আর আগাম শোধে কত বাঁচবে?</b> <a href="/bn/home-loan-emi-calculator">হোম লোন EMI ক্যালকুলেটর</a></li>
+                        <li><b>গাড়ির লোনে আসলে কত খরচ পড়বে?</b> <a href="/bn/car-loan-emi-calculator">কার লোন EMI ক্যালকুলেটর</a></li>
+                        <li><b>এই খরচের জন্য পার্সোনাল লোন নেওয়া কি ঠিক?</b> <a href="/bn/personal-loan-emi-calculator">পার্সোনাল লোন EMI ক্যালকুলেটর</a></li>
+                        <li><b>পরিবার বা বন্ধুদের মধ্যে EMI ছাড়া সোজা ধারে কত সুদ হবে?</b> <a href="/bn/simple-interest-calculator">সরল সুদ ক্যালকুলেটর</a></li>
+                        <li><b>ক্রেডিট কার্ড বা লোনের বাকি সুদ কত তাড়াতাড়ি বাড়ে?</b> <a href="/bn/compound-interest-calculator">চক্রবৃদ্ধি সুদ ক্যালকুলেটর</a></li>
+                    </ul>
+                    <div class="table-responsive">
+                        <table class="table table-sm align-middle">
+                            <caption class="small">হোম, গাড়ি আর পার্সোনাল লোনের তুলনা</caption>
+                            <thead><tr><th scope="col">লোন</th><th scope="col">জামানত</th><th scope="col">সাধারণ মেয়াদ</th><th scope="col" class="d-none d-sm-table-cell">সুদের হার</th></tr></thead>
+                            <tbody>
+                            <tr><th scope="row"><a href="/bn/home-loan-emi-calculator">হোম লোন</a></th><td>সম্পত্তি</td><td>সবচেয়ে লম্বা</td><td class="d-none d-sm-table-cell">তিনটের মধ্যে সবচেয়ে কম</td></tr>
+                            <tr><th scope="row"><a href="/bn/car-loan-emi-calculator">কার লোন</a></th><td>গাড়ি</td><td>মাঝারি</td><td class="d-none d-sm-table-cell">মাঝামাঝি</td></tr>
+                            <tr><th scope="row"><a href="/bn/personal-loan-emi-calculator">পার্সোনাল লোন</a></th><td>কিছু না</td><td>সবচেয়ে ছোট</td><td class="d-none d-sm-table-cell">সবচেয়ে বেশি</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p><b>EMI বনাম মেয়াদ:</b> মেয়াদ লম্বা করলে EMI কমে, কিন্তু মোট সুদ বেড়ে যায়, হোম লোনে প্রায়ই অনেকটা। এমন সবচেয়ে ছোট মেয়াদ বাছুন যার EMI দেওয়ার পরেও সঞ্চয় আর জরুরি খরচের টাকা থাকে। <b>আগাম শোধ</b> লোনের শুরুর দিকে সবচেয়ে বেশি কাজে দেয়, যখন EMI-র বড় অংশই সুদ; হোম লোন ক্যালকুলেটর দেখায় আংশিক শোধে সুদ আর মেয়াদ কতটা কমে।</p>
                     <h2>আরও বিভাগ</h2>
                     <p><a href="/bn/tax-calculators">কর ক্যালকুলেটর</a> · <a href="/bn/bank-deposit-calculators">ব্যাংক FD, RD আর সেভিংস ক্যালকুলেটর</a> · <a href="/bn/post-office-scheme-calculators">পোস্ট অফিস আর ক্ষুদ্র সঞ্চয় ক্যালকুলেটর</a> · <a href="/bn/retirement-pension-calculators">অবসর আর পেনশন ক্যালকুলেটর</a> · <a href="/bn/salary-calculators">বেতন আর ভাতা ক্যালকুলেটর</a> · <a href="/bn/sip-mutual-fund-calculators">SIP আর মিউচুয়াল ফান্ড ক্যালকুলেটর</a> · <a href="/bn/money-hub">ফ্যামিলি মানি হাব</a></p>
 
                     <h2 id="faq">সাধারণ প্রশ্নোত্তর</h2>
                     <h3>এই ঋণ আর EMI ক্যালকুলেটর কি বিনামূল্যে?</h3>
                     <p>হ্যাঁ। প্রতিটা ক্যালকুলেটর বিনামূল্যে, সাইন-আপ লাগে না আর আপনার ব্রাউজারেই চলে; আপনি যা লেখেন তা কোথাও পাঠানো হয় না।</p>
+                    <h3>আগাম শোধের পর EMI কমাব, না মেয়াদ?</h3>
+                    <p>সাধারণত মেয়াদ কমালে বেশি সুদ বাঁচে, কারণ লোন তাড়াতাড়ি শেষ হয়। মাসের কিস্তি ভারী মনে হলে EMI কমান। দুটোই <a href="/bn/home-loan-emi-calculator">হোম লোন EMI ক্যালকুলেটরে</a> চালিয়ে দেখুন।</p>
+                    <h3>সুদের হার কম দেখালেও মোট সুদ এত বেশি কেন?</h3>
+                    <p>প্রতি মাসে বাকি থাকা ঋণের ওপর সুদ লাগে। লম্বা মেয়াদে সেই মাসগুলো জুড়তে থাকে, তাই মোট সুদ ধারের টাকার কাছাকাছি, এমনকি তার বেশিও হতে পারে।</p>
+                    <h3>ক্রেডিট কার্ডের বকেয়ার চেয়ে পার্সোনাল লোন কি ভালো?</h3>
+                    <p>সাধারণত হ্যাঁ: পার্সোনাল লোনের সুদ সাধারণত ক্রেডিট কার্ডের সুদের চেয়ে অনেক কম, আর EMI একটা নির্দিষ্ট তারিখে শেষ হয়। দুটোর তুলনা করুন <a href="/bn/personal-loan-emi-calculator">পার্সোনাল লোন EMI ক্যালকুলেটর</a> আর <a href="/bn/compound-interest-calculator">চক্রবৃদ্ধি সুদ ক্যালকুলেটর</a> দিয়ে।</p>
                     <p class="small text-muted mt-5">সতর্কতা: এখানে দেখানো ফল পরিকল্পনার জন্য আনুমানিক হিসাব। সুদের হার ও প্রকল্পের নিয়ম বদলায়; কোনো সিদ্ধান্ত নেওয়ার আগে পোস্ট অফিস, ব্যাংক বা যোগ্য পরামর্শদাতার কাছ থেকে মিলিয়ে নিন।</p>
                 </div>
             </div>
