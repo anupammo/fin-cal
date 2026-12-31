@@ -43,8 +43,8 @@ function extract(srcPath) {
   const translations = [...head.matchAll(/hreflang="([a-z-]+)"/g)]
     .map(m => m[1]).filter(l => l !== "x-default");
 
-  // page style blocks
-  const styles = [...head.matchAll(/<style[^>]*>[\s\S]*?<\/style>/g)].map(m => m[0]);
+  // page style blocks, plus the shared wish-page stylesheet link (kept in head order, before theme.css)
+  const styles = [...head.matchAll(/<style[^>]*>[\s\S]*?<\/style>|<link rel="stylesheet" href="\/assets\/css\/wish\.css[^"]*">/g)].map(m => m[0]);
 
   // page-specific JSON-LD (drop site-wide blocks the layout provides)
   const pageSchema = [];

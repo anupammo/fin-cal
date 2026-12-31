@@ -824,6 +824,7 @@ document.querySelectorAll('.wh-card[data-iso]').forEach(function (a) {
 | `tools/page-generator/wire_wishes.py` | Sitemap, URL map, llms.txt, site search (with synonyms `KW`), HTML sitemap, share-image list |
 | `tools/page-generator/og_wishes.cjs` | Share images (Playwright) → `res/meta/<slug>.png` |
 | `tools/page-generator/build_taxseason.sh` | The one build script: generators → wiring → theme/header/menus pipeline |
+| `assets/css/wish.css` | Shared wish-page + hub styles (linked before theme.css; was a 14 KB inline `<style>` per page). Bump `WISH_CSS` `?v=` in `p_wishes.py` when it changes |
 | `assets/js/wish-card.js` | Card maker, copy/use/WhatsApp handlers, personalised links (`?to=&from=&w=`), countdown, GA4 events, UTM links |
 | `tools/page-generator/cards_wishes.cjs` | Static sample-card WebP per page → `res/wishes/` (poster image + image sitemap) |
 | `tools/page-generator/p_editorial.py` | Editorial policy page (en/hi/bn) |
