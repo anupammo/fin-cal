@@ -915,3 +915,25 @@ body:not(:has(.ng-nav)) :is(h1, p):not(.ng-formula):not(.font-monospace) { font-
 /* 19.9 Policy pages: their generator's table uses black inline borders */
 body:has([data-custom-class]) table td { border-color: var(--ng-border-strong) !important; padding: .5rem .75rem; vertical-align: top; }
 /* Legacy harmonisation — END */
+
+/* ---------- 20. Language switch on phones ---------- */
+.ng-lang-wrap { position: relative; display: inline-flex; align-items: center; }
+.ng-lang-pill { display: none; }
+@media (max-width: 575.98px) {
+    .ng-lang-pill {
+        display: inline-flex; align-items: center; gap: .3rem; height: var(--ng-tap, 44px); padding: 0 .7rem;
+        border-radius: 999px; background-color: var(--ng-fill-1); color: var(--ng-text); font: 600 .85rem/1 var(--ng-font);
+        white-space: nowrap; pointer-events: none;
+    }
+    .ng-lang-pill svg { width: 15px; height: 15px; flex: none; }
+    .ng-nav .ng-lang-wrap .ng-lang { position: absolute; inset: 0; width: 100%; height: 100%; min-width: 0; opacity: 0; cursor: pointer; font-size: 16px; }
+    .ng-lang-wrap:focus-within .ng-lang-pill { outline: 2px solid var(--ng-primary); outline-offset: 2px; }
+}
+@media (max-width: 399.98px) {
+    .ng-lang-pill { padding: 0; min-width: var(--ng-tap, 44px); justify-content: center; }
+    .ng-lang-pill svg { display: none; }
+    .ng-actions { gap: .15rem; }
+    .ng-nav .navbar-brand { margin-right: .25rem; }
+    .ng-nav .navbar-toggler { padding-left: .3rem; padding-right: .3rem; }
+}
+@media (max-width: 359.98px) { .ng-nav #ngTheme { display: none; } }
