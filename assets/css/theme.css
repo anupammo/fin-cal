@@ -948,3 +948,63 @@ body:has([data-custom-class]) table td { border-color: var(--ng-border-strong) !
     color: var(--ng-primary); background: var(--ng-primary-soft);
 }
 .ng-net-ico svg { width: 24px; height: 24px; }
+/* ---------- 22. Share: floating button, sheet, end-of-page block ---------- */
+.ng-share-fab {
+    position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom) + var(--ng-fab-lift, 0px)); z-index: 1045;
+    display: inline-flex; align-items: center; gap: .45rem; height: 48px; padding: 0 1.05rem 0 .9rem; border: 0; border-radius: 999px;
+    background: var(--ng-primary); color: #fff; font: 600 .95rem/1 var(--ng-font); box-shadow: 0 6px 20px rgba(0,0,0,.22);
+    opacity: 0; transform: translateY(12px) scale(.96); pointer-events: none; transition: opacity .2s, transform .2s, bottom .2s;
+}
+.ng-share-fab svg { width: 18px; height: 18px; }
+.ng-share-fab.ng-in { opacity: 1; transform: none; pointer-events: auto; }
+.ng-share-fab:hover { background: var(--ng-primary-hover, var(--ng-primary)); }
+.ng-share-fab:focus-visible { outline: 3px solid var(--ng-primary-soft); outline-offset: 3px; }
+body:has(.ng-install.ng-in) .ng-share-fab, body:has(.ng-share-sheet.ng-in) .ng-share-fab { opacity: 0; pointer-events: none; }
+@media print { .ng-share-fab, .ng-share-block, .ng-share-sheet, .ng-share-back { display: none !important; } }
+
+.ng-share-wa {
+    display: flex; align-items: center; justify-content: center; gap: .55rem; width: 100%; min-height: 48px; padding: .6rem 1rem;
+    border: 0; border-radius: 14px; background: #0e7c3a; color: #fff; font: 600 1rem/1.2 var(--ng-font);
+}
+.ng-share-wa:hover { background: #0b6a31; }
+.ng-share-wa svg { width: 20px; height: 20px; flex: none; }
+.ng-share-icons { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
+.ng-share-icons button {
+    width: var(--ng-tap, 44px); height: var(--ng-tap, 44px); border: 0; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center;
+    background: var(--ng-fill-1); color: var(--ng-text);
+}
+.ng-share-icons button:hover { background: var(--ng-fill-2); }
+.ng-share-icons svg { width: 18px; height: 18px; }
+.ng-share-wa:focus-visible, .ng-share-icons button:focus-visible { outline: 3px solid var(--ng-primary); outline-offset: 2px; }
+
+.ng-share-block { padding: 1.5rem 0 2rem; }
+.ng-share-card {
+    display: grid; gap: 1rem; padding: 1.25rem; border-radius: 20px; background: var(--ng-surface); border: 1px solid var(--ng-border);
+}
+.ng-share-copy p { color: var(--ng-muted); font-size: .95rem; }
+@media (min-width: 768px) {
+    .ng-share-card { grid-template-columns: 1fr minmax(300px, 380px); align-items: center; padding: 1.5rem 1.75rem; }
+}
+
+.ng-share-back { position: fixed; inset: 0; z-index: 1055; background: rgba(0,0,0,.4); opacity: 0; pointer-events: none; transition: opacity .2s; }
+.ng-share-back.ng-in { opacity: 1; pointer-events: auto; }
+.ng-share-sheet {
+    position: fixed; z-index: 1060; left: 0; right: 0; bottom: 0; padding: 1rem 1.1rem calc(1.1rem + env(safe-area-inset-bottom));
+    background: var(--ng-surface); color: var(--ng-text); border-radius: 22px 22px 0 0; box-shadow: 0 -8px 30px rgba(0,0,0,.2);
+    transform: translateY(105%); transition: transform .25s ease; visibility: hidden;
+}
+.ng-share-sheet.ng-in { transform: none; visibility: visible; }
+@media (min-width: 576px) {
+    .ng-share-sheet { left: auto; right: 16px; bottom: 80px; width: 380px; border-radius: 20px; transform: translateY(12px); opacity: 0; transition: opacity .2s, transform .2s; }
+    .ng-share-sheet.ng-in { opacity: 1; }
+}
+.ng-share-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: .4rem; }
+.ng-share-t { font-weight: 700; font-size: 1.05rem; margin: 0; }
+.ng-share-x { width: 40px; height: 40px; border: 0; border-radius: 999px; background: var(--ng-fill-1); color: var(--ng-text); font-size: 1.4rem; line-height: 1; }
+.ng-share-prev { font-size: .875rem; color: var(--ng-muted); background: var(--ng-fill-1); border-radius: 12px; padding: .6rem .75rem; margin: 0 0 .8rem; max-height: 7.5em; overflow: auto; }
+.ng-share-toast {
+    position: fixed; left: 50%; bottom: calc(80px + env(safe-area-inset-bottom)); z-index: 1070; transform: translate(-50%, 10px);
+    background: #1c1c1e; color: #fff; border: 1px solid rgba(255,255,255,.25); box-shadow: 0 6px 20px rgba(0,0,0,.3); padding: .55rem 1rem; border-radius: 999px; font-weight: 600; font-size: .9rem;
+    opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s;
+}
+.ng-share-toast.ng-in { opacity: 1; transform: translate(-50%, 0); }

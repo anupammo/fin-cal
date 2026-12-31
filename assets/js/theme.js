@@ -423,6 +423,126 @@
         }
     }
 
+    /* ---------- Share (every page): floating button + bottom sheet + end-of-page block ----------
+       WhatsApp first (most Indian sharing), native share sheet on phones, result-aware text,
+       UTM-tagged links for GA4, no layout shift (floating UI and a block below the fold). */
+    var NGS = {
+        en: { share: 'Share', shareRes: 'Share result', title: 'Share this page', wa: 'Share on WhatsApp', more: 'More apps', copy: 'Copy link', copied: 'Link copied', close: 'Close',
+              block: 'Found this useful? Share it with family and friends', blockSub: 'One tap sends this calculator, with your result, to the people who need it.',
+              mine: 'My estimate', yours: 'Work out yours free:', free: 'free on Nivesguru:' },
+        hi: { share: 'शेयर', shareRes: 'नतीजा शेयर करें', title: 'यह पेज शेयर करें', wa: 'WhatsApp पर भेजें', more: 'और ऐप', copy: 'लिंक कॉपी करें', copied: 'लिंक कॉपी हो गया', close: 'बंद करें',
+              block: 'काम का लगा? परिवार और दोस्तों को भेजें', blockSub: 'एक टैप में यह कैलकुलेटर, आपके नतीजे के साथ, उन तक पहुंचाएं जिन्हें इसकी ज़रूरत है।',
+              mine: 'मेरा अनुमान', yours: 'अपना हिसाब मुफ़्त में लगाएं:', free: 'Nivesguru पर मुफ़्त:' },
+        bn: { share: 'শেয়ার', shareRes: 'ফল শেয়ার করুন', title: 'এই পাতা শেয়ার করুন', wa: 'WhatsApp-এ পাঠান', more: 'অন্য অ্যাপ', copy: 'লিংক কপি করুন', copied: 'লিংক কপি হয়েছে', close: 'বন্ধ করুন',
+              block: 'কাজে লাগল? পরিবার আর বন্ধুদের পাঠান', blockSub: 'এক ট্যাপে এই ক্যালকুলেটর, আপনার ফল সহ, যাঁদের দরকার তাঁদের কাছে পৌঁছে দিন।',
+              mine: 'আমার আনুমানিক হিসেব', yours: 'নিজের হিসেব বিনামূল্যে করুন:', free: 'Nivesguru-তে বিনামূল্যে:' }
+    };
+    function shareKit() {
+        if (doc.querySelector('script[src*="wish-card"], link[href*="money-hub.css"], [data-ng-noshare], [data-ng-home-langs]')) return;  // wish pages and Money Hub share their own way; 404
+        var foot = doc.querySelector('footer');
+        if (!foot || !doc.querySelector('h1')) return;
+        var ICO = {"wa": "<path d=\"M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232\"/>", "tg": "<path d=\"M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.287 5.906q-1.168.486-4.666 2.01-.567.225-.595.442c-.03.243.275.339.69.47l.175.055c.408.133.958.288 1.243.294q.39.01.868-.32 3.269-2.206 3.374-2.23c.05-.012.12-.026.166.016s.042.12.037.141c-.03.129-1.227 1.241-1.846 1.817-.193.18-.33.307-.358.336a8 8 0 0 1-.188.186c-.38.366-.664.64.015 1.088.327.216.589.393.85.571.284.194.568.387.936.629q.14.092.27.187c.331.236.63.448.997.414.214-.02.435-.22.547-.82.265-1.417.786-4.486.906-5.751a1.4 1.4 0 0 0-.013-.315.34.34 0 0 0-.114-.217.53.53 0 0 0-.31-.093c-.3.005-.763.166-2.984 1.09\"/>", "fb": "<path d=\"M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951\"/>", "x": "<path d=\"M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z\"/>", "in": "<path d=\"M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z\"/>", "mail": "<path d=\"M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z\"/>", "copy": "<path d=\"M4.715 6.542 3.343 7.914a3 3 0 1 0 4.243 4.243l1.828-1.829A3 3 0 0 0 8.586 5.5L8 6.086a1 1 0 0 0-.154.199 2 2 0 0 1 .861 3.337L6.88 11.45a2 2 0 1 1-2.83-2.83l.793-.792a4 4 0 0 1-.128-1.287z\"/><path d=\"M6.586 4.672A3 3 0 0 0 7.414 9.5l.775-.776a2 2 0 0 1-.896-3.346L9.12 3.55a2 2 0 1 1 2.83 2.83l-.793.792c.112.42.155.855.128 1.287l1.372-1.372a3 3 0 1 0-4.243-4.243z\"/>", "share": "<path d=\"M13.5 1a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3M11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.5 2.5 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5m-8.5 4a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m11 5.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3\"/>"};
+        var lang = (root.getAttribute('lang') || 'en').slice(0, 2), T = NGS[lang] || NGS.en;
+        var canon = doc.querySelector('link[rel="canonical"]'), base = (canon && canon.href) || (location.origin + location.pathname);
+        var touched = false, nativeOk = !!navigator.share, phone = matchMedia('(pointer: coarse)').matches;
+        function svg(k) { return '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">' + ICO[k] + '</svg>'; }
+        function link(src) { return base + (base.indexOf('?') < 0 ? '?' : '&') + 'utm_source=' + src + '&utm_medium=share&utm_campaign=page_share'; }
+        function heading() { var h = doc.querySelector('h1').textContent.replace(/\s+/g, ' ').trim(); return h.length > 90 ? h.split(/[:|–—-]/)[0].trim() : h; }
+        function result() {
+            var big = doc.querySelector('.ng-kpi .ng-big');
+            if (!big || !big.offsetParent) return '';
+            var v = big.textContent.replace(/\s+/g, ' ').trim(), box = big.closest('.ng-kpi'), lab = box && box.querySelector('small, .small, .ng-kpi-label, span:not(.ng-big)');
+            var l = lab && lab !== big ? lab.textContent.replace(/\s+/g, ' ').trim() : '';
+            return v ? (l ? l + ': ' : '') + v : '';
+        }
+        function text() { var r = result(); return r ? heading() + '\n' + T.mine + ' — ' + r + '\n' + T.yours : heading() + ' — ' + T.free; }
+        function go(ch) {
+            var t = text(), u, e = encodeURIComponent;
+            track('share', { method: ch, content_type: result() ? 'result' : 'page', item_id: location.pathname });
+            if (ch === 'native') { navigator.share({ title: doc.title, text: t, url: link('native') }).catch(function () { }); return; }
+            if (ch === 'copy') {
+                var s = t + ' ' + link('copy'), done = function () { toast(T.copied); };
+                if (navigator.clipboard) navigator.clipboard.writeText(s).then(done, function () { fallback(s); done(); }); else { fallback(s); done(); }
+                return;
+            }
+            u = { wa: 'https://wa.me/?text=' + e(t + ' ' + link('whatsapp')),
+                  tg: 'https://t.me/share/url?url=' + e(link('telegram')) + '&text=' + e(t),
+                  fb: 'https://www.facebook.com/sharer/sharer.php?u=' + e(link('facebook')),
+                  x: 'https://twitter.com/intent/tweet?text=' + e(t) + '&url=' + e(link('x')),
+                  in: 'https://www.linkedin.com/sharing/share-offsite/?url=' + e(link('linkedin')),
+                  mail: 'mailto:?subject=' + e(heading()) + '&body=' + e(t + '\n' + link('email')) }[ch];
+            if (ch === 'mail') location.href = u; else window.open(u, '_blank', 'noopener');
+        }
+        function fallback(s) { var a = doc.createElement('textarea'); a.value = s; a.setAttribute('readonly', ''); a.style.position = 'fixed'; a.style.opacity = '0'; doc.body.appendChild(a); a.select(); try { doc.execCommand('copy'); } catch (er) { } a.remove(); }
+        var tt;
+        function toast(m) {
+            var el = doc.querySelector('.ng-share-toast');
+            if (!el) { el = doc.createElement('div'); el.className = 'ng-share-toast'; el.setAttribute('role', 'status'); doc.body.appendChild(el); }
+            el.textContent = m; el.classList.add('ng-in'); clearTimeout(tt); tt = setTimeout(function () { el.classList.remove('ng-in'); }, 2200);
+        }
+        var CH = [['tg', 'Telegram'], ['fb', 'Facebook'], ['x', 'X'], ['in', 'LinkedIn'], ['mail', 'Email']];
+        function buttons(cls) {
+            var h = '<button type="button" class="ng-share-wa" data-ch="wa">' + svg('wa') + '<span>' + T.wa + '</span></button><div class="' + cls + '">';
+            if (nativeOk) h += '<button type="button" data-ch="native" aria-label="' + T.more + '" title="' + T.more + '">' + svg('share') + '</button>';
+            CH.forEach(function (c) { h += '<button type="button" data-ch="' + c[0] + '" aria-label="' + c[1] + '" title="' + c[1] + '">' + svg(c[0]) + '</button>'; });
+            return h + '<button type="button" data-ch="copy" aria-label="' + T.copy + '" title="' + T.copy + '">' + svg('copy') + '</button></div>';
+        }
+        function wire(box) { box.addEventListener('click', function (ev) { var b = ev.target.closest('[data-ch]'); if (b) { go(b.getAttribute('data-ch')); if (sheet && box === sheet) closeSheet(); } }); }
+
+        // 1. End-of-page block (always below the fold: no layout shift)
+        var blk = doc.createElement('section');
+        blk.className = 'ng-share-block'; blk.setAttribute('aria-label', T.title);
+        blk.innerHTML = '<div class="container"><div class="ng-share-card"><div class="ng-share-copy"><h2 class="h5 mb-1">' + T.block + '</h2><p class="mb-0">' + T.blockSub + '</p></div><div class="ng-share-acts">' + buttons('ng-share-icons') + '</div></div></div>';
+        foot.parentNode.insertBefore(blk, foot); wire(blk);
+
+        // 2. Floating button + bottom sheet
+        var fab = doc.createElement('button'), sheet = null, back = null, last = null;
+        fab.type = 'button'; fab.className = 'ng-share-fab';
+        fab.innerHTML = svg('share') + '<span>' + T.share + '</span>';
+        fab.setAttribute('aria-haspopup', 'dialog');
+        doc.body.appendChild(fab);
+        function openSheet() {
+            last = doc.activeElement;
+            if (!sheet) {
+                back = doc.createElement('div'); back.className = 'ng-share-back'; back.addEventListener('click', closeSheet);
+                sheet = doc.createElement('div'); sheet.className = 'ng-share-sheet'; sheet.setAttribute('role', 'dialog'); sheet.setAttribute('aria-modal', 'true'); sheet.setAttribute('aria-labelledby', 'ngShareT');
+                doc.body.appendChild(back); doc.body.appendChild(sheet); wire(sheet);
+                sheet.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') closeSheet(); });
+            }
+            var r = result();
+            sheet.innerHTML = '<div class="ng-share-head"><p class="ng-share-t" id="ngShareT">' + (r ? T.shareRes : T.title) + '</p><button type="button" class="ng-share-x" aria-label="' + T.close + '">&times;</button></div>' +
+                '<p class="ng-share-prev">' + text().replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }).replace(/\n/g, '<br>') + '</p>' + buttons('ng-share-icons');
+            sheet.querySelector('.ng-share-x').addEventListener('click', closeSheet);
+            back.classList.add('ng-in'); sheet.classList.add('ng-in');
+            sheet.querySelector('.ng-share-wa').focus();
+            track('share_open', { content_type: r ? 'result' : 'page' });
+        }
+        function closeSheet() { if (!sheet) return; sheet.classList.remove('ng-in'); back.classList.remove('ng-in'); if (last && last.focus) last.focus(); }
+        fab.addEventListener('click', function () { if (nativeOk && phone) go('native'); else openSheet(); });
+
+        // Label follows the page: "Share result" once the visitor has used the calculator
+        doc.addEventListener('input', function (ev) {
+            if (touched || !ev.target.closest || !ev.target.closest('header, .ng-calc, form')) return;
+            touched = true; if (result()) fab.querySelector('span').textContent = T.shareRes;
+        }, true);
+
+        // Show after a little scrolling; hide while the end-of-page block or footer is on screen
+        var seen = false, hideFor = 0;
+        function vis() { fab.classList.toggle('ng-in', (seen || touched) && !hideFor); }
+        addEventListener('scroll', function () { if (!seen && scrollY > 240) { seen = true; vis(); } }, { passive: true });
+        setTimeout(function () { seen = true; vis(); }, 6000);
+        if ('IntersectionObserver' in window) {
+            var io = new IntersectionObserver(function (en) { en.forEach(function (e) { e.target.__ngv = e.isIntersecting; }); hideFor = (blk.__ngv ? 1 : 0) + (foot.__ngv ? 1 : 0); vis(); });
+            io.observe(blk); io.observe(foot);
+        }
+        // Keep clear of a Google anchor ad at the bottom of the screen
+        setInterval(function () {
+            var a = doc.querySelector('ins.adsbygoogle[data-anchor-status="displayed"]'), off = 0;
+            if (a) { var r = a.getBoundingClientRect(); if (r.height && r.top > innerHeight / 2) off = Math.max(0, innerHeight - r.top); }
+            root.style.setProperty('--ng-fab-lift', off + 'px');
+        }, 1500);
+    }
+
     /* ---------- Init ---------- */
     function init() {
         applyTheme(root.getAttribute('data-bs-theme') || 'light');
@@ -447,6 +567,7 @@
         });
         buildLang();
         installApp();
+        shareKit();
         a11y();
         reveal();
         var ranges = doc.querySelectorAll('input[type="range"]');
