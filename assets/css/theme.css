@@ -942,3 +942,9 @@ body:has([data-custom-class]) table td { border-color: var(--ng-border-strong) !
     .ng-actions:has(.ng-install-btn:not([hidden])) #ngTheme { display: none; }
 }
 @media (max-width: 359.98px) { .ng-nav .ng-install-btn { display: none !important; } }
+/* ---------- 21. "More from Nivesguru" product cards ---------- */
+.ng-net-ico {
+    flex: none; width: 44px; height: 44px; border-radius: 12px; display: inline-flex; align-items: center; justify-content: center;
+    color: var(--ng-primary); background: var(--ng-primary-soft);
+}
+.ng-net-ico svg { width: 24px; height: 24px; }
