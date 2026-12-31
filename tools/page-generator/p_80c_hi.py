@@ -149,7 +149,7 @@ faqs = [
 
 PAGE = dict(
     lang='hi',
-    alternates=['en', 'hi'],
+    alternates=['en', 'hi', 'bn'],
     slug='80c-tax-saving-calculator',
     title='80C कैलकुलेटर FY 2026-27: टैक्स बचत प्लानर | Nivesguru',
     description='FY 2026-27 के लिए 80C, 80D और NPS टैक्स बचत की योजना बनाएँ। देखें ₹1.5 लाख की सीमा में कितना इस्तेमाल हुआ, और निवेश से कितना बचेगा, नई बनाम पुरानी व्यवस्था में।',

@@ -813,3 +813,23 @@ code { color: #b3165a; }
 [data-bs-theme="dark"] code { color: #ff8fc0; }
 .alert a:not(.btn), address a, p a:not(.btn) { text-decoration: underline; text-underline-offset: 2px; }
 [data-bs-theme="dark"] .text-danger { color: #ff8a80 !important; }
+
+/* ---------- Install the app (PWA) ---------- */
+.ng-install-btn { width: auto; gap: .35rem; padding: 0 .7rem; color: var(--ng-primary); background: var(--ng-primary-soft); border-radius: 999px; font-weight: 600; font-size: .85rem; }
+.ng-install-btn svg { width: 18px; height: 18px; }
+@media (max-width: 575.98px) { .ng-install-btn .ng-install-label { display: none; } .ng-install-btn { width: 40px; padding: 0; } }
+.ng-install { position: fixed; left: 50%; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 2147483600;
+  width: min(440px, calc(100% - 24px)); display: flex; gap: .85rem; align-items: flex-start; padding: 1rem 2.4rem 1rem 1rem;
+  background: var(--bs-body-bg); color: var(--bs-body-color); border: 1px solid var(--bs-border-color); border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .18); transform: translate(-50%, 140%); opacity: 0; transition: transform .3s ease, opacity .3s ease; }
+.ng-install.ng-in { transform: translate(-50%, 0); opacity: 1; }
+.ng-install-icon { border-radius: 12px; flex: 0 0 48px; }
+.ng-install-t { font-weight: 700; margin: 0 0 .2rem; font-size: 1rem; }
+.ng-install-d, .ng-install-how { margin: 0 0 .5rem; font-size: .875rem; color: var(--bs-secondary-color); }
+.ng-install-how { color: var(--bs-body-color); }
+.ng-install-acts { display: flex; gap: .5rem; align-items: center; }
+.ng-install-acts .btn-link { color: var(--bs-secondary-color); text-decoration: none; }
+.ng-install-x { position: absolute; top: .4rem; right: .5rem; width: 32px; height: 32px; border: 0; background: none; font-size: 1.4rem; line-height: 1; color: var(--bs-secondary-color); border-radius: 50%; }
+.ng-install-x:hover, .ng-install-x:focus-visible { background: var(--bs-tertiary-bg); }
+@media (prefers-reduced-motion: reduce) { .ng-install { transition: none; } }
+@media print { .ng-install, .ng-install-btn { display: none !important; } }

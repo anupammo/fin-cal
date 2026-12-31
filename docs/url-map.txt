@@ -79,6 +79,7 @@
 /hdu16dvs7z7j2wf1um4dj8md16j4v0
 /hi/
 /hi/80c-tax-saving-calculator
+/bn/80c-tax-saving-calculator
 /hi/money-hub
 /bn/money-hub
 /hi/about-us

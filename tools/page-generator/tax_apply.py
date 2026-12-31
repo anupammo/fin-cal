@@ -33,7 +33,7 @@ PAGES = {
     'income-tax-calculator.html': 'en', 'hi/income-tax-calculator.html': 'hi', 'bn/income-tax-calculator.html': 'bn',
     'old-vs-new-tax-regime-calculator.html': 'en', 'hi/old-vs-new-tax-regime-calculator.html': 'hi',
     'bn/old-vs-new-tax-regime-calculator.html': 'bn',
-    '80c-tax-saving-calculator.html': 'en', 'hi/80c-tax-saving-calculator.html': 'hi',
+    '80c-tax-saving-calculator.html': 'en', 'hi/80c-tax-saving-calculator.html': 'hi', 'bn/80c-tax-saving-calculator.html': 'bn',
     'advance-tax-calculator.html': 'en', 'hi/advance-tax-calculator.html': 'hi', 'bn/advance-tax-calculator.html': 'bn',
 }
 # Extra pages searched for stale values (never written).
