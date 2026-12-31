@@ -254,14 +254,9 @@
             transition: none;
         }
 
-        #myChart {
-            display: block;
-            margin: auto;
-            width: 100%;
-            max-width: 340px
-        }
     </style>
     <link rel="stylesheet" href="/assets/css/theme.css?v=5">
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
 </head>
 
 <body>
@@ -450,89 +445,47 @@
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="./">Home</a></li>
-                                            <li class="breadcrumb-item active" aria-current="service-tax-calculator">
-                                                Service Tax Calculator</li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="lead fs-3 mb-5 px-5">Service tax calculator (old 15% rate)</h1>
-                                <form class="px-5 lead fs-6">
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <!-- <label class="form-label">Price (including GST)</label> -->
-                                                <label class="form-label">Price </label>
-                                            </div>
-                                            <div class="col">
-                                                <label for="totinv" class="form-label float-end">₹
-                                                    <span class="fs-4" id="priceDisp">1500000</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="0" max="2000000" step="100000"
-                                            value="1500000" id="gstPrice" onchange="dipsPrice()">
-                                        <div class="row">
-                                            <span class="col">0 </span>
-                                            <span class="text-end col">2000000</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="fd_toti" class="form-label">Service Tax Rate</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">
-                                                    <span id="roi-disp" class="fs-4">15</span>
-                                                    <span>%</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="0" max="20" step="1" value="15"
-                                            id="emi-roi" onchange="dispROI()">
-                                        <div class="row">
-                                            <span class="col">0</span>
-                                            <span class="text-end col">20</span>
-                                        </div>
-                                    </div>
-                                    <div class="my-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label class="form-label mt-2">Your tax amount is: </label>
-                                            </div>
-                                            <div class="col">
-                                                <label for="totinv" class="form-label float-end">₹
-                                                    <span class="fs-4" id="result">5400</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="my-4">
-                                        <button type="button" onclick="calculateTax();"
-                                            class="btn btn-primary rounded-pill shadow-none px-5">Calculate</button>
-                                    </div>
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">Home</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">Service Tax Calculator</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">Service tax calculator (old 15% rate)</h1>
+                                <form class="ng-calc mt-4" onsubmit="return false">
+        <div class="mb-3">
+            <label class="form-label" for="gstPrice">Price</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="gstPrice" data-sync="gstPriceR"
+                min="0" max="2000000" step="any" value="1500000"></div>
+            <input type="range" class="form-range" id="gstPriceR" data-sync="gstPrice" min="0" max="2000000" step="100000" value="1500000" aria-label="Price slider">
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="emi-roi">Service tax rate</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="emi-roi" data-sync="emi-roiR"
+                min="0" max="20" step="any" value="15"><span class="input-group-text">%</span></div>
+            <input type="range" class="form-range" id="emi-roiR" data-sync="emi-roi" min="0" max="20" step="1" value="15" aria-label="Service tax rate slider">
+        </div>
+        <button class="btn btn-primary rounded-pill shadow-none px-5" type="button" onclick="calculateTax();">Calculate</button>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body pb-0">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div> <canvas id="myChart"></canvas>
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <!-- ng-modern-calc -->
+                                <h2 class="h5 mb-3">Your service tax</h2>
+                                <div class="ng-kpi mb-3"><small>Service tax amount</small><span class="ng-big" id="result">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small>Price</small><b id="amt">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Total payment</small><b id="pay">–</b></div></div>
                                 </div>
+                                <div class="ng-bar mb-1" aria-hidden="true"><span id="b1" style="background:var(--ng-chart-1)"></span><span id="b2" style="background:var(--ng-chart-3)"></span></div>
+                                <div class="ng-legend small mb-0"><span style="background:var(--ng-chart-1)"></span>Price &nbsp;<span style="background:var(--ng-chart-3)"></span>Service tax</div>
                             </div>
                         </div>
                     </div>
@@ -560,6 +513,29 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function ngF(x) { x = +x; return isFinite(x) ? '₹ ' + x.toLocaleString('en-IN', { maximumFractionDigits: 2 }) : '–'; }
+        function ngBar(a, b) { a = +a; b = +b; var t = a + b, ok = isFinite(t) && t > 0;
+            document.getElementById('b1').style.width = (ok ? a / t * 100 : 0) + '%'; document.getElementById('b2').style.width = (ok ? b / t * 100 : 0) + '%'; }
+        /* oldtax:onload: results run on load and on every input through NG.bind below */
+        function calculateTax() {
+            var income = parseFloat(document.getElementById("gstPrice").value);
+            var taxRate = parseFloat(document.getElementById("emi-roi").value);
+            var taxAmount = 0;
+            if (income > 1000000) {
+                taxAmount = (income * taxRate) / 100;
+            } else {
+                taxAmount = (income * 0) / 100;
+            }
+            NG.setText("result", ngF(taxAmount.toFixed(0)));
+            NG.setText("amt", ngF(income)); NG.setText("pay", ngF((income + taxAmount).toFixed(0)));
+            ngBar(income, taxAmount);
+        }
+        NG.bind(calculateTax);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
 <!-- oldtax:body -->
     <section class="mt-4">
         <div class="container">
@@ -935,59 +911,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
-    <script>
-        function dipsPrice() {
-            let invdisp = document.getElementById("gstPrice").value;
-            document.getElementById("priceDisp").innerHTML = invdisp;
-        }
-
-        function dispROI() {
-            let aged = document.getElementById("emi-roi").value;
-            document.getElementById("roi-disp").innerHTML = aged;
-        }
-
-        window.addEventListener("load", function () { calculateTax(); }); /* oldtax:onload */
-        function calculateTax() {
-            var income = parseFloat(document.getElementById("gstPrice").value);
-            var taxRate = parseFloat(document.getElementById("emi-roi").value);
-            var taxAmount = 0;
-
-            if (income > 1000000) {
-                taxAmount = (income * taxRate) / 100;
-            } else {
-                taxAmount = (income * 0) / 100;
-            }
-
-            var resultElement = document.getElementById("result");
-            resultElement.textContent = taxAmount.toFixed(0);
-
-            let tblVal = "<tbody><tr><td>Amount</td><td class='text-end'>₹ <span class='fs-5'>" + income + "</span></td></tr><tr><td>Service Tax</td><td class='text-end'>₹ <span class='fs-5'>" + taxAmount.toFixed(0) + "</span></td</tr><tr><td>Payment</td><td class='text-end'>₹ <span class='fs-5'>" + (income + taxAmount).toFixed(0) + "</span></td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-
-            var xValues = ["Price", "Service tax"];
-            var yValues = [income, taxAmount];
-            var barColors = ["#03a9f4", "#f50057"];
-
-            window.ngChart && window.ngChart.destroy(); window.ngChart = new Chart("myChart", {
-                type: "pie",
-                data: {
-                    labels: xValues,
-                    datasets: [{
-                        backgroundColor: barColors, data: yValues
-                    }]
-                },
-                options: {
-                    legend: {
-                        display: true
-                    },
-                    title: {
-                        display: true
-                    }
-                }
-            });
-        }
-    </script>
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>
 </body>

@@ -297,12 +297,6 @@
             transition: none;
         }
 
-        #myChart {
-            display: block;
-            margin: auto;
-            width: 100%;
-            max-width: 340px
-        }
     </style>
     <style>
         /* Tricolor header background with Ashoka Chakra overlay */
@@ -343,6 +337,7 @@
         }
     </style>
     <link rel="stylesheet" href="/assets/css/theme.css?v=5">
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
 </head>
 <body>
     <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
@@ -530,97 +525,65 @@
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="./">Home</a></li>
-                                            <li class="breadcrumb-item active"
-                                                aria-current="capital-gain-tax-calculator">Capital Gain Tax Calculator
-                                            </li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="lead fs-3 mb-5 px-5">Capital Gain Tax Calculator: Your Ultimate Guide</h1>
-                                <form class="px-5 lead fs-6">
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label class="form-label">Purchase Price : </label>
-                                            </div>
-                                            <div class="col">
-                                                <label for="totinv" class="form-label float-end">₹
-                                                    <span class="fs-4" id="inv-disp">800000</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="0" max="5000000" step="100000"
-                                            value="800000" id="purchasePrice" onchange="dispInv()">
-                                        <div class="row">
-                                            <span class="col">0</span>
-                                            <span class="text-end col">5000000</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="fd_toti" class="form-label">Sell Price : </label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label float-end">₹
-                                                    <span id="roi-disp" class="fs-4">1000000</span>
-                                                </label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="0" max="5000000" step="100000"
-                                            value="1000000" id="sellPrice" onchange="dispROI()">
-                                        <div class="row">
-                                            <span class="col">0</span>
-                                            <span class="text-end col">5000000</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="form-check">
-                                            <input class="form-check-input" type="radio" name="cgt" id="stcg"
-                                                onchange="divToggle()" checked>
-                                            <label class="form-check-label" for="stcg">
-                                                STCG (Short Term Capital Gain)
-                                            </label>
-                                        </div>
-                                        <div class="form-check">
-                                            <input class="form-check-input" type="radio" name="cgt" id="ltcg"
-                                                onchange="divToggle()">
-                                            <label class="form-check-label" for="ltcg">
-                                                LTCG (Long Term Capital Gain)
-                                            </label>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3 form-check" id="ltcg-toggle">
-                                        <input type="checkbox" class="form-check-input shadow-none" id="ltcg-type"
-                                            checked>
-                                        <label class="text-danger form-check-label lead fs-6" for="ltcg-type">Listed shares or equity mutual funds</label>
-                                    </div>
-                                    <div class="my-4">
-                                        <button type="button" onclick="calculateCapitalGainsTax();"
-                                            class="btn btn-primary rounded-pill shadow-none px-5">Calculate</button>
-                                    </div>
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">Home</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">Capital Gain Tax Calculator</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">Capital Gain Tax Calculator: Your Ultimate Guide</h1>
+                                <form class="ng-calc mt-4" onsubmit="return false">
+        <div class="mb-3">
+            <label class="form-label" for="purchasePrice">Purchase price</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="purchasePrice" data-sync="purchasePriceR"
+                min="0" max="5000000" step="any" value="800000"></div>
+            <input type="range" class="form-range" id="purchasePriceR" data-sync="purchasePrice" min="0" max="5000000" step="100000" value="800000" aria-label="Purchase price slider">
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="sellPrice">Sell price</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="sellPrice" data-sync="sellPriceR"
+                min="0" max="5000000" step="any" value="1000000"></div>
+            <input type="range" class="form-range" id="sellPriceR" data-sync="sellPrice" min="0" max="5000000" step="100000" value="1000000" aria-label="Sell price slider">
+        </div>
+        <fieldset class="mb-3">
+            <legend class="form-label fs-6 mb-1">Type of gain</legend>
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="cgt" id="stcg" checked>
+                <label class="form-check-label" for="stcg">STCG (Short Term Capital Gain)</label>
+            </div>
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="cgt" id="ltcg">
+                <label class="form-check-label" for="ltcg">LTCG (Long Term Capital Gain)</label>
+            </div>
+        </fieldset>
+        <div class="mb-3 form-check" id="ltcg-toggle">
+            <input type="checkbox" class="form-check-input" id="ltcg-type" checked>
+            <label class="form-check-label" for="ltcg-type">Listed shares or equity mutual funds</label>
+        </div>
+        <button class="btn btn-primary rounded-pill shadow-none px-5" type="button" onclick="calculateCapitalGainsTax();">Calculate</button>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body pb-0">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div> <canvas id="myChart"></canvas>
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <!-- ng-modern-calc -->
+                                <h2 class="h5 mb-3">Your capital gains tax</h2>
+                                <div class="ng-kpi mb-3"><small>Tax with 4% cess</small><span class="ng-big" id="cgCess">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small>Capital gain</small><b id="cgGain">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Capital gain tax</small><b id="cgTax">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Purchase price</small><b id="cgBuy">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Sell price</small><b id="cgSell">–</b></div></div>
                                 </div>
+                                <p class="small text-muted mb-3" id="cgNote"></p>
+                                <div class="ng-bar mb-1" aria-hidden="true"><span id="b1" style="background:var(--ng-chart-1)"></span><span id="b2" style="background:var(--ng-chart-3)"></span></div>
+                                <div class="ng-legend small mb-0"><span style="background:var(--ng-chart-1)"></span>Capital gain after tax &nbsp;<span style="background:var(--ng-chart-3)"></span>Capital gain tax</div>
                             </div>
                         </div>
                     </div>
@@ -648,6 +611,45 @@
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function ngF(x) { x = +x; return isFinite(x) ? '₹ ' + x.toLocaleString('en-IN', { maximumFractionDigits: 2 }) : '–'; }
+        function ngBar(a, b) { a = +a; b = +b; var t = a + b, ok = isFinite(t) && t > 0;
+            document.getElementById('b1').style.width = (ok ? a / t * 100 : 0) + '%'; document.getElementById('b2').style.width = (ok ? b / t * 100 : 0) + '%'; }
+        /* taxb-deep:cgjs */
+        // Rules for sales from 23 July 2024. Equity: STCG 20%, LTCG 12.5% above ₹1.25 lakh. Other assets: LTCG 12.5%
+        // (no indexation), STCG at slab rate. 4% cess on top.
+        function calculateCapitalGainsTax() {
+            var purchasePrice = parseFloat(document.getElementById('purchasePrice').value);
+            var sellPrice = parseFloat(document.getElementById('sellPrice').value);
+            var ids = ['cgBuy', 'cgSell', 'cgGain', 'cgTax', 'cgCess'];
+            if (isNaN(purchasePrice) || isNaN(sellPrice)) {
+                ids.forEach(function (id) { NG.setText(id, '–'); });
+                NG.setText('cgNote', 'Enter the purchase and sell prices.'); ngBar(0, 0);
+                return;
+            }
+            var gain = Math.max(0, sellPrice - purchasePrice), tax = 0, note = '';
+            var equity = document.getElementById('ltcg-type').checked;
+            var f = function (v) { return '₹ ' + Math.round(v).toLocaleString('en-IN'); };
+            if (document.getElementById('stcg').checked) {
+                if (equity) { tax = gain * 0.20; note = 'Short-term, equity: 20%'; }
+                else { note = 'Short-term, other assets: added to your income and taxed at your slab rate'; }
+            } else if (equity) {
+                tax = Math.max(0, gain - 125000) * 0.125; note = 'Long-term, equity: 12.5% above ₹1.25 lakh';
+            } else {
+                tax = gain * 0.125; note = 'Long-term, other assets: 12.5% (no indexation)';
+            }
+            var slab = document.getElementById('stcg').checked && !equity;
+            NG.setText('cgBuy', f(purchasePrice)); NG.setText('cgSell', f(sellPrice)); NG.setText('cgGain', f(gain));
+            NG.setText('cgTax', slab ? 'Slab rate' : f(tax)); NG.setText('cgCess', slab ? 'Slab rate' : f(tax * 1.04));
+            NG.setText('cgNote', note);
+            ngBar(Math.round(gain - tax), Math.round(tax));
+        }
+        NG.bind(calculateCapitalGainsTax);
+        /* /taxb-deep:cgjs */
+    </script>
+    <span id="ng-calc-ready" hidden></span>
     <!-- <section class="g-adsense">
         <div class="container">
             <div class="row">
@@ -1178,61 +1180,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
-    <script>
-        function dispInv() {
-            let invdisp = document.getElementById("purchasePrice").value;
-            // document.getElementById("sellPrice").value = invdisp;
-            document.getElementById("inv-disp").innerHTML = invdisp;
-            // document.getElementById("roi-disp").innerHTML = invdisp;
-        }
-
-        function dispROI() {
-            let aged = document.getElementById("sellPrice").value;
-            document.getElementById("roi-disp").innerHTML = aged;
-        }
-
-        /* taxb-deep:cgjs */
-        // Rules for sales from 23 July 2024. Equity: STCG 20%, LTCG 12.5% above ₹1.25 lakh. Other assets: LTCG 12.5%
-        // (no indexation), STCG at slab rate. 4% cess on top.
-        function divToggle() {}
-
-        function calculateCapitalGainsTax() {
-            var purchasePrice = parseFloat(document.getElementById('purchasePrice').value);
-            var sellPrice = parseFloat(document.getElementById('sellPrice').value);
-            if (isNaN(purchasePrice) || isNaN(sellPrice)) {
-                alert('Please enter valid numbers for purchase and sell prices.');
-                return;
-            }
-            var gain = Math.max(0, sellPrice - purchasePrice), tax = 0, note = '';
-            var equity = document.getElementById('ltcg-type').checked;
-            var f = function (v) { return '₹ ' + Math.round(v).toLocaleString('en-IN'); };
-            if (document.getElementById('stcg').checked) {
-                if (equity) { tax = gain * 0.20; note = 'Short-term, equity: 20%'; }
-                else { note = 'Short-term, other assets: added to your income and taxed at your slab rate'; }
-            } else if (equity) {
-                tax = Math.max(0, gain - 125000) * 0.125; note = 'Long-term, equity: 12.5% above ₹1.25 lakh';
-            } else {
-                tax = gain * 0.125; note = 'Long-term, other assets: 12.5% (no indexation)';
-            }
-            var slab = document.getElementById('stcg').checked && !equity;
-            var tblVal = "<tbody><tr><td>Purchase price</td><td class='text-end'><span class='fs-5'>" + f(purchasePrice) + "</span></td></tr>" +
-                "<tr><td>Sell price</td><td class='text-end'><span class='fs-5'>" + f(sellPrice) + "</span></td></tr>" +
-                "<tr><td>Capital gain</td><td class='text-end'><span class='fs-5'>" + f(gain) + "</span></td></tr>" +
-                "<tr><td>Capital gain tax</td><td class='text-end'><span class='fs-5'>" + (slab ? 'Slab rate' : f(tax)) + "</span></td></tr>" +
-                (slab ? '' : "<tr><td>Tax with 4% cess</td><td class='text-end'><span class='fs-5'>" + f(tax * 1.04) + "</span></td></tr>") +
-                "<tr><td colspan='2' class='small text-muted'>" + note + "</td></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            if (window.cgChart) window.cgChart.destroy();
-            window.cgChart = new Chart("myChart", {
-                type: "pie",
-                data: { labels: ["Capital gain after tax", "Capital gain tax"],
-                        datasets: [{ backgroundColor: ["#03a9f4", "#f50057"], data: [Math.round(gain - tax), Math.round(tax)] }] },
-                options: { legend: { display: true }, title: { display: true } }
-            });
-        }
-        /* /taxb-deep:cgjs */
-    </script>
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>
 </body>

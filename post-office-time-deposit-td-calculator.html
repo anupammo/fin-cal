@@ -281,12 +281,6 @@
             transition: none;
         }
 
-        #myChart {
-            display: block;
-            margin: auto;
-            width: 100%;
-            max-width: 340px
-        }
     </style>
     <style>
         /* Tricolor header background with Ashoka Chakra overlay */
@@ -327,6 +321,7 @@
         }
     </style>
     <link rel="stylesheet" href="/assets/css/theme.css?v=5">
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
 </head>
 
 <body>
@@ -524,104 +519,80 @@
         <div class="wave1">
             
             <div class="container py-5">
-                <div class="row">
+                <div class="row g-3">
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body">
-                                <div class="px-5 pt-5">
-                                    <nav aria-label="breadcrumb">
-                                        <ol class="breadcrumb">
-                                            <li class="breadcrumb-item"><a href="./">Home</a></li>
-                                            <li class="breadcrumb-item active" aria-current="td-calculator">TD
-                                                Calculator</li>
-                                        </ol>
-                                    </nav>
-                                </div>
-                                <h1 class="lead fw-bold fs-3 mb-5 px-5">Investment Scheme Post Office Time Deposit / TD
-                                    Calculator</h1>
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">Home</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">TD Calculator</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">Investment Scheme Post Office Time Deposit / TD Calculator</h1>
 <p class="ng-ratecheck small text-muted mb-3 mx-auto" style="max-width:48rem">Current rate: <b>6.9% (1 year), 7.0% (2 years), 7.1% (3 years), 7.5% (5 years)</b> for October–December 2026. Last checked 13 December 2026 against the Ministry of Finance notification · Source: <a href="https://www.nsiindia.gov.in/" rel="noopener" target="_blank">National Savings Institute</a> · Next review 1 January 2027.</p>
-                                <form class="px-5">
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="fd_toti" class="form-label">Total Investment</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label fw-bold float-end" id="inv-disp">10000</label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1000" max="100000" step="500"
-                                            value="10000" id="fd_toti" onchange="dispInv()">
-                                        <div class="row">
-                                            <span class="col">1000</span>
-                                            <span class="text-end col">100000</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="fd_idur" class="form-label">Time</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label fw-bold float-end" id="dur-disp">3</label>
-                                            </div>
-                                        </div>
-                                        <input type="range" class="form-range" min="1" max="5" step="1" value="3"
-                                            id="fd_idur" onchange="dispTime()">
-                                        <div class="row">
-                                            <span class="col">1</span>
-                                            <span class="text-end col">5</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <div class="row">
-                                            <div class="col">
-                                                <label for="fd_roi" class="form-label">Rate of interest</label>
-                                            </div>
-                                            <div class="col">
-                                                <label class="form-label fw-bold float-end" id="age-disp">7.1</label>
-                                            </div>
-                                        </div>
-                                        <input type="range" disabled class="form-range" min="6" max="8" step=".1"
-                                            value="7.1" id="fd_roi" onchange="dispROI()">
-                                        <div class="row">
-                                            <span class="col">6</span>
-                                            <span class="text-end col">8</span>
-                                        </div>
-                                    </div>
-                                    <div class="mb-3">
-                                        <button class="btn btn-primary rounded-pill shadow-none px-5" type="button"
-                                            onclick="fdCalc();">Calculate</button>
-                                        <!-- <button type="button" onclick="fdCalc();"
-                                            class="btn btn-primary rounded-pill shadow-none px-5" data-bs-toggle="modal"
-                                            data-bs-target="#resultModal">Calculate</button> -->
-                                    </div>
+                                <form class="ng-calc mt-4" onsubmit="return false">
+        <div class="mb-3">
+            <label class="form-label" for="fd_toti">Total investment</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="fd_toti" data-sync="fd_totiR"
+                min="1000" step="any" value="10000"></div>
+            <input type="range" class="form-range" id="fd_totiR" data-sync="fd_toti" min="1000" max="100000" step="500" value="10000" aria-label="Total investment slider">
+            <div class="form-text">Slider up to ₹1,00,000; type a larger amount in the box.</div>
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="fd_idur">Time</label>
+            <select class="form-select" id="fd_idur"><option value="1">1 year</option><option value="2">2 years</option><option value="3" selected>3 years</option><option value="5">5 years</option></select>
+            <div class="form-text">There is no 4-year TD.</div>
+        </div>
+        <p class="mb-3 small text-muted">Rate of interest: <b><span id="age-disp">7.1</span>% a year</b>, compounded quarterly, paid yearly<input type="hidden" value="7.1" id="fd_roi"></p>
+        <button class="btn btn-primary rounded-pill shadow-none px-5" type="button" onclick="fdCalc();">Calculate</button>
                                 </form>
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6 col-12">
                         <div class="card shadow h-100 border-0">
-                            <div class="card-body py-0">
-                                <div class="px-5">
-                                    <div class="card border-0">
-                                        <div class="card-body pb-0">
-                                            <table id="myTbl" class="lead table table-borderless fs-6 mb-0"></table>
-                                        </div>
-                                    </div>
-                                    <canvas id="myChart"></canvas>
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <!-- ng-modern-calc -->
+                                <h2 class="h5 mb-3">Post Office TD maturity</h2>
+                                <div class="ng-kpi mb-3"><small>Total received</small><span class="ng-big" id="mat">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small>Total investment</small><b id="inv">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small><span id="yrLbl">Interest each year</span></small><b id="yr">–</b></div></div>
+                                    <div class="col-12"><div class="ng-kpi"><small><span id="totLbl">Total interest</span></small><b id="int">–</b></div></div>
                                 </div>
+                                <div class="ng-bar mb-1" aria-hidden="true"><span id="b1" style="background:var(--ng-chart-1)"></span><span id="b2" style="background:var(--ng-chart-2)"></span></div>
+                                <div class="ng-legend small mb-0"><span style="background:var(--ng-chart-1)"></span>Investment &nbsp;<span style="background:var(--ng-chart-2)"></span>Interest</div>
                             </div>
                         </div>
-                        <!-- <div class="p-5">
-                            <lottie-player src="https://assets4.lottiefiles.com/packages/lf20_06a6pf9i.json"
-                                background="transparent" speed="1" class="img-fluid" loop autoplay></lottie-player>
-                        </div> -->
                     </div>
                 </div>
             </div>
         </div>
     </header>
+    <!-- ng-early-calc -->
+    <script src="calc-core.js"></script>
+    <script>
+        function ngF(x) { x = +x; return isFinite(x) ? '₹ ' + x.toLocaleString('en-IN', { maximumFractionDigits: 2 }) : '–'; }
+        function ngBar(a, b) { a = +a; b = +b; var t = a + b, ok = isFinite(t) && t > 0;
+            document.getElementById('b1').style.width = (ok ? a / t * 100 : 0) + '%'; document.getElementById('b2').style.width = (ok ? b / t * 100 : 0) + '%'; }
+        /* potdrd-deep:js */
+        var TD_RATES = {"1": 6.9, "2": 7.0, "3": 7.1, "5": 7.5}; // from the rate-check line above; there is no 4-year TD
+        function tdRate(n) { return TD_RATES[n] || TD_RATES[5]; }
+        function fdCalc() {
+            var fdtoti = +document.getElementById("fd_toti").value, n = +document.getElementById("fd_idur").value, r = tdRate(n);
+            document.getElementById("fd_roi").value = r;
+            document.getElementById("age-disp").innerHTML = r;
+            // Compounded quarterly, paid out once a year (India Post method)
+            var yearly = Math.round(fdtoti * (Math.pow(1 + r / 400, 4) - 1)), totint = yearly * n, mamnt = fdtoti + totint;
+            NG.setText("inv", ngF(fdtoti)); NG.setText("yr", ngF(yearly)); NG.setText("int", ngF(totint)); NG.setText("mat", ngF(mamnt));
+            NG.setText("yrLbl", "Interest each year (" + r + "%)"); NG.setText("totLbl", "Total interest (" + n + (n > 1 ? " years" : " year") + ")");
+            ngBar(fdtoti, totint);
+        }
+        NG.bind(fdCalc);
+        /* /potdrd-deep:js */
+    </script>
+    <span id="ng-calc-ready" hidden></span>
 <!-- potdrd-deep:td-table -->
     <section class="my-5" id="td-maturity">
         <div class="container">
@@ -1536,47 +1507,6 @@
         </div>
     </footer>
     <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
-    <script src="/assets/vendor/chart-2.5.0.min.js"></script>
-    <script>
-        function dispInv() {
-            let invdisp = document.getElementById("fd_toti").value;
-            document.getElementById("inv-disp").innerHTML = invdisp;
-        }
-
-        function dispROI() {
-            let aged = document.getElementById("fd_roi").value;
-            document.getElementById("age-disp").innerHTML = aged;
-        }
-
-        /* potdrd-deep:js */
-        var TD_RATES = {"1": 6.9, "2": 7.0, "3": 7.1, "5": 7.5}; // from the rate-check line above; there is no 4-year TD
-        function tdRate(n) { return TD_RATES[n] || TD_RATES[5]; }
-        function dispTime() {
-            var el = document.getElementById("fd_idur");
-            if (el.value == 4) el.value = 5;
-            document.getElementById("dur-disp").innerHTML = el.value;
-            document.getElementById("fd_roi").value = tdRate(+el.value);
-            document.getElementById("age-disp").innerHTML = tdRate(+el.value);
-        }
-
-        function fdCalc() {
-            dispTime();
-            var fdtoti = +document.getElementById("fd_toti").value, n = +document.getElementById("fd_idur").value, r = tdRate(n);
-            // Compounded quarterly, paid out once a year (India Post method)
-            var yearly = Math.round(fdtoti * (Math.pow(1 + r / 400, 4) - 1)), totint = yearly * n, mamnt = fdtoti + totint;
-            function f(x) { return '₹' + Math.round(x).toLocaleString('en-IN'); }
-            var tblVal = "<tbody><tr><td>Total Investment</td><th class='text-end'>" + f(fdtoti) + "</th></tr><tr><td>Interest each year (" + r + "%)</td><th class='text-end'>" + f(yearly) +
-                "</th></tr><tr><td>Total Interest (" + n + (n > 1 ? " years" : " year") + ")</td><th class='text-end'>" + f(totint) + "</th></tr><tr><td>Total received</td><th class='text-end'>" + f(mamnt) + "</th></tr></tbody>";
-            document.getElementById("myTbl").innerHTML = tblVal;
-            if (window.tdChart) window.tdChart.destroy();
-            window.tdChart = new Chart("myChart", {
-                type: "pie",
-                data: { labels: ["Total Investment", "Total Interest"], datasets: [{ backgroundColor: ["#03a9f4", "#f50057"], data: [fdtoti, totint] }] },
-                options: { legend: { display: true }, title: { display: true } }
-            });
-        }
-        /* /potdrd-deep:js */
-    </script>
     <script src="app.js"></script>
     <script src="/assets/js/theme.js?v=5" defer></script>
 </body>
