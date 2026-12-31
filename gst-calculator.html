@@ -63,7 +63,7 @@
     "https://nivesguru.in/res/meta/gst-calculator.png"
   ],
   "datePublished": "2024-03-27T10:00:00+05:30",
-  "dateModified": "2026-11-06T10:00:00+05:30",
+  "dateModified": "2026-12-31T10:00:00+05:30",
   "author": {
     "@type": "Person",
     "name": "Anupam Mondal",
@@ -142,6 +142,38 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Individual health insurance and life insurance premiums are exempt from GST from 22 September 2025."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much GST is charged on ₹10,000 at 18%?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "₹1,800, so the bill total is ₹11,800. Within a state that is CGST ₹900 + SGST ₹900; for another state it is IGST ₹1,800."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I find the GST included in a ₹1,000 MRP at 5%?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Net price = 1,000 × 100 ÷ 105 = ₹952.38, so the GST inside is ₹47.62. Choose “Including GST” in the calculator to do this for any amount."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is GST at 40% calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The same way as other rates. On ₹10,000 before tax, GST is ₹4,000 and the total ₹14,000. If ₹10,000 already includes 40% GST, the net price is ₹7,142.86 and the GST ₹2,857.14."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is IGST charged instead of CGST and SGST?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When the supply goes from one state to another, and on imports. Within the same state, CGST and SGST (or UTGST) are charged in equal halves."
       }
     }
   ]
@@ -551,7 +583,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-11-06">Updated 6 November 2026</time> · Author: <a
+                                <time datetime="2026-12-31">Updated 31 December 2026</time> · Author: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">Anupam Mondal</a>
                                 · Rates per GST Council decision effective 22 Sep 2025
                             </div>
@@ -638,6 +670,22 @@
                         <li>Individual life and health insurance premiums became GST-free.</li>
                     </ul>
 
+<!-- misc-deep:a -->
+                    <h2>GST worked table: adding vs removing GST on ₹10,000</h2>
+                    <p>The same ₹10,000 at each GST 2.0 rate, worked both ways exactly as the calculator above does. <b>Add GST</b> when ₹10,000 is the price before tax (most business quotes). <b>Remove GST</b> when ₹10,000 already includes tax (an MRP or a shop bill).</p>
+                    <div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">GST rate</th><th scope="col" class="d-none d-sm-table-cell">Add GST: GST</th><th scope="col">Add GST: bill total</th><th scope="col">Remove GST: net price</th><th scope="col">Remove GST: GST inside</th></tr></thead><tbody><tr><th scope="row">5%</th><td class="d-none d-sm-table-cell">₹500.00</td><td>₹10,500.00</td><td>₹9,523.81</td><td>₹476.19</td></tr><tr><th scope="row">18%</th><td class="d-none d-sm-table-cell">₹1,800.00</td><td>₹11,800.00</td><td>₹8,474.58</td><td>₹1,525.42</td></tr><tr><th scope="row">40%</th><td class="d-none d-sm-table-cell">₹4,000.00</td><td>₹14,000.00</td><td>₹7,142.86</td><td>₹2,857.14</td></tr><tr><th scope="row">3%</th><td class="d-none d-sm-table-cell">₹300.00</td><td>₹10,300.00</td><td>₹9,708.74</td><td>₹291.26</td></tr></tbody></table></div>
+                    <p class="small text-muted">Check a row: enter ₹10,000, “Before GST” and 18% above and the calculator shows GST ₹1,800.00 and a total of ₹11,800.00. Switch to “Including GST” and it shows a net price of ₹8,474.58 and GST of ₹1,525.42.</p>
+                    <h2>CGST + SGST or IGST on ₹10,000</h2>
+                    <div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">GST rate</th><th scope="col">CGST (same state)</th><th scope="col">SGST / UTGST (same state)</th><th scope="col">IGST (another state)</th></tr></thead><tbody><tr><th scope="row">5%</th><td>2.5% = ₹250.00</td><td>2.5% = ₹250.00</td><td>5% = ₹500.00</td></tr><tr><th scope="row">18%</th><td>9% = ₹900.00</td><td>9% = ₹900.00</td><td>18% = ₹1,800.00</td></tr><tr><th scope="row">40%</th><td>20% = ₹2,000.00</td><td>20% = ₹2,000.00</td><td>40% = ₹4,000.00</td></tr></tbody></table></div>
+                    <p class="small text-muted">The buyer pays the same total either way. Within a state the tax is split half to the Centre (CGST) and half to the state (SGST, or UTGST in a Union Territory); between states the whole amount is IGST.</p>
+                    <h2>How to read the GST result</h2>
+                    <ul><li><b>Net amount (before GST)</b>: the price without tax. In “Including GST” mode this is the part of your amount that is not tax.</li><li><b>GST amount</b>: the tax on that net amount at the rate you picked.</li><li><b>Total amount (including GST)</b>: what the buyer pays: net amount + GST.</li><li><b>CGST / SGST or IGST rows</b>: how the GST amount is shown on the invoice, depending on the type of supply you picked.</li><li><b>The bar</b>: the share of the total that is price (blue) and tax (pink).</li></ul>
+                    <h2>GST rules to keep in mind</h2>
+                    <ul><li>The rate depends on the HSN code of the goods or the SAC code of the service. Check the CBIC rate notification for your item.</li><li>Whether you charge CGST + SGST or IGST depends on whether the supply stays within one state or crosses a state border. Imports carry IGST.</li><li>Prices printed for shoppers (MRP) already include GST. To find the tax inside, divide by (100 + rate) and multiply by 100 — never take the rate straight off the inclusive price.</li><li>Exempt items (0%) carry no GST at all. Choose 0% in the calculator to see the price unchanged.</li><li>GST replaced VAT and service tax from 1 July 2017. For old invoices see the <a href="vat-calculator">VAT calculator</a> and <a href="service-tax-calculator">service tax calculator</a>.</li></ul>
+                    <h2>A common mistake</h2>
+                    <div class="table-responsive"><table class="table table-sm small align-middle mb-1"><thead><tr><th scope="col">₹1,180 including 18% GST</th><th scope="col">GST</th><th scope="col">Net price</th></tr></thead><tbody><tr><th scope="row">Correct: 1,180 × 18 ÷ 118</th><td>₹180.00</td><td>₹1,000.00</td></tr><tr><th scope="row">Wrong: 18% of 1,180</th><td>₹212.40</td><td>₹967.60</td></tr></tbody></table></div>
+                    <p class="small text-muted">Taking 18% of the inclusive price overstates the tax by ₹32.40. Use “Including GST” in the calculator to get it right.</p>
+<!-- /misc-deep:a -->
                     <h2>Related calculators</h2>
                     <p>See also the <a href="income-tax-calculator">income tax calculator</a>,
                         <a href="tds-calculator">TDS calculator</a> and <a href="capital-gain-tax-calculator">capital
@@ -654,6 +702,16 @@
                     <p>For a sale within one state the GST is split half-and-half into CGST and SGST. For a sale between states, the full amount is charged as IGST. The total tax is the same.</p>
                     <h3>Is GST charged on health insurance?</h3>
                     <p>Individual health insurance and life insurance premiums are exempt from GST from 22 September 2025.</p>
+<!-- misc-deep:faq -->
+                    <h3>How much GST is charged on ₹10,000 at 18%?</h3>
+                    <p>₹1,800, so the bill total is ₹11,800. Within a state that is CGST ₹900 + SGST ₹900; for another state it is IGST ₹1,800.</p>
+                    <h3>How do I find the GST included in a ₹1,000 MRP at 5%?</h3>
+                    <p>Net price = 1,000 × 100 ÷ 105 = ₹952.38, so the GST inside is ₹47.62. Choose “Including GST” in the calculator to do this for any amount.</p>
+                    <h3>How is GST at 40% calculated?</h3>
+                    <p>The same way as other rates. On ₹10,000 before tax, GST is ₹4,000 and the total ₹14,000. If ₹10,000 already includes 40% GST, the net price is ₹7,142.86 and the GST ₹2,857.14.</p>
+                    <h3>When is IGST charged instead of CGST and SGST?</h3>
+                    <p>When the supply goes from one state to another, and on imports. Within the same state, CGST and SGST (or UTGST) are charged in equal halves.</p>
+<!-- /misc-deep:faq -->
                     <p class="small text-muted mt-5">Disclaimer: Results are estimates for planning. Tax and scheme rules
                         change; confirm with official sources or a qualified advisor before acting.</p>
                 </div>
