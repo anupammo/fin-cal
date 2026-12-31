@@ -215,3 +215,15 @@ Publish **2 new calculators per week** using the same template as the new pages 
 - [x] Sitemap resubmitted (owner, 26 Dec): read the same day, 451 pages.
 - [ ] Owner: request indexing for `/bank-fd-calculator`, `/money-hub`, `/80c-tax-saving-calculator`, `/hi/income-tax-calculator`, `/wishes`.
 - [ ] Owner: in 3–4 weeks, re-export "Crawled - currently not indexed" to see whether Hindi/Bengali pages start getting indexed.
+
+## 31 Dec 2026: parallel batch (live)
+- Bengali 80C planner; Hindi/Bengali XIRR pages; Hindi/Bengali hub guides (12 hubs). 474 pages.
+- Hindi/Bengali deep upgrades: HRA, EPF, gratuity, salary, TDS, capital gains, SIP, step-up SIP, lumpsum, SWP, CAGR.
+- English deep upgrades: loan EMI (4), GST, DA, leave encashment, retirement, NPS vs PPF vs EPF, FD, RD, savings,
+  compound/simple interest, inflation, bank FD/RD/savings hubs, PPF, SSY, NSC, NPS, PMJJBY, PMSBY.
+- Calculator fixes: old-vs-new break-even rounding; hi/bn salary defaults; EMI totals; compound quarterly = 4/yr;
+  inflation today's value; RD total invested; PPF tenure; NPS return and age; SGB exchange-bought short-term tax.
+- Install-app prompt on every page (button + card, en/hi/bn; GA4 `pwa_*` events). Money Hub restyled on the v3 design system.
+- [ ] Owner: mark `pwa_installed` as a GA4 key event.
+- [ ] Owner: confirm the "facts to confirm" list in the private plan file (NSC/NPS/PPF/SSY rules, DA pay-matrix figures, PMSBY tax).
+- Next (running): Hindi/Bengali versions of the new English deep pages; site-wide design audit.
