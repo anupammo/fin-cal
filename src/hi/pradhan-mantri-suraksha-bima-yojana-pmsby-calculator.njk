@@ -1,7 +1,7 @@
 ---json
 {
   "title": "PMSBY कैलकुलेटर: ₹20 में ₹2 लाख का दुर्घटना बीमा — परिवार का ख़र्च देखें | Nivesguru",
-  "description": "प्रधानमंत्री सुरक्षा बीमा योजना (PMSBY) कैलकुलेटर: परिवार के कितने लोगों का बीमा, साथ में PMJJBY लेंगे या नहीं — देखें सालाना प्रीमियम और दुर्घटना पर कितना मिलेगा।",
+  "description": "प्रधानमंत्री सुरक्षा बीमा योजना (PMSBY) कैलकुलेटर: उम्र, परिवार के कितने लोग और साथ में PMJJBY — देखें सालाना प्रीमियम, 70 तक कुल प्रीमियम और दुर्घटना पर कितना मिलेगा। नियम, दावा और PMSBY बनाम PMJJBY।",
   "translations": [
     "en",
     "hi",
@@ -143,16 +143,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -233,6 +237,8 @@
                                 <h2 class="h5 mb-3">PMSBY: आपका ख़र्च और कवर</h2>
                                 <div class="ng-kpi mb-3"><small>सालाना प्रीमियम (कुल)</small><span class="ng-big" id="prem">–</span></div>
                                 <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>दुर्घटना में मृत्यु/पूरी विकलांगता</small><b id="death">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>आंशिक विकलांगता</small><b id="part">–</b></div></div></div>
+                                <div class="ng-kpi mb-3"><small>70 की उम्र तक हर साल रिन्यू करें तो PMSBY का कुल प्रीमियम</small><b id="tot">–</b></div>
+                                <p class="small mb-2" id="yrs"></p>
                                 <p class="small mb-2" id="note"></p>
                                 <div class="ng-share mt-4 pt-3 border-top">
                                     <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=PMSBY%20%E0%A4%95%E0%A5%88%E0%A4%B2%E0%A4%95%E0%A5%81%E0%A4%B2%E0%A5%87%E0%A4%9F%E0%A4%B0%20%E2%80%93%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%9F%E0%A5%80%E0%A4%95%3A%20https%3A//nivesguru.in/hi/pradhan-mantri-suraksha-bima-yojana-pmsby-calculator" target="_blank" rel="noopener">WhatsApp पर शेयर करें</a>
@@ -246,7 +252,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · सरकार द्वारा तय प्रीमियम और कवर (जून–मई बीमा वर्ष)
                             </div>
@@ -260,6 +266,7 @@
     <script src="/calc-core.js"></script>
     <script>
         var T = {"ok": "हर सदस्य को ₹2 लाख का दुर्घटना कवर। प्रीमियम 1 जून से पहले बचत खाते से अपने-आप कटता है।", "both": "PMJJBY जोड़ने पर किसी भी कारण से मृत्यु पर ₹2 लाख और, दुर्घटना में मृत्यु पर कुल ₹4 लाख। (PMJJBY 50 की उम्र तक ही लिया जा सकता है।)", "no": "PMSBY 18 से 70 साल की उम्र तक के लिए है।"};
+        var TX = {"yrs": "लगभग {n} साल का कवर (70 की उम्र तक)।", "both_no": "PMJJBY में 50 की उम्र के बाद नहीं जुड़ सकते, इसलिए ऊपर सिर्फ़ PMSBY जोड़ा गया है।"};
         function bar(a, b) {
             var s = a + b;
             document.getElementById('b1').style.width = (s ? a / s * 100 : 0) + '%';
@@ -275,7 +282,9 @@
             var a = NG.val('age'), n = Math.max(1, Math.round(NG.val('n'))), both = document.getElementById('both').checked && a <= 50, ok = a >= 18 && a <= 70;
             NG.setText('prem', ok ? inr(n * (20 + (both ? 436 : 0))) : '—');
             NG.setText('death', ok ? inr(200000 + (both ? 200000 : 0)) : '—'); NG.setText('part', ok ? inr(100000) : '—');
-            NG.setText('note', ok ? (both ? T.both : T.ok) : T.no);
+            var yrs = Math.max(70 - Math.round(a), 1), want = document.getElementById('both').checked;
+            NG.setText('tot', ok ? inr(20 * yrs * n) : '—'); NG.setText('yrs', ok ? TX.yrs.replace('{n}', yrs) : '');
+            NG.setText('note', ok ? (both ? T.both : (want ? TX.both_no : T.ok)) : T.no);
         }
         NG.bind(calc);
     </script>
@@ -285,20 +294,42 @@
             <div class="row">
                 <div class="col-12 col-lg-10">
                     <h2>PMSBY क्या है</h2>
-                    <p>प्रधानमंत्री सुरक्षा बीमा योजना एक साल का दुर्घटना बीमा है। साल में सिर्फ़ ₹20 — एक चाय-नाश्ते जितना — और बदले में ₹2 लाख का कवर। सड़क हादसा, काम के दौरान चोट, डूबना, बिजली का करंट, साँप का काटना — दुर्घटना से मृत्यु या स्थायी विकलांगता होने पर पैसा मिलता है।</p>
-                    <p>जो लोग रोज़ सड़क पर, खेत में, फ़ैक्टरी या निर्माण-स्थल पर काम करते हैं, उनके परिवार के लिए यह ₹20 का सबसे समझदार ख़र्च है।</p>
+                    <p>प्रधानमंत्री सुरक्षा बीमा योजना एक साल का दुर्घटना बीमा है। साल में सिर्फ़ ₹20 — एक चाय-नाश्ते जितना — और बदले में ₹2 लाख का कवर। सड़क हादसा, काम के दौरान दुर्घटना, प्राकृतिक आपदा — दुर्घटना से मृत्यु या स्थायी विकलांगता होने पर पैसा मिलता है।</p>
+                    <p>जो लोग रोज़ सड़क पर, खेत में, फ़ैक्टरी या निर्माण-स्थल पर काम करते हैं, उनके परिवार के लिए यह कम ख़र्च वाली एक बुनियादी सुरक्षा है। बीमारी से मृत्यु पर यह बीमा कुछ नहीं देता।</p>
                     <div class="row g-2 my-3">
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>प्रीमियम</small><b>₹20 साल</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>उम्र</small><b>18 से 70 साल</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>बीमा वर्ष</small><b>1 जून से 31 मई</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ऑटो-डेबिट</small><b>31 मई तक</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ज़रूरी</small><b>बचत खाता + आधार</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>एक व्यक्ति</small><b>सिर्फ़ एक खाते से</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>एक व्यक्ति</small><b>सिर्फ़ एक पॉलिसी</b></div></div>
                     </div>
                     <h2>कब, कितना मिलता है</h2>
                     <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr><th>दुर्घटना का नतीजा</th><th class="text-end">कितना मिलेगा</th></tr></thead><tbody><tr><td>मृत्यु</td><td class="text-end">₹2,00,000 (नॉमिनी को)</td></tr><tr><td>दोनों आँखें, या दोनों हाथ/पैर का पूरी तरह बेकार होना</td><td class="text-end">₹2,00,000</td></tr><tr><td>एक आँख, या एक हाथ/पैर का पूरी तरह बेकार होना</td><td class="text-end">₹1,00,000</td></tr></tbody></table></div>
                     <p>इलाज का ख़र्च (अस्पताल का बिल) इस बीमे में नहीं आता — उसके लिए आयुष्मान भारत या अलग हेल्थ बीमा देखें।</p>
+                    <!-- savings-hibn:a -->
+                    <h2>70 की उम्र तक हर साल रिन्यू करें तो कुल कितना प्रीमियम</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>जुड़ने की उम्र</th><th class="text-end">कवर के साल (लगभग)</th><th class="text-end">कुल प्रीमियम (₹20 हर साल)</th></tr></thead><tbody><tr><td>18 साल</td><td class="text-end">52</td><td class="text-end">₹1,040</td></tr><tr><td>25 साल</td><td class="text-end">45</td><td class="text-end">₹900</td></tr><tr><td>30 साल</td><td class="text-end">40</td><td class="text-end">₹800</td></tr><tr><td>40 साल</td><td class="text-end">30</td><td class="text-end">₹600</td></tr><tr><td>50 साल</td><td class="text-end">20</td><td class="text-end">₹400</td></tr><tr><td>60 साल</td><td class="text-end">10</td><td class="text-end">₹200</td></tr><tr><td>65 साल</td><td class="text-end">5</td><td class="text-end">₹100</td></tr></tbody></table></div>
+                    <p>ऊपर का कैलकुलेटर आपकी उम्र से यही हिसाब करता है (परिवार के जितने लोग चुनें, उतने गुना)। प्रीमियम उम्र से नहीं बदलता — सबके लिए ₹20 साल।</p>
+                    <h2>PMSBY और PMJJBY साथ में</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th></th><th>PMJJBY</th><th>PMSBY</th><th>दोनों साथ</th></tr></thead><tbody><tr><td>सालाना प्रीमियम</td><td>₹436</td><td>₹20</td><td>₹456</td></tr><tr><td>बीमारी या किसी भी कारण से मृत्यु</td><td>₹2 लाख</td><td>—</td><td>₹2 लाख</td></tr><tr><td>दुर्घटना में मृत्यु</td><td>₹2 लाख</td><td>₹2 लाख</td><td>₹4 लाख</td></tr><tr><td>दुर्घटना से पूरी स्थायी विकलांगता</td><td>—</td><td>₹2 लाख</td><td>₹2 लाख</td></tr><tr><td>दुर्घटना से आंशिक स्थायी विकलांगता</td><td>—</td><td>₹1 लाख</td><td>₹1 लाख</td></tr><tr><td>जुड़ने की उम्र</td><td>18 से 50 (कवर 55 तक)</td><td>18 से 70</td><td></td></tr></tbody></table></div>
+                    <p>बीमारी से मृत्यु के लिए जीवन बीमा चाहिए, जैसे <a href="/hi/pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator">PMJJBY</a> (₹436 साल, 50 की उम्र तक जुड़ सकते हैं)।</p>
+                    <!-- /savings-hibn:a -->
+                    <!-- savings-hibn:b -->
+                    <h2>PMSBY के नियम एक जगह</h2>
+                    <ul>
+                        <li><b>कौन जुड़ सकता है:</b> 18 से 70 साल का कोई भी व्यक्ति जिसका बैंक या पोस्ट ऑफ़िस में बचत खाता है और जो ऑटो-डेबिट की सहमति देता है। एक व्यक्ति की एक ही पॉलिसी, चाहे कई खाते हों — दूसरी पॉलिसी रद्द हो जाती है।</li>
+                        <li><b>प्रीमियम:</b> ₹20 साल, 31 मई तक खाते से अपने-आप कटता है; बीमा वर्ष 1 जून से 31 मई। उस दिन खाते में पैसा रखें।</li>
+                        <li><b>किसमें मिलता है:</b> दुर्घटना से मृत्यु या स्थायी विकलांगता, प्राकृतिक आपदा और हत्या समेत। आत्महत्या और बीमारी से मृत्यु इसमें शामिल नहीं।</li>
+                        <li><b>दावा:</b> दुर्घटना के 30 दिन के अंदर बैंक शाखा में दावा फ़ॉर्म दें, बैंक जो काग़ज़ माँगे उनके साथ।</li>
+                        <li><b>टैक्स:</b> PMSBY का प्रीमियम 80C में नहीं गिना जाता।</li>
+                        <li>जुड़ना सिर्फ़ अपनी बैंक शाखा, पोस्ट ऑफ़िस, नेट बैंकिंग या बैंक के अपने ऐप से करें। जुड़ाने के लिए किसी को आपका PIN, OTP या पासवर्ड नहीं चाहिए — ऐसा माँगने वाले कॉल को नज़रअंदाज़ करें।</li>
+                    </ul>
+                    <p>यह भी देखें: <a href="/hi/apy-calculator">अटल पेंशन योजना</a> · <a href="/hi/retirement-pension-calculators">रिटायरमेंट और पेंशन कैलकुलेटर</a> · <a href="/hi/post-office-scheme-calculators">पोस्ट ऑफ़िस योजनाएँ</a></p>
+                    <!-- /savings-hibn:b -->
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
                         <div class="card-body"><p class="fw-semibold mb-1">PMSBY + PMJJBY = ₹456 में दोहरी सुरक्षा</p><div class="mb-0">दोनों योजनाएँ साथ लें तो साल का ख़र्च ₹456 है। दुर्घटना में मृत्यु पर नॉमिनी को कुल ₹4 लाख, और बीमारी से मृत्यु पर ₹2 लाख मिलते हैं। (PMJJBY में 50 की उम्र तक ही जुड़ सकते हैं।)</div></div>
                     </div>
@@ -306,7 +337,7 @@
                     <ul>
                         <li>दुर्घटना के बाद पुलिस में FIR/रिपोर्ट ज़रूर करवाएँ — दावे में इसकी ज़रूरत पड़ती है।</li>
                         <li>मृत्यु के मामले में पोस्टमार्टम रिपोर्ट और मृत्यु प्रमाणपत्र, विकलांगता के मामले में सरकारी डॉक्टर का प्रमाणपत्र लगता है।</li>
-                        <li>दावा दुर्घटना के 30 दिन के भीतर बैंक शाखा में देना अच्छा रहता है; देर हो जाए तो भी बैंक से बात करें।</li>
+                        <li>दावा दुर्घटना के 30 दिन के भीतर बैंक शाखा में दें; देर हो जाए तो भी बैंक से बात करें।</li>
                         <li>नॉमिनी का नाम सही हो और परिवार को इस बीमे की जानकारी हो — यही सबसे ज़रूरी बात है।</li>
                     </ul>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
@@ -318,11 +349,17 @@
                     <h3>PMSBY में किन हालात में पैसा मिलता है?</h3>
                     <p>दुर्घटना से मृत्यु या पूरी स्थायी विकलांगता पर ₹2 लाख, और आंशिक स्थायी विकलांगता (एक आँख या एक हाथ/पैर) पर ₹1 लाख। बीमारी से मृत्यु पर यह बीमा नहीं देता।</p>
                     <h3>PMSBY में किस उम्र तक जुड़ सकते हैं?</h3>
-                    <p>18 से 70 साल की उम्र तक। बुज़ुर्ग माता-पिता के लिए भी, अगर उनका बचत खाता है, यह आसान सुरक्षा है।</p>
+                    <p>18 से 70 साल की उम्र तक। 30 की उम्र में जुड़कर 70 तक हर साल रिन्यू करें तो 40 साल में कुल ₹800 प्रीमियम लगता है।</p>
                     <h3>क्या पूरे परिवार का PMSBY ले सकते हैं?</h3>
                     <p>हाँ, पर हर सदस्य का अपना बचत खाता होना चाहिए, क्योंकि बीमा खाते से जुड़ा होता है। चार लोगों का बीमा साल में सिर्फ़ ₹80 में हो जाता है।</p>
                     <h3>PMSBY कैसे बंद होता है?</h3>
                     <p>खाते में 31 मई को पैसा न हो, खाता बंद हो जाए, या उम्र 70 पार हो जाए तो बीमा रुक जाता है। बाद में फिर से जुड़ सकते हैं।</p>
+                    <h3>क्या सिर्फ़ PMSBY काफ़ी है?</h3>
+                    <p>यह सिर्फ़ दुर्घटना का बीमा है। बीमारी से मृत्यु के लिए PMJJBY (₹436 साल, 50 तक जुड़ सकते हैं) जोड़ें; दोनों मिलाकर ₹456 साल में दुर्घटना से मृत्यु पर ₹4 लाख और बीमारी से मृत्यु पर ₹2 लाख मिलते हैं।</p>
+                    <h3>क्या दो बैंकों से PMSBY ले सकते हैं?</h3>
+                    <p>नहीं। एक व्यक्ति की एक ही PMSBY पॉलिसी हो सकती है; दो खातों से जुड़ें तो दूसरी रद्द हो जाती है।</p>
+                    <h3>क्या PMSBY के प्रीमियम पर 80C छूट मिलती है?</h3>
+                    <p>नहीं, PMSBY का प्रीमियम 80C में नहीं गिना जाता। यह ₹20 का दुर्घटना कवर है, टैक्स बचाने वाला निवेश नहीं।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>

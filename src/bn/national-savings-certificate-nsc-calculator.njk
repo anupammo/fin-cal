@@ -1,7 +1,7 @@
 ---json
 {
   "title": "NSC ক্যালকুলেটর 2026: 7.7% সুদে 5 বছরে কত পাবেন? | Nivesguru",
-  "description": "জাতীয় সঞ্চয় পত্র (NSC) ক্যালকুলেটর বাংলায়: টাকা বসান, দেখুন 5 বছর পরে ম্যাচিওরিটি, প্রতি বছরের সুদ আর 80C-তে কত ছাড়। অক্টোবর–ডিসেম্বর 2026-এর 7.7% হার।",
+  "description": "জাতীয় সঞ্চয় পত্র (NSC) ক্যালকুলেটর বাংলায়: টাকা বসান, দেখুন 5 বছর পরে ম্যাচিওরিটি, প্রতি বছরের সুদ আর 80C-তে কত ছাড়। সুদের টেবিল, নিয়ম, NSC বনাম KVP, TD, PPF। অক্টোবর–ডিসেম্বর 2026-এর 7.7% হার।",
   "translations": [
     "en",
     "hi",
@@ -209,7 +209,7 @@
                                 </nav>
                                 <h1 class="lead fs-3 mb-2">NSC ক্যালকুলেটর — 5 বছর, 7.7% সুদ, 80C-তে ছাড়</h1>
 <p class="ng-ratecheck small text-muted mb-3 mx-auto" style="max-width:48rem">বর্তমান সুদের হার: <b>বছরে 7.7%, প্রতি বছর চক্রবৃদ্ধি</b> (অক্টোবর–ডিসেম্বর 2026 ত্রৈমাসিক)। অর্থ মন্ত্রকের বিজ্ঞপ্তি মিলিয়ে 13 ডিসেম্বর 2026 তারিখে যাচাই করা · সূত্র: <a href="https://www.nsiindia.gov.in/" rel="noopener" target="_blank">ন্যাশনাল সেভিংস ইনস্টিটিউট</a> · পরের পর্যালোচনা 1 জানুয়ারি 2027।</p>
-                                <p class="text-muted small mb-4">বছরে 7.7% · 5 বছর · সুদেও 80C</p>
+                                <p class="text-muted small mb-4">বছরে 7.7% · 5 বছর · সুদেও 80C (পুরনো ব্যবস্থা)</p>
                                 <form class="ng-calc" onsubmit="return false">
         <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">চটজলদি বাছুন:</small><button type="button" class="ng-chip" data-for="amt" data-pick="10000">₹10,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="50000">₹50,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="100000">₹1 লাখ</button><button type="button" class="ng-chip" data-for="amt" data-pick="150000">₹1.5 লাখ</button></div>
         <div class="mb-3">
@@ -238,6 +238,7 @@
                                 <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>আপনার জমা</small><b id="inv">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>মোট সুদ</small><b id="int">–</b></div></div></div>
                                 <div class="ng-bar mb-1"><span id="b1" style="background:#0071e3"></span><span id="b2" style="background:#1d7a37"></span></div>
                                 <div class="ng-legend small mb-3"><span style="background:#0071e3"></span>আপনার জমা &nbsp;<span style="background:#1d7a37"></span>সুদ</div>
+                                <p class="small mb-2" id="c80"></p>
                                 <div class="table-responsive" style="max-height:330px"><table class="table table-sm ng-table">
                                     <thead><tr><th>বছর</th><th class="text-end">সেই বছরের সুদ</th><th class="text-end">80C-তে আবার ছাড়?</th></tr></thead><tbody id="yearRows"></tbody></table></div>
                                 <div class="ng-share mt-4 pt-3 border-top">
@@ -252,7 +253,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">আপডেট: 12 ডিসেম্বর 2026</time> · লেখক: <a
+                                <time datetime="2026-12-31">আপডেট: 31 ডিসেম্বর 2026</time> · লেখক: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">অনুপম মণ্ডল</a>
                                 · অক্টোবর–ডিসেম্বর 2026-এর পোস্ট অফিসের হার; সুদ বছরে বছরে যোগ হয়
                             </div>
@@ -266,6 +267,7 @@
     <script src="/calc-core.js"></script>
     <script>
         var T = {"yes": "হ্যাঁ (পুরনো ব্যবস্থা)", "no": "না — কর লাগবে"};
+        var TX = {"c80": "পুরনো কর ব্যবস্থায় 1–4 বছরের সুদ, যা 80C-তে যোগ করা যায়: {v}"};
         function bar(a, b) {
             var s = a + b;
             document.getElementById('b1').style.width = (s ? a / s * 100 : 0) + '%';
@@ -281,6 +283,7 @@
             var P = NG.val('amt'), r = NG.val('rate') / 100, v = P, out = [];
             for (var y = 1; y <= 5; y++) { var it = v * r; v += it; out.push([y, inr(it), y < 5 ? T.yes : T.no]); }
             NG.setText('mat', inr(v)); NG.setText('inv', inr(P)); NG.setText('int', inr(v - P)); bar(P, v - P); rows(out);
+            NG.setText('c80', TX.c80.replace('{v}', inr(P * Math.pow(1 + r, 4) - P)));
         }
         Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
             b.addEventListener('click', function () {
@@ -296,8 +299,9 @@
             <div class="row">
                 <div class="col-12 col-lg-10">
                     <h2>NSC — কর বাঁচানোর পোস্ট অফিস সার্টিফিকেট</h2>
-                    <p>জাতীয় সঞ্চয় পত্র (NSC) 5 বছরের সরকারি সার্টিফিকেট। পোস্ট অফিসে টাকা রাখুন, 5 বছর পরে সুদসহ ফেরত। এখন এতে বছরে 7.7% সুদ, যা প্রতি বছর আসলের সঙ্গে যোগ হতে থাকে, তবে হাতে আসে ম্যাচিওরিটিতেই।</p>
+                    <p>জাতীয় সঞ্চয় পত্র (NSC) 5 বছরের সরকারি সার্টিফিকেট। পোস্ট অফিসে টাকা রাখুন, 5 বছর পরে সুদসহ ফেরত। অক্টোবর–ডিসেম্বর 2026-এ এতে বছরে 7.7% সুদ, যা প্রতি বছর আসলের সঙ্গে যোগ হতে থাকে, তবে হাতে আসে ম্যাচিওরিটিতেই। কেনার দিনের হারই পুরো 5 বছর চলে।</p>
                     <p>পুরনো কর ব্যবস্থায় থাকলে NSC-র বিশেষ সুবিধা হলো, রাখা টাকায় 80C ছাড় মেলে, <b>আর</b> প্রথম চার বছরের সুদও আবার 80C-তে ধরা হয়।</p>
+                    <p class="small text-muted">মনে রাখবেন: এখানে লেখা নিয়ম আর হার ভারত সরকারের প্রকল্পের; NSC কেনা যায় ভারতের পোস্ট অফিসে।</p>
                     <div class="row g-2 my-3">
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>সুদ</small><b>বছরে 7.7%</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>মেয়াদ</small><b>5 বছর</b></div></div>
@@ -306,17 +310,38 @@
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>সুদ পাবেন</small><b>ম্যাচিওরিটিতে</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ঝুঁকি</small><b>সরকারি গ্যারান্টি</b></div></div>
                     </div>
-                    <h2>₹1 লাখের NSC: বছর ধরে ধরে</h2>
+                    <!-- savings-hibn:a -->
+                    <h2>NSC সুদের টেবিল (7.7%, অক্টোবর–ডিসেম্বর 2026)</h2>
+                    <p>সুদ বছরে একবার যোগ হয় আর 5 বছর পরে জমার সঙ্গে একসঙ্গে পাওয়া যায়। ওপরের ক্যালকুলেটরও এই অঙ্কই দেখায়:</p>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>বছর</th><th class="text-end">সেই বছরের সুদ</th><th class="text-end">বছর শেষে টাকা</th></tr></thead><tbody><tr><td>1</td><td class="text-end">₹7,700</td><td class="text-end">₹1,07,700</td></tr><tr><td>2</td><td class="text-end">₹8,293</td><td class="text-end">₹1,15,993</td></tr><tr><td>3</td><td class="text-end">₹8,931</td><td class="text-end">₹1,24,924</td></tr><tr><td>4</td><td class="text-end">₹9,619</td><td class="text-end">₹1,34,543</td></tr><tr><td>5</td><td class="text-end">₹10,360</td><td class="text-end"><b>₹1,44,903</b></td></tr></tbody></table></div>
-                    <p>5 বছরে ₹1 লাখ হয় ₹1,44,903 — প্রায় ₹44,900 সুদ। প্রতি ₹1,000-এর সার্টিফিকেটে ফেরত ₹1,449।</p>
+                        <thead><tr><th>আপনি রাখলেন</th><th class="text-end">5 বছরে সুদ</th><th class="text-end">ম্যাচিওরিটিতে</th></tr></thead><tbody><tr><td>₹1,000</td><td class="text-end">₹449</td><td class="text-end">₹1,449</td></tr><tr><td>₹10,000</td><td class="text-end">₹4,490</td><td class="text-end">₹14,490</td></tr><tr><td>₹50,000</td><td class="text-end">₹22,452</td><td class="text-end">₹72,452</td></tr><tr><td>₹1,00,000</td><td class="text-end">₹44,903</td><td class="text-end"><b>₹1,44,903</b></td></tr><tr><td>₹1,50,000</td><td class="text-end">₹67,355</td><td class="text-end">₹2,17,355</td></tr><tr><td>₹5,00,000</td><td class="text-end">₹2,24,517</td><td class="text-end">₹7,24,517</td></tr></tbody></table></div>
+                    <h3>₹1 লাখের NSC: বছর ধরে ধরে, আর 80C-তে কী ধরা হয়</h3>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>বছর</th><th class="text-end">সেই বছরের সুদ</th><th class="text-end">বছর শেষে টাকা</th><th class="text-end d-none d-sm-table-cell">80C-তে আবার ছাড়? (পুরনো ব্যবস্থা)</th></tr></thead><tbody><tr><td>1</td><td class="text-end">₹7,700</td><td class="text-end">₹1,07,700</td><td class="text-end d-none d-sm-table-cell">হ্যাঁ, আবার বিনিয়োগ ধরা হয়</td></tr><tr><td>2</td><td class="text-end">₹8,293</td><td class="text-end">₹1,15,993</td><td class="text-end d-none d-sm-table-cell">হ্যাঁ, আবার বিনিয়োগ ধরা হয়</td></tr><tr><td>3</td><td class="text-end">₹8,931</td><td class="text-end">₹1,24,924</td><td class="text-end d-none d-sm-table-cell">হ্যাঁ, আবার বিনিয়োগ ধরা হয়</td></tr><tr><td>4</td><td class="text-end">₹9,619</td><td class="text-end">₹1,34,544</td><td class="text-end d-none d-sm-table-cell">হ্যাঁ, আবার বিনিয়োগ ধরা হয়</td></tr><tr><td>5</td><td class="text-end">₹10,360</td><td class="text-end"><b>₹1,44,903</b></td><td class="text-end d-none d-sm-table-cell">না — কর লাগবে</td></tr></tbody></table></div>
+                    <p>5 বছরে ₹1 লাখ হয় ₹1,44,903 — প্রায় ₹44,903 সুদ। প্রতি ₹1,000-এর সার্টিফিকেটে ফেরত ₹1,449। টাকায় পূর্ণ সংখ্যা করা।</p>
+                    <!-- /savings-hibn:a -->
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">80C-র দ্বিগুণ সুবিধা কীভাবে নেবেন</p><div class="mb-0">প্রথম বছর ₹1 লাখের NSC-তে 80C-তে ₹1 লাখ ছাড় নিন। পরের বছর রিটার্ন ভরার সময় প্রথম বছরের ₹7,700 সুদ "Income from other sources"-এ দেখান, আর সেই ₹7,700-ই 80C-তেও লিখুন — কর প্রায় কাটাকাটি হয়ে যায়। পঞ্চম বছরের সুদে (₹10,360) এই ছাড় নেই, তাতে কর দিতে হয়।</div></div>
+                        <div class="card-body"><p class="fw-semibold mb-1">80C-র দ্বিগুণ সুবিধা কীভাবে নেবেন</p><div class="mb-0">প্রথম বছর ₹1 লাখের NSC-তে 80C-তে ₹1 লাখ ছাড় নিন। পরের বছর রিটার্ন ভরার সময় প্রথম বছরের ₹7,700 সুদ "Income from other sources"-এ দেখান, আর সেই টাকাই 80C-তেও লিখুন — 80C-র ₹1.5 লাখের সীমায় জায়গা থাকলে ওই সুদে কর প্রায় হয় না। চার বছরে এভাবে মোট ₹34,544। পঞ্চম বছরের সুদ (₹10,360) আবার বিনিয়োগ হয় না, তাতে কর দিতে হয়। নতুন কর ব্যবস্থায় 80C নেই, সেখানে পুরো সুদই করযোগ্য।</div></div>
                     </div>
+                    <!-- savings-hibn:b -->
+                    <h2>NSC-র নিয়ম এক জায়গায়</h2>
+                    <ul>
+                        <li><b>কে কিনতে পারেন:</b> ভারতে বসবাসকারী ব্যক্তি — একা, বা 3 জন প্রাপ্তবয়স্ক পর্যন্ত জয়েন্টে। নাবালকের জন্য অভিভাবক কিনতে পারেন, আর 10 বছর বা তার বেশি বয়সী সন্তান নিজের নামেও রাখতে পারে। NRI, HUF আর ট্রাস্ট নতুন NSC কিনতে পারে না।</li>
+                        <li><b>টাকা:</b> কমপক্ষে ₹1,000, তারপর ₹100-র গুণিতকে। ওপরে কোনো সীমা নেই।</li>
+                        <li><b>মেয়াদ:</b> 5 বছর। কেনার দিনের হার পুরো 5 বছর চলে।</li>
+                        <li><b>আগে ভাঙানো:</b> শুধু মালিকের মৃত্যু, আদালতের নির্দেশ, বা বন্ধক রাখা সার্টিফিকেট ঋণদাতা নিলে। এক বছরের মধ্যে ভাঙালে শুধু জমার টাকা ফেরত, সুদ নয়।</li>
+                        <li><b>লোন:</b> NSC ব্যাংক বা অন্য অনুমোদিত ঋণদাতার কাছে বন্ধক রেখে লোন নেওয়া যায়।</li>
+                        <li><b>কর:</b> জমায় 80C শুধু পুরনো ব্যবস্থায়। সুদ দুই ব্যবস্থাতেই আপনার স্ল্যাব অনুযায়ী করযোগ্য; TDS কাটে না, তাই রিটার্নে নিজেই দেখান।</li>
+                    </ul>
+                    <h2>NSC, KVP, পোস্ট অফিস TD না PPF?</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>প্রকল্প</th><th>সুদ (অক্টোবর–ডিসেম্বর 2026)</th><th>মেয়াদ</th><th>80C (পুরনো ব্যবস্থা)</th></tr></thead><tbody><tr><td>NSC</td><td>7.7%, বছরে চক্রবৃদ্ধি, ম্যাচিওরিটিতে</td><td>5 বছর</td><td>হ্যাঁ, 1–4 বছরের সুদও</td></tr><tr><td><a href="/bn/kvp-calculator">KVP</a></td><td>7.5% — টাকা 115 মাসে দ্বিগুণ</td><td>115 মাস</td><td>না</td></tr><tr><td><a href="/bn/post-office-time-deposit-td-calculator">পোস্ট অফিস TD (5 বছর)</a></td><td>7.5%, সুদ প্রতি বছর পাওয়া যায়</td><td>5 বছর</td><td>হ্যাঁ</td></tr><tr><td><a href="/bn/ppf-calculator">PPF</a></td><td>7.1%, সুদ করমুক্ত</td><td>15 বছর</td><td>হ্যাঁ</td></tr></tbody></table></div>
+                    <p>নতুন কর ব্যবস্থায় 80C-র সুবিধা নেই, তখন NSC শুধু একটা নিরাপদ 5 বছরের বিনিয়োগ — এর হার পোস্ট অফিস TD আর <a href="/bn/fixed-deposit-fd-calculator">ব্যাংক FD</a>-র সঙ্গে মিলিয়ে দেখুন। মোট 80C সঞ্চয় দেখুন <a href="/bn/80c-tax-saving-calculator">80C কর সঞ্চয় প্ল্যানারে</a>, আর কর <a href="/bn/income-tax-calculator">আয়কর ক্যালকুলেটরে</a>।</p>
+                    <!-- /savings-hibn:b -->
                     <h2>কেনার আগে জেনে নিন</h2>
                     <ul>
-                        <li>টাকা 5 বছর আটকে থাকে। শুধু অ্যাকাউন্টধারীর মৃত্যু বা আদালতের নির্দেশেই আগে তোলা যায় — জরুরি তহবিল এতে রাখবেন না।</li>
-                        <li>নতুন কর ব্যবস্থা নিলে 80C ছাড় পাবেন না; তখন NSC শুধু একটা নিরাপদ 5 বছরের বিনিয়োগ, এর তুলনা করুন পোস্ট অফিসের 5 বছরের TD-র (7.5%) সঙ্গে।</li>
+                        <li>টাকা 5 বছর আটকে থাকে। মৃত্যু, আদালতের নির্দেশ বা বন্ধকের মতো হাতে-গোনা ক্ষেত্রেই আগে তোলা যায় — জরুরি তহবিল এতে রাখবেন না।</li>
+                        <li>নতুন কর ব্যবস্থা নিলে 80C ছাড় পাবেন না; তখন এর তুলনা করুন পোস্ট অফিসের 5 বছরের TD-র (7.5%) সঙ্গে।</li>
                         <li>TDS কাটে না, কিন্তু সুদ করযোগ্য — রিটার্নে অবশ্যই দেখাবেন।</li>
                         <li>NSC ব্যাংকে বন্ধক রেখে লোন নেওয়া যায়।</li>
                     </ul>
@@ -327,13 +352,19 @@
                     <h3>₹1 লাখের NSC 5 বছরে কত হবে?</h3>
                     <p>7.7% হারে ₹1,44,903, মানে প্রায় ₹44,903 সুদ। সুদ প্রতি বছর যোগ হয় কিন্তু পাওয়া যায় 5 বছর পরে একসঙ্গে।</p>
                     <h3>NSC-র সুদে কি কর লাগে?</h3>
-                    <p>হ্যাঁ, সুদ করযোগ্য। তবে পুরনো ব্যবস্থায় প্রথম চার বছরের সুদ আবার 80C-তে বিনিয়োগ ধরা হয়, তাই তাতে কর প্রায় হয় না। শেষ বছরের সুদ পুরোপুরি করযোগ্য।</p>
+                    <p>হ্যাঁ, সুদ করযোগ্য। তবে পুরনো ব্যবস্থায় প্রথম চার বছরের সুদ আবার 80C-তে বিনিয়োগ ধরা হয়, তাই 80C-র সীমায় জায়গা থাকলে তাতে কর প্রায় হয় না। শেষ বছরের সুদ পুরোপুরি করযোগ্য।</p>
                     <h3>NSC-তে কত টাকা রাখা যায়?</h3>
-                    <p>কমপক্ষে ₹1,000, ওপরে কোনো সীমা নেই। তবে 80C-তে মোট ছাড় ₹1.5 লাখ পর্যন্তই, যার মধ্যে PPF, ELSS, বিমার প্রিমিয়াম ইত্যাদিও আছে।</p>
+                    <p>কমপক্ষে ₹1,000, তারপর ₹100-র গুণিতকে; ওপরে কোনো সীমা নেই। তবে 80C-তে মোট ছাড় ₹1.5 লাখ পর্যন্তই, যার মধ্যে PPF, ELSS, বিমার প্রিমিয়াম ইত্যাদিও আছে।</p>
                     <h3>NSC ভালো না PPF?</h3>
-                    <p>PPF-এর সুদ (7.1%) পুরোপুরি করমুক্ত আর 15 বছর চলে। NSC-র সুদ বেশি (7.7%) কিন্তু করযোগ্য, আর মাত্র 5 বছরের লক। লম্বা লক্ষ্যে PPF, 5 বছরের জন্য NSC ভালো।</p>
+                    <p>PPF-এর সুদ (7.1%) পুরোপুরি করমুক্ত আর 15 বছর চলে। NSC-র সুদ (7.7%) করযোগ্য, আর মাত্র 5 বছরের লক। লম্বা লক্ষ্যে PPF, 5 বছরের জন্য NSC ভালো।</p>
                     <h3>NSC কি অনলাইনে কেনা যায়?</h3>
                     <p>হ্যাঁ, পোস্ট অফিসে সেভিংস অ্যাকাউন্ট থাকলে India Post-এর ইন্টারনেট ব্যাংকিং থেকে NSC কেনা যায়। নইলে যে কোনো পোস্ট অফিসে ফর্ম ভরে।</p>
+                    <h3>NSC-র সুদের কতটা 80C-তে যোগ করা যায়?</h3>
+                    <p>পুরনো ব্যবস্থায় 1 থেকে 4 বছরের সুদ। ₹1 লাখের NSC-তে 7.7% হারে চার বছরে মোট ₹34,544 (প্রতি বছর সেই বছরের সুদ)। পঞ্চম বছরের সুদ শুধু করযোগ্য।</p>
+                    <h3>NSC-র সুদে কি TDS কাটে?</h3>
+                    <p>না। NSC-তে TDS কাটে না, তাই রিটার্ন ভরার সময় সুদ "Income from other sources"-এ নিজেই যোগ করুন।</p>
+                    <h3>NRI-রা কি NSC কিনতে পারেন?</h3>
+                    <p>না, শুধু ভারতে বসবাসকারীরা নতুন NSC কিনতে পারেন। NRI হওয়ার আগে কেনা NSC ম্যাচিওরিটি পর্যন্ত রাখা যায়।</p>
                     <p class="small text-muted mt-5">সতর্কতা: এখানে দেখানো ফল পরিকল্পনার জন্য আনুমানিক হিসাব। সুদের হার ও প্রকল্পের নিয়ম বদলায়; কোনো সিদ্ধান্ত নেওয়ার আগে পোস্ট অফিস, ব্যাংক বা যোগ্য পরামর্শদাতার কাছ থেকে মিলিয়ে নিন।</p>
                 </div>
             </div>

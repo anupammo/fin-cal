@@ -1,7 +1,7 @@
 ---json
 {
   "title": "PMJJBY कैलकुलेटर: ₹436 में ₹2 लाख का जीवन बीमा — आपका प्रीमियम कितना? | Nivesguru",
-  "description": "प्रधानमंत्री जीवन ज्योति बीमा योजना (PMJJBY) कैलकुलेटर: उम्र और जुड़ने का महीना चुनें, देखें पहले साल का प्रीमियम, हर साल का ख़र्च और परिवार के लिए कुल कवर।",
+  "description": "प्रधानमंत्री जीवन ज्योति बीमा योजना (PMJJBY) कैलकुलेटर: उम्र और जुड़ने का महीना चुनें, देखें पहले साल का प्रीमियम, 55 तक कुल प्रीमियम और परिवार के लिए कुल कवर। PMJJBY बनाम PMSBY, नियम और दावा।",
   "translations": [
     "en",
     "hi",
@@ -143,16 +143,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -233,6 +237,8 @@
                                 <h2 class="h5 mb-3">PMJJBY: आपका प्रीमियम</h2>
                                 <div class="ng-kpi mb-3"><small>पहले साल का प्रीमियम</small><span class="ng-big" id="prem">–</span></div>
                                 <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>अगले साल से (हर साल)</small><b id="next">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>कुल जीवन बीमा कवर</small><b id="cover">–</b></div></div></div>
+                                <div class="ng-kpi mb-3"><small>55 की उम्र तक हर साल रिन्यू करें तो कुल प्रीमियम</small><b id="tot">–</b></div>
+                                <p class="small mb-2" id="yrs"></p>
                                 <p class="small mb-2" id="note"></p>
                                 <div class="ng-share mt-4 pt-3 border-top">
                                     <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=PMJJBY%20%E0%A4%95%E0%A5%88%E0%A4%B2%E0%A4%95%E0%A5%81%E0%A4%B2%E0%A5%87%E0%A4%9F%E0%A4%B0%20%E2%80%93%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%9F%E0%A5%80%E0%A4%95%3A%20https%3A//nivesguru.in/hi/pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator" target="_blank" rel="noopener">WhatsApp पर शेयर करें</a>
@@ -246,7 +252,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · सरकार द्वारा तय प्रीमियम और कवर (जून–मई बीमा वर्ष)
                             </div>
@@ -259,7 +265,8 @@
     <!-- ng-early-calc -->
     <script src="/calc-core.js"></script>
     <script>
-        var T = {"ok": "ऑटो-डेबिट 25 मई से 31 मई के बीच होता है। कवर 55 साल की उम्र तक चलता है। प्रति व्यक्ति रोज़ का ख़र्च सिर्फ़ ₹1.2।", "no": "PMJJBY में 18 से 50 साल की उम्र में ही जुड़ सकते हैं। 50 से ऊपर हैं तो PMSBY (दुर्घटना बीमा) 70 साल तक मिलता है।"};
+        var T = {"ok": "प्रीमियम हर साल 31 मई तक बचत खाते से अपने-आप कटता है। कवर 55 साल की उम्र तक चलता है। प्रति व्यक्ति रोज़ का ख़र्च सिर्फ़ ₹1.2।", "no": "PMJJBY में 18 से 50 साल की उम्र में ही जुड़ सकते हैं। 50 से ऊपर हैं तो PMSBY (दुर्घटना बीमा) 70 साल तक मिलता है।"};
+        var TX = {"yrs": "लगभग {n} साल का कवर (55 की उम्र तक)।"};
         function bar(a, b) {
             var s = a + b;
             document.getElementById('b1').style.width = (s ? a / s * 100 : 0) + '%';
@@ -274,6 +281,8 @@
         function calc() {
             var a = NG.val('age'), n = Math.max(1, Math.round(NG.val('n'))), p = +document.getElementById('mon').value, ok = a >= 18 && a <= 50;
             NG.setText('prem', ok ? inr(p * n) : '—'); NG.setText('next', ok ? inr(436 * n) : '—'); NG.setText('cover', ok ? inr(200000 * n) : '—');
+            var yrs = Math.max(55 - Math.round(a), 1);
+            NG.setText('tot', ok ? inr((p + 436 * (yrs - 1)) * n) : '—'); NG.setText('yrs', ok ? TX.yrs.replace('{n}', yrs) : '');
             NG.setText('note', ok ? T.ok : T.no);
         }
         NG.bind(calc);
@@ -284,8 +293,8 @@
             <div class="row">
                 <div class="col-12 col-lg-10">
                     <h2>PMJJBY क्या है</h2>
-                    <p>प्रधानमंत्री जीवन ज्योति बीमा योजना एक साल का टर्म जीवन बीमा है, जिसे हर साल रिन्यू किया जाता है। साल में सिर्फ़ ₹436 — यानी रोज़ के ₹1.20 — में ₹2 लाख का कवर मिलता है। बीमित व्यक्ति की किसी भी कारण से मृत्यु हो — बीमारी हो या दुर्घटना — नॉमिनी को ₹2 लाख मिलते हैं।</p>
-                    <p>घर में कमाने वाले के न रहने पर ₹2 लाख बहुत बड़ी रक़म नहीं, पर इतने कम ख़र्च में कोई दूसरा बीमा यह सुरक्षा नहीं देता। जिनके पास कोई जीवन बीमा नहीं है, उनके लिए यह पहली सीढ़ी है।</p>
+                    <p>प्रधानमंत्री जीवन ज्योति बीमा योजना एक साल का टर्म जीवन बीमा है, जिसे हर साल रिन्यू किया जाता है। साल में ₹436 — यानी रोज़ के लगभग ₹1.20 — में ₹2 लाख का कवर मिलता है। बीमित व्यक्ति की किसी भी कारण से मृत्यु हो — बीमारी हो या दुर्घटना — नॉमिनी को ₹2 लाख मिलते हैं।</p>
+                    <p>घर में कमाने वाले के न रहने पर ₹2 लाख बहुत बड़ी रक़म नहीं, पर यह कम ख़र्च वाला एक बुनियादी कवर है। जिनके पास कोई जीवन बीमा नहीं है, उनके लिए यह पहली सीढ़ी है; परिवार की ज़रूरत ज़्यादा हो तो साथ में टर्म बीमा भी देखें।</p>
                     <div class="row g-2 my-3">
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>प्रीमियम</small><b>₹436 साल</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>कवर</small><b>₹2 लाख, किसी भी कारण से मृत्यु</b></div></div>
@@ -297,17 +306,30 @@
                     <h2>बीच साल में जुड़ें तो प्रीमियम कम</h2>
                     <div class="table-responsive"><table class="table table-bordered">
                         <thead><tr><th>किस महीने जुड़ रहे हैं</th><th class="text-end">पहले साल का प्रीमियम</th></tr></thead><tbody><tr><td>जून, जुलाई, अगस्त</td><td class="text-end">₹436</td></tr><tr><td>सितंबर, अक्टूबर, नवंबर</td><td class="text-end">₹342</td></tr><tr><td>दिसंबर, जनवरी, फ़रवरी</td><td class="text-end">₹228</td></tr><tr><td>मार्च, अप्रैल, मई</td><td class="text-end">₹114</td></tr></tbody></table></div>
-                    <p>अगले साल से हर साल पूरा ₹436 लगता है, जो 25 से 31 मई के बीच आपके बचत खाते से अपने-आप कट जाता है।</p>
+                    <p>अगले साल से हर साल पूरा ₹436 लगता है, जो 31 मई तक आपके बचत खाते से अपने-आप कट जाता है।</p>
+                    <!-- savings-hibn:a -->
+                    <h2>55 की उम्र तक हर साल रिन्यू करें तो कुल कितना प्रीमियम</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>जुड़ने की उम्र</th><th class="text-end">कवर के साल (लगभग)</th><th class="text-end">कुल प्रीमियम (₹436 हर साल)</th><th class="text-end d-none d-sm-table-cell">जीवन कवर</th></tr></thead><tbody><tr><td>18 साल</td><td class="text-end">37</td><td class="text-end">₹16,132</td><td class="text-end d-none d-sm-table-cell">₹2 लाख</td></tr><tr><td>25 साल</td><td class="text-end">30</td><td class="text-end">₹13,080</td><td class="text-end d-none d-sm-table-cell">₹2 लाख</td></tr><tr><td>30 साल</td><td class="text-end">25</td><td class="text-end">₹10,900</td><td class="text-end d-none d-sm-table-cell">₹2 लाख</td></tr><tr><td>35 साल</td><td class="text-end">20</td><td class="text-end">₹8,720</td><td class="text-end d-none d-sm-table-cell">₹2 लाख</td></tr><tr><td>40 साल</td><td class="text-end">15</td><td class="text-end">₹6,540</td><td class="text-end d-none d-sm-table-cell">₹2 लाख</td></tr><tr><td>45 साल</td><td class="text-end">10</td><td class="text-end">₹4,360</td><td class="text-end d-none d-sm-table-cell">₹2 लाख</td></tr><tr><td>50 साल</td><td class="text-end">5</td><td class="text-end">₹2,180</td><td class="text-end d-none d-sm-table-cell">₹2 लाख</td></tr></tbody></table></div>
+                    <p>यह मानकर कि आप जून–अगस्त में जुड़े और हर साल रिन्यू किया; कवर 55 की उम्र पर ख़त्म होता है। ऊपर का कैलकुलेटर उम्र और जुड़ने का महीना लेकर यही जोड़ता है। मैच्योरिटी पर कुछ वापस नहीं मिलता — प्रीमियम सिर्फ़ उस साल की सुरक्षा का है।</p>
+                    <h2>PMJJBY और PMSBY साथ में</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th></th><th>PMJJBY</th><th>PMSBY</th><th>दोनों साथ</th></tr></thead><tbody><tr><td>सालाना प्रीमियम</td><td>₹436</td><td>₹20</td><td>₹456</td></tr><tr><td>बीमारी या किसी भी कारण से मृत्यु</td><td>₹2 लाख</td><td>—</td><td>₹2 लाख</td></tr><tr><td>दुर्घटना में मृत्यु</td><td>₹2 लाख</td><td>₹2 लाख</td><td>₹4 लाख</td></tr><tr><td>दुर्घटना से पूरी स्थायी विकलांगता</td><td>—</td><td>₹2 लाख</td><td>₹2 लाख</td></tr><tr><td>दुर्घटना से आंशिक स्थायी विकलांगता</td><td>—</td><td>₹1 लाख</td><td>₹1 लाख</td></tr><tr><td>जुड़ने की उम्र</td><td>18 से 50 (कवर 55 तक)</td><td>18 से 70</td><td></td></tr></tbody></table></div>
+                    <p>PMJJBY किसी भी कारण से मृत्यु पर देता है, इसलिए दुर्घटना में मृत्यु होने पर दोनों योजनाएँ पैसा देती हैं। देखें: <a href="/hi/pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">PMSBY कैलकुलेटर</a>।</p>
+                    <!-- /savings-hibn:a -->
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-warning) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">पहले 30 दिन का नियम</p><div class="mb-0">नए सदस्य के लिए जुड़ने के पहले 30 दिन में बीमारी से मृत्यु पर दावा नहीं मिलता — सिर्फ़ दुर्घटना से मृत्यु पर मिलता है। इसलिए इसे टालें नहीं, आज ही जुड़ें।</div></div>
+                        <div class="card-body"><p class="fw-semibold mb-1">पहले 30 दिन का नियम</p><div class="mb-0">नए सदस्य के लिए जुड़ने (या दोबारा जुड़ने) के पहले 30 दिन में बीमारी से मृत्यु पर दावा नहीं मिलता — सिर्फ़ दुर्घटना से मृत्यु पर मिलता है। इसलिए जुड़ना टालें नहीं।</div></div>
                     </div>
                     <h2>कैसे जुड़ें और दावा कैसे करें</h2>
                     <ul>
-                        <li><b>जुड़ना:</b> अपने बैंक की शाखा में एक पेज का फ़ॉर्म भरें, या नेट बैंकिंग/मोबाइल ऐप में "PMJJBY" विकल्प से 2 मिनट में जुड़ें। एक व्यक्ति सिर्फ़ एक खाते से जुड़ सकता है।</li>
+                        <li><b>जुड़ना:</b> अपने बैंक की शाखा में एक पेज का फ़ॉर्म भरें, या नेट बैंकिंग/मोबाइल ऐप में "PMJJBY" विकल्प से जुड़ें। कोई मेडिकल जाँच नहीं होती। एक व्यक्ति की सिर्फ़ एक पॉलिसी हो सकती है, चाहे कई बैंक खाते हों।</li>
                         <li><b>नॉमिनी:</b> जुड़ते समय नॉमिनी का नाम ज़रूर डालें और परिवार को बता दें कि यह बीमा है — बहुत से दावे सिर्फ़ जानकारी न होने से छूट जाते हैं।</li>
-                        <li><b>दावा:</b> नॉमिनी उसी बैंक शाखा में दावा फ़ॉर्म, मृत्यु प्रमाणपत्र और अपनी बैंक डिटेल देकर दावा करता है। पैसा सीधे नॉमिनी के खाते में आता है।</li>
-                        <li><b>खाते में पैसा रखें:</b> मई के आख़िरी हफ़्ते में खाते में कम से कम ₹436 ज़रूर रखें, वरना बीमा रिन्यू नहीं होगा।</li>
+                        <li><b>दावा:</b> नॉमिनी उसी बैंक शाखा में दावा फ़ॉर्म, मृत्यु प्रमाणपत्र और अपनी बैंक डिटेल देकर दावा करता है। नॉमिनी न हो तो क़ानूनी वारिस उत्तराधिकार प्रमाणपत्र के साथ दावा करते हैं।</li>
+                        <li><b>खाते में पैसा रखें:</b> 31 मई को खाते में कम से कम ₹436 ज़रूर रखें, वरना उस साल बीमा रिन्यू नहीं होगा।</li>
+                        <li><b>टैक्स:</b> पुरानी टैक्स व्यवस्था में प्रीमियम 80C की ₹1.5 लाख सीमा में गिना जा सकता है।</li>
+                        <li>जुड़ना सिर्फ़ अपनी बैंक शाखा, पोस्ट ऑफ़िस, नेट बैंकिंग या बैंक के अपने ऐप से करें। जुड़ाने के लिए किसी को आपका PIN, OTP या पासवर्ड नहीं चाहिए — ऐसा माँगने वाले कॉल को नज़रअंदाज़ करें।</li>
                     </ul>
+                    <p>यह भी देखें: <a href="/hi/apy-calculator">अटल पेंशन योजना</a> · <a href="/hi/80c-tax-saving-calculator">80C टैक्स बचत प्लानर</a> · <a href="/hi/retirement-pension-calculators">रिटायरमेंट और पेंशन कैलकुलेटर</a></p>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
                     <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">PMSBY कैलकुलेटर</a><a class="ng-chip" href="/hi/apy-calculator">अटल पेंशन योजना कैलकुलेटर</a><a class="ng-chip" href="/hi/national-pension-system-nps-calculator">NPS कैलकुलेटर</a><a class="ng-chip" href="/hi/sb-calculator">बचत खाता ब्याज कैलकुलेटर</a><a class="ng-chip" href="/hi/ppf-calculator">PPF कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
 
@@ -315,13 +337,19 @@
                     <h3>PMJJBY में कितना प्रीमियम और कितना कवर है?</h3>
                     <p>साल में ₹436 प्रीमियम पर ₹2 लाख का जीवन बीमा मिलता है। किसी भी कारण से मृत्यु होने पर नॉमिनी को ₹2 लाख मिलते हैं।</p>
                     <h3>PMJJBY में किस उम्र तक जुड़ सकते हैं?</h3>
-                    <p>18 से 50 साल की उम्र तक जुड़ सकते हैं। 50 से पहले जुड़कर प्रीमियम भरते रहें तो कवर 55 की उम्र तक चलता है।</p>
+                    <p>18 से 50 साल की उम्र तक जुड़ सकते हैं। 50 से पहले जुड़कर प्रीमियम भरते रहें तो कवर 55 की उम्र तक चलता है। 30 की उम्र में जुड़कर हर साल रिन्यू करें तो 25 साल में कुल ₹10,900 प्रीमियम लगता है।</p>
                     <h3>क्या PMJJBY में मैच्योरिटी पर पैसा वापस मिलता है?</h3>
                     <p>नहीं, यह शुद्ध टर्म बीमा है। कोई अनहोनी न हो तो प्रीमियम वापस नहीं मिलता — इसी वजह से प्रीमियम इतना कम है।</p>
                     <h3>PMJJBY और PMSBY में क्या फ़र्क़ है?</h3>
-                    <p>PMJJBY (₹436) किसी भी कारण से मृत्यु पर ₹2 लाख देता है। PMSBY (₹20) सिर्फ़ दुर्घटना में मृत्यु या विकलांगता पर ₹2 लाख देता है। दोनों साथ लें तो दुर्घटना में मृत्यु पर कुल ₹4 लाख मिलते हैं।</p>
+                    <p>PMJJBY (₹436) किसी भी कारण से मृत्यु पर ₹2 लाख देता है। PMSBY (₹20) सिर्फ़ दुर्घटना में मृत्यु या विकलांगता पर देता है। दोनों साथ लें (₹456 साल) तो दुर्घटना में मृत्यु पर कुल ₹4 लाख मिलते हैं।</p>
                     <h3>क्या पहले से LIC पॉलिसी हो तो भी PMJJBY ले सकते हैं?</h3>
-                    <p>हाँ, PMJJBY किसी दूसरे बीमे के साथ भी लिया जा सकता है, दावे पर दोनों से पैसा मिलता है।</p>
+                    <p>हाँ, PMJJBY किसी दूसरे बीमे के साथ भी लिया जा सकता है, दावे पर दोनों से पैसा मिलता है। बस PMJJBY की ख़ुद की पॉलिसी एक ही हो सकती है।</p>
+                    <h3>साल के बीच में जुड़ें तो PMJJBY का प्रीमियम कितना है?</h3>
+                    <p>बीमा वर्ष 1 जून से 31 मई है। जून–अगस्त में ₹436, सितंबर–नवंबर में ₹342, दिसंबर–फ़रवरी में ₹228 और मार्च–मई में ₹114। अगले 1 जून से पूरा ₹436।</p>
+                    <h3>क्या PMJJBY के लिए मेडिकल जाँच होती है?</h3>
+                    <p>नहीं, जुड़ने के लिए मेडिकल जाँच नहीं होती। बस पहले 30 दिन में बीमारी से मृत्यु पर दावा नहीं मिलता; दुर्घटना पर मिलता है।</p>
+                    <h3>क्या PMJJBY के प्रीमियम पर टैक्स छूट मिलती है?</h3>
+                    <p>पुरानी टैक्स व्यवस्था में प्रीमियम 80C की ₹1.5 लाख सीमा में गिना जा सकता है। नई व्यवस्था में 80C नहीं है।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>

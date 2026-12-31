@@ -1,7 +1,7 @@
 ---json
 {
   "title": "NSC कैलकुलेटर 2026: 7.7% पर 5 साल में कितना मिलेगा? | Nivesguru",
-  "description": "राष्ट्रीय बचत पत्र (NSC) कैलकुलेटर हिंदी में: रकम डालें, देखें 5 साल बाद मैच्योरिटी, हर साल का ब्याज और 80C में कितनी छूट। अक्टूबर–दिसंबर 2026 की 7.7% दर।",
+  "description": "राष्ट्रीय बचत पत्र (NSC) कैलकुलेटर हिंदी में: रकम डालें, देखें 5 साल बाद मैच्योरिटी, हर साल का ब्याज और 80C में कितनी छूट। ब्याज तालिका, नियम, NSC बनाम KVP, TD, PPF। अक्टूबर–दिसंबर 2026 की 7.7% दर।",
   "translations": [
     "en",
     "hi",
@@ -143,16 +143,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -206,7 +210,7 @@
                                 </nav>
                                 <h1 class="lead fs-3 mb-2">NSC कैलकुलेटर — 5 साल, 7.7% ब्याज, 80C में छूट</h1>
 <p class="ng-ratecheck small text-muted mb-3 mx-auto" style="max-width:48rem">मौजूदा ब्याज दर: <b>7.7% सालाना, हर साल चक्रवृद्धि</b> (अक्टूबर–दिसंबर 2026 तिमाही)। वित्त मंत्रालय की अधिसूचना से 13 दिसंबर 2026 को जाँची गई · स्रोत: <a href="https://www.nsiindia.gov.in/" rel="noopener" target="_blank">नेशनल सेविंग्स इंस्टीट्यूट</a> · अगली समीक्षा 1 जनवरी 2027।</p>
-                                <p class="text-muted small mb-4">7.7% सालाना · 5 साल · ब्याज पर भी 80C</p>
+                                <p class="text-muted small mb-4">7.7% सालाना · 5 साल · ब्याज पर भी 80C (पुरानी व्यवस्था)</p>
                                 <form class="ng-calc" onsubmit="return false">
         <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">झटपट चुनें:</small><button type="button" class="ng-chip" data-for="amt" data-pick="10000">₹10,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="50000">₹50,000</button><button type="button" class="ng-chip" data-for="amt" data-pick="100000">₹1 लाख</button><button type="button" class="ng-chip" data-for="amt" data-pick="150000">₹1.5 लाख</button></div>
         <div class="mb-3">
@@ -235,6 +239,7 @@
                                 <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>आपकी जमा</small><b id="inv">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>कुल ब्याज</small><b id="int">–</b></div></div></div>
                                 <div class="ng-bar mb-1"><span id="b1" style="background:#0071e3"></span><span id="b2" style="background:#1d7a37"></span></div>
                                 <div class="ng-legend small mb-3"><span style="background:#0071e3"></span>आपकी जमा &nbsp;<span style="background:#1d7a37"></span>ब्याज</div>
+                                <p class="small mb-2" id="c80"></p>
                                 <div class="table-responsive" style="max-height:330px"><table class="table table-sm ng-table">
                                     <thead><tr><th>साल</th><th class="text-end">उस साल का ब्याज</th><th class="text-end">80C में दोबारा छूट?</th></tr></thead><tbody id="yearRows"></tbody></table></div>
                                 <div class="ng-share mt-4 pt-3 border-top">
@@ -249,7 +254,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · अक्टूबर–दिसंबर 2026 की पोस्ट ऑफ़िस दर; ब्याज सालाना जुड़ता है
                             </div>
@@ -263,6 +268,7 @@
     <script src="/calc-core.js"></script>
     <script>
         var T = {"yes": "हाँ (पुरानी व्यवस्था)", "no": "नहीं — टैक्स लगेगा"};
+        var TX = {"c80": "पुरानी टैक्स व्यवस्था में साल 1–4 का ब्याज, जिसे 80C में जोड़ सकते हैं: {v}"};
         function bar(a, b) {
             var s = a + b;
             document.getElementById('b1').style.width = (s ? a / s * 100 : 0) + '%';
@@ -278,6 +284,7 @@
             var P = NG.val('amt'), r = NG.val('rate') / 100, v = P, out = [];
             for (var y = 1; y <= 5; y++) { var it = v * r; v += it; out.push([y, inr(it), y < 5 ? T.yes : T.no]); }
             NG.setText('mat', inr(v)); NG.setText('inv', inr(P)); NG.setText('int', inr(v - P)); bar(P, v - P); rows(out);
+            NG.setText('c80', TX.c80.replace('{v}', inr(P * Math.pow(1 + r, 4) - P)));
         }
         Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
             b.addEventListener('click', function () {
@@ -293,7 +300,7 @@
             <div class="row">
                 <div class="col-12 col-lg-10">
                     <h2>NSC — टैक्स बचाने वाला पोस्ट ऑफ़िस सर्टिफ़िकेट</h2>
-                    <p>राष्ट्रीय बचत पत्र (NSC) 5 साल का सरकारी सर्टिफ़िकेट है। पोस्ट ऑफ़िस में पैसा जमा कीजिए, 5 साल बाद ब्याज समेत वापस। अभी इस पर 7.7% सालाना ब्याज है, जो हर साल मूलधन में जुड़ता जाता है, पर हाथ में मैच्योरिटी पर ही आता है।</p>
+                    <p>राष्ट्रीय बचत पत्र (NSC) 5 साल का सरकारी सर्टिफ़िकेट है। पोस्ट ऑफ़िस में पैसा जमा कीजिए, 5 साल बाद ब्याज समेत वापस। अक्टूबर–दिसंबर 2026 में इस पर 7.7% सालाना ब्याज है, जो हर साल मूलधन में जुड़ता जाता है, पर हाथ में मैच्योरिटी पर ही आता है। ख़रीदते दिन की दर पूरे 5 साल लागू रहती है।</p>
                     <p>पुरानी टैक्स व्यवस्था वालों के लिए NSC की ख़ास बात यह है कि लगाई रकम पर 80C की छूट मिलती है, <b>और</b> पहले चार साल का ब्याज भी दोबारा 80C में गिना जाता है।</p>
                     <div class="row g-2 my-3">
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ब्याज</small><b>7.7% सालाना</b></div></div>
@@ -303,17 +310,38 @@
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ब्याज मिलता है</small><b>मैच्योरिटी पर</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>जोखिम</small><b>सरकारी गारंटी</b></div></div>
                     </div>
-                    <h2>₹1 लाख का NSC: साल-दर-साल</h2>
+                    <!-- savings-hibn:a -->
+                    <h2>NSC ब्याज तालिका (7.7%, अक्टूबर–दिसंबर 2026)</h2>
+                    <p>ब्याज साल में एक बार जुड़ता है और 5 साल बाद जमा के साथ एक साथ मिलता है। ऊपर का कैलकुलेटर यही आँकड़े देता है:</p>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>साल</th><th class="text-end">उस साल का ब्याज</th><th class="text-end">साल के अंत में रकम</th></tr></thead><tbody><tr><td>1</td><td class="text-end">₹7,700</td><td class="text-end">₹1,07,700</td></tr><tr><td>2</td><td class="text-end">₹8,293</td><td class="text-end">₹1,15,993</td></tr><tr><td>3</td><td class="text-end">₹8,931</td><td class="text-end">₹1,24,924</td></tr><tr><td>4</td><td class="text-end">₹9,619</td><td class="text-end">₹1,34,543</td></tr><tr><td>5</td><td class="text-end">₹10,360</td><td class="text-end"><b>₹1,44,903</b></td></tr></tbody></table></div>
-                    <p>5 साल में ₹1 लाख बनते हैं ₹1,44,903 — लगभग ₹44,900 ब्याज। हर ₹1,000 के सर्टिफ़िकेट पर ₹1,449 वापस।</p>
+                        <thead><tr><th>आप लगाएँ</th><th class="text-end">5 साल में ब्याज</th><th class="text-end">मैच्योरिटी पर</th></tr></thead><tbody><tr><td>₹1,000</td><td class="text-end">₹449</td><td class="text-end">₹1,449</td></tr><tr><td>₹10,000</td><td class="text-end">₹4,490</td><td class="text-end">₹14,490</td></tr><tr><td>₹50,000</td><td class="text-end">₹22,452</td><td class="text-end">₹72,452</td></tr><tr><td>₹1,00,000</td><td class="text-end">₹44,903</td><td class="text-end"><b>₹1,44,903</b></td></tr><tr><td>₹1,50,000</td><td class="text-end">₹67,355</td><td class="text-end">₹2,17,355</td></tr><tr><td>₹5,00,000</td><td class="text-end">₹2,24,517</td><td class="text-end">₹7,24,517</td></tr></tbody></table></div>
+                    <h3>₹1 लाख का NSC: साल-दर-साल, और 80C में क्या गिना जाता है</h3>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>साल</th><th class="text-end">उस साल का ब्याज</th><th class="text-end">साल के अंत में रकम</th><th class="text-end d-none d-sm-table-cell">80C में फिर छूट? (पुरानी व्यवस्था)</th></tr></thead><tbody><tr><td>1</td><td class="text-end">₹7,700</td><td class="text-end">₹1,07,700</td><td class="text-end d-none d-sm-table-cell">हाँ, दोबारा निवेश माना जाता है</td></tr><tr><td>2</td><td class="text-end">₹8,293</td><td class="text-end">₹1,15,993</td><td class="text-end d-none d-sm-table-cell">हाँ, दोबारा निवेश माना जाता है</td></tr><tr><td>3</td><td class="text-end">₹8,931</td><td class="text-end">₹1,24,924</td><td class="text-end d-none d-sm-table-cell">हाँ, दोबारा निवेश माना जाता है</td></tr><tr><td>4</td><td class="text-end">₹9,619</td><td class="text-end">₹1,34,544</td><td class="text-end d-none d-sm-table-cell">हाँ, दोबारा निवेश माना जाता है</td></tr><tr><td>5</td><td class="text-end">₹10,360</td><td class="text-end"><b>₹1,44,903</b></td><td class="text-end d-none d-sm-table-cell">नहीं — टैक्स लगेगा</td></tr></tbody></table></div>
+                    <p>5 साल में ₹1 लाख बनते हैं ₹1,44,903 — लगभग ₹44,903 ब्याज। हर ₹1,000 के सर्टिफ़िकेट पर ₹1,449 वापस। रुपये में पूरा किया है।</p>
+                    <!-- /savings-hibn:a -->
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">80C का दोहरा फ़ायदा कैसे लें</p><div class="mb-0">पहले साल ₹1 लाख के NSC पर 80C में ₹1 लाख की छूट लें। अगले साल रिटर्न भरते समय पहले साल का ₹7,700 ब्याज "Income from other sources" में दिखाएँ और वही ₹7,700 80C में भी लिखें — टैक्स लगभग बराबर हो जाता है। पाँचवें साल का ब्याज (₹10,360) पर यह छूट नहीं मिलती, उस पर टैक्स देना होता है।</div></div>
+                        <div class="card-body"><p class="fw-semibold mb-1">80C का दोहरा फ़ायदा कैसे लें</p><div class="mb-0">पहले साल ₹1 लाख के NSC पर 80C में ₹1 लाख की छूट लें। अगले साल रिटर्न भरते समय पहले साल का ₹7,700 ब्याज "Income from other sources" में दिखाएँ और वही रकम 80C में भी लिखें — अगर 80C की ₹1.5 लाख की सीमा में जगह बची है, तो उस ब्याज पर टैक्स लगभग नहीं बनता। चार साल में ऐसा कुल ₹34,544 बनता है। पाँचवें साल का ब्याज (₹10,360) दोबारा निवेश नहीं होता, उस पर टैक्स देना होता है। नई टैक्स व्यवस्था में 80C है ही नहीं, वहाँ पूरा ब्याज टैक्सेबल है।</div></div>
                     </div>
+                    <!-- savings-hibn:b -->
+                    <h2>NSC के नियम एक जगह</h2>
+                    <ul>
+                        <li><b>कौन ख़रीद सकता है:</b> भारत में रहने वाले व्यक्ति — अकेले, या 3 वयस्कों तक जॉइंट। नाबालिग के लिए अभिभावक ख़रीद सकते हैं, और 10 साल या उससे बड़ा बच्चा अपने नाम पर भी रख सकता है। NRI, HUF और ट्रस्ट नया NSC नहीं ख़रीद सकते।</li>
+                        <li><b>रकम:</b> कम से कम ₹1,000, फिर ₹100 के गुणक में। ऊपर कोई सीमा नहीं।</li>
+                        <li><b>मियाद:</b> 5 साल। ख़रीदने के दिन की दर पूरे 5 साल लागू रहती है।</li>
+                        <li><b>पहले बंद करना:</b> सिर्फ़ खाताधारक की मृत्यु, कोर्ट के आदेश, या गिरवी रखे सर्टिफ़िकेट को लेनदार के लेने पर। एक साल के अंदर बंद हुआ तो सिर्फ़ जमा वापस मिलती है, ब्याज नहीं।</li>
+                        <li><b>लोन:</b> NSC को बैंक या दूसरे मान्य लेनदार के पास गिरवी रखकर लोन ले सकते हैं।</li>
+                        <li><b>टैक्स:</b> जमा पर 80C सिर्फ़ पुरानी व्यवस्था में। ब्याज दोनों व्यवस्थाओं में आपके स्लैब से टैक्सेबल है; TDS नहीं कटता, इसलिए रिटर्न में ख़ुद दिखाएँ।</li>
+                    </ul>
+                    <h2>NSC, KVP, पोस्ट ऑफ़िस TD या PPF?</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>योजना</th><th>ब्याज (अक्टूबर–दिसंबर 2026)</th><th>अवधि</th><th>80C (पुरानी व्यवस्था)</th></tr></thead><tbody><tr><td>NSC</td><td>7.7%, सालाना चक्रवृद्धि, मैच्योरिटी पर</td><td>5 साल</td><td>हाँ, साल 1–4 का ब्याज भी</td></tr><tr><td><a href="/hi/kvp-calculator">KVP</a></td><td>7.5% — पैसा 115 महीने में दोगुना</td><td>115 महीने</td><td>नहीं</td></tr><tr><td><a href="/hi/post-office-time-deposit-td-calculator">पोस्ट ऑफ़िस TD (5 साल)</a></td><td>7.5%, ब्याज हर साल मिलता है</td><td>5 साल</td><td>हाँ</td></tr><tr><td><a href="/hi/ppf-calculator">PPF</a></td><td>7.1%, ब्याज टैक्स-फ़्री</td><td>15 साल</td><td>हाँ</td></tr></tbody></table></div>
+                    <p>नई टैक्स व्यवस्था में 80C का फ़ायदा नहीं, तब NSC बस एक सुरक्षित 5 साल का निवेश है — इसकी दर पोस्ट ऑफ़िस TD और <a href="/hi/fixed-deposit-fd-calculator">बैंक FD</a> से मिलाकर देखें। अपनी कुल 80C बचत <a href="/hi/80c-tax-saving-calculator">80C टैक्स बचत प्लानर</a> में और टैक्स <a href="/hi/income-tax-calculator">इनकम टैक्स कैलकुलेटर</a> में देखें।</p>
+                    <!-- /savings-hibn:b -->
                     <h2>ख़रीदने से पहले जान लें</h2>
                     <ul>
-                        <li>पैसा 5 साल बंद रहता है। सिर्फ़ खाताधारक की मृत्यु या कोर्ट के आदेश पर ही पहले निकल सकता है — इमरजेंसी फ़ंड इसमें न डालें।</li>
-                        <li>नई टैक्स व्यवस्था चुनी है तो 80C की छूट नहीं मिलेगी; तब NSC बस एक सुरक्षित 5 साल का निवेश है, जिसकी तुलना पोस्ट ऑफ़िस की 5 साल वाली TD (7.5%) से करें।</li>
+                        <li>पैसा 5 साल बंद रहता है। मृत्यु, कोर्ट के आदेश या गिरवी जैसे गिने-चुने मामलों में ही पहले निकलता है — इमरजेंसी फ़ंड इसमें न डालें।</li>
+                        <li>नई टैक्स व्यवस्था चुनी है तो 80C की छूट नहीं मिलेगी; तब इसकी तुलना पोस्ट ऑफ़िस की 5 साल वाली TD (7.5%) से करें।</li>
                         <li>TDS नहीं कटता, पर ब्याज टैक्सेबल है — अपने रिटर्न में ज़रूर दिखाएँ।</li>
                         <li>NSC को बैंक में गिरवी रखकर लोन लिया जा सकता है।</li>
                     </ul>
@@ -324,13 +352,19 @@
                     <h3>₹1 लाख का NSC 5 साल में कितना बनेगा?</h3>
                     <p>7.7% दर पर ₹1,44,903, यानी लगभग ₹44,903 ब्याज। ब्याज हर साल जुड़ता है पर मिलता 5 साल बाद एक साथ है।</p>
                     <h3>क्या NSC के ब्याज पर टैक्स लगता है?</h3>
-                    <p>हाँ, ब्याज टैक्सेबल है। पर पुरानी व्यवस्था में पहले चार साल का ब्याज फिर से 80C में निवेश माना जाता है, जिससे उस पर टैक्स लगभग नहीं बनता। आख़िरी साल का ब्याज पूरी तरह टैक्सेबल है।</p>
+                    <p>हाँ, ब्याज टैक्सेबल है। पर पुरानी व्यवस्था में पहले चार साल का ब्याज फिर से 80C में निवेश माना जाता है, इसलिए 80C की सीमा में जगह हो तो उस पर टैक्स लगभग नहीं बनता। आख़िरी साल का ब्याज पूरी तरह टैक्सेबल है।</p>
                     <h3>NSC में कितना पैसा लगा सकते हैं?</h3>
-                    <p>कम से कम ₹1,000, ऊपर कोई सीमा नहीं। पर 80C में छूट कुल ₹1.5 लाख तक ही मिलती है, जिसमें PPF, ELSS, बीमा प्रीमियम वगैरह भी शामिल हैं।</p>
+                    <p>कम से कम ₹1,000, फिर ₹100 के गुणक में; ऊपर कोई सीमा नहीं। पर 80C में छूट कुल ₹1.5 लाख तक ही मिलती है, जिसमें PPF, ELSS, बीमा प्रीमियम वगैरह भी शामिल हैं।</p>
                     <h3>NSC बेहतर है या PPF?</h3>
-                    <p>PPF का ब्याज (7.1%) पूरी तरह टैक्स-फ़्री है और 15 साल चलता है। NSC का ब्याज ज़्यादा (7.7%) है पर टैक्सेबल, और सिर्फ़ 5 साल का लॉक। लंबे लक्ष्य के लिए PPF, 5 साल के लिए NSC ठीक रहता है।</p>
+                    <p>PPF का ब्याज (7.1%) पूरी तरह टैक्स-फ़्री है और 15 साल चलता है। NSC का ब्याज (7.7%) टैक्सेबल है और सिर्फ़ 5 साल का लॉक। लंबे लक्ष्य के लिए PPF, 5 साल के लिए NSC ठीक रहता है।</p>
                     <h3>NSC ऑनलाइन ख़रीद सकते हैं?</h3>
                     <p>हाँ, अगर आपका पोस्ट ऑफ़िस बचत खाता है तो India Post की इंटरनेट बैंकिंग से NSC ख़रीदा जा सकता है। वरना किसी भी पोस्ट ऑफ़िस में फ़ॉर्म भरकर।</p>
+                    <h3>NSC के ब्याज में से 80C में कितना जोड़ सकते हैं?</h3>
+                    <p>पुरानी व्यवस्था में साल 1 से 4 का ब्याज। ₹1 लाख के NSC पर 7.7% से यह चार साल में कुल ₹34,544 है (हर साल उसी साल का ब्याज)। पाँचवें साल का ब्याज सिर्फ़ टैक्सेबल है।</p>
+                    <h3>क्या NSC के ब्याज पर TDS कटता है?</h3>
+                    <p>नहीं। NSC पर TDS नहीं कटता, इसलिए रिटर्न भरते समय ब्याज "Income from other sources" में ख़ुद जोड़ें।</p>
+                    <h3>क्या NRI NSC ख़रीद सकते हैं?</h3>
+                    <p>नहीं, सिर्फ़ भारत में रहने वाले लोग नया NSC ख़रीद सकते हैं। NRI बनने से पहले ख़रीदा NSC मैच्योरिटी तक रख सकते हैं।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>

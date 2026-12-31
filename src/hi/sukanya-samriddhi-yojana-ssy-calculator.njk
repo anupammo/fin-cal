@@ -1,7 +1,7 @@
 ---json
 {
   "title": "सुकन्या समृद्धि योजना कैलकुलेटर 2026: बेटी को 21 साल में कितना मिलेगा? | Nivesguru",
-  "description": "सुकन्या समृद्धि योजना (SSY) कैलकुलेटर हिंदी में: सालाना जमा और बेटी की उम्र डालें, देखें 21 साल पर कितनी टैक्स-फ़्री रकम मिलेगी। 8.2% ब्याज, नियम, निकासी और उदाहरण।",
+  "description": "सुकन्या समृद्धि योजना (SSY) कैलकुलेटर हिंदी में: सालाना जमा और बेटी की उम्र डालें, देखें 21 साल पर कितनी टैक्स-फ़्री रकम मिलेगी। 8.2% ब्याज, साल-दर-साल टेबल, नियम, निकासी और SSY बनाम PPF।",
   "translations": [
     "en",
     "hi",
@@ -143,16 +143,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -206,7 +210,7 @@
                                 </nav>
                                 <h1 class="lead fs-3 mb-2">सुकन्या समृद्धि कैलकुलेटर — बेटी के भविष्य का पूरा हिसाब</h1>
 <p class="ng-ratecheck small text-muted mb-3 mx-auto" style="max-width:48rem">मौजूदा ब्याज दर: <b>8.2% सालाना</b> (अक्टूबर–दिसंबर 2026 तिमाही)। वित्त मंत्रालय की अधिसूचना से 13 दिसंबर 2026 को जाँची गई · स्रोत: <a href="https://www.nsiindia.gov.in/" rel="noopener" target="_blank">नेशनल सेविंग्स इंस्टीट्यूट</a> · अगली समीक्षा 1 जनवरी 2027।</p>
-                                <p class="text-muted small mb-4">8.2% ब्याज (अक्टूबर–दिसंबर 2026) · 15 साल जमा, 21 साल पर मैच्योरिटी · टैक्स-फ़्री</p>
+                                <p class="text-muted small mb-4">8.2% ब्याज (अक्टूबर–दिसंबर 2026) · 15 साल जमा, 21 साल पर मैच्योरिटी · ब्याज टैक्स-फ़्री</p>
                                 <form class="ng-calc" onsubmit="return false">
         <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">झटपट चुनें:</small><button type="button" class="ng-chip" data-for="dep" data-pick="12000">₹1,000/महीना</button><button type="button" class="ng-chip" data-for="dep" data-pick="50000">₹50,000/साल</button><button type="button" class="ng-chip" data-for="dep" data-pick="100000">₹1 लाख/साल</button><button type="button" class="ng-chip" data-for="dep" data-pick="150000">₹1.5 लाख</button></div>
         <div class="mb-3">
@@ -237,6 +241,7 @@
                                 <div class="ng-kpi mb-3"><small>मैच्योरिटी पर मिलेंगे</small><span class="ng-big" id="mat">–</span></div>
                                 <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>कुल जमा</small><b id="inv">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>ब्याज की कमाई</small><b id="int">–</b></div></div></div>
                                 <p class="small mb-2" id="when"></p>
+                                <p class="small text-danger mb-2" id="cap"></p>
                                 <div class="ng-bar mb-1"><span id="b1" style="background:#2848d6"></span><span id="b2" style="background:#138808"></span></div>
                                 <div class="ng-legend small mb-3"><span style="background:#2848d6"></span>आपकी जमा &nbsp;<span style="background:#138808"></span>ब्याज</div>
                                 <p class="small text-muted mb-2">16वें से 21वें साल तक कोई जमा नहीं, फिर भी ब्याज जुड़ता रहता है।</p>
@@ -255,7 +260,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-11">अपडेट: 11 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · राष्ट्रीय बचत योजना की दरें, अक्टूबर–दिसंबर 2026
                             </div>
@@ -269,6 +274,7 @@
     <script src="/calc-core.js"></script>
     <script>
         var T = {"yrs": "साल", "yr_after": "साल पूरे होने पर", "deposited": "कुल जमा", "balance": "खाते में रकम", "interest": "ब्याज की कमाई", "mat": "मैच्योरिटी पर मिलेंगे", "deposits": "आपकी जमा", "interest_leg": "ब्याज", "rate": "ब्याज दर (सालाना)", "ppf_dep": "हर साल कितना जमा करेंगे", "ppf_yrs": "कितने साल (15 साल + 5-5 साल का विस्तार)", "ppf_help": "एक साल में कम से कम ₹500 और ज़्यादा से ज़्यादा ₹1.5 लाख। अक्टूबर–दिसंबर 2026 की दर 7.1% है।", "ssy_dep": "हर साल कितना जमा करेंगे", "ssy_age": "बेटी की आज की उम्र", "ssy_help": "सालाना ₹250 से ₹1.5 लाख तक। पैसा सिर्फ़ पहले 15 साल जमा होता है।", "ssy_age_opt": "{n} साल", "ssy_age_0": "1 साल से कम", "ssy_when": "खाता {y} में मैच्योर होगा — तब बेटी लगभग {a} साल की होगी।", "ssy_note": "16वें से 21वें साल तक कोई जमा नहीं, फिर भी ब्याज जुड़ता रहता है।", "fd_amt": "FD की रकम", "fd_yrs": "कितने साल के लिए", "fd_senior": "मैं 60 साल या उससे ज़्यादा उम्र का हूँ (आमतौर पर +0.5%)", "fd_help": "ज़्यादातर बैंक हर तिमाही ब्याज जोड़ते हैं। अपने बैंक की आज की दर डालें।", "fd_eff": "असल सालाना कमाई (तिमाही चक्रवृद्धि)", "rd_dep": "हर महीने कितना जमा करेंगे", "rd_yrs": "कितने साल", "rd_help": "पोस्ट ऑफिस RD: 5 साल, 6.7% (अक्टूबर–दिसंबर 2026)। बैंक RD के लिए अपने बैंक की दर डालें।", "mis_amt": "एक बार में कितना जमा करेंगे", "mis_joint": "जॉइंट खाता (पति-पत्नी या 2-3 लोग मिलकर)", "mis_help": "सिंगल खाते में अधिकतम ₹9 लाख, जॉइंट में ₹15 लाख। दर 7.4% (अक्टूबर–दिसंबर 2026)।", "mis_month": "हर महीने मिलेंगे", "mis_year": "साल भर में", "mis_total": "5 साल में कुल ब्याज", "mis_back": "5 साल बाद पूरी रकम वापस", "mis_over": "सिंगल खाते की सीमा ₹9 लाख है — ज़्यादा रकम के लिए जॉइंट खाता चुनें।", "mis_over_j": "जॉइंट खाते की सीमा ₹15 लाख है।", "scss_amt": "कितना जमा करेंगे", "scss_help": "अधिकतम ₹30 लाख (पति-पत्नी के अलग-अलग खाते में कुल ₹60 लाख)। दर 8.2% (अक्टूबर–दिसंबर 2026)।", "scss_q": "हर तिमाही मिलेंगे", "scss_m": "यानी हर महीने लगभग", "scss_y": "साल भर में", "scss_total": "5 साल में कुल ब्याज", "scss_tds": "सालाना ब्याज ₹1 लाख से ज़्यादा है, इसलिए TDS कट सकता है। आय टैक्स के दायरे से कम हो तो बैंक/पोस्ट ऑफिस में फ़ॉर्म 15H जमा करें।", "scss_notds": "सालाना ब्याज ₹1 लाख से कम है, इसलिए वरिष्ठ नागरिकों के लिए TDS नहीं कटेगा।", "title_ppf": "15 साल बाद आपका PPF", "title_ssy": "सुकन्या खाते की मैच्योरिटी", "title_fd": "FD पूरी होने पर", "title_rd": "RD पूरी होने पर", "title_mis": "आपकी पक्की मासिक आमदनी", "title_scss": "आपकी तिमाही पेंशन जैसी आमदनी"};
+        var TX = {"cap": "₹1.5 लाख से ज़्यादा जमा पर ब्याज नहीं मिलता, इसलिए हिसाब ₹1,50,000 पर किया है।"};
         function show(mat, inv, rows) {
             NG.setText('mat', NG.inr(mat)); NG.setText('inv', NG.inr(inv)); NG.setText('int', NG.inr(mat - inv));
             NG.setHTML('yearRows', rows.map(function (r) { return '<tr><td>' + r[0] + '</td><td class="text-end">' + NG.inr(r[1]) + '</td><td class="text-end">' + NG.inr(r[2]) + '</td></tr>'; }).join(''));
@@ -276,10 +282,11 @@
             document.getElementById('b2').style.width = (mat ? (mat - inv) / mat * 100 : 0) + '%';
         }
         function calc() {
-            var p = NG.val('dep'), r = NG.val('rate') / 100, age = +document.getElementById('age').value, v = 0, rows = [];
+            var p = Math.min(NG.val('dep'), 150000), r = NG.val('rate') / 100, age = +document.getElementById('age').value, v = 0, rows = [];
             for (var y = 1; y <= 21; y++) { if (y <= 15) v += p; v *= 1 + r; rows.push([y, p * Math.min(y, 15), v]); }
             var yr = new Date().getFullYear() + 21;
             NG.setText('when', T.ssy_when.replace('{y}', yr).replace('{a}', age + 21));
+            NG.setText('cap', NG.val('dep') > 150000 ? TX.cap : '');
             show(v, p * 15, rows);
         }
         Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
@@ -295,18 +302,18 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 col-lg-10">
-                    <h2>बेटी के लिए सबसे भरोसेमंद बचत</h2>
+                    <h2>बेटी के लिए भरोसेमंद बचत</h2>
                     <p>सुकन्या समृद्धि योजना (SSY) "बेटी बचाओ, बेटी पढ़ाओ" के तहत शुरू हुई एक सरकारी बचत योजना है। 10 साल से कम उम्र
                         की बेटी के नाम पर खाता खोलिए, <b>सिर्फ़ 15 साल पैसा डालिए</b>, और खाता 21 साल पर मैच्योर होता है। आख़िरी 6 साल
-                        आपको कुछ नहीं डालना, फिर भी ब्याज जुड़ता रहता है। आज इसकी दर <b>8.2%</b> है — छोटी बचत योजनाओं में सबसे ज़्यादा —
-                        और पूरा पैसा टैक्स-फ़्री है। पढ़ाई और शादी, दोनों के ख़र्च के लिए यह बहुत काम का खाता है।</p>
+                        आपको कुछ नहीं डालना, फिर भी ब्याज जुड़ता रहता है। अक्टूबर–दिसंबर 2026 में इसकी दर <b>8.2%</b> है — छोटी बचत योजनाओं की सबसे ऊँची दरों में से एक —
+                        और ब्याज व मैच्योरिटी टैक्स-फ़्री है। पढ़ाई और शादी, दोनों के ख़र्च के लिए यह बहुत काम का खाता है।</p>
                     <div class="row g-2 my-3">
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ब्याज दर (अक्टू–दिस 2026)</small><b>8.2% सालाना</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ब्याज दर (अक्टूबर–दिसंबर 2026)</small><b>8.2% सालाना</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>सालाना जमा</small><b>₹250 से ₹1.5 लाख</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>पैसा कब तक डालना है</small><b>सिर्फ़ 15 साल</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>मैच्योरिटी</small><b>खाता खुलने से 21 साल</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>बेटी की उम्र</small><b>10 साल से कम</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>टैक्स</small><b>पूरी तरह टैक्स-फ़्री (EEE)</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>टैक्स</small><b>ब्याज और मैच्योरिटी टैक्स-फ़्री</b></div></div>
                     </div>
 
                     <h2>कैलकुलेटर कैसे काम करता है</h2>
@@ -317,12 +324,21 @@
                             हर साल का बैलेंस देख सकते हैं।</li>
                     </ol>
 
-                    <h2>उदाहरण: कितना जमा करें, कितना मिलेगा</h2>
-                    <p>मान लीजिए आपने बेटी के पहले जन्मदिन से पहले खाता खोला और हर साल अप्रैल में एक साथ पैसा डाला। दर पूरे समय 8.2% मानी है:</p>
+                    <!-- savings-hibn:a -->
+                    <h2>उदाहरण: कितना जमा करें, कितना मिलेगा (8.2%, अक्टूबर–दिसंबर 2026)</h2>
+                    <p>मान लीजिए आपने बेटी के पहले जन्मदिन से पहले खाता खोला और हर साल अप्रैल में एक साथ पैसा डाला। दर पूरे समय 8.2% मानी है — ऊपर का कैलकुलेटर भी यही आँकड़े देता है:</p>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>हर साल जमा</th><th class="text-end">15 साल में कुल जमा</th><th class="text-end">21 साल पर मिलेंगे</th></tr></thead><tbody><tr><td>₹12,000 (₹1,000 महीना)</td><td class="text-end">₹1,80,000</td><td class="text-end">₹5,74,570</td></tr><tr><td>₹50,000</td><td class="text-end">₹7,50,000</td><td class="text-end">₹23,94,040</td></tr><tr><td>₹1,00,000</td><td class="text-end">₹15,00,000</td><td class="text-end"><b>₹47,88,079</b></td></tr><tr><td>₹1,50,000 (पूरी सीमा)</td><td class="text-end">₹22,50,000</td><td class="text-end">₹71,82,119</td></tr></tbody></table></div>
-                    <p>यानी ₹1 लाख सालाना डालने पर आपकी ₹15 लाख की जमा 21 साल में <b>तीन गुना से ज़्यादा</b> हो जाती है। अगर आज
-                        बेटी 1 साल की है, तो 22 साल की उम्र में — ठीक पढ़ाई पूरी होने और शादी की प्लानिंग के समय — यह पैसा हाथ में होगा।</p>
+                        <thead><tr><th>हर साल जमा</th><th class="text-end">15 साल में कुल जमा</th><th class="text-end">21 साल पर मिलेंगे</th><th class="text-end d-none d-sm-table-cell">इसमें ब्याज</th></tr></thead><tbody><tr><td>₹12,000 (₹1,000 महीना)</td><td class="text-end">₹1,80,000</td><td class="text-end">₹5,74,570</td><td class="text-end d-none d-sm-table-cell">₹3,94,570</td></tr><tr><td>₹24,000 (₹2,000 महीना)</td><td class="text-end">₹3,60,000</td><td class="text-end">₹11,49,139</td><td class="text-end d-none d-sm-table-cell">₹7,89,139</td></tr><tr><td>₹50,000</td><td class="text-end">₹7,50,000</td><td class="text-end">₹23,94,040</td><td class="text-end d-none d-sm-table-cell">₹16,44,040</td></tr><tr><td>₹1,00,000</td><td class="text-end">₹15,00,000</td><td class="text-end"><b>₹47,88,079</b></td><td class="text-end d-none d-sm-table-cell">₹32,88,079</td></tr><tr><td>₹1,50,000 (पूरी सीमा)</td><td class="text-end">₹22,50,000</td><td class="text-end">₹71,82,119</td><td class="text-end d-none d-sm-table-cell">₹49,32,119</td></tr></tbody></table></div>
+                    <p>यानी ₹1 लाख सालाना डालने पर आपकी ₹15 लाख की जमा 21 साल में लगभग <b>3.2 गुना</b> हो जाती है। अगर आज
+                        बेटी 1 साल की है, तो 22 साल की उम्र में — ठीक पढ़ाई पूरी होने और शादी की प्लानिंग के समय — यह पैसा हाथ में होगा।
+                        बेटी की उम्र से रकम नहीं बदलती, सिर्फ़ यह बदलता है कि पैसा कब मिलेगा।</p>
+
+                    <h3>₹1.5 लाख हर साल: खाता कैसे बढ़ता है</h3>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>साल के अंत में</th><th class="text-end d-none d-sm-table-cell">बेटी की उम्र (जन्म पर खाता)</th><th class="text-end">अब तक जमा</th><th class="text-end">खाते में रकम</th></tr></thead><tbody><tr><td>1वाँ साल</td><td class="text-end d-none d-sm-table-cell">1 साल</td><td class="text-end">₹1,50,000</td><td class="text-end">₹1,62,300</td></tr><tr><td>3वाँ साल</td><td class="text-end d-none d-sm-table-cell">3 साल</td><td class="text-end">₹4,50,000</td><td class="text-end">₹5,27,917</td></tr><tr><td>5वाँ साल</td><td class="text-end d-none d-sm-table-cell">5 साल</td><td class="text-end">₹7,50,000</td><td class="text-end">₹9,55,954</td></tr><tr><td>10वाँ साल</td><td class="text-end d-none d-sm-table-cell">10 साल</td><td class="text-end">₹15,00,000</td><td class="text-end">₹23,73,618</td></tr><tr><td>15वाँ साल</td><td class="text-end d-none d-sm-table-cell">15 साल</td><td class="text-end">₹22,50,000</td><td class="text-end">₹44,75,989</td></tr><tr><td>16वाँ साल</td><td class="text-end d-none d-sm-table-cell">16 साल</td><td class="text-end">₹22,50,000</td><td class="text-end">₹48,43,020</td></tr><tr><td>18वाँ साल</td><td class="text-end d-none d-sm-table-cell">18 साल</td><td class="text-end">₹22,50,000</td><td class="text-end">₹56,69,840</td></tr><tr><td>21वाँ साल</td><td class="text-end d-none d-sm-table-cell">21 साल</td><td class="text-end">₹22,50,000</td><td class="text-end"><b>₹71,82,119</b></td></tr></tbody></table></div>
+                    <p class="small text-muted">हर साल की जमा साल की शुरुआत में और पूरे बैलेंस पर 8.2% सालाना ब्याज (रुपये में पूरा किया)। 16वें साल से जमा बंद,
+                        फिर भी बैलेंस बढ़ता है। दर हर तिमाही बदल सकती है, इसलिए इसे अनुमान मानें।</p>
+                    <!-- /savings-hibn:a -->
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
                         <div class="card-body"><p class="fw-semibold mb-1">छोटी-सी बात, बड़ा फ़र्क</p><div class="mb-0">SSY में भी ब्याज हर महीने की 5 तारीख़ के बाद के सबसे कम बैलेंस पर गिना जाता है। साल का पैसा अप्रैल की 1 से 5 तारीख़ के बीच डाल दें, या महीने का पैसा हर 5 तारीख़ से पहले। देर से जमा करने पर 21 साल में अच्छी-ख़ासी रकम कम हो जाती है।</div></div>
                     </div>
@@ -340,14 +356,24 @@
 
                     <h2>पैसा कब निकाल सकते हैं</h2>
                     <ul>
-                        <li><b>पढ़ाई के लिए:</b> बेटी 18 साल की हो जाए या 10वीं पास कर ले, तो पिछले साल के बैलेंस का 50% तक निकाल सकते हैं (फ़ीस की रसीद या दाख़िले का पत्र लगता है)।</li>
+                        <li><b>पढ़ाई के लिए:</b> बेटी 18 साल की हो जाए या 10वीं पास कर ले, तो पिछले वित्त वर्ष के अंत के बैलेंस का 50% तक निकाल सकते हैं (फ़ीस की रसीद या दाख़िले का पत्र लगता है)।</li>
                         <li><b>शादी के लिए:</b> 18 साल के बाद, शादी के एक महीने पहले से तीन महीने बाद तक, खाता पूरा बंद करके पैसा ले सकते हैं।</li>
                         <li><b>मैच्योरिटी:</b> खाता खुलने के 21 साल बाद पूरी रकम बेटी को मिलती है।</li>
                     </ul>
 
+                    <!-- savings-hibn:b -->
+                    <h2>सुकन्या या बेटी के नाम PPF?</h2>
+                    <p>दोनों सरकारी गारंटी वाले, दोनों का ब्याज टैक्स-फ़्री। फ़र्क़ अवधि, निकासी और दर में है ({Q} की दरें):</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th></th><th>सुकन्या समृद्धि</th><th>बेटी के नाम PPF</th></tr></thead><tbody><tr><td>ब्याज (अक्टूबर–दिसंबर 2026)</td><td>8.2%</td><td>7.1%</td></tr><tr><td>पैसा कितने साल डालना है</td><td>पहले 15 साल</td><td>पूरे 15 साल (फिर 5-5 साल बढ़ा सकते हैं)</td></tr><tr><td>मैच्योरिटी</td><td>खाता खुलने से 21 साल</td><td>15 साल</td></tr><tr><td>सालाना सीमा</td><td>₹250 से ₹1.5 लाख</td><td>₹500 से ₹1.5 लाख (आपके अपने PPF के साथ मिलाकर)</td></tr><tr><td>बीच में पैसा</td><td>18 साल या 10वीं के बाद पढ़ाई के लिए 50%</td><td>7वें साल से आंशिक निकासी</td></tr><tr><td>किसके लिए</td><td>सिर्फ़ 10 साल से कम उम्र की बेटी</td><td>किसी भी उम्र का बच्चा (बेटा या बेटी)</td></tr><tr><td>टैक्स</td><td>जमा पर 80C (पुरानी व्यवस्था), ब्याज टैक्स-फ़्री</td><td>वही</td></tr></tbody></table></div>
+                    <p>बेटी 10 साल से छोटी है तो SSY की दर ज़्यादा है और जमा सिर्फ़ 15 साल। PPF वहाँ काम आता है जहाँ बच्चा बड़ा है या बीच में पैसे की ज़रूरत पहले पड़ सकती है।
+                        देखें: <a href="/hi/ppf-calculator">PPF कैलकुलेटर</a> · <a href="/hi/80c-tax-saving-calculator">80C टैक्स बचत प्लानर</a> ·
+                        <a href="/hi/goal-sip-calculator">गोल SIP कैलकुलेटर</a> (पढ़ाई के लक्ष्य के लिए) · <a href="/hi/post-office-scheme-calculators">पोस्ट ऑफ़िस की सभी योजनाएँ</a></p>
+                    <!-- /savings-hibn:b -->
+
                     <h2>ध्यान रखने वाली बातें</h2>
                     <ul>
-                        <li><b>हर साल कम से कम ₹250 ज़रूर डालें।</b> भूल गए तो खाता डिफ़ॉल्ट हो जाता है; हर छूटे साल का ₹250 और ₹50 जुर्माना देकर फिर चालू होता है।</li>
+                        <li><b>हर साल कम से कम ₹250 ज़रूर डालें</b> (₹50 के गुणक में, ज़्यादा से ज़्यादा ₹1.5 लाख)। भूल गए तो खाता डिफ़ॉल्ट हो जाता है; 15 साल के अंदर हर छूटे साल के ₹250 और ₹50 सालाना फ़ीस देकर फिर चालू होता है।</li>
                         <li><b>जितनी जल्दी, उतना अच्छा।</b> जन्म के साल ही खाता खोलेंगे तो 21 साल पूरे होते-होते बेटी 21 की ही होगी — पढ़ाई के ठीक समय पर।</li>
                         <li>पुरानी टैक्स व्यवस्था में जमा पर 80C की छूट मिलती है; नई व्यवस्था में यह छूट नहीं, लेकिन ब्याज और मैच्योरिटी फिर भी टैक्स-फ़्री।</li>
                     </ul>
@@ -356,7 +382,7 @@
 
                     <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
                     <h3>सुकन्या योजना में ₹1 लाख सालाना डालें तो कितना मिलेगा?</h3>
-                    <p>8.2% की दर पर, 15 साल तक हर साल ₹1 लाख डालने पर 21 साल बाद लगभग ₹47.88 लाख मिलेंगे। आपकी कुल जमा ₹15 लाख होगी, बाक़ी लगभग ₹32.9 लाख ब्याज है — और पूरी रकम टैक्स-फ़्री।</p>
+                    <p>8.2% की दर पर, 15 साल तक हर साल ₹1 लाख डालने पर 21 साल बाद लगभग ₹47.88 लाख मिलेंगे। आपकी कुल जमा ₹15 लाख होगी, बाक़ी लगभग ₹32.88 लाख ब्याज है — और यह टैक्स-फ़्री है।</p>
                     <h3>₹1,000 महीना SSY में डालें तो कितना होगा?</h3>
                     <p>यानी ₹12,000 सालाना। 15 साल जमा करने पर 21 साल बाद लगभग ₹5.75 लाख बनते हैं, जबकि आपकी जमा सिर्फ़ ₹1.8 लाख है।</p>
                     <h3>सुकन्या समृद्धि योजना में कितने साल पैसा जमा करना पड़ता है?</h3>
@@ -367,6 +393,14 @@
                     <p>अक्टूबर–दिसंबर 2026 के लिए 8.2% सालाना, जो हर साल के आख़िर में खाते में जुड़ता है। सरकार हर तिमाही दर तय करती है।</p>
                     <h3>क्या बीच में पैसा निकाला जा सकता है?</h3>
                     <p>हाँ, बेटी के 18 साल की होने या 10वीं पास करने के बाद पढ़ाई के लिए बैलेंस का 50% तक। शादी के लिए 18 साल के बाद खाता बंद भी कर सकते हैं। बेटी की मृत्यु या गंभीर बीमारी जैसी स्थिति में भी खाता पहले बंद हो सकता है।</p>
+                    <h3>₹1.5 लाख सालाना (पूरी सीमा) डालें तो कितना मिलेगा?</h3>
+                    <p>8.2% पर 21 साल बाद लगभग ₹71.82 लाख। आप 15 साल में ₹22,50,000 जमा करते हैं, यानी लगभग ₹49.32 लाख ब्याज।</p>
+                    <h3>क्या बेटी की उम्र से मैच्योरिटी की रकम बदलती है?</h3>
+                    <p>नहीं। खाता हमेशा 21 साल चलता है और जमा 15 साल, तो रकम सिर्फ़ जमा और दर पर निर्भर है। उम्र से सिर्फ़ यह तय होता है कि पैसा कब मिलेगा: 2 साल की उम्र में खोला तो 23 की उम्र पर।</p>
+                    <h3>किसी साल SSY में पैसा नहीं डाला तो?</h3>
+                    <p>साल में ₹250 से कम जमा हो तो खाता डिफ़ॉल्ट हो जाता है। जमा के 15 साल के अंदर हर छूटे साल के ₹250 और ₹50 सालाना फ़ीस देकर इसे फिर चालू कर सकते हैं।</p>
+                    <h3>बेटी के लिए SSY बेहतर है या PPF?</h3>
+                    <p>अक्टूबर–दिसंबर 2026 में SSY की दर 8.2% और PPF की 7.1% है, और SSY में जमा सिर्फ़ 15 साल करनी होती है। पर SSY सिर्फ़ 10 साल से छोटी बेटी के लिए है और पैसा 18 की उम्र से पहले नहीं निकलता; PPF किसी भी बच्चे के लिए है और 7वें साल से आंशिक निकासी देता है।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>

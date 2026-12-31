@@ -1,7 +1,7 @@
 ---json
 {
   "title": "PPF कैलकुलेटर 2026: 15 साल में कितना मिलेगा? (7.1% ब्याज) | Nivesguru",
-  "description": "PPF कैलकुलेटर हिंदी में: हर साल की जमा डालें और देखें 15 साल या उससे ज़्यादा में कितनी टैक्स-फ़्री रकम बनेगी। 7.1% ब्याज दर, साल-दर-साल टेबल, नियम और आसान उदाहरण।",
+  "description": "PPF कैलकुलेटर हिंदी में: हर साल की जमा डालें और देखें 15, 20 या 25 साल में कितनी टैक्स-फ़्री रकम बनेगी। 7.1% ब्याज दर, साल-दर-साल टेबल, लोन-निकासी के नियम और PPF बनाम NSC, NPS।",
   "translations": [
     "en",
     "hi",
@@ -143,16 +143,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -206,7 +210,7 @@
                                 </nav>
                                 <h1 class="lead fs-3 mb-2">PPF कैलकुलेटर — 15 साल बाद आपके हाथ में कितना आएगा?</h1>
 <p class="ng-ratecheck small text-muted mb-3 mx-auto" style="max-width:48rem">मौजूदा ब्याज दर: <b>7.1% सालाना</b> (अक्टूबर–दिसंबर 2026 तिमाही)। वित्त मंत्रालय की अधिसूचना से 13 दिसंबर 2026 को जाँची गई · स्रोत: <a href="https://www.nsiindia.gov.in/" rel="noopener" target="_blank">नेशनल सेविंग्स इंस्टीट्यूट</a> · अगली समीक्षा 1 जनवरी 2027।</p>
-                                <p class="text-muted small mb-4">7.1% ब्याज (अक्टूबर–दिसंबर 2026) · साल-दर-साल बैलेंस · पूरी तरह टैक्स-फ़्री</p>
+                                <p class="text-muted small mb-4">7.1% ब्याज (अक्टूबर–दिसंबर 2026) · साल-दर-साल बैलेंस · ब्याज टैक्स-फ़्री</p>
                                 <form class="ng-calc" onsubmit="return false">
         <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">झटपट चुनें:</small><button type="button" class="ng-chip" data-for="dep" data-pick="12000">₹1,000/महीना</button><button type="button" class="ng-chip" data-for="dep" data-pick="60000">₹5,000/महीना</button><button type="button" class="ng-chip" data-for="dep" data-pick="150000">₹1.5 लाख (पूरी सीमा)</button></div>
         <div class="mb-3">
@@ -238,6 +242,7 @@
                                 <h2 class="h5 mb-3">15 साल बाद आपका PPF</h2>
                                 <div class="ng-kpi mb-3"><small>मैच्योरिटी पर मिलेंगे</small><span class="ng-big" id="mat">–</span></div>
                                 <div class="row g-2 mb-3"><div class="col-6"><div class="ng-kpi"><small>कुल जमा</small><b id="inv">–</b></div></div><div class="col-6"><div class="ng-kpi"><small>ब्याज की कमाई</small><b id="int">–</b></div></div></div>
+                                <p class="small text-danger mb-2" id="cap"></p>
                                 <div class="ng-bar mb-1"><span id="b1" style="background:#2848d6"></span><span id="b2" style="background:#138808"></span></div>
                                 <div class="ng-legend small mb-3"><span style="background:#2848d6"></span>आपकी जमा &nbsp;<span style="background:#138808"></span>ब्याज</div>
                                 <div class="table-responsive" style="max-height:330px"><table class="table table-sm ng-table">
@@ -255,7 +260,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-11">अपडेट: 11 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · राष्ट्रीय बचत योजना की दरें, अक्टूबर–दिसंबर 2026
                             </div>
@@ -269,6 +274,7 @@
     <script src="/calc-core.js"></script>
     <script>
         var T = {"yrs": "साल", "yr_after": "साल पूरे होने पर", "deposited": "कुल जमा", "balance": "खाते में रकम", "interest": "ब्याज की कमाई", "mat": "मैच्योरिटी पर मिलेंगे", "deposits": "आपकी जमा", "interest_leg": "ब्याज", "rate": "ब्याज दर (सालाना)", "ppf_dep": "हर साल कितना जमा करेंगे", "ppf_yrs": "कितने साल (15 साल + 5-5 साल का विस्तार)", "ppf_help": "एक साल में कम से कम ₹500 और ज़्यादा से ज़्यादा ₹1.5 लाख। अक्टूबर–दिसंबर 2026 की दर 7.1% है।", "ssy_dep": "हर साल कितना जमा करेंगे", "ssy_age": "बेटी की आज की उम्र", "ssy_help": "सालाना ₹250 से ₹1.5 लाख तक। पैसा सिर्फ़ पहले 15 साल जमा होता है।", "ssy_age_opt": "{n} साल", "ssy_age_0": "1 साल से कम", "ssy_when": "खाता {y} में मैच्योर होगा — तब बेटी लगभग {a} साल की होगी।", "ssy_note": "16वें से 21वें साल तक कोई जमा नहीं, फिर भी ब्याज जुड़ता रहता है।", "fd_amt": "FD की रकम", "fd_yrs": "कितने साल के लिए", "fd_senior": "मैं 60 साल या उससे ज़्यादा उम्र का हूँ (आमतौर पर +0.5%)", "fd_help": "ज़्यादातर बैंक हर तिमाही ब्याज जोड़ते हैं। अपने बैंक की आज की दर डालें।", "fd_eff": "असल सालाना कमाई (तिमाही चक्रवृद्धि)", "rd_dep": "हर महीने कितना जमा करेंगे", "rd_yrs": "कितने साल", "rd_help": "पोस्ट ऑफिस RD: 5 साल, 6.7% (अक्टूबर–दिसंबर 2026)। बैंक RD के लिए अपने बैंक की दर डालें।", "mis_amt": "एक बार में कितना जमा करेंगे", "mis_joint": "जॉइंट खाता (पति-पत्नी या 2-3 लोग मिलकर)", "mis_help": "सिंगल खाते में अधिकतम ₹9 लाख, जॉइंट में ₹15 लाख। दर 7.4% (अक्टूबर–दिसंबर 2026)।", "mis_month": "हर महीने मिलेंगे", "mis_year": "साल भर में", "mis_total": "5 साल में कुल ब्याज", "mis_back": "5 साल बाद पूरी रकम वापस", "mis_over": "सिंगल खाते की सीमा ₹9 लाख है — ज़्यादा रकम के लिए जॉइंट खाता चुनें।", "mis_over_j": "जॉइंट खाते की सीमा ₹15 लाख है।", "scss_amt": "कितना जमा करेंगे", "scss_help": "अधिकतम ₹30 लाख (पति-पत्नी के अलग-अलग खाते में कुल ₹60 लाख)। दर 8.2% (अक्टूबर–दिसंबर 2026)।", "scss_q": "हर तिमाही मिलेंगे", "scss_m": "यानी हर महीने लगभग", "scss_y": "साल भर में", "scss_total": "5 साल में कुल ब्याज", "scss_tds": "सालाना ब्याज ₹1 लाख से ज़्यादा है, इसलिए TDS कट सकता है। आय टैक्स के दायरे से कम हो तो बैंक/पोस्ट ऑफिस में फ़ॉर्म 15H जमा करें।", "scss_notds": "सालाना ब्याज ₹1 लाख से कम है, इसलिए वरिष्ठ नागरिकों के लिए TDS नहीं कटेगा।", "title_ppf": "15 साल बाद आपका PPF", "title_ssy": "सुकन्या खाते की मैच्योरिटी", "title_fd": "FD पूरी होने पर", "title_rd": "RD पूरी होने पर", "title_mis": "आपकी पक्की मासिक आमदनी", "title_scss": "आपकी तिमाही पेंशन जैसी आमदनी"};
+        var TX = {"cap": "₹1.5 लाख से ज़्यादा जमा पर ब्याज नहीं मिलता, इसलिए हिसाब ₹1,50,000 पर किया है।"};
         function show(mat, inv, rows) {
             NG.setText('mat', NG.inr(mat)); NG.setText('inv', NG.inr(inv)); NG.setText('int', NG.inr(mat - inv));
             NG.setHTML('yearRows', rows.map(function (r) { return '<tr><td>' + r[0] + '</td><td class="text-end">' + NG.inr(r[1]) + '</td><td class="text-end">' + NG.inr(r[2]) + '</td></tr>'; }).join(''));
@@ -276,8 +282,9 @@
             document.getElementById('b2').style.width = (mat ? (mat - inv) / mat * 100 : 0) + '%';
         }
         function calc() {
-            var p = NG.val('dep'), r = NG.val('rate') / 100, n = Math.round(NG.val('yrs')), v = 0, rows = [];
+            var p = Math.min(NG.val('dep'), 150000), r = NG.val('rate') / 100, n = Math.round(NG.val('yrs')), v = 0, rows = [];
             for (var y = 1; y <= n; y++) { v = (v + p) * (1 + r); rows.push([y, p * y, v]); }   // deposit by 5 April each year
+            NG.setText('cap', NG.val('dep') > 150000 ? TX.cap : '');
             show(v, p * n, rows);
         }
         Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
@@ -296,14 +303,14 @@
                     <h2>PPF, सीधी भाषा में</h2>
                     <p>PPF यानी पब्लिक प्रोविडेंट फ़ंड — सरकार की गारंटी वाला एक ऐसा खाता, जिसमें आप हर साल थोड़ा-थोड़ा पैसा डालते हैं
                         और 15 साल बाद एक अच्छी-खासी रकम हाथ में आती है। न शेयर बाज़ार का डर, न बैंक डूबने की चिंता। ऊपर से
-                        <b>जमा, ब्याज और मैच्योरिटी — तीनों पर कोई टैक्स नहीं</b>। इसीलिए हमारे घरों में पापा-चाचा इसे
+                        <b>जमा, ब्याज और मैच्योरिटी — तीनों पर कोई टैक्स नहीं</b> (जमा की 80C छूट सिर्फ़ पुरानी टैक्स व्यवस्था में)। इसीलिए हमारे घरों में पापा-चाचा इसे
                         "रिटायरमेंट का गुल्लक" कहते आए हैं।</p>
                     <div class="row g-2 my-3">
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ब्याज दर (अक्टू–दिस 2026)</small><b>7.1% सालाना</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ब्याज दर (अक्टूबर–दिसंबर 2026)</small><b>7.1% सालाना</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>सालाना जमा</small><b>₹500 से ₹1.5 लाख</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>अवधि</small><b>15 साल + 5-5 साल</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>टैक्स</small><b>पूरी तरह टैक्स-फ़्री (EEE)</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>जोखिम</small><b>शून्य — सरकारी गारंटी</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>टैक्स</small><b>ब्याज और मैच्योरिटी टैक्स-फ़्री</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>जोखिम</small><b>सरकारी गारंटी</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>कहाँ खुलता है</small><b>पोस्ट ऑफिस या बैंक</b></div></div>
                     </div>
 
@@ -318,13 +325,27 @@
                     <p>हम मानकर चलते हैं कि आप पैसा <b>हर साल 5 अप्रैल से पहले</b> एक साथ जमा करते हैं, क्योंकि उसी से
                         सबसे ज़्यादा ब्याज मिलता है। हर महीने जमा करते हैं तो रकम थोड़ी कम बनेगी।</p>
 
-                    <h2>देखिए, 15 साल में कितना बनता है</h2>
-                    <p>मान लीजिए आप हर साल अप्रैल की शुरुआत में पैसा डालते हैं और दर पूरे समय 7.1% रहती है:</p>
+                    <!-- savings-hibn:a -->
+                    <h2>देखिए, 15 और 25 साल में कितना बनता है (7.1%, अक्टूबर–दिसंबर 2026)</h2>
+                    <p>मान लीजिए आप हर साल अप्रैल की शुरुआत में पैसा डालते हैं और दर पूरे समय 7.1% रहती है। ये वही आँकड़े हैं जो ऊपर का कैलकुलेटर दिखाता है:</p>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>हर साल जमा</th><th class="text-end">कुल जमा</th><th class="text-end">15 साल बाद मिलेंगे</th><th class="text-end">इसमें ब्याज</th></tr></thead><tbody><tr><td>₹12,000 (₹1,000 महीना)</td><td class="text-end">₹1,80,000</td><td class="text-end">₹3,25,457</td><td class="text-end">₹1,45,457</td></tr><tr><td>₹60,000 (₹5,000 महीना)</td><td class="text-end">₹9,00,000</td><td class="text-end">₹16,27,284</td><td class="text-end">₹7,27,284</td></tr><tr><td>₹1,50,000 (पूरी सीमा)</td><td class="text-end">₹22,50,000</td><td class="text-end"><b>₹40,68,209</b></td><td class="text-end">₹18,18,209</td></tr></tbody></table></div>
-                    <p>और अगर ₹1.5 लाख वाला खाता 15 की जगह 25 साल चला दें (दो बार 5-5 साल बढ़ाकर), तो रकम
+                        <thead><tr><th>हर साल जमा</th><th class="text-end">कुल जमा (15 साल)</th><th class="text-end">15 साल बाद</th><th class="text-end d-none d-sm-table-cell">25 साल बाद</th></tr></thead><tbody><tr><td>₹12,000 (₹1,000 महीना)</td><td class="text-end">₹1,80,000</td><td class="text-end">₹3,25,457</td><td class="text-end d-none d-sm-table-cell">₹8,24,641</td></tr><tr><td>₹24,000 (₹2,000 महीना)</td><td class="text-end">₹3,60,000</td><td class="text-end">₹6,50,913</td><td class="text-end d-none d-sm-table-cell">₹16,49,282</td></tr><tr><td>₹60,000 (₹5,000 महीना)</td><td class="text-end">₹9,00,000</td><td class="text-end">₹16,27,284</td><td class="text-end d-none d-sm-table-cell">₹41,23,206</td></tr><tr><td>₹1,00,000</td><td class="text-end">₹15,00,000</td><td class="text-end">₹27,12,139</td><td class="text-end d-none d-sm-table-cell">₹68,72,010</td></tr><tr><td>₹1,50,000 (पूरी सीमा)</td><td class="text-end">₹22,50,000</td><td class="text-end"><b>₹40,68,209</b></td><td class="text-end d-none d-sm-table-cell">₹1,03,08,015</td></tr></tbody></table></div>
+                    <p>₹1.5 लाख वाला खाता 15 की जगह 25 साल चला दें (दो बार 5-5 साल बढ़ाकर), तो रकम
                         <b>लगभग ₹1.03 करोड़</b> हो जाती है — और वह भी पूरी टैक्स-फ़्री। आख़िरी सालों में ब्याज ही आपकी जमा से
                         ज़्यादा कमाने लगता है। यही चक्रवृद्धि (compounding) का कमाल है।</p>
+
+                    <h3>₹1.5 लाख हर साल: साल-दर-साल हिसाब</h3>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>साल</th><th class="text-end">अब तक जमा</th><th class="text-end d-none d-sm-table-cell">उस साल का ब्याज</th><th class="text-end">साल के अंत में बैलेंस</th></tr></thead><tbody><tr><td>1</td><td class="text-end">₹1,50,000</td><td class="text-end d-none d-sm-table-cell">₹10,650</td><td class="text-end">₹1,60,650</td></tr><tr><td>2</td><td class="text-end">₹3,00,000</td><td class="text-end d-none d-sm-table-cell">₹22,056</td><td class="text-end">₹3,32,706</td></tr><tr><td>3</td><td class="text-end">₹4,50,000</td><td class="text-end d-none d-sm-table-cell">₹34,272</td><td class="text-end">₹5,16,978</td></tr><tr><td>4</td><td class="text-end">₹6,00,000</td><td class="text-end d-none d-sm-table-cell">₹47,355</td><td class="text-end">₹7,14,334</td></tr><tr><td>5</td><td class="text-end">₹7,50,000</td><td class="text-end d-none d-sm-table-cell">₹61,368</td><td class="text-end">₹9,25,701</td></tr><tr><td>6</td><td class="text-end">₹9,00,000</td><td class="text-end d-none d-sm-table-cell">₹76,375</td><td class="text-end">₹11,52,076</td></tr><tr><td>7</td><td class="text-end">₹10,50,000</td><td class="text-end d-none d-sm-table-cell">₹92,447</td><td class="text-end">₹13,94,524</td></tr><tr><td>8</td><td class="text-end">₹12,00,000</td><td class="text-end d-none d-sm-table-cell">₹1,09,661</td><td class="text-end">₹16,54,185</td></tr><tr><td>9</td><td class="text-end">₹13,50,000</td><td class="text-end d-none d-sm-table-cell">₹1,28,097</td><td class="text-end">₹19,32,282</td></tr><tr><td>10</td><td class="text-end">₹15,00,000</td><td class="text-end d-none d-sm-table-cell">₹1,47,842</td><td class="text-end">₹22,30,124</td></tr><tr><td>11</td><td class="text-end">₹16,50,000</td><td class="text-end d-none d-sm-table-cell">₹1,68,989</td><td class="text-end">₹25,49,113</td></tr><tr><td>12</td><td class="text-end">₹18,00,000</td><td class="text-end d-none d-sm-table-cell">₹1,91,637</td><td class="text-end">₹28,90,750</td></tr><tr><td>13</td><td class="text-end">₹19,50,000</td><td class="text-end d-none d-sm-table-cell">₹2,15,893</td><td class="text-end">₹32,56,643</td></tr><tr><td>14</td><td class="text-end">₹21,00,000</td><td class="text-end d-none d-sm-table-cell">₹2,41,872</td><td class="text-end">₹36,48,515</td></tr><tr><td>15</td><td class="text-end">₹22,50,000</td><td class="text-end d-none d-sm-table-cell">₹2,69,695</td><td class="text-end"><b>₹40,68,209</b></td></tr></tbody></table></div>
+                    <p class="small text-muted">हर साल की जमा 1 अप्रैल को जुड़ती है और पूरे बैलेंस पर साल भर 7.1% ब्याज लगता है (रुपये में पूरा किया)।
+                        असल खाते में ब्याज हर महीने 5 तारीख़ से महीने के आख़िर तक के सबसे कम बैलेंस पर गिना जाता है और 31 मार्च को एक साथ जुड़ता है।
+                        दर हर तिमाही बदल सकती है, तो इसे अनुमान मानें।</p>
+
+                    <h3>15 साल के बाद 5-5 साल बढ़ाएँ तो (₹1.5 लाख सालाना, जमा जारी)</h3>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>कुल साल</th><th class="text-end">कुल जमा</th><th class="text-end">खाते में रकम</th><th class="text-end d-none d-sm-table-cell">इसमें ब्याज</th></tr></thead><tbody><tr><td>15 साल</td><td class="text-end">₹22,50,000</td><td class="text-end"><b>₹40,68,209</b></td><td class="text-end d-none d-sm-table-cell">₹18,18,209</td></tr><tr><td>20 साल</td><td class="text-end">₹30,00,000</td><td class="text-end"><b>₹66,58,288</b></td><td class="text-end d-none d-sm-table-cell">₹36,58,288</td></tr><tr><td>25 साल</td><td class="text-end">₹37,50,000</td><td class="text-end"><b>₹1,03,08,015</b></td><td class="text-end d-none d-sm-table-cell">₹65,58,015</td></tr><tr><td>30 साल</td><td class="text-end">₹45,00,000</td><td class="text-end"><b>₹1,54,50,911</b></td><td class="text-end d-none d-sm-table-cell">₹1,09,50,911</td></tr></tbody></table></div>
+                    <p class="small text-muted">कैलकुलेटर में "कितने साल" 20, 25 या 30 करके अपनी रकम देख सकते हैं।</p>
+                    <!-- /savings-hibn:a -->
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
                         <div class="card-body"><p class="fw-semibold mb-1">5 तारीख़ वाला नियम याद रखें</p><div class="mb-0">PPF में ब्याज हर महीने की 5 तारीख़ से महीने के आख़िर तक के <b>सबसे कम बैलेंस</b> पर लगता है। यानी 6 तारीख़ को जमा किया तो उस महीने का ब्याज गया। साल का पैसा 1 से 5 अप्रैल के बीच डाल दें — 15 साल में यह छोटी-सी आदत हज़ारों रुपये बढ़ा देती है।</div></div>
                     </div>
@@ -340,20 +361,42 @@
 
                     <h2>बीच में पैसा चाहिए तो?</h2>
                     <ul>
-                        <li><b>लोन:</b> खाता खुलने के तीसरे से छठे साल तक, बैलेंस के 25% तक का सस्ता लोन (PPF दर से सिर्फ़ 1% ज़्यादा ब्याज)।</li>
-                        <li><b>आंशिक निकासी:</b> 5 साल पूरे होने के बाद (7वें वित्त वर्ष से) साल में एक बार, चार साल पहले के बैलेंस का आधा तक।</li>
-                        <li><b>समय से पहले बंद करना:</b> 5 साल बाद, सिर्फ़ गंभीर बीमारी, बच्चों की उच्च शिक्षा या विदेश में बसने जैसी
-                            वजहों पर — और ब्याज 1% कम मिलता है।</li>
+                        <li><b>लोन:</b> तीसरे से छठे वित्त वर्ष तक, उस साल से दो साल पहले के अंत वाले बैलेंस के 25% तक का लोन, PPF दर से सिर्फ़ 1% ज़्यादा ब्याज पर।</li>
+                        <li><b>आंशिक निकासी:</b> 7वें वित्त वर्ष से (खाता खुलने वाले साल को पहला गिनकर) साल में एक बार — चार साल पहले के बैलेंस या पिछले साल के बैलेंस, जो कम हो, उसका 50% तक।</li>
+                        <li><b>समय से पहले बंद करना:</b> 5 साल बाद, सिर्फ़ गंभीर बीमारी, उच्च शिक्षा या विदेश में बसने जैसी
+                            वजहों पर — और पूरे समय का ब्याज 1% कम मिलता है।</li>
                     </ul>
+
+                    <!-- savings-hibn:b -->
+                    <h2>PPF के नियम एक जगह</h2>
+                    <ul>
+                        <li><b>कौन खोल सकता है:</b> भारत में रहने वाला कोई भी व्यक्ति, एक व्यक्ति एक खाता। नाबालिग के लिए माता-पिता या अभिभावक खोलते हैं। NRI नया खाता नहीं खोल सकते; भारत में रहते हुए खोला खाता NRI बनने के बाद 15 साल पूरे होने तक चल सकता है, पर बढ़ाया नहीं जा सकता।</li>
+                        <li><b>जमा:</b> एक वित्त वर्ष में कम से कम ₹500 और ज़्यादा से ज़्यादा ₹1,50,000, ₹50 के गुणक में। एक बार में या कई किस्तों में।</li>
+                        <li><b>अवधि:</b> खाता खुलने वाले साल के बाद 15 पूरे वित्त वर्ष। उसके बाद 5-5 साल के लिए कितनी भी बार बढ़ा सकते हैं।</li>
+                        <li><b>किसी साल जमा छूट गई:</b> खाता "डिसकंटिन्यू" हो जाता है। हर छूटे साल के ₹500 और ₹50 सालाना फ़ीस देकर फिर चालू होता है।</li>
+                        <li><b>15 साल पूरे होने पर:</b> पूरा पैसा निकाल लें; बिना नई जमा के खाता चलने दें (ब्याज मिलता रहेगा); या मैच्योरिटी के एक साल के अंदर फ़ॉर्म देकर 5 साल बढ़ाएँ और जमा जारी रखें।</li>
+                        <li><b>टैक्स:</b> जमा पर 80C की छूट (EPF, ELSS, जीवन बीमा वगैरह के साथ कुल ₹1.5 लाख) सिर्फ़ पुरानी टैक्स व्यवस्था में। ब्याज और मैच्योरिटी दोनों व्यवस्थाओं में टैक्स-फ़्री।</li>
+                    </ul>
+                    <!-- /savings-hibn:b -->
 
                     <h2>टैक्स का हिसाब</h2>
                     <p>PPF में जमा पैसा पुरानी टैक्स व्यवस्था में <b>धारा 80C</b> में ₹1.5 लाख तक की छूट दिलाता है। नई टैक्स
                         व्यवस्था में यह छूट नहीं मिलती, लेकिन ब्याज और मैच्योरिटी दोनों में टैक्स-फ़्री ही रहते हैं — FD की तरह
-                        ब्याज पर हर साल टैक्स नहीं कटता। ज़्यादा टैक्स स्लैब वाले लोगों के लिए 7.1% टैक्स-फ़्री, FD के करीब 10% के बराबर पड़ता है।</p>
+                        ब्याज पर हर साल टैक्स नहीं कटता। 30% स्लैब (सेस मिलाकर 31.2%) वालों के लिए 7.1% टैक्स-फ़्री ब्याज, लगभग 10.3% टैक्सेबल ब्याज के बराबर पड़ता है।</p>
+
+                    <!-- savings-hibn:c -->
+                    <h2>PPF, सुकन्या, NSC या NPS — किसमें क्या</h2>
+                    <p>चारों लंबी बचत के लिए हैं और 80C (या NPS के लिए 80CCD) में गिने जाते हैं, पर पैसा कितने दिन बंद रहता है और ब्याज पर टैक्स कैसे लगता है, इसमें फ़र्क़ है (अक्टूबर–दिसंबर 2026 की दरें):</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>योजना</th><th>ब्याज / रिटर्न</th><th>पैसा कब तक</th><th>टैक्स</th></tr></thead><tbody><tr><td>PPF</td><td>7.1% (तय, हर तिमाही समीक्षा)</td><td>15 साल; 7वें साल से आंशिक निकासी</td><td>जमा पर 80C (पुरानी व्यवस्था), ब्याज टैक्स-फ़्री</td></tr><tr><td><a href="/hi/sukanya-samriddhi-yojana-ssy-calculator">सुकन्या समृद्धि</a></td><td>8.2% (तय)</td><td>21 साल; बेटी 18 की हो तो पढ़ाई के लिए 50%</td><td>PPF जैसा: जमा पर 80C, ब्याज टैक्स-फ़्री</td></tr><tr><td><a href="/hi/national-savings-certificate-nsc-calculator">NSC</a></td><td>7.7% (ख़रीदते समय तय)</td><td>5 साल</td><td>जमा पर 80C, ब्याज टैक्सेबल</td></tr><tr><td><a href="/hi/national-pension-system-nps-calculator">NPS</a></td><td>बाज़ार से जुड़ा, तय नहीं</td><td>60 की उम्र तक</td><td>80CCD (पुरानी व्यवस्था); पेंशन टैक्सेबल</td></tr></tbody></table></div>
+                    <p>अपनी पूरी टैक्स-बचत का हिसाब <a href="/hi/80c-tax-saving-calculator">80C टैक्स बचत प्लानर</a> में देखें। रिटायरमेंट के लिए
+                        <a href="/hi/nps-vs-ppf-vs-epf-calculator">NPS बनाम PPF बनाम EPF</a>, <a href="/hi/epf-calculator">EPF कैलकुलेटर</a> और
+                        <a href="/hi/retirement-calculator">रिटायरमेंट कैलकुलेटर</a> भी काम आएँगे।</p>
+                    <!-- /savings-hibn:c -->
 
                     <h2>आम ग़लतियाँ जो लोग करते हैं</h2>
                     <ul>
-                        <li><b>किसी साल ₹500 भी न डालना।</b> खाता "बंद" (discontinued) हो जाता है। फिर हर छूटे साल का ₹500 और ₹50 जुर्माना देकर ही चालू होता है।</li>
+                        <li><b>किसी साल ₹500 भी न डालना।</b> खाता "बंद" (discontinued) हो जाता है। फिर हर छूटे साल का ₹500 और ₹50 फ़ीस देकर ही चालू होता है।</li>
                         <li><b>₹1.5 लाख से ज़्यादा जमा करना।</b> ज़्यादा पैसे पर ब्याज नहीं मिलता, वह बस पड़ा रहता है।</li>
                         <li><b>15 साल बाद खाता यूँ ही छोड़ देना।</b> मैच्योरिटी के एक साल के अंदर फ़ॉर्म जमा करके 5 साल बढ़वा लें,
                             वरना नया पैसा नहीं डाल पाएँगे।</li>
@@ -365,15 +408,21 @@
                     <h3>PPF में ₹1.5 लाख हर साल 15 साल तक डालें तो कितना मिलेगा?</h3>
                     <p>7.1% की दर पर, अगर हर साल अप्रैल की शुरुआत में पैसा डालें, तो 15 साल बाद लगभग ₹40.68 लाख मिलेंगे। इसमें ₹22.5 लाख आपकी जमा है और ₹18.18 लाख ब्याज — और पूरी रकम टैक्स-फ़्री है।</p>
                     <h3>₹1,000 महीना PPF में डालूँ तो 15 साल में कितना होगा?</h3>
-                    <p>₹12,000 सालाना पर 15 साल बाद लगभग ₹3.25 लाख बनते हैं, जिसमें ₹1.8 लाख आपकी जमा है। हर महीने 5 तारीख़ से पहले जमा करें, तभी उस महीने का ब्याज मिलेगा।</p>
+                    <p>₹12,000 सालाना साल की शुरुआत में डालें तो 15 साल बाद लगभग ₹3.25 लाख बनते हैं, जिसमें ₹1.8 लाख आपकी जमा है। हर महीने डालते हैं तो 5 तारीख़ से पहले जमा करें, तभी उस महीने का ब्याज मिलेगा।</p>
                     <h3>PPF की अभी ब्याज दर क्या है?</h3>
                     <p>अक्टूबर–दिसंबर 2026 तिमाही के लिए 7.1% सालाना। ब्याज हर महीने गिना जाता है और साल के आख़िर (31 मार्च) में खाते में जुड़ता है। सरकार हर तिमाही दर की समीक्षा करती है।</p>
                     <h3>क्या नई टैक्स व्यवस्था में भी PPF फ़ायदेमंद है?</h3>
-                    <p>हाँ। नई व्यवस्था में 80C की छूट नहीं मिलती, पर PPF का ब्याज और मैच्योरिटी अब भी पूरी तरह टैक्स-फ़्री हैं। सुरक्षित, लंबी अवधि के पैसे के लिए यह अब भी सबसे अच्छे विकल्पों में है।</p>
+                    <p>नई व्यवस्था में 80C की छूट नहीं मिलती, पर PPF का ब्याज और मैच्योरिटी अब भी पूरी तरह टैक्स-फ़्री हैं और पैसा सरकारी गारंटी में रहता है। लंबे समय के सुरक्षित पैसे के लिए यह अब भी काम का है।</p>
                     <h3>15 साल बाद PPF का क्या करें?</h3>
                     <p>तीन रास्ते हैं: पूरा पैसा निकाल लें; बिना नया पैसा डाले खाता चलने दें (ब्याज मिलता रहेगा); या एक्सटेंशन फ़ॉर्म (Form 4) जमा करके 5 साल के लिए बढ़ाएँ और जमा जारी रखें। बढ़ाना हो तो मैच्योरिटी के एक साल के अंदर फ़ॉर्म दें।</p>
                     <h3>क्या PPF खाता एक बैंक से दूसरे बैंक या पोस्ट ऑफिस में ले जा सकते हैं?</h3>
                     <p>हाँ, PPF खाता ट्रांसफ़र हो सकता है और इससे खाते की उम्र या ब्याज पर कोई असर नहीं पड़ता। जिस बैंक/पोस्ट ऑफिस में खाता है, वहाँ ट्रांसफ़र का आवेदन दें।</p>
+                    <h3>किसी साल PPF में पैसा नहीं डाला तो क्या होगा?</h3>
+                    <p>साल में ₹500 से कम जमा हो तो खाता डिसकंटिन्यू हो जाता है। उसे फिर चालू करने के लिए हर छूटे साल के ₹500 और ₹50 सालाना फ़ीस भरनी होती है। बंद खाते पर लोन या आंशिक निकासी नहीं मिलती।</p>
+                    <h3>क्या PPF पर लोन मिलता है?</h3>
+                    <p>हाँ, तीसरे से छठे वित्त वर्ष तक। उस साल से दो साल पहले के अंत वाले बैलेंस का 25% तक मिलता है, और ब्याज PPF दर से 1% ज़्यादा होता है। 7वें साल से लोन की जगह आंशिक निकासी का रास्ता खुल जाता है।</p>
+                    <h3>क्या NRI PPF खाता खोल सकते हैं?</h3>
+                    <p>नहीं, NRI नया PPF खाता नहीं खोल सकते। अगर भारत में रहते हुए खाता खोला था और बाद में NRI बन गए, तो 15 साल पूरे होने तक जमा करते रह सकते हैं, पर उसके बाद खाता बढ़ा नहीं सकते।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>
