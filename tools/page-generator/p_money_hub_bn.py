@@ -1,7 +1,7 @@
 """Family Money Hub in Bengali. The app itself is the same as the English page; hub-i18n.js shows it in Bengali."""
 from p_money_hub import PAGE as EN
 
-app_html = '''                        <link rel="stylesheet" href="/assets/css/money-hub.css?v=6">
+app_html = '''                        <link rel="stylesheet" href="/assets/css/money-hub.css?v=7">
                         <div id="hub" class="hub" aria-live="off">
                             <noscript><div class="card hub-card hub-noscript">মানি হাব চালাতে JavaScript চালু থাকতে হবে। পরিবারের প্ল্যান বানাতে এটি চালু করুন।</div></noscript>
                             <div class="hub-loading">আপনার মানি হাব খুলছে…</div>

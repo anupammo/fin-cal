@@ -1,7 +1,7 @@
 """Family Money Hub in Hindi. The app itself is the same as the English page; hub-i18n.js shows it in Hindi."""
 from p_money_hub import PAGE as EN
 
-app_html = '''                        <link rel="stylesheet" href="/assets/css/money-hub.css?v=6">
+app_html = '''                        <link rel="stylesheet" href="/assets/css/money-hub.css?v=7">
                         <div id="hub" class="hub" aria-live="off">
                             <noscript><div class="card hub-card hub-noscript">मनी हब के लिए JavaScript चालू होना चाहिए। अपने परिवार का प्लान बनाने के लिए इसे चालू करें।</div></noscript>
                             <div class="hub-loading">आपका मनी हब खुल रहा है…</div>
