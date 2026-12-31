@@ -263,7 +263,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">আপডেট: 12 ডিসেম্বর 2026</time> · লেখক: <a
+                                <time datetime="2026-12-31">আপডেট: 31 ডিসেম্বর 2026</time> · লেখক: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">অনুপম মণ্ডল</a>
                                 · 22 সেপ্টেম্বর 2025 থেকে চালু GST হার (5%, 18%, 40% আর বিশেষ হার)
                             </div>
@@ -319,15 +319,39 @@
                         <li><b>GST যোগ:</b> কর ছাড়া দাম × হার ÷ 100। ₹10,000-এ 18% = ₹1,800, মোট ₹11,800।</li>
                         <li><b>GST বাদ:</b> GST সমেত দাম × 100 ÷ (100 + হার) = আসল দাম। ₹11,800-এ 18% GST থাকলে আসল দাম ₹10,000 আর GST ₹1,800।</li>
                     </ul>
-                    <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">একটা চেনা ভুল</p><div class="mb-0">GST সমেত দাম থেকে 18% বাদ দিলে ঠিক অঙ্ক আসে না — ₹11,800-এর 18% হল ₹2,124, ₹1,800 নয়। সবসময় 100 ÷ (100 + হার) পদ্ধতি নিন, যা এই ক্যালকুলেটর নিজেই করে।</div></div>
-                    </div>
+                    <h2>₹10,000-এ GST: যোগ বনাম বাদ</h2>
+                    <p>একই ₹10,000 প্রতিটা GST হারে, দুই পদ্ধতিতে — ঠিক উপরের ক্যালকুলেটরের মতো। <b>GST যোগ করুন</b> যখন ₹10,000 করের আগের দাম (বেশিরভাগ ব্যবসার কোটেশন)। <b>GST বাদ দিন</b> যখন ₹10,000-এর মধ্যে কর আগে থেকেই আছে (MRP বা দোকানের বিল)।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>GST হার</th><th class="text-end d-none d-sm-table-cell">যোগ: GST</th><th class="text-end">যোগ: মোট বিল</th><th class="text-end">বাদ: আসল দাম</th><th class="text-end">বাদ: ভেতরের GST</th></tr></thead><tbody><tr><td>5%</td><td class="text-end d-none d-sm-table-cell">₹500.00</td><td class="text-end">₹10,500.00</td><td class="text-end">₹9,523.81</td><td class="text-end">₹476.19</td></tr><tr><td>18%</td><td class="text-end d-none d-sm-table-cell">₹1,800.00</td><td class="text-end">₹11,800.00</td><td class="text-end">₹8,474.58</td><td class="text-end">₹1,525.42</td></tr><tr><td>40%</td><td class="text-end d-none d-sm-table-cell">₹4,000.00</td><td class="text-end">₹14,000.00</td><td class="text-end">₹7,142.86</td><td class="text-end">₹2,857.14</td></tr><tr><td>3%</td><td class="text-end d-none d-sm-table-cell">₹300.00</td><td class="text-end">₹10,300.00</td><td class="text-end">₹9,708.74</td><td class="text-end">₹291.26</td></tr></tbody></table></div>
+                    <p class="small text-muted">মিলিয়ে নিন: উপরে ₹10,000, "GST যোগ করুন" আর 18% বাছুন — ক্যালকুলেটর দেখায় GST ₹1,800.00 আর মোট ₹11,800.00। "GST বাদ দিন" বাছলে আসল দাম ₹8,474.58 আর GST ₹1,525.42।</p>
                     <h2>এখন GST-র প্রধান হার</h2>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>হার</th><th class="text-end">কীসে</th></tr></thead><tbody><tr><td>0%</td><td class="text-end">টাটকা দুধ, সবজি, শস্য, বেশিরভাগ জীবন আর স্বাস্থ্য বিমা</td></tr><tr><td>5%</td><td class="text-end">রোজকার জিনিস — সাবান, টুথপেস্ট, প্যাকেট খাবার, অনেক ওষুধ</td></tr><tr><td>18%</td><td class="text-end">বেশিরভাগ জিনিস আর পরিষেবা — ইলেকট্রনিক্স, ছোট গাড়ি, নানা পরিষেবা</td></tr><tr><td>40%</td><td class="text-end">তামাক, পান মশলা, মিষ্টি পানীয়, বড় আর বিলাসবহুল গাড়ি</td></tr><tr><td>3%</td><td class="text-end">সোনা, রুপো, গয়না</td></tr></tbody></table></div>
+                        <thead><tr><th>হার</th><th class="text-end">কীসে (উদাহরণ)</th></tr></thead><tbody><tr><td>0%</td><td class="text-end">টাটকা দুধ, সবজি, শস্য, ব্যক্তিগত জীবন আর স্বাস্থ্য বিমা</td></tr><tr><td>5%</td><td class="text-end">রোজকার জিনিস — সাবান, টুথপেস্ট, প্যাকেট খাবার, অনেক ওষুধ</td></tr><tr><td>18%</td><td class="text-end">বেশিরভাগ জিনিস আর পরিষেবা — ইলেকট্রনিক্স, ছোট গাড়ি, নানা পরিষেবা</td></tr><tr><td>40%</td><td class="text-end">তামাক, পান মশলা, মিষ্টি পানীয়, বড় আর বিলাসবহুল গাড়ি</td></tr><tr><td>3%</td><td class="text-end">সোনা, রুপো, গয়না</td></tr></tbody></table></div>
                     <p>22 সেপ্টেম্বর 2025 থেকে GST-তে মূলত দুটো হার — 5% আর 18% — আর কিছু জিনিসে 40%। পুরনো 12% আর 28%-এর বেশিরভাগ জিনিস এগুলোর মধ্যেই চলে এসেছে। নির্দিষ্ট কোনো জিনিসের হার জানতে বিল বা CBIC-র তালিকা দেখুন।</p>
-                    <h2>CGST, SGST আর IGST</h2>
-                    <p>রাজ্যের ভেতরে বিক্রিতে GST আধাআধি ভাগ হয় — CGST কেন্দ্রের, SGST রাজ্যের। 18% মানে 9% + 9%। অন্য রাজ্যে বিক্রিতে পুরো কর লাগে IGST হিসেবে। ক্রেতার কাছে মোট টাকা একই থাকে।</p>
+                    <h2>₹10,000-এ CGST + SGST বা IGST</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>GST হার</th><th class="text-end">CGST (একই রাজ্যে)</th><th class="text-end">SGST / UTGST (একই রাজ্যে)</th><th class="text-end">IGST (অন্য রাজ্যে)</th></tr></thead><tbody><tr><td>5%</td><td class="text-end">2.5% = ₹250.00</td><td class="text-end">2.5% = ₹250.00</td><td class="text-end">5% = ₹500.00</td></tr><tr><td>18%</td><td class="text-end">9% = ₹900.00</td><td class="text-end">9% = ₹900.00</td><td class="text-end">18% = ₹1,800.00</td></tr><tr><td>40%</td><td class="text-end">20% = ₹2,000.00</td><td class="text-end">20% = ₹2,000.00</td><td class="text-end">40% = ₹4,000.00</td></tr></tbody></table></div>
+                    <p>রাজ্যের ভেতরে বিক্রিতে GST আধাআধি ভাগ হয় — CGST কেন্দ্রের, SGST রাজ্যের (কেন্দ্রশাসিত অঞ্চলে UTGST)। অন্য রাজ্যে বিক্রিতে পুরো কর লাগে IGST হিসেবে। ক্রেতার কাছে মোট টাকা একই থাকে।</p>
+                    <h2>ফলাফল কীভাবে পড়বেন</h2>
+                    <ul>
+                        <li><b>GST ছাড়া দাম:</b> কর বাদে দাম। "GST বাদ দিন"-এ এটা আপনার টাকার সেই অংশ যা কর নয়।</li>
+                        <li><b>GST-র টাকা:</b> সেই দামের উপর বাছা হারে কর।</li>
+                        <li><b>GST সমেত মোট দাম:</b> ক্রেতা যা দেন — দাম + GST।</li>
+                        <li><b>করের টেবিল:</b> বিলে GST কীভাবে দেখাবে — একই রাজ্যে CGST + SGST, অন্য রাজ্যে IGST।</li>
+                    </ul>
+                    <h2>GST-র যে নিয়মগুলো মনে রাখবেন</h2>
+                    <ul>
+                        <li>হার ঠিক হয় জিনিসের HSN কোড বা পরিষেবার SAC কোড দিয়ে। নিজের জিনিসের জন্য CBIC-র হারের বিজ্ঞপ্তি দেখুন।</li>
+                        <li>CGST + SGST লাগবে না IGST, তা নির্ভর করে বিক্রি একই রাজ্যে না রাজ্যের সীমা পেরিয়ে। আমদানিতে IGST লাগে।</li>
+                        <li>ক্রেতার জন্য ছাপা দামে (MRP) GST আগে থেকেই ধরা থাকে। ভেতরের কর বের করতে (100 + হার) দিয়ে ভাগ করে 100 দিয়ে গুণ করুন — কখনো সরাসরি ওই দামের শতাংশ নেবেন না।</li>
+                        <li>ছাড়ের (0%) জিনিসে GST একেবারেই লাগে না। ক্যালকুলেটরে 0% বাছলে দাম একই থাকে।</li>
+                        <li>GST 1 জুলাই 2017 থেকে VAT আর সার্ভিস ট্যাক্সের জায়গা নিয়েছে। পুরনো বিলের জন্য দেখুন <a href="/vat-calculator">VAT ক্যালকুলেটর</a> (ইংরেজিতে) আর <a href="/service-tax-calculator">সার্ভিস ট্যাক্স ক্যালকুলেটর</a> (ইংরেজিতে)।</li>
+                    </ul>
+                    <h2>একটা চেনা ভুল</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>₹1,180, যার মধ্যে 18% GST আছে</th><th class="text-end">GST</th><th class="text-end">আসল দাম</th></tr></thead><tbody><tr><td>ঠিক: 1,180 × 18 ÷ 118</td><td class="text-end">₹180.00</td><td class="text-end">₹1,000.00</td></tr><tr><td>ভুল: 1,180-এর 18%</td><td class="text-end">₹212.40</td><td class="text-end">₹967.60</td></tr></tbody></table></div>
+                    <p class="small text-muted">GST সমেত দামের সরাসরি 18% নিলে কর ₹32.40 বেশি আসে। ঠিক অঙ্কের জন্য ক্যালকুলেটরে "GST বাদ দিন" বাছুন।</p>
+                    <p class="small text-muted">এই পাতার নিয়ম, কর আর উদাহরণ ভারতের (ভারতীয় ব্যাংক, RBI আর আয়কর আইন অনুযায়ী)।</p>
                     <h2>এই ক্যালকুলেটরগুলোও কাজে লাগবে</h2>
                     <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/bn/tds-calculator">TDS ক্যালকুলেটর</a><a class="ng-chip" href="/bn/capital-gain-tax-calculator">ক্যাপিটাল গেন ট্যাক্স ক্যালকুলেটর</a><a class="ng-chip" href="/bn/salary-calculator">স্যালারি (ইন-হ্যান্ড) ক্যালকুলেটর</a><a class="ng-chip" href="/bn/cagr-calculator">CAGR ক্যালকুলেটর</a><a class="ng-chip" href="/bn/money-hub">ফ্যামিলি মানি হাব</a></div>
 
@@ -336,6 +360,12 @@
                     <p>₹180। মোট বিল ₹1,180 — রাজ্যের ভেতরে ₹90 CGST আর ₹90 SGST।</p>
                     <h3>GST সমেত দাম থেকে GST কীভাবে বের করব?</h3>
                     <p>দাম × 100 ÷ (100 + হার)। যেমন ₹1,180-এ 18% GST থাকলে ₹1,180 × 100 ÷ 118 = ₹1,000 আসল দাম।</p>
+                    <h3>₹1,000 MRP-তে 5% GST কত?</h3>
+                    <p>আসল দাম = 1,000 × 100 ÷ 105 = ₹952.38, মানে ভেতরের GST ₹47.62। যে কোনো অঙ্কের জন্য ক্যালকুলেটরে "GST বাদ দিন" বাছুন।</p>
+                    <h3>40% GST কীভাবে হিসেব হয়?</h3>
+                    <p>অন্য হারের মতোই। করের আগে ₹10,000-এ GST ₹4,000 আর মোট ₹14,000। ₹10,000-এর মধ্যে 40% GST থাকলে আসল দাম ₹7,142.86 আর GST ₹2,857.14।</p>
+                    <h3>CGST-SGST-র বদলে IGST কখন লাগে?</h3>
+                    <p>যখন জিনিস বা পরিষেবা এক রাজ্য থেকে অন্য রাজ্যে যায়, আর আমদানিতে। একই রাজ্যের মধ্যে CGST আর SGST (বা UTGST) সমান সমান লাগে।</p>
                     <h3>এখন কি 12% আর 28% GST নেই?</h3>
                     <p>22 সেপ্টেম্বর 2025 থেকে বেশিরভাগ জিনিস 5% বা 18%-এ এসেছে আর কিছু বিশেষ জিনিসে 40%। তবু কিছু ব্যতিক্রম থাকতে পারে, তাই নির্দিষ্ট জিনিসের হার বিলে দেখুন।</p>
                     <h3>GST রেজিস্ট্রেশন কখন বাধ্যতামূলক?</h3>

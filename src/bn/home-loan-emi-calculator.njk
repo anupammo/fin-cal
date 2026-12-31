@@ -214,15 +214,15 @@
         <div class="mb-3">
             <label class="form-label" for="amt">হোম লোনের টাকা</label>
             <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="amt" data-sync="amtR"
-                min="0" step="any" value="3000000"></div>
-            <input type="range" class="form-range" id="amtR" data-sync="amt" min="100000" max="50000000" step="50000" value="3000000" aria-label="হোম লোনের টাকা slider">
+                min="0" step="any" value="5000000"></div>
+            <input type="range" class="form-range" id="amtR" data-sync="amt" min="100000" max="50000000" step="50000" value="5000000" aria-label="হোম লোনের টাকা slider">
         </div>
         <div class="mb-3">
             <label class="form-label" for="rate">সুদের হার (বার্ষিক)</label>
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="rate" data-sync="rateR"
                 min="0" step="any" value="8.5"><span class="input-group-text">%</span></div>
             <input type="range" class="form-range" id="rateR" data-sync="rate" min="6" max="14" step="0.05" value="8.5" aria-label="সুদের হার (বার্ষিক) slider">
-            <div class="form-text">সরকারি ব্যাংক এখন মোটামুটি 7.5–9%-এ হোম লোন দিচ্ছে; আপনার অফার বসান।</div>
+            <div class="form-text">নিজের ব্যাংকের অফারের হার বসান; এখানকার টেবিলে 8.5% শুধু উদাহরণ।</div>
         </div>
         <div class="mb-3">
             <label class="form-label" for="yrs">লোনের মেয়াদ</label>
@@ -261,7 +261,7 @@
                                 <div class="ng-bar mb-1"><span id="b1" style="background:#0071e3"></span><span id="b2" style="background:#1d7a37"></span></div>
                                 <div class="ng-legend small mb-3"><span style="background:#0071e3"></span>আসল &nbsp;<span style="background:#1d7a37"></span>সুদ</div>
                                 <div class="table-responsive" style="max-height:330px"><table class="table table-sm ng-table">
-                                    <thead><tr><th>বছর</th><th class="text-end">আসল</th><th class="text-end">সুদ</th><th class="text-end">প্রিপেমেন্ট</th><th class="text-end">বাকি টাকা</th></tr></thead><tbody id="yearRows"></tbody></table></div>
+                                    <thead><tr><th>বছর</th><th class="text-end">আসল</th><th class="text-end">সুদ</th><th class="text-end d-none d-sm-table-cell">প্রিপেমেন্ট</th><th class="text-end">বাকি টাকা</th></tr></thead><tbody id="yearRows"></tbody></table></div>
                                 <div class="ng-share mt-4 pt-3 border-top">
                                     <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=%E0%A6%B9%E0%A7%8B%E0%A6%AE%20%E0%A6%B2%E0%A7%8B%E0%A6%A8%20EMI%20%E0%A6%95%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%95%E0%A7%81%E0%A6%B2%E0%A7%87%E0%A6%9F%E0%A6%B0%20%E2%80%93%20%E0%A6%AC%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A7%87%2C%20%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A7%81%E0%A6%B2%20%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A6%BE%E0%A6%AC%3A%20https%3A//nivesguru.in/bn/home-loan-emi-calculator" target="_blank" rel="noopener">WhatsApp-এ শেয়ার করুন</a>
                                     <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">প্রিন্ট / PDF সেভ করুন</button>
@@ -274,7 +274,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">আপডেট: 12 ডিসেম্বর 2026</time> · লেখক: <a
+                                <time datetime="2026-12-31">আপডেট: 31 ডিসেম্বর 2026</time> · লেখক: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">অনুপম মণ্ডল</a>
                                 · কমতে থাকা আসলের উপর মাসিক EMI; প্রিপেমেন্টে মেয়াদ কমে
                             </div>
@@ -317,7 +317,7 @@
             }
             NG.setText('emi', inr(emi)); NG.setText('int', inr(tInt)); NG.setText('tot', inr(p + tInt));
             NG.setText('saved', inr(Math.max(0, baseInt - tInt))); NG.setText('tenure', months(m) + (m < n ? ' (−' + months(n - m) + ')' : ''));
-            bar(p, tInt); rows(out);
+            bar(p, tInt); NG.setHTML('yearRows', out.map(function (r) { return '<tr>' + r.map(function (c, i) { return '<td' + (i ? ' class="text-end' + (i === 3 ? ' d-none d-sm-table-cell' : '') + '"' : '') + '>' + c + '</td>'; }).join('') + '</tr>'; }).join(''));
         }
         Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
             b.addEventListener('click', function () {
@@ -332,39 +332,73 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 col-lg-10">
-                    <h2>₹30 লাখের হোম লোনে কী দাঁড়ায়</h2>
-                    <p>8.5% সুদে 20 বছরের ₹30 লাখের লোনে EMI ₹26,035, আর 20 বছরে মোট <b>₹32.48 লাখ সুদ</b> দেন — লোনের চেয়েও বেশি। সুদের হারে সামান্য তফাতও বড় প্রভাব ফেলে:</p>
+                    <h2>₹50 লাখ, 8.5% হারে 20 বছর: বছরে বছরে হিসেব</h2>
+                    <p>8.5% শুধু <b>উদাহরণের হার</b>, কোনো ব্যাংকের অফার নয় — ক্যালকুলেটরে নিজের হার বসান। EMI <b>₹43,391</b> প্রতি মাসে একই থাকে, কিন্তু তার ভাগ বদলাতে থাকে: প্রথম বছরে আপনি দেন ₹5,20,694, যার ₹4,21,182 যায় সুদে আর মাত্র ₹99,511 লোন কমায়। আসলের ভাগ সুদকে ছাড়ায় 13 নম্বর বছরে গিয়ে।</p>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>সুদের হার</th><th class="text-end">মাসিক EMI</th><th class="text-end">20 বছরে মোট সুদ</th></tr></thead><tbody><tr><td>7.5%</td><td class="text-end">₹24,168</td><td class="text-end">₹28,00,271</td></tr><tr><td>8.5%</td><td class="text-end">₹26,035</td><td class="text-end">₹32,48,327</td></tr><tr><td>9%</td><td class="text-end">₹26,992</td><td class="text-end">₹34,78,027</td></tr></tbody></table></div>
-                    <h2>প্রিপেমেন্টের জাদু</h2>
-                    <p>একই ₹30 লাখ, 8.5%, 20 বছরের লোনে:</p>
+                        <thead><tr><th>বছর</th><th class="text-end">আসল শোধ</th><th class="text-end">সুদ দিলেন</th><th class="text-end">বছর শেষে বাকি লোন</th></tr></thead><tbody><tr><td>1</td><td class="text-end">₹99,511</td><td class="text-end">₹4,21,182</td><td class="text-end">₹49,00,489</td></tr><tr><td>2</td><td class="text-end">₹1,08,307</td><td class="text-end">₹4,12,387</td><td class="text-end">₹47,92,181</td></tr><tr><td>3</td><td class="text-end">₹1,17,881</td><td class="text-end">₹4,02,813</td><td class="text-end">₹46,74,300</td></tr><tr><td>5</td><td class="text-end">₹1,39,641</td><td class="text-end">₹3,81,053</td><td class="text-end">₹44,06,359</td></tr><tr><td>10</td><td class="text-end">₹2,13,274</td><td class="text-end">₹3,07,420</td><td class="text-end">₹34,99,691</td></tr><tr><td>15</td><td class="text-end">₹3,25,733</td><td class="text-end">₹1,94,961</td><td class="text-end">₹21,14,937</td></tr><tr><td>18</td><td class="text-end">₹4,19,968</td><td class="text-end">₹1,00,726</td><td class="text-end">₹9,54,582</td></tr><tr><td>20</td><td class="text-end">₹4,97,492</td><td class="text-end">₹23,202</td><td class="text-end">₹0</td></tr></tbody></table></div>
+                    <p class="small text-muted">মিলিয়ে নিন: উপরের ক্যালকুলেটর ₹50 লাখ, 8.5% আর 20 বছরে খোলে — তার বছরভিত্তিক টেবিলে এই সংখ্যাগুলোই আছে। 20 বছরে মোট সুদ: ₹54,13,879।</p>
+                    <h2>মেয়াদের প্রভাব: EMI বনাম মোট সুদ</h2>
+                    <p>একই ₹50 লাখ, উদাহরণের হার 8.5%। লম্বা মেয়াদে EMI একটু কমে, কিন্তু সুদ অনেক বেড়ে যায়।</p>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>উপায়</th><th class="text-end">লোন কতদিনে শেষ</th><th class="text-end">সুদে সাশ্রয়</th></tr></thead><tbody><tr><td>প্রতি মাসে ₹2,000 বেশি</td><td class="text-end">16 বছর 10 মাস</td><td class="text-end">₹6.13 লাখ</td></tr><tr><td>প্রতি মাসে ₹5,000 বেশি</td><td class="text-end">13 বছর 8 মাস</td><td class="text-end">₹11.73 লাখ</td></tr><tr><td>5ম বছরের শেষে একবার ₹2 লাখ</td><td class="text-end">17 বছর 11 মাস</td><td class="text-end">₹4.54 লাখ</td></tr></tbody></table></div>
+                        <thead><tr><th>মেয়াদ</th><th class="text-end">EMI</th><th class="text-end">মোট সুদ</th><th class="text-end d-none d-sm-table-cell">মোট শোধ</th></tr></thead><tbody><tr><td>10 বছর</td><td class="text-end">₹61,993</td><td class="text-end">₹24.39 লাখ</td><td class="text-end d-none d-sm-table-cell">₹74.39 লাখ</td></tr><tr><td>15 বছর</td><td class="text-end">₹49,237</td><td class="text-end">₹38.63 লাখ</td><td class="text-end d-none d-sm-table-cell">₹88.63 লাখ</td></tr><tr><td>20 বছর</td><td class="text-end">₹43,391</td><td class="text-end">₹54.14 লাখ</td><td class="text-end d-none d-sm-table-cell">₹1.04 কোটি</td></tr><tr><td>25 বছর</td><td class="text-end">₹40,261</td><td class="text-end">₹70.78 লাখ</td><td class="text-end d-none d-sm-table-cell">₹1.21 কোটি</td></tr><tr><td>30 বছর</td><td class="text-end">₹38,446</td><td class="text-end">₹88.40 লাখ</td><td class="text-end d-none d-sm-table-cell">₹1.38 কোটি</td></tr></tbody></table></div>
+                    <p class="small text-muted">20 থেকে 30 বছর করলে EMI মাসে মাত্র ₹4,945 কমে, কিন্তু সুদ বাড়ে ₹34.27 লাখ। 20 থেকে 15 বছর করলে EMI বাড়ে ₹5,846 আর সুদ বাঁচে ₹15.51 লাখ। মাঝের পথ: নিরাপত্তার জন্য লম্বা মেয়াদ নিন, আর যখনই পারেন প্রিপেমেন্ট করুন।</p>
+                    <h2>প্রিপেমেন্টে এই লোনে কী তফাত হয়</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>প্রিপেমেন্ট</th><th class="text-end d-none d-sm-table-cell">EMI</th><th class="text-end">মোট সুদ</th><th class="text-end">লোন কতদিনে শেষ</th></tr></thead><tbody><tr><td>কিছু না</td><td class="text-end d-none d-sm-table-cell">₹43,391</td><td class="text-end">₹54.14 লাখ</td><td class="text-end">20 বছর</td></tr><tr><td>প্রতি মাসে ₹5,000 বেশি</td><td class="text-end d-none d-sm-table-cell">₹43,391</td><td class="text-end">₹40.25 লাখ</td><td class="text-end">15 বছর 7 মাস (₹13.89 লাখ সাশ্রয়)</td></tr><tr><td>তৃতীয় বছরের শেষে একবার ₹5 লাখ</td><td class="text-end d-none d-sm-table-cell">₹43,391</td><td class="text-end">₹40.94 লাখ</td><td class="text-end">16 বছর 7 মাস (₹13.20 লাখ সাশ্রয়)</td></tr><tr><td>দশম বছরের শেষে একবার ₹5 লাখ</td><td class="text-end d-none d-sm-table-cell">₹43,391</td><td class="text-end">₹48.42 লাখ</td><td class="text-end">18 বছর (₹5.71 লাখ সাশ্রয়)</td></tr></tbody></table></div>
+                    <p class="small text-muted">একই ₹50 লাখ, উদাহরণের হার, EMI একই (ক্যালকুলেটরের পদ্ধতি)। একই ₹5 লাখ তৃতীয় বছরে দশম বছরের চেয়ে অনেক বেশি বাঁচায়, কারণ তখন বাকি লোন বেশি। মিলিয়ে দেখতে ক্যালকুলেটরে "এককালীন প্রিপেমেন্ট" 5,00,000 আর বছর 3 বসান।</p>
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">শুরুর দিকের প্রিপেমেন্টই সবচেয়ে দামি</p><div class="mb-0">শুরুতে EMI-র বড় অংশ সুদ। তাই প্রথম 5–7 বছরে করা প্রতিটা প্রিপেমেন্ট সরাসরি আসল কমায় আর পরের সব সুদ বাঁচায়। ফ্লোটিং রেটের হোম লোনে ব্যাংক ব্যক্তিগত ঋণগ্রহীতার কাছ থেকে প্রিপেমেন্ট চার্জ নিতে পারে না।</div></div>
+                        <div class="card-body"><p class="fw-semibold mb-1">EMI কমাব না মেয়াদ?</p><div class="mb-0">প্রিপেমেন্টের পরে ব্যাংক সাধারণত দুটো পথ দেয়: EMI একই রেখে মেয়াদ কমানো, বা মেয়াদ একই রেখে EMI কমানো। মেয়াদ কমালে অনেক বেশি সুদ বাঁচে — এই ক্যালকুলেটর সেটাই দেখায়। EMI তখনই কমান যখন মাসের বাজেট টানাটানি। RBI-র নিয়মে ব্যক্তিগত ঋণগ্রহীতার ফ্লোটিং রেট হোম লোনে ব্যাংক আর হাউসিং ফাইনান্স কোম্পানি প্রিপেমেন্ট বা ফোরক্লোজার চার্জ নিতে পারে না; ফিক্সড রেট লোনে চার্জ থাকতে পারে — লোনের চুক্তি দেখুন।</div></div>
                     </div>
+                    <h2>EMI টানতে পারবেন? হাতে পাওয়া মাইনে দিয়ে যাচাই</h2>
+                    <p><b>নিয়ম নয়, একটা মাপকাঠি।</b> অনেক ব্যাংক দেখে আপনার সব EMI (এই লোন আর বাকি সব) মিলিয়ে হাতে পাওয়া মাসিক মাইনের মোটামুটি 40–50%-এর মধ্যে আছে কি না; প্রতিটা ব্যাংক নিজের সীমা ঠিক করে, আর ক্রেডিট স্কোর, চাকরি আর বয়সও দেখে। 40% বা তার কমে থাকলে সঞ্চয়, বিমা আর জরুরি দরকারের জায়গা থাকে।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>হাতে মাইনে (মাসে)</th><th class="text-end">40%-এ EMI</th><th class="text-end">এত লোন (8.5%, 20 বছর)</th><th class="text-end d-none d-sm-table-cell">50%-এ EMI</th></tr></thead><tbody><tr><td>₹50,000</td><td class="text-end">₹20,000</td><td class="text-end">₹23.05 লাখ</td><td class="text-end d-none d-sm-table-cell">₹25,000</td></tr><tr><td>₹75,000</td><td class="text-end">₹30,000</td><td class="text-end">₹34.57 লাখ</td><td class="text-end d-none d-sm-table-cell">₹37,500</td></tr><tr><td>₹1,00,000</td><td class="text-end">₹40,000</td><td class="text-end">₹46.09 লাখ</td><td class="text-end d-none d-sm-table-cell">₹50,000</td></tr><tr><td>₹1,50,000</td><td class="text-end">₹60,000</td><td class="text-end">₹69.14 লাখ</td><td class="text-end d-none d-sm-table-cell">₹75,000</td></tr><tr><td>₹2,00,000</td><td class="text-end">₹80,000</td><td class="text-end">₹92.18 লাখ</td><td class="text-end d-none d-sm-table-cell">₹1,00,000</td></tr></tbody></table></div>
+                    <p class="small text-muted">"এত লোন" উদাহরণের হারে, আর ধরে নেয় অন্য কোনো EMI চলছে না; চলতি EMI আগে বাদ দিন। ₹50 লাখ-এর উদাহরণে (মাসে ₹43,391) 40% মানে হাতে মোটামুটি ₹1,08,478 মাইনে। নিজের ইন-হ্যান্ড মাইনে বের করুন <a href="/bn/salary-calculator">স্যালারি ক্যালকুলেটরে</a>।</p>
+                    <h2>ফিক্সড রেট না ফ্লোটিং রেট?</h2>
+                    <ul>
+                        <li><b>ফ্লোটিং রেট:</b> ব্যাংকের বেঞ্চমার্ক বদলালে বদলায়। ব্যাংক লোনে এটা সাধারণত RBI রেপো রেটের মতো বাইরের বেঞ্চমার্ক, তাই রেপো রেট কমলে বা বাড়লে রিসেটের তারিখে আপনার হারও বদলায়। হার বদলালে ব্যাংক প্রায়ই EMI একই রেখে বাকি মেয়াদ বদলে দেয় — জেনে নিন আপনার ব্যাংক কী করবে।</li>
+                        <li><b>ফিক্সড রেট:</b> চুক্তিতে লেখা সময় পর্যন্ত হার একই থাকে (কখনো শুধু প্রথম কয়েক বছর, তারপর ফ্লোটিং)। EMI নিশ্চিত থাকে, কিন্তু শুরুর হার প্রায়ই বেশি, আর হার কমলে লাভ পান না।</li>
+                    </ul>
+                    <p>প্রথম বছরের পরে হার বাড়লে ₹50 লাখ-এর উদাহরণে কী হবে (তখন বাকি লোন ₹49,00,489, বাকি 19 বছর):</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>হারে বদল</th><th class="text-end">নতুন EMI, শেষ তারিখ একই</th><th class="text-end">অথবা: EMI একই, মেয়াদ হবে</th><th class="text-end d-none d-sm-table-cell">বাড়তি সুদ (লম্বা মেয়াদে)</th></tr></thead><tbody><tr><td>8.5% → 8.75%</td><td class="text-end">₹44,159 (+₹768)</td><td class="text-end">19 বছর 11 মাস (+11 মাস)</td><td class="text-end d-none d-sm-table-cell">+₹4.66 লাখ</td></tr><tr><td>8.5% → 9%</td><td class="text-end">₹44,932 (+₹1,541)</td><td class="text-end">21 বছর (+2 বছর)</td><td class="text-end d-none d-sm-table-cell">+₹10.10 লাখ</td></tr><tr><td>8.5% → 9.5%</td><td class="text-end">₹46,498 (+₹3,107)</td><td class="text-end">23 বছর 9 মাস (+4 বছর 9 মাস)</td><td class="text-end d-none d-sm-table-cell">+₹24.61 লাখ</td></tr></tbody></table></div>
+                    <p class="small text-muted">শুধু উদাহরণের হার। EMI একই রেখে মেয়াদ বাড়ালে বেশি সুদ লাগে; পারলে ব্যাংককে EMI বাড়াতে বলুন।</p>
+                    <h2>করছাড়ের উদাহরণ (পুরনো ব্যবস্থা)</h2>
+                    <ul>
+                        <li>উদাহরণে প্রথম বছরে সুদ হয় মোটামুটি ₹4,21,182, কিন্তু নিজে থাকার বাড়িতে ধারা 24(b)-তে বছরে সর্বোচ্চ <b>₹2,00,000</b> ছাড় মেলে।</li>
+                        <li>₹99,511 আসল ধারা 80C-তে ধরা হয়, কিন্তু <b>₹1,50,000</b>-এর 80C সীমা EPF, PPF, ELSS, জীবন বিমা ইত্যাদির সঙ্গে ভাগ করা — কতটা জায়গা বাকি, দেখুন <a href="/bn/80c-tax-saving-calculator">80C প্ল্যানারে</a>।</li>
+                        <li>বাড়ি যৌথ নামে হলে আর দুজনেই ঋণগ্রহীতা হয়ে EMI দিলে, দুজনেই নিজের নিজের সীমার মধ্যে নিজের ভাগের ছাড় নিতে পারেন।</li>
+                        <li>নতুন কর ব্যবস্থায় নিজে থাকার বাড়িতে এর কোনো ছাড়ই মেলে না। আপনার জন্য কোন ব্যবস্থা ভালো, দেখুন <a href="/bn/old-vs-new-tax-regime-calculator">পুরনো বনাম নতুন ব্যবস্থা ক্যালকুলেটরে</a>।</li>
+                    </ul>
                     <h2>হোম লোন নেওয়ার আগে</h2>
                     <ul>
-                        <li>সব EMI মিলিয়ে হাতে পাওয়া মাইনের 40%-এর কম রাখুন।</li>
-                        <li>অন্তত 20% ডাউন পেমেন্ট নিজের পকেট থেকে দিতে হয় — ব্যাংক সম্পত্তির 75–80% পর্যন্তই লোন দেয়।</li>
-                        <li>ক্রেডিট স্কোর 750-এর উপরে থাকলে সবচেয়ে কম হার মেলে।</li>
-                        <li>রেজিস্ট্রি, স্ট্যাম্প ডিউটি আর ইন্টেরিয়রের খরচ আলাদা ধরুন — 7–10% পর্যন্ত হতে পারে।</li>
-                        <li>কর ছাড়: পুরনো ব্যবস্থায় সুদে ₹2 লাখ (ধারা 24b) আর আসলে 80C-তে ₹1.5 লাখ পর্যন্ত।</li>
+                        <li><b>হার ছাড়াও এই খরচগুলো মেলান:</b> প্রসেসিং ফি (লোনের কিছু শতাংশ বা নির্দিষ্ট টাকা, তার উপর 18% GST), আইনি আর ভ্যালুয়েশন ফি, দেরিতে শোধের চার্জ, আর প্রিপেমেন্ট বা ফোরক্লোজার চার্জ। সই করার আগে পুরো তালিকা লিখিতভাবে (কি ফ্যাক্ট স্টেটমেন্ট) চেয়ে নিন।</li>
+                        <li>রেজিস্ট্রি, স্ট্যাম্প ডিউটি আর ইন্টেরিয়রের খরচ লোনের বাইরে নিজের পকেট থেকে লাগে; স্ট্যাম্প ডিউটি রাজ্য অনুযায়ী আলাদা।</li>
+                        <li>ডাউন পেমেন্ট যত বেশি, লোন আর সুদ তত কম। ব্যাংক সম্পত্তির পুরো দামের লোন দেয় না — আপনার অঙ্কে কত পাবেন, ব্যাংকের কাছে জেনে নিন।</li>
                     </ul>
+                    <p class="small text-muted">এই পাতার নিয়ম, কর আর উদাহরণ ভারতের (ভারতীয় ব্যাংক, RBI আর আয়কর আইন অনুযায়ী)।</p>
                     <h2>এই ক্যালকুলেটরগুলোও কাজে লাগবে</h2>
                     <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/bn/emi-calculator-online">EMI ক্যালকুলেটর</a><a class="ng-chip" href="/bn/hra-calculator">HRA ছাড় ক্যালকুলেটর</a><a class="ng-chip" href="/bn/salary-calculator">স্যালারি (ইন-হ্যান্ড) ক্যালকুলেটর</a><a class="ng-chip" href="/bn/systematic-investment-plan-sip-return-calculator">SIP ক্যালকুলেটর</a><a class="ng-chip" href="/bn/step-up-sip-calculator">স্টেপ-আপ SIP ক্যালকুলেটর</a><a class="ng-chip" href="/bn/money-hub">ফ্যামিলি মানি হাব</a></div>
 
                     <h2 id="faq">সাধারণ প্রশ্নোত্তর</h2>
                     <h3>₹50 লাখের হোম লোনে EMI কত হবে?</h3>
-                    <p>8.5%-এ 20 বছরের জন্য মাসে ₹43,391। 20 বছরে মোট সুদ প্রায় ₹54 লাখ।</p>
+                    <p>উদাহরণের হার 8.5%-এ 20 বছরের জন্য মাসে ₹43,391। 20 বছরে মোট সুদ প্রায় ₹54.14 লাখ।</p>
+                    <h3>₹50 লাখের লোনে প্রথম বছরে কত সুদ যাবে?</h3>
+                    <p>উদাহরণের হার 8.5% আর 20 বছরে, প্রথম বছরের ₹5,20,694-এর মধ্যে প্রায় ₹4,21,182 সুদ; মাত্র ₹99,511 লোন কমায়। আসলের ভাগ প্রতি বছর বাড়ে।</p>
                     <h3>প্রিপেমেন্টে EMI কমাব না মেয়াদ?</h3>
                     <p>মেয়াদ কমালে বেশি সুদ বাঁচে। EMI তখনই কমান যখন মাসের বাজেট টানাটানি।</p>
                     <h3>হোম লোনে সুদ কীভাবে হিসেব হয়?</h3>
                     <p>প্রতি মাসে বাকি লোনের উপর (বার্ষিক হার ÷ 12)। EMI একই থাকে, কিন্তু তার মধ্যে সুদের ভাগ ধীরে ধীরে কমে আর আসলের ভাগ বাড়ে।</p>
+                    <h3>₹1 লাখ ইন-হ্যান্ড মাইনেতে কত হোম লোন পাওয়া যায়?</h3>
+                    <p>EMI মাইনের 40%-এ (₹40,000) রাখলে আর অন্য EMI না থাকলে, উদাহরণের হার 8.5%-এ 20 বছরের জন্য মোটামুটি ₹46.09 লাখ। ব্যাংক নিজের সীমা ঠিক করে, আর ক্রেডিট স্কোর, বয়স আর অন্য লোনও দেখে।</p>
+                    <h3>30 বছরের হোম লোন কি 20 বছরের চেয়ে ভালো?</h3>
+                    <p>EMI কমে, কিন্তু বেশি নয়: ₹50 লাখে উদাহরণের হার 8.5%-এ ₹38,446 বনাম ₹43,391। মোট সুদ ₹54.14 লাখ থেকে বেড়ে হয় ₹88.40 লাখ। লম্বা মেয়াদের সঙ্গে নিয়মিত প্রিপেমেন্ট করলে EMI-ও নিরাপদ, সুদও কম।</p>
+                    <h3>রেপো রেট বাড়লে আমার EMI-র কী হবে?</h3>
+                    <p>লোন ফ্লোটিং আর রেপো রেটের সঙ্গে যুক্ত হলে পরের রিসেটে হার বাড়ে। ব্যাংক প্রায়ই EMI একই রেখে মেয়াদ বাড়ায়: ₹50 লাখের উদাহরণে প্রথম বছরের পরে 0.5% বাড়লে লোন হয় 21 বছর-এর, আর শেষ তারিখ একই রাখলে EMI হয় ₹44,932।</p>
                     <h3>ফ্লোটিং রেট কি ভালো?</h3>
-                    <p>এখন বেশিরভাগ হোম লোন রেপো রেটের সঙ্গে যুক্ত ফ্লোটিং রেটে। RBI হার কমালে আপনার হারও কমে। ফিক্সড রেট সাধারণত দামি, আর কয়েক বছর পরে ফ্লোটিংয়ে বদলে যায়।</p>
+                    <p>ফ্লোটিং রেট বাইরের বেঞ্চমার্কের (যেমন RBI রেপো রেট) সঙ্গে চলে — সেটা কমলে আপনার হারও কমে, বাড়লে বাড়ে। ফিক্সড রেটে EMI নিশ্চিত, কিন্তু শুরুর হার প্রায়ই বেশি, আর অনেক সময় কয়েক বছর পরে ফ্লোটিংয়ে বদলে যায়। ফ্লোটিং রেট লোনে ব্যক্তিগত ঋণগ্রহীতার কাছে প্রিপেমেন্ট চার্জ লাগে না।</p>
                     <h3>অন্য ব্যাংকে লোন কখন সরাব?</h3>
-                    <p>যখন নতুন হার অন্তত 0.5% কম আর লোনের 10 বছরের বেশি বাকি। প্রসেসিং ফি আর আইনি খরচ যোগ করে সাশ্রয়ের হিসেব কষুন — আগে নিজের ব্যাংককেই হার কমাতে বলুন।</p>
+                    <p>বাকি লোন আর বাকি মেয়াদে পুরনো আর নতুন দুই হারই এই ক্যালকুলেটরে বসিয়ে মোট সুদের তফাত দেখুন। তার থেকে প্রসেসিং ফি, আইনি আর অন্য খরচ বাদ দিন — তবুও ভালো সাশ্রয় থাকলে তবেই সরানোর কথা ভাবুন। আগে নিজের ব্যাংককেই হার কমাতে বলুন।</p>
                     <p class="small text-muted mt-5">সতর্কতা: এখানে দেখানো ফল পরিকল্পনার জন্য আনুমানিক হিসাব। সুদের হার ও প্রকল্পের নিয়ম বদলায়; কোনো সিদ্ধান্ত নেওয়ার আগে পোস্ট অফিস, ব্যাংক বা যোগ্য পরামর্শদাতার কাছ থেকে মিলিয়ে নিন।</p>
                 </div>
             </div>

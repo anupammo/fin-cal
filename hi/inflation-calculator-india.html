@@ -66,7 +66,7 @@
     "https://nivesguru.in/res/meta/inflation-calculator.png"
   ],
   "datePublished": "2023-09-10T10:00:00+05:30",
-  "dateModified": "2026-12-12T10:00:00+05:30",
+  "dateModified": "2026-12-31T10:00:00+05:30",
   "author": {
     "@type": "Person",
     "name": "अनुपम मंडल",
@@ -112,7 +112,23 @@
       "name": "6% महँगाई पर 20 साल बाद ₹50,000 का ख़र्च कितना होगा?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "लगभग ₹1.6 लाख महीना। सूत्र: भविष्य का ख़र्च = आज का ख़र्च × (1 + महँगाई)^साल = 50,000 × 1.06^20।"
+        "text": "लगभग ₹1,60,357 महीना। सूत्र: भविष्य का ख़र्च = आज का ख़र्च × (1 + महँगाई)^साल = 50,000 × 1.06^20।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "6% महँगाई पर 10 साल बाद ₹1 लाख की क़ीमत कितनी रह जाएगी?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "आज के पैसे में लगभग ₹55,839 (1,00,000 ÷ 1.06^10)। यानी आज ₹1 लाख में जो आता है, उसके लिए 10 साल बाद लगभग ₹1,79,085 चाहिए।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "आज के पैसे में क़ीमत कैसे निकालते हैं?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "रकम को हर साल के लिए एक बार (1 + महँगाई दर) से भाग दें: रकम ÷ (1 + i)^साल। रकम में से हर साल महँगाई का प्रतिशत घटाने से क़ीमत बहुत कम आती है।"
       }
     },
     {
@@ -120,15 +136,7 @@
       "name": "भारत में महँगाई दर कितनी मानें?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "लंबी योजना के लिए 6% मानना सुरक्षित है। पढ़ाई के लिए 8–10% और इलाज के लिए 10% या ज़्यादा मानें, क्योंकि ये ख़र्च आम महँगाई से तेज़ बढ़ते हैं।"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "पैसे की असली क़ीमत (purchasing power) कैसे निकालें?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "आज की रकम ÷ (1 + महँगाई)^साल। 6% पर 10 साल बाद आज के ₹1 लाख की ताक़त ₹1 लाख ÷ 1.79 = लगभग ₹55,839 रह जाएगी।"
+        "text": "सरकारी आँकड़ों से हाल की CPI महँगाई देखें और थोड़ी गुंजाइश जोड़ें। पढ़ाई और इलाज जैसे ख़र्चों के लिए ज़्यादा दर मानें, क्योंकि ये अक्सर आम क़ीमतों से तेज़ बढ़ते हैं। दो-तीन दरें आज़माकर दायरा देखें।"
       }
     },
     {
@@ -136,7 +144,7 @@
       "name": "असली (real) रिटर्न क्या होता है?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "रिटर्न में से महँगाई घटाकर जो बचे, वही असली कमाई। FD 7% और महँगाई 6% हो तो असली रिटर्न सिर्फ़ ~1% — और टैक्स के बाद शायद शून्य।"
+        "text": "महँगाई के बाद का रिटर्न: (1 + रिटर्न) ÷ (1 + महँगाई) − 1। उदाहरण के लिए 7% की FD और 6% महँगाई पर असली रिटर्न लगभग 0.94% सालाना (टैक्स से पहले), और 30% टैक्स के बाद -1.04%।"
       }
     },
     {
@@ -144,7 +152,7 @@
       "name": "महँगाई से बचत को कैसे बचाएँ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "लंबे लक्ष्यों के लिए इक्विटी SIP, सुरक्षित हिस्से के लिए PPF/सुकन्या, और बचत खाते में सिर्फ़ 1–2 महीने का ख़र्च रखें।"
+        "text": "हर लक्ष्य भविष्य के रुपयों में तय करें, हर जमा का टैक्स के बाद असली रिटर्न देखें, और बचत खाते में सिर्फ़ उतना रखें जितना जल्दी चाहिए। लंबे लक्ष्यों के लिए कहाँ लगाएँ, यह अपने जोखिम और समय के हिसाब से तय करें।"
       }
     }
   ]
@@ -171,7 +179,7 @@
     <meta name="twitter:title" content="महँगाई कैलकुलेटर (Inflation Calculator India) — भविष्य में कितना ख़र्च लगेगा? | Nivesguru">
     <meta name="twitter:description" content="महँगाई कैलकुलेटर हिंदी में: आज का ख़र्च, महँगाई दर और साल डालें — देखें 10 या 20 साल बाद उसी चीज़ के लिए कितने पैसे लगेंगे और आज के पैसे की ताक़त कितनी घटेगी।">
     <meta name="twitter:image" content="https://nivesguru.in/res/meta/inflation-calculator.png">
-    <meta property="article:modified_time" content="2026-12-12T10:00:00+05:30">
+    <meta property="article:modified_time" content="2026-12-31T10:00:00+05:30">
     <meta name="msapplication-TileColor" content="#ffffff">
     <meta name="msapplication-TileImage" content="../ms-icon-144x144.png">
     <meta name="theme-color" content="#ffffff">
@@ -406,16 +414,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -470,7 +482,7 @@
                                 <h1 class="lead fs-3 mb-2">महँगाई कैलकुलेटर — आज का ₹1 लाख कल कितने का रह जाएगा?</h1>
                                 <p class="text-muted small mb-4">भविष्य का ख़र्च · पैसे की घटती ताक़त · साल-दर-साल टेबल</p>
                                 <form class="ng-calc" onsubmit="return false">
-        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">झटपट चुनें:</small><button type="button" class="ng-chip" data-for="inf" data-pick="5">5%</button><button type="button" class="ng-chip" data-for="inf" data-pick="6">6%</button><button type="button" class="ng-chip" data-for="inf" data-pick="8">8% (पढ़ाई/इलाज)</button><button type="button" class="ng-chip" data-for="inf" data-pick="10">10%</button></div>
+        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">झटपट चुनें:</small><button type="button" class="ng-chip" data-for="inf" data-pick="4">4%</button><button type="button" class="ng-chip" data-for="inf" data-pick="5">5%</button><button type="button" class="ng-chip" data-for="inf" data-pick="6">6%</button><button type="button" class="ng-chip" data-for="inf" data-pick="8">8%</button></div>
         <div class="mb-3">
             <label class="form-label" for="amt">आज का ख़र्च / चीज़ की क़ीमत</label>
             <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="amt" data-sync="amtR"
@@ -482,7 +494,7 @@
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="inf" data-sync="infR"
                 min="0" step="any" value="6"><span class="input-group-text">%</span></div>
             <input type="range" class="form-range" id="infR" data-sync="inf" min="1" max="15" step="0.1" value="6" aria-label="महँगाई दर (सालाना) slider">
-            <div class="form-text">भारत में खुदरा महँगाई पिछले 10 साल में औसतन 5–6% रही है; पढ़ाई और इलाज का ख़र्च इससे तेज़ बढ़ता है।</div>
+            <div class="form-text">यह अनुमान है। हाल के सरकारी CPI आँकड़े देखकर चुनें; पढ़ाई और इलाज जैसे ख़र्चों के लिए ज़्यादा दर आज़माएँ।</div>
         </div>
         <div class="mb-3">
             <label class="form-label" for="yrs">कितने साल बाद</label>
@@ -514,7 +526,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · महँगाई का अनुमान; असली महँगाई साल-दर-साल बदलती है
                             </div>
@@ -559,48 +571,51 @@
             <div class="row">
                 <div class="col-12 col-lg-10">
                     <h2>महँगाई चुपचाप आपकी जेब काटती है</h2>
-                    <p>दस साल पहले जो सामान ₹1,000 में आता था, आज उसके लिए लगभग ₹1,800 लगते हैं। यही महँगाई है — पैसे की ताक़त
-                        हर साल थोड़ी घटती जाती है। अगर आपकी बचत महँगाई से कम रफ़्तार से बढ़ रही है, तो कागज़ पर पैसा बढ़ते हुए भी असल में
-                        आप ग़रीब हो रहे हैं।</p>
-                    <div class="row g-2 my-3">
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>भारत की औसत महँगाई</small><b>लगभग 5–6% सालाना</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>पढ़ाई का ख़र्च</small><b>8–10% सालाना</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>इलाज का ख़र्च</small><b>10–14% सालाना</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>6% पर क़ीमत दोगुनी</small><b>लगभग 12 साल में</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>बचत खाते का ब्याज</small><b>2.5–3% (महँगाई से कम)</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>लक्ष्य</small><b>महँगाई से 3–4% ज़्यादा रिटर्न</b></div></div>
-                    </div>
-
-                    <h2>कुछ उदाहरण, 6% महँगाई पर</h2>
+                    <p>महँगाई हर साल 6% रहे, तो आज ₹1,000 में आने वाले सामान के लिए 10 साल बाद लगभग ₹1,791 लगेंगे। यही महँगाई है — पैसे की ताक़त हर साल थोड़ी घटती जाती है। अगर आपकी बचत महँगाई से कम रफ़्तार से बढ़ रही है, तो कागज़ पर पैसा बढ़ते हुए भी असल में उसकी ख़रीदने की ताक़त घट रही है।</p>
+                    <div class="ng-formula">भविष्य का ख़र्च = आज का ख़र्च × (1 + महँगाई)<sup>साल</sup> &nbsp;·&nbsp; आज के पैसे में क़ीमत = रकम ÷ (1 + महँगाई)<sup>साल</sup></div>
+                    <h2>आज के ₹1 लाख के ख़र्च के लिए तब कितना लगेगा</h2>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>आज</th><th class="text-end">कितने साल बाद</th><th class="text-end">तब कितना लगेगा</th></tr></thead><tbody><tr><td>घर का ख़र्च ₹50,000 महीना</td><td class="text-end">20 साल</td><td class="text-end"><b>₹1,60,357 महीना</b></td></tr><tr><td>₹1 लाख का सामान</td><td class="text-end">10 साल</td><td class="text-end">₹1,79,085</td></tr><tr><td>बच्चे की पढ़ाई ₹10 लाख (10% बढ़त)</td><td class="text-end">15 साल</td><td class="text-end">₹41,77,248</td></tr></tbody></table></div>
-                    <p>और उल्टा देखें: आज के ₹1 लाख की ख़रीदने की ताक़त 10 साल बाद सिर्फ़ ₹55,839 जितनी रह जाएगी। यानी तिजोरी या
-                        बचत खाते में पड़ा पैसा धीरे-धीरे पिघल रहा है।</p>
+                        <thead><tr><th>मानी गई महँगाई</th><th class="text-end">10 साल बाद</th><th class="text-end">20 साल बाद</th><th class="text-end">30 साल बाद</th></tr></thead><tbody><tr><td>4%</td><td class="text-end">₹1,48,024</td><td class="text-end">₹2,19,112</td><td class="text-end">₹3,24,340</td></tr><tr><td>5%</td><td class="text-end">₹1,62,889</td><td class="text-end">₹2,65,330</td><td class="text-end">₹4,32,194</td></tr><tr><td>6%</td><td class="text-end">₹1,79,085</td><td class="text-end">₹3,20,714</td><td class="text-end">₹5,74,349</td></tr><tr><td>7%</td><td class="text-end">₹1,96,715</td><td class="text-end">₹3,86,968</td><td class="text-end">₹7,61,226</td></tr><tr><td>8%</td><td class="text-end">₹2,15,892</td><td class="text-end">₹4,66,096</td><td class="text-end">₹10,06,266</td></tr></tbody></table></div>
+                    <p class="small text-muted">जाँच लें: कैलकुलेटर ₹1 लाख, 6% और 10 साल पर खुलता है और ₹1,79,085 दिखाता है। 6% पर क़ीमतें लगभग 12 साल में दोगुनी होती हैं (नियम 72)।</p>
+                    <h2>आज के ₹1 लाख की तब ख़रीदने की ताक़त</h2>
+                    <p>नक़द रखा (या बिना कमाई वाला) ₹1 लाख, हर साल एक जैसी <b>मानी गई</b> महँगाई पर — ऊपर के कैलकुलेटर वाला ही सूत्र।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>मानी गई महँगाई</th><th class="text-end">10 साल</th><th class="text-end">20 साल</th><th class="text-end">30 साल</th></tr></thead><tbody><tr><td>4%</td><td class="text-end">₹67,556</td><td class="text-end">₹45,639</td><td class="text-end">₹30,832</td></tr><tr><td>5%</td><td class="text-end">₹61,391</td><td class="text-end">₹37,689</td><td class="text-end">₹23,138</td></tr><tr><td>6%</td><td class="text-end">₹55,839</td><td class="text-end">₹31,180</td><td class="text-end">₹17,411</td></tr><tr><td>7%</td><td class="text-end">₹50,835</td><td class="text-end">₹25,842</td><td class="text-end">₹13,137</td></tr><tr><td>8%</td><td class="text-end">₹46,319</td><td class="text-end">₹21,455</td><td class="text-end">₹9,938</td></tr></tbody></table></div>
+                    <p class="small text-muted">हर साल रकम को (1 + महँगाई) से भाग दें। रकम में से हर साल महँगाई का प्रतिशत घटाने से क़ीमत ज़रूरत से कम आती है। असली महँगाई हर साल एक जैसी नहीं रहती; ये दरें योजना के अनुमान हैं, भविष्यवाणी नहीं।</p>
+                    <h2>कुछ उदाहरण</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>आज</th><th class="text-end">कितने साल बाद</th><th class="text-end">तब कितना लगेगा</th></tr></thead><tbody><tr><td>घर का ख़र्च ₹50,000 महीना (6%)</td><td class="text-end">20 साल</td><td class="text-end"><b>₹1,60,357 महीना</b></td></tr><tr><td>₹1 लाख का सामान (6%)</td><td class="text-end">10 साल</td><td class="text-end">₹1,79,085</td></tr><tr><td>पढ़ाई का ख़र्च ₹10 लाख (6%)</td><td class="text-end">15 साल</td><td class="text-end">₹23,96,558</td></tr><tr><td>पढ़ाई का ख़र्च ₹10 लाख (8%)</td><td class="text-end">15 साल</td><td class="text-end">₹31,72,169</td></tr></tbody></table></div>
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">रिटायरमेंट की योजना में यह सबसे बड़ी भूल होती है</p><div class="mb-0">लोग आज के ख़र्च से रिटायरमेंट का हिसाब लगाते हैं। अगर आज ₹50,000 महीना लगता है और रिटायरमेंट 20 साल दूर है, तो पहले महीने के लिए ही ₹1.6 लाख की ज़रूरत होगी। NPS या SIP कैलकुलेटर में लक्ष्य डालते समय यह रकम इस्तेमाल करें।</div></div>
+                        <div class="card-body"><p class="fw-semibold mb-1">रिटायरमेंट की योजना में यह सबसे बड़ी भूल होती है</p><div class="mb-0">लोग आज के ख़र्च से रिटायरमेंट का हिसाब लगाते हैं। आज ₹50,000 महीना लगता है और रिटायरमेंट 20 साल दूर है, तो 6% महँगाई पर पहले महीने के लिए ही लगभग ₹1.60 लाख चाहिए। लक्ष्य भविष्य के रुपयों में रखें — <a href="/hi/retirement-calculator">रिटायरमेंट कैलकुलेटर</a> और <a href="/hi/goal-sip-calculator">गोल SIP कैलकुलेटर</a> यह अपने-आप करते हैं।</div></div>
                     </div>
-
-                    <h2>महँगाई को कैसे हराएँ?</h2>
+                    <h2>आपकी जमा महँगाई से आगे है या नहीं?</h2>
+                    <p>असली रिटर्न वह है जो महँगाई के बाद बचे: (1 + ब्याज दर) ÷ (1 + महँगाई) − 1। 6% महँगाई <b>मानकर</b>:</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>उदाहरण ब्याज दर</th><th class="text-end">टैक्स से पहले असली रिटर्न</th><th class="text-end">30% टैक्स देने पर असली रिटर्न</th></tr></thead><tbody><tr><td>3.0%</td><td class="text-end">-2.83%</td><td class="text-end">-3.68%</td></tr><tr><td>6.5%</td><td class="text-end">0.47%</td><td class="text-end">-1.37%</td></tr><tr><td>7.0%</td><td class="text-end">0.94%</td><td class="text-end">-1.04%</td></tr><tr><td>7.5%</td><td class="text-end">1.42%</td><td class="text-end">-0.71%</td></tr><tr><td>8.0%</td><td class="text-end">1.89%</td><td class="text-end">-0.38%</td></tr></tbody></table></div>
+                    <p class="small text-muted">बचत खाते, FD और RD का ब्याज आपकी स्लैब दर पर टैक्स होता है, इसलिए टैक्स के बाद थोड़ा-सा असली रिटर्न भी घाटे में बदल सकता है। दरें सिर्फ़ उदाहरण हैं, किसी बैंक की मौजूदा दर नहीं। देखें <a href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a> और <a href="/hi/compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a>।</p>
+                    <h2>किसी लक्ष्य के लिए यह कैलकुलेटर कैसे इस्तेमाल करें</h2>
+                    <p>आज ₹10 लाख का कोर्स 15 साल बाद 6% महँगाई पर लगभग ₹23,96,558 का और 8% पर ₹31,72,169 का होगा। पहले लक्ष्य भविष्य के रुपयों में तय करें, फिर हर महीने की बचत निकालें।</p>
                     <ul>
-                        <li><b>लंबे लक्ष्य (7+ साल):</b> इक्विटी म्यूचुअल फ़ंड SIP — ऐतिहासिक रूप से महँगाई से 4–6% ज़्यादा।</li>
-                        <li><b>सुरक्षित हिस्सा:</b> PPF (7.1% टैक्स-फ़्री), सुकन्या (8.2%) महँगाई से आगे रहते हैं।</li>
-                        <li><b>बचत खाते में सिर्फ़ ज़रूरत भर:</b> बाक़ी इमरजेंसी फ़ंड लिक्विड फ़ंड या स्वीप FD में।</li>
-                        <li><b>हर साल निवेश बढ़ाएँ:</b> तनख़्वाह बढ़ने पर SIP भी 10% बढ़ाएँ।</li>
+                        <li>भारत में सरकारी महँगाई उपभोक्ता मूल्य सूचकांक (CPI) से मापी जाती है, जिसे सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय का राष्ट्रीय सांख्यिकी कार्यालय (NSO) हर महीने जारी करता है। दर चुनने से पहले हाल के CPI आँकड़े देखें।</li>
+                        <li>जो ख़र्च आम तौर पर तेज़ बढ़ते हैं — जैसे पढ़ाई और इलाज — उनके लिए आम महँगाई से ज़्यादा दर आज़माएँ।</li>
+                        <li>कैलकुलेटर हर साल के लिए एक ही दर मानता है। असली क़ीमतें हर साल और हर चीज़ में अलग बढ़ती हैं, इसलिए दो-तीन दरों से नतीजा देखें।</li>
                     </ul>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
                     <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/national-pension-system-nps-calculator">NPS कैलकुलेटर</a><a class="ng-chip" href="/hi/ppf-calculator">PPF कैलकुलेटर</a><a class="ng-chip" href="/hi/lumpsum-calculator-online">लमसम कैलकुलेटर</a><a class="ng-chip" href="/hi/swp-calculator-online">SWP कैलकुलेटर</a><a class="ng-chip" href="/hi/compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
 
                     <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
                     <h3>6% महँगाई पर 20 साल बाद ₹50,000 का ख़र्च कितना होगा?</h3>
-                    <p>लगभग ₹1.6 लाख महीना। सूत्र: भविष्य का ख़र्च = आज का ख़र्च × (1 + महँगाई)^साल = 50,000 × 1.06^20।</p>
+                    <p>लगभग ₹1,60,357 महीना। सूत्र: भविष्य का ख़र्च = आज का ख़र्च × (1 + महँगाई)^साल = 50,000 × 1.06^20।</p>
+                    <h3>6% महँगाई पर 10 साल बाद ₹1 लाख की क़ीमत कितनी रह जाएगी?</h3>
+                    <p>आज के पैसे में लगभग ₹55,839 (1,00,000 ÷ 1.06^10)। यानी आज ₹1 लाख में जो आता है, उसके लिए 10 साल बाद लगभग ₹1,79,085 चाहिए।</p>
+                    <h3>आज के पैसे में क़ीमत कैसे निकालते हैं?</h3>
+                    <p>रकम को हर साल के लिए एक बार (1 + महँगाई दर) से भाग दें: रकम ÷ (1 + i)^साल। रकम में से हर साल महँगाई का प्रतिशत घटाने से क़ीमत बहुत कम आती है।</p>
                     <h3>भारत में महँगाई दर कितनी मानें?</h3>
-                    <p>लंबी योजना के लिए 6% मानना सुरक्षित है। पढ़ाई के लिए 8–10% और इलाज के लिए 10% या ज़्यादा मानें, क्योंकि ये ख़र्च आम महँगाई से तेज़ बढ़ते हैं।</p>
-                    <h3>पैसे की असली क़ीमत (purchasing power) कैसे निकालें?</h3>
-                    <p>आज की रकम ÷ (1 + महँगाई)^साल। 6% पर 10 साल बाद आज के ₹1 लाख की ताक़त ₹1 लाख ÷ 1.79 = लगभग ₹55,839 रह जाएगी।</p>
+                    <p>सरकारी आँकड़ों से हाल की CPI महँगाई देखें और थोड़ी गुंजाइश जोड़ें। पढ़ाई और इलाज जैसे ख़र्चों के लिए ज़्यादा दर मानें, क्योंकि ये अक्सर आम क़ीमतों से तेज़ बढ़ते हैं। दो-तीन दरें आज़माकर दायरा देखें।</p>
                     <h3>असली (real) रिटर्न क्या होता है?</h3>
-                    <p>रिटर्न में से महँगाई घटाकर जो बचे, वही असली कमाई। FD 7% और महँगाई 6% हो तो असली रिटर्न सिर्फ़ ~1% — और टैक्स के बाद शायद शून्य।</p>
+                    <p>महँगाई के बाद का रिटर्न: (1 + रिटर्न) ÷ (1 + महँगाई) − 1। उदाहरण के लिए 7% की FD और 6% महँगाई पर असली रिटर्न लगभग 0.94% सालाना (टैक्स से पहले), और 30% टैक्स के बाद -1.04%।</p>
                     <h3>महँगाई से बचत को कैसे बचाएँ?</h3>
-                    <p>लंबे लक्ष्यों के लिए इक्विटी SIP, सुरक्षित हिस्से के लिए PPF/सुकन्या, और बचत खाते में सिर्फ़ 1–2 महीने का ख़र्च रखें।</p>
+                    <p>हर लक्ष्य भविष्य के रुपयों में तय करें, हर जमा का टैक्स के बाद असली रिटर्न देखें, और बचत खाते में सिर्फ़ उतना रखें जितना जल्दी चाहिए। लंबे लक्ष्यों के लिए कहाँ लगाएँ, यह अपने जोखिम और समय के हिसाब से तय करें।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>

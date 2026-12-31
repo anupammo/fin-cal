@@ -143,16 +143,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -250,7 +254,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · मानक साधारण ब्याज सूत्र
                             </div>
@@ -288,10 +292,8 @@
             <div class="row">
                 <div class="col-12 col-lg-10">
                     <h2>साधारण ब्याज क्या है?</h2>
-                    <p>साधारण ब्याज में ब्याज हमेशा सिर्फ़ मूल रकम पर लगता है — ब्याज, ब्याज में नहीं जुड़ता। रिश्तेदार या दोस्त से लिया-दिया
-                        उधार, गोल्ड लोन, कई कृषि लोन, और पोस्ट ऑफ़िस MIS जैसी योजनाएँ (जहाँ ब्याज हर महीने हाथ में आ जाता है) इसी तरह चलती हैं।</p>
+                    <p>साधारण ब्याज में ब्याज हमेशा सिर्फ़ मूल रकम पर लगता है — ब्याज, ब्याज में नहीं जुड़ता। रिश्तेदार या दोस्त से लिया-दिया उधार, और ऐसी योजनाएँ जिनमें ब्याज हर महीने हाथ में आ जाता है (जैसे पोस्ट ऑफ़िस MIS), इसी तरह चलती हैं।</p>
                     <div class="ng-formula">साधारण ब्याज = मूल रकम × दर × समय ÷ 100</div>
-
                     <h2>उदाहरण से समझें</h2>
                     <p>आपने ₹50,000 किसी को 10% सालाना ब्याज पर 3 साल के लिए दिए:</p>
                     <ul>
@@ -299,26 +301,48 @@
                         <li>3 साल का ब्याज = 5,000 × 3 = <b>₹15,000</b></li>
                         <li>3 साल बाद कुल वापस = 50,000 + 15,000 = <b>₹65,000</b></li>
                     </ul>
-                    <p>महीनों का हिसाब हो तो समय को साल में बदलें: 18 महीने = 1.5 साल, 9 महीने = 0.75 साल।</p>
+                    <p>महीनों का हिसाब हो तो समय को साल में बदलें: 18 महीने = 1.5 साल, 9 महीने = 0.75 साल। दिनों के लिए दिन ÷ 365।</p>
+                    <h2>₹1 लाख पर साधारण ब्याज</h2>
+                    <p>सिर्फ़ ब्याज — मूल रकम वही रहती है और आख़िर में लौटती है। ऊपर के कैलकुलेटर वाला ही सूत्र।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>सालाना दर</th><th class="text-end">1 साल</th><th class="text-end">3 साल</th><th class="text-end">5 साल</th></tr></thead><tbody><tr><td>6%</td><td class="text-end">₹6,000</td><td class="text-end">₹18,000</td><td class="text-end">₹30,000</td></tr><tr><td>8%</td><td class="text-end">₹8,000</td><td class="text-end">₹24,000</td><td class="text-end">₹40,000</td></tr><tr><td>10%</td><td class="text-end">₹10,000</td><td class="text-end">₹30,000</td><td class="text-end">₹50,000</td></tr><tr><td>12%</td><td class="text-end">₹12,000</td><td class="text-end">₹36,000</td><td class="text-end">₹60,000</td></tr><tr><td>18%</td><td class="text-end">₹18,000</td><td class="text-end">₹54,000</td><td class="text-end">₹90,000</td></tr><tr><td>24%</td><td class="text-end">₹24,000</td><td class="text-end">₹72,000</td><td class="text-end">₹1,20,000</td></tr></tbody></table></div>
+                    <p class="small text-muted">जाँच लें: कैलकुलेटर ₹1 लाख, 8% और 3 साल पर खुलता है और ब्याज ₹24,000 दिखाता है। साल के हिस्से के लिए दिन ÷ 365: ₹1 लाख पर 8% से 90 दिन का ब्याज ₹1,973। दरें सिर्फ़ उदाहरण हैं।</p>
+                    <h2>साधारण बनाम चक्रवृद्धि: ₹1 लाख, 8%</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>साल</th><th class="text-end">साधारण ब्याज पर कुल</th><th class="text-end">चक्रवृद्धि (सालाना) पर कुल</th><th class="text-end">फ़र्क़</th></tr></thead><tbody><tr><td>1</td><td class="text-end">₹1,08,000</td><td class="text-end">₹1,08,000</td><td class="text-end">₹0</td></tr><tr><td>3</td><td class="text-end">₹1,24,000</td><td class="text-end">₹1,25,971</td><td class="text-end">₹1,971</td></tr><tr><td>5</td><td class="text-end">₹1,40,000</td><td class="text-end">₹1,46,933</td><td class="text-end">₹6,933</td></tr><tr><td>10</td><td class="text-end">₹1,80,000</td><td class="text-end">₹2,15,892</td><td class="text-end">₹35,892</td></tr><tr><td>20</td><td class="text-end">₹2,60,000</td><td class="text-end">₹4,66,096</td><td class="text-end">₹2,06,096</td></tr></tbody></table></div>
+                    <p class="small text-muted">एक साल में दोनों बराबर हैं। उसके बाद चक्रवृद्धि आगे निकलती है, क्योंकि ब्याज पर भी ब्याज मिलता है। जमा करते समय चक्रवृद्धि आपके फ़ायदे में है; उधार लेते समय साधारण ब्याज। देखें <a href="/hi/compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a>।</p>
+                    <h2>महीने के हिसाब से बताई गई दर</h2>
+                    <p>निजी उधार में अक्सर कहा जाता है "₹2 सैकड़ा महीना" — यानी हर ₹100 पर हर महीने ₹2। सालाना दर के लिए 12 से गुणा करें:</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>हर ₹100 पर हर महीने</th><th class="text-end">सालाना दर</th><th class="text-end">₹50,000 पर एक साल का ब्याज</th></tr></thead><tbody><tr><td>50 पैसे</td><td class="text-end">6%</td><td class="text-end">₹3,000</td></tr><tr><td>₹1</td><td class="text-end">12%</td><td class="text-end">₹6,000</td></tr><tr><td>₹1.5</td><td class="text-end">18%</td><td class="text-end">₹9,000</td></tr><tr><td>₹2</td><td class="text-end">24%</td><td class="text-end">₹12,000</td></tr><tr><td>₹3</td><td class="text-end">36%</td><td class="text-end">₹18,000</td></tr></tbody></table></div>
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">"₹2 सैकड़ा" का मतलब क्या है?</p><div class="mb-0">गाँव-क़स्बों में अक्सर कहा जाता है "₹2 सैकड़ा महीना" — यानी हर ₹100 पर हर महीने ₹2। यह सुनने में छोटा है, पर सालाना 24% बनता है! ₹3 सैकड़ा = 36% सालाना। ऐसे उधार से पहले यह हिसाब ज़रूर कर लें।</div></div>
+                        <div class="card-body"><p class="fw-semibold mb-1">"₹2 सैकड़ा" सुनने में छोटा है</p><div class="mb-0">पर सालाना 24% बनता है, और ₹3 सैकड़ा = 36% सालाना। कैलकुलेटर में सालाना दर डालें (महीने वाली नहीं)। ऐसा उधार लेने से पहले यह हिसाब ज़रूर कर लें।</div></div>
                     </div>
-
-                    <h2>साधारण बनाम चक्रवृद्धि</h2>
-                    <p>₹1 लाख पर 8% से 3 साल में साधारण ब्याज ₹24,000 बनता है, जबकि सालाना चक्रवृद्धि पर ₹25,971। जमा करते समय चक्रवृद्धि
-                        आपके फ़ायदे में है; उधार लेते समय साधारण ब्याज। कैलकुलेटर दोनों का फ़र्क़ अपने-आप दिखाता है।</p>
+                    <h2>साधारण ब्याज कहाँ लगता है</h2>
+                    <ul>
+                        <li><b>पे-आउट FD:</b> जब FD का ब्याज हर महीने या तिमाही निकल जाता है, तो वह जुड़ता नहीं, इसलिए असर साधारण ब्याज जैसा होता है। इसे <a href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a> में क्यूम्युलेटिव FD से मिलाएँ।</li>
+                        <li><b>लोगों के बीच छोटे उधार</b> और कई अनौपचारिक लोन में ब्याज दी गई रकम पर साधारण ब्याज से जोड़ा जाता है।</li>
+                        <li><b>होम और पर्सनल लोन जैसे बैंक लोन</b> अलग हैं: इनमें EMI के साथ घटते बैलेंस पर ब्याज लगता है। इनके लिए <a href="/hi/emi-calculator-online">EMI कैलकुलेटर</a> लें।</li>
+                    </ul>
+                    <p class="small text-muted">लोन की दर "फ़्लैट" है (पूरी रकम पर पूरी अवधि का साधारण ब्याज) या घटते बैलेंस पर, यह ज़रूर पूछें — वही फ़्लैट दर घटते बैलेंस वाली दर से कहीं महँगी पड़ती है।</p>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
                     <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/compound-interest-calculator">चक्रवृद्धि ब्याज कैलकुलेटर</a><a class="ng-chip" href="/hi/emi-calculator-online">EMI कैलकुलेटर</a><a class="ng-chip" href="/hi/fixed-deposit-fd-calculator">FD कैलकुलेटर</a><a class="ng-chip" href="/hi/rd-calculator">RD कैलकुलेटर</a><a class="ng-chip" href="/hi/post-office-monthly-income-scheme-mis-calculator">पोस्ट ऑफ़िस MIS कैलकुलेटर</a><a class="ng-chip" href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
 
                     <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
                     <h3>साधारण ब्याज का सूत्र क्या है?</h3>
                     <p>साधारण ब्याज = मूल रकम × दर × समय ÷ 100। समय साल में डालें। जैसे ₹50,000 पर 10% से 3 साल: 50,000 × 10 × 3 ÷ 100 = ₹15,000।</p>
+                    <h3>₹1 लाख पर 8% से 5 साल का साधारण ब्याज कितना होगा?</h3>
+                    <p>1,00,000 × 8 × 5 ÷ 100 = ₹40,000। कुल वापस ₹1,40,000 मिलेंगे।</p>
                     <h3>महीनों के लिए साधारण ब्याज कैसे निकालें?</h3>
                     <p>महीनों को 12 से भाग देकर साल बनाएँ। ₹1 लाख पर 12% से 6 महीने: 1,00,000 × 12 × 0.5 ÷ 100 = ₹6,000।</p>
+                    <h3>दिनों के लिए साधारण ब्याज कैसे निकालें?</h3>
+                    <p>समय = दिन ÷ 365 साल। ₹1 लाख पर 8% से 90 दिन: 1,00,000 × 8 × 90 ÷ (100 × 365) = ₹1,973।</p>
                     <h3>&quot;₹1 सैकड़ा&quot; ब्याज कितने प्रतिशत होता है?</h3>
                     <p>हर ₹100 पर हर महीने ₹1, यानी 12% सालाना। ₹2 सैकड़ा = 24%, ₹3 सैकड़ा = 36% सालाना।</p>
+                    <h3>साधारण और चक्रवृद्धि ब्याज कब बराबर होते हैं?</h3>
+                    <p>एक साल या उससे कम समय में, जब ब्याज साल में एक बार जुड़ता हो, दोनों बराबर हैं। ज़्यादा समय में चक्रवृद्धि ज़्यादा होती है और फ़र्क़ हर साल बढ़ता है।</p>
                     <h3>क्या बैंक FD में साधारण ब्याज मिलता है?</h3>
-                    <p>ज़्यादातर FD में ब्याज हर तिमाही चक्रवृद्धि होता है। हाँ, 6 महीने से कम की FD में और जहाँ ब्याज हर महीने/तिमाही निकाल लेते हैं, वहाँ असर साधारण ब्याज जैसा होता है।</p>
+                    <p>आम FD में ब्याज हर तिमाही चक्रवृद्धि होता है। अगर ब्याज हर महीने या तिमाही निकाल लेते हैं (पे-आउट), तो असर साधारण ब्याज जैसा होता है। बहुत कम अवधि की FD का नियम अपने बैंक से पूछें।</p>
                     <h3>मूल रकम कैसे निकालें अगर ब्याज पता हो?</h3>
                     <p>मूल रकम = ब्याज × 100 ÷ (दर × समय)। जैसे 3 साल में 10% पर ₹15,000 ब्याज बना, तो मूल रकम = 15,000 × 100 ÷ 30 = ₹50,000।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>

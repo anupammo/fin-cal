@@ -143,16 +143,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -211,15 +215,15 @@
         <div class="mb-3">
             <label class="form-label" for="amt">होम लोन की रकम</label>
             <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="amt" data-sync="amtR"
-                min="0" step="any" value="3000000"></div>
-            <input type="range" class="form-range" id="amtR" data-sync="amt" min="100000" max="50000000" step="50000" value="3000000" aria-label="होम लोन की रकम slider">
+                min="0" step="any" value="5000000"></div>
+            <input type="range" class="form-range" id="amtR" data-sync="amt" min="100000" max="50000000" step="50000" value="5000000" aria-label="होम लोन की रकम slider">
         </div>
         <div class="mb-3">
             <label class="form-label" for="rate">ब्याज दर (सालाना)</label>
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="rate" data-sync="rateR"
                 min="0" step="any" value="8.5"><span class="input-group-text">%</span></div>
             <input type="range" class="form-range" id="rateR" data-sync="rate" min="6" max="14" step="0.05" value="8.5" aria-label="ब्याज दर (सालाना) slider">
-            <div class="form-text">सरकारी बैंक अभी लगभग 7.5–9% पर होम लोन दे रहे हैं; अपना ऑफ़र डालें।</div>
+            <div class="form-text">अपने बैंक के ऑफ़र की दर डालें; यहाँ की टेबल में 8.5% सिर्फ़ उदाहरण है।</div>
         </div>
         <div class="mb-3">
             <label class="form-label" for="yrs">लोन की अवधि</label>
@@ -258,7 +262,7 @@
                                 <div class="ng-bar mb-1"><span id="b1" style="background:#0071e3"></span><span id="b2" style="background:#1d7a37"></span></div>
                                 <div class="ng-legend small mb-3"><span style="background:#0071e3"></span>मूलधन &nbsp;<span style="background:#1d7a37"></span>ब्याज</div>
                                 <div class="table-responsive" style="max-height:330px"><table class="table table-sm ng-table">
-                                    <thead><tr><th>साल</th><th class="text-end">मूलधन</th><th class="text-end">ब्याज</th><th class="text-end">प्रीपेमेंट</th><th class="text-end">बचा पैसा</th></tr></thead><tbody id="yearRows"></tbody></table></div>
+                                    <thead><tr><th>साल</th><th class="text-end">मूलधन</th><th class="text-end">ब्याज</th><th class="text-end d-none d-sm-table-cell">प्रीपेमेंट</th><th class="text-end">बचा पैसा</th></tr></thead><tbody id="yearRows"></tbody></table></div>
                                 <div class="ng-share mt-4 pt-3 border-top">
                                     <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=%E0%A4%B9%E0%A5%8B%E0%A4%AE%20%E0%A4%B2%E0%A5%8B%E0%A4%A8%20EMI%20%E0%A4%95%E0%A5%88%E0%A4%B2%E0%A4%95%E0%A5%81%E0%A4%B2%E0%A5%87%E0%A4%9F%E0%A4%B0%20%E2%80%93%20%E0%A4%AE%E0%A5%81%E0%A4%AB%E0%A4%BC%E0%A5%8D%E0%A4%A4%20%E0%A4%94%E0%A4%B0%20%E0%A4%B8%E0%A4%9F%E0%A5%80%E0%A4%95%3A%20https%3A//nivesguru.in/hi/home-loan-emi-calculator" target="_blank" rel="noopener">WhatsApp पर शेयर करें</a>
                                     <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">प्रिंट / PDF सेव करें</button>
@@ -271,7 +275,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · घटते मूलधन पर मासिक EMI; प्रीपेमेंट से अवधि घटती है
                             </div>
@@ -314,7 +318,7 @@
             }
             NG.setText('emi', inr(emi)); NG.setText('int', inr(tInt)); NG.setText('tot', inr(p + tInt));
             NG.setText('saved', inr(Math.max(0, baseInt - tInt))); NG.setText('tenure', months(m) + (m < n ? ' (−' + months(n - m) + ')' : ''));
-            bar(p, tInt); rows(out);
+            bar(p, tInt); NG.setHTML('yearRows', out.map(function (r) { return '<tr>' + r.map(function (c, i) { return '<td' + (i ? ' class="text-end' + (i === 3 ? ' d-none d-sm-table-cell' : '') + '"' : '') + '>' + c + '</td>'; }).join('') + '</tr>'; }).join(''));
         }
         Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function (b) {
             b.addEventListener('click', function () {
@@ -329,39 +333,72 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 col-lg-10">
-                    <h2>₹30 लाख के होम लोन पर क्या बनता है</h2>
-                    <p>8.5% ब्याज पर 20 साल के ₹30 लाख के लोन की EMI ₹26,035 बनती है, और 20 साल में आप कुल <b>₹32.48 लाख ब्याज</b> देते हैं — लोन से भी ज़्यादा। ब्याज दर में थोड़ा फ़र्क़ भी बड़ा असर डालता है:</p>
+                    <h2>₹50 लाख, 8.5% पर 20 साल: साल-दर-साल हिसाब</h2>
+                    <p>8.5% सिर्फ़ <b>उदाहरण की दर</b> है, किसी बैंक का ऑफ़र नहीं — कैलकुलेटर में अपनी दर डालें। EMI <b>₹43,391</b> हर महीने एक जैसी रहती है, पर उसका बँटवारा बदलता रहता है: पहले साल आप ₹5,20,694 देते हैं, जिसमें से ₹4,21,182 ब्याज में जाता है और सिर्फ़ ₹99,511 लोन घटाता है। मूलधन का हिस्सा ब्याज से 13वें साल में जाकर बड़ा होता है।</p>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>ब्याज दर</th><th class="text-end">हर महीने EMI</th><th class="text-end">20 साल में कुल ब्याज</th></tr></thead><tbody><tr><td>7.5%</td><td class="text-end">₹24,168</td><td class="text-end">₹28,00,271</td></tr><tr><td>8.5%</td><td class="text-end">₹26,035</td><td class="text-end">₹32,48,327</td></tr><tr><td>9%</td><td class="text-end">₹26,992</td><td class="text-end">₹34,78,027</td></tr></tbody></table></div>
-                    <h2>प्रीपेमेंट का जादू</h2>
-                    <p>इसी ₹30 लाख, 8.5%, 20 साल के लोन पर:</p>
+                        <thead><tr><th>साल</th><th class="text-end">मूलधन चुकाया</th><th class="text-end">ब्याज दिया</th><th class="text-end">साल के अंत में बाक़ी लोन</th></tr></thead><tbody><tr><td>1</td><td class="text-end">₹99,511</td><td class="text-end">₹4,21,182</td><td class="text-end">₹49,00,489</td></tr><tr><td>2</td><td class="text-end">₹1,08,307</td><td class="text-end">₹4,12,387</td><td class="text-end">₹47,92,181</td></tr><tr><td>3</td><td class="text-end">₹1,17,881</td><td class="text-end">₹4,02,813</td><td class="text-end">₹46,74,300</td></tr><tr><td>5</td><td class="text-end">₹1,39,641</td><td class="text-end">₹3,81,053</td><td class="text-end">₹44,06,359</td></tr><tr><td>10</td><td class="text-end">₹2,13,274</td><td class="text-end">₹3,07,420</td><td class="text-end">₹34,99,691</td></tr><tr><td>15</td><td class="text-end">₹3,25,733</td><td class="text-end">₹1,94,961</td><td class="text-end">₹21,14,937</td></tr><tr><td>18</td><td class="text-end">₹4,19,968</td><td class="text-end">₹1,00,726</td><td class="text-end">₹9,54,582</td></tr><tr><td>20</td><td class="text-end">₹4,97,492</td><td class="text-end">₹23,202</td><td class="text-end">₹0</td></tr></tbody></table></div>
+                    <p class="small text-muted">जाँच लें: ऊपर कैलकुलेटर ₹50 लाख, 8.5% और 20 साल पर खुलता है — उसकी साल-दर-साल टेबल में यही आँकड़े हैं। 20 साल में कुल ब्याज: ₹54,13,879।</p>
+                    <h2>अवधि का असर: EMI बनाम कुल ब्याज</h2>
+                    <p>वही ₹50 लाख, उदाहरण दर 8.5%। लंबी अवधि से EMI थोड़ी घटती है, पर ब्याज बहुत बढ़ जाता है।</p>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>तरीक़ा</th><th class="text-end">लोन कितने में ख़त्म</th><th class="text-end">ब्याज की बचत</th></tr></thead><tbody><tr><td>हर महीने ₹2,000 ज़्यादा</td><td class="text-end">16 साल 10 महीने</td><td class="text-end">₹6.13 लाख</td></tr><tr><td>हर महीने ₹5,000 ज़्यादा</td><td class="text-end">13 साल 8 महीने</td><td class="text-end">₹11.73 लाख</td></tr><tr><td>5वें साल के अंत में ₹2 लाख एक बार</td><td class="text-end">17 साल 11 महीने</td><td class="text-end">₹4.54 लाख</td></tr></tbody></table></div>
+                        <thead><tr><th>अवधि</th><th class="text-end">EMI</th><th class="text-end">कुल ब्याज</th><th class="text-end d-none d-sm-table-cell">कुल भुगतान</th></tr></thead><tbody><tr><td>10 साल</td><td class="text-end">₹61,993</td><td class="text-end">₹24.39 लाख</td><td class="text-end d-none d-sm-table-cell">₹74.39 लाख</td></tr><tr><td>15 साल</td><td class="text-end">₹49,237</td><td class="text-end">₹38.63 लाख</td><td class="text-end d-none d-sm-table-cell">₹88.63 लाख</td></tr><tr><td>20 साल</td><td class="text-end">₹43,391</td><td class="text-end">₹54.14 लाख</td><td class="text-end d-none d-sm-table-cell">₹1.04 करोड़</td></tr><tr><td>25 साल</td><td class="text-end">₹40,261</td><td class="text-end">₹70.78 लाख</td><td class="text-end d-none d-sm-table-cell">₹1.21 करोड़</td></tr><tr><td>30 साल</td><td class="text-end">₹38,446</td><td class="text-end">₹88.40 लाख</td><td class="text-end d-none d-sm-table-cell">₹1.38 करोड़</td></tr></tbody></table></div>
+                    <p class="small text-muted">20 से 30 साल करने पर EMI सिर्फ़ ₹4,945 महीना घटती है, पर ब्याज ₹34.27 लाख बढ़ जाता है। 20 से 15 साल करने पर EMI ₹5,846 बढ़ती है और ₹15.51 लाख ब्याज बचता है। बीच का रास्ता: सुरक्षा के लिए लंबी अवधि लें और जब भी हो सके प्रीपेमेंट करें।</p>
+                    <h2>प्रीपेमेंट से इस लोन पर क्या फ़र्क़ पड़ता है</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>प्रीपेमेंट</th><th class="text-end d-none d-sm-table-cell">EMI</th><th class="text-end">कुल ब्याज</th><th class="text-end">लोन कितने में ख़त्म</th></tr></thead><tbody><tr><td>कोई नहीं</td><td class="text-end d-none d-sm-table-cell">₹43,391</td><td class="text-end">₹54.14 लाख</td><td class="text-end">20 साल</td></tr><tr><td>हर महीने ₹5,000 ज़्यादा</td><td class="text-end d-none d-sm-table-cell">₹43,391</td><td class="text-end">₹40.25 लाख</td><td class="text-end">15 साल 7 महीने (₹13.89 लाख बचत)</td></tr><tr><td>तीसरे साल के अंत में एक बार ₹5 लाख</td><td class="text-end d-none d-sm-table-cell">₹43,391</td><td class="text-end">₹40.94 लाख</td><td class="text-end">16 साल 7 महीने (₹13.20 लाख बचत)</td></tr><tr><td>दसवें साल के अंत में एक बार ₹5 लाख</td><td class="text-end d-none d-sm-table-cell">₹43,391</td><td class="text-end">₹48.42 लाख</td><td class="text-end">18 साल (₹5.71 लाख बचत)</td></tr></tbody></table></div>
+                    <p class="small text-muted">वही ₹50 लाख, उदाहरण दर, EMI वही (कैलकुलेटर का तरीक़ा)। वही ₹5 लाख तीसरे साल में दसवें साल से कहीं ज़्यादा बचाते हैं, क्योंकि तब बाक़ी लोन ज़्यादा होता है। जाँचने के लिए कैलकुलेटर में "एकमुश्त प्रीपेमेंट" 5,00,000 और साल 3 डालें।</p>
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">शुरुआती सालों का प्रीपेमेंट सबसे क़ीमती</p><div class="mb-0">शुरुआत में EMI का बड़ा हिस्सा ब्याज होता है। इसलिए पहले 5–7 साल में किया गया हर प्रीपेमेंट सीधे मूलधन घटाता है और आगे का सारा ब्याज बचाता है। फ़्लोटिंग रेट होम लोन पर बैंक व्यक्तिगत उधारकर्ता से प्रीपेमेंट चार्ज नहीं ले सकते।</div></div>
+                        <div class="card-body"><p class="fw-semibold mb-1">EMI घटवाएँ या अवधि?</p><div class="mb-0">प्रीपेमेंट के बाद बैंक आम तौर पर दो रास्ते देते हैं: EMI वही रखकर अवधि घटाना, या अवधि वही रखकर EMI घटाना। अवधि घटाने से कहीं ज़्यादा ब्याज बचता है — यह कैलकुलेटर यही दिखाता है। EMI तभी घटवाएँ जब हर महीने का बजट तंग हो। RBI के नियमों के अनुसार व्यक्तिगत उधारकर्ता के फ़्लोटिंग रेट होम लोन पर बैंक और हाउसिंग फ़ाइनेंस कंपनियाँ प्रीपेमेंट या फ़ोरक्लोज़र चार्ज नहीं ले सकतीं; फ़िक्स्ड रेट लोन पर चार्ज लग सकता है — लोन एग्रीमेंट देखें।</div></div>
                     </div>
+                    <h2>EMI निभ पाएगी? हाथ में आने वाली तनख़्वाह से जाँच</h2>
+                    <p><b>नियम नहीं, एक पैमाना।</b> कई बैंक देखते हैं कि आपकी सारी EMI (यह लोन और बाक़ी सब) मिलाकर हाथ में आने वाली मासिक तनख़्वाह के लगभग 40–50% के अंदर रहें; हर बैंक अपनी सीमा ख़ुद तय करता है और क्रेडिट स्कोर, नौकरी और उम्र भी देखता है। 40% या उससे कम पर रहें तो बचत, बीमा और इमरजेंसी के लिए जगह बचती है।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>हाथ में तनख़्वाह (महीना)</th><th class="text-end">40% पर EMI</th><th class="text-end">इतना लोन (8.5%, 20 साल)</th><th class="text-end d-none d-sm-table-cell">50% पर EMI</th></tr></thead><tbody><tr><td>₹50,000</td><td class="text-end">₹20,000</td><td class="text-end">₹23.05 लाख</td><td class="text-end d-none d-sm-table-cell">₹25,000</td></tr><tr><td>₹75,000</td><td class="text-end">₹30,000</td><td class="text-end">₹34.57 लाख</td><td class="text-end d-none d-sm-table-cell">₹37,500</td></tr><tr><td>₹1,00,000</td><td class="text-end">₹40,000</td><td class="text-end">₹46.09 लाख</td><td class="text-end d-none d-sm-table-cell">₹50,000</td></tr><tr><td>₹1,50,000</td><td class="text-end">₹60,000</td><td class="text-end">₹69.14 लाख</td><td class="text-end d-none d-sm-table-cell">₹75,000</td></tr><tr><td>₹2,00,000</td><td class="text-end">₹80,000</td><td class="text-end">₹92.18 लाख</td><td class="text-end d-none d-sm-table-cell">₹1,00,000</td></tr></tbody></table></div>
+                    <p class="small text-muted">"इतना लोन" उदाहरण दर पर है और मानता है कि कोई दूसरी EMI नहीं चल रही; चल रही EMI पहले घटा लें। ₹50 लाख के उदाहरण (₹43,391 महीना) के लिए 40% का मतलब है हाथ में लगभग ₹1,08,478 तनख़्वाह। अपनी इन-हैंड सैलरी <a href="/hi/salary-calculator">सैलरी कैलकुलेटर</a> से निकालें।</p>
+                    <h2>फ़िक्स्ड रेट या फ़्लोटिंग रेट?</h2>
+                    <ul>
+                        <li><b>फ़्लोटिंग रेट:</b> बैंक का बेंचमार्क बदलने पर बदलता है। बैंक लोन में यह आम तौर पर RBI रेपो रेट जैसा बाहरी बेंचमार्क होता है, इसलिए रेपो रेट घटे या बढ़े तो रीसेट की तारीख़ पर आपकी दर भी बदलती है। दर बदलने पर बैंक अक्सर EMI वही रखकर बाक़ी अवधि बदल देते हैं — पूछ लें कि आपका बैंक क्या करेगा।</li>
+                        <li><b>फ़िक्स्ड रेट:</b> एग्रीमेंट में लिखी अवधि तक दर वही रहती है (कभी-कभी सिर्फ़ पहले कुछ साल, फिर फ़्लोटिंग)। EMI पक्की रहती है, पर शुरुआती दर अक्सर ज़्यादा होती है और दरें घटें तो फ़ायदा नहीं मिलता।</li>
+                    </ul>
+                    <p>पहले साल के बाद दर बढ़े तो ₹50 लाख के उदाहरण पर क्या होगा (तब बाक़ी लोन ₹49,00,489, 19 साल बचे):</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>दर में बदलाव</th><th class="text-end">नई EMI, वही आख़िरी तारीख़</th><th class="text-end">या: EMI वही, अवधि बनेगी</th><th class="text-end d-none d-sm-table-cell">ज़्यादा ब्याज (लंबी अवधि में)</th></tr></thead><tbody><tr><td>8.5% → 8.75%</td><td class="text-end">₹44,159 (+₹768)</td><td class="text-end">19 साल 11 महीने (+11 महीने)</td><td class="text-end d-none d-sm-table-cell">+₹4.66 लाख</td></tr><tr><td>8.5% → 9%</td><td class="text-end">₹44,932 (+₹1,541)</td><td class="text-end">21 साल (+2 साल)</td><td class="text-end d-none d-sm-table-cell">+₹10.10 लाख</td></tr><tr><td>8.5% → 9.5%</td><td class="text-end">₹46,498 (+₹3,107)</td><td class="text-end">23 साल 9 महीने (+4 साल 9 महीने)</td><td class="text-end d-none d-sm-table-cell">+₹24.61 लाख</td></tr></tbody></table></div>
+                    <p class="small text-muted">सिर्फ़ उदाहरण दरें। EMI वही रखकर अवधि बढ़ाने में ज़्यादा ब्याज लगता है; निभ सके तो बैंक से EMI बढ़ाने को कहें।</p>
+                    <h2>टैक्स छूट का उदाहरण (पुरानी व्यवस्था)</h2>
+                    <ul>
+                        <li>उदाहरण में पहले साल लगभग ₹4,21,182 ब्याज बनता है, पर अपने रहने वाले घर पर धारा 24(b) में साल में ज़्यादा से ज़्यादा <b>₹2,00,000</b> की छूट मिलती है।</li>
+                        <li>₹99,511 का मूलधन धारा 80C में गिना जाता है, पर <b>₹1,50,000</b> की 80C सीमा EPF, PPF, ELSS, जीवन बीमा वग़ैरह के साथ साझा है — कितनी जगह बची है, <a href="/hi/80c-tax-saving-calculator">80C प्लानर</a> में देखें।</li>
+                        <li>घर साझे नाम पर हो और दोनों उधारकर्ता होकर EMI भरते हों, तो दोनों अपनी-अपनी सीमा में अपने हिस्से की छूट ले सकते हैं।</li>
+                        <li>नई टैक्स व्यवस्था में अपने रहने वाले घर पर इनमें से कोई छूट नहीं मिलती। आपके लिए कौन-सी व्यवस्था बेहतर है, <a href="/hi/old-vs-new-tax-regime-calculator">पुरानी बनाम नई व्यवस्था कैलकुलेटर</a> से देखें।</li>
+                    </ul>
                     <h2>होम लोन लेने से पहले</h2>
                     <ul>
-                        <li>सारी EMI मिलाकर हाथ में आने वाली तनख़्वाह के 40% से कम रखें।</li>
-                        <li>कम से कम 20% डाउन पेमेंट अपनी जेब से करना होता है — बैंक प्रॉपर्टी का 75–80% तक ही लोन देते हैं।</li>
-                        <li>क्रेडिट स्कोर 750 से ऊपर हो तो सबसे कम दर मिलती है।</li>
-                        <li>रजिस्ट्री, स्टांप ड्यूटी और इंटीरियर का ख़र्च अलग से जोड़ें — यह 7–10% तक हो सकता है।</li>
-                        <li>टैक्स छूट: पुरानी व्यवस्था में ब्याज पर ₹2 लाख (धारा 24b) और मूलधन पर 80C में ₹1.5 लाख तक।</li>
+                        <li><b>दर के अलावा ये ख़र्च भी मिलाएँ:</b> प्रोसेसिंग फ़ीस (लोन का कुछ प्रतिशत या तय रकम, ऊपर से 18% GST), क़ानूनी और वैल्यूएशन फ़ीस, देर से भुगतान का चार्ज, और प्रीपेमेंट या फ़ोरक्लोज़र चार्ज। साइन करने से पहले पूरी सूची लिखित में (की फ़ैक्ट स्टेटमेंट) माँगें।</li>
+                        <li>रजिस्ट्री, स्टांप ड्यूटी और इंटीरियर का ख़र्च लोन से अलग अपनी जेब से लगता है; स्टांप ड्यूटी हर राज्य में अलग है।</li>
+                        <li>डाउन पेमेंट जितना ज़्यादा, लोन और ब्याज उतना कम। बैंक प्रॉपर्टी की पूरी क़ीमत का लोन नहीं देते — अपने बैंक से पूछें कि आपकी रकम पर कितना मिलेगा।</li>
                     </ul>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
                     <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/emi-calculator-online">EMI कैलकुलेटर</a><a class="ng-chip" href="/hi/hra-calculator">HRA छूट कैलकुलेटर</a><a class="ng-chip" href="/hi/salary-calculator">सैलरी (इन-हैंड) कैलकुलेटर</a><a class="ng-chip" href="/hi/income-tax-calculator">इनकम टैक्स कैलकुलेटर</a><a class="ng-chip" href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
 
                     <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
                     <h3>₹50 लाख के होम लोन की EMI कितनी होगी?</h3>
-                    <p>8.5% पर 20 साल के लिए ₹43,391 महीना। 20 साल में कुल ब्याज लगभग ₹54 लाख बनता है।</p>
+                    <p>उदाहरण दर 8.5% पर 20 साल के लिए ₹43,391 महीना। 20 साल में कुल ब्याज लगभग ₹54.14 लाख बनता है।</p>
+                    <h3>₹50 लाख के लोन पर पहले साल कितना ब्याज जाएगा?</h3>
+                    <p>उदाहरण दर 8.5% और 20 साल पर, पहले साल के ₹5,20,694 में से लगभग ₹4,21,182 ब्याज है; सिर्फ़ ₹99,511 लोन घटाता है। मूलधन का हिस्सा हर साल बढ़ता है।</p>
                     <h3>प्रीपेमेंट से EMI घटवाएँ या अवधि?</h3>
                     <p>अवधि घटवाना ज़्यादा ब्याज बचाता है। EMI तभी घटवाएँ जब हर महीने का बजट तंग हो।</p>
                     <h3>होम लोन पर ब्याज कैसे गिना जाता है?</h3>
                     <p>हर महीने बचे हुए लोन पर (सालाना दर ÷ 12)। EMI तय रहती है, पर उसमें ब्याज का हिस्सा धीरे-धीरे घटता और मूलधन का हिस्सा बढ़ता है।</p>
+                    <h3>₹1 लाख की इन-हैंड सैलरी पर कितना होम लोन मिल सकता है?</h3>
+                    <p>EMI को तनख़्वाह के 40% (₹40,000) पर रखें और कोई दूसरी EMI न हो, तो उदाहरण दर 8.5% पर 20 साल के लिए लगभग ₹46.09 लाख। बैंक अपनी सीमा तय करते हैं और क्रेडिट स्कोर, उम्र और दूसरे लोन भी देखते हैं।</p>
+                    <h3>क्या 30 साल का होम लोन 20 साल से बेहतर है?</h3>
+                    <p>EMI कम होती है, पर ज़्यादा नहीं: ₹50 लाख पर उदाहरण दर 8.5% पर ₹38,446 बनाम ₹43,391। कुल ब्याज ₹54.14 लाख से बढ़कर ₹88.40 लाख हो जाता है। लंबी अवधि के साथ नियमित प्रीपेमेंट करें तो EMI भी सुरक्षित रहती है और ब्याज भी कम।</p>
+                    <h3>रेपो रेट बढ़ने पर मेरी EMI का क्या होगा?</h3>
+                    <p>लोन फ़्लोटिंग हो और रेपो रेट से जुड़ा हो, तो अगले रीसेट पर दर बढ़ती है। बैंक अक्सर EMI वही रखकर अवधि बढ़ा देते हैं: ₹50 लाख के उदाहरण में पहले साल के बाद 0.5% बढ़ने पर लोन 21 साल का हो जाता है, या आख़िरी तारीख़ वही रखें तो EMI ₹44,932 हो जाती है।</p>
                     <h3>क्या फ़्लोटिंग रेट बेहतर है?</h3>
-                    <p>आज ज़्यादातर होम लोन रेपो रेट से जुड़े फ़्लोटिंग रेट पर हैं। RBI दर घटाए तो आपकी दर भी घटती है। फ़िक्स्ड रेट आम तौर पर महँगा होता है और कुछ साल बाद फ़्लोटिंग में बदल जाता है।</p>
+                    <p>फ़्लोटिंग रेट बाहरी बेंचमार्क (जैसे RBI रेपो रेट) के साथ चलता है — दर घटे तो आपकी दर भी घटती है, बढ़े तो बढ़ती है। फ़िक्स्ड रेट में EMI पक्की रहती है, पर शुरुआती दर अक्सर ज़्यादा होती है और कई बार कुछ साल बाद फ़्लोटिंग में बदल जाती है। फ़्लोटिंग रेट लोन पर व्यक्तिगत उधारकर्ता से प्रीपेमेंट चार्ज नहीं लगता।</p>
                     <h3>दूसरे बैंक में लोन ट्रांसफ़र कब करें?</h3>
-                    <p>जब नई दर कम से कम 0.5% कम हो और लोन के 10 साल से ज़्यादा बचे हों। प्रोसेसिंग फ़ीस और क़ानूनी ख़र्च जोड़कर बचत का हिसाब लगाएँ — पहले अपने ही बैंक से दर घटाने को कहें।</p>
+                    <p>बाक़ी लोन और बची अवधि पर पुरानी और नई दोनों दरें इस कैलकुलेटर में डालें और कुल ब्याज का फ़र्क़ देखें। उसमें से प्रोसेसिंग फ़ीस, क़ानूनी और दूसरे ख़र्च घटाएँ — बचत तब भी अच्छी हो तो ट्रांसफ़र सोचें। पहले अपने ही बैंक से दर घटाने को कहें।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>

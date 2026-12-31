@@ -210,7 +210,7 @@
                                 <h1 class="lead fs-3 mb-2">অবসর ক্যালকুলেটর — কত তহবিল লাগবে আর আজ থেকে কত SIP</h1>
                                 <p class="text-muted small mb-4">মূল্যবৃদ্ধির সঙ্গে খরচ · দরকারি তহবিল · মাসিক SIP</p>
                                 <form class="ng-calc" onsubmit="return false">
-        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">চটজলদি বাছুন:</small><button type="button" class="ng-chip" data-for="exp" data-pick="25000">₹25,000</button><button type="button" class="ng-chip" data-for="exp" data-pick="40000">₹40,000</button><button type="button" class="ng-chip" data-for="exp" data-pick="60000">₹60,000</button><button type="button" class="ng-chip" data-for="exp" data-pick="100000">₹1 লাখ</button></div>
+        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">চটজলদি বাছুন:</small><button type="button" class="ng-chip" data-for="exp" data-pick="25000">₹25,000</button><button type="button" class="ng-chip" data-for="exp" data-pick="40000">₹40,000</button><button type="button" class="ng-chip" data-for="exp" data-pick="50000">₹50,000</button><button type="button" class="ng-chip" data-for="exp" data-pick="100000">₹1 লাখ</button></div>
         <div class="mb-3">
             <label class="form-label" for="age">আপনার বয়স</label>
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="age" data-sync="ageR"
@@ -232,8 +232,8 @@
         <div class="mb-3">
             <label class="form-label" for="exp">আজকের সংসার খরচ (মাসে)</label>
             <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="exp" data-sync="expR"
-                min="0" step="any" value="40000"></div>
-            <input type="range" class="form-range" id="expR" data-sync="exp" min="5000" max="1000000" step="1000" value="40000" aria-label="আজকের সংসার খরচ (মাসে) slider">
+                min="0" step="any" value="50000"></div>
+            <input type="range" class="form-range" id="expR" data-sync="exp" min="5000" max="1000000" step="1000" value="50000" aria-label="আজকের সংসার খরচ (মাসে) slider">
         </div>
         <div class="mb-3">
             <label class="form-label" for="inf">মূল্যবৃদ্ধির হার</label>
@@ -246,6 +246,7 @@
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="pre" data-sync="preR"
                 min="0" step="any" value="11"><span class="input-group-text">%</span></div>
             <input type="range" class="form-range" id="preR" data-sync="pre" min="4" max="16" step="0.5" value="11" aria-label="অবসর পর্যন্ত বিনিয়োগে রিটার্ন slider">
+            <div class="form-text">এটা আন্দাজ, গ্যারান্টি নয়। কম রিটার্ন বসিয়েও দেখুন।</div>
         </div>
         <div class="mb-3">
             <label class="form-label" for="post">অবসরের পরে রিটার্ন</label>
@@ -264,8 +265,8 @@
         <div class="mb-3">
             <label class="form-label" for="step">প্রতি বছর SIP কতটা বাড়াবেন</label>
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="step" data-sync="stepR"
-                min="0" step="any" value="5"><span class="input-group-text">%</span></div>
-            <input type="range" class="form-range" id="stepR" data-sync="step" min="0" max="20" step="1" value="5" aria-label="প্রতি বছর SIP কতটা বাড়াবেন slider">
+                min="0" step="any" value="10"><span class="input-group-text">%</span></div>
+            <input type="range" class="form-range" id="stepR" data-sync="step" min="0" max="20" step="1" value="10" aria-label="প্রতি বছর SIP কতটা বাড়াবেন slider">
         </div>
                                 </form>
                             </div>
@@ -290,9 +291,9 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">আপডেট: 12 ডিসেম্বর 2026</time> · লেখক: <a
+                                <time datetime="2026-12-31">আপডেট: 31 ডিসেম্বর 2026</time> · লেখক: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">অনুপম মণ্ডল</a>
-                                · মূল্যবৃদ্ধিতে বাড়া খরচ; অবসরের আগে আর পরে আলাদা রিটার্ন
+                                · মূল্যবৃদ্ধিতে বাড়া খরচ; অবসরের আগে আর পরে আলাদা রিটার্ন (আন্দাজ)
                             </div>
                         </div>
                     </div>
@@ -340,44 +341,72 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 col-lg-10">
-                    <h2>আজকের ₹40,000, 30 বছর পরে কত?</h2>
-                    <p>6% মূল্যবৃদ্ধিতে আজকের মাসে ₹40,000 খরচ 30 বছর পরে দাঁড়াবে প্রায় <b>মাসে ₹2.3 লাখ</b>। অবসরের 25 বছর ধরে এই খরচ বাড়তেই থাকবে। তাই অবসরের তহবিল কোটির ঘরে পৌঁছয় — এই সংখ্যা ভয় দেখানোর নয়, পরিকল্পনা করার।</p>
+                    <h2>আজকের ₹50,000, 30 বছর পরে কত?</h2>
+                    <p>6% মূল্যবৃদ্ধি (ধরে নিয়ে) আজকের মাসে ₹50,000 খরচ 30 বছর পরে দাঁড়াবে প্রায় <b>মাসে ₹2,87,175</b>, আর অবসরের পরেও প্রতি বছর বাড়তে থাকবে। তাই অবসরের তহবিল কোটির ঘরে পৌঁছয় — এই সংখ্যা ভয় দেখানোর নয়, পরিকল্পনা করার।</p>
                     <h2>একটা উদাহরণ</h2>
-                    <p>বয়স 30, অবসর 60-এ, 85 বছর পর্যন্ত ব্যবস্থা, আজকের খরচ মাসে ₹40,000, আগে থেকে ₹5 লাখ সঞ্চয়:</p>
+                    <p>বয়স 30, অবসর 60-এ, 85 বছর পর্যন্ত ব্যবস্থা, আজকের খরচ মাসে ₹50,000, আগে থেকে ₹5 লাখ সঞ্চয়:</p>
                     <div class="row g-2 my-3">
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>দরকারি তহবিল</small><b>₹6.17 কোটি</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>60-এ মাসিক খরচ</small><b>₹2.30 লাখ</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>দরকারি তহবিল</small><b>₹7.71 কোটি</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>60-এ মাসিক খরচ</small><b>₹2.87 লাখ</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>₹5 লাখ হবে</small><b>₹1.14 কোটি</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>বাকি ঘাটতি</small><b>₹5.03 কোটি</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>SIP (প্রতি বছর 5% বাড়িয়ে)</small><b>₹11,585 থেকে শুরু</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>সাধারণ SIP</small><b>মাসে ₹17,763</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>বাকি ঘাটতি</small><b>₹6.57 কোটি</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>SIP (প্রতি বছর 10% বাড়িয়ে)</small><b>₹8,756 থেকে শুরু</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>সাধারণ SIP (প্রতি মাসে একই)</small><b>মাসে ₹23,215</b></div></div>
                     </div>
-                    <p>হিসেবটা অবসরের আগে 11% আর পরে 7% রিটার্ন ধরে। যত তাড়াতাড়ি শুরু করবেন, মাসের চাপ তত কম — 40 বছরে শুরু করলে একই লক্ষ্য অনেক বেশি খরচের হয়।</p>
-                    <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">তিনটে জিনিস সবচেয়ে বেশি তফাত গড়ে</p><div class="mb-0">তাড়াতাড়ি শুরু করা, প্রতি বছর মাইনের সঙ্গে SIP বাড়ানো, আর মাঝপথে অবসরের টাকা না তোলা। রিটার্নে 1–2%-এর তফাতও 30 বছরে বিশাল হয়ে যায়।</div></div>
-                    </div>
-                    <h2>অবসরের জন্য কোথায় বিনিয়োগ করবেন</h2>
+                    <p>হিসেবটা অবসরের আগে 11% আর পরে 7% রিটার্ন ধরে। এই রিটার্ন আন্দাজ, ক্যালকুলেটরে বদলাতে পারেন — কোনো পূর্বাভাস বা গ্যারান্টি নয়। ক্যালকুলেটর এই ধরে নেওয়া অঙ্কেই খোলে, তাই উপরে এই সংখ্যাগুলোই দেখায়।</p>
+                    <h2>মাসিক খরচ অনুযায়ী দরকারি তহবিল (6% মূল্যবৃদ্ধি)</h2>
+                    <p>ধরে নেওয়া: বয়স 30, অবসর 60-এ, 85 বছর বয়স পর্যন্ত ব্যবস্থা, আগে থেকে ₹5 লাখ সঞ্চয়, অবসরের আগে 11% আর পরে 7% রিটার্ন, SIP প্রতি বছর 10% বাড়ে, মূল্যবৃদ্ধি বছরে 6%। প্রতিটা সংখ্যা ঠিক উপরের ক্যালকুলেটরের মতো করেই হিসেব করা।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>আজকের খরচ (মাসে)</th><th class="text-end">60-এ খরচ (মাসে)</th><th class="text-end">দরকারি তহবিল</th><th class="text-end">SIP (প্রতি বছর 10% বাড়িয়ে)</th><th class="text-end d-none d-sm-table-cell">সাধারণ SIP (প্রতি মাসে একই)</th></tr></thead><tbody><tr><td>₹30,000</td><td class="text-end">₹1,72,305</td><td class="text-end">₹4.63 কোটি</td><td class="text-end">₹4,643</td><td class="text-end d-none d-sm-table-cell">₹12,311</td></tr><tr><td>₹50,000</td><td class="text-end">₹2,87,175</td><td class="text-end">₹7.71 কোটি</td><td class="text-end">₹8,756</td><td class="text-end d-none d-sm-table-cell">₹23,215</td></tr><tr><td>₹75,000</td><td class="text-end">₹4,30,762</td><td class="text-end">₹11.57 কোটি</td><td class="text-end">₹13,896</td><td class="text-end d-none d-sm-table-cell">₹36,844</td></tr><tr><td>₹1,00,000</td><td class="text-end">₹5,74,349</td><td class="text-end">₹15.43 কোটি</td><td class="text-end">₹19,037</td><td class="text-end d-none d-sm-table-cell">₹50,473</td></tr></tbody></table></div>
+                    <p class="small text-muted">মিলিয়ে নিন: ক্যালকুলেটর মাসে ₹50,000-এ খোলে আর দেখায় ₹7,71,48,478 তহবিল, মাসে ₹2,87,175 খরচ আর ₹8,756-এর SIP। সাধারণ SIP দেখতে "প্রতি বছর SIP কতটা বাড়াবেন" 0 করুন।</p>
+                    <h2>5%, 6% আর 7% মূল্যবৃদ্ধিতে একই পরিকল্পনা</h2>
+                    <p>আজকের খরচ মাসে ₹50,000; বাকি ধরে নেওয়া অঙ্ক উপরের মতো। মূল্যবৃদ্ধিই সেই আন্দাজ যা তহবিলকে সবচেয়ে বেশি বদলায়, কারণ এটা অবসরের আগে 30 বছর আর তার পরে প্রতি বছর যোগ হয়।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>ধরা মূল্যবৃদ্ধি</th><th class="text-end">60-এ খরচ (মাসে)</th><th class="text-end">দরকারি তহবিল</th><th class="text-end">SIP (প্রতি বছর 10% বাড়িয়ে)</th><th class="text-end d-none d-sm-table-cell">সাধারণ SIP (প্রতি মাসে একই)</th></tr></thead><tbody><tr><td>5%</td><td class="text-end">₹2,16,097</td><td class="text-end">₹5.22 কোটি</td><td class="text-end">₹5,428</td><td class="text-end d-none d-sm-table-cell">₹14,390</td></tr><tr><td>6% (ক্যালকুলেটরে)</td><td class="text-end">₹2,87,175</td><td class="text-end">₹7.71 কোটি</td><td class="text-end">₹8,756</td><td class="text-end d-none d-sm-table-cell">₹23,215</td></tr><tr><td>7%</td><td class="text-end">₹3,80,613</td><td class="text-end">₹11.42 কোটি</td><td class="text-end">₹13,691</td><td class="text-end d-none d-sm-table-cell">₹36,300</td></tr></tbody></table></div>
+                    <h2>দেরিতে শুরু করলে</h2>
+                    <p>আজকের খরচ মাসে ₹50,000, 6% মূল্যবৃদ্ধি, অবসর 60-এ, আগে থেকে ₹5 লাখ সঞ্চয়; শুধু আজকের বয়স বদলেছে।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>আজকের বয়স</th><th class="text-end">দরকারি তহবিল</th><th class="text-end">SIP (প্রতি বছর 10% বাড়িয়ে)</th><th class="text-end">সাধারণ SIP (প্রতি মাসে একই)</th></tr></thead><tbody><tr><td>25</td><td class="text-end">₹10.32 কোটি</td><td class="text-end">₹5,731</td><td class="text-end">₹16,880</td></tr><tr><td>30</td><td class="text-end">₹7.71 কোটি</td><td class="text-end">₹8,756</td><td class="text-end">₹23,215</td></tr><tr><td>35</td><td class="text-end">₹5.76 কোটি</td><td class="text-end">₹13,602</td><td class="text-end">₹31,974</td></tr><tr><td>40</td><td class="text-end">₹4.31 কোটি</td><td class="text-end">₹21,825</td><td class="text-end">₹44,699</td></tr><tr><td>45</td><td class="text-end">₹3.22 কোটি</td><td class="text-end">₹37,111</td><td class="text-end">₹64,942</td></tr></tbody></table></div>
+                    <p class="small text-muted">দেরিতে শুরু করলে তহবিল ছোট দেখায় শুধু এই কারণে যে আজকের খরচ অবসর পর্যন্ত বাড়ার কম বছর পায়; SIP তবু দ্রুত বাড়ে, কারণ বিনিয়োগের সময় কম।</p>
+                    <h2>ফলাফল কীভাবে পড়বেন</h2>
                     <ul>
-                        <li><b>EPF আর VPF:</b> চাকরিজীবীদের নিরাপদ ভিত, করমুক্ত সুদ।</li>
-                        <li><b>NPS:</b> কম খরচের পেনশন অ্যাকাউন্ট; ধারা 80CCD(1B)-তে ₹50,000-এর বাড়তি ছাড় (পুরনো ব্যবস্থা)।</li>
-                        <li><b>ইকুইটি মিউচুয়াল ফান্ডে SIP:</b> লম্বা সময়ে মূল্যবৃদ্ধিকে সবচেয়ে ভালোভাবে হারায়।</li>
-                        <li><b>PPF:</b> 15 বছরের করমুক্ত, সরকারি গ্যারান্টির বিকল্প।</li>
-                        <li>অবসর যত কাছে আসবে, ধীরে ধীরে ইকুইটি কমিয়ে ডেট আর FD-র মতো নিরাপদ জায়গা বাড়ান।</li>
+                        <li><b>দরকারি অবসর তহবিল:</b> সেই এককালীন টাকা যা অবসরের পরের রিটার্নে খাটতে খাটতে শেষ বয়স পর্যন্ত প্রতি বছরের খরচ চালাবে — খরচ প্রতি বছর মূল্যবৃদ্ধিতে বাড়ে।</li>
+                        <li><b>অবসরের সময় মাসিক খরচ:</b> আজকের খরচ, অবসর পর্যন্ত মূল্যবৃদ্ধিতে বেড়ে — একই জীবনযাত্রার তখনকার দাম।</li>
+                        <li><b>এখনকার সঞ্চয় ততদিনে হবে:</b> আজকের সঞ্চয়, অবসরের আগের রিটার্নে বেড়ে। এখানে EPF, PPF, NPS আর ফান্ডের সেই টাকা দিন যা অবসরের জন্য রাখা।</li>
+                        <li><b>বাকি ঘাটতি:</b> দরকারি তহবিল থেকে এখনকার সঞ্চয়ের বেড়ে ওঠা অংশ বাদ দিয়ে।</li>
+                        <li><b>মাসে SIP লাগবে:</b> প্রতি মাসের শুরুতে দেওয়া SIP, যা বছরে একবার বাড়ে আর অবসরের আগের রিটার্নে ঘাটতি মেটায়। সাধারণ SIP-এর জন্য বৃদ্ধি 0% করুন।</li>
                     </ul>
+                    <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
+                        <div class="card-body"><p class="fw-semibold mb-1">তিনটে জিনিস সবচেয়ে বেশি তফাত গড়ে</p><div class="mb-0">তাড়াতাড়ি শুরু করা, মাইনে বাড়ার সঙ্গে SIP বাড়ানো, আর মাঝপথে অবসরের টাকা না তোলা। রিটার্নের কোনো "ঠিক" অঙ্ক নেই: ক্যালকুলেটরে রিটার্ন 1–2% কমিয়েও দেখুন — তখনও SIP টানতে পারলে পরিকল্পনায় জায়গা আছে।</div></div>
+                    </div>
+                    <h2>অবসরের জন্য কোথায় সঞ্চয় করবেন</h2>
+                    <ul>
+                        <li><b>EPF আর VPF:</b> চাকরিজীবীদের মাইনে থেকে নিজে থেকেই হওয়া সঞ্চয় — <a href="/bn/epf-calculator">EPF ক্যালকুলেটর</a>।</li>
+                        <li><b>NPS:</b> পেনশন অ্যাকাউন্ট; পুরনো কর ব্যবস্থায় ধারা 80CCD(1B)-তে ₹50,000-এর বাড়তি ছাড় — <a href="/bn/national-pension-system-nps-calculator">NPS ক্যালকুলেটর</a>।</li>
+                        <li><b>PPF:</b> 15 বছরের, করমুক্ত, সরকারি প্রকল্প — <a href="/bn/ppf-calculator">PPF ক্যালকুলেটর</a>। তিনটের তুলনা: <a href="/bn/nps-vs-ppf-vs-epf-calculator">NPS বনাম PPF বনাম EPF</a>।</li>
+                        <li><b>মিউচুয়াল ফান্ডে SIP:</b> দূরের লক্ষ্যের জন্য; রিটার্ন নির্দিষ্ট নয়, কোনো বছর লোকসানও হতে পারে। প্রতি বছর SIP বাড়ানোর প্রভাব দেখুন <a href="/bn/step-up-sip-calculator">স্টেপ-আপ SIP ক্যালকুলেটরে</a>।</li>
+                        <li><b>অবসরের পরে:</b> <a href="/bn/senior-citizens-savings-scheme-scss-calculator">SCSS</a>, <a href="/bn/post-office-monthly-income-scheme-mis-calculator">পোস্ট অফিস MIS</a>-এর মতো নিয়মিত আয়ের প্রকল্প, আর ফান্ড থেকে মাসে নির্দিষ্ট টাকা তোলার জন্য <a href="/bn/swp-calculator-online">SWP</a>। অবসর কাছে এলে ধীরে ধীরে ঝুঁকির অংশ কমান।</li>
+                    </ul>
+                    <p>আজকের খরচ ভবিষ্যতে কত হবে দেখুন <a href="/bn/inflation-calculator-india">মূল্যবৃদ্ধি ক্যালকুলেটরে</a>, আর কোনো একটা লক্ষ্যের SIP <a href="/bn/goal-sip-calculator">গোল SIP ক্যালকুলেটরে</a>।</p>
+                    <p class="small text-muted">এই পাতার নিয়ম, কর আর উদাহরণ ভারতের (ভারতীয় ব্যাংক, RBI আর আয়কর আইন অনুযায়ী)।</p>
                     <h2>এই ক্যালকুলেটরগুলোও কাজে লাগবে</h2>
                     <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/bn/systematic-investment-plan-sip-return-calculator">SIP ক্যালকুলেটর</a><a class="ng-chip" href="/bn/step-up-sip-calculator">স্টেপ-আপ SIP ক্যালকুলেটর</a><a class="ng-chip" href="/bn/national-pension-system-nps-calculator">NPS ক্যালকুলেটর</a><a class="ng-chip" href="/bn/epf-calculator">EPF (PF) ক্যালকুলেটর</a><a class="ng-chip" href="/bn/inflation-calculator-india">মূল্যবৃদ্ধি ক্যালকুলেটর</a><a class="ng-chip" href="/bn/ppf-calculator">PPF ক্যালকুলেটর</a><a class="ng-chip" href="/bn/money-hub">ফ্যামিলি মানি হাব</a></div>
 
                     <h2 id="faq">সাধারণ প্রশ্নোত্তর</h2>
                     <h3>অবসরের জন্য কত টাকা যথেষ্ট?</h3>
-                    <p>মোটা নিয়ম: অবসরের সময়ের বার্ষিক খরচের 25–30 গুণ। তবে মূল্যবৃদ্ধি আর লম্বা আয়ু মাথায় রেখে উপরের ক্যালকুলেটর বেশি নিখুঁত আন্দাজ দেয়।</p>
-                    <h3>30 বছরে শুরু করলে কত SIP লাগবে?</h3>
-                    <p>আজকের ₹40,000 খরচ আর ₹5 লাখ সঞ্চয়ে, মাসে প্রায় ₹11,600-এর SIP যা প্রতি বছর 5% বাড়াবেন — বা ₹17,800-এর সাধারণ SIP। (11% রিটার্ন ধরে।)</p>
+                    <p>কোনো একটা সংখ্যা নেই — এটা আপনার খরচ, মূল্যবৃদ্ধি, রিটার্ন আর কত বছরের ব্যবস্থা চান, তার উপর নির্ভর করে। এই পাতার ধরে নেওয়া অঙ্কে আজকের মাসে ₹50,000 খরচের জন্য লাগবে প্রায় ₹7.71 কোটি। নিজের অঙ্ক উপরে বসান।</p>
+                    <h3>মাসে ₹50,000 খরচে 60-এ অবসর নিতে কত SIP লাগবে?</h3>
+                    <p>30 বছর বয়সে শুরু করলে মাসে প্রায় ₹8,800, যদি প্রতি বছর 10% বাড়ান — বা প্রায় ₹23,200-এর সাধারণ SIP। এটা 6% মূল্যবৃদ্ধি, অবসরের আগে 11% আর পরে 7% রিটার্ন, আগে থেকে ₹5 লাখ সঞ্চয় আর 85 বছর পর্যন্ত ব্যবস্থা ধরে।</p>
+                    <h3>30-এর বদলে 40 বছরে শুরু করলে?</h3>
+                    <p>একই খরচ আর ধরে নেওয়া অঙ্কে SIP প্রায় ₹8,800 থেকে বেড়ে হয় মাসে প্রায় ₹21,800 (প্রতি বছর 10% বৃদ্ধি সমেত)। চক্রবৃদ্ধির দশ বছর কম পেলে সেই ঘাটতি নিজের পকেট থেকে মেটাতে হয়।</p>
                     <h3>মূল্যবৃদ্ধি কত ধরব?</h3>
-                    <p>ভারতে লম্বা সময়ের গড় মূল্যবৃদ্ধি 5–6%। চিকিৎসার খরচ এর চেয়ে দ্রুত বাড়ে, তাই 6% ধরাই বুদ্ধিমানের।</p>
+                    <p>সাম্প্রতিক সরকারি CPI মূল্যবৃদ্ধির হিসেব দেখে একটু বাড়তি ধরুন, আর দু-তিনটে হার চেষ্টা করুন। তফাত বড়: মাসে ₹50,000 খরচে দরকারি তহবিল 5%-এ প্রায় ₹5.22 কোটি, 6%-এ ₹7.71 কোটি আর 7%-এ ₹11.42 কোটি।</p>
+                    <h3>EPF আর PPF-এর টাকা কি এখনকার সঞ্চয়ে ধরব?</h3>
+                    <p>হ্যাঁ, যদি তা অবসরের জন্য হয়। "এখন পর্যন্ত সঞ্চয়"-এ বসান। ক্যালকুলেটর সেটাকে আপনার দেওয়া রিটার্নে বাড়ায়; EPF আর PPF-এর নিজস্ব ঘোষিত হার আছে, EPF আর PPF ক্যালকুলেটরে যাচাই করুন।</p>
                     <h3>শুধু EPF কি যথেষ্ট?</h3>
-                    <p>বেশিরভাগ মানুষের জন্য না। EPF ভালো ভিত, কিন্তু চলে শুধু বেসিক মাইনের উপর। বাকি ঘাটতি SIP, NPS বা PPF দিয়ে মেটান।</p>
+                    <p>বেশিরভাগ মানুষের জন্য না। EPF ভালো ভিত, কিন্তু তার জমা চলে শুধু বেসিক মাইনে (আর DA)-র উপর। বাকি ঘাটতি SIP, NPS বা PPF দিয়ে মেটান।</p>
                     <h3>অবসরের পরে টাকা কোথায় রাখব?</h3>
-                    <p>কয়েক বছরের খরচ FD, SCSS বা ডেট ফান্ডে, আর বাকির একটা অংশ ব্যালান্সড বা ইকুইটি ফান্ডে, যাতে টাকা মূল্যবৃদ্ধির থেকে এগিয়ে থাকে। SWP দিয়ে মাসে নির্দিষ্ট টাকা তুলতে পারেন।</p>
+                    <p>কয়েক বছরের খরচ নিরাপদ আর সহজে তোলা যায় এমন জায়গায় (যেমন FD, SCSS), আর বাকিটা এমনভাবে ভাগ করুন যাতে টাকা মূল্যবৃদ্ধির থেকে পিছিয়ে না পড়ে। SWP দিয়ে ফান্ড থেকে মাসে নির্দিষ্ট টাকা তুলতে পারেন।</p>
                     <p class="small text-muted mt-5">সতর্কতা: এখানে দেখানো ফল পরিকল্পনার জন্য আনুমানিক হিসাব। সুদের হার ও প্রকল্পের নিয়ম বদলায়; কোনো সিদ্ধান্ত নেওয়ার আগে পোস্ট অফিস, ব্যাংক বা যোগ্য পরামর্শদাতার কাছ থেকে মিলিয়ে নিন।</p>
                 </div>
             </div>

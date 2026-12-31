@@ -143,16 +143,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -260,7 +264,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
                                 · 22 सितंबर 2025 से लागू GST दरें (5%, 18%, 40% और विशेष दरें)
                             </div>
@@ -316,15 +320,38 @@
                         <li><b>GST जोड़ना:</b> बिना टैक्स वाली क़ीमत × दर ÷ 100। ₹10,000 पर 18% = ₹1,800, कुल ₹11,800।</li>
                         <li><b>GST निकालना:</b> GST मिलाकर क़ीमत × 100 ÷ (100 + दर) = असली क़ीमत। ₹11,800 में 18% GST हो तो असली क़ीमत ₹10,000 और GST ₹1,800।</li>
                     </ul>
-                    <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">एक आम ग़लती</p><div class="mb-0">GST मिली क़ीमत में से 18% घटाने पर सही रकम नहीं आती — ₹11,800 का 18% ₹2,124 है, ₹1,800 नहीं। हमेशा 100 ÷ (100 + दर) वाला तरीक़ा अपनाएँ, जो यह कैलकुलेटर अपने-आप करता है।</div></div>
-                    </div>
+                    <h2>₹10,000 पर GST: जोड़ना बनाम निकालना</h2>
+                    <p>वही ₹10,000 हर GST दर पर, दोनों तरीक़ों से — ठीक वैसे जैसे ऊपर का कैलकुलेटर करता है। <b>GST जोड़ें</b> जब ₹10,000 टैक्स से पहले की क़ीमत हो (ज़्यादातर बिज़नेस कोटेशन)। <b>GST निकालें</b> जब ₹10,000 में टैक्स पहले से शामिल हो (MRP या दुकान का बिल)।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>GST दर</th><th class="text-end d-none d-sm-table-cell">जोड़ें: GST</th><th class="text-end">जोड़ें: कुल बिल</th><th class="text-end">निकालें: असली क़ीमत</th><th class="text-end">निकालें: अंदर का GST</th></tr></thead><tbody><tr><td>5%</td><td class="text-end d-none d-sm-table-cell">₹500.00</td><td class="text-end">₹10,500.00</td><td class="text-end">₹9,523.81</td><td class="text-end">₹476.19</td></tr><tr><td>18%</td><td class="text-end d-none d-sm-table-cell">₹1,800.00</td><td class="text-end">₹11,800.00</td><td class="text-end">₹8,474.58</td><td class="text-end">₹1,525.42</td></tr><tr><td>40%</td><td class="text-end d-none d-sm-table-cell">₹4,000.00</td><td class="text-end">₹14,000.00</td><td class="text-end">₹7,142.86</td><td class="text-end">₹2,857.14</td></tr><tr><td>3%</td><td class="text-end d-none d-sm-table-cell">₹300.00</td><td class="text-end">₹10,300.00</td><td class="text-end">₹9,708.74</td><td class="text-end">₹291.26</td></tr></tbody></table></div>
+                    <p class="small text-muted">जाँच लें: ऊपर ₹10,000, "GST जोड़ें" और 18% चुनें — कैलकुलेटर GST ₹1,800.00 और कुल ₹11,800.00 दिखाता है। "GST निकालें" चुनें तो असली क़ीमत ₹8,474.58 और GST ₹1,525.42।</p>
                     <h2>अब GST की मुख्य दरें</h2>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>दर</th><th class="text-end">किन पर</th></tr></thead><tbody><tr><td>0%</td><td class="text-end">ताज़ा दूध, सब्ज़ियाँ, अनाज, ज़्यादातर जीवन और स्वास्थ्य बीमा</td></tr><tr><td>5%</td><td class="text-end">रोज़मर्रा का सामान — साबुन, टूथपेस्ट, पैक खाना, कई दवाइयाँ</td></tr><tr><td>18%</td><td class="text-end">ज़्यादातर सामान और सेवाएँ — इलेक्ट्रॉनिक्स, छोटी कारें, रेस्टोरेंट से बाहर की कई सेवाएँ</td></tr><tr><td>40%</td><td class="text-end">तंबाकू, पान मसाला, मीठे पेय, बड़ी और लग्ज़री गाड़ियाँ</td></tr><tr><td>3%</td><td class="text-end">सोना, चाँदी, गहने</td></tr></tbody></table></div>
+                        <thead><tr><th>दर</th><th class="text-end">किन पर (उदाहरण)</th></tr></thead><tbody><tr><td>0%</td><td class="text-end">ताज़ा दूध, सब्ज़ियाँ, अनाज, व्यक्तिगत जीवन और स्वास्थ्य बीमा</td></tr><tr><td>5%</td><td class="text-end">रोज़मर्रा का सामान — साबुन, टूथपेस्ट, पैक खाना, कई दवाइयाँ</td></tr><tr><td>18%</td><td class="text-end">ज़्यादातर सामान और सेवाएँ — इलेक्ट्रॉनिक्स, छोटी कारें, कई सेवाएँ</td></tr><tr><td>40%</td><td class="text-end">तंबाकू, पान मसाला, मीठे पेय, बड़ी और लग्ज़री गाड़ियाँ</td></tr><tr><td>3%</td><td class="text-end">सोना, चाँदी, गहने</td></tr></tbody></table></div>
                     <p>22 सितंबर 2025 से GST में मुख्य रूप से दो दरें रह गई हैं — 5% और 18% — और कुछ चीज़ों पर 40%। पुरानी 12% और 28% की ज़्यादातर चीज़ें इन्हीं में आ गई हैं। किसी ख़ास सामान की दर के लिए बिल या CBIC की सूची देखें।</p>
-                    <h2>CGST, SGST और IGST</h2>
-                    <p>राज्य के अंदर बिक्री पर GST आधा-आधा बँटता है — CGST केंद्र को और SGST राज्य को। 18% का मतलब 9% + 9%। दूसरे राज्य को बिक्री पर पूरा टैक्स IGST के रूप में लगता है। ग्राहक के लिए कुल रकम एक जैसी रहती है।</p>
+                    <h2>₹10,000 पर CGST + SGST या IGST</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>GST दर</th><th class="text-end">CGST (उसी राज्य में)</th><th class="text-end">SGST / UTGST (उसी राज्य में)</th><th class="text-end">IGST (दूसरे राज्य में)</th></tr></thead><tbody><tr><td>5%</td><td class="text-end">2.5% = ₹250.00</td><td class="text-end">2.5% = ₹250.00</td><td class="text-end">5% = ₹500.00</td></tr><tr><td>18%</td><td class="text-end">9% = ₹900.00</td><td class="text-end">9% = ₹900.00</td><td class="text-end">18% = ₹1,800.00</td></tr><tr><td>40%</td><td class="text-end">20% = ₹2,000.00</td><td class="text-end">20% = ₹2,000.00</td><td class="text-end">40% = ₹4,000.00</td></tr></tbody></table></div>
+                    <p>राज्य के अंदर बिक्री पर GST आधा-आधा बँटता है — CGST केंद्र को और SGST राज्य को (केंद्र शासित प्रदेश में UTGST)। दूसरे राज्य को बिक्री पर पूरा टैक्स IGST के रूप में लगता है। ग्राहक के लिए कुल रकम एक जैसी रहती है।</p>
+                    <h2>नतीजा कैसे पढ़ें</h2>
+                    <ul>
+                        <li><b>बिना GST क़ीमत:</b> टैक्स के बिना क़ीमत। "GST निकालें" में यह आपकी रकम का वह हिस्सा है जो टैक्स नहीं है।</li>
+                        <li><b>GST की रकम:</b> उस क़ीमत पर चुनी गई दर से टैक्स।</li>
+                        <li><b>GST मिलाकर कुल क़ीमत:</b> ख़रीदार जो देता है — क़ीमत + GST।</li>
+                        <li><b>टैक्स की टेबल:</b> बिल पर GST कैसे दिखेगा — उसी राज्य में CGST + SGST, दूसरे राज्य में IGST।</li>
+                    </ul>
+                    <h2>GST के नियम जो याद रखें</h2>
+                    <ul>
+                        <li>दर सामान के HSN कोड या सेवा के SAC कोड से तय होती है। अपने सामान के लिए CBIC की दर अधिसूचना देखें।</li>
+                        <li>CGST + SGST लगेगा या IGST, यह इस पर निर्भर है कि बिक्री एक ही राज्य में है या राज्य की सीमा पार करती है। आयात पर IGST लगता है।</li>
+                        <li>ग्राहक के लिए छपी क़ीमत (MRP) में GST पहले से शामिल होता है। अंदर का टैक्स निकालने के लिए (100 + दर) से भाग देकर 100 से गुणा करें — कभी भी सीधे उसी क़ीमत का प्रतिशत न लें।</li>
+                        <li>छूट वाली (0%) चीज़ों पर GST बिल्कुल नहीं लगता। कैलकुलेटर में 0% चुनें तो क़ीमत वही रहती है।</li>
+                        <li>GST ने 1 जुलाई 2017 से VAT और सर्विस टैक्स की जगह ली। पुराने बिलों के लिए <a href="/vat-calculator">VAT कैलकुलेटर</a> (अंग्रेज़ी में) और <a href="/service-tax-calculator">सर्विस टैक्स कैलकुलेटर</a> (अंग्रेज़ी में) देखें।</li>
+                    </ul>
+                    <h2>एक आम ग़लती</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>₹1,180 जिसमें 18% GST शामिल है</th><th class="text-end">GST</th><th class="text-end">असली क़ीमत</th></tr></thead><tbody><tr><td>सही: 1,180 × 18 ÷ 118</td><td class="text-end">₹180.00</td><td class="text-end">₹1,000.00</td></tr><tr><td>ग़लत: 1,180 का 18%</td><td class="text-end">₹212.40</td><td class="text-end">₹967.60</td></tr></tbody></table></div>
+                    <p class="small text-muted">GST मिली क़ीमत का सीधे 18% लेने से टैक्स ₹32.40 ज़्यादा आता है। सही रकम के लिए कैलकुलेटर में "GST निकालें" चुनें।</p>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
                     <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/tds-calculator">TDS कैलकुलेटर</a><a class="ng-chip" href="/hi/income-tax-calculator">इनकम टैक्स कैलकुलेटर</a><a class="ng-chip" href="/hi/capital-gain-tax-calculator">कैपिटल गेन टैक्स कैलकुलेटर</a><a class="ng-chip" href="/hi/salary-calculator">सैलरी (इन-हैंड) कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
 
@@ -333,6 +360,12 @@
                     <p>₹180। कुल बिल ₹1,180 बनेगा — राज्य के अंदर ₹90 CGST और ₹90 SGST।</p>
                     <h3>GST मिली क़ीमत से GST कैसे निकालें?</h3>
                     <p>क़ीमत × 100 ÷ (100 + दर)। जैसे ₹1,180 में 18% GST है तो ₹1,180 × 100 ÷ 118 = ₹1,000 असली क़ीमत।</p>
+                    <h3>₹1,000 की MRP में 5% GST कितना है?</h3>
+                    <p>असली क़ीमत = 1,000 × 100 ÷ 105 = ₹952.38, यानी अंदर का GST ₹47.62। किसी भी रकम के लिए कैलकुलेटर में "GST निकालें" चुनें।</p>
+                    <h3>40% GST कैसे निकलता है?</h3>
+                    <p>बाक़ी दरों की तरह। टैक्स से पहले ₹10,000 पर GST ₹4,000 और कुल ₹14,000। अगर ₹10,000 में 40% GST शामिल है, तो असली क़ीमत ₹7,142.86 और GST ₹2,857.14।</p>
+                    <h3>CGST-SGST की जगह IGST कब लगता है?</h3>
+                    <p>जब सामान या सेवा एक राज्य से दूसरे राज्य जाती है, और आयात पर। एक ही राज्य के अंदर CGST और SGST (या UTGST) बराबर-बराबर लगते हैं।</p>
                     <h3>क्या अब 12% और 28% GST नहीं है?</h3>
                     <p>22 सितंबर 2025 से ज़्यादातर चीज़ें 5% या 18% में आ गई हैं और कुछ ख़ास चीज़ों पर 40%। फिर भी कुछ अपवाद हो सकते हैं, इसलिए ख़ास सामान की दर बिल पर देखें।</p>
                     <h3>GST रजिस्ट्रेशन कब ज़रूरी है?</h3>

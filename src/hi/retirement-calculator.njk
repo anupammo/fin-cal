@@ -143,16 +143,20 @@
                                     <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD कैलकुलेटर</a>
                                     </li>
                                     <li><a class="dropdown-item" href="/hi/bank-fd-calculator">बैंक FD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="rd-calculator">RD कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-rd-calculator">बैंक RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD कैलकुलेटर</a></li>
                                     <li>
                                         <hr class="dropdown-divider">
                                     </li>
                                     <li><a class="dropdown-item" href="sb-calculator">SB कैलकुलेटर</a></li>
                                     <li><a class="dropdown-item" href="/hi/bank-savings-interest-calculator">बचत खाता ब्याज कैलकुलेटर</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB कैलकुलेटर</a></li>
                                 </ul>
                             </li>
                             <li class="nav-item dropdown">
@@ -207,7 +211,7 @@
                                 <h1 class="lead fs-3 mb-2">रिटायरमेंट कैलकुलेटर — कितना फ़ंड चाहिए और आज से कितनी SIP</h1>
                                 <p class="text-muted small mb-4">महँगाई के साथ ख़र्च · ज़रूरी फ़ंड · हर महीने SIP</p>
                                 <form class="ng-calc" onsubmit="return false">
-        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">झटपट चुनें:</small><button type="button" class="ng-chip" data-for="exp" data-pick="25000">₹25,000</button><button type="button" class="ng-chip" data-for="exp" data-pick="40000">₹40,000</button><button type="button" class="ng-chip" data-for="exp" data-pick="60000">₹60,000</button><button type="button" class="ng-chip" data-for="exp" data-pick="100000">₹1 लाख</button></div>
+        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">झटपट चुनें:</small><button type="button" class="ng-chip" data-for="exp" data-pick="25000">₹25,000</button><button type="button" class="ng-chip" data-for="exp" data-pick="40000">₹40,000</button><button type="button" class="ng-chip" data-for="exp" data-pick="50000">₹50,000</button><button type="button" class="ng-chip" data-for="exp" data-pick="100000">₹1 लाख</button></div>
         <div class="mb-3">
             <label class="form-label" for="age">आपकी उम्र</label>
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="age" data-sync="ageR"
@@ -229,8 +233,8 @@
         <div class="mb-3">
             <label class="form-label" for="exp">आज का घर ख़र्च (महीना)</label>
             <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="exp" data-sync="expR"
-                min="0" step="any" value="40000"></div>
-            <input type="range" class="form-range" id="expR" data-sync="exp" min="5000" max="1000000" step="1000" value="40000" aria-label="आज का घर ख़र्च (महीना) slider">
+                min="0" step="any" value="50000"></div>
+            <input type="range" class="form-range" id="expR" data-sync="exp" min="5000" max="1000000" step="1000" value="50000" aria-label="आज का घर ख़र्च (महीना) slider">
         </div>
         <div class="mb-3">
             <label class="form-label" for="inf">महँगाई दर</label>
@@ -243,6 +247,7 @@
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="pre" data-sync="preR"
                 min="0" step="any" value="11"><span class="input-group-text">%</span></div>
             <input type="range" class="form-range" id="preR" data-sync="pre" min="4" max="16" step="0.5" value="11" aria-label="रिटायरमेंट तक निवेश पर रिटर्न slider">
+            <div class="form-text">यह अनुमान है, गारंटी नहीं। कम रिटर्न डालकर भी देखें।</div>
         </div>
         <div class="mb-3">
             <label class="form-label" for="post">रिटायरमेंट के बाद रिटर्न</label>
@@ -261,8 +266,8 @@
         <div class="mb-3">
             <label class="form-label" for="step">हर साल SIP कितनी बढ़ाएँगे</label>
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="step" data-sync="stepR"
-                min="0" step="any" value="5"><span class="input-group-text">%</span></div>
-            <input type="range" class="form-range" id="stepR" data-sync="step" min="0" max="20" step="1" value="5" aria-label="हर साल SIP कितनी बढ़ाएँगे slider">
+                min="0" step="any" value="10"><span class="input-group-text">%</span></div>
+            <input type="range" class="form-range" id="stepR" data-sync="step" min="0" max="20" step="1" value="10" aria-label="हर साल SIP कितनी बढ़ाएँगे slider">
         </div>
                                 </form>
                             </div>
@@ -287,9 +292,9 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">अपडेट: 12 दिसंबर 2026</time> · लेखक: <a
+                                <time datetime="2026-12-31">अपडेट: 31 दिसंबर 2026</time> · लेखक: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">अनुपम मंडल</a>
-                                · महँगाई से बढ़ता ख़र्च; रिटायरमेंट से पहले और बाद अलग रिटर्न
+                                · महँगाई से बढ़ता ख़र्च; रिटायरमेंट से पहले और बाद अलग रिटर्न (अनुमान)
                             </div>
                         </div>
                     </div>
@@ -337,44 +342,71 @@
         <div class="container">
             <div class="row">
                 <div class="col-12 col-lg-10">
-                    <h2>आज का ₹40,000, 30 साल बाद कितना?</h2>
-                    <p>6% महँगाई पर आज का ₹40,000 महीने का ख़र्च 30 साल बाद लगभग <b>₹2.3 लाख महीना</b> हो जाएगा। रिटायरमेंट के 25 साल तक यह ख़र्च बढ़ता ही रहेगा। इसीलिए रिटायरमेंट फ़ंड करोड़ों में बनता है — यह डराने वाली नहीं, योजना बनाने वाली संख्या है।</p>
+                    <h2>आज का ₹50,000, 30 साल बाद कितना?</h2>
+                    <p>6% महँगाई (मानकर) पर आज का ₹50,000 महीने का ख़र्च 30 साल बाद लगभग <b>₹2,87,175 महीना</b> हो जाएगा, और रिटायरमेंट के बाद भी हर साल बढ़ता रहेगा। इसीलिए रिटायरमेंट फ़ंड करोड़ों में बनता है — यह डराने वाली नहीं, योजना बनाने वाली संख्या है।</p>
                     <h2>एक उदाहरण</h2>
-                    <p>उम्र 30, रिटायरमेंट 60 पर, 85 साल तक का इंतज़ाम, आज का ख़र्च ₹40,000 महीना, पहले से ₹5 लाख की बचत:</p>
+                    <p>उम्र 30, रिटायरमेंट 60 पर, 85 साल तक का इंतज़ाम, आज का ख़र्च ₹50,000 महीना, पहले से ₹5 लाख की बचत:</p>
                     <div class="row g-2 my-3">
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ज़रूरी फ़ंड</small><b>₹6.17 करोड़</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>60 पर मासिक ख़र्च</small><b>₹2.30 लाख</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ज़रूरी फ़ंड</small><b>₹7.71 करोड़</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>60 पर मासिक ख़र्च</small><b>₹2.87 लाख</b></div></div>
                         <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>₹5 लाख बनेंगे</small><b>₹1.14 करोड़</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>बाक़ी कमी</small><b>₹5.03 करोड़</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>SIP (हर साल 5% बढ़ाकर)</small><b>₹11,585 से शुरू</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>सीधी SIP</small><b>₹17,763 महीना</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>बाक़ी कमी</small><b>₹6.57 करोड़</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>SIP (हर साल 10% बढ़ाकर)</small><b>₹8,756 से शुरू</b></div></div>
+                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>सीधी SIP (हर महीने एक जैसी)</small><b>₹23,215 महीना</b></div></div>
                     </div>
-                    <p>यह हिसाब रिटायरमेंट से पहले 11% और बाद में 7% रिटर्न मानकर है। आप जितनी जल्दी शुरू करेंगे, मासिक बोझ उतना कम होगा — 40 की उम्र में शुरू करें तो यही लक्ष्य काफ़ी महँगा पड़ता है।</p>
-                    <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">तीन बातें जो सबसे ज़्यादा फ़र्क़ डालती हैं</p><div class="mb-0">जल्दी शुरू करना, हर साल तनख़्वाह के साथ SIP बढ़ाना, और बीच में रिटायरमेंट का पैसा न निकालना। रिटर्न का 1–2% का फ़र्क़ भी 30 साल में बहुत बड़ा हो जाता है।</div></div>
-                    </div>
-                    <h2>रिटायरमेंट के लिए कहाँ निवेश करें</h2>
+                    <p>यह हिसाब रिटायरमेंट से पहले 11% और बाद में 7% रिटर्न मानकर है। ये रिटर्न अनुमान हैं जिन्हें आप कैलकुलेटर में बदल सकते हैं — कोई भविष्यवाणी या गारंटी नहीं। कैलकुलेटर इन्हीं मान्यताओं पर खुलता है, इसलिए ऊपर यही आँकड़े दिखते हैं।</p>
+                    <h2>मासिक ख़र्च के हिसाब से ज़रूरी फ़ंड (6% महँगाई)</h2>
+                    <p>मान्यताएँ: उम्र 30, रिटायरमेंट 60 पर, 85 साल की उम्र तक का इंतज़ाम, पहले से ₹5 लाख की बचत, रिटायरमेंट से पहले 11% और बाद में 7% रिटर्न, SIP हर साल 10% बढ़ती है, महँगाई 6% सालाना। हर आँकड़ा ठीक वैसे ही निकाला गया है जैसे ऊपर का कैलकुलेटर निकालता है।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>आज का ख़र्च (महीना)</th><th class="text-end">60 पर ख़र्च (महीना)</th><th class="text-end">ज़रूरी फ़ंड</th><th class="text-end">SIP (हर साल 10% बढ़ाकर)</th><th class="text-end d-none d-sm-table-cell">सीधी SIP (हर महीने एक जैसी)</th></tr></thead><tbody><tr><td>₹30,000</td><td class="text-end">₹1,72,305</td><td class="text-end">₹4.63 करोड़</td><td class="text-end">₹4,643</td><td class="text-end d-none d-sm-table-cell">₹12,311</td></tr><tr><td>₹50,000</td><td class="text-end">₹2,87,175</td><td class="text-end">₹7.71 करोड़</td><td class="text-end">₹8,756</td><td class="text-end d-none d-sm-table-cell">₹23,215</td></tr><tr><td>₹75,000</td><td class="text-end">₹4,30,762</td><td class="text-end">₹11.57 करोड़</td><td class="text-end">₹13,896</td><td class="text-end d-none d-sm-table-cell">₹36,844</td></tr><tr><td>₹1,00,000</td><td class="text-end">₹5,74,349</td><td class="text-end">₹15.43 करोड़</td><td class="text-end">₹19,037</td><td class="text-end d-none d-sm-table-cell">₹50,473</td></tr></tbody></table></div>
+                    <p class="small text-muted">जाँच लें: कैलकुलेटर ₹50,000 महीने पर खुलता है और ₹7,71,48,478 का फ़ंड, ₹2,87,175 महीने का ख़र्च और ₹8,756 की SIP दिखाता है। सीधी SIP देखने के लिए "हर साल SIP कितनी बढ़ाएँगे" को 0 करें।</p>
+                    <h2>5%, 6% और 7% महँगाई पर वही योजना</h2>
+                    <p>आज का ख़र्च ₹50,000 महीना; बाक़ी मान्यताएँ ऊपर जैसी। महँगाई वह अनुमान है जो फ़ंड को सबसे ज़्यादा बदलता है, क्योंकि यह रिटायरमेंट से पहले 30 साल और उसके बाद हर साल जुड़ती है।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>मानी गई महँगाई</th><th class="text-end">60 पर ख़र्च (महीना)</th><th class="text-end">ज़रूरी फ़ंड</th><th class="text-end">SIP (हर साल 10% बढ़ाकर)</th><th class="text-end d-none d-sm-table-cell">सीधी SIP (हर महीने एक जैसी)</th></tr></thead><tbody><tr><td>5%</td><td class="text-end">₹2,16,097</td><td class="text-end">₹5.22 करोड़</td><td class="text-end">₹5,428</td><td class="text-end d-none d-sm-table-cell">₹14,390</td></tr><tr><td>6% (कैलकुलेटर में)</td><td class="text-end">₹2,87,175</td><td class="text-end">₹7.71 करोड़</td><td class="text-end">₹8,756</td><td class="text-end d-none d-sm-table-cell">₹23,215</td></tr><tr><td>7%</td><td class="text-end">₹3,80,613</td><td class="text-end">₹11.42 करोड़</td><td class="text-end">₹13,691</td><td class="text-end d-none d-sm-table-cell">₹36,300</td></tr></tbody></table></div>
+                    <h2>देर से शुरू करें तो</h2>
+                    <p>आज का ख़र्च ₹50,000 महीना, 6% महँगाई, रिटायरमेंट 60 पर, पहले से ₹5 लाख की बचत; सिर्फ़ आज की उम्र बदली है।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>आज की उम्र</th><th class="text-end">ज़रूरी फ़ंड</th><th class="text-end">SIP (हर साल 10% बढ़ाकर)</th><th class="text-end">सीधी SIP (हर महीने एक जैसी)</th></tr></thead><tbody><tr><td>25</td><td class="text-end">₹10.32 करोड़</td><td class="text-end">₹5,731</td><td class="text-end">₹16,880</td></tr><tr><td>30</td><td class="text-end">₹7.71 करोड़</td><td class="text-end">₹8,756</td><td class="text-end">₹23,215</td></tr><tr><td>35</td><td class="text-end">₹5.76 करोड़</td><td class="text-end">₹13,602</td><td class="text-end">₹31,974</td></tr><tr><td>40</td><td class="text-end">₹4.31 करोड़</td><td class="text-end">₹21,825</td><td class="text-end">₹44,699</td></tr><tr><td>45</td><td class="text-end">₹3.22 करोड़</td><td class="text-end">₹37,111</td><td class="text-end">₹64,942</td></tr></tbody></table></div>
+                    <p class="small text-muted">देर से शुरू करने पर फ़ंड छोटा सिर्फ़ इसलिए दिखता है कि आज के ख़र्च को रिटायरमेंट तक बढ़ने के कम साल मिलते हैं; SIP फिर भी तेज़ी से बढ़ती है, क्योंकि निवेश के लिए समय कम है।</p>
+                    <h2>नतीजा कैसे पढ़ें</h2>
                     <ul>
-                        <li><b>EPF और VPF:</b> नौकरीपेशा के लिए सुरक्षित नींव, टैक्स-फ़्री ब्याज।</li>
-                        <li><b>NPS:</b> कम ख़र्च वाला पेंशन खाता; धारा 80CCD(1B) में ₹50,000 की अतिरिक्त छूट (पुरानी व्यवस्था)।</li>
-                        <li><b>इक्विटी म्यूचुअल फ़ंड SIP:</b> लंबे समय में महँगाई को सबसे अच्छे से हराती है।</li>
-                        <li><b>PPF:</b> 15 साल का टैक्स-फ़्री, सरकारी गारंटी वाला विकल्प।</li>
-                        <li>रिटायरमेंट के क़रीब आते-आते धीरे-धीरे इक्विटी घटाकर डेट और FD जैसे सुरक्षित विकल्प बढ़ाएँ।</li>
+                        <li><b>ज़रूरी रिटायरमेंट फ़ंड:</b> वह एकमुश्त रकम जो रिटायरमेंट के बाद के रिटर्न पर बढ़ते हुए, आख़िरी उम्र तक हर साल का ख़र्च चलाए — ख़र्च हर साल महँगाई से बढ़ता है।</li>
+                        <li><b>रिटायरमेंट के समय मासिक ख़र्च:</b> आज का ख़र्च, रिटायरमेंट तक महँगाई से बढ़ा हुआ — उसी रहन-सहन की तब की क़ीमत।</li>
+                        <li><b>मौजूदा बचत तब तक बनेगी:</b> आज की बचत, रिटायरमेंट से पहले के रिटर्न पर बढ़ी हुई। इसमें EPF, PPF, NPS और फ़ंड की वही रकम डालें जो रिटायरमेंट के लिए है।</li>
+                        <li><b>बाक़ी कमी:</b> ज़रूरी फ़ंड में से मौजूदा बचत का बढ़ा हुआ हिस्सा घटाकर।</li>
+                        <li><b>हर महीने SIP चाहिए:</b> हर महीने की शुरुआत में लगाई जाने वाली SIP, जो साल में एक बार बढ़ती है और रिटायरमेंट से पहले के रिटर्न पर कमी पूरी करती है। सीधी SIP के लिए बढ़त 0% करें।</li>
                     </ul>
+                    <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
+                        <div class="card-body"><p class="fw-semibold mb-1">तीन बातें जो सबसे ज़्यादा फ़र्क़ डालती हैं</p><div class="mb-0">जल्दी शुरू करना, तनख़्वाह बढ़ने के साथ SIP बढ़ाना, और बीच में रिटायरमेंट का पैसा न निकालना। रिटर्न का कोई "सही" अंक नहीं होता: कैलकुलेटर में रिटर्न 1–2% कम करके भी देखें — SIP तब भी निभ जाए तो योजना में गुंजाइश है।</div></div>
+                    </div>
+                    <h2>रिटायरमेंट के लिए कहाँ बचत करें</h2>
+                    <ul>
+                        <li><b>EPF और VPF:</b> नौकरीपेशा के लिए तनख़्वाह से अपने-आप होने वाली बचत — <a href="/hi/epf-calculator">EPF कैलकुलेटर</a>।</li>
+                        <li><b>NPS:</b> पेंशन खाता; पुरानी टैक्स व्यवस्था में धारा 80CCD(1B) के तहत ₹50,000 की अतिरिक्त छूट — <a href="/hi/national-pension-system-nps-calculator">NPS कैलकुलेटर</a>।</li>
+                        <li><b>PPF:</b> 15 साल का, टैक्स-फ़्री, सरकारी योजना — <a href="/hi/ppf-calculator">PPF कैलकुलेटर</a>। तीनों की तुलना: <a href="/hi/nps-vs-ppf-vs-epf-calculator">NPS बनाम PPF बनाम EPF</a>।</li>
+                        <li><b>म्यूचुअल फ़ंड SIP:</b> लंबे लक्ष्यों के लिए; रिटर्न तय नहीं होता और किसी साल घाटा भी हो सकता है। SIP हर साल बढ़ाने का असर <a href="/hi/step-up-sip-calculator">स्टेप-अप SIP कैलकुलेटर</a> में देखें।</li>
+                        <li><b>रिटायरमेंट के बाद:</b> <a href="/hi/senior-citizens-savings-scheme-scss-calculator">SCSS</a>, <a href="/hi/post-office-monthly-income-scheme-mis-calculator">पोस्ट ऑफ़िस MIS</a> जैसी नियमित आमदनी वाली योजनाएँ, और फ़ंड से हर महीने तय रकम निकालने के लिए <a href="/hi/swp-calculator-online">SWP</a>। रिटायरमेंट क़रीब आए तो धीरे-धीरे जोखिम वाला हिस्सा घटाएँ।</li>
+                    </ul>
+                    <p>आज के ख़र्च का भविष्य का अंदाज़ा <a href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a> से और किसी एक लक्ष्य की SIP <a href="/hi/goal-sip-calculator">गोल SIP कैलकुलेटर</a> से निकालें।</p>
                     <h2>ये कैलकुलेटर भी काम आएँगे</h2>
                     <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/hi/systematic-investment-plan-sip-return-calculator">SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/step-up-sip-calculator">स्टेप-अप SIP कैलकुलेटर</a><a class="ng-chip" href="/hi/national-pension-system-nps-calculator">NPS कैलकुलेटर</a><a class="ng-chip" href="/hi/epf-calculator">EPF (PF) कैलकुलेटर</a><a class="ng-chip" href="/hi/inflation-calculator-india">महँगाई कैलकुलेटर</a><a class="ng-chip" href="/hi/ppf-calculator">PPF कैलकुलेटर</a><a class="ng-chip" href="/hi/money-hub">फ़ैमिली मनी हब</a></div>
 
                     <h2 id="faq">अक्सर पूछे जाने वाले सवाल</h2>
                     <h3>रिटायरमेंट के लिए कितना पैसा काफ़ी है?</h3>
-                    <p>मोटा नियम: रिटायरमेंट के समय के सालाना ख़र्च का 25–30 गुना। पर महँगाई और लंबी उम्र को देखते हुए ऊपर का कैलकुलेटर ज़्यादा सटीक अनुमान देता है।</p>
-                    <h3>30 की उम्र में शुरू करें तो कितनी SIP चाहिए?</h3>
-                    <p>₹40,000 के आज के ख़र्च और ₹5 लाख की मौजूदा बचत पर, लगभग ₹11,600 महीने की SIP जिसे हर साल 5% बढ़ाएँ — या ₹17,800 की सीधी SIP। (11% रिटर्न मानकर।)</p>
+                    <p>कोई एक संख्या नहीं — यह आपके ख़र्च, महँगाई, रिटर्न और कितने साल का इंतज़ाम चाहिए, उस पर निर्भर है। इस पेज की मान्यताओं पर ₹50,000 महीने के आज के ख़र्च के लिए लगभग ₹7.71 करोड़ चाहिए। अपने आँकड़े ऊपर डालें।</p>
+                    <h3>₹50,000 महीने के ख़र्च पर 60 में रिटायर होने के लिए कितनी SIP चाहिए?</h3>
+                    <p>30 की उम्र से शुरू करें तो लगभग ₹8,800 महीना, अगर हर साल 10% बढ़ाएँ — या लगभग ₹23,200 की सीधी SIP। यह 6% महँगाई, रिटायरमेंट से पहले 11% और बाद में 7% रिटर्न, पहले से ₹5 लाख की बचत और 85 साल तक के इंतज़ाम पर है।</p>
+                    <h3>30 की जगह 40 की उम्र में शुरू करें तो?</h3>
+                    <p>वही ख़र्च और मान्यताएँ रखें तो SIP लगभग ₹8,800 से बढ़कर लगभग ₹21,800 महीना हो जाती है (हर साल 10% बढ़त के साथ)। चक्रवृद्धि के दस साल कम हों तो वह कमी अपनी जेब से भरनी पड़ती है।</p>
                     <h3>महँगाई कितनी मानें?</h3>
-                    <p>भारत में लंबे समय की औसत महँगाई 5–6% रही है। इलाज का ख़र्च इससे तेज़ बढ़ता है, इसलिए 6% मानकर चलना समझदारी है।</p>
+                    <p>हाल के सरकारी CPI महँगाई आँकड़े देखकर थोड़ी गुंजाइश जोड़ें, और दो-तीन दरें आज़माएँ। फ़र्क़ बड़ा है: ₹50,000 महीने के ख़र्च पर ज़रूरी फ़ंड 5% पर लगभग ₹5.22 करोड़, 6% पर ₹7.71 करोड़ और 7% पर ₹11.42 करोड़ बनता है।</p>
+                    <h3>क्या EPF और PPF की रकम मौजूदा बचत में गिनूँ?</h3>
+                    <p>हाँ, अगर वह रिटायरमेंट के लिए है। उसे "अभी तक की बचत" में डालें। कैलकुलेटर उसे आपके दिए रिटर्न पर बढ़ाता है; EPF और PPF की अपनी घोषित दरें होती हैं, उन्हें EPF और PPF कैलकुलेटर से जाँचें।</p>
                     <h3>क्या EPF अकेला काफ़ी है?</h3>
-                    <p>ज़्यादातर लोगों के लिए नहीं। EPF अच्छी नींव है, पर बेसिक सैलरी पर ही चलता है। बाक़ी कमी SIP, NPS या PPF से पूरी करें।</p>
+                    <p>ज़्यादातर लोगों के लिए नहीं। EPF अच्छी नींव है, पर उसका योगदान बेसिक सैलरी (और DA) पर ही चलता है। बाक़ी कमी SIP, NPS या PPF से पूरी करें।</p>
                     <h3>रिटायरमेंट के बाद पैसा कहाँ रखें?</h3>
-                    <p>कुछ साल का ख़र्च FD, SCSS या डेट फ़ंड में, और बाक़ी का एक हिस्सा बैलेंस्ड या इक्विटी फ़ंड में, ताकि पैसा महँगाई से आगे बढ़ता रहे। SWP से हर महीने तय रकम निकाल सकते हैं।</p>
+                    <p>कुछ साल का ख़र्च सुरक्षित और आसानी से निकलने वाली जगह (जैसे FD, SCSS) में, और बाक़ी ऐसे बाँटें कि पैसा महँगाई से पीछे न रहे। SWP से फ़ंड से हर महीने तय रकम निकाल सकते हैं।</p>
                     <p class="small text-muted mt-5">अस्वीकरण: परिणाम योजना बनाने के लिए अनुमान हैं। टैक्स और योजनाओं के नियम बदलते रहते हैं; कोई भी कदम उठाने से पहले आधिकारिक स्रोत या किसी योग्य सलाहकार से पुष्टि करें।</p>
                 </div>
             </div>

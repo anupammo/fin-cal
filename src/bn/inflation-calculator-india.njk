@@ -210,7 +210,7 @@
                                 <h1 class="lead fs-3 mb-2">মূল্যবৃদ্ধি ক্যালকুলেটর — আজকের ₹1 লাখের দাম কাল কত থাকবে?</h1>
                                 <p class="text-muted small mb-4">ভবিষ্যতের খরচ · টাকার কমতে থাকা জোর · বছরভিত্তিক টেবিল</p>
                                 <form class="ng-calc" onsubmit="return false">
-        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">চটজলদি বাছুন:</small><button type="button" class="ng-chip" data-for="inf" data-pick="5">5%</button><button type="button" class="ng-chip" data-for="inf" data-pick="6">6%</button><button type="button" class="ng-chip" data-for="inf" data-pick="8">8% (পড়াশোনা/চিকিৎসা)</button><button type="button" class="ng-chip" data-for="inf" data-pick="10">10%</button></div>
+        <div class="d-flex flex-wrap gap-2 align-items-center mb-3"><small class="text-muted me-1">চটজলদি বাছুন:</small><button type="button" class="ng-chip" data-for="inf" data-pick="4">4%</button><button type="button" class="ng-chip" data-for="inf" data-pick="5">5%</button><button type="button" class="ng-chip" data-for="inf" data-pick="6">6%</button><button type="button" class="ng-chip" data-for="inf" data-pick="8">8%</button></div>
         <div class="mb-3">
             <label class="form-label" for="amt">আজকের খরচ / জিনিসের দাম</label>
             <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="amt" data-sync="amtR"
@@ -222,7 +222,7 @@
             <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="inf" data-sync="infR"
                 min="0" step="any" value="6"><span class="input-group-text">%</span></div>
             <input type="range" class="form-range" id="infR" data-sync="inf" min="1" max="15" step="0.1" value="6" aria-label="মূল্যবৃদ্ধির হার (বার্ষিক) slider">
-            <div class="form-text">ভারতে খুচরো মূল্যবৃদ্ধি গত 10 বছরে গড়ে 5–6%; পড়াশোনা আর চিকিৎসার খরচ আরও দ্রুত বাড়ে।</div>
+            <div class="form-text">এটা আন্দাজ। সাম্প্রতিক সরকারি CPI দেখে বাছুন; পড়াশোনা আর চিকিৎসার মতো খরচে বেশি হার চেষ্টা করুন।</div>
         </div>
         <div class="mb-3">
             <label class="form-label" for="yrs">কত বছর পরে</label>
@@ -254,7 +254,7 @@
                     <div class="col-12">
                         <div class="card shadow border-0 my-3">
                             <div class="card-body px-4 px-md-5 small">
-                                <time datetime="2026-12-12">আপডেট: 12 ডিসেম্বর 2026</time> · লেখক: <a
+                                <time datetime="2026-12-31">আপডেট: 31 ডিসেম্বর 2026</time> · লেখক: <a
                                     href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">অনুপম মণ্ডল</a>
                                 · মূল্যবৃদ্ধির আন্দাজ; আসল মূল্যবৃদ্ধি বছর বছর বদলায়
                             </div>
@@ -299,47 +299,52 @@
             <div class="row">
                 <div class="col-12 col-lg-10">
                     <h2>মূল্যবৃদ্ধি চুপিচুপি পকেট কাটে</h2>
-                    <p>দশ বছর আগে যে বাজার ₹1,000-এ হয়ে যেত, আজ তার জন্য লাগে প্রায় ₹1,800। এটাই মূল্যবৃদ্ধি — টাকার জোর প্রতি বছর
-                        একটু করে কমে যায়। আপনার সঞ্চয় যদি মূল্যবৃদ্ধির চেয়ে ধীরে বাড়ে, তাহলে কাগজে টাকা বাড়লেও আসলে আপনি গরিব হচ্ছেন।</p>
-                    <div class="row g-2 my-3">
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>ভারতে গড় মূল্যবৃদ্ধি</small><b>বছরে প্রায় 5–6%</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>পড়াশোনার খরচ</small><b>বছরে 8–10%</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>চিকিৎসার খরচ</small><b>বছরে 10–14%</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>6%-এ দাম দ্বিগুণ</small><b>প্রায় 12 বছরে</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>সেভিংস অ্যাকাউন্টের সুদ</small><b>2.5–3% (মূল্যবৃদ্ধির চেয়ে কম)</b></div></div>
-                        <div class="col-6 col-md-4"><div class="ng-kpi h-100"><small>লক্ষ্য</small><b>মূল্যবৃদ্ধির চেয়ে 3–4% বেশি রিটার্ন</b></div></div>
-                    </div>
-
-                    <h2>কয়েকটা উদাহরণ, 6% মূল্যবৃদ্ধিতে</h2>
+                    <p>মূল্যবৃদ্ধি প্রতি বছর 6% থাকলে, আজ ₹1,000-এ যে বাজার হয়, 10 বছর পরে তার জন্য লাগবে প্রায় ₹1,791। এটাই মূল্যবৃদ্ধি — টাকার জোর প্রতি বছর একটু করে কমে যায়। আপনার সঞ্চয় যদি মূল্যবৃদ্ধির চেয়ে ধীরে বাড়ে, তাহলে কাগজে টাকা বাড়লেও আসলে তার কেনার ক্ষমতা কমছে।</p>
+                    <div class="ng-formula">ভবিষ্যতের খরচ = আজকের খরচ × (1 + মূল্যবৃদ্ধি)<sup>বছর</sup> &nbsp;·&nbsp; আজকের টাকায় মূল্য = টাকা ÷ (1 + মূল্যবৃদ্ধি)<sup>বছর</sup></div>
+                    <h2>আজকের ₹1 লাখ খরচের জন্য তখন কত লাগবে</h2>
                     <div class="table-responsive"><table class="table table-bordered">
-                        <thead><tr><th>আজ</th><th class="text-end">কত বছর পরে</th><th class="text-end">তখন কত লাগবে</th></tr></thead><tbody><tr><td>সংসার খরচ মাসে ₹50,000</td><td class="text-end">20 বছর</td><td class="text-end"><b>মাসে ₹1,60,357</b></td></tr><tr><td>₹1 লাখের জিনিস</td><td class="text-end">10 বছর</td><td class="text-end">₹1,79,085</td></tr><tr><td>সন্তানের পড়াশোনা ₹10 লাখ (10% বৃদ্ধি)</td><td class="text-end">15 বছর</td><td class="text-end">₹41,77,248</td></tr></tbody></table></div>
-                    <p>উল্টো দিক থেকে দেখুন: আজকের ₹1 লাখের কেনার ক্ষমতা 10 বছর পরে থাকবে মাত্র ₹55,839-এর সমান। মানে আলমারি বা
-                        সেভিংস অ্যাকাউন্টে পড়ে থাকা টাকা আস্তে আস্তে গলে যাচ্ছে।</p>
+                        <thead><tr><th>ধরা মূল্যবৃদ্ধি</th><th class="text-end">10 বছর পরে</th><th class="text-end">20 বছর পরে</th><th class="text-end">30 বছর পরে</th></tr></thead><tbody><tr><td>4%</td><td class="text-end">₹1,48,024</td><td class="text-end">₹2,19,112</td><td class="text-end">₹3,24,340</td></tr><tr><td>5%</td><td class="text-end">₹1,62,889</td><td class="text-end">₹2,65,330</td><td class="text-end">₹4,32,194</td></tr><tr><td>6%</td><td class="text-end">₹1,79,085</td><td class="text-end">₹3,20,714</td><td class="text-end">₹5,74,349</td></tr><tr><td>7%</td><td class="text-end">₹1,96,715</td><td class="text-end">₹3,86,968</td><td class="text-end">₹7,61,226</td></tr><tr><td>8%</td><td class="text-end">₹2,15,892</td><td class="text-end">₹4,66,096</td><td class="text-end">₹10,06,266</td></tr></tbody></table></div>
+                    <p class="small text-muted">মিলিয়ে নিন: ক্যালকুলেটর ₹1 লাখ, 6% আর 10 বছরে খোলে আর দেখায় ₹1,79,085। 6%-এ দাম মোটামুটি 12 বছরে দ্বিগুণ হয় (72-এর নিয়ম)।</p>
+                    <h2>আজকের ₹1 লাখ-এর তখন কেনার ক্ষমতা</h2>
+                    <p>নগদে রাখা (বা কোনো আয় ছাড়া) ₹1 লাখ, প্রতি বছর একই <b>ধরে নেওয়া</b> মূল্যবৃদ্ধিতে — উপরের ক্যালকুলেটরের সূত্রই।</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>ধরা মূল্যবৃদ্ধি</th><th class="text-end">10 বছর</th><th class="text-end">20 বছর</th><th class="text-end">30 বছর</th></tr></thead><tbody><tr><td>4%</td><td class="text-end">₹67,556</td><td class="text-end">₹45,639</td><td class="text-end">₹30,832</td></tr><tr><td>5%</td><td class="text-end">₹61,391</td><td class="text-end">₹37,689</td><td class="text-end">₹23,138</td></tr><tr><td>6%</td><td class="text-end">₹55,839</td><td class="text-end">₹31,180</td><td class="text-end">₹17,411</td></tr><tr><td>7%</td><td class="text-end">₹50,835</td><td class="text-end">₹25,842</td><td class="text-end">₹13,137</td></tr><tr><td>8%</td><td class="text-end">₹46,319</td><td class="text-end">₹21,455</td><td class="text-end">₹9,938</td></tr></tbody></table></div>
+                    <p class="small text-muted">প্রতি বছর টাকাকে (1 + মূল্যবৃদ্ধি) দিয়ে ভাগ করুন। টাকা থেকে প্রতি বছর মূল্যবৃদ্ধির শতাংশ বাদ দিলে মূল্য দরকারের চেয়ে কম আসে। আসল মূল্যবৃদ্ধি প্রতি বছর একই থাকে না; এই হারগুলো পরিকল্পনার আন্দাজ, পূর্বাভাস নয়।</p>
+                    <h2>কয়েকটা উদাহরণ</h2>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>আজ</th><th class="text-end">কত বছর পরে</th><th class="text-end">তখন কত লাগবে</th></tr></thead><tbody><tr><td>সংসার খরচ মাসে ₹50,000 (6%)</td><td class="text-end">20 বছর</td><td class="text-end"><b>মাসে ₹1,60,357</b></td></tr><tr><td>₹1 লাখের জিনিস (6%)</td><td class="text-end">10 বছর</td><td class="text-end">₹1,79,085</td></tr><tr><td>পড়াশোনার খরচ ₹10 লাখ (6%)</td><td class="text-end">15 বছর</td><td class="text-end">₹23,96,558</td></tr><tr><td>পড়াশোনার খরচ ₹10 লাখ (8%)</td><td class="text-end">15 বছর</td><td class="text-end">₹31,72,169</td></tr></tbody></table></div>
                     <div class="card border-0 shadow-sm my-4" style="border-left:4px solid var(--bs-primary) !important">
-                        <div class="card-body"><p class="fw-semibold mb-1">অবসরের পরিকল্পনায় এটাই সবচেয়ে বড় ভুল</p><div class="mb-0">লোকে আজকের খরচ দিয়ে অবসরের হিসেব করেন। আজ মাসে ₹50,000 লাগলে আর অবসর 20 বছর দূরে হলে, প্রথম মাসেই লাগবে প্রায় ₹1.6 লাখ। NPS বা SIP ক্যালকুলেটরে লক্ষ্য বসানোর সময় এই অঙ্কটা ব্যবহার করুন।</div></div>
+                        <div class="card-body"><p class="fw-semibold mb-1">অবসরের পরিকল্পনায় এটাই সবচেয়ে বড় ভুল</p><div class="mb-0">লোকে আজকের খরচ দিয়ে অবসরের হিসেব করেন। আজ মাসে ₹50,000 লাগলে আর অবসর 20 বছর দূরে হলে, 6% মূল্যবৃদ্ধিতে প্রথম মাসেই লাগবে প্রায় ₹1.60 লাখ। লক্ষ্য ভবিষ্যতের টাকায় ধরুন — <a href="/bn/retirement-calculator">অবসর ক্যালকুলেটর</a> আর <a href="/bn/goal-sip-calculator">গোল SIP ক্যালকুলেটর</a> এটা নিজেই করে।</div></div>
                     </div>
-
-                    <h2>মূল্যবৃদ্ধিকে হারাবেন কীভাবে?</h2>
+                    <h2>আপনার জমা মূল্যবৃদ্ধির থেকে এগিয়ে কি না?</h2>
+                    <p>আসল রিটার্ন হল মূল্যবৃদ্ধির পরে যা থাকে: (1 + সুদের হার) ÷ (1 + মূল্যবৃদ্ধি) − 1। 6% মূল্যবৃদ্ধি <b>ধরে নিয়ে</b>:</p>
+                    <div class="table-responsive"><table class="table table-bordered">
+                        <thead><tr><th>উদাহরণের সুদের হার</th><th class="text-end">করের আগে আসল রিটার্ন</th><th class="text-end">30% কর দিলে আসল রিটার্ন</th></tr></thead><tbody><tr><td>3.0%</td><td class="text-end">-2.83%</td><td class="text-end">-3.68%</td></tr><tr><td>6.5%</td><td class="text-end">0.47%</td><td class="text-end">-1.37%</td></tr><tr><td>7.0%</td><td class="text-end">0.94%</td><td class="text-end">-1.04%</td></tr><tr><td>7.5%</td><td class="text-end">1.42%</td><td class="text-end">-0.71%</td></tr><tr><td>8.0%</td><td class="text-end">1.89%</td><td class="text-end">-0.38%</td></tr></tbody></table></div>
+                    <p class="small text-muted">সেভিংস অ্যাকাউন্ট, FD আর RD-র সুদে আপনার স্ল্যাব হারে কর লাগে, তাই করের পরে সামান্য আসল রিটার্নও লোকসানে বদলে যেতে পারে। হারগুলো শুধু উদাহরণ, কোনো ব্যাংকের এখনকার হার নয়। দেখুন <a href="/bn/fixed-deposit-fd-calculator">FD ক্যালকুলেটর</a> আর <a href="/bn/compound-interest-calculator">চক্রবৃদ্ধি সুদ ক্যালকুলেটর</a>।</p>
+                    <h2>কোনো লক্ষ্যের জন্য এই ক্যালকুলেটর কীভাবে ব্যবহার করবেন</h2>
+                    <p>আজ ₹10 লাখের কোর্স 15 বছর পরে 6% মূল্যবৃদ্ধিতে হবে প্রায় ₹23,96,558, আর 8%-এ ₹31,72,169। আগে লক্ষ্য ভবিষ্যতের টাকায় ঠিক করুন, তারপর মাসের সঞ্চয় বের করুন।</p>
                     <ul>
-                        <li><b>দূরের লক্ষ্য (7+ বছর):</b> ইকুইটি মিউচুয়াল ফান্ডে SIP — ইতিহাস বলছে মূল্যবৃদ্ধির চেয়ে 4–6% বেশি।</li>
-                        <li><b>নিরাপদ অংশ:</b> PPF (7.1% করমুক্ত), সুকন্যা (8.2%) মূল্যবৃদ্ধির চেয়ে এগিয়ে থাকে।</li>
-                        <li><b>সেভিংস অ্যাকাউন্টে শুধু যতটুকু দরকার:</b> বাকি জরুরি তহবিল লিকুইড ফান্ড বা সুইপ FD-তে।</li>
-                        <li><b>প্রতি বছর বিনিয়োগ বাড়ান:</b> মাইনে বাড়লে SIP-ও 10% বাড়ান।</li>
+                        <li>ভারতে সরকারি মূল্যবৃদ্ধি মাপা হয় ভোক্তা মূল্য সূচক (CPI) দিয়ে, যা পরিসংখ্যান ও কর্মসূচি রূপায়ণ মন্ত্রকের জাতীয় পরিসংখ্যান দফতর (NSO) প্রতি মাসে প্রকাশ করে। হার বাছার আগে সাম্প্রতিক CPI দেখে নিন।</li>
+                        <li>যে খরচ সাধারণত দ্রুত বাড়ে — যেমন পড়াশোনা আর চিকিৎসা — তার জন্য সাধারণ মূল্যবৃদ্ধির চেয়ে বেশি হার চেষ্টা করুন।</li>
+                        <li>ক্যালকুলেটর প্রতি বছরের জন্য একই হার ধরে। আসল দাম প্রতি বছর আর প্রতিটা জিনিসে আলাদা বাড়ে, তাই দু-তিনটে হারে ফল দেখুন।</li>
                     </ul>
+                    <p class="small text-muted">এই পাতার নিয়ম, কর আর উদাহরণ ভারতের (ভারতীয় ব্যাংক, RBI আর আয়কর আইন অনুযায়ী)।</p>
                     <h2>এই ক্যালকুলেটরগুলোও কাজে লাগবে</h2>
                     <div class="d-flex flex-wrap gap-2"><a class="ng-chip" href="/bn/systematic-investment-plan-sip-return-calculator">SIP ক্যালকুলেটর</a><a class="ng-chip" href="/bn/national-pension-system-nps-calculator">NPS ক্যালকুলেটর</a><a class="ng-chip" href="/bn/ppf-calculator">PPF ক্যালকুলেটর</a><a class="ng-chip" href="/bn/lumpsum-calculator-online">লামসাম ক্যালকুলেটর</a><a class="ng-chip" href="/bn/swp-calculator-online">SWP ক্যালকুলেটর</a><a class="ng-chip" href="/bn/compound-interest-calculator">চক্রবৃদ্ধি সুদ ক্যালকুলেটর</a><a class="ng-chip" href="/bn/money-hub">ফ্যামিলি মানি হাব</a></div>
 
                     <h2 id="faq">সাধারণ প্রশ্নোত্তর</h2>
                     <h3>6% মূল্যবৃদ্ধিতে 20 বছর পরে ₹50,000 খরচ কত হবে?</h3>
-                    <p>মাসে প্রায় ₹1.6 লাখ। সূত্র: ভবিষ্যতের খরচ = আজকের খরচ × (1 + মূল্যবৃদ্ধি)^বছর = 50,000 × 1.06^20।</p>
+                    <p>মাসে প্রায় ₹1,60,357। সূত্র: ভবিষ্যতের খরচ = আজকের খরচ × (1 + মূল্যবৃদ্ধি)^বছর = 50,000 × 1.06^20।</p>
+                    <h3>6% মূল্যবৃদ্ধিতে 10 বছর পরে ₹1 লাখের মূল্য কত থাকবে?</h3>
+                    <p>আজকের টাকায় প্রায় ₹55,839 (1,00,000 ÷ 1.06^10)। মানে আজ ₹1 লাখে যা কেনা যায়, 10 বছর পরে তার জন্য লাগবে প্রায় ₹1,79,085।</p>
+                    <h3>আজকের টাকায় মূল্য কীভাবে বের করে?</h3>
+                    <p>টাকাকে প্রতি বছরের জন্য একবার (1 + মূল্যবৃদ্ধির হার) দিয়ে ভাগ করুন: টাকা ÷ (1 + i)^বছর। টাকা থেকে প্রতি বছর মূল্যবৃদ্ধির শতাংশ বাদ দিলে মূল্য অনেক কম আসে।</p>
                     <h3>ভারতে মূল্যবৃদ্ধি কত ধরব?</h3>
-                    <p>লম্বা পরিকল্পনায় 6% ধরা নিরাপদ। পড়াশোনার জন্য 8–10% আর চিকিৎসার জন্য 10% বা বেশি ধরুন, কারণ এই খরচ সাধারণ মূল্যবৃদ্ধির চেয়ে দ্রুত বাড়ে।</p>
-                    <h3>টাকার আসল মূল্য (purchasing power) কীভাবে বার করব?</h3>
-                    <p>আজকের টাকা ÷ (1 + মূল্যবৃদ্ধি)^বছর। 6%-এ 10 বছর পরে আজকের ₹1 লাখের জোর থাকবে ₹1 লাখ ÷ 1.79 = প্রায় ₹55,839।</p>
+                    <p>সরকারি হিসেব থেকে সাম্প্রতিক CPI মূল্যবৃদ্ধি দেখুন আর একটু বাড়তি ধরুন। পড়াশোনা আর চিকিৎসার মতো খরচে বেশি হার ধরুন, কারণ এগুলো প্রায়ই সাধারণ দামের চেয়ে দ্রুত বাড়ে। দু-তিনটে হার চেষ্টা করে পরিসর দেখুন।</p>
                     <h3>আসল (real) রিটার্ন কাকে বলে?</h3>
-                    <p>রিটার্ন থেকে মূল্যবৃদ্ধি বাদ দিলে যা থাকে, সেটাই আসল আয়। FD 7% আর মূল্যবৃদ্ধি 6% হলে আসল রিটার্ন মাত্র ~1% — আর করের পরে হয়তো শূন্য।</p>
+                    <p>মূল্যবৃদ্ধির পরের রিটার্ন: (1 + রিটার্ন) ÷ (1 + মূল্যবৃদ্ধি) − 1। উদাহরণে 7%-এর FD আর 6% মূল্যবৃদ্ধিতে আসল রিটার্ন বছরে প্রায় 0.94% (করের আগে), আর 30% করের পরে -1.04%।</p>
                     <h3>মূল্যবৃদ্ধি থেকে সঞ্চয় বাঁচাব কীভাবে?</h3>
-                    <p>দূরের লক্ষ্যে ইকুইটি SIP, নিরাপদ অংশে PPF/সুকন্যা, আর সেভিংস অ্যাকাউন্টে শুধু 1–2 মাসের খরচ রাখুন।</p>
+                    <p>প্রতিটা লক্ষ্য ভবিষ্যতের টাকায় ঠিক করুন, প্রতিটা জমার করের পরের আসল রিটার্ন দেখুন, আর সেভিংস অ্যাকাউন্টে শুধু ততটুকু রাখুন যতটা তাড়াতাড়ি দরকার। দূরের লক্ষ্যে কোথায় রাখবেন, তা নিজের ঝুঁকি আর সময় বুঝে ঠিক করুন।</p>
                     <p class="small text-muted mt-5">সতর্কতা: এখানে দেখানো ফল পরিকল্পনার জন্য আনুমানিক হিসাব। সুদের হার ও প্রকল্পের নিয়ম বদলায়; কোনো সিদ্ধান্ত নেওয়ার আগে পোস্ট অফিস, ব্যাংক বা যোগ্য পরামর্শদাতার কাছ থেকে মিলিয়ে নিন।</p>
                 </div>
             </div>
