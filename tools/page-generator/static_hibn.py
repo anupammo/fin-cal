@@ -275,25 +275,10 @@ def hero(lang, doc):
     </header>'''
 
 
-NETWORK = [('https://wheelguru.in', 'https://wheelguru.in/wheelguru-logo-130x130.webp', 'Wheelguru'),
-           ('https://sundarban-tour.com', 'https://sundarban-tour.com/ms-icon-150x150.png', 'Sundarban Tour'),
-           ('https://anupammo.github.io/zodiac/', 'https://anupammo.github.io/zodiac/apple-icon-152x152.png', 'Zodiac')]
-
-
 def network(lang):
-    """"More from Nivesguru" strip, as on the English home page (was the right-hand header card)."""
-    card = ('                <div class="col-md-3 col-6"><div class="card h-100 p-3"><a href="{0}"{3} class="stretched-link d-flex align-items-center gap-2">'
-            '<img src="{1}" width="44" height="44" loading="lazy" decoding="async" alt=""><span class="fw-semibold">{2}</span></a></div></div>\n')
-    cols = card.format(f'/{lang}/bank-balance-check', '/res/icon/bank-balance-check.webp', HOME[lang]['bal'], '')
-    cols += ''.join(card.format(u, img, t, ' rel="sponsored noopener"') for u, img, t in NETWORK)
-    return f'''    <section class="ng-network py-2">
-        <div class="container">
-            <h2 class="h5">{HERO[lang]['net_h']}</h2>
-            <div class="row g-3">
-{cols}            </div>
-        </div>
-    </section>
-'''
+    """"More from Nivesguru" strip: the product list lives in network_strip.py (shared with English)."""
+    import network_strip
+    return network_strip.network(lang)
 
 
 # ================================================================ ABOUT

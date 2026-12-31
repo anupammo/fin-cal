@@ -41,4 +41,5 @@ python3 xirr_hibn.py
 python3 interest_hibn.py >/dev/null
 python3 tax_apply.py
 python3 dedupe_pipeline.py
+python3 network_strip.py  # home-page "More from Nivesguru" product cards
 python3 plain_body_copy.py  # last: older steps still emit lead fs-6 body copy
