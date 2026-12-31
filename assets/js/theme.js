@@ -261,6 +261,8 @@
             var l = alts[i].getAttribute('hreflang').slice(0, 2);
             if (names[l] && !map[l]) map[l] = alts[i].href;
         }
+        // Pages with no translations of their own (the 404 page) offer the three homepages
+        if (!alts.length && holder.hasAttribute('data-ng-home-langs')) map = { en: '/', hi: '/hi/', bn: '/bn/' };
         var langs = ['en', 'hi', 'bn'].filter(function (l) { return map[l]; });
         if (langs.length < 2) return;
         var cur = (root.getAttribute('lang') || 'en').slice(0, 2);
