@@ -15,6 +15,7 @@ NG_DATE=2026-12-22 python3 p_sgbred.py en && NG_DATE=2026-12-31 python3 p_sgbred
 NG_DATE=2027-01-01 python3 p_elss.py  # ELSS calculator (en/hi/bn)
 NG_DATE=2027-01-01 python3 p_pord_hibn.py  # Post Office RD calculator (hi/bn); rate from the English page
 NG_DATE=2027-01-01 python3 p_legal_hibn.py  # privacy policy and terms (hi/bn)
+python3 schemes_validate.py && NG_DATE=2027-01-01 python3 p_schemes.py  # government schemes: guides, hub, finder (en/hi/bn) from schemes_data/
 NG_DATE=2026-12-25 python3 p_wishes.py && NG_DATE=2026-12-25 python3 p_editorial.py && NG_DATE=2026-12-25 python3 wire_wishes.py >/dev/null
 NG_DATE=2026-12-26 python3 p_bankhub.py
 NG_DATE=2026-12-31 python3 build.py p_xirr_hi p_xirr_bn >/dev/null
@@ -38,6 +39,7 @@ python3 inject_links_13.py
 python3 inject_links_14.py  # ELSS calculator in menus, home pages and related lines
 python3 inject_links_9.py
 python3 inject_links_80d.py  # Section 80D calculator in menus, footer and related lines
+python3 schemes_wire.py  # government schemes in menus, home cards, calculator pages, sitemaps, url-map, llms.txt
 python3 seo_snippets.py
 python3 retire_banks.py
 python3 loan_deep.py >/dev/null

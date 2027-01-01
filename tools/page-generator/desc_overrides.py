@@ -165,6 +165,20 @@ BN = {
 }
 BN.update({f'{b}-{k}-calculator': t.format(b=n) for b, n in BN_BANKS.items() for k, t in BN_BANK_T.items()})
 
+# Government schemes hub and scheme finder (p_schemes.py uses the same text; scheme guides use each JSON file's summary)
+EN.update({
+ 'government-schemes': "Government of India schemes explained: what each gives, who can apply, how to apply on the official site and the documents needed. Search and filter.",
+ 'scheme-finder': "Find government schemes to look at from a few optional questions: age, state, work, gender and income. Runs in your browser; nothing is stored or sent.",
+})
+HI.update({
+ 'government-schemes': "भारत सरकार की योजनाएँ आसान भाषा में: हर योजना में क्या मिलता है, कौन आवेदन कर सकता है, आधिकारिक साइट पर आवेदन कैसे करें और कौन-से दस्तावेज़ लगेंगे।",
+ 'scheme-finder': "कुछ वैकल्पिक सवालों से देखें कौन-सी सरकारी योजनाएँ आपके काम की हैं: उम्र, राज्य, काम, लिंग और आमदनी। सब ब्राउज़र में चलता है, कुछ सेव या भेजा नहीं जाता।",
+})
+BN.update({
+ 'government-schemes': "ভারত সরকারের প্রকল্প সহজ ভাষায়: প্রতিটা প্রকল্পে কী মেলে, কারা আবেদন করতে পারেন, সরকারি সাইটে কীভাবে আবেদন করবেন আর কোন নথি লাগবে।",
+ 'scheme-finder': "কয়েকটা ঐচ্ছিক প্রশ্নে দেখুন কোন সরকারি প্রকল্প আপনার কাজে লাগতে পারে: বয়স, রাজ্য, কাজ, লিঙ্গ আর আয়। সবই ব্রাউজারে চলে, কিছু সেভ বা পাঠানো হয় না।",
+})
+
 # path (without .html) -> description, rates filled in
 D = {k: v.format(**RATES) for k, v in EN.items()}
 D.update({f'hi/{k}': v.format(**RATES) for k, v in HI.items()})

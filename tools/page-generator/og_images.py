@@ -38,6 +38,7 @@ CAT = {  # key: (icon, tile gradient, eyebrow colour on the light background)
     'salary':     ('salary',     ('#d97706', '#78350f'), '#b45309'),
     'retirement': ('retirement', ('#0d9488', '#134e4a'), '#0f766e'),
     'insurance':  ('insurance',  ('#4f46e5', '#312e81'), '#4338ca'),
+    'schemes':    ('bank',       ('#047857', '#064e3b'), '#047857'),   # government schemes: the pillared-building icon
     'hub':        ('hub',        ('#ff9933', '#c2410c'), '#ffc27a'),
     'info':       ('info',       ('#ff9933', '#c2410c'), '#ffc27a'),
     'home':       ('home',       ('#ff9933', '#c2410c'), '#ffc27a'),
@@ -53,6 +54,7 @@ EYEBROW = {
     'salary':     ('Salary & work calculator', 'सैलरी और नौकरी कैलकुलेटर', 'বেতন ও চাকরি ক্যালকুলেটর'),
     'retirement': ('Retirement & pension calculator', 'रिटायरमेंट और पेंशन कैलकुलेटर', 'অবসর ও পেনশন ক্যালকুলেটর'),
     'insurance':  ('Government insurance scheme', 'सरकारी बीमा योजना', 'সরকারি বিমা প্রকল্প'),
+    'schemes':    ('Government scheme guide', 'सरकारी योजना गाइड', 'সরকারি প্রকল্প গাইড'),
     'hub':        ('Free calculator guide', 'मुफ़्त कैलकुलेटर गाइड', 'বিনামূল্যে ক্যালকুলেটর গাইড'),
     'info':       ('Nivesguru', 'Nivesguru', 'Nivesguru'),
     'home':       ('Free money calculators for India', 'भारत के लिए मुफ़्त मनी कैलकुलेटर', 'ভারতের জন্য বিনামূল্যে মানি ক্যালকুলেটর'),
@@ -61,6 +63,7 @@ EYEBROW = {
 CHIPS = {
     'calc':  (('Free', 'No sign-up', 'Private'), ('मुफ़्त', 'बिना साइन-अप', 'डेटा निजी'), ('বিনামূল্যে', 'সাইন-আপ নেই', 'তথ্য গোপন')),
     'brand': (('Free', 'English · हिंदी · বাংলা'), ('मुफ़्त', 'English · हिंदी · বাংলা'), ('বিনামূল্যে', 'English · हिंदी · বাংলা')),
+    'scheme': (('Free', 'Official sources', 'No sign-up'), ('मुफ़्त', 'आधिकारिक स्रोत', 'बिना साइन-अप'), ('বিনামূল্যে', 'সরকারি সূত্র', 'সাইন-আপ নেই')),
     'wish':  (('Free card maker', 'Add your name'), ('मुफ़्त कार्ड मेकर', 'अपना नाम जोड़ें'), ('ফ্রি কার্ড মেকার', 'নিজের নাম যোগ করুন')),
 }
 ALT_SUFFIX = ' — Nivesguru'
@@ -74,6 +77,8 @@ def category(slug):
         return 'home'
     if s.endswith('-wishes') or s == 'wishes':
         return 'wishes'
+    if s.endswith('-scheme-guide') or s in ('government-schemes', 'scheme-finder'):
+        return 'schemes'
     if s in INFO:
         return 'info'
     if s.endswith('-calculators') or s == 'money-hub':
@@ -388,7 +393,7 @@ def build_spec(p):
         icon, grad, eyec = CAT[cat]
         brand = cat in ('home', 'hub', 'info')
         spec.update(variant='brand' if brand else 'light', icon=icon, tileGrad=list(grad), eyebrowColor=eyec,
-                    chips=list(CHIPS['brand' if brand else 'calc'][li]), maxTitle=80 if cat != 'home' else 72,
+                    chips=list(CHIPS['brand' if brand else 'scheme' if cat == 'schemes' else 'calc'][li]), maxTitle=80 if cat != 'home' else 72,
                     minTitle=44)
     return spec
 

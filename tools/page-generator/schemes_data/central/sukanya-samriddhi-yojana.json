@@ -1,0 +1,178 @@
+{
+  "slug": "sukanya-samriddhi-yojana",
+  "level": "central",
+  "state": null,
+  "name_en": "Sukanya Samriddhi Yojana (SSY)",
+  "name_hi": "सुकन्या समृद्धि योजना (SSY)",
+  "name_bn": "সুকন্যা সমৃদ্ধি যোজনা (SSY)",
+  "ministry": "Government of India, Ministry of Finance",
+  "ministry_hi": "भारत सरकार, वित्त मंत्रालय",
+  "ministry_bn": "ভারত সরকার, অর্থ মন্ত্রক",
+  "category": "savings",
+  "audience": ["girls", "families"],
+  "summary": "Sukanya Samriddhi Yojana: a government savings account for a girl below 10. Deposit ₹250 to ₹1.5 lakh a year for 15 years; it matures at 21 years, interest tax-free.",
+  "summary_hi": "सुकन्या समृद्धि योजना: 10 साल से छोटी बेटी के लिए सरकारी बचत खाता। 15 साल तक साल में ₹250 से ₹1.5 लाख जमा करें; खाता 21 साल में पूरा होता है, ब्याज टैक्स-फ़्री।",
+  "summary_bn": "সুকন্যা সমৃদ্ধি যোজনা: 10 বছরের কম বয়সী মেয়ের জন্য সরকারি সঞ্চয় অ্যাকাউন্ট। 15 বছর বছরে ₹250 থেকে ₹1.5 লাখ জমা দিন; ম্যাচিওরিটি 21 বছরে, সুদ করমুক্ত।",
+  "benefits": [
+    "A savings account in the girl's name that earns interest at a rate the Government sets every quarter (see the current rate on the SSY calculator).",
+    "Deposit at least ₹250 and at most ₹1,50,000 in a financial year, in multiples of ₹50, for 15 years from opening. The account matures 21 years after it is opened and keeps earning interest in the last 6 years.",
+    "Deposits count for Section 80C in the old tax regime (within the ₹1.5 lakh limit). Interest and the maturity amount are tax-free in both regimes.",
+    "Once she turns 18 or passes Class 10, up to 50% of the balance at the end of the previous financial year can be withdrawn for her education. After 18 the account can be closed for her marriage, from one month before to three months after the wedding."
+  ],
+  "benefits_hi": [
+    "बेटी के नाम पर बचत खाता, जिस पर सरकार हर तिमाही ब्याज दर तय करती है (मौजूदा दर SSY कैलकुलेटर पर देखें)।",
+    "एक वित्त वर्ष में कम से कम ₹250 और ज़्यादा से ज़्यादा ₹1,50,000, ₹50 के गुणक में, खाता खुलने से 15 साल तक जमा करें। खाता खुलने के 21 साल बाद पूरा होता है, और आख़िरी 6 साल भी ब्याज जुड़ता रहता है।",
+    "पुरानी टैक्स व्यवस्था में जमा रक़म धारा 80C में गिनी जाती है (₹1.5 लाख की सीमा में)। ब्याज और मैच्योरिटी की रक़म दोनों व्यवस्थाओं में टैक्स-फ़्री है।",
+    "बेटी 18 की हो जाए या 10वीं पास कर ले, तो पढ़ाई के लिए पिछले वित्त वर्ष के अंत के बैलेंस का 50% तक निकाल सकते हैं। 18 के बाद शादी के लिए, शादी से एक महीने पहले से तीन महीने बाद तक, खाता बंद कर सकते हैं।"
+  ],
+  "benefits_bn": [
+    "মেয়ের নামে সঞ্চয় অ্যাকাউন্ট, যার সুদের হার সরকার প্রতি ত্রৈমাসিকে ঠিক করে (বর্তমান হার SSY ক্যালকুলেটরে দেখুন)।",
+    "এক আর্থিক বছরে অন্তত ₹250 আর সর্বোচ্চ ₹1,50,000, ₹50-এর গুণিতকে, অ্যাকাউন্ট খোলার পর 15 বছর জমা দিন। অ্যাকাউন্ট খোলার 21 বছর পরে ম্যাচিওর হয়, আর শেষের 6 বছরেও সুদ যোগ হতে থাকে।",
+    "পুরনো কর ব্যবস্থায় জমা টাকা ধারা 80C-তে ধরা হয় (₹1.5 লাখের সীমায়)। সুদ আর ম্যাচিওরিটির টাকা দুই ব্যবস্থাতেই করমুক্ত।",
+    "মেয়ের 18 বছর হলে বা মাধ্যমিক পাস করলে পড়াশোনার জন্য আগের আর্থিক বছরের শেষের ব্যালান্সের 50% পর্যন্ত তোলা যায়। 18-র পরে বিয়ের জন্য, বিয়ের এক মাস আগে থেকে তিন মাস পর পর্যন্ত, অ্যাকাউন্ট বন্ধ করা যায়।"
+  ],
+  "eligibility": [
+    "A parent or legal guardian can open it for a girl below 10.",
+    "One account per girl, and at most two per family (a third is allowed for twins or triplets).",
+    "The girl runs the account herself once she is 18."
+  ],
+  "eligibility_hi": [
+    "माता-पिता या क़ानूनी अभिभावक 10 साल से छोटी बेटी के लिए खाता खोल सकते हैं।",
+    "एक बेटी का एक खाता, और एक परिवार में ज़्यादा से ज़्यादा दो (जुड़वाँ या तीन बच्चे एक साथ हों तो तीसरा भी)।",
+    "18 की होने पर बेटी ख़ुद खाता चलाती है।"
+  ],
+  "eligibility_bn": [
+    "বাবা-মা বা আইনি অভিভাবক 10 বছরের কম বয়সী মেয়ের জন্য অ্যাকাউন্ট খুলতে পারেন।",
+    "একটা মেয়ের একটাই অ্যাকাউন্ট, আর এক পরিবারে সর্বোচ্চ দুটো (যমজ বা একসঙ্গে তিন সন্তান হলে তৃতীয়টাও)।",
+    "18 বছর হলে মেয়ে নিজেই অ্যাকাউন্ট চালায়।"
+  ],
+  "exclusions": [
+    "A girl who is already 10 or older.",
+    "A second account for the same girl, or a third account in the family except for twins or triplets.",
+    "The money is locked in: apart from the education withdrawal and closure for marriage described above, it is paid 21 years after opening."
+  ],
+  "exclusions_hi": [
+    "जो बेटी 10 साल या उससे बड़ी हो चुकी है।",
+    "उसी बेटी का दूसरा खाता, या जुड़वाँ/तीन बच्चों के सिवा परिवार में तीसरा खाता।",
+    "पैसा लंबे समय के लिए बँधा रहता है: ऊपर बताई पढ़ाई वाली निकासी और शादी पर खाता बंद करने के सिवा, रक़म खाता खुलने के 21 साल बाद मिलती है।"
+  ],
+  "exclusions_bn": [
+    "যে মেয়ের বয়স ইতিমধ্যে 10 বা তার বেশি।",
+    "একই মেয়ের দ্বিতীয় অ্যাকাউন্ট, বা যমজ/তিন সন্তান ছাড়া পরিবারে তৃতীয় অ্যাকাউন্ট।",
+    "টাকা দীর্ঘ দিন আটকে থাকে: ওপরে বলা পড়াশোনার জন্য তোলা আর বিয়েতে অ্যাকাউন্ট বন্ধ ছাড়া, টাকা মেলে অ্যাকাউন্ট খোলার 21 বছর পরে।"
+  ],
+  "how_to_apply": {
+    "online": [],
+    "offline": [
+      "Go to a post office or an authorised bank that offers SSY accounts.",
+      "Fill in the SSY account opening form with the girl's and the guardian's details.",
+      "Submit the documents below and make the first deposit (at least ₹250). Later deposits can be made by cash, cheque or online transfer."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [],
+    "offline": [
+      "किसी पोस्ट ऑफ़िस या SSY खाता खोलने वाले अधिकृत बैंक में जाएँ।",
+      "SSY खाता खोलने का फ़ॉर्म बेटी और अभिभावक की जानकारी के साथ भरें।",
+      "नीचे दिए दस्तावेज़ जमा करें और पहली जमा (कम से कम ₹250) करें। बाद की किस्तें नकद, चेक या ऑनलाइन ट्रांसफ़र से भर सकते हैं।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [],
+    "offline": [
+      "কোনো পোস্ট অফিস বা SSY অ্যাকাউন্ট খোলে এমন অনুমোদিত ব্যাংকে যান।",
+      "মেয়ে আর অভিভাবকের তথ্য দিয়ে SSY অ্যাকাউন্ট খোলার ফর্ম ভরুন।",
+      "নিচের নথিগুলো জমা দিয়ে প্রথম জমা (অন্তত ₹250) দিন। পরের জমা নগদ, চেক বা অনলাইন ট্রান্সফারে দেওয়া যায়।"
+    ]
+  },
+  "documents": [
+    "The girl's birth certificate",
+    "Identity and address proof of the parent or legal guardian (for example Aadhaar and PAN)",
+    "Photographs"
+  ],
+  "documents_hi": [
+    "बेटी का जन्म प्रमाण पत्र",
+    "माता-पिता या क़ानूनी अभिभावक का पहचान और पते का प्रमाण (जैसे आधार और PAN)",
+    "फ़ोटो"
+  ],
+  "documents_bn": [
+    "মেয়ের জন্ম সার্টিফিকেট",
+    "বাবা-মা বা আইনি অভিভাবকের পরিচয় আর ঠিকানার প্রমাণ (যেমন আধার আর PAN)",
+    "ছবি"
+  ],
+  "status_check": [
+    "Deposits and interest show in the account passbook. You can also get the account statement through the official website of the bank or post office where you hold the account.",
+    "If less than ₹250 is deposited in a year, the account becomes a default account. You can revive it within the 15-year deposit period by paying ₹250 for each missed year plus ₹50 a year as a fee."
+  ],
+  "status_check_hi": [
+    "जमा और ब्याज खाते की पासबुक में दिखते हैं। जिस बैंक या पोस्ट ऑफ़िस में खाता है, उसकी आधिकारिक वेबसाइट से खाते का स्टेटमेंट भी ले सकते हैं।",
+    "किसी साल ₹250 से कम जमा हो तो खाता डिफ़ॉल्ट हो जाता है। 15 साल की जमा अवधि के अंदर हर छूटे साल के ₹250 और हर साल ₹50 शुल्क भरकर इसे फिर चालू कर सकते हैं।"
+  ],
+  "status_check_bn": [
+    "জমা আর সুদ অ্যাকাউন্টের পাসবইয়ে দেখা যায়। যে ব্যাংক বা পোস্ট অফিসে অ্যাকাউন্ট, তার সরকারি ওয়েবসাইট থেকে অ্যাকাউন্ট স্টেটমেন্টও পাওয়া যায়।",
+    "কোনো বছর ₹250-এর কম জমা হলে অ্যাকাউন্ট ডিফল্ট হয়ে যায়। 15 বছরের জমার সময়ের মধ্যে প্রতিটা বাদ পড়া বছরের ₹250 আর বছরে ₹50 ফি দিয়ে আবার চালু করা যায়।"
+  ],
+  "helpline": [
+    "The post office or bank branch where the SSY account is.",
+    "Official information: National Savings Institute (nsiindia.gov.in). A helpline number is not listed here yet (to be confirmed)."
+  ],
+  "helpline_hi": [
+    "वह पोस्ट ऑफ़िस या बैंक शाखा जहाँ SSY खाता है।",
+    "आधिकारिक जानकारी: राष्ट्रीय बचत संस्थान (nsiindia.gov.in)। हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है (पुष्टि बाक़ी)।"
+  ],
+  "helpline_bn": [
+    "যে পোস্ট অফিস বা ব্যাংক শাখায় SSY অ্যাকাউন্ট।",
+    "সরকারি তথ্য: ন্যাশনাল সেভিংস ইনস্টিটিউট (nsiindia.gov.in)। হেল্পলাইন নম্বর এখনও এখানে দেওয়া হয়নি (যাচাই বাকি)।"
+  ],
+  "official_url": "https://www.nsiindia.gov.in/",
+  "apply_url": null,
+  "finder": {
+    "age_min": 18,
+    "age_max": null,
+    "gender": "any",
+    "occupation": ["any"],
+    "residence": "any",
+    "states": ["all"]
+  },
+  "finder_note": "For parents or guardians of a girl below 10.",
+  "finder_note_hi": "10 साल से छोटी बेटी के माता-पिता या अभिभावक के लिए।",
+  "finder_note_bn": "10 বছরের কম বয়সী মেয়ের বাবা-মা বা অভিভাবকের জন্য।",
+  "related_calculators": ["sukanya-samriddhi-yojana-ssy-calculator", "ppf-calculator", "80c-tax-saving-calculator"],
+  "related_schemes": [],
+  "faqs": [
+    {"q": "How many years do I need to deposit in SSY?",
+     "a": "For 15 years from the date of opening. The account matures 21 years after it is opened."},
+    {"q": "What if I miss an SSY deposit?",
+     "a": "If you deposit less than ₹250 in a year, the account becomes a default account. You can revive it within the 15-year deposit period by paying ₹250 for each missed year plus ₹50 a year as a fee."},
+    {"q": "Does my daughter's age change the maturity amount?",
+     "a": "No. The account always runs 21 years with 15 years of deposits, so the amount depends only on what you deposit and the rate. Her age only decides when the money is ready."},
+    {"q": "Is the SSY interest taxable?",
+     "a": "No. Interest and the maturity amount are tax-free in both tax regimes. Deposits count for Section 80C only in the old regime."}
+  ],
+  "faqs_hi": [
+    {"q": "SSY में कितने साल पैसा जमा करना होता है?",
+     "a": "खाता खुलने की तारीख़ से 15 साल तक। खाता खुलने के 21 साल बाद पूरा होता है।"},
+    {"q": "SSY की किस्त छूट जाए तो क्या होगा?",
+     "a": "किसी साल ₹250 से कम जमा हो तो खाता डिफ़ॉल्ट हो जाता है। 15 साल की जमा अवधि के अंदर हर छूटे साल के ₹250 और हर साल ₹50 शुल्क भरकर फिर चालू कर सकते हैं।"},
+    {"q": "क्या बेटी की उम्र से मैच्योरिटी की रक़म बदलती है?",
+     "a": "नहीं। खाता हमेशा 21 साल चलता है और 15 साल जमा होता है, इसलिए रक़म सिर्फ़ आपकी जमा और ब्याज दर पर निर्भर है। उम्र से सिर्फ़ यह तय होता है कि पैसा कब मिलेगा।"},
+    {"q": "क्या SSY के ब्याज पर टैक्स लगता है?",
+     "a": "नहीं। ब्याज और मैच्योरिटी की रक़म दोनों टैक्स व्यवस्थाओं में टैक्स-फ़्री है। जमा पर धारा 80C की छूट सिर्फ़ पुरानी व्यवस्था में है।"}
+  ],
+  "faqs_bn": [
+    {"q": "SSY-তে কত বছর টাকা জমা দিতে হয়?",
+     "a": "অ্যাকাউন্ট খোলার দিন থেকে 15 বছর। অ্যাকাউন্ট ম্যাচিওর হয় খোলার 21 বছর পরে।"},
+    {"q": "SSY-র জমা বাদ পড়লে কী হবে?",
+     "a": "কোনো বছর ₹250-এর কম জমা হলে অ্যাকাউন্ট ডিফল্ট হয়ে যায়। 15 বছরের জমার সময়ের মধ্যে প্রতিটা বাদ পড়া বছরের ₹250 আর বছরে ₹50 ফি দিয়ে আবার চালু করা যায়।"},
+    {"q": "মেয়ের বয়সে কি ম্যাচিওরিটির টাকা বদলায়?",
+     "a": "না। অ্যাকাউন্ট সবসময় 21 বছর চলে আর 15 বছর জমা হয়, তাই টাকার অঙ্ক শুধু আপনার জমা আর সুদের হারের উপর। বয়সে শুধু ঠিক হয় টাকা কবে পাবেন।"},
+    {"q": "SSY-র সুদে কি কর লাগে?",
+     "a": "না। সুদ আর ম্যাচিওরিটির টাকা দুই কর ব্যবস্থাতেই করমুক্ত। জমায় ধারা 80C-র ছাড় শুধু পুরনো ব্যবস্থায়।"}
+  ],
+  "sources": [
+    {"url": "https://www.nsiindia.gov.in/", "title": "National Savings Institute, Ministry of Finance (Sukanya Samriddhi Account)", "accessed": "2026-12-13"}
+  ],
+  "last_checked": "2026-12-13",
+  "confidence": "partly verified",
+  "notes": "Phase 1 seed: every fact is copied from the site's own SSY calculator pages, whose rate line reads 'Last checked 13 December 2026 against the Ministry of Finance notification · Source: National Savings Institute'. The rate itself is left to the calculator page, which is updated every quarter. Rules (deposit limits, withdrawals, default) not yet re-checked against the notified rules."
+}

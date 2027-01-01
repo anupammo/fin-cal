@@ -1,0 +1,187 @@
+{
+  "slug": "pm-jeevan-jyoti-bima-yojana",
+  "level": "central",
+  "state": null,
+  "name_en": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+  "name_hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना (PMJJBY)",
+  "name_bn": "প্রধানমন্ত্রী জীবন জ্যোতি বিমা যোজনা (PMJJBY)",
+  "ministry": "Government of India",
+  "ministry_hi": "भारत सरकार",
+  "ministry_bn": "ভারত সরকার",
+  "category": "social security",
+  "audience": ["all"],
+  "summary": "PMJJBY: ₹2 lakh life cover for death from any cause for ₹436 a year. Join at 18 to 50 with a bank or post office savings account and stay covered until 55.",
+  "summary_hi": "PMJJBY: साल के ₹436 में किसी भी कारण से मृत्यु पर ₹2 लाख का जीवन बीमा। बैंक या पोस्ट ऑफ़िस के बचत खाते से 18 से 50 साल में जुड़ें, 55 तक कवर रहेगा।",
+  "summary_bn": "PMJJBY: বছরে ₹436-এ যে কোনো কারণে মৃত্যুতে ₹2 লাখের জীবন বিমা। ব্যাংক বা পোস্ট অফিসের সেভিংস অ্যাকাউন্ট থেকে 18 থেকে 50 বছরে যোগ দিন, কভার থাকবে 55 পর্যন্ত।",
+  "benefits": [
+    "₹2 lakh to your nominee if you die from any cause while the cover is active.",
+    "Premium: ₹436 a year, auto-debited on or before 31 May for the cover year 1 June to 31 May. If you join later in the year the first-year premium is lower: ₹342 (September–November), ₹228 (December–February) or ₹114 (March–May).",
+    "No medical examination is needed to join.",
+    "The premium can count for Section 80C in the old tax regime, within the ₹1.5 lakh limit."
+  ],
+  "benefits_hi": [
+    "कवर चालू रहते किसी भी कारण से मृत्यु होने पर नॉमिनी को ₹2 लाख।",
+    "प्रीमियम: साल में ₹436, जो 1 जून से 31 मई के बीमा वर्ष के लिए 31 मई तक खाते से अपने-आप कटता है। साल के बीच में जुड़ें तो पहले साल का प्रीमियम कम है: ₹342 (सितंबर–नवंबर), ₹228 (दिसंबर–फ़रवरी) या ₹114 (मार्च–मई)।",
+    "जुड़ने के लिए कोई मेडिकल जाँच नहीं होती।",
+    "पुरानी टैक्स व्यवस्था में प्रीमियम धारा 80C की ₹1.5 लाख की सीमा में गिना जा सकता है।"
+  ],
+  "benefits_bn": [
+    "কভার চালু থাকাকালীন যে কোনো কারণে মৃত্যু হলে নমিনি পান ₹2 লাখ।",
+    "প্রিমিয়াম: বছরে ₹436, 1 জুন থেকে 31 মে বিমা বছরের জন্য 31 মে-র মধ্যে অ্যাকাউন্ট থেকে নিজে থেকে কাটে। বছরের মাঝখানে যোগ দিলে প্রথম বছরের প্রিমিয়াম কম: ₹342 (সেপ্টেম্বর–নভেম্বর), ₹228 (ডিসেম্বর–ফেব্রুয়ারি) বা ₹114 (মার্চ–মে)।",
+    "যোগ দিতে কোনো মেডিক্যাল পরীক্ষা লাগে না।",
+    "পুরনো কর ব্যবস্থায় প্রিমিয়াম 80C-র ₹1.5 লাখের সীমায় ধরা যায়।"
+  ],
+  "eligibility": [
+    "Anyone aged 18 to 50. If you join before 50 you can renew every year until 55.",
+    "You need a savings account at a bank or a post office and must agree to the yearly auto-debit.",
+    "Other life insurance you hold does not stop you from joining."
+  ],
+  "eligibility_hi": [
+    "18 से 50 साल का कोई भी व्यक्ति। 50 से पहले जुड़ें तो 55 तक हर साल रिन्यू कर सकते हैं।",
+    "बैंक या पोस्ट ऑफ़िस में बचत खाता होना चाहिए और हर साल ऑटो-डेबिट की सहमति देनी होती है।",
+    "आपके पास कोई और जीवन बीमा हो, तब भी जुड़ सकते हैं।"
+  ],
+  "eligibility_bn": [
+    "18 থেকে 50 বছর বয়সী যে কেউ। 50-এর আগে যোগ দিলে 55 পর্যন্ত প্রতি বছর রিনিউ করা যায়।",
+    "ব্যাংক বা পোস্ট অফিসে সেভিংস অ্যাকাউন্ট লাগবে, আর প্রতি বছর অটো-ডেবিটে সম্মতি দিতে হবে।",
+    "অন্য জীবন বিমা থাকলেও যোগ দেওয়া যায়।"
+  ],
+  "exclusions": [
+    "People younger than 18 or older than 50 cannot join; the cover ends at 55.",
+    "One policy per person: extra policies through other accounts are cancelled and their premium refunded.",
+    "No claim is paid for a death (other than by accident) within 30 days of joining or rejoining.",
+    "There is no maturity, surrender or disability benefit."
+  ],
+  "exclusions_hi": [
+    "18 से कम या 50 से ज़्यादा उम्र के लोग नहीं जुड़ सकते; कवर 55 पर ख़त्म होता है।",
+    "एक व्यक्ति की एक ही पॉलिसी: दूसरे खातों से ली गई ज़्यादा पॉलिसी रद्द होती है और उसका प्रीमियम लौटा दिया जाता है।",
+    "जुड़ने या दोबारा जुड़ने के 30 दिन के अंदर (दुर्घटना के सिवा) मृत्यु पर क्लेम नहीं मिलता।",
+    "कोई मैच्योरिटी, सरेंडर या विकलांगता लाभ नहीं है।"
+  ],
+  "exclusions_bn": [
+    "18 বছরের কম বা 50 বছরের বেশি বয়সীরা যোগ দিতে পারেন না; কভার শেষ হয় 55-এ।",
+    "একজনের একটাই পলিসি: অন্য অ্যাকাউন্ট থেকে নেওয়া বাড়তি পলিসি বাতিল হয় আর তার প্রিমিয়াম ফেরত দেওয়া হয়।",
+    "যোগ দেওয়ার বা আবার যোগ দেওয়ার 30 দিনের মধ্যে (দুর্ঘটনা ছাড়া) মৃত্যুতে দাবি মেলে না।",
+    "কোনো ম্যাচিওরিটি, সারেন্ডার বা অক্ষমতার সুবিধা নেই।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Join in your own bank's net banking or mobile app using the PMJJBY option.",
+      "Name a nominee and agree to the yearly auto-debit."
+    ],
+    "offline": [
+      "At the bank branch or post office where you have your savings account, fill in the one-page PMJJBY form.",
+      "Give the nominee's name and sign the auto-debit consent. Tell your family that you have this cover."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "अपने बैंक की नेट बैंकिंग या मोबाइल ऐप में PMJJBY विकल्प से जुड़ें।",
+      "नॉमिनी का नाम दें और हर साल ऑटो-डेबिट की सहमति दें।"
+    ],
+    "offline": [
+      "जिस बैंक शाखा या पोस्ट ऑफ़िस में आपका बचत खाता है, वहाँ PMJJBY का एक पन्ने का फ़ॉर्म भरें।",
+      "नॉमिनी का नाम दें और ऑटो-डेबिट की सहमति पर दस्तख़त करें। घरवालों को बता दें कि आपके पास यह बीमा है।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "নিজের ব্যাংকের নেট ব্যাংকিং বা মোবাইল অ্যাপে PMJJBY অপশন থেকে যোগ দিন।",
+      "নমিনির নাম দিন আর প্রতি বছর অটো-ডেবিটে সম্মতি দিন।"
+    ],
+    "offline": [
+      "যে ব্যাংক শাখা বা পোস্ট অফিসে আপনার সেভিংস অ্যাকাউন্ট, সেখানে PMJJBY-র এক পাতার ফর্ম ভরুন।",
+      "নমিনির নাম দিন আর অটো-ডেবিটের সম্মতিতে সই করুন। বাড়ির লোককে জানিয়ে রাখুন যে এই বিমা আছে।"
+    ]
+  },
+  "documents": [
+    "Savings account at a bank or post office",
+    "Nominee's details",
+    "For a claim (by the nominee): the claim form, the death certificate and the discharge receipt"
+  ],
+  "documents_hi": [
+    "बैंक या पोस्ट ऑफ़िस में बचत खाता",
+    "नॉमिनी की जानकारी",
+    "क्लेम के लिए (नॉमिनी): क्लेम फ़ॉर्म, मृत्यु प्रमाण पत्र और डिस्चार्ज रसीद"
+  ],
+  "documents_bn": [
+    "ব্যাংক বা পোস্ট অফিসে সেভিংস অ্যাকাউন্ট",
+    "নমিনির তথ্য",
+    "দাবির জন্য (নমিনি): দাবির ফর্ম, ডেথ সার্টিফিকেট আর ডিসচার্জ রসিদ"
+  ],
+  "status_check": [
+    "Your cover is active for the year when the premium has been debited on or before 31 May; check your passbook or statement. Keep at least ₹436 in the account on that date, or the cover lapses for the year.",
+    "Claims: the nominee gives the claim form and documents to the bank or post office where the account is. The bank sends them to the insurer and informs the claimant when the ₹2 lakh is paid."
+  ],
+  "status_check_hi": [
+    "31 मई तक प्रीमियम कट गया हो तो उस साल का बीमा चालू है; पासबुक या स्टेटमेंट में देखें। उस तारीख़ पर खाते में कम से कम ₹436 रखें, नहीं तो उस साल का कवर नहीं रहेगा।",
+    "क्लेम: नॉमिनी क्लेम फ़ॉर्म और दस्तावेज़ उसी बैंक या पोस्ट ऑफ़िस में देते हैं जहाँ खाता है। बैंक इन्हें बीमा कंपनी को भेजता है और ₹2 लाख मिलने पर क्लेम करने वाले को बताता है।"
+  ],
+  "status_check_bn": [
+    "31 মে-র মধ্যে প্রিমিয়াম কেটে থাকলে সেই বছরের বিমা চালু; পাসবই বা স্টেটমেন্টে দেখে নিন। ওই তারিখে অ্যাকাউন্টে অন্তত ₹436 রাখুন, নইলে সেই বছর কভার থাকবে না।",
+    "দাবি: নমিনি দাবির ফর্ম আর নথি সেই ব্যাংক বা পোস্ট অফিসে দেন যেখানে অ্যাকাউন্ট। ব্যাংক সেগুলো বিমা কোম্পানিকে পাঠায় আর ₹2 লাখ দেওয়া হলে দাবিদারকে জানায়।"
+  ],
+  "helpline": [
+    "The bank branch or post office where your savings account is.",
+    "Official portal: Jan Suraksha (jansuraksha.gov.in). A helpline number is not listed here yet (to be confirmed)."
+  ],
+  "helpline_hi": [
+    "वह बैंक शाखा या पोस्ट ऑफ़िस जहाँ आपका बचत खाता है।",
+    "आधिकारिक पोर्टल: जन सुरक्षा (jansuraksha.gov.in)। हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है (पुष्टि बाक़ी)।"
+  ],
+  "helpline_bn": [
+    "যে ব্যাংক শাখা বা পোস্ট অফিসে আপনার সেভিংস অ্যাকাউন্ট।",
+    "সরকারি পোর্টাল: জন সুরক্ষা (jansuraksha.gov.in)। হেল্পলাইন নম্বর এখনও এখানে দেওয়া হয়নি (যাচাই বাকি)।"
+  ],
+  "official_url": "https://www.jansuraksha.gov.in/",
+  "apply_url": null,
+  "finder": {
+    "age_min": 18,
+    "age_max": 50,
+    "gender": "any",
+    "occupation": ["any"],
+    "residence": "any",
+    "states": ["all"]
+  },
+  "finder_note": "Join by 50; cover until 55; needs a savings account.",
+  "finder_note_hi": "50 तक जुड़ें; 55 तक कवर; बचत खाता ज़रूरी।",
+  "finder_note_bn": "50-এর মধ্যে যোগ দিন; কভার 55 পর্যন্ত; সেভিংস অ্যাকাউন্ট লাগবে।",
+  "related_calculators": ["pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator", "pradhan-mantri-suraksha-bima-yojana-pmsby-calculator", "80c-tax-saving-calculator"],
+  "related_schemes": ["pm-suraksha-bima-yojana", "atal-pension-yojana"],
+  "faqs": [
+    {"q": "Does PMJJBY pay anything if I live past 55?",
+     "a": "No. There is no maturity amount: nothing is paid back if the cover ends without a claim."},
+    {"q": "What if my account has no money on 31 May?",
+     "a": "The premium cannot be debited and the cover lapses for that year. Keep at least ₹436 in the account on that date."},
+    {"q": "Is there a waiting period?",
+     "a": "Yes. No claim is paid for a death other than by accident within 30 days of joining or rejoining."},
+    {"q": "Can I hold PMJJBY along with other life insurance?",
+     "a": "Yes. Other life insurance does not stop you from joining, but you can have only one PMJJBY policy."}
+  ],
+  "faqs_hi": [
+    {"q": "55 के बाद तक ज़िंदा रहें तो क्या PMJJBY कुछ लौटाती है?",
+     "a": "नहीं। कोई मैच्योरिटी रक़म नहीं है: क्लेम के बिना कवर ख़त्म हो जाए तो कुछ वापस नहीं मिलता।"},
+    {"q": "31 मई को खाते में पैसा न हो तो क्या होगा?",
+     "a": "प्रीमियम नहीं कटेगा और उस साल का कवर नहीं रहेगा। उस तारीख़ पर खाते में कम से कम ₹436 रखें।"},
+    {"q": "क्या कोई वेटिंग पीरियड है?",
+     "a": "हाँ। जुड़ने या दोबारा जुड़ने के 30 दिन के अंदर दुर्घटना के सिवा किसी और कारण से मृत्यु पर क्लेम नहीं मिलता।"},
+    {"q": "क्या दूसरे जीवन बीमा के साथ PMJJBY ले सकते हैं?",
+     "a": "हाँ। दूसरा जीवन बीमा होने से जुड़ने में रोक नहीं है, पर PMJJBY की पॉलिसी एक ही हो सकती है।"}
+  ],
+  "faqs_bn": [
+    {"q": "55-এর পরেও বেঁচে থাকলে কি PMJJBY কিছু ফেরত দেয়?",
+     "a": "না। কোনো ম্যাচিওরিটির টাকা নেই: দাবি ছাড়া কভার শেষ হলে কিছু ফেরত হয় না।"},
+    {"q": "31 মে অ্যাকাউন্টে টাকা না থাকলে কী হবে?",
+     "a": "প্রিমিয়াম কাটবে না আর সেই বছর কভার থাকবে না। ওই তারিখে অ্যাকাউন্টে অন্তত ₹436 রাখুন।"},
+    {"q": "কোনো অপেক্ষার সময় আছে কি?",
+     "a": "হ্যাঁ। যোগ দেওয়ার বা আবার যোগ দেওয়ার 30 দিনের মধ্যে দুর্ঘটনা ছাড়া অন্য কারণে মৃত্যুতে দাবি মেলে না।"},
+    {"q": "অন্য জীবন বিমার সঙ্গে কি PMJJBY নেওয়া যায়?",
+     "a": "হ্যাঁ। অন্য জীবন বিমা থাকলেও যোগ দেওয়া যায়, তবে PMJJBY পলিসি একটাই হতে পারে।"}
+  ],
+  "sources": [
+    {"url": "https://www.jansuraksha.gov.in/", "title": "Jan Suraksha portal, Government of India (PMJJBY)", "accessed": "2026-12-31"}
+  ],
+  "last_checked": "2026-12-31",
+  "confidence": "partly verified",
+  "notes": "Phase 1 seed: every fact is copied from the site's own PMJJBY calculator pages (en/hi/bn, modified 31 Dec 2026), which point to jansuraksha.gov.in for the claim process. Re-check against jansuraksha.gov.in before marking verified."
+}
