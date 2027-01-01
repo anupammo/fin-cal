@@ -309,8 +309,9 @@
     document.addEventListener('click', function (e) {
         var a = e.target.closest('a[href]'); if (!a) return;
         var h = a.getAttribute('href'); if (!h || h.charAt(0) !== '/' || /-wishes$|\/wishes$|^\/res\//.test(h)) return;
-        var box = a.closest('.wp-money, .wp-tools, .wp-inline, .wp-next, .ng-season');
-        track('wish_to_calculator', { occasion: C.slug, link_url: h, placement: box ? box.className.split(' ')[0].replace('wp-', '') : 'other' });
+        var box = a.closest('.wp-occtip, .wp-money, .wp-tools, .wp-inline, .wp-next, .ng-season'), p = { occasion: C.slug, link_url: h, placement: box ? box.className.split(' ')[0].replace('wp-', '') : 'other' };
+        if (box && box.dataset.tip) p.tip = box.dataset.tip; // occasion money tip: which tip (gold, child, harvest…) was clicked
+        track('wish_to_calculator', p);
     });
     var origin = null, RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     if ($('wcBack')) $('wcBack').addEventListener('click', function () {

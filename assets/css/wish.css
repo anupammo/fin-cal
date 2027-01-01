@@ -42,6 +42,18 @@
 .wp-next b { width: 100%; color: var(--ng-heading); }
 .wp-next a { font-weight: 650; text-decoration: none; min-height: 32px; display: inline-flex; align-items: center; }
 @media (prefers-reduced-motion: reduce) { .wp-tools a { transition: none; } .wp-tools a:hover { transform: none; } }
+/* Occasion money tip, right after the card maker (tools/page-generator/wish_tips.py): one line + 1-2 calculator links */
+.wp-occtip { position: relative; margin: 1.5rem 0 0; padding: 1rem 1.15rem 1.05rem 1.35rem; border-radius: var(--ng-radius); background: var(--ng-surface); border: 1px solid var(--ng-border); box-shadow: var(--ng-shadow-sm); }
+.wp-occtip::before { content: ""; position: absolute; left: 0; top: 1rem; bottom: 1rem; width: 4px; border-radius: 0 4px 4px 0; background: var(--wp-accent, var(--ng-saffron)); opacity: .85; }
+.wp-occtip-t { margin: 0 0 .75rem; color: var(--ng-text); font-size: 1rem; line-height: 1.55; max-width: 46rem; }
+.wp-occtip-k { display: block; font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #a35200; margin-bottom: .2rem; }
+:lang(hi) .wp-occtip-k, :lang(bn) .wp-occtip-k { font-size: .85rem; letter-spacing: 0; text-transform: none; }
+[data-bs-theme="dark"] .wp-occtip-k { color: var(--ng-saffron); }
+.wp-occtip-l { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; }
+.ng-content .wp-occtip-l a, .wp-occtip-l a { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; padding: .45rem 1rem; border-radius: 999px; background: var(--ng-primary-soft); border: 1px solid transparent; color: var(--ng-primary); font-weight: 650; font-size: .92rem; line-height: 1.3; text-decoration: none !important; transition: border-color .2s; }
+.wp-occtip-l a:hover { border-color: var(--ng-primary); }
+[data-bs-theme="dark"] .wp-occtip-l a { color: #6cb6ff; }
+@media (prefers-reduced-motion: reduce) { .wp-occtip-l a { transition: none; } }
 .wp-fs { border: 0; border-top: 1px solid var(--ng-border); margin: 0; padding: 1.1rem 0 1.25rem; min-width: 0; }
 .wp-fs legend { float: none; display: flex; align-items: center; font-size: 1rem; font-weight: 700; color: var(--ng-heading); margin-bottom: .75rem; }
 .wp-fs-last { padding-bottom: 0; }
