@@ -1,0 +1,225 @@
+{
+  "slug": "pm-surya-ghar-muft-bijli-yojana",
+  "level": "central",
+  "state": null,
+  "name_en": "PM Surya Ghar: Muft Bijli Yojana",
+  "name_hi": "पीएम सूर्य घर: मुफ़्त बिजली योजना",
+  "name_bn": "পিএম সূর্য ঘর: মুফত বিজলি যোজনা",
+  "ministry": "Government of India, Ministry of New and Renewable Energy",
+  "ministry_hi": "भारत सरकार, नवीन और नवीकरणीय ऊर्जा मंत्रालय",
+  "ministry_bn": "ভারত সরকার, নতুন ও পুনর্নবীকরণযোগ্য শক্তি মন্ত্রক",
+  "category": "energy",
+  "audience": [
+    "families"
+  ],
+  "summary": "PM Surya Ghar: a subsidy for rooftop solar on your home: ₹30,000 for 1 kW, ₹60,000 for 2 kW and ₹78,000 for 3 kW or more (benchmark prices).",
+  "summary_hi": "पीएम सूर्य घर: घर की छत पर सोलर लगाने के लिए सब्सिडी: 1 kW पर ₹30,000, 2 kW पर ₹60,000 और 3 kW या ज़्यादा पर ₹78,000 (बेंचमार्क क़ीमतों पर)।",
+  "summary_bn": "পিএম সূর্য ঘর: বাড়ির ছাদে সোলার বসাতে ভর্তুকি: 1 kW-তে ₹30,000, 2 kW-তে ₹60,000 আর 3 kW বা বেশিতে ₹78,000 (বেঞ্চমার্ক দামে)।",
+  "benefits": [
+    "A central subsidy of 60% of the solar unit cost for systems up to 2 kW, and 40% of the extra cost for capacity between 2 and 3 kW. The subsidy is capped at 3 kW.",
+    "At benchmark prices (March 2024): ₹30,000 for 1 kW, ₹60,000 for 2 kW and ₹78,000 for 3 kW or higher.",
+    "The subsidy is credited to the applicant's bank account after the plant is commissioned (within 30 days, as per the Government's release).",
+    "Collateral-free, low-interest loans for home rooftop systems up to 3 kW (the rate is linked to the RBI repo rate).",
+    "Lower electricity bills, and you can earn from surplus power sold to your electricity distribution company (DISCOM). The scheme aims to give up to 300 units of free electricity a month to 1 crore households."
+  ],
+  "benefits_hi": [
+    "2 kW तक के सिस्टम पर सोलर यूनिट की लागत का 60% और 2 से 3 kW के बीच की अतिरिक्त क्षमता की लागत का 40% केंद्रीय सब्सिडी। सब्सिडी 3 kW तक ही है।",
+    "बेंचमार्क क़ीमतों (मार्च 2024) पर: 1 kW पर ₹30,000, 2 kW पर ₹60,000 और 3 kW या उससे ज़्यादा पर ₹78,000।",
+    "प्लांट चालू होने के बाद सब्सिडी आवेदक के बैंक खाते में आती है (सरकारी विज्ञप्ति के अनुसार 30 दिन के अंदर)।",
+    "3 kW तक के घरेलू रूफ़टॉप सिस्टम के लिए बिना गारंटी (कोलैटरल) के कम ब्याज वाला लोन (ब्याज दर RBI रेपो रेट से जुड़ी है)।",
+    "बिजली का बिल कम होता है, और बची बिजली बिजली वितरण कंपनी (DISCOM) को बेचकर कमाई हो सकती है। योजना का लक्ष्य 1 करोड़ घरों को हर महीने 300 यूनिट तक मुफ़्त बिजली देना है।"
+  ],
+  "benefits_bn": [
+    "2 kW পর্যন্ত সিস্টেমে সোলার ইউনিটের খরচের 60% আর 2 থেকে 3 kW-এর মধ্যে বাড়তি ক্ষমতার খরচের 40% কেন্দ্রীয় ভর্তুকি। ভর্তুকি 3 kW পর্যন্তই।",
+    "বেঞ্চমার্ক দামে (মার্চ 2024): 1 kW-তে ₹30,000, 2 kW-তে ₹60,000 আর 3 kW বা তার বেশিতে ₹78,000।",
+    "প্ল্যান্ট চালু হওয়ার পরে ভর্তুকি আবেদনকারীর ব্যাংক অ্যাকাউন্টে আসে (সরকারি বিজ্ঞপ্তি অনুযায়ী 30 দিনের মধ্যে)।",
+    "3 kW পর্যন্ত বাড়ির রুফটপ সিস্টেমের জন্য জামানত ছাড়া কম সুদের লোন (সুদের হার RBI রেপো রেটের সঙ্গে যুক্ত)।",
+    "বিদ্যুতের বিল কমে, আর বাড়তি বিদ্যুৎ বিদ্যুৎ বণ্টন সংস্থাকে (DISCOM) বেচে আয় করা যায়। প্রকল্পের লক্ষ্য 1 কোটি পরিবারকে মাসে 300 ইউনিট পর্যন্ত বিনামূল্যে বিদ্যুৎ দেওয়া।"
+  ],
+  "eligibility": [
+    "An Indian citizen.",
+    "You own a house with a roof suitable for solar panels.",
+    "You have a valid electricity connection.",
+    "You have not taken any other subsidy for solar panels."
+  ],
+  "eligibility_hi": [
+    "भारतीय नागरिक।",
+    "आपका अपना घर हो, जिसकी छत सोलर पैनल के लायक़ हो।",
+    "घर में वैध बिजली कनेक्शन हो।",
+    "सोलर पैनल के लिए पहले कोई और सब्सिडी न ली हो।"
+  ],
+  "eligibility_bn": [
+    "ভারতীয় নাগরিক।",
+    "নিজের বাড়ি থাকতে হবে, যার ছাদ সোলার প্যানেলের উপযুক্ত।",
+    "বৈধ বিদ্যুৎ সংযোগ থাকতে হবে।",
+    "সোলার প্যানেলের জন্য আগে অন্য কোনো ভর্তুকি নেওয়া চলবে না।"
+  ],
+  "exclusions": [
+    "Households that have already taken another solar subsidy.",
+    "There is no extra subsidy for capacity above 3 kW."
+  ],
+  "exclusions_hi": [
+    "जिन घरों ने पहले कोई और सोलर सब्सिडी ली है।",
+    "3 kW से ज़्यादा क्षमता पर कोई अतिरिक्त सब्सिडी नहीं।"
+  ],
+  "exclusions_bn": [
+    "যে পরিবার আগে অন্য কোনো সোলার ভর্তুকি নিয়েছে।",
+    "3 kW-এর বেশি ক্ষমতায় কোনো বাড়তি ভর্তুকি নেই।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Register on pmsuryaghar.gov.in: choose your State and electricity distribution company (DISCOM), and enter your consumer number, mobile number and email.",
+      "Log in and apply for rooftop solar. After the feasibility approval, get the plant installed by a registered vendor.",
+      "Submit the plant details and apply for a net meter. After the DISCOM inspects it, a commissioning certificate is generated.",
+      "Enter your bank account details and upload a cancelled cheque on the portal to receive the subsidy."
+    ],
+    "offline": [
+      "For help, contact your DISCOM office."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "pmsuryaghar.gov.in पर रजिस्टर करें: अपना राज्य और बिजली वितरण कंपनी (DISCOM) चुनें, और उपभोक्ता नंबर, मोबाइल नंबर और ईमेल डालें।",
+      "लॉग-इन करके रूफ़टॉप सोलर के लिए आवेदन करें। मंज़ूरी (फ़िज़िबिलिटी) मिलने के बाद किसी रजिस्टर्ड वेंडर से प्लांट लगवाएँ।",
+      "प्लांट की जानकारी जमा करें और नेट मीटर के लिए आवेदन करें। DISCOM की जाँच के बाद कमीशनिंग सर्टिफ़िकेट बनता है।",
+      "सब्सिडी पाने के लिए पोर्टल पर बैंक खाते की जानकारी और कैंसल किया हुआ चेक जमा करें।"
+    ],
+    "offline": [
+      "मदद के लिए अपने DISCOM ऑफ़िस से संपर्क करें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "pmsuryaghar.gov.in-এ রেজিস্টার করুন: আপনার রাজ্য আর বিদ্যুৎ বণ্টন সংস্থা (DISCOM) বেছে নিন, আর গ্রাহক নম্বর, মোবাইল নম্বর ও ইমেল দিন।",
+      "লগ-ইন করে রুফটপ সোলারের জন্য আবেদন করুন। সম্ভাব্যতার অনুমোদন পাওয়ার পরে কোনো নথিভুক্ত ভেন্ডারকে দিয়ে প্ল্যান্ট বসান।",
+      "প্ল্যান্টের তথ্য জমা দিন আর নেট মিটারের জন্য আবেদন করুন। DISCOM পরিদর্শনের পরে কমিশনিং সার্টিফিকেট তৈরি হয়।",
+      "ভর্তুকি পেতে পোর্টালে ব্যাংক অ্যাকাউন্টের তথ্য আর বাতিল করা চেক জমা দিন।"
+    ],
+    "offline": [
+      "সাহায্যের জন্য আপনার DISCOM অফিসে যোগাযোগ করুন।"
+    ]
+  },
+  "documents": [
+    "Electricity consumer number (from your latest bill)",
+    "Mobile number and email",
+    "Bank account details and a cancelled cheque"
+  ],
+  "documents_hi": [
+    "बिजली उपभोक्ता नंबर (ताज़ा बिल से)",
+    "मोबाइल नंबर और ईमेल",
+    "बैंक खाते की जानकारी और कैंसल किया हुआ चेक"
+  ],
+  "documents_bn": [
+    "বিদ্যুৎ গ্রাহক নম্বর (সাম্প্রতিক বিল থেকে)",
+    "মোবাইল নম্বর আর ইমেল",
+    "ব্যাংক অ্যাকাউন্টের তথ্য আর বাতিল করা চেক"
+  ],
+  "status_check": [
+    "Log in on pmsuryaghar.gov.in to track your application and subsidy."
+  ],
+  "status_check_hi": [
+    "आवेदन और सब्सिडी की स्थिति देखने के लिए pmsuryaghar.gov.in पर लॉग-इन करें।"
+  ],
+  "status_check_bn": [
+    "আবেদন আর ভর্তুকির অবস্থা দেখতে pmsuryaghar.gov.in-এ লগ-ইন করুন।"
+  ],
+  "helpline": [
+    "Your DISCOM (electricity distribution company) office.",
+    "A national helpline number is not listed here yet (to be confirmed)."
+  ],
+  "helpline_hi": [
+    "आपका DISCOM (बिजली वितरण कंपनी) ऑफ़िस।",
+    "राष्ट्रीय हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है (पुष्टि बाक़ी)।"
+  ],
+  "helpline_bn": [
+    "আপনার DISCOM (বিদ্যুৎ বণ্টন সংস্থা) অফিস।",
+    "জাতীয় হেল্পলাইন নম্বর এখনও এখানে দেওয়া নেই (যাচাই বাকি)।"
+  ],
+  "official_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010757&reg=3&lang=1",
+  "apply_url": "https://pmsuryaghar.gov.in",
+  "finder": {
+    "age_min": null,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "You must own a house with a suitable roof and an electricity connection.",
+  "finder_note_hi": "अपना घर, सोलर लायक़ छत और बिजली कनेक्शन होना ज़रूरी है।",
+  "finder_note_bn": "নিজের বাড়ি, উপযুক্ত ছাদ আর বিদ্যুৎ সংযোগ থাকা দরকার।",
+  "related_calculators": [],
+  "related_schemes": [
+    "pm-awas-yojana-urban-2",
+    "pm-awas-yojana-gramin",
+    "pm-ujjwala-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "How much subsidy is given?",
+      "a": "₹30,000 for 1 kW, ₹60,000 for 2 kW and ₹78,000 for 3 kW or more, at benchmark prices (March 2024)."
+    },
+    {
+      "q": "Who can apply?",
+      "a": "An Indian citizen who owns a house with a suitable roof, has a valid electricity connection and has not taken any other solar subsidy."
+    },
+    {
+      "q": "Is there extra subsidy above 3 kW?",
+      "a": "No. The subsidy is capped at 3 kW."
+    },
+    {
+      "q": "Where do I apply?",
+      "a": "Only on the official portal, pmsuryaghar.gov.in."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "कितनी सब्सिडी मिलती है?",
+      "a": "बेंचमार्क क़ीमतों (मार्च 2024) पर 1 kW पर ₹30,000, 2 kW पर ₹60,000 और 3 kW या ज़्यादा पर ₹78,000।"
+    },
+    {
+      "q": "कौन आवेदन कर सकता है?",
+      "a": "भारतीय नागरिक, जिसका अपना घर और सोलर लायक़ छत हो, वैध बिजली कनेक्शन हो और जिसने पहले कोई और सोलर सब्सिडी न ली हो।"
+    },
+    {
+      "q": "क्या 3 kW से ज़्यादा पर अतिरिक्त सब्सिडी है?",
+      "a": "नहीं। सब्सिडी 3 kW तक ही मिलती है।"
+    },
+    {
+      "q": "आवेदन कहाँ करें?",
+      "a": "सिर्फ़ आधिकारिक पोर्टल pmsuryaghar.gov.in पर।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "কত ভর্তুকি দেওয়া হয়?",
+      "a": "বেঞ্চমার্ক দামে (মার্চ 2024) 1 kW-তে ₹30,000, 2 kW-তে ₹60,000 আর 3 kW বা বেশিতে ₹78,000।"
+    },
+    {
+      "q": "কে আবেদন করতে পারেন?",
+      "a": "ভারতীয় নাগরিক, যাঁর নিজের বাড়ি ও উপযুক্ত ছাদ আছে, বৈধ বিদ্যুৎ সংযোগ আছে আর আগে অন্য কোনো সোলার ভর্তুকি নেননি।"
+    },
+    {
+      "q": "3 kW-এর বেশিতে কি বাড়তি ভর্তুকি আছে?",
+      "a": "না। ভর্তুকি 3 kW পর্যন্তই।"
+    },
+    {
+      "q": "কোথায় আবেদন করব?",
+      "a": "শুধু সরকারি পোর্টাল pmsuryaghar.gov.in-এ।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010757&reg=3&lang=1",
+      "title": "PIB (1 Mar 2024): PM Surya Ghar Muft Bijlee Yojana — how to apply and get subsidy",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Confirmed (PIB 1 Mar 2024): Cabinet approval 29 Feb 2024, outlay Rs 75,021 crore, 1 crore households, 300 free units aim, 60%/40% CFA structure capped at 3 kW, Rs 30k/60k/78k, 4 eligibility conditions, 6-step process, subsidy within 30 days, collateral-free loans (then ~7%, repo + 0.5% — rate not stored). NOT CONFIRMED: indicative sizing by units consumed; DCR-module and relocated-system exclusions; higher CFA for special-category States; RWA/GHS CFA; helpline 15555; target year FY 2026-27. pmsuryaghar.gov.in returned 403 from origin — apply_url kept but not opened; mnre.gov.in not opened (official_url moved to PIB). Figures are from Mar 2024; benchmark-based amounts may be revised — recheck on the portal. SITE CONVERSION (group B, 2027-01-01): apply_url kept as https://pmsuryaghar.gov.in: it was not opened (403 from origin), but the PIB release read on 2027-01-01 names it as the portal for the application steps. Check it opens before publishing; set to null if not. Finder age left open (no age rule in the verified eligibility)."
+}

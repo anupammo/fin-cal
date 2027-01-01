@@ -192,7 +192,7 @@ def check(d, existing):
         E('finder.income_max must be rupees a year (whole number) or null')
     # related pages
     for s in d.get('related_calculators') or []:
-        have = [lang for lang in C.LANGS if os.path.exists(os.path.join(C.REPO, C.rel(lang, s) + '.html'))]
+        have = [lang for lang in C.LANGS if os.path.exists(os.path.join(C.REPO, C.rel(lang, C.calc(lang, s)) + '.html'))]
         if 'en' not in have:
             E(f'related calculator {s!r} does not exist')
         elif len(have) < 3:

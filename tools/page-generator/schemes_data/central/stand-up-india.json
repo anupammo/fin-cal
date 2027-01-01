@@ -1,0 +1,207 @@
+{
+  "slug": "stand-up-india",
+  "level": "central",
+  "state": null,
+  "name_en": "Stand-Up India Scheme",
+  "name_hi": "स्टैंड-अप इंडिया योजना",
+  "name_bn": "স্ট্যান্ড-আপ ইন্ডিয়া প্রকল্প",
+  "ministry": "Government of India, Ministry of Finance (Department of Financial Services), with SIDBI",
+  "ministry_hi": "भारत सरकार, वित्त मंत्रालय (वित्तीय सेवा विभाग), SIDBI के साथ",
+  "ministry_bn": "ভারত সরকার, অর্থ মন্ত্রক (আর্থিক পরিষেবা বিভাগ), SIDBI-র সঙ্গে",
+  "category": "employment and business",
+  "audience": [
+    "women"
+  ],
+  "summary": "Stand-Up India: bank loans above ₹10 lakh up to ₹1 crore for women, SC and ST entrepreneurs starting a new enterprise. Continued till 31 March 2031.",
+  "summary_hi": "स्टैंड-अप इंडिया: नया उद्यम शुरू करने वाली महिलाओं और SC, ST उद्यमियों को ₹10 लाख से ज़्यादा, ₹1 करोड़ तक का बैंक लोन। 31 मार्च 2031 तक जारी।",
+  "summary_bn": "স্ট্যান্ড-আপ ইন্ডিয়া: নতুন উদ্যোগ শুরু করা মহিলা এবং SC, ST উদ্যোক্তাদের ₹10 লাখের বেশি থেকে ₹1 কোটি পর্যন্ত ব্যাংক লোন। 31 মার্চ 2031 পর্যন্ত চালু।",
+  "benefits": [
+    "A composite loan (term loan + working capital) or a term loan above ₹10 lakh and up to ₹1 crore, covering up to 85% of the project cost.",
+    "Credit guarantee cover of 85% of the loan amount, with a standard guarantee fee of 0.50%.",
+    "On 11 November 2026 the Cabinet continued the scheme for 5 years, up to 31 March 2031, with a ₹4,111 crore credit guarantee corpus, aiming to reach at least 2.5 lakh more entrepreneurs."
+  ],
+  "benefits_hi": [
+    "₹10 लाख से ज़्यादा और ₹1 करोड़ तक का कंपोज़िट लोन (टर्म लोन + वर्किंग कैपिटल) या टर्म लोन, जो परियोजना की लागत का 85% तक हो सकता है।",
+    "लोन की रक़म के 85% पर क्रेडिट गारंटी कवर, सामान्य गारंटी फ़ीस 0.50%।",
+    "11 नवंबर 2026 को केंद्रीय मंत्रिमंडल ने योजना को 5 साल के लिए, 31 मार्च 2031 तक, ₹4,111 करोड़ के क्रेडिट गारंटी कोष के साथ आगे बढ़ाया; लक्ष्य कम से कम 2.5 लाख और उद्यमियों तक पहुँचना है।"
+  ],
+  "benefits_bn": [
+    "₹10 লাখের বেশি থেকে ₹1 কোটি পর্যন্ত কম্পোজিট লোন (টার্ম লোন + ওয়ার্কিং ক্যাপিটাল) বা টার্ম লোন, প্রকল্পের খরচের 85% পর্যন্ত।",
+    "লোনের অঙ্কের 85%-এ ক্রেডিট গ্যারান্টি কভার, সাধারণ গ্যারান্টি ফি 0.50%।",
+    "11 নভেম্বর 2026 কেন্দ্রীয় মন্ত্রিসভা প্রকল্পটি 5 বছরের জন্য, 31 মার্চ 2031 পর্যন্ত, ₹4,111 কোটির ক্রেডিট গ্যারান্টি তহবিল সহ চালু রেখেছে; লক্ষ্য অন্তত আরও 2.5 লাখ উদ্যোক্তার কাছে পৌঁছনো।"
+  ],
+  "eligibility": [
+    "A woman, Scheduled Caste or Scheduled Tribe entrepreneur.",
+    "Setting up a new (greenfield) enterprise.",
+    "In manufacturing, services, trading or agri-allied activities."
+  ],
+  "eligibility_hi": [
+    "महिला, अनुसूचित जाति (SC) या अनुसूचित जनजाति (ST) की उद्यमी।",
+    "नया (ग्रीनफ़ील्ड) उद्यम शुरू कर रहे हों।",
+    "विनिर्माण, सेवा, व्यापार या खेती से जुड़े कामों में।"
+  ],
+  "eligibility_bn": [
+    "মহিলা, তফসিলি জাতি (SC) বা তফসিলি উপজাতি (ST) উদ্যোক্তা।",
+    "নতুন (গ্রিনফিল্ড) উদ্যোগ শুরু করছেন।",
+    "উৎপাদন, পরিষেবা, ব্যবসা বা কৃষি-সংশ্লিষ্ট কাজে।"
+  ],
+  "exclusions": [
+    "Existing (brownfield) enterprises."
+  ],
+  "exclusions_hi": [
+    "पहले से चल रहे (ब्राउनफ़ील्ड) उद्यम।"
+  ],
+  "exclusions_bn": [
+    "আগে থেকে চালু (ব্রাউনফিল্ড) উদ্যোগ।"
+  ],
+  "how_to_apply": {
+    "online": [],
+    "offline": [
+      "Apply at a branch of a scheduled commercial bank.",
+      "You can also approach the bank through the Lead District Manager of your district."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [],
+    "offline": [
+      "किसी अनुसूचित वाणिज्यिक बैंक की शाखा में आवेदन करें।",
+      "आप अपने ज़िले के लीड डिस्ट्रिक्ट मैनेजर के ज़रिए भी बैंक तक पहुँच सकते हैं।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [],
+    "offline": [
+      "কোনো তফসিলি বাণিজ্যিক ব্যাংকের শাখায় আবেদন করুন।",
+      "আপনার জেলার লিড ডিস্ট্রিক্ট ম্যানেজারের মাধ্যমেও ব্যাংকে যেতে পারেন।"
+    ]
+  },
+  "documents": [
+    "Identity and address proof",
+    "Caste certificate (for SC/ST applicants)",
+    "Project report or business plan",
+    "Registration or incorporation documents, for an enterprise that is not an individual",
+    "Proof of business premises"
+  ],
+  "documents_hi": [
+    "पहचान और पते का प्रमाण",
+    "जाति प्रमाण पत्र (SC/ST आवेदकों के लिए)",
+    "परियोजना रिपोर्ट या कारोबार की योजना",
+    "व्यक्ति के बजाय संस्था हो तो रजिस्ट्रेशन या निगमन के दस्तावेज़",
+    "कारोबार की जगह का प्रमाण"
+  ],
+  "documents_bn": [
+    "পরিচয় আর ঠিকানার প্রমাণ",
+    "জাতিগত শংসাপত্র (SC/ST আবেদনকারীদের জন্য)",
+    "প্রকল্প রিপোর্ট বা ব্যবসার পরিকল্পনা",
+    "ব্যক্তি না হয়ে প্রতিষ্ঠান হলে রেজিস্ট্রেশন বা নিগমনের নথি",
+    "ব্যবসার জায়গার প্রমাণ"
+  ],
+  "status_check": [
+    "Check with your bank branch."
+  ],
+  "status_check_hi": [
+    "अपनी बैंक शाखा से पूछें।"
+  ],
+  "status_check_bn": [
+    "আপনার ব্যাংক শাখায় জিজ্ঞেস করুন।"
+  ],
+  "helpline": [
+    "Your bank branch.",
+    "A helpline number is not listed here yet (to be confirmed)."
+  ],
+  "helpline_hi": [
+    "आपकी बैंक शाखा।",
+    "हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है (पुष्टि बाक़ी)।"
+  ],
+  "helpline_bn": [
+    "আপনার ব্যাংক শাখা।",
+    "হেল্পলাইন নম্বর এখনও এখানে দেওয়া নেই (যাচাই বাকি)।"
+  ],
+  "official_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978&reg=3&lang=1",
+  "apply_url": null,
+  "finder": {
+    "age_min": null,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "self-employed"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "Only for women, SC or ST entrepreneurs starting a new enterprise.",
+  "finder_note_hi": "सिर्फ़ नया उद्यम शुरू करने वाली महिलाओं और SC या ST उद्यमियों के लिए।",
+  "finder_note_bn": "শুধু নতুন উদ্যোগ শুরু করা মহিলা এবং SC বা ST উদ্যোক্তাদের জন্য।",
+  "related_calculators": [],
+  "related_schemes": [
+    "pm-mudra-yojana",
+    "pmegp",
+    "day-nrlm-lakhpati-didi"
+  ],
+  "faqs": [
+    {
+      "q": "How much loan can I get under Stand-Up India?",
+      "a": "Above ₹10 lakh and up to ₹1 crore, covering up to 85% of the project cost."
+    },
+    {
+      "q": "Who can apply?",
+      "a": "Women, SC and ST entrepreneurs starting a new (greenfield) enterprise in manufacturing, services, trading or agri-allied activities."
+    },
+    {
+      "q": "Is the scheme still open?",
+      "a": "Yes. The Cabinet approved its continuation on 11 November 2026 for 5 years, up to 31 March 2031."
+    },
+    {
+      "q": "Where do I apply?",
+      "a": "At a scheduled commercial bank branch, or through the Lead District Manager of your district."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "स्टैंड-अप इंडिया में कितना लोन मिल सकता है?",
+      "a": "₹10 लाख से ज़्यादा और ₹1 करोड़ तक, परियोजना की लागत का 85% तक।"
+    },
+    {
+      "q": "कौन आवेदन कर सकता है?",
+      "a": "विनिर्माण, सेवा, व्यापार या खेती से जुड़े कामों में नया (ग्रीनफ़ील्ड) उद्यम शुरू करने वाली महिलाएँ और SC, ST उद्यमी।"
+    },
+    {
+      "q": "क्या योजना अभी चालू है?",
+      "a": "हाँ। केंद्रीय मंत्रिमंडल ने 11 नवंबर 2026 को इसे 5 साल के लिए, 31 मार्च 2031 तक, जारी रखने की मंज़ूरी दी।"
+    },
+    {
+      "q": "आवेदन कहाँ करें?",
+      "a": "किसी अनुसूचित वाणिज्यिक बैंक की शाखा में, या अपने ज़िले के लीड डिस्ट्रिक्ट मैनेजर के ज़रिए।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "স্ট্যান্ড-আপ ইন্ডিয়ায় কত লোন পাওয়া যায়?",
+      "a": "₹10 লাখের বেশি থেকে ₹1 কোটি পর্যন্ত, প্রকল্পের খরচের 85% পর্যন্ত।"
+    },
+    {
+      "q": "কে আবেদন করতে পারেন?",
+      "a": "উৎপাদন, পরিষেবা, ব্যবসা বা কৃষি-সংশ্লিষ্ট কাজে নতুন (গ্রিনফিল্ড) উদ্যোগ শুরু করা মহিলা এবং SC, ST উদ্যোক্তারা।"
+    },
+    {
+      "q": "প্রকল্প কি এখনও চালু?",
+      "a": "হ্যাঁ। কেন্দ্রীয় মন্ত্রিসভা 11 নভেম্বর 2026 এটি 5 বছরের জন্য, 31 মার্চ 2031 পর্যন্ত, চালু রাখার অনুমোদন দিয়েছে।"
+    },
+    {
+      "q": "কোথায় আবেদন করব?",
+      "a": "কোনো তফসিলি বাণিজ্যিক ব্যাংকের শাখায়, বা আপনার জেলার লিড ডিস্ট্রিক্ট ম্যানেজারের মাধ্যমে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978&reg=3&lang=1",
+      "title": "PIB (11 Nov 2026): Cabinet approves continuation of Stand-Up India Scheme",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "RESOLVED: scheme lapsed after 31 Mar 2025; Cabinet approved continuation on 11 Nov 2026 for 5 years up to 31.03.2031 (PIB, read 2027-01-01). Loan range, 85% project cost, 85% guarantee, 0.50% fee, eligible borrowers and sectors are from that release. NOT CONFIRMED (revised operational guidelines not seen; standupmitra.in not reachable from this session — connection reset): 51% shareholding rule for non-individual enterprises, minimum age 18, 'not in default', margin money up to 15%, handholding support, and the Stand-Up Mitra / Jan Samarth online routes. Document list is indicative. July 2025 press reports of 'loans up to Rs 2 crore' were not reflected in the Cabinet release — do not use. SITE CONVERSION (group B, 2027-01-01): Online route removed from the page and apply_url set to null: standupmitra.in was not reachable and the Stand-Up Mitra online route is NOT CONFIRMED. Lead District Manager route kept because the verified FAQ states it. Audience [\"women\"] (no SC/ST audience key exists); finder gender any because SC/ST men are eligible. Finder occupation self-employed; age left open (age 18 NOT CONFIRMED). No related calculator set, to avoid claiming a shared EMI calculator page already given to PM MUDRA."
+}

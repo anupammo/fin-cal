@@ -1,0 +1,219 @@
+{
+  "slug": "pm-shram-yogi-maandhan",
+  "level": "central",
+  "state": null,
+  "name_en": "Pradhan Mantri Shram Yogi Maan-dhan (PM-SYM)",
+  "name_hi": "प्रधानमंत्री श्रम योगी मान-धन (PM-SYM)",
+  "name_bn": "প্রধানমন্ত্রী শ্রম যোগী মান-ধন (PM-SYM)",
+  "ministry": "Government of India, Ministry of Labour and Employment",
+  "ministry_hi": "भारत सरकार, श्रम और रोज़गार मंत्रालय",
+  "ministry_bn": "ভারত সরকার, শ্রম ও কর্মসংস্থান মন্ত্রক",
+  "category": "pension",
+  "audience": [
+    "workers"
+  ],
+  "summary": "PM-SYM: a ₹3,000 monthly pension from age 60 for unorganised workers aged 18 to 40 earning up to ₹15,000 a month. The Government matches your contribution.",
+  "summary_hi": "PM-SYM: 18 से 40 साल के असंगठित कामगारों के लिए, जिनकी कमाई महीने में ₹15,000 तक है, 60 की उम्र से हर महीने ₹3,000 पेंशन। आपकी किस्त के बराबर सरकार भी देती है।",
+  "summary_bn": "PM-SYM: মাসে ₹15,000 পর্যন্ত আয়ের 18 থেকে 40 বছর বয়সী অসংগঠিত শ্রমিকদের জন্য 60 বছর থেকে মাসে ₹3,000 পেনশন। আপনার কিস্তির সমান টাকা সরকারও দেয়।",
+  "benefits": [
+    "A pension of ₹3,000 a month after you reach age 60.",
+    "You pay 50% of the monthly contribution, and the Government of India pays an equal matching amount.",
+    "The pension fund is managed by LIC of India.",
+    "You can enrol using your e-Shram Universal Account Number (UAN)."
+  ],
+  "benefits_hi": [
+    "60 की उम्र पूरी होने के बाद हर महीने ₹3,000 पेंशन।",
+    "हर महीने की किस्त का 50% आप भरते हैं, और उतनी ही रक़म भारत सरकार मिलाती है।",
+    "पेंशन फ़ंड का प्रबंधन LIC ऑफ़ इंडिया करती है।",
+    "आप अपने ई-श्रम यूनिवर्सल अकाउंट नंबर (UAN) से जुड़ सकते हैं।"
+  ],
+  "benefits_bn": [
+    "60 বছর বয়স হওয়ার পরে প্রতি মাসে ₹3,000 পেনশন।",
+    "মাসিক কিস্তির 50% আপনি দেন, আর সমান টাকা দেয় ভারত সরকার।",
+    "পেনশন তহবিল পরিচালনা করে LIC অফ ইন্ডিয়া।",
+    "নিজের ই-শ্রম ইউনিভার্সাল অ্যাকাউন্ট নম্বর (UAN) দিয়ে যোগ দিতে পারেন।"
+  ],
+  "eligibility": [
+    "A worker in the unorganised sector.",
+    "Aged 18 to 40 when you join.",
+    "Monthly income of ₹15,000 or less."
+  ],
+  "eligibility_hi": [
+    "असंगठित क्षेत्र का कामगार।",
+    "जुड़ते समय उम्र 18 से 40 साल।",
+    "महीने की कमाई ₹15,000 या उससे कम।"
+  ],
+  "eligibility_bn": [
+    "অসংগঠিত ক্ষেত্রের শ্রমিক।",
+    "যোগ দেওয়ার সময় বয়স 18 থেকে 40 বছর।",
+    "মাসিক আয় ₹15,000 বা তার কম।"
+  ],
+  "exclusions": [
+    "Members of EPFO, ESIC or the Government-funded NPS.",
+    "Workers earning more than ₹15,000 a month, and people younger than 18 or older than 40 at joining."
+  ],
+  "exclusions_hi": [
+    "EPFO, ESIC या सरकार की ओर से फ़ंड की गई NPS के सदस्य।",
+    "जिनकी कमाई महीने में ₹15,000 से ज़्यादा है, और जुड़ते समय 18 से कम या 40 से ज़्यादा उम्र के लोग।"
+  ],
+  "exclusions_bn": [
+    "EPFO, ESIC বা সরকারি অর্থে চলা NPS-এর সদস্যরা।",
+    "যাঁদের আয় মাসে ₹15,000-এর বেশি, আর যোগ দেওয়ার সময় 18-র কম বা 40-এর বেশি বয়সীরা।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Enrol using your e-Shram UAN (register on e-Shram first if you have not)."
+    ],
+    "offline": [
+      "Go to a Common Service Centre (CSC) with your Aadhaar and savings bank account details."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "अपने ई-श्रम UAN से जुड़ें (अगर ई-श्रम पर रजिस्टर नहीं किया है तो पहले वह करें)।"
+    ],
+    "offline": [
+      "आधार और बचत बैंक खाते की जानकारी लेकर कॉमन सर्विस सेंटर (CSC) जाएँ।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "নিজের ই-শ্রম UAN দিয়ে যোগ দিন (ই-শ্রমে রেজিস্টার না করে থাকলে আগে সেটা করুন)।"
+    ],
+    "offline": [
+      "আধার আর সেভিংস ব্যাংক অ্যাকাউন্টের তথ্য নিয়ে কমন সার্ভিস সেন্টারে (CSC) যান।"
+    ]
+  },
+  "documents": [
+    "Aadhaar card",
+    "Savings bank account details",
+    "Mobile number"
+  ],
+  "documents_hi": [
+    "आधार कार्ड",
+    "बचत बैंक खाते की जानकारी",
+    "मोबाइल नंबर"
+  ],
+  "documents_bn": [
+    "আধার কার্ড",
+    "সেভিংস ব্যাংক অ্যাকাউন্টের তথ্য",
+    "মোবাইল নম্বর"
+  ],
+  "status_check": [
+    "Ask at the Common Service Centre where you enrolled."
+  ],
+  "status_check_hi": [
+    "जिस कॉमन सर्विस सेंटर पर जुड़े थे, वहाँ पूछें।"
+  ],
+  "status_check_bn": [
+    "যে কমন সার্ভিস সেন্টারে যোগ দিয়েছিলেন, সেখানে জিজ্ঞেস করুন।"
+  ],
+  "helpline": [
+    "The Common Service Centre where you enrolled.",
+    "The scheme has a call centre and a grievance system, but a helpline number is not listed here yet (to be confirmed)."
+  ],
+  "helpline_hi": [
+    "वह कॉमन सर्विस सेंटर जहाँ आप जुड़े थे।",
+    "योजना का कॉल सेंटर और शिकायत व्यवस्था है, पर हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया (पुष्टि बाकी)।"
+  ],
+  "helpline_bn": [
+    "যে কমন সার্ভিস সেন্টারে আপনি যোগ দিয়েছিলেন।",
+    "প্রকল্পের কল সেন্টার আর অভিযোগ জানানোর ব্যবস্থা আছে, তবে হেল্পলাইন নম্বর এখনও এখানে দেওয়া নেই (যাচাই বাকি)।"
+  ],
+  "official_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1909995&reg=3&lang=1",
+  "apply_url": null,
+  "finder": {
+    "age_min": 18,
+    "age_max": 40,
+    "gender": "any",
+    "occupation": [
+      "worker"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "Only if you earn ₹15,000 a month or less and are not in EPFO, ESIC or Government-funded NPS.",
+  "finder_note_hi": "सिर्फ़ तब, जब महीने की कमाई ₹15,000 या कम हो और आप EPFO, ESIC या सरकारी NPS में न हों।",
+  "finder_note_bn": "শুধু তখন, যখন মাসিক আয় ₹15,000 বা কম আর আপনি EPFO, ESIC বা সরকারি NPS-এ নেই।",
+  "related_calculators": [
+    "retirement-pension-calculators"
+  ],
+  "related_schemes": [
+    "e-shram",
+    "atal-pension-yojana",
+    "pm-kisan-maandhan",
+    "national-pension-system"
+  ],
+  "faqs": [
+    {
+      "q": "How much pension will I get under PM-SYM?",
+      "a": "₹3,000 a month after age 60."
+    },
+    {
+      "q": "How much do I have to pay?",
+      "a": "You pay half of the monthly contribution, which depends on your age when you join; the Government adds an equal amount."
+    },
+    {
+      "q": "Who cannot join?",
+      "a": "Members of EPFO, ESIC or the Government-funded NPS, and workers earning more than ₹15,000 a month."
+    },
+    {
+      "q": "Where can I enrol?",
+      "a": "At a Common Service Centre, or using your e-Shram UAN."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "PM-SYM में कितनी पेंशन मिलेगी?",
+      "a": "60 की उम्र के बाद हर महीने ₹3,000।"
+    },
+    {
+      "q": "मुझे कितना पैसा भरना होगा?",
+      "a": "हर महीने की किस्त का आधा हिस्सा आप भरते हैं, जो जुड़ने की उम्र पर निर्भर है; उतनी ही रक़म सरकार जोड़ती है।"
+    },
+    {
+      "q": "कौन नहीं जुड़ सकता?",
+      "a": "EPFO, ESIC या सरकार की ओर से फ़ंड की गई NPS के सदस्य, और जिनकी कमाई महीने में ₹15,000 से ज़्यादा है।"
+    },
+    {
+      "q": "कहाँ जुड़ सकते हैं?",
+      "a": "कॉमन सर्विस सेंटर पर, या अपने ई-श्रम UAN से।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "PM-SYM-এ কত পেনশন পাব?",
+      "a": "60 বছরের পরে প্রতি মাসে ₹3,000।"
+    },
+    {
+      "q": "আমাকে কত টাকা দিতে হবে?",
+      "a": "মাসিক কিস্তির অর্ধেক আপনি দেন, যা যোগ দেওয়ার বয়সের উপর নির্ভর করে; সমান টাকা সরকার যোগ করে।"
+    },
+    {
+      "q": "কারা যোগ দিতে পারেন না?",
+      "a": "EPFO, ESIC বা সরকারি অর্থে চলা NPS-এর সদস্যরা, আর যাঁদের আয় মাসে ₹15,000-এর বেশি।"
+    },
+    {
+      "q": "কোথায় যোগ দেওয়া যায়?",
+      "a": "কমন সার্ভিস সেন্টারে, অথবা নিজের ই-শ্রম UAN দিয়ে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1909995&reg=3&lang=1",
+      "title": "PIB (23 Mar 2023): PM-SYM scheme to provide old age pension to unorganised sector workers",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2099153&reg=3&lang=1",
+      "title": "PIB (3 Feb 2025): e-Shram One Stop Solution (PM-SYM integration)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Verified 2027-01-01 (central-verified/pm-shram-yogi-maandhan.json). Confirmed: Rs 3,000 pension at 60, age 18-40, income up to Rs 15,000/month, not EPFO/ESIC/Government-funded NPS, 50:50 contribution, LIC fund manager, enrolment via e-Shram UAN; no worker has yet reached 60 (PIB Mar 2023; PIB Feb 2025). PIB mentions a call centre and grievance system but no number was confirmed. NOT CONFIRMED (maandhan.in and labour.gov.in not reachable), kept off the page: contribution amounts Rs 55-200 (and Rs 80 at 25); spouse family pension 50%; income-tax payer exclusion; Jan Dhan / first payment in cash details; helpline 1800-267-6888; 'not before Feb 2039' wording. URLs: the verified file's official_url https://maandhan.in/scheme/pmsym and apply_url https://maandhan.in were NOT opened and maandhan.in is not on the validator's allowlist (not gov.in/nic.in), so official_url is the PIB release that was read and apply_url is null. If maandhan.in is confirmed as the Ministry's official portal, add it to OFFICIAL_HOSTS in schemes_validate.py with a comment, then restore it. The 'scheme portal' online route and status check were dropped for the same reason. Finder: income is per person per month, but the finder's income question is annual family income, so no income_max is set; the limit is in finder_note.",
+  "calculator_is_own": false
+}

@@ -1,0 +1,234 @@
+{
+  "slug": "post-office-monthly-income-scheme",
+  "level": "central",
+  "state": null,
+  "status": "active",
+  "name_en": "Post Office Monthly Income Scheme (POMIS)",
+  "name_hi": "पोस्ट ऑफ़िस मासिक आय योजना (POMIS)",
+  "name_bn": "পোস্ট অফিস মাসিক আয় প্রকল্প (POMIS)",
+  "ministry": "Government of India, Ministry of Finance (Department of Economic Affairs)",
+  "ministry_hi": "भारत सरकार, वित्त मंत्रालय (आर्थिक कार्य विभाग)",
+  "ministry_bn": "ভারত সরকার, অর্থ মন্ত্রক (আর্থিক বিষয়ক দপ্তর)",
+  "category": "savings",
+  "audience": [
+    "all",
+    "seniors"
+  ],
+  "summary": "POMIS: a Government-backed 5-year post office deposit that pays interest every month. Invest up to ₹9 lakh alone or ₹15 lakh in a joint account.",
+  "summary_hi": "POMIS: पोस्ट ऑफ़िस में 5 साल की सरकारी जमा, जिसमें हर महीने ब्याज मिलता है। अकेले ₹9 लाख तक या जॉइंट खाते में ₹15 लाख तक लगाएँ।",
+  "summary_bn": "POMIS: পোস্ট অফিসে 5 বছরের সরকারি জমা, প্রতি মাসে সুদ মেলে। একা ₹9 লাখ পর্যন্ত বা যৌথ অ্যাকাউন্টে ₹15 লাখ পর্যন্ত রাখুন।",
+  "benefits": [
+    "One deposit per account: at least ₹1,000 (in multiples of ₹1,000). At most ₹9 lakh in a single account and ₹15 lakh in a joint account, counting all your accounts together.",
+    "Interest is paid every month, straight into your Post Office Savings Account or by ECS to your bank account. The Government notifies the rate; see the current rate on the MIS calculator.",
+    "The term is 5 years. It cannot be extended after maturity.",
+    "Premature closure is allowed after 1 year: 2% of the deposit is deducted if you close within 3 years, and 1% after 3 years."
+  ],
+  "benefits_hi": [
+    "हर खाते में एक ही बार जमा: कम से कम ₹1,000 (₹1,000 के गुणक में)। आपके सभी खाते मिलाकर अकेले खाते में ज़्यादा से ज़्यादा ₹9 लाख और जॉइंट खाते में ₹15 लाख।",
+    "ब्याज हर महीने मिलता है, सीधे आपके पोस्ट ऑफ़िस बचत खाते में या ECS से बैंक खाते में। दर सरकार तय करती है; मौजूदा दर MIS कैलकुलेटर पर देखें।",
+    "अवधि 5 साल है। पूरा होने के बाद इसे बढ़ाया नहीं जा सकता।",
+    "1 साल के बाद समय से पहले बंद कर सकते हैं: 3 साल के अंदर बंद करने पर जमा का 2% कटता है, और 3 साल के बाद 1%।"
+  ],
+  "benefits_bn": [
+    "প্রতি অ্যাকাউন্টে একবারই জমা: কমপক্ষে ₹1,000 (₹1,000-এর গুণিতকে)। আপনার সব অ্যাকাউন্ট মিলিয়ে একক অ্যাকাউন্টে সর্বোচ্চ ₹9 লাখ আর যৌথ অ্যাকাউন্টে ₹15 লাখ।",
+    "সুদ মেলে প্রতি মাসে, সরাসরি আপনার পোস্ট অফিস সেভিংস অ্যাকাউন্টে বা ECS-এ ব্যাংক অ্যাকাউন্টে। হার ঠিক করে সরকার; এখনকার হার MIS ক্যালকুলেটরে দেখুন।",
+    "মেয়াদ 5 বছর। মেয়াদ শেষে বাড়ানো যায় না।",
+    "1 বছর পরে মেয়াদের আগে বন্ধ করা যায়: 3 বছরের মধ্যে বন্ধ করলে জমার 2% কাটা হয়, আর 3 বছর পরে 1%।"
+  ],
+  "eligibility": [
+    "A resident Indian citizen: one adult alone, or a joint account of up to 3 adults.",
+    "A guardian on behalf of a minor or a person of unsound mind; a minor aged 10 or above can hold one in their own name."
+  ],
+  "eligibility_hi": [
+    "भारत में रहने वाला भारतीय नागरिक: एक वयस्क अकेले, या ज़्यादा से ज़्यादा 3 वयस्कों का जॉइंट खाता।",
+    "नाबालिग या मानसिक रूप से अस्वस्थ व्यक्ति की ओर से अभिभावक; 10 साल या उससे बड़ा नाबालिग अपने नाम पर भी खोल सकता है।"
+  ],
+  "eligibility_bn": [
+    "ভারতে বসবাসকারী ভারতীয় নাগরিক: একজন প্রাপ্তবয়স্ক একা, বা সর্বোচ্চ 3 জন প্রাপ্তবয়স্কের যৌথ অ্যাকাউন্ট।",
+    "নাবালক বা মানসিকভাবে অসুস্থ ব্যক্তির হয়ে অভিভাবক; 10 বছর বা তার বেশি বয়সী নাবালক নিজের নামেও খুলতে পারে।"
+  ],
+  "exclusions": [
+    "Only resident citizens can open an account; NRIs cannot open a new account.",
+    "The account cannot be closed within 1 year of opening."
+  ],
+  "exclusions_hi": [
+    "सिर्फ़ भारत में रहने वाले नागरिक खाता खोल सकते हैं; NRI नया खाता नहीं खोल सकते।",
+    "खुलने के 1 साल के अंदर खाता बंद नहीं हो सकता।"
+  ],
+  "exclusions_bn": [
+    "শুধু ভারতে বসবাসকারী নাগরিকরা খুলতে পারেন; NRI-রা নতুন অ্যাকাউন্ট খুলতে পারেন না।",
+    "খোলার 1 বছরের মধ্যে অ্যাকাউন্ট বন্ধ করা যায় না।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "If you already have a Post Office Savings Account, you can open it through India Post internet banking (ebanking.indiapost.gov.in). A Post Office Savings Account is needed for this."
+    ],
+    "offline": [
+      "Go to a post office.",
+      "Fill in the account opening form, attach the documents below and make the deposit (at least ₹1,000).",
+      "Give your Post Office Savings Account or bank account details for the monthly interest."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "अगर आपका पहले से पोस्ट ऑफ़िस बचत खाता है, तो इंडिया पोस्ट इंटरनेट बैंकिंग (ebanking.indiapost.gov.in) से भी खाता खोल सकते हैं। इसके लिए पोस्ट ऑफ़िस बचत खाता ज़रूरी है।"
+    ],
+    "offline": [
+      "पोस्ट ऑफ़िस जाएँ।",
+      "खाता खोलने का फ़ॉर्म भरें, नीचे दिए दस्तावेज़ लगाएँ और जमा (कम से कम ₹1,000) करें।",
+      "हर महीने के ब्याज के लिए अपने पोस्ट ऑफ़िस बचत खाते या बैंक खाते की जानकारी दें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "আপনার আগে থেকে পোস্ট অফিস সেভিংস অ্যাকাউন্ট থাকলে ইন্ডিয়া পোস্ট ইন্টারনেট ব্যাংকিং (ebanking.indiapost.gov.in) থেকেও খুলতে পারেন। এর জন্য পোস্ট অফিস সেভিংস অ্যাকাউন্ট লাগবে।"
+    ],
+    "offline": [
+      "পোস্ট অফিসে যান।",
+      "অ্যাকাউন্ট খোলার ফর্ম ভরুন, নিচের নথি দিন আর টাকা জমা (কমপক্ষে ₹1,000) করুন।",
+      "মাসিক সুদের জন্য আপনার পোস্ট অফিস সেভিংস অ্যাকাউন্ট বা ব্যাংক অ্যাকাউন্টের তথ্য দিন।"
+    ]
+  },
+  "documents": [
+    "Account opening form",
+    "KYC documents: identity and address proof (for example Aadhaar)",
+    "PAN (or Form 60)",
+    "Photograph",
+    "Post Office Savings Account or bank account details for the monthly interest"
+  ],
+  "documents_hi": [
+    "खाता खोलने का फ़ॉर्म",
+    "KYC दस्तावेज़: पहचान और पते का प्रमाण (जैसे आधार)",
+    "PAN (या फ़ॉर्म 60)",
+    "फ़ोटो",
+    "हर महीने के ब्याज के लिए पोस्ट ऑफ़िस बचत खाते या बैंक खाते की जानकारी"
+  ],
+  "documents_bn": [
+    "অ্যাকাউন্ট খোলার ফর্ম",
+    "KYC নথি: পরিচয় ও ঠিকানার প্রমাণ (যেমন আধার)",
+    "PAN (বা ফর্ম 60)",
+    "ছবি",
+    "মাসিক সুদের জন্য পোস্ট অফিস সেভিংস অ্যাকাউন্ট বা ব্যাংক অ্যাকাউন্টের তথ্য"
+  ],
+  "status_check": [
+    "The deposit shows in your passbook at the post office, and the monthly interest shows in the account it is paid into."
+  ],
+  "status_check_hi": [
+    "जमा पोस्ट ऑफ़िस की पासबुक में दिखती है, और हर महीने का ब्याज उस खाते में दिखता है जिसमें वह आता है।"
+  ],
+  "status_check_bn": [
+    "জমা পোস্ট অফিসের পাসবইয়ে দেখা যায়, আর মাসিক সুদ দেখা যায় যে অ্যাকাউন্টে তা আসে সেখানে।"
+  ],
+  "helpline": [
+    "India Post helpline 1800-266-6868 (8 AM to 8 PM; the automated IVRS line works 24x7 except on gazetted holidays).",
+    "The post office where your account is."
+  ],
+  "helpline_hi": [
+    "इंडिया पोस्ट हेल्पलाइन 1800-266-6868 (सुबह 8 से रात 8 बजे तक; स्वचालित IVRS लाइन गज़टेड छुट्टियों को छोड़कर 24x7 चलती है)।",
+    "वह पोस्ट ऑफ़िस जहाँ आपका खाता है।"
+  ],
+  "helpline_bn": [
+    "ইন্ডিয়া পোস্ট হেল্পলাইন 1800-266-6868 (সকাল 8টা থেকে রাত 8টা; স্বয়ংক্রিয় IVRS লাইন গেজেটেড ছুটির দিন ছাড়া 24x7 চালু)।",
+    "যে পোস্ট অফিসে আপনার অ্যাকাউন্ট।"
+  ],
+  "official_url": "https://www.indiapost.gov.in/banking-services/savings",
+  "apply_url": "https://www.indiapost.gov.in/banking-services/savings",
+  "finder": {
+    "age_min": 10,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "Resident Indian citizens only; no income limit.",
+  "finder_note_hi": "सिर्फ़ भारत में रहने वाले नागरिक; आय की कोई सीमा नहीं।",
+  "finder_note_bn": "শুধু ভারতে বসবাসকারী নাগরিক; আয়ের কোনো সীমা নেই।",
+  "related_calculators": [
+    "post-office-monthly-income-scheme-calculator",
+    "post-office-scheme-calculators"
+  ],
+  "related_schemes": [
+    "senior-citizens-savings-scheme",
+    "national-savings-certificate",
+    "kisan-vikas-patra"
+  ],
+  "faqs": [
+    {
+      "q": "How much can I invest in POMIS?",
+      "a": "At least ₹1,000. At most ₹9 lakh in a single account and ₹15 lakh in a joint account."
+    },
+    {
+      "q": "How often is POMIS interest paid?",
+      "a": "Every month. See the current rate on the MIS calculator."
+    },
+    {
+      "q": "What is the term of POMIS?",
+      "a": "Five years. It cannot be extended."
+    },
+    {
+      "q": "Can I close POMIS early?",
+      "a": "Yes, after one year. 2% of the deposit is deducted if you close within three years, and 1% after three years."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "POMIS में कितना लगा सकते हैं?",
+      "a": "कम से कम ₹1,000। अकेले खाते में ज़्यादा से ज़्यादा ₹9 लाख और जॉइंट खाते में ₹15 लाख।"
+    },
+    {
+      "q": "POMIS का ब्याज कब मिलता है?",
+      "a": "हर महीने। मौजूदा दर MIS कैलकुलेटर पर देखें।"
+    },
+    {
+      "q": "POMIS कितने साल का है?",
+      "a": "पाँच साल। इसे बढ़ाया नहीं जा सकता।"
+    },
+    {
+      "q": "क्या POMIS पहले बंद कर सकते हैं?",
+      "a": "हाँ, एक साल के बाद। तीन साल के अंदर बंद करने पर जमा का 2% कटता है, और तीन साल के बाद 1%।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "POMIS-এ কত টাকা রাখা যায়?",
+      "a": "কমপক্ষে ₹1,000। একক অ্যাকাউন্টে সর্বোচ্চ ₹9 লাখ আর যৌথ অ্যাকাউন্টে ₹15 লাখ।"
+    },
+    {
+      "q": "POMIS-এর সুদ কখন মেলে?",
+      "a": "প্রতি মাসে। এখনকার হার MIS ক্যালকুলেটরে দেখুন।"
+    },
+    {
+      "q": "POMIS-এর মেয়াদ কত?",
+      "a": "পাঁচ বছর। বাড়ানো যায় না।"
+    },
+    {
+      "q": "POMIS কি আগে বন্ধ করা যায়?",
+      "a": "হ্যাঁ, এক বছর পরে। তিন বছরের মধ্যে বন্ধ করলে জমার 2% কাটা হয়, আর তিন বছর পরে 1%।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.indiapost.gov.in/banking-services/savings",
+      "title": "India Post: Post Office Saving Schemes (scheme detail panels)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2078393&reg=3&lang=1",
+      "title": "PIB (28 Nov 2024): Financial and passport related services by post offices",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.indiapost.gov.in/",
+      "title": "India Post home page (Help Centre helpline)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Checked on India Post MIS panel (2027-01-01) and PIB 28 Nov 2024. Interest rates are deliberately not written on this page; the related calculator shows the current notified rate. related_calculators lists both MIS calculator slugs: the English calculator is post-office-monthly-income-scheme-calculator, while its Hindi and Bengali versions exist only as post-office-monthly-income-scheme-mis-calculator (the generator takes one slug for all languages)."
+}

@@ -196,6 +196,7 @@ def scheme_page(d, lang, by_slug):
                 f'target="_blank">{t["apply_btn"]} ↗</a></p>\n')
     rel_links = []
     for s in d.get('related_calculators') or []:
+        s = C.calc(lang, s)
         n = page_name(lang, s)
         if n:
             rel_links.append(f'<a href="{C.href(lang, s)}">{esc(n)}</a>')
@@ -278,7 +279,7 @@ def index(schemes, lang):
             'amin': fd.get('age_min') or 0, 'amax': fd.get('age_max'), 'g': fd.get('gender', 'any'),
             'o': ['any'] if 'any' in occ else occ, 'r': C.residence(d), 'sts': C.as_list(fd.get('states') or ['all']),
             'inc': fd.get('income_max'), 'x': C.text(d, 'finder_note', lang) or '',
-            'u': d.get('apply_url') or d['official_url'], 'h': host(d.get('apply_url') or d['official_url'])})
+            'cl': 1 if d.get('status') == 'closed' else 0, 'u': d.get('apply_url') or d['official_url'], 'h': host(d.get('apply_url') or d['official_url'])})
     return out
 
 
@@ -548,7 +549,7 @@ FINDER_JS = r'''(function () {
         var q = { age: val('sfAge'), st: val('sfState'), g: val('sfGender'), o: val('sfOcc'), r: val('sfRes'), i: val('sfInc') };
         var any = Object.keys(q).some(function (k) { return q[k]; });
         var rows = [];
-        idx.forEach(function (e) { var m = match(e, q); if (m) rows.push([e, m]); });
+        idx.forEach(function (e) { if (e.cl) return; var m = match(e, q); if (m) rows.push([e, m]); });
         var h = '<h2 class="h5 mt-4">' + esc(f(T.found, { n: rows.length })) + '</h2>';
         if (!any) h += '<p class="small">' + esc(f(T.all, { n: rows.length })) + '</p>';
         if (!rows.length) h += '<p class="alert alert-light">' + esc(T.none) + '</p>';

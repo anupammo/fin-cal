@@ -1,0 +1,238 @@
+{
+  "slug": "pm-ujjwala-yojana",
+  "level": "central",
+  "state": null,
+  "name_en": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+  "name_hi": "प्रधानमंत्री उज्ज्वला योजना (PMUY)",
+  "name_bn": "প্রধানমন্ত্রী উজ্জ্বলা যোজনা (PMUY)",
+  "ministry": "Government of India, Ministry of Petroleum and Natural Gas",
+  "ministry_hi": "भारत सरकार, पेट्रोलियम और प्राकृतिक गैस मंत्रालय",
+  "ministry_bn": "ভারত সরকার, পেট্রোলিয়াম ও প্রাকৃতিক গ্যাস মন্ত্রক",
+  "category": "energy",
+  "audience": [
+    "women",
+    "families"
+  ],
+  "summary": "Ujjwala: a deposit-free LPG connection, free first refill and stove for women from poor households, plus ₹300 off each 14.2 kg refill (4 a year).",
+  "summary_hi": "उज्ज्वला: गरीब परिवारों की महिलाओं को बिना जमा राशि का LPG कनेक्शन, पहली रिफ़िल और चूल्हा मुफ़्त, और 14.2 किलो रिफ़िल पर ₹300 की छूट (साल में 4)।",
+  "summary_bn": "উজ্জ্বলা: গরিব পরিবারের মহিলাদের জমা ছাড়াই LPG সংযোগ, প্রথম রিফিল আর উনুন বিনামূল্যে, আর 14.2 কেজি রিফিলে ₹300 ছাড় (বছরে 4টি)।",
+  "benefits": [
+    "A deposit-free LPG connection: the cylinder security deposit, pressure regulator, Suraksha hose, consumer card (DGCC) booklet and installation charges are covered.",
+    "A free first refill and a free stove (hotplate) under Ujjwala 2.0.",
+    "A targeted subsidy of ₹300 per 14.2 kg cylinder (in proportion for 5 kg cylinders) for up to 4 refills a year in 2026-27."
+  ],
+  "benefits_hi": [
+    "बिना जमा राशि का LPG कनेक्शन: सिलेंडर की सिक्योरिटी राशि, प्रेशर रेगुलेटर, सुरक्षा होज़, उपभोक्ता कार्ड (DGCC) बुकलेट और लगाने का ख़र्च, सब इसमें शामिल है।",
+    "उज्ज्वला 2.0 में पहली रिफ़िल और चूल्हा (हॉटप्लेट) मुफ़्त।",
+    "2026-27 में साल में ज़्यादा से ज़्यादा 4 रिफ़िल तक हर 14.2 किलो सिलेंडर पर ₹300 की लक्षित सब्सिडी (5 किलो सिलेंडर पर उसी अनुपात में)।"
+  ],
+  "benefits_bn": [
+    "জমা ছাড়াই LPG সংযোগ: সিলিন্ডারের সিকিউরিটি জমা, প্রেশার রেগুলেটর, সুরক্ষা হোস, গ্রাহক কার্ড (DGCC) বুকলেট আর লাগানোর খরচ, সবই এর মধ্যে।",
+    "উজ্জ্বলা 2.0-তে প্রথম রিফিল আর উনুন (হটপ্লেট) বিনামূল্যে।",
+    "2026-27-এ বছরে সর্বোচ্চ 4টি রিফিল পর্যন্ত প্রতিটি 14.2 কেজি সিলিন্ডারে ₹300 লক্ষ্যভিত্তিক ভর্তুকি (5 কেজি সিলিন্ডারে সেই অনুপাতে)।"
+  ],
+  "eligibility": [
+    "A woman aged 18 or above.",
+    "From a poor household (a deprivation declaration in the prescribed format).",
+    "No other LPG connection in the same household from any oil marketing company."
+  ],
+  "eligibility_hi": [
+    "18 साल या उससे ज़्यादा उम्र की महिला।",
+    "गरीब परिवार से हों (तय फ़ॉर्मेट में वंचना घोषणा पत्र देना होता है)।",
+    "उसी घर में किसी भी तेल कंपनी का कोई दूसरा LPG कनेक्शन न हो।"
+  ],
+  "eligibility_bn": [
+    "18 বছর বা তার বেশি বয়সী মহিলা।",
+    "গরিব পরিবারের হতে হবে (নির্দিষ্ট ফরম্যাটে বঞ্চনার ঘোষণাপত্র দিতে হয়)।",
+    "একই পরিবারে কোনো তেল কোম্পানির অন্য কোনো LPG সংযোগ থাকা চলবে না।"
+  ],
+  "exclusions": [
+    "Households that already have an LPG connection.",
+    "Applicants younger than 18."
+  ],
+  "exclusions_hi": [
+    "जिन घरों में पहले से LPG कनेक्शन है।",
+    "18 साल से कम उम्र के आवेदक।"
+  ],
+  "exclusions_bn": [
+    "যে পরিবারে আগে থেকেই LPG সংযোগ আছে।",
+    "18 বছরের কম বয়সী আবেদনকারী।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Apply on pmuy.gov.in ('Apply for New Ujjwala PMUY Connection') and choose an Indane, Bharatgas or HP Gas distributor."
+    ],
+    "offline": [
+      "Submit the KYC form and documents at your nearest LPG distributor."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "pmuy.gov.in पर 'Apply for New Ujjwala PMUY Connection' से आवेदन करें और इंडेन, भारतगैस या HP गैस में से कोई वितरक चुनें।"
+    ],
+    "offline": [
+      "नज़दीकी LPG वितरक के पास KYC फ़ॉर्म और दस्तावेज़ जमा करें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "pmuy.gov.in-এ 'Apply for New Ujjwala PMUY Connection' থেকে আবেদন করুন আর ইন্ডেন, ভারতগ্যাস বা HP গ্যাসের কোনো ডিস্ট্রিবিউটর বেছে নিন।"
+    ],
+    "offline": [
+      "কাছের LPG ডিস্ট্রিবিউটরের কাছে KYC ফর্ম আর নথি জমা দিন।"
+    ]
+  },
+  "documents": [
+    "KYC application form",
+    "Aadhaar of the applicant (proof of identity; also proof of address if you live at the Aadhaar address)",
+    "Proof of address only if it is different from Aadhaar (self-declaration for migrant applicants)",
+    "Ration card or another State document showing the family members (self-declaration for migrants)",
+    "Aadhaar of the adult family members shown in that document",
+    "Bank account details",
+    "Deprivation declaration (in the prescribed format)"
+  ],
+  "documents_hi": [
+    "KYC आवेदन फ़ॉर्म",
+    "आवेदक का आधार (पहचान का प्रमाण; अगर आप आधार वाले पते पर रहती हैं तो पते का प्रमाण भी)",
+    "पते का प्रमाण सिर्फ़ तब, जब पता आधार से अलग हो (प्रवासी आवेदकों के लिए स्व-घोषणा)",
+    "राशन कार्ड या परिवार के सदस्य दिखाने वाला राज्य का कोई और दस्तावेज़ (प्रवासियों के लिए स्व-घोषणा)",
+    "उस दस्तावेज़ में लिखे परिवार के बालिग़ सदस्यों का आधार",
+    "बैंक खाते की जानकारी",
+    "वंचना घोषणा पत्र (तय फ़ॉर्मेट में)"
+  ],
+  "documents_bn": [
+    "KYC আবেদন ফর্ম",
+    "আবেদনকারীর আধার (পরিচয়ের প্রমাণ; আধারের ঠিকানায় থাকলে ঠিকানার প্রমাণও)",
+    "ঠিকানার প্রমাণ শুধু তখন, যদি ঠিকানা আধারের থেকে আলাদা হয় (পরিযায়ী আবেদনকারীদের জন্য স্ব-ঘোষণা)",
+    "রেশন কার্ড বা পরিবারের সদস্যদের দেখানো রাজ্যের অন্য কোনো নথি (পরিযায়ীদের জন্য স্ব-ঘোষণা)",
+    "সেই নথিতে থাকা পরিবারের প্রাপ্তবয়স্ক সদস্যদের আধার",
+    "ব্যাংক অ্যাকাউন্টের তথ্য",
+    "বঞ্চনার ঘোষণাপত্র (নির্দিষ্ট ফরম্যাটে)"
+  ],
+  "status_check": [
+    "Ask your LPG distributor, or check on the oil company's website or app."
+  ],
+  "status_check_hi": [
+    "अपने LPG वितरक से पूछें, या तेल कंपनी की वेबसाइट या ऐप पर देखें।"
+  ],
+  "status_check_bn": [
+    "আপনার LPG ডিস্ট্রিবিউটরকে জিজ্ঞেস করুন, বা তেল কোম্পানির ওয়েবসাইট বা অ্যাপে দেখুন।"
+  ],
+  "helpline": [
+    "LPG emergency: 1906",
+    "Toll-free helpline: 14428",
+    "Ujjwala helpline: 14438 (numbers as shown on pmuy.gov.in)"
+  ],
+  "helpline_hi": [
+    "LPG आपातकालीन नंबर: 1906",
+    "टोल-फ़्री हेल्पलाइन: 14428",
+    "उज्ज्वला हेल्पलाइन: 14438 (नंबर pmuy.gov.in पर दिए अनुसार)"
+  ],
+  "helpline_bn": [
+    "LPG জরুরি নম্বর: 1906",
+    "টোল-ফ্রি হেল্পলাইন: 14428",
+    "উজ্জ্বলা হেল্পলাইন: 14438 (নম্বর pmuy.gov.in-এ দেওয়া অনুযায়ী)"
+  ],
+  "official_url": "https://pmuy.gov.in/index.aspx",
+  "apply_url": "https://pmuy.gov.in/index.aspx",
+  "finder": {
+    "age_min": 18,
+    "age_max": null,
+    "gender": "female",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "For poor households with no LPG connection yet.",
+  "finder_note_hi": "उन गरीब परिवारों के लिए जिनके पास अभी LPG कनेक्शन नहीं है।",
+  "finder_note_bn": "যে গরিব পরিবারের এখনও LPG সংযোগ নেই, তাদের জন্য।",
+  "related_calculators": [],
+  "related_schemes": [
+    "pm-garib-kalyan-anna-yojana",
+    "pm-surya-ghar-muft-bijli-yojana",
+    "pm-awas-yojana-gramin"
+  ],
+  "faqs": [
+    {
+      "q": "Who can get an Ujjwala connection?",
+      "a": "A woman aged 18 or above from a poor household (deprivation declaration) with no other LPG connection in the household."
+    },
+    {
+      "q": "Is the connection free?",
+      "a": "Yes. The connection is deposit-free, and the first refill and the stove are also free."
+    },
+    {
+      "q": "How much is the subsidy on refills?",
+      "a": "In 2026-27, ₹300 per 14.2 kg cylinder for up to 4 refills in the year (in proportion for 5 kg cylinders)."
+    },
+    {
+      "q": "Where do I apply?",
+      "a": "On pmuy.gov.in or at your nearest LPG distributor."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "उज्ज्वला कनेक्शन किसे मिल सकता है?",
+      "a": "18 साल या उससे ज़्यादा उम्र की गरीब परिवार की महिला (वंचना घोषणा पत्र के साथ), जिसके घर में कोई दूसरा LPG कनेक्शन न हो।"
+    },
+    {
+      "q": "क्या कनेक्शन मुफ़्त है?",
+      "a": "हाँ। कनेक्शन के लिए कोई जमा राशि नहीं लगती, और पहली रिफ़िल और चूल्हा भी मुफ़्त है।"
+    },
+    {
+      "q": "रिफ़िल पर कितनी सब्सिडी है?",
+      "a": "2026-27 में साल में ज़्यादा से ज़्यादा 4 रिफ़िल तक हर 14.2 किलो सिलेंडर पर ₹300 (5 किलो सिलेंडर पर उसी अनुपात में)।"
+    },
+    {
+      "q": "आवेदन कहाँ करें?",
+      "a": "pmuy.gov.in पर या नज़दीकी LPG वितरक के पास।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "উজ্জ্বলা সংযোগ কে পেতে পারেন?",
+      "a": "18 বছর বা তার বেশি বয়সী গরিব পরিবারের মহিলা (বঞ্চনার ঘোষণাপত্র সহ), যাঁর পরিবারে অন্য কোনো LPG সংযোগ নেই।"
+    },
+    {
+      "q": "সংযোগ কি বিনামূল্যে?",
+      "a": "হ্যাঁ। সংযোগে কোনো জমা লাগে না, আর প্রথম রিফিল ও উনুনও বিনামূল্যে।"
+    },
+    {
+      "q": "রিফিলে কত ভর্তুকি?",
+      "a": "2026-27-এ বছরে সর্বোচ্চ 4টি রিফিল পর্যন্ত প্রতিটি 14.2 কেজি সিলিন্ডারে ₹300 (5 কেজি সিলিন্ডারে সেই অনুপাতে)।"
+    },
+    {
+      "q": "কোথায় আবেদন করব?",
+      "a": "pmuy.gov.in-এ বা কাছের LPG ডিস্ট্রিবিউটরের কাছে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pmuy.gov.in/index.aspx",
+      "title": "PMUY portal (MoPNG/OMCs): home — eligibility, documents, benefits, helplines",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://pmuy.gov.in/about.html",
+      "title": "PMUY portal: About",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355441&reg=3&lang=1",
+      "title": "PIB: Year-End Review 2026, Ministry of Petroleum and Natural Gas",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2154117&reg=3&lang=1",
+      "title": "PIB (8 Aug 2025): Cabinet approves targeted PMUY subsidy for 2025-26",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "RESOLVED: FY 2026-27 refill subsidy = Rs 300/14.2 kg cylinder for up to 4 refills (PIB Year-End Review 2026 of MoPNG, read 2027-01-01). FY 2025-26 was up to 9 refills (Cabinet, PIB 8 Aug 2025). No separate FY 2026-27 Cabinet release was found. 10.57 crore PMUY connections as on 01.11.2026 (PIB YER). Cash-assistance figure conflicts on the same portal (home page Rs 2,050 / Rs 1,300 for 5 kg; About page Rs 1,600 / Rs 1,150) — omitted. The About page also lists older category-based eligibility (SC, ST, AAY, PMAY-G etc.); the home page's current criterion is the deprivation declaration. OMC helpline 1800-2333-555 not on official pages — replaced by 14428/14438 from pmuy.gov.in. www.pmuy.gov.in is not reachable from this session; the bare pmuy.gov.in host was used. SITE CONVERSION (group B, 2027-01-01): Cash-assistance amount left out (conflicting figures on the portal, as noted). Exclusion \"younger than 18\" restates the verified age rule."
+}

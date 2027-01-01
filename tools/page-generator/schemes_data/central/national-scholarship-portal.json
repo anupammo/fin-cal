@@ -1,0 +1,235 @@
+{
+  "slug": "national-scholarship-portal",
+  "level": "central",
+  "state": null,
+  "status": "active",
+  "name_en": "National Scholarship Portal (NSP)",
+  "name_hi": "राष्ट्रीय छात्रवृत्ति पोर्टल (NSP)",
+  "name_bn": "ন্যাশনাল স্কলারশিপ পোর্টাল (NSP)",
+  "ministry": "Government of India: Ministry of Electronics and IT (portal), with the central ministries that run the scholarships (Education, Social Justice, Tribal Affairs, Minority Affairs and others)",
+  "ministry_hi": "भारत सरकार: इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय (पोर्टल), और छात्रवृत्ति चलाने वाले केंद्रीय मंत्रालय (शिक्षा, सामाजिक न्याय, जनजातीय कार्य, अल्पसंख्यक कार्य और दूसरे)",
+  "ministry_bn": "ভারত সরকার: ইলেকট্রনিক্স ও তথ্যপ্রযুক্তি মন্ত্রক (পোর্টাল), আর বৃত্তি চালানো কেন্দ্রীয় মন্ত্রকগুলো (শিক্ষা, সামাজিক ন্যায়, আদিবাসী বিষয়ক, সংখ্যালঘু বিষয়ক ও অন্যান্য)",
+  "category": "children and education",
+  "audience": [
+    "students",
+    "children"
+  ],
+  "summary": "National Scholarship Portal: one government website to apply for central and many state scholarships. Register once (OTR), apply, and get paid by DBT.",
+  "summary_hi": "राष्ट्रीय छात्रवृत्ति पोर्टल: केंद्र और कई राज्यों की छात्रवृत्तियों के लिए एक सरकारी वेबसाइट। एक बार रजिस्ट्रेशन (OTR), आवेदन, और पैसा DBT से खाते में।",
+  "summary_bn": "ন্যাশনাল স্কলারশিপ পোর্টাল: কেন্দ্র ও অনেক রাজ্যের বৃত্তির জন্য একটাই সরকারি ওয়েবসাইট। একবার রেজিস্ট্রেশন (OTR), আবেদন, আর টাকা DBT-তে অ্যাকাউন্টে।",
+  "benefits": [
+    "One place to apply for many central scholarships, from pre-matric to higher education: for example PM YASASVI, the pre- and post-matric scholarships for students with disabilities, the National Means-cum-Merit Scholarship and the PM-USP central sector scholarship. Some state scholarships are on it too.",
+    "The scholarship money is paid by DBT straight into the student's bank account.",
+    "One Time Registration (OTR): a 14-digit number based on Aadhaar or the Aadhaar Enrolment ID, valid for the student's whole academic career.",
+    "From academic year 2026-27, a student may apply for one merit-based scheme and one or more welfare-based schemes, as each scheme's eligibility allows."
+  ],
+  "benefits_hi": [
+    "प्री-मैट्रिक से उच्च शिक्षा तक, केंद्र की कई छात्रवृत्तियों के लिए एक ही जगह आवेदन: जैसे पीएम यशस्वी, दिव्यांग छात्रों के लिए प्री- और पोस्ट-मैट्रिक छात्रवृत्ति, राष्ट्रीय साधन-सह-योग्यता छात्रवृत्ति (NMMSS) और PM-USP केंद्रीय क्षेत्र छात्रवृत्ति। कुछ राज्यों की छात्रवृत्तियाँ भी इस पर हैं।",
+    "छात्रवृत्ति का पैसा DBT से सीधे छात्र के बैंक खाते में आता है।",
+    "वन टाइम रजिस्ट्रेशन (OTR): आधार या आधार नामांकन ID पर आधारित 14 अंकों का नंबर, जो छात्र की पूरी पढ़ाई के दौरान चलता है।",
+    "शैक्षणिक वर्ष 2026-27 से छात्र एक योग्यता-आधारित (मेरिट) योजना और एक या ज़्यादा कल्याण-आधारित योजनाओं के लिए आवेदन कर सकता है, हर योजना की पात्रता के अनुसार।"
+  ],
+  "benefits_bn": [
+    "প্রি-ম্যাট্রিক থেকে উচ্চশিক্ষা পর্যন্ত, কেন্দ্রের অনেক বৃত্তির জন্য এক জায়গায় আবেদন: যেমন পিএম যশস্বী, প্রতিবন্ধী ছাত্রছাত্রীদের প্রি- ও পোস্ট-ম্যাট্রিক বৃত্তি, ন্যাশনাল মিনস-কাম-মেরিট স্কলারশিপ (NMMSS) আর PM-USP কেন্দ্রীয় বৃত্তি। কিছু রাজ্যের বৃত্তিও এতে আছে।",
+    "বৃত্তির টাকা DBT-তে সরাসরি ছাত্র বা ছাত্রীর ব্যাংক অ্যাকাউন্টে আসে।",
+    "ওয়ান টাইম রেজিস্ট্রেশন (OTR): আধার বা আধার এনরোলমেন্ট ID-র ভিত্তিতে 14 অঙ্কের নম্বর, যা পুরো পড়াশোনার সময় জুড়ে চলে।",
+    "শিক্ষাবর্ষ 2026-27 থেকে একজন ছাত্র বা ছাত্রী একটি মেধাভিত্তিক প্রকল্প আর এক বা একাধিক কল্যাণমূলক প্রকল্পে আবেদন করতে পারে, প্রতিটি প্রকল্পের যোগ্যতা অনুযায়ী।"
+  ],
+  "eligibility": [
+    "It depends on each scholarship: class or course, category, family income and marks. Read the scheme's guidelines on the portal before you apply.",
+    "Income limits differ by scheme, for example ₹2.5 lakh a year for the SC and OBC/EBC/DNT scholarships and ₹3.5 lakh for the National Means-cum-Merit Scholarship."
+  ],
+  "eligibility_hi": [
+    "यह हर छात्रवृत्ति पर निर्भर है: कक्षा या कोर्स, वर्ग, परिवार की आय और अंक। आवेदन से पहले पोर्टल पर योजना के दिशानिर्देश पढ़ें।",
+    "आय की सीमा हर योजना में अलग है, जैसे SC और OBC/EBC/DNT छात्रवृत्ति के लिए साल के ₹2.5 लाख और राष्ट्रीय साधन-सह-योग्यता छात्रवृत्ति के लिए ₹3.5 लाख।"
+  ],
+  "eligibility_bn": [
+    "এটা প্রতিটি বৃত্তির ওপর নির্ভর করে: শ্রেণি বা কোর্স, সম্প্রদায়, পরিবারের আয় আর নম্বর। আবেদনের আগে পোর্টালে প্রকল্পের নির্দেশিকা পড়ুন।",
+    "আয়ের সীমা প্রকল্প অনুযায়ী আলাদা, যেমন SC আর OBC/EBC/DNT বৃত্তিতে বছরে ₹2.5 লাখ, আর ন্যাশনাল মিনস-কাম-মেরিট স্কলারশিপে ₹3.5 লাখ।"
+  ],
+  "exclusions": [
+    "Students who apply after the scheme's closing date, unless the date is extended.",
+    "Students who do not meet the conditions of the particular scholarship."
+  ],
+  "exclusions_hi": [
+    "जो छात्र योजना की आख़िरी तारीख़ के बाद आवेदन करें, जब तक तारीख़ बढ़ाई न जाए।",
+    "जो छात्र उस छात्रवृत्ति की शर्तें पूरी नहीं करते।"
+  ],
+  "exclusions_bn": [
+    "যারা প্রকল্পের শেষ তারিখের পরে আবেদন করে, যদি না তারিখ বাড়ানো হয়।",
+    "যারা সেই বৃত্তির শর্ত পূরণ করে না।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Complete One Time Registration (OTR) on scholarships.gov.in or in the NSP OTR app (with face authentication).",
+      "Log in and apply for the scholarship you are eligible for, before its closing date.",
+      "Your institute (level 1) and then the district or state nodal officer (level 2) verify the application."
+    ],
+    "offline": [
+      "Ask your school or college nodal officer for help, or go to a Common Service Centre (CSC). The total CSC charge for the whole process is fixed at ₹30."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "scholarships.gov.in या NSP OTR ऐप (चेहरे से पहचान) पर वन टाइम रजिस्ट्रेशन (OTR) पूरा करें।",
+      "लॉग इन करें और जिस छात्रवृत्ति के आप पात्र हैं, उसकी आख़िरी तारीख़ से पहले आवेदन करें।",
+      "पहले आपका संस्थान (लेवल 1) और फिर ज़िला या राज्य नोडल अधिकारी (लेवल 2) आवेदन की जाँच करते हैं।"
+    ],
+    "offline": [
+      "अपने स्कूल या कॉलेज के नोडल अधिकारी से मदद लें, या कॉमन सर्विस सेंटर (CSC) जाएँ। पूरी प्रक्रिया के लिए CSC का कुल शुल्क ₹30 तय है।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "scholarships.gov.in বা NSP OTR অ্যাপে (মুখ দেখে যাচাই) ওয়ান টাইম রেজিস্ট্রেশন (OTR) সেরে নিন।",
+      "লগ ইন করে যে বৃত্তির যোগ্য, তার শেষ তারিখের আগে আবেদন করুন।",
+      "প্রথমে আপনার প্রতিষ্ঠান (লেভেল 1), তারপর জেলা বা রাজ্যের নোডাল অফিসার (লেভেল 2) আবেদন যাচাই করেন।"
+    ],
+    "offline": [
+      "স্কুল বা কলেজের নোডাল অফিসারের সাহায্য নিন, বা কমন সার্ভিস সেন্টারে (CSC) যান। পুরো কাজের জন্য CSC-র মোট খরচ ₹30-এ বাঁধা।"
+    ]
+  },
+  "documents": [
+    "Aadhaar (or Aadhaar Enrolment ID) and a mobile number",
+    "A bank account seeded with Aadhaar",
+    "Students with disabilities: UDID details (first give consent to share them on the UDID portal)",
+    "Other certificates that the scheme's guidelines ask for, such as income, category, mark sheets or the fee receipt"
+  ],
+  "documents_hi": [
+    "आधार (या आधार नामांकन ID) और मोबाइल नंबर",
+    "आधार से जुड़ा (सीडेड) बैंक खाता",
+    "दिव्यांग छात्र: UDID की जानकारी (पहले UDID पोर्टल पर इसे साझा करने की सहमति दें)",
+    "योजना के दिशानिर्देशों में माँगे गए दूसरे प्रमाणपत्र, जैसे आय, वर्ग, अंकतालिका या फ़ीस की रसीद"
+  ],
+  "documents_bn": [
+    "আধার (বা আধার এনরোলমেন্ট ID) আর মোবাইল নম্বর",
+    "আধারের সঙ্গে যুক্ত (সিডেড) ব্যাংক অ্যাকাউন্ট",
+    "প্রতিবন্ধী ছাত্রছাত্রী: UDID-র তথ্য (আগে UDID পোর্টালে তা শেয়ার করার সম্মতি দিন)",
+    "প্রকল্পের নির্দেশিকায় চাওয়া অন্য শংসাপত্র, যেমন আয়, সম্প্রদায়, মার্কশিট বা ফি-র রসিদ"
+  ],
+  "status_check": [
+    "Log in on scholarships.gov.in and open \"Application status\".",
+    "The payment status can be checked through PFMS."
+  ],
+  "status_check_hi": [
+    "scholarships.gov.in पर लॉग इन करें और \"Application status\" खोलें।",
+    "भुगतान की स्थिति PFMS से देखी जा सकती है।"
+  ],
+  "status_check_bn": [
+    "scholarships.gov.in-এ লগ ইন করে \"Application status\" খুলুন।",
+    "টাকা দেওয়ার অবস্থা PFMS-এ দেখা যায়।"
+  ],
+  "helpline": [
+    "NSP helpdesk: 0120-6619540",
+    "Email: helpdesk@nsp.gov.in (as shown on scholarships.gov.in)"
+  ],
+  "helpline_hi": [
+    "NSP हेल्पडेस्क: 0120-6619540",
+    "ईमेल: helpdesk@nsp.gov.in (scholarships.gov.in पर दिया गया)"
+  ],
+  "helpline_bn": [
+    "NSP হেল্পডেস্ক: 0120-6619540",
+    "ইমেল: helpdesk@nsp.gov.in (scholarships.gov.in-এ দেওয়া)"
+  ],
+  "official_url": "https://scholarships.gov.in/",
+  "apply_url": "https://scholarships.gov.in/",
+  "finder": {
+    "age_min": null,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "student"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "Each scholarship has its own class, category and income conditions.",
+  "finder_note_hi": "हर छात्रवृत्ति की कक्षा, वर्ग और आय की अपनी शर्तें हैं।",
+  "finder_note_bn": "প্রতিটি বৃত্তির শ্রেণি, সম্প্রদায় আর আয়ের নিজস্ব শর্ত আছে।",
+  "related_calculators": [],
+  "related_schemes": [
+    "pm-yasasvi-post-matric-scholarships",
+    "pm-vidyalaxmi"
+  ],
+  "faqs": [
+    {
+      "q": "What is One Time Registration (OTR)?",
+      "a": "A one-time registration on NSP that gives you a 14-digit OTR number, based on Aadhaar or the Aadhaar Enrolment ID. You then use it to apply for scholarships for your whole academic career."
+    },
+    {
+      "q": "Can I apply for more than one scholarship?",
+      "a": "From 2026-27, you can apply for one merit-based scholarship and one or more welfare-based scholarships, if you are eligible for them."
+    },
+    {
+      "q": "When is the last date?",
+      "a": "Each scheme has its own dates. As read on the portal on 1 January 2027: for 2026-27 the portal opened on 1 June 2026 and the general student closing date shown was 31 December 2026. Check the portal for extensions."
+    },
+    {
+      "q": "How is the scholarship paid?",
+      "a": "Directly into the student's bank account through DBT. Keep the account seeded with Aadhaar."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "वन टाइम रजिस्ट्रेशन (OTR) क्या है?",
+      "a": "NSP पर एक बार का रजिस्ट्रेशन, जिससे आधार या आधार नामांकन ID पर आधारित 14 अंकों का OTR नंबर मिलता है। पूरी पढ़ाई के दौरान छात्रवृत्ति के आवेदन इसी से होते हैं।"
+    },
+    {
+      "q": "क्या एक से ज़्यादा छात्रवृत्ति के लिए आवेदन कर सकते हैं?",
+      "a": "2026-27 से आप एक मेरिट-आधारित और एक या ज़्यादा कल्याण-आधारित छात्रवृत्तियों के लिए आवेदन कर सकते हैं, अगर आप उनके पात्र हैं।"
+    },
+    {
+      "q": "आख़िरी तारीख़ कब है?",
+      "a": "हर योजना की अपनी तारीख़ें हैं। 1 जनवरी 2027 को पोर्टल पर जो दिखा: 2026-27 के लिए पोर्टल 1 जून 2026 को खुला और छात्रों के लिए सामान्य आख़िरी तारीख़ 31 दिसंबर 2026 दिखाई गई थी। तारीख़ बढ़ी है या नहीं, पोर्टल पर देखें।"
+    },
+    {
+      "q": "छात्रवृत्ति का पैसा कैसे मिलता है?",
+      "a": "DBT से सीधे छात्र के बैंक खाते में। खाते को आधार से जुड़ा रखें।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "ওয়ান টাইম রেজিস্ট্রেশন (OTR) কী?",
+      "a": "NSP-তে একবারের রেজিস্ট্রেশন, যাতে আধার বা আধার এনরোলমেন্ট ID-র ভিত্তিতে 14 অঙ্কের OTR নম্বর মেলে। পুরো পড়াশোনার সময় বৃত্তির আবেদন এটা দিয়েই হয়।"
+    },
+    {
+      "q": "একাধিক বৃত্তিতে কি আবেদন করা যায়?",
+      "a": "2026-27 থেকে একটি মেধাভিত্তিক আর এক বা একাধিক কল্যাণমূলক বৃত্তিতে আবেদন করা যায়, যদি সেগুলোর যোগ্য হন।"
+    },
+    {
+      "q": "শেষ তারিখ কবে?",
+      "a": "প্রতিটি প্রকল্পের নিজস্ব তারিখ আছে। 1 জানুয়ারি 2027-এ পোর্টালে যা দেখা গেছে: 2026-27-এর জন্য পোর্টাল খুলেছিল 1 জুন 2026, আর ছাত্রছাত্রীদের সাধারণ শেষ তারিখ দেখানো ছিল 31 ডিসেম্বর 2026। তারিখ বাড়ল কি না পোর্টালে দেখুন।"
+    },
+    {
+      "q": "বৃত্তির টাকা কীভাবে আসে?",
+      "a": "DBT-তে সরাসরি ছাত্র বা ছাত্রীর ব্যাংক অ্যাকাউন্টে। অ্যাকাউন্ট আধারের সঙ্গে যুক্ত রাখুন।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://scholarships.gov.in/",
+      "title": "National Scholarship Portal: home page (notices, OTR)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://scholarships.gov.in/All-Scholarships",
+      "title": "National Scholarship Portal: schemes on NSP",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://scholarships.gov.in/nsphelpdesk",
+      "title": "National Scholarship Portal: NSP helpdesk",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330936&reg=3&lang=1",
+      "title": "PIB (31 Oct 2026): NMMSS last date extended to 15 Nov 2026",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Overview page only — link out to individual scheme pages. Portal notices read 2027-01-01 (page says 'Last update on November 2026'): portal open for AY 2026-27 from 1 June 2026; PM-USP CSSS fresh and renewal student closing date 31-12-2026, institute verification 15-01-2027, L2 31-01-2027; PM YASASVI schools scheme open (students from Rajasthan, Keralam and Karnataka to wait). NMMSS (PIB 31 Oct 2026): application date extended to 15 Nov 2026; Rs 12,000 a year; parental income up to Rs 3.5 lakh. Do not show deadlines without a date stamp. Helpline confirmed on nsphelpdesk page. The specific document list (income/caste certificates, mark sheets) is scheme-specific and was generalised. Site conversion: the 2026-27 dates appear only in one FAQ, with the 1 January 2027 read date, because the brief says not to show deadlines without a date stamp. NMMSS ₹12,000 a year and the 15 Nov 2026 extension are kept here only (past and scheme-specific)."
+}

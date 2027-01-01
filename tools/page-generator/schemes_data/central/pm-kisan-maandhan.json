@@ -1,0 +1,223 @@
+{
+  "slug": "pm-kisan-maandhan",
+  "level": "central",
+  "state": null,
+  "name_en": "Pradhan Mantri Kisan Maan Dhan Yojana (PM-KMY)",
+  "name_hi": "प्रधानमंत्री किसान मान धन योजना (PM-KMY)",
+  "name_bn": "প্রধানমন্ত্রী কিষাণ মান ধন যোজনা (PM-KMY)",
+  "ministry": "Government of India, Ministry of Agriculture and Farmers Welfare",
+  "ministry_hi": "भारत सरकार, कृषि एवं किसान कल्याण मंत्रालय",
+  "ministry_bn": "ভারত সরকার, কৃষি ও কৃষক কল্যাণ মন্ত্রক",
+  "category": "pension",
+  "audience": [
+    "farmers"
+  ],
+  "summary": "PM-KMY: an assured pension of ₹3,000 a month from age 60 for small and marginal farmers aged 18 to 40. You pay ₹55 to ₹200 a month and the Government matches it.",
+  "summary_hi": "PM-KMY: 18 से 40 साल के छोटे और सीमांत किसानों के लिए 60 की उम्र से हर महीने ₹3,000 की पक्की पेंशन। आप महीने में ₹55 से ₹200 भरते हैं, उतना ही सरकार देती है।",
+  "summary_bn": "PM-KMY: 18 থেকে 40 বছর বয়সী ক্ষুদ্র ও প্রান্তিক কৃষকদের জন্য 60 বছর থেকে মাসে ₹3,000 নিশ্চিত পেনশন। আপনি মাসে ₹55 থেকে ₹200 দেন, সমান টাকা দেয় সরকার।",
+  "benefits": [
+    "A minimum assured pension of ₹3,000 a month from age 60.",
+    "The Central Government pays a matching contribution, equal to yours.",
+    "If you die while receiving the pension, your spouse gets a family pension of 50% (₹1,500 a month), if the spouse is not already a beneficiary of the scheme.",
+    "The pension fund is managed by LIC."
+  ],
+  "benefits_hi": [
+    "60 की उम्र से हर महीने कम से कम ₹3,000 की पक्की पेंशन।",
+    "केंद्र सरकार आपकी किस्त के बराबर रक़म मिलाती है।",
+    "पेंशन मिलते समय आपकी मृत्यु हो जाए, तो पति या पत्नी को 50% (हर महीने ₹1,500) पारिवारिक पेंशन मिलती है, अगर वे ख़ुद पहले से इस योजना के लाभार्थी नहीं हैं।",
+    "पेंशन फ़ंड का प्रबंधन LIC करती है।"
+  ],
+  "benefits_bn": [
+    "60 বছর বয়স থেকে প্রতি মাসে অন্তত ₹3,000 নিশ্চিত পেনশন।",
+    "কেন্দ্রীয় সরকার আপনার কিস্তির সমান টাকা দেয়।",
+    "পেনশন পাওয়ার সময় আপনার মৃত্যু হলে, স্বামী বা স্ত্রী 50% (মাসে ₹1,500) পারিবারিক পেনশন পান, যদি তিনি নিজে আগে থেকে এই প্রকল্পের উপভোক্তা না হন।",
+    "পেনশন তহবিল পরিচালনা করে LIC।"
+  ],
+  "eligibility": [
+    "A small or marginal farmer with up to 2 hectares of cultivable land, listed in the State or UT land records as of 1 August 2019.",
+    "Aged 18 to 40 when you join.",
+    "You pay a monthly contribution of ₹55 to ₹200, depending on your age at entry, until you turn 60."
+  ],
+  "eligibility_hi": [
+    "छोटा या सीमांत किसान, जिसके पास 2 हेक्टेयर तक खेती की ज़मीन हो और जिसका नाम 1 अगस्त 2019 तक राज्य या केंद्र शासित प्रदेश के भूमि रिकॉर्ड में हो।",
+    "जुड़ते समय उम्र 18 से 40 साल।",
+    "जुड़ने की उम्र के हिसाब से हर महीने ₹55 से ₹200 की किस्त, 60 की उम्र तक भरनी होती है।"
+  ],
+  "eligibility_bn": [
+    "ক্ষুদ্র বা প্রান্তিক কৃষক, যাঁর 2 হেক্টর পর্যন্ত চাষের জমি আছে আর যাঁর নাম 1 আগস্ট 2019 পর্যন্ত রাজ্য বা কেন্দ্রশাসিত অঞ্চলের জমির রেকর্ডে আছে।",
+    "যোগ দেওয়ার সময় বয়স 18 থেকে 40 বছর।",
+    "যোগ দেওয়ার বয়স অনুযায়ী মাসে ₹55 থেকে ₹200 কিস্তি, 60 বছর পর্যন্ত দিতে হয়।"
+  ],
+  "exclusions": [
+    "Farmers with more than 2 hectares of cultivable land, or not in the land records as of 1 August 2019.",
+    "People younger than 18 or older than 40 at joining.",
+    "Some other groups are excluded under the scheme guidelines. Check at the Common Service Centre or with your State's PM-KISAN nodal officer before you enrol."
+  ],
+  "exclusions_hi": [
+    "जिन किसानों के पास 2 हेक्टेयर से ज़्यादा खेती की ज़मीन है, या जिनका नाम 1 अगस्त 2019 तक भूमि रिकॉर्ड में नहीं है।",
+    "जुड़ते समय 18 से कम या 40 से ज़्यादा उम्र के लोग।",
+    "योजना के दिशानिर्देशों में कुछ और लोग भी बाहर रखे गए हैं। जुड़ने से पहले कॉमन सर्विस सेंटर या अपने राज्य के PM-KISAN नोडल अधिकारी से पूछ लें।"
+  ],
+  "exclusions_bn": [
+    "যে কৃষকদের 2 হেক্টরের বেশি চাষের জমি আছে, বা যাঁদের নাম 1 আগস্ট 2019 পর্যন্ত জমির রেকর্ডে নেই।",
+    "যোগ দেওয়ার সময় 18-র কম বা 40-এর বেশি বয়সীরা।",
+    "প্রকল্পের নির্দেশিকায় আরও কিছু মানুষকে বাদ রাখা হয়েছে। যোগ দেওয়ার আগে কমন সার্ভিস সেন্টারে বা নিজের রাজ্যের PM-KISAN নোডাল অফিসারের কাছে জেনে নিন।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Register on the scheme portal, pmkmy.gov.in."
+    ],
+    "offline": [
+      "Enrol at the nearest Common Service Centre (CSC), or through the PM-KISAN nodal officer of your State or UT."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "योजना के पोर्टल pmkmy.gov.in पर रजिस्टर करें।"
+    ],
+    "offline": [
+      "पास के कॉमन सर्विस सेंटर (CSC) पर, या अपने राज्य या केंद्र शासित प्रदेश के PM-KISAN नोडल अधिकारी के ज़रिए जुड़ें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "প্রকল্পের পোর্টাল pmkmy.gov.in-এ রেজিস্টার করুন।"
+    ],
+    "offline": [
+      "কাছের কমন সার্ভিস সেন্টারে (CSC), বা নিজের রাজ্য বা কেন্দ্রশাসিত অঞ্চলের PM-KISAN নোডাল অফিসারের মাধ্যমে যোগ দিন।"
+    ]
+  },
+  "documents": [
+    "Aadhaar number",
+    "Bank account number and IFSC or MICR code",
+    "Mobile number",
+    "Your and your spouse's names and dates of birth",
+    "Land records (as required)"
+  ],
+  "documents_hi": [
+    "आधार नंबर",
+    "बैंक खाता नंबर और IFSC या MICR कोड",
+    "मोबाइल नंबर",
+    "आपका और पति या पत्नी का नाम और जन्म तारीख़",
+    "ज़मीन के काग़ज़ (ज़रूरत के अनुसार)"
+  ],
+  "documents_bn": [
+    "আধার নম্বর",
+    "ব্যাংক অ্যাকাউন্ট নম্বর আর IFSC বা MICR কোড",
+    "মোবাইল নম্বর",
+    "আপনার আর স্বামী বা স্ত্রীর নাম ও জন্মতারিখ",
+    "জমির কাগজ (যেমন দরকার)"
+  ],
+  "status_check": [
+    "Log in on pmkmy.gov.in, or ask at the Common Service Centre."
+  ],
+  "status_check_hi": [
+    "pmkmy.gov.in पर लॉग-इन करें, या कॉमन सर्विस सेंटर पर पूछें।"
+  ],
+  "status_check_bn": [
+    "pmkmy.gov.in-এ লগ-ইন করুন, বা কমন সার্ভিস সেন্টারে জিজ্ঞেস করুন।"
+  ],
+  "helpline": [
+    "The Common Service Centre, or your State's PM-KISAN nodal officer.",
+    "A helpline number is not listed here yet (to be confirmed)."
+  ],
+  "helpline_hi": [
+    "कॉमन सर्विस सेंटर, या अपने राज्य के PM-KISAN नोडल अधिकारी।",
+    "हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया (पुष्टि बाकी)।"
+  ],
+  "helpline_bn": [
+    "কমন সার্ভিস সেন্টার, বা নিজের রাজ্যের PM-KISAN নোডাল অফিসার।",
+    "হেল্পলাইন নম্বর এখনও এখানে দেওয়া নেই (যাচাই বাকি)।"
+  ],
+  "official_url": "https://pmkmy.gov.in/",
+  "apply_url": "https://pmkmy.gov.in/",
+  "finder": {
+    "age_min": 18,
+    "age_max": 40,
+    "gender": "any",
+    "occupation": [
+      "farmer"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "Small and marginal farmers with up to 2 hectares in land records as of 1 August 2019.",
+  "finder_note_hi": "1 अगस्त 2019 तक भूमि रिकॉर्ड में 2 हेक्टेयर तक ज़मीन वाले छोटे और सीमांत किसान।",
+  "finder_note_bn": "1 আগস্ট 2019 পর্যন্ত জমির রেকর্ডে 2 হেক্টর পর্যন্ত জমি থাকা ক্ষুদ্র ও প্রান্তিক কৃষক।",
+  "related_calculators": [
+    "retirement-pension-calculators"
+  ],
+  "related_schemes": [
+    "pm-kisan-samman-nidhi",
+    "pm-shram-yogi-maandhan",
+    "atal-pension-yojana",
+    "kisan-credit-card"
+  ],
+  "faqs": [
+    {
+      "q": "What pension does PM-KMY give?",
+      "a": "A minimum assured pension of ₹3,000 a month after age 60."
+    },
+    {
+      "q": "Who can join?",
+      "a": "Small and marginal farmers aged 18 to 40 with up to 2 hectares of cultivable land in the State land records as of 1 August 2019."
+    },
+    {
+      "q": "How much is the contribution?",
+      "a": "₹55 to ₹200 a month depending on your age at entry; the Government pays an equal amount."
+    },
+    {
+      "q": "What does my spouse get?",
+      "a": "If you die while receiving the pension, your spouse gets a family pension of ₹1,500 a month (50%)."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "PM-KMY में कितनी पेंशन मिलती है?",
+      "a": "60 की उम्र के बाद हर महीने कम से कम ₹3,000 की पक्की पेंशन।"
+    },
+    {
+      "q": "कौन जुड़ सकता है?",
+      "a": "18 से 40 साल के छोटे और सीमांत किसान, जिनके पास 1 अगस्त 2019 तक राज्य के भूमि रिकॉर्ड में 2 हेक्टेयर तक खेती की ज़मीन हो।"
+    },
+    {
+      "q": "किस्त कितनी है?",
+      "a": "जुड़ने की उम्र के हिसाब से हर महीने ₹55 से ₹200; उतनी ही रक़म सरकार देती है।"
+    },
+    {
+      "q": "पति या पत्नी को क्या मिलेगा?",
+      "a": "पेंशन मिलते समय आपकी मृत्यु हो जाए, तो पति या पत्नी को हर महीने ₹1,500 (50%) पारिवारिक पेंशन मिलती है।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "PM-KMY-তে কত পেনশন মেলে?",
+      "a": "60 বছরের পরে প্রতি মাসে অন্তত ₹3,000 নিশ্চিত পেনশন।"
+    },
+    {
+      "q": "কে যোগ দিতে পারেন?",
+      "a": "18 থেকে 40 বছর বয়সী ক্ষুদ্র ও প্রান্তিক কৃষক, যাঁদের 1 আগস্ট 2019 পর্যন্ত রাজ্যের জমির রেকর্ডে 2 হেক্টর পর্যন্ত চাষের জমি আছে।"
+    },
+    {
+      "q": "কিস্তি কত?",
+      "a": "যোগ দেওয়ার বয়স অনুযায়ী মাসে ₹55 থেকে ₹200; সমান টাকা সরকার দেয়।"
+    },
+    {
+      "q": "স্বামী বা স্ত্রী কী পাবেন?",
+      "a": "পেনশন পাওয়ার সময় আপনার মৃত্যু হলে, স্বামী বা স্ত্রী মাসে ₹1,500 (50%) পারিবারিক পেনশন পান।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2053142&reg=3&lang=1",
+      "title": "PIB (Sep 2024): Five successful years of PM-KMY",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Verified 2027-01-01 (central-verified/pm-kisan-maandhan.json). RESOLVED contribution range: PIB Sep 2024 states Rs 55 to Rs 200 per month by entry age (the earlier 'Rs 170 at 37' chart reading is superseded). Land-record cut-off 1 Aug 2019, LIC fund manager, family pension Rs 1,500, CSC / nodal officer / portal routes and registration details confirmed by PIB. NOT CONFIRMED (pmkmy.gov.in not reachable), kept off the page: the exclusion list (NPS/ESIC/EPFO members, PM-SYM/PM-LVM subscribers, institutional landholders, officials, income-tax payers, professionals) - the page only says some groups are excluded and to check before enrolling; auto-debit from PM-KISAN instalments; helpline 1800-267-6888; maandhan.in link. 23.38 lakh enrolled as of 6 Aug 2024 (PIB). URLs: pmkmy.gov.in is named by PIB as the registration portal but was NOT opened; the verified file's deep link /scheme/pmkmy was replaced with the site root to avoid a broken path; check it before publishing. Finder residence 'any' (the verified file said rural, but eligibility is by land records, not where you live); states all.",
+  "calculator_is_own": false
+}

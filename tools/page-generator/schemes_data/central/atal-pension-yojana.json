@@ -5,141 +5,138 @@
   "name_en": "Atal Pension Yojana (APY)",
   "name_hi": "अटल पेंशन योजना (APY)",
   "name_bn": "অটল পেনশন যোজনা (APY)",
-  "ministry": "Government of India; pension regulator PFRDA",
-  "ministry_hi": "भारत सरकार; पेंशन नियामक PFRDA",
-  "ministry_bn": "ভারত সরকার; পেনশন নিয়ন্ত্রক PFRDA",
+  "ministry": "Government of India, Ministry of Finance (Department of Financial Services); administered by the pension regulator PFRDA",
+  "ministry_hi": "भारत सरकार, वित्त मंत्रालय (वित्तीय सेवा विभाग); संचालन पेंशन नियामक PFRDA करता है",
+  "ministry_bn": "ভারত সরকার, অর্থ মন্ত্রক (আর্থিক পরিষেবা দপ্তর); পরিচালনা করে পেনশন নিয়ন্ত্রক PFRDA",
   "category": "pension",
   "audience": ["workers"],
-  "summary": "Atal Pension Yojana: a fixed pension of ₹1,000 to ₹5,000 a month from age 60, for people aged 18 to 40 who do not pay income tax: who can join, how, and the cost.",
-  "summary_hi": "अटल पेंशन योजना: 60 की उम्र से हर महीने ₹1,000 से ₹5,000 की तय पेंशन। 18 से 40 साल के वे लोग जुड़ सकते हैं जो इनकम टैक्स नहीं भरते। कैसे जुड़ें, कितना लगेगा।",
-  "summary_bn": "অটল পেনশন যোজনা: 60 বছর বয়স থেকে প্রতি মাসে ₹1,000 থেকে ₹5,000 নির্দিষ্ট পেনশন। আয়কর দেন না এমন 18 থেকে 40 বছর বয়সীরা যোগ দিতে পারেন। কীভাবে, কত খরচ।",
+  "summary": "Atal Pension Yojana: a Government-guaranteed pension of ₹1,000 to ₹5,000 a month from age 60, for people aged 18 to 40 who do not pay income tax.",
+  "summary_hi": "अटल पेंशन योजना: 60 की उम्र से हर महीने ₹1,000 से ₹5,000 की सरकारी गारंटी वाली पेंशन। 18 से 40 साल के वे लोग जुड़ सकते हैं जो इनकम टैक्स नहीं भरते।",
+  "summary_bn": "অটল পেনশন যোজনা: 60 বছর বয়স থেকে প্রতি মাসে ₹1,000 থেকে ₹5,000 সরকারি গ্যারান্টির পেনশন। আয়কর দেন না এমন 18 থেকে 40 বছর বয়সীরা যোগ দিতে পারেন।",
   "benefits": [
-    "A fixed monthly pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000 or ₹5,000 from age 60, for life. You choose the amount when you join.",
-    "After your death the same pension is paid to your spouse for life.",
-    "After both of you, the corpus goes to your nominee: ₹1.7 lakh for a ₹1,000 pension up to ₹8.5 lakh for ₹5,000.",
-    "The monthly contribution comes from the Government's fixed chart and depends only on your joining age and the pension you choose. For a ₹5,000 pension it is ₹210 a month if you join at 18 and ₹1,454 a month if you join at 40.",
-    "Contributions count for the Section 80CCD(1) deduction in the old tax regime (this matters to people who joined before October 2022). The pension you receive is taxable."
+    "A Government-guaranteed minimum pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000 or ₹5,000 a month from age 60. You choose the amount when you join, and your contribution depends on it.",
+    "After your death the same pension is paid to your spouse.",
+    "After both of you, the pension corpus built up until age 60 is returned to your nominee.",
+    "If you die before 60, your spouse can keep paying the contributions until the date you would have turned 60.",
+    "You can pay the contribution monthly, quarterly or half-yearly, by auto-debit from your savings account."
   ],
   "benefits_hi": [
-    "60 की उम्र से ज़िंदगी भर हर महीने ₹1,000, ₹2,000, ₹3,000, ₹4,000 या ₹5,000 की तय पेंशन। रक़म आप जुड़ते समय चुनते हैं।",
-    "आपकी मृत्यु के बाद उतनी ही पेंशन ज़िंदगी भर आपके पति या पत्नी को मिलती है।",
-    "आप दोनों के बाद जमा फ़ंड नॉमिनी को मिलता है: ₹1,000 पेंशन पर ₹1.7 लाख से ₹5,000 पेंशन पर ₹8.5 लाख तक।",
-    "हर महीने की किस्त सरकार के तय चार्ट से आती है और सिर्फ़ जुड़ने की उम्र और चुनी गई पेंशन पर निर्भर है। ₹5,000 पेंशन के लिए 18 की उम्र में जुड़ें तो ₹210 महीना, 40 की उम्र में ₹1,454 महीना।",
-    "पुरानी टैक्स व्यवस्था में किस्त पर धारा 80CCD(1) की छूट मिलती है (यह उनके काम की है जो अक्टूबर 2022 से पहले जुड़े)। मिलने वाली पेंशन पर टैक्स लगता है।"
+    "60 की उम्र से हर महीने ₹1,000, ₹2,000, ₹3,000, ₹4,000 या ₹5,000 की सरकारी गारंटी वाली न्यूनतम पेंशन। रक़म आप जुड़ते समय चुनते हैं, और आपकी किस्त उसी पर निर्भर है।",
+    "आपकी मृत्यु के बाद उतनी ही पेंशन आपके पति या पत्नी को मिलती है।",
+    "आप दोनों के बाद, 60 की उम्र तक जमा हुआ पेंशन फ़ंड आपके नॉमिनी को लौटा दिया जाता है।",
+    "अगर 60 से पहले आपकी मृत्यु हो जाए, तो पति या पत्नी उस तारीख़ तक किस्त भरते रह सकते हैं जब आप 60 के होते।",
+    "किस्त हर महीने, हर तिमाही या हर छह महीने भर सकते हैं; यह बचत खाते से अपने-आप कटती है।"
   ],
   "benefits_bn": [
-    "60 বছর বয়স থেকে সারা জীবন প্রতি মাসে ₹1,000, ₹2,000, ₹3,000, ₹4,000 বা ₹5,000 নির্দিষ্ট পেনশন। অঙ্কটা যোগ দেওয়ার সময় আপনিই বেছে নেন।",
-    "আপনার মৃত্যুর পরে একই পেনশন সারা জীবন আপনার স্বামী বা স্ত্রী পান।",
-    "আপনাদের দুজনের পরে জমা তহবিল নমিনি পান: ₹1,000 পেনশনে ₹1.7 লাখ থেকে ₹5,000 পেনশনে ₹8.5 লাখ পর্যন্ত।",
-    "মাসিক কিস্তি ঠিক হয় সরকারের নির্দিষ্ট চার্ট থেকে, শুধু যোগ দেওয়ার বয়স আর বেছে নেওয়া পেনশনের উপর। ₹5,000 পেনশনের জন্য 18 বছরে যোগ দিলে মাসে ₹210, 40 বছরে যোগ দিলে মাসে ₹1,454।",
-    "পুরনো কর ব্যবস্থায় কিস্তিতে ধারা 80CCD(1)-এর ছাড় মেলে (অক্টোবর 2022-এর আগে যাঁরা যোগ দিয়েছেন, তাঁদের কাজে লাগে)। যে পেনশন পাবেন তাতে কর লাগে।"
+    "60 বছর বয়স থেকে প্রতি মাসে ₹1,000, ₹2,000, ₹3,000, ₹4,000 বা ₹5,000 সরকারি গ্যারান্টির ন্যূনতম পেনশন। অঙ্কটা যোগ দেওয়ার সময় আপনিই বেছে নেন, আর আপনার কিস্তি তার উপরেই নির্ভর করে।",
+    "আপনার মৃত্যুর পরে একই পেনশন আপনার স্বামী বা স্ত্রী পান।",
+    "আপনাদের দুজনের পরে, 60 বছর পর্যন্ত জমা হওয়া পেনশন তহবিল আপনার নমিনিকে ফেরত দেওয়া হয়।",
+    "60-এর আগে আপনার মৃত্যু হলে, আপনার 60 বছর হওয়ার তারিখ পর্যন্ত স্বামী বা স্ত্রী কিস্তি দিয়ে যেতে পারেন।",
+    "কিস্তি প্রতি মাসে, তিন মাসে বা ছয় মাসে দেওয়া যায়; সেভিংস অ্যাকাউন্ট থেকে নিজে থেকে কাটে।"
   ],
   "eligibility": [
-    "Indian citizens aged 18 to 40.",
-    "You need a savings account at a bank or a post office; the contribution is auto-debited from it monthly, quarterly or half-yearly.",
-    "Your type of job does not matter, and EPF members can join too. It is most useful for people without a formal pension."
+    "Indian citizens aged 18 to 40 (you must join before you turn 40).",
+    "You need a savings account at a bank or a post office.",
+    "You must not be an income-tax payer."
   ],
   "eligibility_hi": [
-    "18 से 40 साल के भारतीय नागरिक।",
-    "बैंक या पोस्ट ऑफ़िस में बचत खाता होना चाहिए; किस्त उसी से हर महीने, हर तिमाही या हर छह महीने अपने-आप कटती है।",
-    "आपकी नौकरी कैसी है, इससे फ़र्क नहीं पड़ता; EPF वाले भी जुड़ सकते हैं। सबसे ज़्यादा फ़ायदा उन्हें है जिनके पास नौकरी वाली पेंशन नहीं है।"
+    "18 से 40 साल के भारतीय नागरिक (40 के होने से पहले जुड़ना होगा)।",
+    "बैंक या पोस्ट ऑफ़िस में बचत खाता होना चाहिए।",
+    "आप इनकम टैक्स भरने वाले नहीं होने चाहिए।"
   ],
   "eligibility_bn": [
-    "18 থেকে 40 বছর বয়সী ভারতীয় নাগরিক।",
-    "ব্যাংক বা পোস্ট অফিসে সেভিংস অ্যাকাউন্ট লাগবে; কিস্তি সেখান থেকেই প্রতি মাসে, তিন মাসে বা ছয় মাসে নিজে থেকে কাটে।",
-    "কী কাজ করেন তাতে কিছু যায় আসে না; EPF-এর সদস্যরাও যোগ দিতে পারেন। যাঁদের চাকরির পেনশন নেই, তাঁদের জন্য সবচেয়ে কাজের।"
+    "18 থেকে 40 বছর বয়সী ভারতীয় নাগরিক (40 বছর হওয়ার আগে যোগ দিতে হবে)।",
+    "ব্যাংক বা পোস্ট অফিসে সেভিংস অ্যাকাউন্ট লাগবে।",
+    "আপনি আয়কর দাতা হলে চলবে না।"
   ],
   "exclusions": [
-    "Anyone who is, or has been, an income-tax payer cannot join from 1 October 2022. If a taxpayer joins after that date, the account is closed and the contributions are returned. Taxpayers who joined before that date can continue.",
-    "People younger than 18 or older than 40."
+    "Income-tax payers cannot join.",
+    "Only one APY account per person.",
+    "Leaving before 60 is allowed only in limited cases. If you leave voluntarily, any Government co-contribution and the earnings on it are deducted."
   ],
   "exclusions_hi": [
-    "जो इनकम टैक्स भरते हैं या कभी भर चुके हैं, वे 1 अक्टूबर 2022 से नहीं जुड़ सकते। उसके बाद कोई टैक्सपेयर जुड़ जाए तो खाता बंद करके जमा पैसा लौटा दिया जाता है। उससे पहले जुड़े टैक्सपेयर खाता चालू रख सकते हैं।",
-    "18 से कम या 40 से ज़्यादा उम्र के लोग।"
+    "इनकम टैक्स भरने वाले नहीं जुड़ सकते।",
+    "एक व्यक्ति का एक ही APY खाता हो सकता है।",
+    "60 से पहले योजना छोड़ना सिर्फ़ कुछ ख़ास हालात में हो सकता है। अपनी मर्ज़ी से छोड़ें तो सरकार का सह-योगदान (अगर मिला हो) और उस पर हुई कमाई काट ली जाती है।"
   ],
   "exclusions_bn": [
-    "যাঁরা আয়কর দেন বা কখনো দিয়েছেন, তাঁরা 1 অক্টোবর 2022 থেকে যোগ দিতে পারেন না। তারপরে কোনো করদাতা যোগ দিলে অ্যাকাউন্ট বন্ধ করে জমা টাকা ফেরত দেওয়া হয়। তার আগে যোগ দেওয়া করদাতারা অ্যাকাউন্ট চালিয়ে যেতে পারেন।",
-    "18 বছরের কম বা 40 বছরের বেশি বয়সীরা।"
+    "আয়কর দাতারা যোগ দিতে পারেন না।",
+    "একজনের একটাই APY অ্যাকাউন্ট থাকতে পারে।",
+    "60-এর আগে প্রকল্প ছাড়া যায় শুধু কিছু নির্দিষ্ট ক্ষেত্রে। নিজের ইচ্ছায় ছাড়লে সরকারের সহ-অবদান (যদি পেয়ে থাকেন) আর তার উপর আয় কেটে নেওয়া হয়।"
   ],
   "how_to_apply": {
     "online": [
-      "Log in to your own bank's internet banking or app and choose Atal Pension Yojana.",
-      "Authenticate with Aadhaar, pick the pension amount and how often to pay (monthly, quarterly or half-yearly).",
-      "Pay the first contribution from your linked account. You get an acknowledgement and your PRAN (Permanent Retirement Account Number)."
+      "If your bank offers it, join through your bank's internet banking or mobile banking by choosing Atal Pension Yojana."
     ],
     "offline": [
       "Go to the bank branch or post office where you have your savings account.",
-      "Fill in the APY registration form with your Aadhaar and account details, the pension amount and the payment frequency.",
-      "Keep enough balance for the first contribution. The branch gives you an acknowledgement number."
+      "Fill in the APY registration form with the pension amount, how often you will pay, and your nominee's and spouse's details.",
+      "Sign the auto-debit mandate so the contribution is taken from your account."
     ]
   },
   "how_to_apply_hi": {
     "online": [
-      "अपने बैंक की नेट बैंकिंग या ऐप में लॉग-इन करें और अटल पेंशन योजना चुनें।",
-      "आधार से पुष्टि करें, पेंशन की रक़म और किस्त कितने समय में भरनी है (महीना, तिमाही या छमाही) चुनें।",
-      "जुड़े खाते से पहली किस्त भरें। आपको पावती और PRAN (परमानेंट रिटायरमेंट अकाउंट नंबर) मिलता है।"
+      "अगर आपका बैंक यह सुविधा देता है, तो बैंक की नेट बैंकिंग या मोबाइल बैंकिंग में अटल पेंशन योजना चुनकर जुड़ें।"
     ],
     "offline": [
       "जिस बैंक शाखा या पोस्ट ऑफ़िस में आपका बचत खाता है, वहाँ जाएँ।",
-      "APY फ़ॉर्म में आधार और खाते की जानकारी, पेंशन की रक़म और किस्त का तरीक़ा भरें।",
-      "पहली किस्त के लिए खाते में पैसा रखें। शाखा आपको पावती नंबर देती है।"
+      "APY फ़ॉर्म में पेंशन की रक़म, किस्त कितने समय में भरेंगे, और नॉमिनी व पति या पत्नी की जानकारी भरें।",
+      "ऑटो-डेबिट की सहमति पर दस्तख़त करें, ताकि किस्त आपके खाते से कटे।"
     ]
   },
   "how_to_apply_bn": {
     "online": [
-      "নিজের ব্যাংকের নেট ব্যাংকিং বা অ্যাপে লগ-ইন করে অটল পেনশন যোজনা বেছে নিন।",
-      "আধার দিয়ে যাচাই করুন, পেনশনের অঙ্ক আর কত দিন অন্তর কিস্তি দেবেন (মাসে, তিন মাসে বা ছয় মাসে) বেছে নিন।",
-      "যুক্ত অ্যাকাউন্ট থেকে প্রথম কিস্তি দিন। একটা প্রাপ্তিস্বীকার আর PRAN (পার্মানেন্ট রিটায়ারমেন্ট অ্যাকাউন্ট নম্বর) পাবেন।"
+      "আপনার ব্যাংক এই সুবিধা দিলে, ব্যাংকের নেট ব্যাংকিং বা মোবাইল ব্যাংকিংয়ে অটল পেনশন যোজনা বেছে যোগ দিন।"
     ],
     "offline": [
       "যে ব্যাংক শাখা বা পোস্ট অফিসে আপনার সেভিংস অ্যাকাউন্ট, সেখানে যান।",
-      "APY ফর্মে আধার আর অ্যাকাউন্টের তথ্য, পেনশনের অঙ্ক আর কিস্তির ধরন লিখুন।",
-      "প্রথম কিস্তির টাকা অ্যাকাউন্টে রাখুন। শাখা একটা প্রাপ্তিস্বীকার নম্বর দেবে।"
+      "APY ফর্মে পেনশনের অঙ্ক, কত দিন অন্তর কিস্তি দেবেন, আর নমিনি ও স্বামী বা স্ত্রীর তথ্য লিখুন।",
+      "অটো-ডেবিটের সম্মতিতে সই করুন, যাতে কিস্তি আপনার অ্যাকাউন্ট থেকে কাটে।"
     ]
   },
   "documents": [
-    "Aadhaar card",
     "Savings account at a bank or post office",
-    "Identity and address proof",
-    "Mobile number"
+    "APY registration form",
+    "Mobile number",
+    "Nominee's and spouse's details"
   ],
   "documents_hi": [
-    "आधार कार्ड",
     "बैंक या पोस्ट ऑफ़िस में बचत खाता",
-    "पहचान और पते का प्रमाण",
-    "मोबाइल नंबर"
+    "APY रजिस्ट्रेशन फ़ॉर्म",
+    "मोबाइल नंबर",
+    "नॉमिनी और पति या पत्नी की जानकारी"
   ],
   "documents_bn": [
-    "আধার কার্ড",
     "ব্যাংক বা পোস্ট অফিসে সেভিংস অ্যাকাউন্ট",
-    "পরিচয় আর ঠিকানার প্রমাণ",
-    "মোবাইল নম্বর"
+    "APY রেজিস্ট্রেশন ফর্ম",
+    "মোবাইল নম্বর",
+    "নমিনি আর স্বামী বা স্ত্রীর তথ্য"
   ],
   "status_check": [
-    "Keep the acknowledgement number and your PRAN from registration; quote them at your branch for any query.",
-    "Each contribution shows as an auto-debit in your passbook or account statement. A small penalty is added for each month a contribution is late, so keep enough balance on the due date."
+    "Ask at your bank branch or post office.",
+    "You also receive account statements from time to time."
   ],
   "status_check_hi": [
-    "जुड़ते समय मिला पावती नंबर और PRAN सँभालकर रखें; कोई भी सवाल हो तो शाखा में यही बताएँ।",
-    "हर किस्त पासबुक या खाते के स्टेटमेंट में ऑटो-डेबिट के रूप में दिखती है। देर से भरी किस्त पर हर महीने छोटा-सा जुर्माना लगता है, इसलिए तारीख़ पर खाते में पैसा रखें।"
+    "अपनी बैंक शाखा या पोस्ट ऑफ़िस में पूछें।",
+    "समय-समय पर आपको खाते का स्टेटमेंट भी मिलता है।"
   ],
   "status_check_bn": [
-    "যোগ দেওয়ার সময় পাওয়া প্রাপ্তিস্বীকার নম্বর আর PRAN যত্ন করে রাখুন; কোনো প্রশ্ন থাকলে শাখায় এগুলোই বলুন।",
-    "প্রতিটা কিস্তি পাসবই বা অ্যাকাউন্ট স্টেটমেন্টে অটো-ডেবিট হিসেবে দেখা যায়। দেরিতে দেওয়া কিস্তিতে প্রতি মাসে অল্প জরিমানা লাগে, তাই নির্দিষ্ট তারিখে অ্যাকাউন্টে টাকা রাখুন।"
+    "নিজের ব্যাংক শাখা বা পোস্ট অফিসে জিজ্ঞেস করুন।",
+    "মাঝে মাঝে অ্যাকাউন্ট স্টেটমেন্টও পাবেন।"
   ],
   "helpline": [
-    "The bank branch or post office where your APY account is.",
-    "Official information: PFRDA, the pension regulator (pfrda.org.in). A helpline number is not listed here yet (to be confirmed)."
+    "The bank branch where your APY account is.",
+    "For an account at a post office: India Post helpline 1800-266-6868."
   ],
   "helpline_hi": [
-    "वह बैंक शाखा या पोस्ट ऑफ़िस जहाँ आपका APY खाता है।",
-    "आधिकारिक जानकारी: पेंशन नियामक PFRDA (pfrda.org.in)। हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है (पुष्टि बाक़ी)।"
+    "वह बैंक शाखा जहाँ आपका APY खाता है।",
+    "पोस्ट ऑफ़िस वाले खाते के लिए: इंडिया पोस्ट हेल्पलाइन 1800-266-6868।"
   ],
   "helpline_bn": [
-    "যে ব্যাংক শাখা বা পোস্ট অফিসে আপনার APY অ্যাকাউন্ট।",
-    "সরকারি তথ্য: পেনশন নিয়ন্ত্রক PFRDA (pfrda.org.in)। হেল্পলাইন নম্বর এখনও এখানে দেওয়া হয়নি (যাচাই বাকি)।"
+    "যে ব্যাংক শাখায় আপনার APY অ্যাকাউন্ট।",
+    "পোস্ট অফিসের অ্যাকাউন্টের জন্য: ইন্ডিয়া পোস্ট হেল্পলাইন 1800-266-6868।"
   ],
-  "official_url": "https://www.pfrda.org.in/",
+  "official_url": "https://www.indiapost.gov.in/insurance-services/apy",
   "apply_url": null,
   "finder": {
     "age_min": 18,
@@ -154,41 +151,48 @@
   "finder_note_hi": "इनकम टैक्स भरने वालों के लिए नहीं।",
   "finder_note_bn": "আয়কর দাতাদের জন্য নয়।",
   "related_calculators": ["apy-calculator", "national-pension-system-nps-calculator", "retirement-pension-calculators"],
-  "related_schemes": ["pm-suraksha-bima-yojana", "pm-jeevan-jyoti-bima-yojana"],
+  "related_schemes": ["pm-shram-yogi-maandhan", "national-pension-system", "pm-suraksha-bima-yojana", "pm-jeevan-jyoti-bima-yojana"],
   "faqs": [
-    {"q": "What happens if an APY member dies?",
-     "a": "After 60, the same pension is paid to the spouse for life, and after both of you the corpus goes to the nominee. Before 60, the spouse can continue the account until the member's 60th birthday and then get the pension, or close it and take the corpus."},
+    {"q": "How much pension can I get under APY?",
+     "a": "You choose a guaranteed pension of ₹1,000, ₹2,000, ₹3,000, ₹4,000 or ₹5,000 a month, paid from age 60."},
+    {"q": "Can an income-tax payer join APY?",
+     "a": "No. APY is for people aged 18 to 40 with a savings account who are not income-tax payers."},
+    {"q": "What is the monthly contribution?",
+     "a": "It depends on your age when you join and the pension you choose. Use the APY calculator on this site, or ask your bank for the official contribution chart."},
+    {"q": "What happens after my death?",
+     "a": "Your spouse gets the same pension, and after both of you the corpus built up until 60 goes to your nominee. If you die before 60, your spouse can keep paying until the date you would have turned 60."},
     {"q": "Can I leave APY before 60?",
-     "a": "You can exit voluntarily before 60, but you get back only your own contributions with the returns actually earned on them, minus charges; the guaranteed pension is lost. Exit before 60 is also allowed on death or a terminal illness."},
-    {"q": "Do new members get a government co-contribution?",
-     "a": "No. Only subscribers who joined between 1 June 2015 and 31 March 2016, and were not taxpayers, got it for 5 years."},
-    {"q": "Can I change my pension amount later?",
-     "a": "Yes. It needs a request at your bank, following the scheme's rules."}
+     "a": "Only in limited cases. On a voluntary exit, any Government co-contribution and the earnings on it are deducted."}
   ],
   "faqs_hi": [
-    {"q": "APY सदस्य की मृत्यु हो जाए तो क्या होता है?",
-     "a": "60 के बाद उतनी ही पेंशन ज़िंदगी भर पति या पत्नी को मिलती है, और दोनों के बाद जमा फ़ंड नॉमिनी को। 60 से पहले मृत्यु हो तो पति या पत्नी सदस्य के 60वें जन्मदिन तक खाता चालू रखकर फिर पेंशन ले सकते हैं, या खाता बंद करके जमा फ़ंड ले सकते हैं।"},
+    {"q": "APY में कितनी पेंशन मिल सकती है?",
+     "a": "आप हर महीने ₹1,000, ₹2,000, ₹3,000, ₹4,000 या ₹5,000 की गारंटी वाली पेंशन चुनते हैं, जो 60 की उम्र से मिलती है।"},
+    {"q": "क्या इनकम टैक्स भरने वाले APY में जुड़ सकते हैं?",
+     "a": "नहीं। APY 18 से 40 साल के उन लोगों के लिए है जिनका बचत खाता है और जो इनकम टैक्स नहीं भरते।"},
+    {"q": "हर महीने कितनी किस्त भरनी होगी?",
+     "a": "यह जुड़ने की उम्र और चुनी गई पेंशन पर निर्भर है। इस साइट का APY कैलकुलेटर देखें, या अपने बैंक से सरकारी किस्त चार्ट माँगें।"},
+    {"q": "मेरी मृत्यु के बाद क्या होगा?",
+     "a": "पति या पत्नी को उतनी ही पेंशन मिलेगी, और दोनों के बाद 60 की उम्र तक जमा फ़ंड नॉमिनी को मिलेगा। 60 से पहले मृत्यु हो तो पति या पत्नी उस तारीख़ तक किस्त भर सकते हैं जब आप 60 के होते।"},
     {"q": "क्या 60 से पहले APY छोड़ सकते हैं?",
-     "a": "अपनी मर्ज़ी से 60 से पहले निकल सकते हैं, पर तब सिर्फ़ आपकी अपनी जमा रक़म और उस पर सच में कमाया गया रिटर्न, ख़र्च काटकर, मिलता है; पक्की पेंशन नहीं मिलती। मृत्यु या गंभीर लाइलाज बीमारी में भी 60 से पहले निकलने की छूट है।"},
-    {"q": "क्या नए सदस्यों को सरकार का सह-योगदान मिलता है?",
-     "a": "नहीं। यह सिर्फ़ उन्हें 5 साल तक मिला जो 1 जून 2015 से 31 मार्च 2016 के बीच जुड़े थे और टैक्सपेयर नहीं थे।"},
-    {"q": "क्या बाद में पेंशन की रक़म बदल सकते हैं?",
-     "a": "हाँ। इसके लिए योजना के नियमों के हिसाब से अपने बैंक में अनुरोध देना होता है।"}
+     "a": "सिर्फ़ कुछ ख़ास हालात में। अपनी मर्ज़ी से छोड़ने पर सरकार का सह-योगदान (अगर मिला हो) और उस पर हुई कमाई काट ली जाती है।"}
   ],
   "faqs_bn": [
-    {"q": "APY সদস্যের মৃত্যু হলে কী হয়?",
-     "a": "60-এর পরে একই পেনশন সারা জীবন স্বামী বা স্ত্রী পান, আর দুজনের পরে জমা তহবিল পান নমিনি। 60-এর আগে মৃত্যু হলে স্বামী বা স্ত্রী সদস্যের 60তম জন্মদিন পর্যন্ত অ্যাকাউন্ট চালিয়ে তারপর পেনশন নিতে পারেন, অথবা অ্যাকাউন্ট বন্ধ করে জমা তহবিল নিতে পারেন।"},
+    {"q": "APY-তে কত পেনশন পাওয়া যায়?",
+     "a": "আপনি প্রতি মাসে ₹1,000, ₹2,000, ₹3,000, ₹4,000 বা ₹5,000 গ্যারান্টির পেনশন বেছে নেন, যা 60 বছর বয়স থেকে মেলে।"},
+    {"q": "আয়কর দাতারা কি APY-তে যোগ দিতে পারেন?",
+     "a": "না। APY 18 থেকে 40 বছর বয়সী তাঁদের জন্য, যাঁদের সেভিংস অ্যাকাউন্ট আছে আর যাঁরা আয়কর দেন না।"},
+    {"q": "মাসে কত কিস্তি দিতে হবে?",
+     "a": "এটা নির্ভর করে যোগ দেওয়ার বয়স আর বেছে নেওয়া পেনশনের উপর। এই সাইটের APY ক্যালকুলেটর দেখুন, বা নিজের ব্যাংকে সরকারি কিস্তির চার্ট চান।"},
+    {"q": "আমার মৃত্যুর পরে কী হবে?",
+     "a": "স্বামী বা স্ত্রী একই পেনশন পাবেন, আর দুজনের পরে 60 বছর পর্যন্ত জমা তহবিল পাবেন নমিনি। 60-এর আগে মৃত্যু হলে, আপনার 60 বছর হওয়ার তারিখ পর্যন্ত স্বামী বা স্ত্রী কিস্তি দিতে পারেন।"},
     {"q": "60-এর আগে কি APY ছাড়া যায়?",
-     "a": "নিজের ইচ্ছায় 60-এর আগে বেরোনো যায়, কিন্তু তখন শুধু নিজের জমা টাকা আর তাতে সত্যিই যা আয় হয়েছে, খরচ বাদ দিয়ে, ফেরত পাবেন; নিশ্চিত পেনশন আর থাকে না। মৃত্যু বা দুরারোগ্য অসুখে 60-এর আগে বেরোনোর ছাড় আছে।"},
-    {"q": "নতুন সদস্যরা কি সরকারের সহ-অবদান পান?",
-     "a": "না। শুধু যাঁরা 1 জুন 2015 থেকে 31 মার্চ 2016-এর মধ্যে যোগ দিয়েছিলেন আর করদাতা ছিলেন না, তাঁরা 5 বছর এটা পেয়েছেন।"},
-    {"q": "পরে কি পেনশনের অঙ্ক বদলানো যায়?",
-     "a": "হ্যাঁ। প্রকল্পের নিয়ম মেনে নিজের ব্যাংকে অনুরোধ করতে হয়।"}
+     "a": "শুধু কিছু নির্দিষ্ট ক্ষেত্রে। নিজের ইচ্ছায় ছাড়লে সরকারের সহ-অবদান (যদি পেয়ে থাকেন) আর তার উপর আয় কেটে নেওয়া হয়।"}
   ],
   "sources": [
-    {"url": "https://www.pfrda.org.in/", "title": "Pension Fund Regulatory and Development Authority (PFRDA): APY contribution chart", "accessed": "2026-12-27"}
+    {"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&reg=3&lang=1", "title": "PIB (9 May 2026): Jan Suraksha schemes complete 11 years", "accessed": "2027-01-01"},
+    {"url": "https://www.indiapost.gov.in/insurance-services/apy", "title": "India Post: APY page (FAQ PDF)", "accessed": "2027-01-01"}
   ],
-  "last_checked": "2026-12-27",
-  "confidence": "partly verified",
-  "notes": "Phase 1 seed: every fact is copied from the site's own apy-calculator pages (en modified 27 Dec 2026, hi/bn 28 Dec 2026). Not yet re-checked against pfrda.org.in or npscra.nsdl.co.in; do that before marking verified."
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Verified 2027-01-01 (central-verified/atal-pension-yojana.json). Ages, pension amounts, non-taxpayer condition, spouse continuation and payment modes confirmed by PIB 9 May 2026; one-account and exit rules from APY FAQ on India Post. India Post helpline 1800-266-6868 as in the verified file. NOT CONFIRMED THIS RUN (pfrda.org.in unreachable), so removed from the page: the 1 Oct 2022 start date of the taxpayer bar and the treatment of accounts opened before it; the contribution chart figures (Rs 42-210 at 18, Rs 291-1,454 at 40); the nominee corpus figures Rs 1.7 lakh to Rs 8.5 lakh; the Section 80CCD(1) tax point; the 2015-16 co-contribution window; changing the pension amount; PRAN, late-payment penalty and Aadhaar authentication details; 'EPF members can join'; eAPY link and APY helpline 1800-889-1030. 9.04 crore enrolments by 30 Apr 2026 (PIB). apply_url set to null: the India Post APY page is an information/FAQ page, and you join at the bank or post office. financialservices.gov.in, jansuraksha.gov.in and pfrda.org.in could not be opened; re-check the Jan Suraksha portal link before publishing."
 }

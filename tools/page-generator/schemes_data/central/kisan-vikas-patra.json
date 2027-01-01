@@ -1,0 +1,227 @@
+{
+  "slug": "kisan-vikas-patra",
+  "level": "central",
+  "state": null,
+  "status": "active",
+  "name_en": "Kisan Vikas Patra (KVP)",
+  "name_hi": "किसान विकास पत्र (KVP)",
+  "name_bn": "কিষাণ বিকাশ পত্র (KVP)",
+  "ministry": "Government of India, Ministry of Finance (Department of Economic Affairs)",
+  "ministry_hi": "भारत सरकार, वित्त मंत्रालय (आर्थिक कार्य विभाग)",
+  "ministry_bn": "ভারত সরকার, অর্থ মন্ত্রক (আর্থিক বিষয়ক দপ্তর)",
+  "category": "savings",
+  "audience": [
+    "all"
+  ],
+  "summary": "Kisan Vikas Patra: a Government-backed certificate in which your money doubles by maturity. Invest from ₹1,000 with no upper limit, at post offices.",
+  "summary_hi": "किसान विकास पत्र: सरकारी बचत पत्र, जिसमें पूरा होने पर आपका पैसा दोगुना हो जाता है। ₹1,000 से शुरू, ऊपर कोई सीमा नहीं; पोस्ट ऑफ़िस में।",
+  "summary_bn": "কিষাণ বিকাশ পত্র: সরকারি সঞ্চয় পত্র, মেয়াদ শেষে আপনার টাকা দ্বিগুণ হয়। ₹1,000 থেকে শুরু, ওপরে কোনো সীমা নেই; পোস্ট অফিসে।",
+  "benefits": [
+    "Invest at least ₹1,000, in multiples of ₹100. There is no maximum limit.",
+    "The amount you invest doubles at maturity. The time it takes is fixed by the interest rate in force on the day you invest; see the current rate and period on the KVP calculator.",
+    "The certificate can be pledged or transferred as security, for example to banks, co-operative societies, government companies, approved housing finance companies and others listed in the rules.",
+    "Early closure is allowed on the death of the holder, on forfeiture by a pledgee or on a court order. The rules also set the amount payable if an account is closed after 2 years 6 months; ask your post office."
+  ],
+  "benefits_hi": [
+    "कम से कम ₹1,000 लगाएँ, ₹100 के गुणक में। ज़्यादा से ज़्यादा की कोई सीमा नहीं।",
+    "पूरा होने पर लगाई गई रक़म दोगुनी हो जाती है। इसमें कितना समय लगेगा, यह निवेश के दिन लागू ब्याज दर से तय होता है; मौजूदा दर और अवधि KVP कैलकुलेटर पर देखें।",
+    "बचत पत्र ज़मानत के तौर पर गिरवी या ट्रांसफ़र किया जा सकता है, जैसे बैंक, सहकारी समितियाँ, सरकारी कंपनियाँ, मान्य हाउसिंग फ़ाइनेंस कंपनियाँ और नियमों में लिखे दूसरे संस्थान।",
+    "खाताधारक की मृत्यु, गिरवी रखने वाले द्वारा ज़ब्ती या अदालत के आदेश पर समय से पहले बंद हो सकता है। 2 साल 6 महीने के बाद बंद करने पर कितना मिलेगा, यह भी नियमों में तय है; पोस्ट ऑफ़िस से पूछें।"
+  ],
+  "benefits_bn": [
+    "কমপক্ষে ₹1,000 রাখুন, ₹100-এর গুণিতকে। সর্বোচ্চ কোনো সীমা নেই।",
+    "মেয়াদ শেষে রাখা টাকা দ্বিগুণ হয়। কত সময় লাগবে তা ঠিক হয় বিনিয়োগের দিনের সুদের হারে; এখনকার হার আর মেয়াদ KVP ক্যালকুলেটরে দেখুন।",
+    "পত্রটি জামানত হিসেবে বন্ধক বা হস্তান্তর করা যায়, যেমন ব্যাংক, সমবায় সমিতি, সরকারি কোম্পানি, অনুমোদিত হাউজিং ফিনান্স কোম্পানি আর নিয়মে লেখা অন্যান্য প্রতিষ্ঠানে।",
+    "অ্যাকাউন্টধারীর মৃত্যু, বন্ধকগ্রহীতার বাজেয়াপ্ত করা বা আদালতের আদেশে মেয়াদের আগে বন্ধ করা যায়। 2 বছর 6 মাস পরে বন্ধ করলে কত মিলবে তাও নিয়মে ঠিক করা আছে; পোস্ট অফিসে জেনে নিন।"
+  ],
+  "eligibility": [
+    "A resident Indian citizen: one adult alone, or a joint account of up to 3 adults.",
+    "A guardian on behalf of a minor or a person of unsound mind; a minor aged 10 or above can hold one in their own name.",
+    "You can open any number of accounts."
+  ],
+  "eligibility_hi": [
+    "भारत में रहने वाला भारतीय नागरिक: एक वयस्क अकेले, या ज़्यादा से ज़्यादा 3 वयस्कों का जॉइंट खाता।",
+    "नाबालिग या मानसिक रूप से अस्वस्थ व्यक्ति की ओर से अभिभावक; 10 साल या उससे बड़ा नाबालिग अपने नाम पर भी ले सकता है।",
+    "जितने चाहें उतने खाते खोल सकते हैं।"
+  ],
+  "eligibility_bn": [
+    "ভারতে বসবাসকারী ভারতীয় নাগরিক: একজন প্রাপ্তবয়স্ক একা, বা সর্বোচ্চ 3 জন প্রাপ্তবয়স্কের যৌথ অ্যাকাউন্ট।",
+    "নাবালক বা মানসিকভাবে অসুস্থ ব্যক্তির হয়ে অভিভাবক; 10 বছর বা তার বেশি বয়সী নাবালক নিজের নামেও নিতে পারে।",
+    "যত খুশি অ্যাকাউন্ট খোলা যায়।"
+  ],
+  "exclusions": [
+    "Only resident citizens can invest; NRIs cannot open a new account."
+  ],
+  "exclusions_hi": [
+    "सिर्फ़ भारत में रहने वाले नागरिक निवेश कर सकते हैं; NRI नया खाता नहीं खोल सकते।"
+  ],
+  "exclusions_bn": [
+    "শুধু ভারতে বসবাসকারী নাগরিকরা বিনিয়োগ করতে পারেন; NRI-রা নতুন অ্যাকাউন্ট খুলতে পারেন না।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "If you already have a Post Office Savings Account, you can open it through India Post internet banking (ebanking.indiapost.gov.in). A Post Office Savings Account is needed for this."
+    ],
+    "offline": [
+      "Go to any post office.",
+      "Fill in the application form, attach the KYC documents below and pay the amount (at least ₹1,000)."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "अगर आपका पहले से पोस्ट ऑफ़िस बचत खाता है, तो इंडिया पोस्ट इंटरनेट बैंकिंग (ebanking.indiapost.gov.in) से भी खाता खोल सकते हैं। इसके लिए पोस्ट ऑफ़िस बचत खाता ज़रूरी है।"
+    ],
+    "offline": [
+      "किसी भी पोस्ट ऑफ़िस जाएँ।",
+      "आवेदन फ़ॉर्म भरें, नीचे दिए KYC दस्तावेज़ लगाएँ और रक़म (कम से कम ₹1,000) जमा करें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "আপনার আগে থেকে পোস্ট অফিস সেভিংস অ্যাকাউন্ট থাকলে ইন্ডিয়া পোস্ট ইন্টারনেট ব্যাংকিং (ebanking.indiapost.gov.in) থেকেও খুলতে পারেন। এর জন্য পোস্ট অফিস সেভিংস অ্যাকাউন্ট লাগবে।"
+    ],
+    "offline": [
+      "যে কোনো পোস্ট অফিসে যান।",
+      "আবেদনের ফর্ম ভরুন, নিচের KYC নথি দিন আর টাকা (কমপক্ষে ₹1,000) জমা দিন।"
+    ]
+  },
+  "documents": [
+    "Account opening form",
+    "KYC documents: identity and address proof (for example Aadhaar)",
+    "PAN (or Form 60)",
+    "Photograph"
+  ],
+  "documents_hi": [
+    "खाता खोलने का फ़ॉर्म",
+    "KYC दस्तावेज़: पहचान और पते का प्रमाण (जैसे आधार)",
+    "PAN (या फ़ॉर्म 60)",
+    "फ़ोटो"
+  ],
+  "documents_bn": [
+    "অ্যাকাউন্ট খোলার ফর্ম",
+    "KYC নথি: পরিচয় ও ঠিকানার প্রমাণ (যেমন আধার)",
+    "PAN (বা ফর্ম 60)",
+    "ছবি"
+  ],
+  "status_check": [
+    "Your certificate or passbook shows the deposit and the maturity date. Ask at the post office or bank if you are unsure."
+  ],
+  "status_check_hi": [
+    "आपका बचत पत्र या पासबुक जमा और पूरा होने की तारीख़ दिखाता है। शक हो तो पोस्ट ऑफ़िस या बैंक से पूछें।"
+  ],
+  "status_check_bn": [
+    "আপনার পত্র বা পাসবইয়ে জমা আর মেয়াদ শেষের তারিখ দেখা যায়। সন্দেহ হলে পোস্ট অফিস বা ব্যাংকে জিজ্ঞেস করুন।"
+  ],
+  "helpline": [
+    "India Post helpline 1800-266-6868 (8 AM to 8 PM; the automated IVRS line works 24x7 except on gazetted holidays).",
+    "The post office or bank branch where your account is."
+  ],
+  "helpline_hi": [
+    "इंडिया पोस्ट हेल्पलाइन 1800-266-6868 (सुबह 8 से रात 8 बजे तक; स्वचालित IVRS लाइन गज़टेड छुट्टियों को छोड़कर 24x7 चलती है)।",
+    "वह पोस्ट ऑफ़िस या बैंक शाखा जहाँ आपका खाता है।"
+  ],
+  "helpline_bn": [
+    "ইন্ডিয়া পোস্ট হেল্পলাইন 1800-266-6868 (সকাল 8টা থেকে রাত 8টা; স্বয়ংক্রিয় IVRS লাইন গেজেটেড ছুটির দিন ছাড়া 24x7 চালু)।",
+    "যে পোস্ট অফিস বা ব্যাংক শাখায় আপনার অ্যাকাউন্ট।"
+  ],
+  "official_url": "https://www.indiapost.gov.in/banking-services/savings",
+  "apply_url": "https://www.indiapost.gov.in/banking-services/savings",
+  "finder": {
+    "age_min": 10,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "Resident Indian citizens only; no income limit.",
+  "finder_note_hi": "सिर्फ़ भारत में रहने वाले नागरिक; आय की कोई सीमा नहीं।",
+  "finder_note_bn": "শুধু ভারতে বসবাসকারী নাগরিক; আয়ের কোনো সীমা নেই।",
+  "related_calculators": [
+    "kvp-calculator",
+    "post-office-scheme-calculators"
+  ],
+  "related_schemes": [
+    "national-savings-certificate",
+    "post-office-monthly-income-scheme",
+    "public-provident-fund"
+  ],
+  "faqs": [
+    {
+      "q": "What is the minimum for KVP?",
+      "a": "₹1,000, in multiples of ₹100. There is no maximum."
+    },
+    {
+      "q": "When does KVP mature?",
+      "a": "When the amount doubles. The period depends on the interest rate on the day you invest; the KVP calculator shows the current rate and period."
+    },
+    {
+      "q": "Can I close KVP early?",
+      "a": "Only in the cases listed in the rules, such as the death of the holder, forfeiture by a pledgee or a court order. Ask your post office about closure after 2 years 6 months."
+    },
+    {
+      "q": "Who can buy KVP?",
+      "a": "Resident Indian adults (alone or jointly, up to three), guardians on behalf of minors, and minors aged 10 or above."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "KVP में कम से कम कितना लगाना होता है?",
+      "a": "₹1,000, ₹100 के गुणक में। ज़्यादा की कोई सीमा नहीं।"
+    },
+    {
+      "q": "KVP कब पूरा होता है?",
+      "a": "जब रक़म दोगुनी हो जाए। अवधि निवेश के दिन की ब्याज दर पर निर्भर है; KVP कैलकुलेटर मौजूदा दर और अवधि दिखाता है।"
+    },
+    {
+      "q": "क्या KVP पहले बंद कर सकते हैं?",
+      "a": "सिर्फ़ नियमों में लिखे मामलों में, जैसे खाताधारक की मृत्यु, गिरवी रखने वाले द्वारा ज़ब्ती या अदालत का आदेश। 2 साल 6 महीने के बाद बंद करने के बारे में पोस्ट ऑफ़िस से पूछें।"
+    },
+    {
+      "q": "KVP कौन ख़रीद सकता है?",
+      "a": "भारत में रहने वाले वयस्क (अकेले या तीन तक मिलकर), नाबालिग की ओर से अभिभावक, और 10 साल या उससे बड़े नाबालिग।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "KVP-তে কমপক্ষে কত রাখতে হয়?",
+      "a": "₹1,000, ₹100-এর গুণিতকে। সর্বোচ্চ কোনো সীমা নেই।"
+    },
+    {
+      "q": "KVP-র মেয়াদ কবে শেষ হয়?",
+      "a": "যখন টাকা দ্বিগুণ হয়। মেয়াদ নির্ভর করে বিনিয়োগের দিনের সুদের হারে; KVP ক্যালকুলেটরে এখনকার হার আর মেয়াদ দেখা যায়।"
+    },
+    {
+      "q": "KVP কি আগে বন্ধ করা যায়?",
+      "a": "শুধু নিয়মে লেখা ক্ষেত্রে, যেমন অ্যাকাউন্টধারীর মৃত্যু, বন্ধকগ্রহীতার বাজেয়াপ্ত করা বা আদালতের আদেশ। 2 বছর 6 মাস পরে বন্ধ করার ব্যাপারে পোস্ট অফিসে জিজ্ঞেস করুন।"
+    },
+    {
+      "q": "KVP কারা কিনতে পারেন?",
+      "a": "ভারতে বসবাসকারী প্রাপ্তবয়স্করা (একা বা তিনজন পর্যন্ত মিলে), নাবালকের হয়ে অভিভাবক, আর 10 বছর বা তার বেশি বয়সী নাবালক।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.indiapost.gov.in/banking-services/savings",
+      "title": "India Post: Post Office Saving Schemes (scheme detail panels)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2078393&reg=3&lang=1",
+      "title": "PIB (28 Nov 2024): Financial and passport related services by post offices",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.indiapost.gov.in/",
+      "title": "India Post home page (Help Centre helpline)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Checked on India Post KVP panel (2027-01-01). The India Post panel shows the current doubling period, but periods change with the rate, so none is stored. PAN/AML thresholds (Rs 50,000 / Rs 10 lakh) not confirmed on an official page this run — removed. HUF exclusion removed (not on official page). Premature-closure wording on India Post is ambiguous about voluntary closure after 2.5 years — kept neutral. Interest rates are deliberately not written on this page; the related calculator shows the current notified rate."
+}

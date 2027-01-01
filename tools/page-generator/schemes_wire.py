@@ -50,8 +50,10 @@ def menus_and_cards(schemes):
     changed = 0
     own = {}  # lang-relative calculator path -> scheme
     for d in schemes:
-        if d.get('related_calculators'):
-            own[d['related_calculators'][0]] = d
+        # a general calculator (EMI, EPF...) listed first is a related tool, not the scheme's own: no guide line there
+        if d.get('related_calculators') and d.get('calculator_is_own', True):
+            for lang in C.LANGS:
+                own[C.calc(lang, d['related_calculators'][0])] = d
     for f in all_pages():
         lang = f.split('/')[0] if '/' in f else 'en'
         s = o = rd(f)

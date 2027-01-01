@@ -5,132 +5,126 @@
   "name_en": "Pradhan Mantri Suraksha Bima Yojana (PMSBY)",
   "name_hi": "प्रधानमंत्री सुरक्षा बीमा योजना (PMSBY)",
   "name_bn": "প্রধানমন্ত্রী সুরক্ষা বিমা যোজনা (PMSBY)",
-  "ministry": "Government of India",
-  "ministry_hi": "भारत सरकार",
-  "ministry_bn": "ভারত সরকার",
+  "ministry": "Government of India, Ministry of Finance (Department of Financial Services)",
+  "ministry_hi": "भारत सरकार, वित्त मंत्रालय (वित्तीय सेवा विभाग)",
+  "ministry_bn": "ভারত সরকার, অর্থ মন্ত্রক (আর্থিক পরিষেবা দপ্তর)",
   "category": "social security",
   "audience": ["all"],
-  "summary": "PMSBY: ₹2 lakh accident cover for ₹20 a year for anyone aged 18 to 70 with a bank or post office savings account. What it pays, who can join and how to claim.",
-  "summary_hi": "PMSBY: बैंक या पोस्ट ऑफ़िस में बचत खाते वाले 18 से 70 साल के हर व्यक्ति के लिए साल के ₹20 में ₹2 लाख का दुर्घटना बीमा। क्या मिलता है, कैसे जुड़ें, क्लेम कैसे करें।",
-  "summary_bn": "PMSBY: ব্যাংক বা পোস্ট অফিসে সেভিংস অ্যাকাউন্ট আছে এমন 18 থেকে 70 বছর বয়সী সবার জন্য বছরে ₹20-এ ₹2 লাখের দুর্ঘটনা বিমা। কী পাবেন, কীভাবে যোগ দেবেন, দাবি কীভাবে।",
+  "summary": "PMSBY: ₹2 lakh accident cover for ₹20 a year, auto-debited from your bank or post office account, for account holders aged 18 to 70. What it pays and how to join.",
+  "summary_hi": "PMSBY: बैंक या पोस्ट ऑफ़िस खाते वाले 18 से 70 साल के लोगों के लिए साल के ₹20 में ₹2 लाख का दुर्घटना बीमा, जो खाते से अपने-आप कटता है। क्या मिलता है, कैसे जुड़ें।",
+  "summary_bn": "PMSBY: ব্যাংক বা পোস্ট অফিস অ্যাকাউন্ট থাকা 18 থেকে 70 বছর বয়সীদের জন্য বছরে ₹20-এ ₹2 লাখের দুর্ঘটনা বিমা, প্রিমিয়াম নিজে থেকে কাটে। কী পাবেন, কীভাবে যোগ দেবেন।",
   "benefits": [
-    "₹2 lakh to your nominee if you die in an accident.",
-    "₹2 lakh to you for total permanent disability from an accident.",
-    "₹1 lakh to you for partial permanent disability from an accident.",
-    "Accidents include natural calamities, and death by murder is covered. Premium: ₹20 a year, auto-debited on or before 31 May for the cover year 1 June to 31 May."
+    "₹2 lakh if you die in an accident (paid to your nominee).",
+    "₹2 lakh for total and permanent loss from an accident of both eyes, or the use of both hands or both feet, or the sight of one eye and the use of one hand or foot.",
+    "₹1 lakh for total and permanent loss from an accident of the sight of one eye, or the use of one hand or one foot.",
+    "Premium: ₹20 a year, auto-debited from your account. The cover runs for one year, 1 June to 31 May, and is renewed every year."
   ],
   "benefits_hi": [
-    "दुर्घटना में मृत्यु पर नॉमिनी को ₹2 लाख।",
-    "दुर्घटना से पूरी स्थायी विकलांगता पर आपको ₹2 लाख।",
-    "दुर्घटना से आंशिक स्थायी विकलांगता पर आपको ₹1 लाख।",
-    "प्राकृतिक आपदा भी दुर्घटना मानी जाती है, और हत्या से मृत्यु भी कवर है। प्रीमियम: साल में ₹20, जो 1 जून से 31 मई के बीमा वर्ष के लिए 31 मई तक खाते से अपने-आप कटता है।"
+    "दुर्घटना में मृत्यु पर ₹2 लाख (नॉमिनी को)।",
+    "दुर्घटना से दोनों आँखें, या दोनों हाथ या दोनों पैर बेकार हो जाएँ, या एक आँख की रोशनी और एक हाथ या पैर पूरी तरह और हमेशा के लिए चला जाए, तो ₹2 लाख।",
+    "दुर्घटना से एक आँख की रोशनी, या एक हाथ या एक पैर पूरी तरह और हमेशा के लिए बेकार हो जाए, तो ₹1 लाख।",
+    "प्रीमियम: साल में ₹20, जो खाते से अपने-आप कटता है। बीमा एक साल का होता है, 1 जून से 31 मई तक, और हर साल रिन्यू होता है।"
   ],
   "benefits_bn": [
-    "দুর্ঘটনায় মৃত্যু হলে নমিনি পান ₹2 লাখ।",
-    "দুর্ঘটনায় পুরো স্থায়ী অক্ষমতা হলে আপনি পান ₹2 লাখ।",
-    "দুর্ঘটনায় আংশিক স্থায়ী অক্ষমতা হলে আপনি পান ₹1 লাখ।",
-    "প্রাকৃতিক দুর্যোগও দুর্ঘটনা হিসেবে ধরা হয়, খুনে মৃত্যুও কভারে পড়ে। প্রিমিয়াম: বছরে ₹20, 1 জুন থেকে 31 মে বিমা বছরের জন্য 31 মে-র মধ্যে অ্যাকাউন্ট থেকে নিজে থেকে কাটে।"
+    "দুর্ঘটনায় মৃত্যু হলে ₹2 লাখ (নমিনি পান)।",
+    "দুর্ঘটনায় দুই চোখ, বা দুই হাত বা দুই পা পুরোপুরি ও চিরকালের মতো অকেজো হলে, বা এক চোখের দৃষ্টি আর এক হাত বা এক পা চলে গেলে ₹2 লাখ।",
+    "দুর্ঘটনায় এক চোখের দৃষ্টি, বা এক হাত বা এক পা পুরোপুরি ও চিরকালের মতো অকেজো হলে ₹1 লাখ।",
+    "প্রিমিয়াম: বছরে ₹20, অ্যাকাউন্ট থেকে নিজে থেকে কাটে। বিমা এক বছরের, 1 জুন থেকে 31 মে, আর প্রতি বছর রিনিউ হয়।"
   ],
   "eligibility": [
     "Anyone aged 18 to 70.",
-    "You need a savings account at a bank or a post office and must agree to the yearly auto-debit of the premium. Aadhaar is the main KYC for the account.",
-    "One policy per person, even if you have several accounts."
+    "You need your own account at a participating bank or at the post office, and you must agree to the auto-debit of the premium.",
+    "You can join through only one account, even if you have several."
   ],
   "eligibility_hi": [
     "18 से 70 साल का कोई भी व्यक्ति।",
-    "बैंक या पोस्ट ऑफ़िस में बचत खाता होना चाहिए और हर साल प्रीमियम के ऑटो-डेबिट की सहमति देनी होती है। खाते की KYC के लिए आधार मुख्य दस्तावेज़ है।",
-    "एक व्यक्ति की एक ही पॉलिसी, चाहे कितने भी खाते हों।"
+    "किसी भाग लेने वाले बैंक या पोस्ट ऑफ़िस में आपका अपना खाता होना चाहिए, और प्रीमियम के ऑटो-डेबिट की सहमति देनी होती है।",
+    "कई खाते हों, तब भी सिर्फ़ एक खाते से जुड़ सकते हैं।"
   ],
   "eligibility_bn": [
     "18 থেকে 70 বছর বয়সী যে কেউ।",
-    "ব্যাংক বা পোস্ট অফিসে সেভিংস অ্যাকাউন্ট লাগবে, আর প্রতি বছর প্রিমিয়ামের অটো-ডেবিটে সম্মতি দিতে হবে। অ্যাকাউন্টের KYC-র জন্য আধারই মূল নথি।",
-    "একজনের একটাই পলিসি, যতগুলো অ্যাকাউন্টই থাক।"
+    "অংশ নেওয়া কোনো ব্যাংক বা পোস্ট অফিসে আপনার নিজের অ্যাকাউন্ট লাগবে, আর প্রিমিয়ামের অটো-ডেবিটে সম্মতি দিতে হবে।",
+    "একাধিক অ্যাকাউন্ট থাকলেও যোগ দেওয়া যায় শুধু একটা অ্যাকাউন্ট থেকে।"
   ],
   "exclusions": [
     "People younger than 18 or older than 70.",
-    "A second PMSBY policy: if you join through two accounts, the extra one is cancelled.",
-    "It pays nothing for death from illness or for suicide, and it does not pay hospital bills."
+    "The cover ends at age 70, when you close the account, or if there is not enough balance to pay the premium.",
+    "Only death and disability from an accident are covered. It pays nothing for death from illness."
   ],
   "exclusions_hi": [
     "18 से कम या 70 से ज़्यादा उम्र के लोग।",
-    "दूसरी PMSBY पॉलिसी: दो खातों से जुड़ें तो ज़्यादा वाली रद्द हो जाती है।",
-    "बीमारी से मृत्यु या आत्महत्या पर कुछ नहीं मिलता, और अस्पताल का बिल भी नहीं मिलता।"
+    "बीमा 70 की उम्र पर, खाता बंद करने पर, या प्रीमियम के लिए खाते में पैसा न होने पर ख़त्म हो जाता है।",
+    "सिर्फ़ दुर्घटना से मृत्यु और विकलांगता कवर है। बीमारी से मृत्यु पर कुछ नहीं मिलता।"
   ],
   "exclusions_bn": [
     "18 বছরের কম বা 70 বছরের বেশি বয়সীরা।",
-    "দ্বিতীয় PMSBY পলিসি: দুটো অ্যাকাউন্ট থেকে যোগ দিলে বাড়তিটা বাতিল হয়।",
-    "অসুখে মৃত্যু বা আত্মহত্যায় কিছু মেলে না, হাসপাতালের বিলও এই বিমায় পড়ে না।"
+    "বিমা শেষ হয় 70 বছর বয়সে, অ্যাকাউন্ট বন্ধ করলে, বা প্রিমিয়ামের মতো টাকা অ্যাকাউন্টে না থাকলে।",
+    "শুধু দুর্ঘটনায় মৃত্যু আর অক্ষমতা কভারে পড়ে। অসুখে মৃত্যুতে কিছু মেলে না।"
   ],
   "how_to_apply": {
     "online": [
-      "Join in your own bank's net banking or mobile app, where the bank offers PMSBY.",
-      "Give a nominee and agree to the yearly auto-debit of ₹20."
+      "If your bank offers it, join through your bank's internet banking or mobile banking."
     ],
     "offline": [
-      "At the bank branch or post office where you have your savings account, ask for the PMSBY form.",
-      "Fill it in, name a nominee and sign the consent for auto-debit. The bank confirms once it is processed."
+      "At the bank branch or post office where you have your account, ask for the PMSBY consent-cum-declaration form.",
+      "Fill it in with your nominee's details and sign the consent for auto-debit of the premium."
     ]
   },
   "how_to_apply_hi": {
     "online": [
-      "अपने बैंक की नेट बैंकिंग या मोबाइल ऐप से जुड़ें, जहाँ बैंक PMSBY का विकल्प देता है।",
-      "नॉमिनी का नाम दें और हर साल ₹20 के ऑटो-डेबिट की सहमति दें।"
+      "अगर आपका बैंक यह सुविधा देता है, तो बैंक की नेट बैंकिंग या मोबाइल बैंकिंग से जुड़ें।"
     ],
     "offline": [
-      "जिस बैंक शाखा या पोस्ट ऑफ़िस में आपका बचत खाता है, वहाँ PMSBY का फ़ॉर्म माँगें।",
-      "फ़ॉर्म भरें, नॉमिनी का नाम लिखें और ऑटो-डेबिट की सहमति पर दस्तख़त करें। प्रक्रिया पूरी होने पर बैंक पुष्टि करता है।"
+      "जिस बैंक शाखा या पोस्ट ऑफ़िस में आपका खाता है, वहाँ PMSBY का सहमति-सह-घोषणा फ़ॉर्म माँगें।",
+      "फ़ॉर्म में नॉमिनी की जानकारी भरें और प्रीमियम के ऑटो-डेबिट की सहमति पर दस्तख़त करें।"
     ]
   },
   "how_to_apply_bn": {
     "online": [
-      "নিজের ব্যাংকের নেট ব্যাংকিং বা মোবাইল অ্যাপ থেকে যোগ দিন, যেখানে ব্যাংক PMSBY-র অপশন দেয়।",
-      "নমিনির নাম দিন আর প্রতি বছর ₹20 অটো-ডেবিটে সম্মতি দিন।"
+      "আপনার ব্যাংক এই সুবিধা দিলে, ব্যাংকের নেট ব্যাংকিং বা মোবাইল ব্যাংকিং থেকে যোগ দিন।"
     ],
     "offline": [
-      "যে ব্যাংক শাখা বা পোস্ট অফিসে আপনার সেভিংস অ্যাকাউন্ট, সেখানে PMSBY-র ফর্ম চান।",
-      "ফর্ম ভরুন, নমিনির নাম লিখুন আর অটো-ডেবিটের সম্মতিতে সই করুন। কাজ হয়ে গেলে ব্যাংক নিশ্চিত করে জানায়।"
+      "যে ব্যাংক শাখা বা পোস্ট অফিসে আপনার অ্যাকাউন্ট, সেখানে PMSBY-র সম্মতি-সহ-ঘোষণা ফর্ম চান।",
+      "ফর্মে নমিনির তথ্য লিখুন আর প্রিমিয়ামের অটো-ডেবিটের সম্মতিতে সই করুন।"
     ]
   },
   "documents": [
-    "Savings account at a bank or post office (Aadhaar is the main KYC)",
-    "Nominee's details",
-    "For a claim: the claim form and the documents the bank asks for"
+    "Savings account at a participating bank or the post office",
+    "PMSBY consent-cum-declaration form",
+    "Nominee's details"
   ],
   "documents_hi": [
-    "बैंक या पोस्ट ऑफ़िस में बचत खाता (KYC के लिए मुख्य रूप से आधार)",
-    "नॉमिनी की जानकारी",
-    "क्लेम के लिए: क्लेम फ़ॉर्म और बैंक जो दस्तावेज़ माँगे"
+    "भाग लेने वाले बैंक या पोस्ट ऑफ़िस में बचत खाता",
+    "PMSBY का सहमति-सह-घोषणा फ़ॉर्म",
+    "नॉमिनी की जानकारी"
   ],
   "documents_bn": [
-    "ব্যাংক বা পোস্ট অফিসে সেভিংস অ্যাকাউন্ট (KYC-র জন্য মূলত আধার)",
-    "নমিনির তথ্য",
-    "দাবির জন্য: দাবির ফর্ম আর ব্যাংক যে নথি চায়"
+    "অংশ নেওয়া ব্যাংক বা পোস্ট অফিসে সেভিংস অ্যাকাউন্ট",
+    "PMSBY-র সম্মতি-সহ-ঘোষণা ফর্ম",
+    "নমিনির তথ্য"
   ],
   "status_check": [
-    "Your cover is active for the year when the ₹20 premium has been debited on or before 31 May; check your passbook or statement. Keep enough balance on that date.",
-    "Claims: inform your bank as soon as an accident happens and submit the claim form to the branch within 30 days of the accident. The bank checks the documents and the amount is paid into the bank account of the nominee (or yours, for disability)."
+    "Look for the ₹20 insurance deduction in your passbook or account statement, or ask your bank."
   ],
   "status_check_hi": [
-    "31 मई तक ₹20 का प्रीमियम कट गया हो तो उस साल का बीमा चालू है; पासबुक या स्टेटमेंट में देखें। उस तारीख़ पर खाते में पैसा रखें।",
-    "क्लेम: दुर्घटना होते ही बैंक को बताएँ और दुर्घटना के 30 दिन के अंदर क्लेम फ़ॉर्म शाखा में जमा करें। बैंक दस्तावेज़ जाँचता है और रक़म नॉमिनी के (या विकलांगता में आपके) बैंक खाते में आती है।"
+    "पासबुक या खाते के स्टेटमेंट में ₹20 के बीमा प्रीमियम की कटौती देखें, या अपने बैंक से पूछें।"
   ],
   "status_check_bn": [
-    "31 মে-র মধ্যে ₹20 প্রিমিয়াম কেটে থাকলে সেই বছরের বিমা চালু; পাসবই বা স্টেটমেন্টে দেখে নিন। ওই তারিখে অ্যাকাউন্টে টাকা রাখুন।",
-    "দাবি: দুর্ঘটনা হলেই ব্যাংককে জানান আর দুর্ঘটনার 30 দিনের মধ্যে শাখায় দাবির ফর্ম জমা দিন। ব্যাংক নথি যাচাই করে, আর টাকা নমিনির (অক্ষমতায় আপনার) ব্যাংক অ্যাকাউন্টে আসে।"
+    "পাসবই বা অ্যাকাউন্ট স্টেটমেন্টে ₹20 বিমা প্রিমিয়াম কাটা হয়েছে কি না দেখুন, বা নিজের ব্যাংকে জিজ্ঞেস করুন।"
   ],
   "helpline": [
-    "The bank branch or post office where your savings account is.",
-    "Official portal: Jan Suraksha (jansuraksha.gov.in). A helpline number is not listed here yet (to be confirmed)."
+    "The bank branch where your account is.",
+    "For an account at a post office: India Post helpline 1800-266-6868."
   ],
   "helpline_hi": [
-    "वह बैंक शाखा या पोस्ट ऑफ़िस जहाँ आपका बचत खाता है।",
-    "आधिकारिक पोर्टल: जन सुरक्षा (jansuraksha.gov.in)। हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है (पुष्टि बाक़ी)।"
+    "वह बैंक शाखा जहाँ आपका खाता है।",
+    "पोस्ट ऑफ़िस वाले खाते के लिए: इंडिया पोस्ट हेल्पलाइन 1800-266-6868।"
   ],
   "helpline_bn": [
-    "যে ব্যাংক শাখা বা পোস্ট অফিসে আপনার সেভিংস অ্যাকাউন্ট।",
-    "সরকারি পোর্টাল: জন সুরক্ষা (jansuraksha.gov.in)। হেল্পলাইন নম্বর এখনও এখানে দেওয়া হয়নি (যাচাই বাকি)।"
+    "যে ব্যাংক শাখায় আপনার অ্যাকাউন্ট।",
+    "পোস্ট অফিসের অ্যাকাউন্টের জন্য: ইন্ডিয়া পোস্ট হেল্পলাইন 1800-266-6868।"
   ],
-  "official_url": "https://www.jansuraksha.gov.in/",
+  "official_url": "https://www.indiapost.gov.in/insurance-services/pmsby",
   "apply_url": null,
   "finder": {
     "age_min": 18,
@@ -140,45 +134,47 @@
     "residence": "any",
     "states": ["all"]
   },
-  "finder_note": "Accident cover only; needs a savings account.",
-  "finder_note_hi": "सिर्फ़ दुर्घटना बीमा; बचत खाता ज़रूरी।",
-  "finder_note_bn": "শুধু দুর্ঘটনা বিমা; সেভিংস অ্যাকাউন্ট লাগবে।",
+  "finder_note": "Accident cover only; needs a bank or post office account.",
+  "finder_note_hi": "सिर्फ़ दुर्घटना बीमा; बैंक या पोस्ट ऑफ़िस खाता ज़रूरी।",
+  "finder_note_bn": "শুধু দুর্ঘটনা বিমা; ব্যাংক বা পোস্ট অফিসে অ্যাকাউন্ট লাগবে।",
   "related_calculators": ["pradhan-mantri-suraksha-bima-yojana-pmsby-calculator", "pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator"],
-  "related_schemes": ["pm-jeevan-jyoti-bima-yojana", "atal-pension-yojana"],
+  "related_schemes": ["pm-jeevan-jyoti-bima-yojana", "atal-pension-yojana", "pm-jan-dhan-yojana"],
   "faqs": [
     {"q": "Does PMSBY cover death from illness?",
-     "a": "No. It pays only for death or disability caused by an accident. For death from any cause, PMJJBY (₹436 a year, join by 50) pays ₹2 lakh; together the two pay ₹4 lakh on accidental death for ₹456 a year."},
-    {"q": "Is the PMSBY premium tax-deductible?",
-     "a": "No. The premium does not qualify for Section 80C."},
-    {"q": "What is the time limit to claim PMSBY?",
-     "a": "Submit the completed claim form to the bank branch within 30 days of the accident."},
-    {"q": "Can I join PMSBY through more than one bank?",
-     "a": "No. You can have only one PMSBY policy; if you join through two accounts, the extra one is cancelled."}
+     "a": "No. It pays only for death or disability caused by an accident. For death from any cause, PMJJBY gives ₹2 lakh for ₹436 a year (join between 18 and 50)."},
+    {"q": "What is the PMSBY premium and cover period?",
+     "a": "₹20 a year per member, auto-debited from your account. The cover runs from 1 June to 31 May and is renewed every year."},
+    {"q": "Can I join PMSBY through more than one account?",
+     "a": "No. You can join through only one account, even if you have several."},
+    {"q": "When does the cover end?",
+     "a": "At age 70, when you close the account, or if there is not enough balance to pay the premium."}
   ],
   "faqs_hi": [
     {"q": "क्या PMSBY में बीमारी से मृत्यु कवर है?",
-     "a": "नहीं। यह सिर्फ़ दुर्घटना से हुई मृत्यु या विकलांगता पर पैसा देती है। किसी भी कारण से मृत्यु के लिए PMJJBY (साल में ₹436, 50 तक जुड़ें) ₹2 लाख देती है; दोनों मिलकर साल के ₹456 में दुर्घटना में मृत्यु पर ₹4 लाख देती हैं।"},
-    {"q": "क्या PMSBY के प्रीमियम पर टैक्स छूट मिलती है?",
-     "a": "नहीं। प्रीमियम धारा 80C में नहीं आता।"},
-    {"q": "PMSBY का क्लेम कितने दिन में करना होता है?",
-     "a": "दुर्घटना के 30 दिन के अंदर भरा हुआ क्लेम फ़ॉर्म बैंक शाखा में जमा करें।"},
-    {"q": "क्या एक से ज़्यादा बैंक से PMSBY ले सकते हैं?",
-     "a": "नहीं। एक व्यक्ति की एक ही PMSBY पॉलिसी हो सकती है; दो खातों से जुड़ें तो ज़्यादा वाली रद्द हो जाती है।"}
+     "a": "नहीं। यह सिर्फ़ दुर्घटना से हुई मृत्यु या विकलांगता पर पैसा देती है। किसी भी कारण से मृत्यु के लिए PMJJBY साल के ₹436 में ₹2 लाख देती है (18 से 50 साल में जुड़ें)।"},
+    {"q": "PMSBY का प्रीमियम कितना है और बीमा कब तक चलता है?",
+     "a": "हर सदस्य के लिए साल में ₹20, जो खाते से अपने-आप कटता है। बीमा 1 जून से 31 मई तक चलता है और हर साल रिन्यू होता है।"},
+    {"q": "क्या एक से ज़्यादा खाते से PMSBY ले सकते हैं?",
+     "a": "नहीं। कई खाते हों, तब भी सिर्फ़ एक खाते से जुड़ सकते हैं।"},
+    {"q": "बीमा कब ख़त्म होता है?",
+     "a": "70 की उम्र पर, खाता बंद करने पर, या प्रीमियम के लिए खाते में पैसा न होने पर।"}
   ],
   "faqs_bn": [
     {"q": "PMSBY-তে কি অসুখে মৃত্যু কভার হয়?",
-     "a": "না। এটা শুধু দুর্ঘটনায় মৃত্যু বা অক্ষমতায় টাকা দেয়। যে কোনো কারণে মৃত্যুর জন্য PMJJBY (বছরে ₹436, 50-এর মধ্যে যোগ দিন) ₹2 লাখ দেয়; দুটো মিলে বছরে ₹456-এ দুর্ঘটনায় মৃত্যুতে ₹4 লাখ মেলে।"},
-    {"q": "PMSBY-র প্রিমিয়ামে কি করছাড় মেলে?",
-     "a": "না। প্রিমিয়াম ধারা 80C-তে পড়ে না।"},
-    {"q": "PMSBY-র দাবি কত দিনের মধ্যে করতে হয়?",
-     "a": "দুর্ঘটনার 30 দিনের মধ্যে ভরা দাবির ফর্ম ব্যাংক শাখায় জমা দিন।"},
-    {"q": "একাধিক ব্যাংক থেকে কি PMSBY নেওয়া যায়?",
-     "a": "না। একজনের একটাই PMSBY পলিসি হতে পারে; দুটো অ্যাকাউন্ট থেকে যোগ দিলে বাড়তিটা বাতিল হয়।"}
+     "a": "না। এটা শুধু দুর্ঘটনায় মৃত্যু বা অক্ষমতায় টাকা দেয়। যে কোনো কারণে মৃত্যুর জন্য PMJJBY বছরে ₹436-এ ₹2 লাখ দেয় (18 থেকে 50 বছরের মধ্যে যোগ দিন)।"},
+    {"q": "PMSBY-র প্রিমিয়াম কত, আর বিমা কত দিন চলে?",
+     "a": "প্রতি সদস্যের বছরে ₹20, অ্যাকাউন্ট থেকে নিজে থেকে কাটে। বিমা চলে 1 জুন থেকে 31 মে, আর প্রতি বছর রিনিউ হয়।"},
+    {"q": "একাধিক অ্যাকাউন্ট থেকে কি PMSBY নেওয়া যায়?",
+     "a": "না। একাধিক অ্যাকাউন্ট থাকলেও যোগ দেওয়া যায় শুধু একটা অ্যাকাউন্ট থেকে।"},
+    {"q": "বিমা কবে শেষ হয়?",
+     "a": "70 বছর বয়সে, অ্যাকাউন্ট বন্ধ করলে, বা প্রিমিয়ামের মতো টাকা অ্যাকাউন্টে না থাকলে।"}
   ],
   "sources": [
-    {"url": "https://www.jansuraksha.gov.in/", "title": "Jan Suraksha portal, Government of India (PMSBY)", "accessed": "2026-12-31"}
+    {"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2259251&reg=3&lang=1", "title": "PIB (9 May 2026): Jan Suraksha schemes complete 11 years", "accessed": "2027-01-01"},
+    {"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1829772&reg=3&lang=1", "title": "PIB (31 May 2022): First revision of PMJJBY and PMSBY premium w.e.f. 1 June 2022", "accessed": "2027-01-01"},
+    {"url": "https://www.indiapost.gov.in/insurance-services/pmsby", "title": "India Post: PMSBY page (Rules and FAQ PDFs)", "accessed": "2027-01-01"}
   ],
-  "last_checked": "2026-12-31",
-  "confidence": "partly verified",
-  "notes": "Phase 1 seed: every fact is copied from the site's own PMSBY calculator pages (en/hi/bn, modified 31 Dec 2026). Those pages name no official URL in visible text; jansuraksha.gov.in is the portal the PMJJBY page points to. Re-check against jansuraksha.gov.in before marking verified."
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Verified 2027-01-01 (central-verified/pm-suraksha-bima-yojana.json). Premium Rs 20, ages 18-70, benefit table and cover year confirmed by PIB 9 May 2026 (and PIB 31 May 2022 for the Rs 12 to Rs 20 revision). Termination at 70 from PMSBY FAQ on India Post. Figures (PIB, 29 Apr 2026): 58.09 crore enrolments; Rs 3,667.52 crore paid for 1,84,662 claims. India Post helpline 1800-266-6868 as in the verified file; other helpline numbers not found on pages read. Removed from the page because the verified file does not state them: natural calamities and murder counted as accidents; suicide and hospital-bill exclusions; Aadhaar as main KYC; debit 'on or before 31 May'; extra policy cancelled; 30-day claim deadline and claim process; 'premium not under 80C'; the PMJJBY+PMSBY Rs 4 lakh / Rs 456 combination line. apply_url null: the India Post page is information/forms; you join at the bank or post office. financialservices.gov.in and jansuraksha.gov.in (TLS host-name failure) could not be opened; re-check the Jan Suraksha portal link before publishing."
 }

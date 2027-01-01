@@ -1,0 +1,255 @@
+{
+  "slug": "senior-citizens-savings-scheme",
+  "level": "central",
+  "state": null,
+  "status": "active",
+  "name_en": "Senior Citizens Savings Scheme (SCSS)",
+  "name_hi": "वरिष्ठ नागरिक बचत योजना (SCSS)",
+  "name_bn": "প্রবীণ নাগরিক সঞ্চয় প্রকল্প (SCSS)",
+  "ministry": "Government of India, Ministry of Finance (Department of Economic Affairs)",
+  "ministry_hi": "भारत सरकार, वित्त मंत्रालय (आर्थिक कार्य विभाग)",
+  "ministry_bn": "ভারত সরকার, অর্থ মন্ত্রক (আর্থিক বিষয়ক দপ্তর)",
+  "category": "savings",
+  "audience": [
+    "seniors"
+  ],
+  "summary": "SCSS: a Government-backed 5-year deposit for senior citizens that pays interest every quarter. Invest ₹1,000 to ₹30 lakh at a post office or bank.",
+  "summary_hi": "SCSS: वरिष्ठ नागरिकों के लिए 5 साल की सरकारी जमा, जिसमें हर तिमाही ब्याज मिलता है। पोस्ट ऑफ़िस या बैंक में ₹1,000 से ₹30 लाख तक लगाएँ।",
+  "summary_bn": "SCSS: প্রবীণ নাগরিকদের জন্য 5 বছরের সরকারি জমা, প্রতি তিন মাসে সুদ মেলে। পোস্ট অফিস বা ব্যাংকে ₹1,000 থেকে ₹30 লাখ পর্যন্ত রাখুন।",
+  "benefits": [
+    "One deposit per account: at least ₹1,000 (in multiples of ₹1,000) and at most ₹30 lakh across all your SCSS accounts.",
+    "The investment qualifies for deduction under Section 80C of the Income Tax Act.",
+    "Interest is paid every quarter, on 1 April, 1 July, 1 October and 1 January. The Government notifies the rate; see the current rate on the SCSS calculator.",
+    "The term is 5 years. You can extend it any number of times, 3 years at a time, by applying within 1 year of maturity or of the end of each extended block.",
+    "Premature closure is allowed: no interest if you close within 1 year; 1.5% of the deposit is deducted if you close between 1 and 2 years; 1% after 2 years."
+  ],
+  "benefits_hi": [
+    "हर खाते में एक ही बार जमा: कम से कम ₹1,000 (₹1,000 के गुणक में) और आपके सभी SCSS खातों में मिलाकर ज़्यादा से ज़्यादा ₹30 लाख।",
+    "जमा रक़म पर आयकर क़ानून की धारा 80C में कटौती मिलती है।",
+    "ब्याज हर तिमाही मिलता है: 1 अप्रैल, 1 जुलाई, 1 अक्टूबर और 1 जनवरी को। दर सरकार तय करती है; मौजूदा दर SCSS कैलकुलेटर पर देखें।",
+    "अवधि 5 साल है। इसे जितनी बार चाहें 3-3 साल के लिए बढ़ा सकते हैं; इसके लिए खाता पूरा होने या हर बढ़ी हुई अवधि ख़त्म होने के 1 साल के अंदर आवेदन करें।",
+    "समय से पहले खाता बंद कर सकते हैं: 1 साल के अंदर बंद करने पर कोई ब्याज नहीं; 1 से 2 साल के बीच जमा का 1.5% कटता है; 2 साल के बाद 1% कटता है।"
+  ],
+  "benefits_bn": [
+    "প্রতি অ্যাকাউন্টে একবারই জমা: কমপক্ষে ₹1,000 (₹1,000-এর গুণিতকে) আর আপনার সব SCSS অ্যাকাউন্ট মিলিয়ে সর্বোচ্চ ₹30 লাখ।",
+    "জমার টাকায় আয়কর আইনের ধারা 80C-তে ছাড় মেলে।",
+    "সুদ মেলে প্রতি তিন মাসে: 1 এপ্রিল, 1 জুলাই, 1 অক্টোবর আর 1 জানুয়ারি। হার ঠিক করে সরকার; এখনকার হার SCSS ক্যালকুলেটরে দেখুন।",
+    "মেয়াদ 5 বছর। যতবার খুশি 3 বছর করে বাড়ানো যায়; মেয়াদ শেষ হওয়ার বা প্রতিটি বাড়ানো মেয়াদ শেষ হওয়ার 1 বছরের মধ্যে আবেদন করতে হয়।",
+    "মেয়াদের আগে বন্ধ করা যায়: 1 বছরের মধ্যে বন্ধ করলে সুদ মেলে না; 1 থেকে 2 বছরের মধ্যে জমার 1.5% কাটা হয়; 2 বছর পরে 1% কাটা হয়।"
+  ],
+  "eligibility": [
+    "A resident Indian citizen aged 60 or above.",
+    "Aged 55 to below 60 and retired (on superannuation or otherwise), if the account is opened within 3 months of receiving the retirement benefits.",
+    "Retired defence services personnel (not civilian defence employees) aged 50 or above.",
+    "The spouse of a government employee who died in service after reaching 50, as per the rules.",
+    "The account can be opened alone or jointly with your spouse."
+  ],
+  "eligibility_hi": [
+    "60 साल या उससे ज़्यादा उम्र का, भारत में रहने वाला भारतीय नागरिक।",
+    "55 से 60 साल से कम उम्र के रिटायर व्यक्ति (सेवानिवृत्ति पर या किसी और तरह), अगर रिटायरमेंट का पैसा मिलने के 3 महीने के अंदर खाता खोलें।",
+    "50 साल या उससे ज़्यादा उम्र के रिटायर रक्षा सेवा कर्मी (रक्षा विभाग के सिविलियन कर्मचारी नहीं)।",
+    "उस सरकारी कर्मचारी का पति या पत्नी, जिसकी 50 साल की उम्र के बाद सेवा में रहते मृत्यु हुई, नियमों के अनुसार।",
+    "खाता अकेले या पति/पत्नी के साथ जॉइंट खोल सकते हैं।"
+  ],
+  "eligibility_bn": [
+    "60 বছর বা তার বেশি বয়সী, ভারতে বসবাসকারী ভারতীয় নাগরিক।",
+    "55 থেকে 60 বছরের কম বয়সী অবসরপ্রাপ্ত ব্যক্তি (বয়সের কারণে বা অন্যভাবে অবসর), যদি অবসরের টাকা পাওয়ার 3 মাসের মধ্যে অ্যাকাউন্ট খোলেন।",
+    "50 বছর বা তার বেশি বয়সী অবসরপ্রাপ্ত প্রতিরক্ষা বাহিনীর কর্মী (প্রতিরক্ষা দপ্তরের অসামরিক কর্মী নন)।",
+    "যে সরকারি কর্মীর 50 বছর বয়সের পরে চাকরিরত অবস্থায় মৃত্যু হয়েছে, তাঁর স্বামী বা স্ত্রী, নিয়ম অনুযায়ী।",
+    "অ্যাকাউন্ট একা বা স্বামী/স্ত্রীর সঙ্গে যৌথভাবে খোলা যায়।"
+  ],
+  "exclusions": [
+    "Only resident citizens can open an account; NRIs are not eligible.",
+    "People below 55, except the retired defence personnel and the spouses described above."
+  ],
+  "exclusions_hi": [
+    "सिर्फ़ भारत में रहने वाले नागरिक खाता खोल सकते हैं; NRI इसके पात्र नहीं हैं।",
+    "55 साल से कम उम्र के लोग, ऊपर बताए रिटायर रक्षा कर्मियों और पति/पत्नी को छोड़कर।"
+  ],
+  "exclusions_bn": [
+    "শুধু ভারতে বসবাসকারী নাগরিকরা খুলতে পারেন; NRI-রা যোগ্য নন।",
+    "55 বছরের কম বয়সীরা, ওপরে বলা অবসরপ্রাপ্ত প্রতিরক্ষা কর্মী আর স্বামী/স্ত্রী ছাড়া।"
+  ],
+  "how_to_apply": {
+    "online": [],
+    "offline": [
+      "Go to a post office or an authorised bank branch.",
+      "Fill in the account opening form, attach the documents below and make the deposit (at least ₹1,000).",
+      "If you are below 60, open the account within 3 months of receiving your retirement benefits."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [],
+    "offline": [
+      "पोस्ट ऑफ़िस या अधिकृत बैंक शाखा जाएँ।",
+      "खाता खोलने का फ़ॉर्म भरें, नीचे दिए दस्तावेज़ लगाएँ और जमा (कम से कम ₹1,000) करें।",
+      "अगर आपकी उम्र 60 से कम है, तो रिटायरमेंट का पैसा मिलने के 3 महीने के अंदर खाता खोलें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [],
+    "offline": [
+      "পোস্ট অফিস বা অনুমোদিত ব্যাংক শাখায় যান।",
+      "অ্যাকাউন্ট খোলার ফর্ম ভরুন, নিচের নথি দিন আর টাকা জমা (কমপক্ষে ₹1,000) করুন।",
+      "বয়স 60-এর কম হলে অবসরের টাকা পাওয়ার 3 মাসের মধ্যে অ্যাকাউন্ট খুলুন।"
+    ]
+  },
+  "documents": [
+    "Account opening form",
+    "KYC documents: identity and address proof (for example Aadhaar)",
+    "PAN (or Form 60)",
+    "Photograph",
+    "Proof of age",
+    "If you are below 60: proof of the retirement benefits and the date they were paid, with a certificate from your employer"
+  ],
+  "documents_hi": [
+    "खाता खोलने का फ़ॉर्म",
+    "KYC दस्तावेज़: पहचान और पते का प्रमाण (जैसे आधार)",
+    "PAN (या फ़ॉर्म 60)",
+    "फ़ोटो",
+    "उम्र का प्रमाण",
+    "60 से कम उम्र हो तो: रिटायरमेंट के पैसे और उसके मिलने की तारीख़ का प्रमाण, साथ में नियोक्ता का प्रमाणपत्र"
+  ],
+  "documents_bn": [
+    "অ্যাকাউন্ট খোলার ফর্ম",
+    "KYC নথি: পরিচয় ও ঠিকানার প্রমাণ (যেমন আধার)",
+    "PAN (বা ফর্ম 60)",
+    "ছবি",
+    "বয়সের প্রমাণ",
+    "বয়স 60-এর কম হলে: অবসরের টাকা আর তা পাওয়ার তারিখের প্রমাণ, সঙ্গে নিয়োগকর্তার শংসাপত্র"
+  ],
+  "status_check": [
+    "The deposit and each quarter's interest show in your passbook, or in internet banking if you use it."
+  ],
+  "status_check_hi": [
+    "जमा और हर तिमाही का ब्याज आपकी पासबुक में दिखता है, या इंटरनेट बैंकिंग में, अगर आप उसे इस्तेमाल करते हैं।"
+  ],
+  "status_check_bn": [
+    "জমা আর প্রতি তিন মাসের সুদ পাসবইয়ে দেখা যায়, বা ইন্টারনেট ব্যাংকিং-এ, যদি সেটা ব্যবহার করেন।"
+  ],
+  "helpline": [
+    "India Post helpline 1800-266-6868 (8 AM to 8 PM; the automated IVRS line works 24x7 except on gazetted holidays).",
+    "The post office or bank branch where your account is."
+  ],
+  "helpline_hi": [
+    "इंडिया पोस्ट हेल्पलाइन 1800-266-6868 (सुबह 8 से रात 8 बजे तक; स्वचालित IVRS लाइन गज़टेड छुट्टियों को छोड़कर 24x7 चलती है)।",
+    "वह पोस्ट ऑफ़िस या बैंक शाखा जहाँ आपका खाता है।"
+  ],
+  "helpline_bn": [
+    "ইন্ডিয়া পোস্ট হেল্পলাইন 1800-266-6868 (সকাল 8টা থেকে রাত 8টা; স্বয়ংক্রিয় IVRS লাইন গেজেটেড ছুটির দিন ছাড়া 24x7 চালু)।",
+    "যে পোস্ট অফিস বা ব্যাংক শাখায় আপনার অ্যাকাউন্ট।"
+  ],
+  "official_url": "https://www.indiapost.gov.in/banking-services/savings",
+  "apply_url": "https://www.indiapost.gov.in/banking-services/savings",
+  "finder": {
+    "age_min": 50,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "From 60; from 55 if retired (invest within 3 months of retirement benefits); from 50 for retired defence personnel.",
+  "finder_note_hi": "60 साल से; रिटायर हों तो 55 से (रिटायरमेंट का पैसा मिलने के 3 महीने में); रिटायर रक्षा कर्मियों के लिए 50 से।",
+  "finder_note_bn": "60 বছর থেকে; অবসরপ্রাপ্ত হলে 55 থেকে (অবসরের টাকা পাওয়ার 3 মাসের মধ্যে); অবসরপ্রাপ্ত প্রতিরক্ষা কর্মীদের 50 থেকে।",
+  "related_calculators": [
+    "senior-citizens-savings-scheme-scss-calculator",
+    "post-office-scheme-calculators",
+    "80c-tax-saving-calculator"
+  ],
+  "related_schemes": [
+    "post-office-monthly-income-scheme",
+    "national-savings-certificate",
+    "public-provident-fund"
+  ],
+  "faqs": [
+    {
+      "q": "How much can I invest in SCSS?",
+      "a": "From ₹1,000 up to ₹30 lakh in total across all your SCSS accounts, in multiples of ₹1,000."
+    },
+    {
+      "q": "How long does SCSS run?",
+      "a": "Five years. You can extend it any number of times, 3 years at a time."
+    },
+    {
+      "q": "How often is SCSS interest paid?",
+      "a": "Every quarter, on 1 April, 1 July, 1 October and 1 January. See the current rate on the SCSS calculator."
+    },
+    {
+      "q": "Can I open SCSS before 60?",
+      "a": "Yes, if you are 55 or above and retired, and you open it within 3 months of receiving your retirement benefits. Retired defence personnel can open it from 50."
+    },
+    {
+      "q": "What if I close SCSS early?",
+      "a": "Within 1 year you get no interest. Between 1 and 2 years, 1.5% of the deposit is deducted; after 2 years, 1% is deducted."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "SCSS में कितना लगा सकते हैं?",
+      "a": "₹1,000 से लेकर आपके सभी SCSS खातों में मिलाकर ₹30 लाख तक, ₹1,000 के गुणक में।"
+    },
+    {
+      "q": "SCSS कितने साल चलता है?",
+      "a": "पाँच साल। इसे जितनी बार चाहें 3-3 साल के लिए बढ़ा सकते हैं।"
+    },
+    {
+      "q": "SCSS का ब्याज कब-कब मिलता है?",
+      "a": "हर तिमाही: 1 अप्रैल, 1 जुलाई, 1 अक्टूबर और 1 जनवरी को। मौजूदा दर SCSS कैलकुलेटर पर देखें।"
+    },
+    {
+      "q": "क्या 60 से पहले SCSS खोल सकते हैं?",
+      "a": "हाँ, अगर आप 55 या उससे ज़्यादा के हैं और रिटायर हो चुके हैं, और रिटायरमेंट का पैसा मिलने के 3 महीने के अंदर खाता खोलते हैं। रिटायर रक्षा कर्मी 50 से खोल सकते हैं।"
+    },
+    {
+      "q": "SCSS जल्दी बंद करें तो क्या होगा?",
+      "a": "1 साल के अंदर कोई ब्याज नहीं मिलता। 1 से 2 साल के बीच जमा का 1.5% कटता है; 2 साल के बाद 1% कटता है।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "SCSS-এ কত টাকা রাখা যায়?",
+      "a": "₹1,000 থেকে আপনার সব SCSS অ্যাকাউন্ট মিলিয়ে ₹30 লাখ পর্যন্ত, ₹1,000-এর গুণিতকে।"
+    },
+    {
+      "q": "SCSS কত বছর চলে?",
+      "a": "পাঁচ বছর। যতবার খুশি 3 বছর করে বাড়ানো যায়।"
+    },
+    {
+      "q": "SCSS-এর সুদ কখন কখন মেলে?",
+      "a": "প্রতি তিন মাসে: 1 এপ্রিল, 1 জুলাই, 1 অক্টোবর আর 1 জানুয়ারি। এখনকার হার SCSS ক্যালকুলেটরে দেখুন।"
+    },
+    {
+      "q": "60-এর আগে কি SCSS খোলা যায়?",
+      "a": "হ্যাঁ, যদি আপনার বয়স 55 বা তার বেশি হয় আর অবসর নিয়ে থাকেন, এবং অবসরের টাকা পাওয়ার 3 মাসের মধ্যে খোলেন। অবসরপ্রাপ্ত প্রতিরক্ষা কর্মীরা 50 থেকে খুলতে পারেন।"
+    },
+    {
+      "q": "SCSS আগে বন্ধ করলে কী হয়?",
+      "a": "1 বছরের মধ্যে সুদ মেলে না। 1 থেকে 2 বছরের মধ্যে জমার 1.5% কাটা হয়; 2 বছর পরে 1% কাটা হয়।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.indiapost.gov.in/banking-services/savings",
+      "title": "India Post: Post Office Saving Schemes (scheme detail panels)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2078393&reg=3&lang=1",
+      "title": "PIB (28 Nov 2024): Financial and passport related services by post offices",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.indiapost.gov.in/",
+      "title": "India Post home page (Help Centre helpline)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Checked on India Post SCSS panel (2027-01-01), which reflects the 2023 amendments. HUF exclusion removed (not on official page; eligibility lists individuals only). NOT CONFIRMED (left off the page): online opening of SCSS through internet banking — the verified file says \"not confirmed on the official page\", so how_to_apply lists only the office route. finder.age_min 50 covers retired defence personnel; finder_note gives the 60/55/50 rule. Interest rates are deliberately not written on this page; the related calculator shows the current notified rate."
+}

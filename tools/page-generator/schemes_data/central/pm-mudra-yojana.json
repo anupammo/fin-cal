@@ -1,0 +1,215 @@
+{
+  "slug": "pm-mudra-yojana",
+  "level": "central",
+  "state": null,
+  "name_en": "Pradhan Mantri MUDRA Yojana (PMMY)",
+  "name_hi": "प्रधानमंत्री मुद्रा योजना (PMMY)",
+  "name_bn": "প্রধানমন্ত্রী মুদ্রা যোজনা (PMMY)",
+  "ministry": "Government of India, Ministry of Finance (Department of Financial Services)",
+  "ministry_hi": "भारत सरकार, वित्त मंत्रालय (वित्तीय सेवा विभाग)",
+  "ministry_bn": "ভারত সরকার, অর্থ মন্ত্রক (আর্থিক পরিষেবা বিভাগ)",
+  "category": "employment and business",
+  "audience": [
+    "all"
+  ],
+  "summary": "MUDRA: collateral-free loans up to ₹20 lakh for small non-farm businesses, in 4 categories: Shishu, Kishor, Tarun and Tarun Plus.",
+  "summary_hi": "मुद्रा: छोटे ग़ैर-खेती कारोबार के लिए ₹20 लाख तक का बिना गारंटी (कोलैटरल) लोन, 4 श्रेणियों में: शिशु, किशोर, तरुण और तरुण प्लस।",
+  "summary_bn": "মুদ্রা: ছোট অ-কৃষি ব্যবসার জন্য জামানত ছাড়া ₹20 লাখ পর্যন্ত লোন, 4টি শ্রেণিতে: শিশু, কিশোর, তরুণ আর তরুণ প্লাস।",
+  "benefits": [
+    "Shishu: loans up to ₹50,000.",
+    "Kishor: above ₹50,000 and up to ₹5 lakh.",
+    "Tarun: above ₹5 lakh and up to ₹10 lakh.",
+    "Tarun Plus: above ₹10 lakh and up to ₹20 lakh.",
+    "Loans are collateral-free and are given by banks, NBFCs and microfinance institutions (MFIs)."
+  ],
+  "benefits_hi": [
+    "शिशु: ₹50,000 तक का लोन।",
+    "किशोर: ₹50,000 से ज़्यादा और ₹5 लाख तक।",
+    "तरुण: ₹5 लाख से ज़्यादा और ₹10 लाख तक।",
+    "तरुण प्लस: ₹10 लाख से ज़्यादा और ₹20 लाख तक।",
+    "लोन बिना गारंटी (कोलैटरल) के मिलता है और बैंक, NBFC और माइक्रोफ़ाइनेंस संस्थाएँ (MFI) देते हैं।"
+  ],
+  "benefits_bn": [
+    "শিশু: ₹50,000 পর্যন্ত লোন।",
+    "কিশোর: ₹50,000-এর বেশি থেকে ₹5 লাখ পর্যন্ত।",
+    "তরুণ: ₹5 লাখের বেশি থেকে ₹10 লাখ পর্যন্ত।",
+    "তরুণ প্লাস: ₹10 লাখের বেশি থেকে ₹20 লাখ পর্যন্ত।",
+    "লোন জামানত ছাড়াই মেলে, আর দেয় ব্যাংক, NBFC ও মাইক্রোফিনান্স প্রতিষ্ঠান (MFI)।"
+  ],
+  "eligibility": [
+    "Small and micro entrepreneurs with a non-corporate, non-farm income-generating activity."
+  ],
+  "eligibility_hi": [
+    "छोटे और सूक्ष्म उद्यमी, जिनका कमाई वाला काम ग़ैर-कॉर्पोरेट और ग़ैर-खेती वाला हो।"
+  ],
+  "eligibility_bn": [
+    "ছোট ও অতিক্ষুদ্র উদ্যোক্তা, যাঁদের আয়ের কাজ অ-কর্পোরেট আর অ-কৃষি।"
+  ],
+  "exclusions": [
+    "Corporate entities (companies).",
+    "Farm (crop) activities."
+  ],
+  "exclusions_hi": [
+    "कॉर्पोरेट संस्थाएँ (कंपनियाँ)।",
+    "खेती (फ़सल) से जुड़े काम।"
+  ],
+  "exclusions_bn": [
+    "কর্পোরেট সংস্থা (কোম্পানি)।",
+    "চাষ (ফসল) সংক্রান্ত কাজ।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Check your lender's website or app."
+    ],
+    "offline": [
+      "Apply at a bank, NBFC or microfinance institution (MFI) with your documents and business plan."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "अपने लोन देने वाले बैंक या संस्था की वेबसाइट या ऐप देखें।"
+    ],
+    "offline": [
+      "दस्तावेज़ और कारोबार की योजना लेकर किसी बैंक, NBFC या माइक्रोफ़ाइनेंस संस्था (MFI) में आवेदन करें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "আপনার ঋণদাতা ব্যাংক বা প্রতিষ্ঠানের ওয়েবসাইট বা অ্যাপ দেখুন।"
+    ],
+    "offline": [
+      "নথি আর ব্যবসার পরিকল্পনা নিয়ে কোনো ব্যাংক, NBFC বা মাইক্রোফিনান্স প্রতিষ্ঠানে (MFI) আবেদন করুন।"
+    ]
+  },
+  "documents": [
+    "Identity and address proof",
+    "Photographs",
+    "Business plan, or quotations for the machinery or items to be bought",
+    "Proof of business identity and address, for an existing business"
+  ],
+  "documents_hi": [
+    "पहचान और पते का प्रमाण",
+    "फ़ोटो",
+    "कारोबार की योजना, या ख़रीदी जाने वाली मशीन या सामान का कोटेशन",
+    "चल रहे कारोबार के लिए कारोबार की पहचान और पते का प्रमाण"
+  ],
+  "documents_bn": [
+    "পরিচয় আর ঠিকানার প্রমাণ",
+    "ছবি",
+    "ব্যবসার পরিকল্পনা, বা কেনা হবে এমন যন্ত্র বা জিনিসের কোটেশন",
+    "চালু ব্যবসার জন্য ব্যবসার পরিচয় আর ঠিকানার প্রমাণ"
+  ],
+  "status_check": [
+    "Check with your lender."
+  ],
+  "status_check_hi": [
+    "अपने लोन देने वाले बैंक या संस्था से पूछें।"
+  ],
+  "status_check_bn": [
+    "আপনার ঋণদাতা ব্যাংক বা প্রতিষ্ঠানে জিজ্ঞেস করুন।"
+  ],
+  "helpline": [
+    "Your lender's customer care.",
+    "A national helpline number is not listed here yet (to be confirmed)."
+  ],
+  "helpline_hi": [
+    "आपके लोन देने वाले बैंक या संस्था की ग्राहक सेवा।",
+    "राष्ट्रीय हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है (पुष्टि बाक़ी)।"
+  ],
+  "helpline_bn": [
+    "আপনার ঋণদাতা ব্যাংক বা প্রতিষ্ঠানের গ্রাহক পরিষেবা।",
+    "জাতীয় হেল্পলাইন নম্বর এখনও এখানে দেওয়া নেই (যাচাই বাকি)।"
+  ],
+  "official_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2249915&reg=3&lang=1",
+  "apply_url": null,
+  "finder": {
+    "age_min": null,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "self-employed"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "For small non-farm businesses; not for companies or crop farming.",
+  "finder_note_hi": "छोटे ग़ैर-खेती कारोबार के लिए; कंपनियों या फ़सल की खेती के लिए नहीं।",
+  "finder_note_bn": "ছোট অ-কৃষি ব্যবসার জন্য; কোম্পানি বা ফসল চাষের জন্য নয়।",
+  "related_calculators": [
+    "emi-calculator-online",
+    "loan-emi-calculators"
+  ],
+  "related_schemes": [
+    "stand-up-india",
+    "pm-vishwakarma",
+    "pmegp",
+    "pm-svanidhi"
+  ],
+  "faqs": [
+    {
+      "q": "What is the largest MUDRA loan?",
+      "a": "Up to ₹20 lakh under the Tarun Plus category. Tarun goes up to ₹10 lakh."
+    },
+    {
+      "q": "Do I need collateral?",
+      "a": "No. MUDRA loans are collateral-free."
+    },
+    {
+      "q": "What activities are covered?",
+      "a": "Non-corporate, non-farm income-generating activities of small and micro entrepreneurs."
+    },
+    {
+      "q": "Where can I apply?",
+      "a": "At a bank, NBFC or microfinance institution."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "मुद्रा लोन ज़्यादा से ज़्यादा कितना मिलता है?",
+      "a": "तरुण प्लस श्रेणी में ₹20 लाख तक। तरुण में ₹10 लाख तक।"
+    },
+    {
+      "q": "क्या गारंटी (कोलैटरल) देनी होती है?",
+      "a": "नहीं। मुद्रा लोन बिना कोलैटरल के मिलते हैं।"
+    },
+    {
+      "q": "किन कामों के लिए लोन मिलता है?",
+      "a": "छोटे और सूक्ष्म उद्यमियों के ग़ैर-कॉर्पोरेट, ग़ैर-खेती वाले कमाई के कामों के लिए।"
+    },
+    {
+      "q": "आवेदन कहाँ करें?",
+      "a": "किसी बैंक, NBFC या माइक्रोफ़ाइनेंस संस्था में।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "মুদ্রা লোন সর্বোচ্চ কত?",
+      "a": "তরুণ প্লাস শ্রেণিতে ₹20 লাখ পর্যন্ত। তরুণে ₹10 লাখ পর্যন্ত।"
+    },
+    {
+      "q": "জামানত লাগে কি?",
+      "a": "না। মুদ্রা লোন জামানত ছাড়াই মেলে।"
+    },
+    {
+      "q": "কোন কাজের জন্য লোন মেলে?",
+      "a": "ছোট ও অতিক্ষুদ্র উদ্যোক্তাদের অ-কর্পোরেট, অ-কৃষি আয়ের কাজের জন্য।"
+    },
+    {
+      "q": "কোথায় আবেদন করব?",
+      "a": "কোনো ব্যাংক, NBFC বা মাইক্রোফিনান্স প্রতিষ্ঠানে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2249915&reg=3&lang=1",
+      "title": "PIB (Apr 2026): PMMY completes 11 years",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Confirmed (PIB Apr 2026): four categories Shishu / Kishor / Tarun / Tarun Plus with limits, collateral-free, non-corporate non-farm, lenders banks/NBFCs/MFIs. NOT CONFIRMED this run (financialservices.gov.in, mudra.org.in, jansamarth.in not reachable): Tarun Plus restricted to borrowers who repaid a Tarun loan and 24 Oct 2024 effective date; CGFMU guarantee and its extension to 31 Mar 2031; MUDRA RuPay card; allied agriculture (dairy/poultry/bee-keeping) coverage; non-defaulter condition; Jan Samarth / Udyamimitra routes; category certificate — removed. mudra.org.in pages were earlier noted as outdated (three categories only). apply_url cleared (jansamarth.in not opened). official_url (financialservices.gov.in) kept but NOT opened. SITE CONVERSION (group B, 2027-01-01): official_url set to the PIB release that was read (financialservices.gov.in was not opened and is not shown to be named as the portal in an official source). Tarun Plus shown without the \"see notes\" qualifier; who qualifies for Tarun Plus is NOT CONFIRMED and is not on the page. Finder occupation self-employed; age left open (no age rule in the verified eligibility). related_calculators: emi-calculator-online (gets the \"Scheme guide\" link), loan-emi-calculators.",
+  "calculator_is_own": false
+}

@@ -1,0 +1,237 @@
+{
+  "slug": "pm-yasasvi-post-matric-scholarships",
+  "level": "central",
+  "state": null,
+  "status": "active",
+  "name_en": "PM YASASVI and Post-Matric Scholarships (SC, OBC, EBC, DNT)",
+  "name_hi": "पीएम यशस्वी और पोस्ट-मैट्रिक छात्रवृत्ति (SC, OBC, EBC, DNT)",
+  "name_bn": "পিএম যশস্বী ও পোস্ট-ম্যাট্রিক বৃত্তি (SC, OBC, EBC, DNT)",
+  "ministry": "Government of India, Ministry of Social Justice and Empowerment",
+  "ministry_hi": "भारत सरकार, सामाजिक न्याय और अधिकारिता मंत्रालय",
+  "ministry_bn": "ভারত সরকার, সামাজিক ন্যায় ও ক্ষমতায়ন মন্ত্রক",
+  "category": "children and education",
+  "audience": [
+    "students"
+  ],
+  "summary": "Central scholarships for SC, OBC, EBC and DNT students whose family income is up to ₹2.5 lakh a year: pre-matric, post-matric and top-class education.",
+  "summary_hi": "SC, OBC, EBC और DNT छात्रों के लिए केंद्र की छात्रवृत्तियाँ, जिनके परिवार की आय साल में ₹2.5 लाख तक है: प्री-मैट्रिक, पोस्ट-मैट्रिक और टॉप क्लास शिक्षा।",
+  "summary_bn": "SC, OBC, EBC আর DNT ছাত্রছাত্রীদের জন্য কেন্দ্রের বৃত্তি, যাদের পরিবারের আয় বছরে ₹2.5 লাখ পর্যন্ত: প্রি-ম্যাট্রিক, পোস্ট-ম্যাট্রিক আর টপ ক্লাস শিক্ষা।",
+  "benefits": [
+    "PM YASASVI pre-matric (OBC, EBC and DNT students in Class 9 and 10 in government schools): an academic allowance of ₹4,000 a year.",
+    "PM YASASVI post-matric (OBC, EBC and DNT students, Class 11 up to PhD): an academic allowance of ₹5,000 to ₹20,000 a year, depending on the course group.",
+    "PM YASASVI Top Class School Education (Class 9 to 12): tuition, hostel and other costs up to ₹1.25 lakh a year. Top Class College Education: full support for tuition, living expenses and study material at notified institutions.",
+    "Post-Matric Scholarship for SC students (PMS-SC): covers the whole course, including compulsory non-refundable fees (such as tuition fixed by State or UT fee committees), an academic allowance, and a disability allowance where it applies."
+  ],
+  "benefits_hi": [
+    "पीएम यशस्वी प्री-मैट्रिक (सरकारी स्कूलों में कक्षा 9 और 10 के OBC, EBC और DNT छात्र): साल में ₹4,000 का शैक्षणिक भत्ता।",
+    "पीएम यशस्वी पोस्ट-मैट्रिक (OBC, EBC और DNT छात्र, कक्षा 11 से PhD तक): कोर्स के समूह के हिसाब से साल में ₹5,000 से ₹20,000 तक का शैक्षणिक भत्ता।",
+    "पीएम यशस्वी टॉप क्लास स्कूल एजुकेशन (कक्षा 9 से 12): फ़ीस, हॉस्टल और दूसरे ख़र्च, साल में ₹1.25 लाख तक। टॉप क्लास कॉलेज एजुकेशन: अधिसूचित संस्थानों में फ़ीस, रहने के ख़र्च और पढ़ाई की सामग्री का पूरा ख़र्च।",
+    "SC छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति (PMS-SC): पूरा कोर्स कवर होता है, जिसमें ज़रूरी और न लौटने वाली फ़ीस (जैसे राज्य या UT की फ़ीस समिति की तय की हुई ट्यूशन फ़ीस), शैक्षणिक भत्ता, और जहाँ लागू हो वहाँ दिव्यांगता भत्ता शामिल है।"
+  ],
+  "benefits_bn": [
+    "পিএম যশস্বী প্রি-ম্যাট্রিক (সরকারি স্কুলে ক্লাস 9 ও 10-এর OBC, EBC আর DNT ছাত্রছাত্রী): বছরে ₹4,000 শিক্ষা ভাতা।",
+    "পিএম যশস্বী পোস্ট-ম্যাট্রিক (OBC, EBC আর DNT ছাত্রছাত্রী, ক্লাস 11 থেকে PhD পর্যন্ত): কোর্সের গোষ্ঠী অনুযায়ী বছরে ₹5,000 থেকে ₹20,000 শিক্ষা ভাতা।",
+    "পিএম যশস্বী টপ ক্লাস স্কুল এডুকেশন (ক্লাস 9 থেকে 12): টিউশন, হস্টেল আর অন্যান্য খরচ, বছরে ₹1.25 লাখ পর্যন্ত। টপ ক্লাস কলেজ এডুকেশন: বিজ্ঞাপিত প্রতিষ্ঠানে টিউশন, থাকা-খাওয়ার খরচ আর পড়ার সামগ্রীর পুরো খরচ।",
+    "SC ছাত্রছাত্রীদের পোস্ট-ম্যাট্রিক বৃত্তি (PMS-SC): পুরো কোর্স কভার হয়, যার মধ্যে বাধ্যতামূলক ফেরত-না-হওয়া ফি (যেমন রাজ্য বা UT-র ফি কমিটির ঠিক করা টিউশন ফি), শিক্ষা ভাতা, আর যেখানে প্রযোজ্য সেখানে প্রতিবন্ধী ভাতা রয়েছে।"
+  ],
+  "eligibility": [
+    "An Indian national from a Scheduled Caste (for PMS-SC), or from the OBC, EBC or DNT communities (for PM YASASVI).",
+    "Annual parental or family income from all sources up to ₹2.5 lakh.",
+    "Studying in a recognised institution in the right class or course, and meeting the other conditions of each sub-scheme. Top Class School students are selected through the YASASVI Entrance Test conducted by NTA."
+  ],
+  "eligibility_hi": [
+    "अनुसूचित जाति (PMS-SC के लिए), या OBC, EBC या DNT समुदाय (पीएम यशस्वी के लिए) का भारतीय नागरिक।",
+    "सभी स्रोतों से माता-पिता या परिवार की सालाना आय ₹2.5 लाख तक।",
+    "मान्यता प्राप्त संस्थान में सही कक्षा या कोर्स में पढ़ाई, और हर उप-योजना की बाक़ी शर्तें। टॉप क्लास स्कूल के लिए चयन NTA की ओर से होने वाली यशस्वी प्रवेश परीक्षा (YET) से होता है।"
+  ],
+  "eligibility_bn": [
+    "তফসিলি জাতি (PMS-SC-র জন্য), বা OBC, EBC বা DNT সম্প্রদায়ের (পিএম যশস্বীর জন্য) ভারতীয় নাগরিক।",
+    "সব উৎস মিলিয়ে বাবা-মা বা পরিবারের বার্ষিক আয় ₹2.5 লাখ পর্যন্ত।",
+    "স্বীকৃত প্রতিষ্ঠানে ঠিক শ্রেণি বা কোর্সে পড়াশোনা, আর প্রতিটি উপ-প্রকল্পের অন্য শর্ত পূরণ। টপ ক্লাস স্কুলে বাছাই হয় NTA-র নেওয়া যশস্বী প্রবেশিকা পরীক্ষা (YET) দিয়ে।"
+  ],
+  "exclusions": [
+    "Students whose family income is above ₹2.5 lakh a year.",
+    "Students who are not from an SC community (for PMS-SC) or from the OBC, EBC or DNT communities (for PM YASASVI)."
+  ],
+  "exclusions_hi": [
+    "जिन छात्रों के परिवार की आय साल में ₹2.5 लाख से ज़्यादा है।",
+    "जो छात्र SC (PMS-SC के लिए) या OBC, EBC या DNT (पीएम यशस्वी के लिए) समुदाय से नहीं हैं।"
+  ],
+  "exclusions_bn": [
+    "যাদের পরিবারের আয় বছরে ₹2.5 লাখের বেশি।",
+    "যারা SC (PMS-SC-র জন্য) বা OBC, EBC বা DNT (পিএম যশস্বীর জন্য) সম্প্রদায়ের নয়।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Apply on the National Scholarship Portal (scholarships.gov.in) after One Time Registration, or on your state's scholarship portal where the state runs the scheme."
+    ],
+    "offline": [
+      "Ask your school or college nodal officer for help, or go to a Common Service Centre (CSC)."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "वन टाइम रजिस्ट्रेशन के बाद राष्ट्रीय छात्रवृत्ति पोर्टल (scholarships.gov.in) पर आवेदन करें, या जहाँ राज्य यह योजना चलाता है वहाँ राज्य के छात्रवृत्ति पोर्टल पर।"
+    ],
+    "offline": [
+      "अपने स्कूल या कॉलेज के नोडल अधिकारी से मदद लें, या कॉमन सर्विस सेंटर (CSC) जाएँ।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "ওয়ান টাইম রেজিস্ট্রেশনের পরে ন্যাশনাল স্কলারশিপ পোর্টালে (scholarships.gov.in) আবেদন করুন, বা যেখানে রাজ্য প্রকল্পটি চালায় সেখানে রাজ্যের বৃত্তি পোর্টালে।"
+    ],
+    "offline": [
+      "স্কুল বা কলেজের নোডাল অফিসারের সাহায্য নিন, বা কমন সার্ভিস সেন্টারে (CSC) যান।"
+    ]
+  },
+  "documents": [
+    "Caste or community certificate",
+    "Income certificate",
+    "Aadhaar and an Aadhaar-seeded bank account",
+    "Previous year's mark sheet",
+    "Fee receipt or bonafide certificate"
+  ],
+  "documents_hi": [
+    "जाति या समुदाय प्रमाणपत्र",
+    "आय प्रमाणपत्र",
+    "आधार और आधार से जुड़ा बैंक खाता",
+    "पिछले साल की अंकतालिका",
+    "फ़ीस की रसीद या बोनाफ़ाइड प्रमाणपत्र"
+  ],
+  "documents_bn": [
+    "জাতি বা সম্প্রদায়ের শংসাপত্র",
+    "আয়ের শংসাপত্র",
+    "আধার আর আধারের সঙ্গে যুক্ত ব্যাংক অ্যাকাউন্ট",
+    "আগের বছরের মার্কশিট",
+    "ফি-র রসিদ বা বোনাফাইড শংসাপত্র"
+  ],
+  "status_check": [
+    "Log in on scholarships.gov.in, or on your state's scholarship portal if you applied there."
+  ],
+  "status_check_hi": [
+    "scholarships.gov.in पर लॉग इन करें, या राज्य के छात्रवृत्ति पोर्टल पर, अगर आवेदन वहाँ किया था।"
+  ],
+  "status_check_bn": [
+    "scholarships.gov.in-এ লগ ইন করুন, বা রাজ্যের বৃত্তি পোর্টালে, যদি সেখানে আবেদন করে থাকেন।"
+  ],
+  "helpline": [
+    "NSP helpdesk: 0120-6619540",
+    "Email: helpdesk@nsp.gov.in (as shown on scholarships.gov.in)"
+  ],
+  "helpline_hi": [
+    "NSP हेल्पडेस्क: 0120-6619540",
+    "ईमेल: helpdesk@nsp.gov.in (scholarships.gov.in पर दिया गया)"
+  ],
+  "helpline_bn": [
+    "NSP হেল্পডেস্ক: 0120-6619540",
+    "ইমেল: helpdesk@nsp.gov.in (scholarships.gov.in-এ দেওয়া)"
+  ],
+  "official_url": "https://scholarships.gov.in/All-Scholarships",
+  "apply_url": "https://scholarships.gov.in/",
+  "finder": {
+    "age_min": null,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "student"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ],
+    "income_max": 250000
+  },
+  "finder_note": "Only for SC, OBC, EBC or DNT students.",
+  "finder_note_hi": "सिर्फ़ SC, OBC, EBC या DNT छात्रों के लिए।",
+  "finder_note_bn": "শুধু SC, OBC, EBC বা DNT ছাত্রছাত্রীদের জন্য।",
+  "related_calculators": [],
+  "related_schemes": [
+    "national-scholarship-portal",
+    "pm-vidyalaxmi"
+  ],
+  "faqs": [
+    {
+      "q": "What is the income limit?",
+      "a": "Annual parental or family income from all sources up to ₹2.5 lakh."
+    },
+    {
+      "q": "How much is the PM YASASVI pre-matric scholarship?",
+      "a": "₹4,000 a year, for OBC, EBC and DNT students in Class 9 and 10 in government schools."
+    },
+    {
+      "q": "How is the SC post-matric scholarship funded?",
+      "a": "The Centre and the State share it 60:40, or 90:10 in the North-Eastern States. PIB also lists Uttarakhand and Himachal Pradesh at 90:10, and Union Territories without a legislature at 100:0."
+    },
+    {
+      "q": "Where do I apply?",
+      "a": "On the National Scholarship Portal, or on your state's scholarship portal where the state runs the scheme."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "आय की सीमा कितनी है?",
+      "a": "सभी स्रोतों से माता-पिता या परिवार की सालाना आय ₹2.5 लाख तक।"
+    },
+    {
+      "q": "पीएम यशस्वी प्री-मैट्रिक छात्रवृत्ति कितनी है?",
+      "a": "साल में ₹4,000, सरकारी स्कूलों में कक्षा 9 और 10 के OBC, EBC और DNT छात्रों के लिए।"
+    },
+    {
+      "q": "SC पोस्ट-मैट्रिक छात्रवृत्ति का पैसा कौन देता है?",
+      "a": "केंद्र और राज्य 60:40 में, और पूर्वोत्तर राज्यों में 90:10 में ख़र्च बाँटते हैं। PIB के अनुसार उत्तराखंड और हिमाचल प्रदेश में भी 90:10, और बिना विधानसभा वाले केंद्र शासित प्रदेशों में 100:0।"
+    },
+    {
+      "q": "आवेदन कहाँ करें?",
+      "a": "राष्ट्रीय छात्रवृत्ति पोर्टल पर, या जहाँ राज्य योजना चलाता है वहाँ राज्य के छात्रवृत्ति पोर्टल पर।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "আয়ের সীমা কত?",
+      "a": "সব উৎস মিলিয়ে বাবা-মা বা পরিবারের বার্ষিক আয় ₹2.5 লাখ পর্যন্ত।"
+    },
+    {
+      "q": "পিএম যশস্বী প্রি-ম্যাট্রিক বৃত্তি কত?",
+      "a": "বছরে ₹4,000, সরকারি স্কুলে ক্লাস 9 ও 10-এর OBC, EBC আর DNT ছাত্রছাত্রীদের জন্য।"
+    },
+    {
+      "q": "SC পোস্ট-ম্যাট্রিক বৃত্তির টাকা কে দেয়?",
+      "a": "কেন্দ্র আর রাজ্য 60:40 ভাগে, আর উত্তর-পূর্বের রাজ্যে 90:10 ভাগে খরচ দেয়। PIB অনুযায়ী উত্তরাখণ্ড আর হিমাচলপ্রদেশেও 90:10, আর বিধানসভা নেই এমন কেন্দ্রশাসিত অঞ্চলে 100:0।"
+    },
+    {
+      "q": "কোথায় আবেদন করব?",
+      "a": "ন্যাশনাল স্কলারশিপ পোর্টালে, বা যেখানে রাজ্য প্রকল্পটি চালায় সেখানে রাজ্যের বৃত্তি পোর্টালে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2067373&reg=3&lang=1",
+      "title": "PIB (23 Oct 2024): PM YASASVI explainer",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298357&reg=3&lang=1",
+      "title": "PIB (12 Aug 2026): Post-Matric Scholarship for SC students",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2209488&reg=3&lang=1",
+      "title": "PIB: Year-End Review 2025, Department of Social Justice and Empowerment",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://scholarships.gov.in/All-Scholarships",
+      "title": "National Scholarship Portal: schemes on NSP",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://scholarships.gov.in/nsphelpdesk",
+      "title": "National Scholarship Portal: NSP helpdesk",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Overview page. Amounts, Rs 2.5 lakh limit and 60:40 funding confirmed by PIB (2024, 2025 YER, Aug 2026). CORRECTED: Top Class School was split as Rs 75,000 (Class 9–10) / Rs 1,25,000 (Class 11–12); PIB only states 'up to Rs 1.25 lakh annually' for Class 9–12 — split removed. 'Top Class College for SC' removed from this page (not in sources read). 'No second scholarship for the same course' removed (NSP now allows one merit-based plus welfare-based schemes). socialjustice.gov.in not reachable — official link moved to NSP scheme list. PMS-SC exact allowance amounts not gathered. Site conversion: \"Class 11 to PhD\" for post-matric comes from the verified summary."
+}

@@ -1,0 +1,248 @@
+{
+  "slug": "public-provident-fund",
+  "level": "central",
+  "state": null,
+  "status": "active",
+  "name_en": "Public Provident Fund (PPF)",
+  "name_hi": "लोक भविष्य निधि (PPF)",
+  "name_bn": "পাবলিক প্রভিডেন্ট ফান্ড (PPF)",
+  "ministry": "Government of India, Ministry of Finance (Department of Economic Affairs)",
+  "ministry_hi": "भारत सरकार, वित्त मंत्रालय (आर्थिक कार्य विभाग)",
+  "ministry_bn": "ভারত সরকার, অর্থ মন্ত্রক (আর্থিক বিষয়ক দপ্তর)",
+  "category": "savings",
+  "audience": [
+    "all",
+    "families"
+  ],
+  "summary": "PPF: a Government-backed 15-year savings account at post offices and banks. Deposit ₹500 to ₹1.5 lakh a year; 80C deduction and tax-free interest.",
+  "summary_hi": "PPF: पोस्ट ऑफ़िस और बैंक में 15 साल का सरकारी बचत खाता। साल में ₹500 से ₹1.5 लाख तक जमा करें; धारा 80C में छूट और ब्याज टैक्स-फ़्री।",
+  "summary_bn": "PPF: পোস্ট অফিস ও ব্যাংকে 15 বছরের সরকারি সঞ্চয় অ্যাকাউন্ট। বছরে ₹500 থেকে ₹1.5 লাখ জমা দিন; ধারা 80C-তে ছাড় আর সুদ করমুক্ত।",
+  "benefits": [
+    "Deposit at least ₹500 and at most ₹1,50,000 in a financial year, in multiples of ₹50 and in any number of instalments. The ₹1.5 lakh limit includes deposits in an account you open for a minor.",
+    "Deposits qualify for deduction under Section 80C of the Income Tax Act, and the interest is tax-free.",
+    "The account runs for 15 years. After maturity you can extend it in blocks of 5 years, with or without fresh deposits.",
+    "Loan of up to 25% of the balance, from the year after the first deposit until the end of 5 years. After 5 years, you can withdraw up to 50% of the eligible balance.",
+    "Premature closure after 5 years only for a life-threatening illness, higher education or a change in residence status; interest is then 1% lower.",
+    "Backed by the Government of India. Interest is paid at the rate the Ministry of Finance notifies; see the current rate on the PPF calculator."
+  ],
+  "benefits_hi": [
+    "एक वित्त वर्ष में कम से कम ₹500 और ज़्यादा से ज़्यादा ₹1,50,000 जमा करें, ₹50 के गुणक में, जितनी किस्तों में चाहें। नाबालिग के लिए खोले गए खाते की जमा भी इसी ₹1.5 लाख की सीमा में गिनी जाती है।",
+    "जमा रक़म पर आयकर क़ानून की धारा 80C में कटौती मिलती है, और ब्याज टैक्स-फ़्री है।",
+    "खाता 15 साल चलता है। पूरा होने के बाद 5-5 साल के लिए बढ़ा सकते हैं, नई जमा के साथ या बिना जमा के।",
+    "पहली जमा के अगले साल से 5 साल पूरे होने तक बैलेंस के 25% तक लोन। 5 साल के बाद योग्य बैलेंस का 50% तक निकाल सकते हैं।",
+    "5 साल के बाद समय से पहले खाता सिर्फ़ जानलेवा बीमारी, उच्च शिक्षा या निवास की स्थिति बदलने पर बंद हो सकता है; तब ब्याज 1% कम मिलता है।",
+    "भारत सरकार की गारंटी। ब्याज उस दर से मिलता है जो वित्त मंत्रालय तय करता है; मौजूदा दर PPF कैलकुलेटर पर देखें।"
+  ],
+  "benefits_bn": [
+    "এক আর্থিক বছরে কমপক্ষে ₹500 আর সর্বোচ্চ ₹1,50,000 জমা দিন, ₹50-এর গুণিতকে, যত কিস্তিতে খুশি। নাবালকের নামে খোলা অ্যাকাউন্টের জমাও এই ₹1.5 লাখের সীমার মধ্যে ধরা হয়।",
+    "জমার টাকায় আয়কর আইনের ধারা 80C-তে ছাড় মেলে, আর সুদ করমুক্ত।",
+    "অ্যাকাউন্ট চলে 15 বছর। মেয়াদ শেষে 5 বছর করে বাড়ানো যায়, নতুন জমা দিয়ে বা না দিয়ে।",
+    "প্রথম জমার পরের বছর থেকে 5 বছর শেষ হওয়া পর্যন্ত ব্যালান্সের 25% পর্যন্ত লোন। 5 বছর পরে যোগ্য ব্যালান্সের 50% পর্যন্ত তোলা যায়।",
+    "5 বছর পরে মেয়াদের আগে অ্যাকাউন্ট বন্ধ করা যায় শুধু প্রাণঘাতী অসুখ, উচ্চশিক্ষা বা বসবাসের অবস্থা বদলালে; তখন সুদ 1% কম মেলে।",
+    "ভারত সরকারের গ্যারান্টি। সুদ মেলে অর্থ মন্ত্রক যে হার ঠিক করে সেই হারে; এখনকার হার PPF ক্যালকুলেটরে দেখুন।"
+  ],
+  "eligibility": [
+    "A resident Indian citizen, in their own name.",
+    "A guardian can open one account on behalf of each minor, or of a person with mental illness or intellectual disability."
+  ],
+  "eligibility_hi": [
+    "भारत में रहने वाला भारतीय नागरिक, अपने नाम पर।",
+    "अभिभावक हर नाबालिग के लिए, या मानसिक बीमारी या बौद्धिक अक्षमता वाले व्यक्ति के लिए, एक खाता खोल सकते हैं।"
+  ],
+  "eligibility_bn": [
+    "ভারতে বসবাসকারী ভারতীয় নাগরিক, নিজের নামে।",
+    "অভিভাবক প্রতিটি নাবালকের হয়ে, বা মানসিক অসুস্থতা বা বৌদ্ধিক প্রতিবন্ধকতা থাকা ব্যক্তির হয়ে, একটি করে অ্যাকাউন্ট খুলতে পারেন।"
+  ],
+  "exclusions": [
+    "Joint accounts are not allowed.",
+    "Only resident citizens can open an account; NRIs cannot open a new PPF account."
+  ],
+  "exclusions_hi": [
+    "जॉइंट खाता नहीं खुलता।",
+    "सिर्फ़ भारत में रहने वाले नागरिक खाता खोल सकते हैं; NRI नया PPF खाता नहीं खोल सकते।"
+  ],
+  "exclusions_bn": [
+    "যৌথ অ্যাকাউন্ট খোলা যায় না।",
+    "শুধু ভারতে বসবাসকারী নাগরিকরা খুলতে পারেন; NRI-রা নতুন PPF অ্যাকাউন্ট খুলতে পারেন না।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "If you already have a Post Office Savings Account, you can open it through India Post internet banking (ebanking.indiapost.gov.in). A Post Office Savings Account is needed for this."
+    ],
+    "offline": [
+      "Go to a post office or an authorised bank branch.",
+      "Fill in the account opening form, attach the KYC documents below and make the first deposit (at least ₹500)."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "अगर आपका पहले से पोस्ट ऑफ़िस बचत खाता है, तो इंडिया पोस्ट इंटरनेट बैंकिंग (ebanking.indiapost.gov.in) से भी खाता खोल सकते हैं। इसके लिए पोस्ट ऑफ़िस बचत खाता ज़रूरी है।"
+    ],
+    "offline": [
+      "पोस्ट ऑफ़िस या अधिकृत बैंक शाखा जाएँ।",
+      "खाता खोलने का फ़ॉर्म भरें, नीचे दिए KYC दस्तावेज़ लगाएँ और पहली जमा (कम से कम ₹500) करें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "আপনার আগে থেকে পোস্ট অফিস সেভিংস অ্যাকাউন্ট থাকলে ইন্ডিয়া পোস্ট ইন্টারনেট ব্যাংকিং (ebanking.indiapost.gov.in) থেকেও খুলতে পারেন। এর জন্য পোস্ট অফিস সেভিংস অ্যাকাউন্ট লাগবে।"
+    ],
+    "offline": [
+      "পোস্ট অফিস বা অনুমোদিত ব্যাংক শাখায় যান।",
+      "অ্যাকাউন্ট খোলার ফর্ম ভরুন, নিচের KYC নথি দিন আর প্রথম জমা (কমপক্ষে ₹500) করুন।"
+    ]
+  },
+  "documents": [
+    "Account opening form",
+    "KYC documents: identity and address proof (for example Aadhaar)",
+    "PAN (or Form 60)",
+    "Photograph"
+  ],
+  "documents_hi": [
+    "खाता खोलने का फ़ॉर्म",
+    "KYC दस्तावेज़: पहचान और पते का प्रमाण (जैसे आधार)",
+    "PAN (या फ़ॉर्म 60)",
+    "फ़ोटो"
+  ],
+  "documents_bn": [
+    "অ্যাকাউন্ট খোলার ফর্ম",
+    "KYC নথি: পরিচয় ও ঠিকানার প্রমাণ (যেমন আধার)",
+    "PAN (বা ফর্ম 60)",
+    "ছবি"
+  ],
+  "status_check": [
+    "Deposits, interest and the balance show in your passbook, or in internet banking if you use it."
+  ],
+  "status_check_hi": [
+    "जमा, ब्याज और बैलेंस आपकी पासबुक में दिखते हैं, या इंटरनेट बैंकिंग में, अगर आप उसे इस्तेमाल करते हैं।"
+  ],
+  "status_check_bn": [
+    "জমা, সুদ আর ব্যালান্স পাসবইয়ে দেখা যায়, বা ইন্টারনেট ব্যাংকিং-এ, যদি সেটা ব্যবহার করেন।"
+  ],
+  "helpline": [
+    "India Post helpline 1800-266-6868 (8 AM to 8 PM; the automated IVRS line works 24x7 except on gazetted holidays).",
+    "The post office or bank branch where your account is."
+  ],
+  "helpline_hi": [
+    "इंडिया पोस्ट हेल्पलाइन 1800-266-6868 (सुबह 8 से रात 8 बजे तक; स्वचालित IVRS लाइन गज़टेड छुट्टियों को छोड़कर 24x7 चलती है)।",
+    "वह पोस्ट ऑफ़िस या बैंक शाखा जहाँ आपका खाता है।"
+  ],
+  "helpline_bn": [
+    "ইন্ডিয়া পোস্ট হেল্পলাইন 1800-266-6868 (সকাল 8টা থেকে রাত 8টা; স্বয়ংক্রিয় IVRS লাইন গেজেটেড ছুটির দিন ছাড়া 24x7 চালু)।",
+    "যে পোস্ট অফিস বা ব্যাংক শাখায় আপনার অ্যাকাউন্ট।"
+  ],
+  "official_url": "https://www.indiapost.gov.in/banking-services/savings",
+  "apply_url": "https://www.indiapost.gov.in/banking-services/savings",
+  "finder": {
+    "age_min": 0,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "Resident Indian citizens only; no income limit.",
+  "finder_note_hi": "सिर्फ़ भारत में रहने वाले नागरिक; आय की कोई सीमा नहीं।",
+  "finder_note_bn": "শুধু ভারতে বসবাসকারী নাগরিক; আয়ের কোনো সীমা নেই।",
+  "related_calculators": [
+    "ppf-calculator",
+    "80c-tax-saving-calculator",
+    "nps-vs-ppf-vs-epf-calculator",
+    "post-office-scheme-calculators"
+  ],
+  "related_schemes": [
+    "sukanya-samriddhi-yojana",
+    "national-savings-certificate",
+    "senior-citizens-savings-scheme"
+  ],
+  "faqs": [
+    {
+      "q": "How much can I invest in PPF?",
+      "a": "At least ₹500 and at most ₹1.5 lakh in a financial year, in multiples of ₹50."
+    },
+    {
+      "q": "How long is PPF locked in?",
+      "a": "The account matures 15 years after the end of the year in which it was opened. You can then extend it in blocks of 5 years."
+    },
+    {
+      "q": "Can I take a loan or withdraw money early?",
+      "a": "A loan of up to 25% of the balance is allowed from the year after the first deposit until the end of 5 years. After 5 years you can withdraw up to 50% of the eligible balance."
+    },
+    {
+      "q": "What is the PPF interest rate?",
+      "a": "The Ministry of Finance notifies it. This page does not store it, so that it never goes out of date; see the current rate on the PPF calculator."
+    },
+    {
+      "q": "Where can I open a PPF account?",
+      "a": "At a post office, at an authorised bank branch, or through India Post internet banking if you already have a Post Office Savings Account."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "PPF में कितना जमा कर सकते हैं?",
+      "a": "एक वित्त वर्ष में कम से कम ₹500 और ज़्यादा से ज़्यादा ₹1.5 लाख, ₹50 के गुणक में।"
+    },
+    {
+      "q": "PPF में पैसा कितने साल के लिए रहता है?",
+      "a": "खाता जिस साल खुला, उसके ख़त्म होने के 15 साल बाद पूरा होता है। उसके बाद 5-5 साल के लिए बढ़ा सकते हैं।"
+    },
+    {
+      "q": "क्या लोन ले सकते हैं या पहले पैसा निकाल सकते हैं?",
+      "a": "पहली जमा के अगले साल से 5 साल पूरे होने तक बैलेंस के 25% तक लोन मिलता है। 5 साल के बाद योग्य बैलेंस का 50% तक निकाल सकते हैं।"
+    },
+    {
+      "q": "PPF पर ब्याज दर कितनी है?",
+      "a": "दर वित्त मंत्रालय तय करता है। यह पेज दर नहीं लिखता ताकि पुरानी न पड़े; मौजूदा दर PPF कैलकुलेटर पर देखें।"
+    },
+    {
+      "q": "PPF खाता कहाँ खुलता है?",
+      "a": "पोस्ट ऑफ़िस में, अधिकृत बैंक शाखा में, या इंडिया पोस्ट इंटरनेट बैंकिंग से, अगर आपका पहले से पोस्ट ऑफ़िस बचत खाता है।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "PPF-এ কত টাকা জমা দেওয়া যায়?",
+      "a": "এক আর্থিক বছরে কমপক্ষে ₹500 আর সর্বোচ্চ ₹1.5 লাখ, ₹50-এর গুণিতকে।"
+    },
+    {
+      "q": "PPF-এ টাকা কত বছর আটকে থাকে?",
+      "a": "যে বছরে অ্যাকাউন্ট খোলা হয়, সেই বছর শেষ হওয়ার 15 বছর পরে মেয়াদ পূর্ণ হয়। তারপর 5 বছর করে বাড়ানো যায়।"
+    },
+    {
+      "q": "লোন নেওয়া বা আগে টাকা তোলা যায় কি?",
+      "a": "প্রথম জমার পরের বছর থেকে 5 বছর শেষ হওয়া পর্যন্ত ব্যালান্সের 25% পর্যন্ত লোন মেলে। 5 বছর পরে যোগ্য ব্যালান্সের 50% পর্যন্ত তোলা যায়।"
+    },
+    {
+      "q": "PPF-এ সুদের হার কত?",
+      "a": "হার ঠিক করে অর্থ মন্ত্রক। এই পাতায় হার লেখা হয় না, যাতে পুরোনো না হয়; এখনকার হার PPF ক্যালকুলেটরে দেখুন।"
+    },
+    {
+      "q": "PPF অ্যাকাউন্ট কোথায় খোলা যায়?",
+      "a": "পোস্ট অফিসে, অনুমোদিত ব্যাংক শাখায়, বা ইন্ডিয়া পোস্ট ইন্টারনেট ব্যাংকিং থেকে, যদি আগে থেকে পোস্ট অফিস সেভিংস অ্যাকাউন্ট থাকে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.indiapost.gov.in/banking-services/savings",
+      "title": "India Post: Post Office Saving Schemes (scheme detail panels)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2078393&reg=3&lang=1",
+      "title": "PIB (28 Nov 2024): Financial and passport related services by post offices",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.indiapost.gov.in/",
+      "title": "India Post home page (Help Centre helpline)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "All rules checked on the India Post scheme panel (2027-01-01). Bank-branch availability and documents list are general KYC practice, not restated on the India Post panel. HUF rule removed (not on the official page). Interest rate deliberately not stored. Interest rates are deliberately not written on this page; the related calculator shows the current notified rate."
+}

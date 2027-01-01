@@ -195,6 +195,16 @@ def rel(lang, slug):
     return slug if lang == 'en' else f'{lang}/{slug}'
 
 
+# A calculator whose Hindi/Bengali page has a different file name from the English one.
+CALC_ALIAS = {'post-office-monthly-income-scheme-calculator': {'hi': 'post-office-monthly-income-scheme-mis-calculator',
+                                                                'bn': 'post-office-monthly-income-scheme-mis-calculator'}}
+
+
+def calc(lang, slug):
+    """The file slug of a related calculator in one language (English slug in, same-language slug out)."""
+    return CALC_ALIAS.get(slug, {}).get(lang, slug)
+
+
 def href(lang, slug):
     return ('/' if lang == 'en' else f'/{lang}/') + slug
 

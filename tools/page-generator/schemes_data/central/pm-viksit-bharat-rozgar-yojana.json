@@ -1,0 +1,224 @@
+{
+  "slug": "pm-viksit-bharat-rozgar-yojana",
+  "level": "central",
+  "state": null,
+  "name_en": "Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)",
+  "name_hi": "प्रधानमंत्री विकसित भारत रोज़गार योजना (PM-VBRY)",
+  "name_bn": "প্রধানমন্ত্রী বিকশিত ভারত রোজগার যোজনা (PM-VBRY)",
+  "ministry": "Government of India, Ministry of Labour and Employment (run by EPFO)",
+  "ministry_hi": "भारत सरकार, श्रम और रोज़गार मंत्रालय (EPFO द्वारा लागू)",
+  "ministry_bn": "ভারত সরকার, শ্রম ও কর্মসংস্থান মন্ত্রক (EPFO চালায়)",
+  "category": "employment and business",
+  "audience": [
+    "workers"
+  ],
+  "summary": "PM-VBRY: first-time EPFO employees get up to ₹15,000 in 2 instalments; employers get up to ₹3,000 a month for each extra job created.",
+  "summary_hi": "PM-VBRY: पहली बार EPFO से जुड़ने वाले कर्मचारियों को 2 किस्तों में ₹15,000 तक; नई नौकरी देने वाले नियोक्ता को हर कर्मचारी पर ₹3,000 महीना तक।",
+  "summary_bn": "PM-VBRY: প্রথমবার EPFO-তে যুক্ত কর্মীরা 2 কিস্তিতে ₹15,000 পর্যন্ত পান; নতুন চাকরি দেওয়া নিয়োগকর্তা প্রতি কর্মীতে মাসে ₹3,000 পর্যন্ত।",
+  "benefits": [
+    "Part A (first-time employees registered with EPFO): one month's EPF wage, up to ₹15,000, in 2 instalments. The first comes after 6 months of service; the second after 12 months of service and completing a financial literacy programme. A part is kept in a savings instrument or deposit account for a fixed period.",
+    "Part B (employers), per additional employee per month for 2 years: up to ₹1,000 (EPF wage up to ₹10,000, in proportion), ₹2,000 (above ₹10,000 up to ₹20,000) or ₹3,000 (above ₹20,000, salary up to ₹1 lakh). For the manufacturing sector it is extended to the 3rd and 4th years."
+  ],
+  "benefits_hi": [
+    "भाग A (EPFO में पहली बार रजिस्टर हुए कर्मचारी): एक महीने की EPF मज़दूरी, ₹15,000 तक, 2 किस्तों में। पहली किस्त 6 महीने की नौकरी के बाद; दूसरी 12 महीने की नौकरी और वित्तीय साक्षरता कार्यक्रम पूरा करने के बाद। इसका एक हिस्सा तय समय के लिए बचत साधन या जमा खाते में रखा जाता है।",
+    "भाग B (नियोक्ता), हर अतिरिक्त कर्मचारी पर हर महीने, 2 साल तक: ₹1,000 तक (EPF मज़दूरी ₹10,000 तक, अनुपात में), ₹2,000 (₹10,000 से ज़्यादा ₹20,000 तक) या ₹3,000 (₹20,000 से ज़्यादा, वेतन ₹1 लाख तक)। विनिर्माण क्षेत्र में यह तीसरे और चौथे साल तक मिलता है।"
+  ],
+  "benefits_bn": [
+    "অংশ A (EPFO-তে প্রথমবার নথিভুক্ত কর্মী): এক মাসের EPF মজুরি, ₹15,000 পর্যন্ত, 2 কিস্তিতে। প্রথম কিস্তি 6 মাস চাকরির পরে; দ্বিতীয়টি 12 মাস চাকরি আর আর্থিক সাক্ষরতা কর্মসূচি শেষ করার পরে। এর একটা অংশ নির্দিষ্ট সময়ের জন্য সঞ্চয় প্রকল্প বা জমা অ্যাকাউন্টে রাখা হয়।",
+    "অংশ B (নিয়োগকর্তা), প্রতিটি বাড়তি কর্মীর জন্য প্রতি মাসে, 2 বছর: ₹1,000 পর্যন্ত (EPF মজুরি ₹10,000 পর্যন্ত, অনুপাতে), ₹2,000 (₹10,000-এর বেশি ₹20,000 পর্যন্ত) বা ₹3,000 (₹20,000-এর বেশি, বেতন ₹1 লাখ পর্যন্ত)। উৎপাদন ক্ষেত্রে এটা তৃতীয় আর চতুর্থ বছরেও মেলে।"
+  ],
+  "eligibility": [
+    "Part A: first-time employees registered with EPFO, with a salary of up to ₹1 lakh a month.",
+    "Part B: EPFO-registered establishments that hire at least 2 additional employees (if they have fewer than 50 employees) or 5 additional employees (if they have 50 or more), each kept in employment for at least 6 months.",
+    "It applies to jobs created between 1 August 2025 and 31 July 2027."
+  ],
+  "eligibility_hi": [
+    "भाग A: EPFO में पहली बार रजिस्टर हुए कर्मचारी, जिनका वेतन ₹1 लाख महीना तक हो।",
+    "भाग B: EPFO में रजिस्टर्ड संस्थान, जो कम से कम 2 अतिरिक्त कर्मचारी (50 से कम कर्मचारी हों तो) या 5 अतिरिक्त कर्मचारी (50 या ज़्यादा हों तो) रखें, और हर एक को कम से कम 6 महीने नौकरी पर रखें।",
+    "यह 1 अगस्त 2025 से 31 जुलाई 2027 के बीच बनी नौकरियों पर लागू है।"
+  ],
+  "eligibility_bn": [
+    "অংশ A: EPFO-তে প্রথমবার নথিভুক্ত কর্মী, যাঁদের বেতন মাসে ₹1 লাখ পর্যন্ত।",
+    "অংশ B: EPFO-তে নথিভুক্ত প্রতিষ্ঠান, যারা অন্তত 2 জন বাড়তি কর্মী (50-এর কম কর্মী থাকলে) বা 5 জন বাড়তি কর্মী (50 বা বেশি থাকলে) নেয়, আর প্রত্যেককে অন্তত 6 মাস কাজে রাখে।",
+    "এটা 1 আগস্ট 2025 থেকে 31 জুলাই 2027-এর মধ্যে তৈরি চাকরিতে প্রযোজ্য।"
+  ],
+  "exclusions": [
+    "Employees with a salary above ₹1 lakh a month.",
+    "Jobs created outside the period 1 August 2025 to 31 July 2027."
+  ],
+  "exclusions_hi": [
+    "₹1 लाख महीना से ज़्यादा वेतन वाले कर्मचारी।",
+    "1 अगस्त 2025 से 31 जुलाई 2027 की अवधि के बाहर बनी नौकरियाँ।"
+  ],
+  "exclusions_bn": [
+    "মাসে ₹1 লাখের বেশি বেতনের কর্মী।",
+    "1 আগস্ট 2025 থেকে 31 জুলাই 2027 সময়ের বাইরে তৈরি চাকরি।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Employees: the money is paid by DBT through the Aadhaar Bridge Payment System (ABPS). Keep your bank account linked (seeded) with Aadhaar.",
+      "Employers: the incentive is paid into the establishment's PAN-linked bank account."
+    ],
+    "offline": [
+      "It works through the employer's EPFO registration and filings."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "कर्मचारी: पैसा आधार ब्रिज पेमेंट सिस्टम (ABPS) से DBT के ज़रिए मिलता है। अपना बैंक खाता आधार से जुड़ा (सीडेड) रखें।",
+      "नियोक्ता: प्रोत्साहन राशि संस्थान के PAN से जुड़े बैंक खाते में आती है।"
+    ],
+    "offline": [
+      "यह नियोक्ता के EPFO रजिस्ट्रेशन और फ़ाइलिंग के ज़रिए चलता है।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "কর্মী: টাকা আসে আধার ব্রিজ পেমেন্ট সিস্টেমের (ABPS) মাধ্যমে DBT-তে। আপনার ব্যাংক অ্যাকাউন্ট আধারের সঙ্গে যুক্ত (সিডেড) রাখুন।",
+      "নিয়োগকর্তা: উৎসাহ-ভাতা আসে প্রতিষ্ঠানের PAN-যুক্ত ব্যাংক অ্যাকাউন্টে।"
+    ],
+    "offline": [
+      "এটা চলে নিয়োগকর্তার EPFO নথিভুক্তি আর ফাইলিংয়ের মাধ্যমে।"
+    ]
+  },
+  "documents": [
+    "Aadhaar and UAN",
+    "Bank account linked with Aadhaar (employee)",
+    "Bank account linked with PAN (employer)"
+  ],
+  "documents_hi": [
+    "आधार और UAN",
+    "आधार से जुड़ा बैंक खाता (कर्मचारी)",
+    "PAN से जुड़ा बैंक खाता (नियोक्ता)"
+  ],
+  "documents_bn": [
+    "আধার আর UAN",
+    "আধারের সঙ্গে যুক্ত ব্যাংক অ্যাকাউন্ট (কর্মী)",
+    "PAN-যুক্ত ব্যাংক অ্যাকাউন্ট (নিয়োগকর্তা)"
+  ],
+  "status_check": [
+    "Check with EPFO or your employer."
+  ],
+  "status_check_hi": [
+    "EPFO या अपने नियोक्ता से पूछें।"
+  ],
+  "status_check_bn": [
+    "EPFO বা আপনার নিয়োগকর্তার কাছে জিজ্ঞেস করুন।"
+  ],
+  "helpline": [
+    "EPFO or your employer.",
+    "A helpline number is not listed here yet (to be confirmed)."
+  ],
+  "helpline_hi": [
+    "EPFO या आपका नियोक्ता।",
+    "हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है (पुष्टि बाक़ी)।"
+  ],
+  "helpline_bn": [
+    "EPFO বা আপনার নিয়োগকর্তা।",
+    "হেল্পলাইন নম্বর এখনও এখানে দেওয়া নেই (যাচাই বাকি)।"
+  ],
+  "official_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2148270&reg=3&lang=1",
+  "apply_url": null,
+  "finder": {
+    "age_min": null,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "salaried",
+      "self-employed"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "For a first job with EPFO membership (salary up to ₹1 lakh a month), or employers adding jobs.",
+  "finder_note_hi": "EPFO सदस्यता वाली पहली नौकरी (वेतन ₹1 लाख महीना तक) या नई नौकरियाँ देने वाले नियोक्ताओं के लिए।",
+  "finder_note_bn": "EPFO সদস্যপদ সহ প্রথম চাকরি (বেতন মাসে ₹1 লাখ পর্যন্ত), বা নতুন চাকরি দেওয়া নিয়োগকর্তাদের জন্য।",
+  "related_calculators": [
+    "epf-calculator",
+    "salary-calculator"
+  ],
+  "related_schemes": [
+    "pm-internship-scheme",
+    "e-shram",
+    "pm-mudra-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "How much does a first-time employee get?",
+      "a": "One month's EPF wage, up to ₹15,000, paid in 2 instalments after 6 and 12 months of service (the second after a financial literacy programme)."
+    },
+    {
+      "q": "How much does an employer get?",
+      "a": "Up to ₹3,000 a month per additional employee for 2 years, depending on the employee's EPF wage; manufacturing gets the 3rd and 4th years too."
+    },
+    {
+      "q": "Which jobs count?",
+      "a": "Jobs created between 1 August 2025 and 31 July 2027."
+    },
+    {
+      "q": "How is the money paid?",
+      "a": "To employees by DBT through the Aadhaar Bridge Payment System, and to employers into their PAN-linked bank accounts."
+    },
+    {
+      "q": "Is this the Employment Linked Incentive (ELI) scheme?",
+      "a": "Yes. The ELI scheme was renamed Pradhan Mantri Viksit Bharat Rozgar Yojana and came into effect on 1 August 2025."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "पहली बार नौकरी करने वाले कर्मचारी को कितना मिलता है?",
+      "a": "एक महीने की EPF मज़दूरी, ₹15,000 तक, 6 और 12 महीने की नौकरी के बाद 2 किस्तों में (दूसरी किस्त वित्तीय साक्षरता कार्यक्रम के बाद)।"
+    },
+    {
+      "q": "नियोक्ता को कितना मिलता है?",
+      "a": "हर अतिरिक्त कर्मचारी पर 2 साल तक ₹3,000 महीना तक, कर्मचारी की EPF मज़दूरी के हिसाब से; विनिर्माण क्षेत्र को तीसरे और चौथे साल भी।"
+    },
+    {
+      "q": "कौन-सी नौकरियाँ गिनी जाती हैं?",
+      "a": "1 अगस्त 2025 से 31 जुलाई 2027 के बीच बनी नौकरियाँ।"
+    },
+    {
+      "q": "पैसा कैसे मिलता है?",
+      "a": "कर्मचारियों को आधार ब्रिज पेमेंट सिस्टम से DBT के ज़रिए, और नियोक्ताओं को उनके PAN से जुड़े बैंक खाते में।"
+    },
+    {
+      "q": "क्या यही रोज़गार से जुड़ी प्रोत्साहन (ELI) योजना है?",
+      "a": "हाँ। ELI योजना का नाम बदलकर प्रधानमंत्री विकसित भारत रोज़गार योजना रखा गया, और यह 1 अगस्त 2025 से लागू हुई।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "প্রথমবার চাকরি করা কর্মী কত পান?",
+      "a": "এক মাসের EPF মজুরি, ₹15,000 পর্যন্ত, 6 আর 12 মাস চাকরির পরে 2 কিস্তিতে (দ্বিতীয়টি আর্থিক সাক্ষরতা কর্মসূচির পরে)।"
+    },
+    {
+      "q": "নিয়োগকর্তা কত পান?",
+      "a": "প্রতিটি বাড়তি কর্মীর জন্য 2 বছর মাসে ₹3,000 পর্যন্ত, কর্মীর EPF মজুরি অনুযায়ী; উৎপাদন ক্ষেত্র তৃতীয় আর চতুর্থ বছরেও পায়।"
+    },
+    {
+      "q": "কোন চাকরি ধরা হয়?",
+      "a": "1 আগস্ট 2025 থেকে 31 জুলাই 2027-এর মধ্যে তৈরি চাকরি।"
+    },
+    {
+      "q": "টাকা কীভাবে আসে?",
+      "a": "কর্মীদের আধার ব্রিজ পেমেন্ট সিস্টেমের মাধ্যমে DBT-তে, আর নিয়োগকর্তাদের PAN-যুক্ত ব্যাংক অ্যাকাউন্টে।"
+    },
+    {
+      "q": "এটাই কি কর্মসংস্থান-যুক্ত উৎসাহ (ELI) প্রকল্প?",
+      "a": "হ্যাঁ। ELI প্রকল্পের নাম বদলে প্রধানমন্ত্রী বিকশিত ভারত রোজগার যোজনা রাখা হয়েছে, আর এটা 1 আগস্ট 2025 থেকে চালু।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2148270&reg=3&lang=1",
+      "title": "PIB (25 Jul 2025): PM Viksit Bharat Rozgar Yojana to come into effect from 1 August 2025",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Confirmed (PIB 25 Jul 2025): ELI scheme renamed PM-VBRY, effective 1 Aug 2025; outlay Rs 99,446 crore; 3.5 crore jobs target (1.92 crore first-timers); window 1 Aug 2025 – 31 Jul 2027; Part A/B amounts and conditions; ABPS/PAN payments. NOT CONFIRMED (pmvbry.epfindia.gov.in and epfindia not reachable): UAN via UMANG face authentication; '1st instalment up to Rs 7,500'; employer registration portal; helpline 1800-118-005; 72 lakh joined figure. official_url moved to PIB; apply_url pmvbry.epfindia.gov.in kept but NOT opened. SITE CONVERSION (group B, 2027-01-01): Name shortened (\"formerly ELI\" moved into an FAQ). apply_url set to null: pmvbry.epfindia.gov.in was not opened and the employer registration portal is NOT CONFIRMED; the incentive is paid through EPFO filings and DBT. Finder occupation salaried + self-employed (employers); age left open; income_max not set (the Rs 1 lakh/month cap is on the employee salary, not family income). related_calculators: epf-calculator (gets the \"Scheme guide\" link), salary-calculator.",
+  "calculator_is_own": false
+}

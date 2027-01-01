@@ -1,0 +1,220 @@
+{
+  "slug": "pm-vishwakarma",
+  "level": "central",
+  "state": null,
+  "name_en": "PM Vishwakarma",
+  "name_hi": "पीएम विश्वकर्मा",
+  "name_bn": "পিএম বিশ্বকর্মা",
+  "ministry": "Government of India, Ministry of Micro, Small and Medium Enterprises",
+  "ministry_hi": "भारत सरकार, सूक्ष्म, लघु और मध्यम उद्यम मंत्रालय",
+  "ministry_bn": "ভারত সরকার, অতিক্ষুদ্র, ক্ষুদ্র ও মাঝারি উদ্যোগ মন্ত্রক",
+  "category": "employment and business",
+  "audience": [
+    "workers"
+  ],
+  "summary": "PM Vishwakarma: for artisans in 18 traditional trades: training with ₹500 a day stipend, ₹15,000 toolkit, and loans up to ₹3 lakh at 5% interest.",
+  "summary_hi": "पीएम विश्वकर्मा: 18 पारंपरिक कामों के कारीगरों के लिए: ₹500 रोज़ भत्ते के साथ ट्रेनिंग, ₹15,000 का टूलकिट और 5% ब्याज पर ₹3 लाख तक लोन।",
+  "summary_bn": "পিএম বিশ্বকর্মা: 18টি প্রথাগত পেশার কারিগরদের জন্য: দিনে ₹500 ভাতা সহ প্রশিক্ষণ, ₹15,000-এর টুলকিট আর 5% সুদে ₹3 লাখ পর্যন্ত লোন।",
+  "benefits": [
+    "Recognition through a PM Vishwakarma certificate and ID card.",
+    "Basic training of 5 to 7 days and advanced training of 15 days or more, with a stipend of ₹500 a day.",
+    "A toolkit incentive of up to ₹15,000 as e-vouchers at the start of basic training.",
+    "Collateral-free Enterprise Development Loans of up to ₹3 lakh: ₹1 lakh (18 months) and ₹2 lakh (30 months), at a concessional interest rate of 5%, with the Government of India paying up to 8% interest subvention.",
+    "₹1 for each digital transaction, up to 100 transactions a month.",
+    "Marketing support: quality certification, branding, onboarding on e-commerce platforms such as GeM, and publicity.",
+    "Onboarding on the Udyam Assist Platform as an entrepreneur."
+  ],
+  "benefits_hi": [
+    "पीएम विश्वकर्मा प्रमाण पत्र और पहचान पत्र से पहचान।",
+    "5 से 7 दिन की बुनियादी ट्रेनिंग और 15 दिन या उससे ज़्यादा की एडवांस ट्रेनिंग, ₹500 रोज़ के भत्ते के साथ।",
+    "बुनियादी ट्रेनिंग की शुरुआत में ₹15,000 तक का टूलकिट प्रोत्साहन, ई-वाउचर के रूप में।",
+    "₹3 लाख तक का बिना गारंटी (कोलैटरल) उद्यम विकास लोन: ₹1 लाख (18 महीने) और ₹2 लाख (30 महीने), 5% की रियायती ब्याज दर पर; भारत सरकार 8% तक ब्याज छूट देती है।",
+    "हर डिजिटल लेन-देन पर ₹1, महीने में 100 लेन-देन तक।",
+    "मार्केटिंग में मदद: गुणवत्ता प्रमाणन, ब्रांडिंग, GeM जैसे ई-कॉमर्स प्लेटफ़ॉर्म से जुड़ना और प्रचार।",
+    "उद्यमी के रूप में उद्यम असिस्ट प्लेटफ़ॉर्म पर जुड़ना।"
+  ],
+  "benefits_bn": [
+    "পিএম বিশ্বকর্মা শংসাপত্র আর পরিচয়পত্র দিয়ে স্বীকৃতি।",
+    "5 থেকে 7 দিনের প্রাথমিক প্রশিক্ষণ আর 15 দিন বা তার বেশি উন্নত প্রশিক্ষণ, দিনে ₹500 ভাতা সহ।",
+    "প্রাথমিক প্রশিক্ষণের শুরুতে ₹15,000 পর্যন্ত টুলকিট উৎসাহ-ভাতা, ই-ভাউচার হিসেবে।",
+    "₹3 লাখ পর্যন্ত জামানত ছাড়া উদ্যোগ উন্নয়ন লোন: ₹1 লাখ (18 মাস) আর ₹2 লাখ (30 মাস), 5% ছাড়ের সুদে; ভারত সরকার 8% পর্যন্ত সুদ ভর্তুকি দেয়।",
+    "প্রতিটি ডিজিটাল লেনদেনে ₹1, মাসে 100টি লেনদেন পর্যন্ত।",
+    "বিপণনে সাহায্য: গুণমানের শংসাপত্র, ব্র্যান্ডিং, GeM-এর মতো ই-কমার্স প্ল্যাটফর্মে যুক্ত হওয়া আর প্রচার।",
+    "উদ্যোক্তা হিসেবে উদ্যম অ্যাসিস্ট প্ল্যাটফর্মে যুক্ত হওয়া।"
+  ],
+  "eligibility": [
+    "Artisans and craftspeople who work with their hands and tools in one of 18 trades: carpenter, boat maker, armourer, blacksmith, hammer and tool kit maker, locksmith, goldsmith, potter, sculptor or stone breaker, cobbler or footwear artisan, mason, basket, mat or broom maker or coir weaver, traditional doll and toy maker, barber, garland maker, washerman, tailor, and fishing net maker.",
+    "The first loan tranche comes after completing basic training. The second comes after you have used the first, kept a standard loan account, and adopted digital transactions or completed advanced training.",
+    "Other conditions are set out in the scheme guidelines; check them at the Common Service Centre before you enrol."
+  ],
+  "eligibility_hi": [
+    "हाथ और औज़ारों से काम करने वाले कारीगर और शिल्पकार, इन 18 कामों में से किसी एक में: बढ़ई, नाव बनाने वाले, अस्त्र बनाने वाले, लोहार, हथौड़ा और औज़ार बनाने वाले, ताला बनाने वाले, सुनार, कुम्हार, मूर्तिकार या पत्थर तोड़ने वाले, मोची या जूता कारीगर, राजमिस्त्री, टोकरी, चटाई या झाड़ू बनाने वाले या नारियल रेशा (कॉयर) बुनकर, पारंपरिक गुड़िया और खिलौने बनाने वाले, नाई, माला बनाने वाले, धोबी, दर्ज़ी और मछली पकड़ने का जाल बनाने वाले।",
+    "लोन की पहली किस्त बुनियादी ट्रेनिंग पूरी करने के बाद मिलती है। दूसरी किस्त तब, जब पहली किस्त ले ली हो, लोन खाता ठीक (स्टैंडर्ड) चल रहा हो और आपने डिजिटल लेन-देन अपनाया हो या एडवांस ट्रेनिंग पूरी की हो।",
+    "बाक़ी शर्तें योजना के दिशानिर्देशों में हैं; नाम लिखवाने से पहले कॉमन सर्विस सेंटर पर पूछ लें।"
+  ],
+  "eligibility_bn": [
+    "হাত আর যন্ত্রপাতি দিয়ে কাজ করা কারিগর ও শিল্পী, এই 18টি পেশার কোনো একটিতে: ছুতোর, নৌকা তৈরির কারিগর, অস্ত্র নির্মাতা, কামার, হাতুড়ি ও যন্ত্রপাতি নির্মাতা, তালা নির্মাতা, স্যাকরা, কুমোর, ভাস্কর বা পাথর ভাঙার কারিগর, মুচি বা জুতোর কারিগর, রাজমিস্ত্রি, ঝুড়ি, মাদুর বা ঝাঁটা নির্মাতা বা নারকেল ছোবড়ার (কয়ার) তাঁতি, প্রথাগত পুতুল ও খেলনা নির্মাতা, নাপিত, মালাকার, ধোপা, দর্জি আর মাছ ধরার জাল নির্মাতা।",
+    "লোনের প্রথম কিস্তি মেলে প্রাথমিক প্রশিক্ষণ শেষ করার পরে। দ্বিতীয় কিস্তি তখন, যখন প্রথমটি নেওয়া হয়ে গেছে, লোন অ্যাকাউন্ট ঠিকঠাক (স্ট্যান্ডার্ড) চলছে, আর আপনি ডিজিটাল লেনদেন শুরু করেছেন বা উন্নত প্রশিক্ষণ শেষ করেছেন।",
+    "অন্য শর্ত প্রকল্পের নির্দেশিকায় আছে; নাম লেখানোর আগে কমন সার্ভিস সেন্টারে জেনে নিন।"
+  ],
+  "exclusions": [
+    "Trades outside the 18 listed trades are not covered.",
+    "Other exclusions are set out in the PM Vishwakarma guidelines; ask at the Common Service Centre."
+  ],
+  "exclusions_hi": [
+    "ऊपर लिखे 18 कामों के अलावा दूसरे काम इसमें शामिल नहीं हैं।",
+    "बाक़ी अपात्रता की शर्तें पीएम विश्वकर्मा के दिशानिर्देशों में हैं; कॉमन सर्विस सेंटर पर पूछें।"
+  ],
+  "exclusions_bn": [
+    "ওপরের 18টি পেশার বাইরের কাজ এর মধ্যে পড়ে না।",
+    "অযোগ্যতার অন্য শর্ত পিএম বিশ্বকর্মার নির্দেশিকায় আছে; কমন সার্ভিস সেন্টারে জিজ্ঞেস করুন।"
+  ],
+  "how_to_apply": {
+    "online": [],
+    "offline": [
+      "Go to a Common Service Centre (CSC). Enrolment on the PM Vishwakarma portal is done there with Aadhaar-based biometric authentication.",
+      "Your application is verified at the Gram Panchayat or Urban Local Body level.",
+      "It is then vetted by the District Implementation Committee and approved by the Screening Committee."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [],
+    "offline": [
+      "किसी कॉमन सर्विस सेंटर (CSC) पर जाएँ। वहाँ आधार आधारित बायोमेट्रिक पुष्टि से पीएम विश्वकर्मा पोर्टल पर नाम लिखा जाता है।",
+      "आपके आवेदन की जाँच ग्राम पंचायत या शहरी स्थानीय निकाय के स्तर पर होती है।",
+      "फिर ज़िला कार्यान्वयन समिति इसे परखती है और स्क्रीनिंग समिति मंज़ूरी देती है।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [],
+    "offline": [
+      "কোনো কমন সার্ভিস সেন্টারে (CSC) যান। সেখানে আধার-ভিত্তিক বায়োমেট্রিক যাচাই করে পিএম বিশ্বকর্মা পোর্টালে নাম লেখানো হয়।",
+      "আপনার আবেদন যাচাই হয় গ্রাম পঞ্চায়েত বা পুর সংস্থার স্তরে।",
+      "তারপর জেলা রূপায়ণ কমিটি তা খতিয়ে দেখে আর স্ক্রিনিং কমিটি অনুমোদন দেয়।"
+    ]
+  },
+  "documents": [
+    "Aadhaar",
+    "Mobile number",
+    "Bank account details"
+  ],
+  "documents_hi": [
+    "आधार",
+    "मोबाइल नंबर",
+    "बैंक खाते की जानकारी"
+  ],
+  "documents_bn": [
+    "আধার",
+    "মোবাইল নম্বর",
+    "ব্যাংক অ্যাকাউন্টের তথ্য"
+  ],
+  "status_check": [
+    "Log in on pmvishwakarma.gov.in, or ask at the Common Service Centre."
+  ],
+  "status_check_hi": [
+    "pmvishwakarma.gov.in पर लॉग-इन करें, या कॉमन सर्विस सेंटर पर पूछें।"
+  ],
+  "status_check_bn": [
+    "pmvishwakarma.gov.in-এ লগ-ইন করুন, বা কমন সার্ভিস সেন্টারে জিজ্ঞেস করুন।"
+  ],
+  "helpline": [
+    "Helpline: 18002677777",
+    "Email: pm-vishwakarma@dcmsme.gov.in"
+  ],
+  "helpline_hi": [
+    "हेल्पलाइन: 18002677777",
+    "ईमेल: pm-vishwakarma@dcmsme.gov.in"
+  ],
+  "helpline_bn": [
+    "হেল্পলাইন: 18002677777",
+    "ইমেল: pm-vishwakarma@dcmsme.gov.in"
+  ],
+  "official_url": "https://pmvishwakarma.gov.in",
+  "apply_url": null,
+  "finder": {
+    "age_min": null,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "self-employed",
+      "worker"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "Only for artisans in the 18 listed traditional trades.",
+  "finder_note_hi": "सिर्फ़ 18 तय पारंपरिक कामों के कारीगरों के लिए।",
+  "finder_note_bn": "শুধু নির্দিষ্ট 18টি প্রথাগত পেশার কারিগরদের জন্য।",
+  "related_calculators": [],
+  "related_schemes": [
+    "pm-mudra-yojana",
+    "pm-svanidhi",
+    "e-shram"
+  ],
+  "faqs": [
+    {
+      "q": "Which trades are covered?",
+      "a": "18 trades, including carpenter, blacksmith, goldsmith, potter, cobbler, mason, barber, washerman, tailor and fishing net maker."
+    },
+    {
+      "q": "How much loan can I get?",
+      "a": "Up to ₹3 lakh without collateral: ₹1 lakh in the first tranche and ₹2 lakh in the second, at a concessional 5% interest."
+    },
+    {
+      "q": "Is there a stipend for training?",
+      "a": "Yes, ₹500 a day during basic and advanced training."
+    },
+    {
+      "q": "How do I register?",
+      "a": "At a Common Service Centre, using Aadhaar biometric authentication."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "कौन-से काम शामिल हैं?",
+      "a": "18 काम, जैसे बढ़ई, लोहार, सुनार, कुम्हार, मोची, राजमिस्त्री, नाई, धोबी, दर्ज़ी और मछली पकड़ने का जाल बनाने वाले।"
+    },
+    {
+      "q": "कितना लोन मिल सकता है?",
+      "a": "बिना कोलैटरल ₹3 लाख तक: पहली किस्त में ₹1 लाख और दूसरी में ₹2 लाख, 5% की रियायती ब्याज दर पर।"
+    },
+    {
+      "q": "क्या ट्रेनिंग के दौरान भत्ता मिलता है?",
+      "a": "हाँ, बुनियादी और एडवांस ट्रेनिंग के दौरान ₹500 रोज़।"
+    },
+    {
+      "q": "रजिस्ट्रेशन कैसे करें?",
+      "a": "किसी कॉमन सर्विस सेंटर पर, आधार बायोमेट्रिक पुष्टि से।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "কোন কোন পেশা আছে?",
+      "a": "18টি পেশা, যেমন ছুতোর, কামার, স্যাকরা, কুমোর, মুচি, রাজমিস্ত্রি, নাপিত, ধোপা, দর্জি আর মাছ ধরার জাল নির্মাতা।"
+    },
+    {
+      "q": "কত লোন পাওয়া যায়?",
+      "a": "জামানত ছাড়া ₹3 লাখ পর্যন্ত: প্রথম কিস্তিতে ₹1 লাখ আর দ্বিতীয়টিতে ₹2 লাখ, 5% ছাড়ের সুদে।"
+    },
+    {
+      "q": "প্রশিক্ষণের সময় কি ভাতা মেলে?",
+      "a": "হ্যাঁ, প্রাথমিক আর উন্নত প্রশিক্ষণের সময় দিনে ₹500।"
+    },
+    {
+      "q": "কীভাবে নাম লেখাব?",
+      "a": "কোনো কমন সার্ভিস সেন্টারে, আধার বায়োমেট্রিক যাচাই করে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1959098&reg=3&lang=1",
+      "title": "PIB (20 Sep 2023): Salient features and guidelines of PM Vishwakarma",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Confirmed (PIB 20 Sep 2023, guidelines release): launch 17 Sep 2023, 18 trades, all benefits, tranche conditions, CSC biometric enrolment, 3-step verification, helpline 18002677777 and email. NOT CONFIRMED (pmvishwakarma.gov.in connection reset): minimum age 18; family-based trade / unorganised self-employed wording; no similar credit-scheme loan (PMEGP, PM SVANidhi, MUDRA) in past 5 years; government-service family exclusion; one member per family; ration card document; scheme period FY 2023-24 to 2027-28 — removed from main text. Concessional loan rate 5% is a scheme term (not a small-savings rate). official_url/apply_url kept (named by PIB) but NOT opened. SITE CONVERSION (group B, 2027-01-01): official_url kept as https://pmvishwakarma.gov.in (named by the PIB guidelines release; NOT opened this run). apply_url set to null because enrolment is through CSCs, not self-service online. Added exclusion \"trades outside the 18 listed\" (restates eligibility). Finder: occupation self-employed + worker (artisans), age left open (minimum age 18 NOT CONFIRMED)."
+}

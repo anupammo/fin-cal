@@ -1,0 +1,243 @@
+{
+  "slug": "national-savings-certificate",
+  "level": "central",
+  "state": null,
+  "status": "active",
+  "name_en": "National Savings Certificate (NSC VIII Issue)",
+  "name_hi": "राष्ट्रीय बचत पत्र (NSC VIII इश्यू)",
+  "name_bn": "জাতীয় সঞ্চয় পত্র (NSC VIII ইস্যু)",
+  "ministry": "Government of India, Ministry of Finance (Department of Economic Affairs)",
+  "ministry_hi": "भारत सरकार, वित्त मंत्रालय (आर्थिक कार्य विभाग)",
+  "ministry_bn": "ভারত সরকার, অর্থ মন্ত্রক (আর্থিক বিষয়ক দপ্তর)",
+  "category": "savings",
+  "audience": [
+    "all"
+  ],
+  "summary": "NSC: a Government-backed 5-year savings certificate sold at post offices. Invest from ₹1,000 with no upper limit; deposits count for Section 80C.",
+  "summary_hi": "NSC: पोस्ट ऑफ़िस में मिलने वाला 5 साल का सरकारी बचत पत्र। ₹1,000 से शुरू, ऊपर कोई सीमा नहीं; जमा पर धारा 80C में छूट।",
+  "summary_bn": "NSC: পোস্ট অফিসে পাওয়া 5 বছরের সরকারি সঞ্চয় পত্র। ₹1,000 থেকে শুরু, ওপরে কোনো সীমা নেই; জমায় ধারা 80C-তে ছাড়।",
+  "benefits": [
+    "Invest at least ₹1,000, in multiples of ₹100. There is no maximum limit.",
+    "Deposits qualify for deduction under Section 80C of the Income Tax Act.",
+    "The term is 5 years. Interest is added every year, treated as reinvested, and paid with the principal at maturity. The Government notifies the rate; see the current rate on the NSC calculator.",
+    "The certificate can be pledged or transferred as security for a loan."
+  ],
+  "benefits_hi": [
+    "कम से कम ₹1,000 लगाएँ, ₹100 के गुणक में। ज़्यादा से ज़्यादा की कोई सीमा नहीं।",
+    "जमा रक़म पर आयकर क़ानून की धारा 80C में कटौती मिलती है।",
+    "अवधि 5 साल है। ब्याज हर साल जुड़ता है, दोबारा निवेश माना जाता है, और पूरा होने पर मूल रक़म के साथ मिलता है। दर सरकार तय करती है; मौजूदा दर NSC कैलकुलेटर पर देखें।",
+    "लोन के लिए बचत पत्र गिरवी रखा जा सकता है या ज़मानत के तौर पर ट्रांसफ़र किया जा सकता है।"
+  ],
+  "benefits_bn": [
+    "কমপক্ষে ₹1,000 রাখুন, ₹100-এর গুণিতকে। সর্বোচ্চ কোনো সীমা নেই।",
+    "জমার টাকায় আয়কর আইনের ধারা 80C-তে ছাড় মেলে।",
+    "মেয়াদ 5 বছর। সুদ প্রতি বছর যোগ হয়, আবার বিনিয়োগ হিসেবে ধরা হয়, আর মেয়াদ শেষে আসলের সঙ্গে মেলে। হার ঠিক করে সরকার; এখনকার হার NSC ক্যালকুলেটরে দেখুন।",
+    "লোনের জন্য পত্রটি বন্ধক রাখা যায় বা জামানত হিসেবে হস্তান্তর করা যায়।"
+  ],
+  "eligibility": [
+    "A resident Indian citizen: one adult alone, or a joint account of up to 3 adults.",
+    "A guardian on behalf of a minor or a person of unsound mind; a minor aged 10 or above can hold one in their own name.",
+    "You can open any number of accounts."
+  ],
+  "eligibility_hi": [
+    "भारत में रहने वाला भारतीय नागरिक: एक वयस्क अकेले, या ज़्यादा से ज़्यादा 3 वयस्कों का जॉइंट खाता।",
+    "नाबालिग या मानसिक रूप से अस्वस्थ व्यक्ति की ओर से अभिभावक; 10 साल या उससे बड़ा नाबालिग अपने नाम पर भी ले सकता है।",
+    "जितने चाहें उतने खाते खोल सकते हैं।"
+  ],
+  "eligibility_bn": [
+    "ভারতে বসবাসকারী ভারতীয় নাগরিক: একজন প্রাপ্তবয়স্ক একা, বা সর্বোচ্চ 3 জন প্রাপ্তবয়স্কের যৌথ অ্যাকাউন্ট।",
+    "নাবালক বা মানসিকভাবে অসুস্থ ব্যক্তির হয়ে অভিভাবক; 10 বছর বা তার বেশি বয়সী নাবালক নিজের নামেও নিতে পারে।",
+    "যত খুশি অ্যাকাউন্ট খোলা যায়।"
+  ],
+  "exclusions": [
+    "Only resident citizens can invest; NRIs cannot buy new certificates.",
+    "No early closure, except on the death of the holder, forfeiture by a pledgee or a court order."
+  ],
+  "exclusions_hi": [
+    "सिर्फ़ भारत में रहने वाले नागरिक निवेश कर सकते हैं; NRI नए बचत पत्र नहीं ख़रीद सकते।",
+    "समय से पहले बंद नहीं होता, सिवाय खाताधारक की मृत्यु, गिरवी रखने वाले द्वारा ज़ब्ती या अदालत के आदेश के।"
+  ],
+  "exclusions_bn": [
+    "শুধু ভারতে বসবাসকারী নাগরিকরা বিনিয়োগ করতে পারেন; NRI-রা নতুন পত্র কিনতে পারেন না।",
+    "মেয়াদের আগে বন্ধ করা যায় না, শুধু অ্যাকাউন্টধারীর মৃত্যু, বন্ধকগ্রহীতার বাজেয়াপ্ত করা বা আদালতের আদেশ ছাড়া।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "If you already have a Post Office Savings Account, you can open it through India Post internet banking (ebanking.indiapost.gov.in). A Post Office Savings Account is needed for this."
+    ],
+    "offline": [
+      "Go to any post office.",
+      "Fill in the application form, attach the KYC documents below and pay the amount (at least ₹1,000)."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "अगर आपका पहले से पोस्ट ऑफ़िस बचत खाता है, तो इंडिया पोस्ट इंटरनेट बैंकिंग (ebanking.indiapost.gov.in) से भी खाता खोल सकते हैं। इसके लिए पोस्ट ऑफ़िस बचत खाता ज़रूरी है।"
+    ],
+    "offline": [
+      "किसी भी पोस्ट ऑफ़िस जाएँ।",
+      "आवेदन फ़ॉर्म भरें, नीचे दिए KYC दस्तावेज़ लगाएँ और रक़म (कम से कम ₹1,000) जमा करें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "আপনার আগে থেকে পোস্ট অফিস সেভিংস অ্যাকাউন্ট থাকলে ইন্ডিয়া পোস্ট ইন্টারনেট ব্যাংকিং (ebanking.indiapost.gov.in) থেকেও খুলতে পারেন। এর জন্য পোস্ট অফিস সেভিংস অ্যাকাউন্ট লাগবে।"
+    ],
+    "offline": [
+      "যে কোনো পোস্ট অফিসে যান।",
+      "আবেদনের ফর্ম ভরুন, নিচের KYC নথি দিন আর টাকা (কমপক্ষে ₹1,000) জমা দিন।"
+    ]
+  },
+  "documents": [
+    "Account opening form",
+    "KYC documents: identity and address proof (for example Aadhaar)",
+    "PAN (or Form 60)",
+    "Photograph"
+  ],
+  "documents_hi": [
+    "खाता खोलने का फ़ॉर्म",
+    "KYC दस्तावेज़: पहचान और पते का प्रमाण (जैसे आधार)",
+    "PAN (या फ़ॉर्म 60)",
+    "फ़ोटो"
+  ],
+  "documents_bn": [
+    "অ্যাকাউন্ট খোলার ফর্ম",
+    "KYC নথি: পরিচয় ও ঠিকানার প্রমাণ (যেমন আধার)",
+    "PAN (বা ফর্ম 60)",
+    "ছবি"
+  ],
+  "status_check": [
+    "Your certificate or passbook shows the deposit. Ask at the post office for the maturity details."
+  ],
+  "status_check_hi": [
+    "आपका बचत पत्र या पासबुक जमा दिखाता है। पूरा होने की जानकारी पोस्ट ऑफ़िस से लें।"
+  ],
+  "status_check_bn": [
+    "আপনার পত্র বা পাসবইয়ে জমা দেখা যায়। মেয়াদ শেষের তথ্য পোস্ট অফিসে জেনে নিন।"
+  ],
+  "helpline": [
+    "India Post helpline 1800-266-6868 (8 AM to 8 PM; the automated IVRS line works 24x7 except on gazetted holidays).",
+    "The post office where your account is."
+  ],
+  "helpline_hi": [
+    "इंडिया पोस्ट हेल्पलाइन 1800-266-6868 (सुबह 8 से रात 8 बजे तक; स्वचालित IVRS लाइन गज़टेड छुट्टियों को छोड़कर 24x7 चलती है)।",
+    "वह पोस्ट ऑफ़िस जहाँ आपका खाता है।"
+  ],
+  "helpline_bn": [
+    "ইন্ডিয়া পোস্ট হেল্পলাইন 1800-266-6868 (সকাল 8টা থেকে রাত 8টা; স্বয়ংক্রিয় IVRS লাইন গেজেটেড ছুটির দিন ছাড়া 24x7 চালু)।",
+    "যে পোস্ট অফিসে আপনার অ্যাকাউন্ট।"
+  ],
+  "official_url": "https://www.indiapost.gov.in/banking-services/savings",
+  "apply_url": "https://www.indiapost.gov.in/banking-services/savings",
+  "finder": {
+    "age_min": 10,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "Resident Indian citizens only; no income limit.",
+  "finder_note_hi": "सिर्फ़ भारत में रहने वाले नागरिक; आय की कोई सीमा नहीं।",
+  "finder_note_bn": "শুধু ভারতে বসবাসকারী নাগরিক; আয়ের কোনো সীমা নেই।",
+  "related_calculators": [
+    "national-savings-certificate-nsc-calculator",
+    "post-office-scheme-calculators",
+    "80c-tax-saving-calculator"
+  ],
+  "related_schemes": [
+    "kisan-vikas-patra",
+    "public-provident-fund",
+    "post-office-monthly-income-scheme"
+  ],
+  "faqs": [
+    {
+      "q": "What is the minimum and maximum for NSC?",
+      "a": "At least ₹1,000, in multiples of ₹100. There is no maximum limit."
+    },
+    {
+      "q": "What is the term of NSC?",
+      "a": "Five years from the date of deposit."
+    },
+    {
+      "q": "Is NSC interest paid every year?",
+      "a": "No. Interest is added every year and reinvested, and the total is paid at maturity. See the current rate on the NSC calculator."
+    },
+    {
+      "q": "Can I close NSC early?",
+      "a": "Only on the death of the holder, on forfeiture by a pledgee or on a court order."
+    },
+    {
+      "q": "Where can I buy NSC?",
+      "a": "At any post office, or through India Post internet banking if you have a Post Office Savings Account."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "NSC में कम से कम और ज़्यादा से ज़्यादा कितना?",
+      "a": "कम से कम ₹1,000, ₹100 के गुणक में। ज़्यादा की कोई सीमा नहीं।"
+    },
+    {
+      "q": "NSC कितने साल का होता है?",
+      "a": "जमा की तारीख़ से पाँच साल।"
+    },
+    {
+      "q": "क्या NSC का ब्याज हर साल मिलता है?",
+      "a": "नहीं। ब्याज हर साल जुड़कर दोबारा निवेश होता है, और कुल रक़म पूरा होने पर मिलती है। मौजूदा दर NSC कैलकुलेटर पर देखें।"
+    },
+    {
+      "q": "क्या NSC पहले बंद कर सकते हैं?",
+      "a": "सिर्फ़ खाताधारक की मृत्यु, गिरवी रखने वाले द्वारा ज़ब्ती या अदालत के आदेश पर।"
+    },
+    {
+      "q": "NSC कहाँ से ख़रीदें?",
+      "a": "किसी भी पोस्ट ऑफ़िस से, या इंडिया पोस्ट इंटरनेट बैंकिंग से, अगर आपका पोस्ट ऑफ़िस बचत खाता है।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "NSC-তে কমপক্ষে আর সর্বোচ্চ কত?",
+      "a": "কমপক্ষে ₹1,000, ₹100-এর গুণিতকে। সর্বোচ্চ কোনো সীমা নেই।"
+    },
+    {
+      "q": "NSC-র মেয়াদ কত?",
+      "a": "জমার তারিখ থেকে পাঁচ বছর।"
+    },
+    {
+      "q": "NSC-র সুদ কি প্রতি বছর মেলে?",
+      "a": "না। সুদ প্রতি বছর যোগ হয়ে আবার বিনিয়োগ হয়, আর মোট টাকা মেলে মেয়াদ শেষে। এখনকার হার NSC ক্যালকুলেটরে দেখুন।"
+    },
+    {
+      "q": "NSC কি আগে বন্ধ করা যায়?",
+      "a": "শুধু অ্যাকাউন্টধারীর মৃত্যু, বন্ধকগ্রহীতার বাজেয়াপ্ত করা বা আদালতের আদেশে।"
+    },
+    {
+      "q": "NSC কোথায় কেনা যায়?",
+      "a": "যে কোনো পোস্ট অফিসে, বা ইন্ডিয়া পোস্ট ইন্টারনেট ব্যাংকিং থেকে, যদি পোস্ট অফিস সেভিংস অ্যাকাউন্ট থাকে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.indiapost.gov.in/banking-services/savings",
+      "title": "India Post: Post Office Saving Schemes (scheme detail panels)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2078393&reg=3&lang=1",
+      "title": "PIB (28 Nov 2024): Financial and passport related services by post offices",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.indiapost.gov.in/",
+      "title": "India Post home page (Help Centre helpline)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Checked on India Post NSC panel (2027-01-01). 'HUFs and trusts not eligible' removed (not on official page); eligibility lists only individuals. Interest rates are deliberately not written on this page; the related calculator shows the current notified rate."
+}

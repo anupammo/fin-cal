@@ -1,0 +1,183 @@
+{
+  "slug": "ayushman-bharat-pm-jay",
+  "level": "central",
+  "state": null,
+  "name_en": "Ayushman Bharat PM-JAY (Pradhan Mantri Jan Arogya Yojana), with Ayushman Vay Vandana for 70+",
+  "name_hi": "आयुष्मान भारत PM-JAY (प्रधानमंत्री जन आरोग्य योजना), 70+ के लिए आयुष्मान वय वंदना सहित",
+  "name_bn": "আয়ুষ্মান ভারত PM-JAY (প্রধানমন্ত্রী জন আরোগ্য যোজনা), 70+ বয়সীদের জন্য আয়ুষ্মান বয় বন্দনা সহ",
+  "ministry": "Government of India, Ministry of Health and Family Welfare (National Health Authority)",
+  "ministry_hi": "भारत सरकार, स्वास्थ्य और परिवार कल्याण मंत्रालय (राष्ट्रीय स्वास्थ्य प्राधिकरण)",
+  "ministry_bn": "ভারত সরকার, স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রক (জাতীয় স্বাস্থ্য কর্তৃপক্ষ)",
+  "category": "health",
+  "audience": ["families", "seniors"],
+  "summary": "Ayushman Bharat PM-JAY: free, cashless hospital care up to ₹5 lakh per family a year for eligible families, and for every senior citizen aged 70 or above.",
+  "summary_hi": "आयुष्मान भारत PM-JAY: योग्य परिवारों को हर साल ₹5 लाख तक मुफ़्त, कैशलेस अस्पताल इलाज; 70 साल या उससे ज़्यादा उम्र के हर बुज़ुर्ग को भी।",
+  "summary_bn": "আয়ুষ্মান ভারত PM-JAY: যোগ্য পরিবারকে বছরে ₹5 লাখ পর্যন্ত বিনামূল্যে, ক্যাশলেস হাসপাতাল চিকিৎসা; 70 বা তার বেশি বয়সী প্রত্যেক প্রবীণকেও।",
+  "benefits": [
+    "Health cover of up to ₹5 lakh per family per year for hospital treatment (secondary and tertiary care).",
+    "Cashless treatment at empanelled public and private hospitals. Portability: you can use any empanelled hospital anywhere in the country.",
+    "Pradhan Mantri Arogya Mitras at empanelled hospitals help patients.",
+    "Ayushman Vay Vandana: every senior citizen aged 70 or above, whatever their income, gets cover of up to ₹5 lakh per family per year.",
+    "If your family is already covered under PM-JAY, each senior aged 70+ gets an extra top-up of up to ₹5 lakh a year only for themselves, separate from the cover of family members below 70.",
+    "Vay Vandana covers around 2,000 medical procedures and all pre-existing diseases from day one, with no waiting period."
+  ],
+  "benefits_hi": [
+    "अस्पताल में भर्ती इलाज (सेकेंडरी और टर्शियरी केयर) के लिए हर परिवार को हर साल ₹5 लाख तक का स्वास्थ्य कवर।",
+    "सूचीबद्ध (इम्पैनल्ड) सरकारी और प्राइवेट अस्पतालों में कैशलेस इलाज। पोर्टेबिलिटी: देश में कहीं भी किसी भी सूचीबद्ध अस्पताल में इलाज करा सकते हैं।",
+    "सूचीबद्ध अस्पतालों में प्रधानमंत्री आरोग्य मित्र मरीज़ों की मदद करते हैं।",
+    "आयुष्मान वय वंदना: 70 साल या उससे ज़्यादा उम्र के हर बुज़ुर्ग को, आमदनी कुछ भी हो, हर परिवार हर साल ₹5 लाख तक का कवर।",
+    "अगर आपका परिवार पहले से PM-JAY में है, तो 70+ के हर बुज़ुर्ग को सिर्फ़ अपने लिए हर साल ₹5 लाख तक का अलग टॉप-अप मिलता है, जो 70 से कम उम्र के घरवालों के कवर से अलग है।",
+    "वय वंदना में करीब 2,000 इलाज (मेडिकल प्रोसीजर) और पहले से मौजूद सभी बीमारियाँ पहले दिन से कवर हैं, कोई इंतज़ार नहीं।"
+  ],
+  "benefits_bn": [
+    "হাসপাতালে ভর্তি চিকিৎসার (সেকেন্ডারি ও টারশিয়ারি কেয়ার) জন্য প্রতি পরিবারের বছরে ₹5 লাখ পর্যন্ত স্বাস্থ্য কভার।",
+    "তালিকাভুক্ত (এমপ্যানেলড) সরকারি ও বেসরকারি হাসপাতালে ক্যাশলেস চিকিৎসা। পোর্টেবিলিটি: দেশের যে কোনো জায়গায় যে কোনো তালিকাভুক্ত হাসপাতালে চিকিৎসা করানো যায়।",
+    "তালিকাভুক্ত হাসপাতালে প্রধানমন্ত্রী আরোগ্য মিত্ররা রোগীদের সাহায্য করেন।",
+    "আয়ুষ্মান বয় বন্দনা: 70 বা তার বেশি বয়সী প্রত্যেক প্রবীণ, আয় যা-ই হোক, প্রতি পরিবার বছরে ₹5 লাখ পর্যন্ত কভার পান।",
+    "আপনার পরিবার আগে থেকেই PM-JAY-তে থাকলে, 70+ বয়সী প্রত্যেক প্রবীণ শুধু নিজের জন্য বছরে ₹5 লাখ পর্যন্ত আলাদা টপ-আপ পান, যা 70-এর কম বয়সী পরিবারের সদস্যদের কভার থেকে আলাদা।",
+    "বয় বন্দনায় প্রায় 2,000 চিকিৎসা (মেডিক্যাল প্রসিডিওর) আর আগে থেকে থাকা সব অসুখ প্রথম দিন থেকেই কভার, কোনো অপেক্ষা নেই।"
+  ],
+  "eligibility": [
+    "About 12 crore families forming the poorest 40% of India's population, as identified under the scheme.",
+    "About 37 lakh families of ASHA workers, Anganwadi workers and Anganwadi helpers (added in March 2024).",
+    "Every senior citizen aged 70 or above, whatever their income (Ayushman Vay Vandana, from October 2024).",
+    "Seniors with private health insurance or ESI membership can also get Vay Vandana."
+  ],
+  "eligibility_hi": [
+    "देश की सबसे ग़रीब 40% आबादी वाले करीब 12 करोड़ परिवार, जिन्हें योजना में पहचाना गया है।",
+    "आशा कार्यकर्ता, आँगनवाड़ी कार्यकर्ता और आँगनवाड़ी सहायिकाओं के करीब 37 लाख परिवार (मार्च 2024 में जोड़े गए)।",
+    "70 साल या उससे ज़्यादा उम्र का हर बुज़ुर्ग, आमदनी कुछ भी हो (आयुष्मान वय वंदना, अक्टूबर 2024 से)।",
+    "जिन बुज़ुर्गों के पास प्राइवेट हेल्थ इंश्योरेंस या ESI है, वे भी वय वंदना ले सकते हैं।"
+  ],
+  "eligibility_bn": [
+    "দেশের সবচেয়ে গরিব 40% জনসংখ্যার প্রায় 12 কোটি পরিবার, যাদের প্রকল্পে চিহ্নিত করা হয়েছে।",
+    "আশা কর্মী, অঙ্গনওয়াড়ি কর্মী আর অঙ্গনওয়াড়ি সহায়িকাদের প্রায় 37 লাখ পরিবার (মার্চ 2024-এ যুক্ত)।",
+    "70 বা তার বেশি বয়সী প্রত্যেক প্রবীণ নাগরিক, আয় যা-ই হোক (আয়ুষ্মান বয় বন্দনা, অক্টোবর 2024 থেকে)।",
+    "যে প্রবীণদের বেসরকারি স্বাস্থ্য বিমা বা ESI আছে, তাঁরাও বয় বন্দনা পেতে পারেন।"
+  ],
+  "exclusions": [
+    "Families that are not on the scheme's beneficiary list (unless covered as a senior aged 70+).",
+    "Seniors aged 70+ who are already in CGHS, ECHS or Ayushman CAPF must choose either their existing scheme or AB PM-JAY."
+  ],
+  "exclusions_hi": [
+    "जो परिवार योजना की लाभार्थी सूची में नहीं हैं (70+ बुज़ुर्ग को छोड़कर)।",
+    "जो 70+ बुज़ुर्ग पहले से CGHS, ECHS या आयुष्मान CAPF में हैं, उन्हें अपनी मौजूदा योजना या AB PM-JAY में से एक चुननी होगी।"
+  ],
+  "exclusions_bn": [
+    "যে পরিবারগুলো প্রকল্পের উপভোক্তা তালিকায় নেই (70+ প্রবীণ ছাড়া)।",
+    "যে 70+ প্রবীণরা আগে থেকে CGHS, ECHS বা আয়ুষ্মান CAPF-এ আছেন, তাঁদের নিজেদের বর্তমান প্রকল্প বা AB PM-JAY-এর মধ্যে একটা বেছে নিতে হবে।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Check your eligibility and make your Ayushman card on beneficiary.nha.gov.in or the Ayushman app.",
+      "Seniors aged 70+ can register themselves for the Ayushman Vay Vandana card on the Ayushman app or beneficiary.nha.gov.in."
+    ],
+    "offline": [
+      "Go to the nearest empanelled hospital to register."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "beneficiary.nha.gov.in या आयुष्मान ऐप पर अपनी पात्रता देखें और आयुष्मान कार्ड बनाएँ।",
+      "70+ बुज़ुर्ग आयुष्मान ऐप या beneficiary.nha.gov.in पर ख़ुद आयुष्मान वय वंदना कार्ड के लिए रजिस्टर कर सकते हैं।"
+    ],
+    "offline": [
+      "रजिस्ट्रेशन के लिए पास के सूचीबद्ध अस्पताल जाएँ।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "beneficiary.nha.gov.in বা আয়ুষ্মান অ্যাপে নিজের যোগ্যতা দেখুন আর আয়ুষ্মান কার্ড বানান।",
+      "70+ প্রবীণরা আয়ুষ্মান অ্যাপ বা beneficiary.nha.gov.in-এ নিজেরাই আয়ুষ্মান বয় বন্দনা কার্ডের জন্য রেজিস্টার করতে পারেন।"
+    ],
+    "offline": [
+      "রেজিস্ট্রেশনের জন্য কাছের তালিকাভুক্ত হাসপাতালে যান।"
+    ]
+  },
+  "documents": [
+    "Aadhaar card",
+    "Mobile number for the OTP"
+  ],
+  "documents_hi": [
+    "आधार कार्ड",
+    "OTP के लिए मोबाइल नंबर"
+  ],
+  "documents_bn": [
+    "আধার কার্ড",
+    "OTP-র জন্য মোবাইল নম্বর"
+  ],
+  "status_check": [
+    "Check your eligibility or card status on beneficiary.nha.gov.in, the Ayushman app or the Ayushman Sarathi WhatsApp chatbot, or call 14555."
+  ],
+  "status_check_hi": [
+    "अपनी पात्रता या कार्ड का स्टेटस beneficiary.nha.gov.in, आयुष्मान ऐप या आयुष्मान सारथी WhatsApp चैटबॉट पर देखें, या 14555 पर फ़ोन करें।"
+  ],
+  "status_check_bn": [
+    "নিজের যোগ্যতা বা কার্ডের স্ট্যাটাস beneficiary.nha.gov.in, আয়ুষ্মান অ্যাপ বা আয়ুষ্মান সারথি WhatsApp চ্যাটবটে দেখুন, বা 14555-এ ফোন করুন।"
+  ],
+  "helpline": [
+    "Toll-free helpline: 14555.",
+    "Missed call 1800110770 for information on Ayushman Vay Vandana."
+  ],
+  "helpline_hi": [
+    "टोल-फ़्री हेल्पलाइन: 14555।",
+    "आयुष्मान वय वंदना की जानकारी के लिए 1800110770 पर मिस्ड कॉल दें।"
+  ],
+  "helpline_bn": [
+    "টোল-ফ্রি হেল্পলাইন: 14555।",
+    "আয়ুষ্মান বয় বন্দনার তথ্যের জন্য 1800110770-এ মিসড কল দিন।"
+  ],
+  "official_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353019&reg=3&lang=1",
+  "apply_url": "https://beneficiary.nha.gov.in/",
+  "finder": {
+    "age_min": null,
+    "age_max": null,
+    "gender": "any",
+    "occupation": ["any"],
+    "residence": "any",
+    "states": ["all"]
+  },
+  "finder_note": "For families on the scheme's list, ASHA/Anganwadi families, and everyone aged 70+.",
+  "finder_note_hi": "योजना की सूची वाले परिवार, आशा/आँगनवाड़ी परिवार, और 70+ के सभी बुज़ुर्गों के लिए।",
+  "finder_note_bn": "প্রকল্পের তালিকায় থাকা পরিবার, আশা/অঙ্গনওয়াড়ি পরিবার, আর 70+ বয়সী সবার জন্য।",
+  "related_calculators": [],
+  "related_schemes": ["abha-health-account", "janani-suraksha-yojana", "e-shram"],
+  "faqs": [
+    {"q": "How much cover does PM-JAY give?",
+     "a": "Up to ₹5 lakh per family per year for hospital treatment at empanelled hospitals, without paying at the hospital."},
+    {"q": "Who can get the Ayushman Vay Vandana card?",
+     "a": "Every senior citizen aged 70 or above, whatever their income. Seniors with private health insurance or ESI can also get it."},
+    {"q": "My family already has PM-JAY. What do I get at 70+?",
+     "a": "An extra top-up of up to ₹5 lakh a year only for you, separate from the cover for family members below 70."},
+    {"q": "How do I check if I am eligible?",
+     "a": "Use beneficiary.nha.gov.in or the Ayushman app, visit an empanelled hospital, or call 14555."}
+  ],
+  "faqs_hi": [
+    {"q": "PM-JAY में कितना कवर मिलता है?",
+     "a": "सूचीबद्ध अस्पतालों में इलाज के लिए हर परिवार को हर साल ₹5 लाख तक, अस्पताल में पैसा दिए बिना।"},
+    {"q": "आयुष्मान वय वंदना कार्ड किसे मिल सकता है?",
+     "a": "70 साल या उससे ज़्यादा उम्र के हर बुज़ुर्ग को, आमदनी कुछ भी हो। प्राइवेट हेल्थ इंश्योरेंस या ESI वाले बुज़ुर्ग भी ले सकते हैं।"},
+    {"q": "मेरे परिवार के पास पहले से PM-JAY है। 70+ होने पर मुझे क्या मिलेगा?",
+     "a": "सिर्फ़ आपके लिए हर साल ₹5 लाख तक का अलग टॉप-अप, जो 70 से कम उम्र के घरवालों के कवर से अलग है।"},
+    {"q": "कैसे पता करूँ कि मैं योग्य हूँ या नहीं?",
+     "a": "beneficiary.nha.gov.in या आयुष्मान ऐप देखें, किसी सूचीबद्ध अस्पताल जाएँ, या 14555 पर फ़ोन करें।"}
+  ],
+  "faqs_bn": [
+    {"q": "PM-JAY-তে কত কভার মেলে?",
+     "a": "তালিকাভুক্ত হাসপাতালে চিকিৎসার জন্য প্রতি পরিবার বছরে ₹5 লাখ পর্যন্ত, হাসপাতালে টাকা না দিয়েই।"},
+    {"q": "আয়ুষ্মান বয় বন্দনা কার্ড কে পেতে পারেন?",
+     "a": "70 বা তার বেশি বয়সী প্রত্যেক প্রবীণ নাগরিক, আয় যা-ই হোক। বেসরকারি স্বাস্থ্য বিমা বা ESI থাকা প্রবীণরাও পেতে পারেন।"},
+    {"q": "আমার পরিবার আগে থেকেই PM-JAY-তে আছে। 70+ হলে আমি কী পাব?",
+     "a": "শুধু আপনার জন্য বছরে ₹5 লাখ পর্যন্ত আলাদা টপ-আপ, যা 70-এর কম বয়সী পরিবারের সদস্যদের কভার থেকে আলাদা।"},
+    {"q": "আমি যোগ্য কি না কীভাবে জানব?",
+     "a": "beneficiary.nha.gov.in বা আয়ুষ্মান অ্যাপ দেখুন, কোনো তালিকাভুক্ত হাসপাতালে যান, বা 14555-এ ফোন করুন।"}
+  ],
+  "sources": [
+    {"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353019&reg=3&lang=1", "title": "PIB (22 Dec 2026): Update on AB-PMJAY", "accessed": "2027-01-01"},
+    {"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330009&reg=3&lang=1", "title": "PIB (29 Oct 2026): Ayushman Vay Vandana marks two years", "accessed": "2027-01-01"},
+    {"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2082288&reg=3&lang=1", "title": "PIB (9 Dec 2024): Ayushman Vay Vandana enrolment reaches 25 lakh", "accessed": "2027-01-01"}
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Verified 2027-01-01 (central-verified/ayushman-bharat-pm-jay.json). RESOLVED (Vay Vandana top-up): PIB 29 Oct 2026 says seniors 70+ in PM-JAY families get an additional top-up of up to Rs 5 lakh per year exclusively for themselves, separate from family members below 70 (same as PIB Dec 2024). Others aged 70+ get up to Rs 5 lakh per family per year. Figures: 1.41 crore Vay Vandana cards and 25.61 lakh admissions (Rs 5,881.43 crore) for 70+ as on 30 Nov 2026; 14.11 crore admissions (Rs 2.19 lakh crore) overall. NOT CONFIRMED on pages read (kept off the page): SECC-2011 deprivation/occupational criteria wording, 'no cap on family size, age or gender', CSC route, ration card / PM letter documents, Aadhaar-based age-proof wording, 'Delhi 35th State' note. nha.gov.in and beneficiary.nha.gov.in could not be opened from this session: official_url is the PIB update that was read; apply_url beneficiary.nha.gov.in is the self-registration site named by PIB but NOT opened; check it before publishing. Finder: eligibility is by the beneficiary list, so no age/occupation limits; the list and 70+ rule are in finder_note. No related calculator on the site fits."
+}

@@ -1,0 +1,224 @@
+{
+  "slug": "pm-jan-dhan-yojana",
+  "level": "central",
+  "state": null,
+  "name_en": "Pradhan Mantri Jan Dhan Yojana (PMJDY)",
+  "name_hi": "प्रधानमंत्री जन धन योजना (PMJDY)",
+  "name_bn": "প্রধানমন্ত্রী জন ধন যোজনা (PMJDY)",
+  "ministry": "Government of India, Ministry of Finance (Department of Financial Services)",
+  "ministry_hi": "भारत सरकार, वित्त मंत्रालय (वित्तीय सेवा विभाग)",
+  "ministry_bn": "ভারত সরকার, অর্থ মন্ত্রক (আর্থিক পরিষেবা দপ্তর)",
+  "category": "savings",
+  "audience": [
+    "all"
+  ],
+  "summary": "Jan Dhan Yojana: a basic savings account for people with no bank account. No minimum balance, a RuPay debit card with accident cover, and overdraft up to ₹10,000.",
+  "summary_hi": "जन धन योजना: जिनका कोई बैंक खाता नहीं, उनके लिए बुनियादी बचत खाता। न्यूनतम बैलेंस नहीं, दुर्घटना बीमा वाला RuPay डेबिट कार्ड, और ₹10,000 तक ओवरड्राफ़्ट।",
+  "summary_bn": "জন ধন যোজনা: যাঁদের ব্যাংক অ্যাকাউন্ট নেই, তাঁদের জন্য সাধারণ সেভিংস অ্যাকাউন্ট। ন্যূনতম ব্যালান্স নেই, দুর্ঘটনা বিমা সহ RuPay কার্ড, ₹10,000 পর্যন্ত ওভারড্রাফট।",
+  "benefits": [
+    "A basic savings bank deposit (BSBD) account for a person who has no bank account.",
+    "No minimum balance is needed, and you earn interest on your deposits.",
+    "A RuPay debit card.",
+    "Accident insurance with the RuPay card: ₹2 lakh for Jan Dhan accounts opened after 28 August 2018 (₹1 lakh for older accounts).",
+    "An overdraft of up to ₹10,000 for eligible account holders.",
+    "The account can receive Direct Benefit Transfers (DBT) from the Government, and can be used to join PMJJBY, PMSBY, Atal Pension Yojana and MUDRA."
+  ],
+  "benefits_hi": [
+    "जिसका कोई बैंक खाता नहीं, उसके लिए बुनियादी बचत बैंक जमा (BSBD) खाता।",
+    "कोई न्यूनतम बैलेंस नहीं रखना पड़ता, और जमा पैसे पर ब्याज मिलता है।",
+    "RuPay डेबिट कार्ड।",
+    "RuPay कार्ड के साथ दुर्घटना बीमा: 28 अगस्त 2018 के बाद खुले जन धन खातों पर ₹2 लाख (उससे पुराने खातों पर ₹1 लाख)।",
+    "योग्य खाताधारकों को ₹10,000 तक का ओवरड्राफ़्ट।",
+    "इस खाते में सरकार का डायरेक्ट बेनिफ़िट ट्रांसफ़र (DBT) आ सकता है, और इससे PMJJBY, PMSBY, अटल पेंशन योजना और MUDRA से जुड़ सकते हैं।"
+  ],
+  "benefits_bn": [
+    "যাঁর কোনো ব্যাংক অ্যাকাউন্ট নেই, তাঁর জন্য সাধারণ সেভিংস ব্যাংক ডিপোজিট (BSBD) অ্যাকাউন্ট।",
+    "কোনো ন্যূনতম ব্যালান্স রাখতে হয় না, আর জমা টাকায় সুদ মেলে।",
+    "RuPay ডেবিট কার্ড।",
+    "RuPay কার্ডের সঙ্গে দুর্ঘটনা বিমা: 28 আগস্ট 2018-র পরে খোলা জন ধন অ্যাকাউন্টে ₹2 লাখ (তার আগের অ্যাকাউন্টে ₹1 লাখ)।",
+    "যোগ্য অ্যাকাউন্টধারীদের ₹10,000 পর্যন্ত ওভারড্রাফট।",
+    "এই অ্যাকাউন্টে সরকারের ডাইরেক্ট বেনিফিট ট্রান্সফার (DBT) আসতে পারে, আর এটা দিয়ে PMJJBY, PMSBY, অটল পেনশন যোজনা আর MUDRA-তে যোগ দেওয়া যায়।"
+  ],
+  "eligibility": [
+    "A person who does not have any other bank account.",
+    "The account can be opened at any bank branch or at a Business Correspondent (Bank Mitra) outlet."
+  ],
+  "eligibility_hi": [
+    "वह व्यक्ति जिसका कोई और बैंक खाता नहीं है।",
+    "खाता किसी भी बैंक शाखा या बिज़नेस कॉरेस्पॉन्डेंट (बैंक मित्र) केंद्र पर खुल सकता है।"
+  ],
+  "eligibility_bn": [
+    "যাঁর অন্য কোনো ব্যাংক অ্যাকাউন্ট নেই।",
+    "অ্যাকাউন্ট খোলা যায় যে কোনো ব্যাংক শাখায় বা বিজনেস করেসপন্ডেন্ট (ব্যাংক মিত্র) কেন্দ্রে।"
+  ],
+  "exclusions": [
+    "People who already have another bank account.",
+    "The overdraft is only for eligible account holders, as the bank decides."
+  ],
+  "exclusions_hi": [
+    "जिनके पास पहले से कोई और बैंक खाता है।",
+    "ओवरड्राफ़्ट सिर्फ़ योग्य खाताधारकों को मिलता है, जैसा बैंक तय करे।"
+  ],
+  "exclusions_bn": [
+    "যাঁদের আগে থেকেই অন্য কোনো ব্যাংক অ্যাকাউন্ট আছে।",
+    "ওভারড্রাফট শুধু যোগ্য অ্যাকাউন্টধারীরা পান, ব্যাংক যেমন ঠিক করে।"
+  ],
+  "how_to_apply": {
+    "online": [],
+    "offline": [
+      "Go to any bank branch or Business Correspondent (Bank Mitra) outlet.",
+      "Fill in the account opening form and complete KYC with the documents below."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [],
+    "offline": [
+      "किसी भी बैंक शाखा या बिज़नेस कॉरेस्पॉन्डेंट (बैंक मित्र) केंद्र पर जाएँ।",
+      "खाता खोलने का फ़ॉर्म भरें और नीचे दिए दस्तावेज़ों से KYC पूरी करें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [],
+    "offline": [
+      "যে কোনো ব্যাংক শাখা বা বিজনেস করেসপন্ডেন্ট (ব্যাংক মিত্র) কেন্দ্রে যান।",
+      "অ্যাকাউন্ট খোলার ফর্ম ভরুন আর নিচের নথি দিয়ে KYC সম্পূর্ণ করুন।"
+    ]
+  },
+  "documents": [
+    "Aadhaar, or another officially valid document, for KYC",
+    "Photograph",
+    "Signed account opening form"
+  ],
+  "documents_hi": [
+    "KYC के लिए आधार, या कोई और मान्य सरकारी दस्तावेज़",
+    "फ़ोटो",
+    "दस्तख़त किया हुआ खाता खोलने का फ़ॉर्म"
+  ],
+  "documents_bn": [
+    "KYC-র জন্য আধার, বা অন্য কোনো বৈধ সরকারি নথি",
+    "ছবি",
+    "সই করা অ্যাকাউন্ট খোলার ফর্ম"
+  ],
+  "status_check": [
+    "Ask at your bank branch, check your passbook, or use your bank's app or internet banking."
+  ],
+  "status_check_hi": [
+    "अपनी बैंक शाखा में पूछें, पासबुक देखें, या बैंक का ऐप या नेट बैंकिंग इस्तेमाल करें।"
+  ],
+  "status_check_bn": [
+    "নিজের ব্যাংক শাখায় জিজ্ঞেস করুন, পাসবই দেখুন, বা ব্যাংকের অ্যাপ বা নেট ব্যাংকিং ব্যবহার করুন।"
+  ],
+  "helpline": [
+    "Jan Dhan national toll-free numbers: 1800 11 0001 and 1800 180 1111 (as shown on pmjdy.gov.in).",
+    "Or your bank's customer care."
+  ],
+  "helpline_hi": [
+    "जन धन के राष्ट्रीय टोल-फ़्री नंबर: 1800 11 0001 और 1800 180 1111 (pmjdy.gov.in पर दिए अनुसार)।",
+    "या अपने बैंक का कस्टमर केयर।"
+  ],
+  "helpline_bn": [
+    "জন ধনের জাতীয় টোল-ফ্রি নম্বর: 1800 11 0001 আর 1800 180 1111 (pmjdy.gov.in-এ যেমন দেওয়া আছে)।",
+    "অথবা নিজের ব্যাংকের কাস্টমার কেয়ার।"
+  ],
+  "official_url": "https://pmjdy.gov.in/scheme",
+  "apply_url": null,
+  "finder": {
+    "age_min": null,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "Only if you do not have any other bank account.",
+  "finder_note_hi": "सिर्फ़ तब, जब आपका कोई और बैंक खाता न हो।",
+  "finder_note_bn": "শুধু তখন, যখন আপনার অন্য কোনো ব্যাংক অ্যাকাউন্ট নেই।",
+  "related_calculators": [
+    "bank-savings-interest-calculator"
+  ],
+  "related_schemes": [
+    "pm-suraksha-bima-yojana",
+    "pm-jeevan-jyoti-bima-yojana",
+    "atal-pension-yojana",
+    "pm-mudra-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "Do I need to keep a minimum balance in a Jan Dhan account?",
+      "a": "No. Jan Dhan accounts need no minimum balance."
+    },
+    {
+      "q": "How much accident insurance comes with the Jan Dhan RuPay card?",
+      "a": "₹2 lakh for Jan Dhan accounts opened after 28 August 2018, and ₹1 lakh for older accounts."
+    },
+    {
+      "q": "How much overdraft can I get?",
+      "a": "Up to ₹10,000, for eligible account holders, subject to the bank's checks."
+    },
+    {
+      "q": "Who can open a Jan Dhan account?",
+      "a": "A person who does not have any other bank account, at any bank branch or Bank Mitra outlet."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "क्या जन धन खाते में न्यूनतम बैलेंस रखना ज़रूरी है?",
+      "a": "नहीं। जन धन खाते में कोई न्यूनतम बैलेंस नहीं रखना पड़ता।"
+    },
+    {
+      "q": "जन धन के RuPay कार्ड के साथ कितना दुर्घटना बीमा मिलता है?",
+      "a": "28 अगस्त 2018 के बाद खुले जन धन खातों पर ₹2 लाख, और उससे पुराने खातों पर ₹1 लाख।"
+    },
+    {
+      "q": "कितना ओवरड्राफ़्ट मिल सकता है?",
+      "a": "₹10,000 तक, योग्य खाताधारकों को, बैंक की जाँच के बाद।"
+    },
+    {
+      "q": "जन धन खाता कौन खोल सकता है?",
+      "a": "वह व्यक्ति जिसका कोई और बैंक खाता नहीं है; किसी भी बैंक शाखा या बैंक मित्र केंद्र पर।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "জন ধন অ্যাকাউন্টে কি ন্যূনতম ব্যালান্স রাখতে হয়?",
+      "a": "না। জন ধন অ্যাকাউন্টে কোনো ন্যূনতম ব্যালান্স রাখতে হয় না।"
+    },
+    {
+      "q": "জন ধনের RuPay কার্ডের সঙ্গে কত দুর্ঘটনা বিমা মেলে?",
+      "a": "28 আগস্ট 2018-র পরে খোলা জন ধন অ্যাকাউন্টে ₹2 লাখ, আর তার আগের অ্যাকাউন্টে ₹1 লাখ।"
+    },
+    {
+      "q": "কত ওভারড্রাফট পাওয়া যায়?",
+      "a": "₹10,000 পর্যন্ত, যোগ্য অ্যাকাউন্টধারীরা, ব্যাংকের যাচাইয়ের পরে।"
+    },
+    {
+      "q": "জন ধন অ্যাকাউন্ট কে খুলতে পারেন?",
+      "a": "যাঁর অন্য কোনো ব্যাংক অ্যাকাউন্ট নেই; যে কোনো ব্যাংক শাখায় বা ব্যাংক মিত্র কেন্দ্রে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://pmjdy.gov.in/scheme",
+      "title": "PMJDY (DFS): Scheme Details",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://pmjdy.gov.in/about",
+      "title": "PMJDY (DFS): About",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://pmjdy.gov.in/account",
+      "title": "PMJDY (DFS): Progress report (as on 23/12/2026)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Verified 2027-01-01 (central-verified/pm-jan-dhan-yojana.json); benefits read directly on pmjdy.gov.in/scheme. Progress report as on 23/12/2026: 59.93 crore beneficiaries, deposits Rs 3,27,291.85 crore, 42.06 crore RuPay cards. NOT CONFIRMED on pages read (kept off the page): premium paid by NPCI; overdraft limited to one account per household and after 6 months; 90-day RuPay-usage condition for the insurance claim; small-account 12-month validity; minimum age 10 / minors with guardian (so finder has no age limit, not the verified file's age_min 10); online opening via bank apps; the list of alternative KYC documents. apply_url null: accounts are opened at a bank branch or Bank Mitra outlet (the verified file's apply_url pmjdy.gov.in/scheme is an information page). related_calculators: bank-savings-interest-calculator (exists in en/hi/bn).",
+  "calculator_is_own": false
+}

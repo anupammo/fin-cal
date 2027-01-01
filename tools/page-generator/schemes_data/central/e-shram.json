@@ -1,0 +1,182 @@
+{
+  "slug": "e-shram",
+  "level": "central",
+  "state": null,
+  "name_en": "e-Shram (National Database of Unorganised Workers)",
+  "name_hi": "ई-श्रम (असंगठित कामगारों का राष्ट्रीय डेटाबेस)",
+  "name_bn": "ই-শ্রম (অসংগঠিত শ্রমিকদের জাতীয় ডেটাবেস)",
+  "ministry": "Government of India, Ministry of Labour and Employment",
+  "ministry_hi": "भारत सरकार, श्रम और रोज़गार मंत्रालय",
+  "ministry_bn": "ভারত সরকার, শ্রম ও কর্মসংস্থান মন্ত্রক",
+  "category": "social security",
+  "audience": ["workers"],
+  "summary": "e-Shram: free registration for unorganised workers aged 16 to 59. You get an e-Shram card with a UAN, and one place to reach many central welfare schemes.",
+  "summary_hi": "ई-श्रम: 16 से 59 साल के असंगठित कामगारों के लिए मुफ़्त रजिस्ट्रेशन। UAN वाला ई-श्रम कार्ड मिलता है, और कई केंद्रीय कल्याण योजनाओं तक एक ही जगह से पहुँच।",
+  "summary_bn": "ই-শ্রম: 16 থেকে 59 বছর বয়সী অসংগঠিত শ্রমিকদের জন্য বিনামূল্যে রেজিস্ট্রেশন। UAN সহ ই-শ্রম কার্ড মেলে, আর এক জায়গা থেকে অনেক কেন্দ্রীয় কল্যাণ প্রকল্পে পৌঁছনো যায়।",
+  "benefits": [
+    "Registration is free. The e-Shram card never expires and does not need renewal.",
+    "You get a Universal Account Number (UAN), based on your own declaration.",
+    "One-Stop Solution (launched 21 October 2024): 15 central schemes were linked to it as of July 2026, including PM-SYM, PMSBY, PMJJBY, AB PM-JAY, PMAY-G, PMAY-U, PM SVANidhi, PM-KISAN, One Nation One Ration Card, PMMVY and VB-G RAM G.",
+    "Links to the National Career Service (jobs) and the Skill India Digital Hub (skills).",
+    "The database may be used to help eligible workers in emergencies."
+  ],
+  "benefits_hi": [
+    "रजिस्ट्रेशन मुफ़्त है। ई-श्रम कार्ड की कोई एक्सपायरी नहीं, इसे रिन्यू नहीं कराना पड़ता।",
+    "आपकी अपनी घोषणा के आधार पर यूनिवर्सल अकाउंट नंबर (UAN) मिलता है।",
+    "वन-स्टॉप सॉल्यूशन (21 अक्टूबर 2024 को शुरू): जुलाई 2026 तक इससे 15 केंद्रीय योजनाएँ जुड़ी थीं, जैसे PM-SYM, PMSBY, PMJJBY, AB PM-JAY, PMAY-G, PMAY-U, PM SVANidhi, PM-KISAN, वन नेशन वन राशन कार्ड, PMMVY और VB-G RAM G।",
+    "नेशनल करियर सर्विस (नौकरी) और स्किल इंडिया डिजिटल हब (हुनर) के लिंक।",
+    "आपात स्थिति में योग्य कामगारों की मदद के लिए इस डेटाबेस का इस्तेमाल हो सकता है।"
+  ],
+  "benefits_bn": [
+    "রেজিস্ট্রেশন বিনামূল্যে। ই-শ্রম কার্ডের মেয়াদ শেষ হয় না, রিনিউ করাতে হয় না।",
+    "আপনার নিজের ঘোষণার ভিত্তিতে ইউনিভার্সাল অ্যাকাউন্ট নম্বর (UAN) পাবেন।",
+    "ওয়ান-স্টপ সলিউশন (21 অক্টোবর 2024-এ চালু): জুলাই 2026 পর্যন্ত এর সঙ্গে 15টা কেন্দ্রীয় প্রকল্প যুক্ত ছিল, যেমন PM-SYM, PMSBY, PMJJBY, AB PM-JAY, PMAY-G, PMAY-U, PM SVANidhi, PM-KISAN, ওয়ান নেশন ওয়ান রেশন কার্ড, PMMVY আর VB-G RAM G।",
+    "ন্যাশনাল কেরিয়ার সার্ভিস (চাকরি) আর স্কিল ইন্ডিয়া ডিজিটাল হাব (দক্ষতা)-এর লিংক।",
+    "জরুরি অবস্থায় যোগ্য শ্রমিকদের সাহায্যে এই ডেটাবেস কাজে লাগানো হতে পারে।"
+  ],
+  "eligibility": [
+    "An unorganised worker: a home-based worker, self-employed worker or wage worker in the unorganised sector. This includes gig and platform workers, migrant workers, agricultural labourers and landless farmers.",
+    "Aged 16 to 59.",
+    "You need an Aadhaar number and a mobile number linked to Aadhaar, or you can register with biometric (fingerprint) authentication at a Common Service Centre."
+  ],
+  "eligibility_hi": [
+    "असंगठित कामगार: असंगठित क्षेत्र में घर से काम करने वाले, अपना काम करने वाले (स्वरोज़गार) या मज़दूरी पर काम करने वाले। इसमें गिग और प्लेटफ़ॉर्म कामगार, प्रवासी मज़दूर, खेतिहर मज़दूर और भूमिहीन किसान भी शामिल हैं।",
+    "उम्र 16 से 59 साल।",
+    "आधार नंबर और आधार से जुड़ा मोबाइल नंबर चाहिए, या कॉमन सर्विस सेंटर पर बायोमेट्रिक (अंगूठे के निशान) से रजिस्टर कर सकते हैं।"
+  ],
+  "eligibility_bn": [
+    "অসংগঠিত শ্রমিক: অসংগঠিত ক্ষেত্রে বাড়ি থেকে কাজ করেন, নিজের কাজ (স্বনিযুক্ত) করেন বা মজুরিতে কাজ করেন এমন মানুষ। গিগ ও প্ল্যাটফর্ম কর্মী, পরিযায়ী শ্রমিক, খেতমজুর আর ভূমিহীন কৃষকরাও এর মধ্যে পড়েন।",
+    "বয়স 16 থেকে 59 বছর।",
+    "আধার নম্বর আর আধারে যুক্ত মোবাইল নম্বর লাগবে, অথবা কমন সার্ভিস সেন্টারে বায়োমেট্রিক (আঙুলের ছাপ) দিয়ে রেজিস্টার করা যায়।"
+  ],
+  "exclusions": [
+    "Members of EPFO or ESIC.",
+    "Income-tax payers."
+  ],
+  "exclusions_hi": [
+    "EPFO या ESIC के सदस्य।",
+    "इनकम टैक्स भरने वाले।"
+  ],
+  "exclusions_bn": [
+    "EPFO বা ESIC-এর সদস্যরা।",
+    "আয়কর দাতারা।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Register yourself on the e-Shram portal (eshram.gov.in) with your Aadhaar number and the mobile number linked to Aadhaar."
+    ],
+    "offline": [
+      "Register at the nearest Common Service Centre (CSC) or State Seva Kendra. No documents need to be submitted and no fee is charged."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "ई-श्रम पोर्टल (eshram.gov.in) पर आधार नंबर और आधार से जुड़े मोबाइल नंबर से ख़ुद रजिस्टर करें।"
+    ],
+    "offline": [
+      "पास के कॉमन सर्विस सेंटर (CSC) या राज्य सेवा केंद्र पर रजिस्टर करें। कोई दस्तावेज़ जमा नहीं करना होता और कोई फ़ीस नहीं लगती।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "ই-শ্রম পোর্টালে (eshram.gov.in) আধার নম্বর আর আধারে যুক্ত মোবাইল নম্বর দিয়ে নিজেই রেজিস্টার করুন।"
+    ],
+    "offline": [
+      "কাছের কমন সার্ভিস সেন্টার (CSC) বা রাজ্য সেবা কেন্দ্রে রেজিস্টার করুন। কোনো নথি জমা দিতে হয় না, কোনো ফি লাগে না।"
+    ]
+  },
+  "documents": [
+    "Aadhaar number",
+    "Mobile number linked to Aadhaar (or biometric authentication at a CSC)"
+  ],
+  "documents_hi": [
+    "आधार नंबर",
+    "आधार से जुड़ा मोबाइल नंबर (या CSC पर बायोमेट्रिक पहचान)"
+  ],
+  "documents_bn": [
+    "আধার নম্বর",
+    "আধারে যুক্ত মোবাইল নম্বর (বা CSC-তে বায়োমেট্রিক যাচাই)"
+  ],
+  "status_check": [
+    "Log in on eshram.gov.in with your UAN and an OTP to see or update your details. Keep your details up to date."
+  ],
+  "status_check_hi": [
+    "eshram.gov.in पर UAN और OTP से लॉग-इन करके अपनी जानकारी देखें या बदलें। अपनी जानकारी अपडेट रखें।"
+  ],
+  "status_check_bn": [
+    "eshram.gov.in-এ UAN আর OTP দিয়ে লগ-ইন করে নিজের তথ্য দেখুন বা বদলান। তথ্য সবসময় হালনাগাদ রাখুন।"
+  ],
+  "helpline": [
+    "e-Shram national helpdesk: 14434 or 1800-889-6811 (9 AM to 6 PM, every day including Sundays).",
+    "Complaints: gms.eshram.gov.in"
+  ],
+  "helpline_hi": [
+    "ई-श्रम राष्ट्रीय हेल्पडेस्क: 14434 या 1800-889-6811 (सुबह 9 से शाम 6 बजे, रविवार समेत हर दिन)।",
+    "शिकायत: gms.eshram.gov.in"
+  ],
+  "helpline_bn": [
+    "ই-শ্রম জাতীয় হেল্পডেস্ক: 14434 বা 1800-889-6811 (সকাল 9টা থেকে সন্ধ্যা 6টা, রবিবার সহ প্রতিদিন)।",
+    "অভিযোগ: gms.eshram.gov.in"
+  ],
+  "official_url": "https://eshram.gov.in/indexmain",
+  "apply_url": "https://eshram.gov.in/indexmain",
+  "finder": {
+    "age_min": 16,
+    "age_max": 59,
+    "gender": "any",
+    "occupation": ["worker", "self-employed", "farmer"],
+    "residence": "any",
+    "states": ["all"],
+    "not_for_taxpayers": true
+  },
+  "finder_note": "Unorganised sector only; not for EPFO or ESIC members or income-tax payers.",
+  "finder_note_hi": "सिर्फ़ असंगठित क्षेत्र के लिए; EPFO या ESIC सदस्य और इनकम टैक्स भरने वाले नहीं।",
+  "finder_note_bn": "শুধু অসংগঠিত ক্ষেত্রের জন্য; EPFO বা ESIC সদস্য আর আয়কর দাতারা নন।",
+  "related_calculators": [],
+  "related_schemes": ["pm-shram-yogi-maandhan", "pm-suraksha-bima-yojana", "pm-jeevan-jyoti-bima-yojana", "ayushman-bharat-pm-jay", "pm-svanidhi"],
+  "faqs": [
+    {"q": "Is e-Shram registration free?",
+     "a": "Yes. Workers do not have to pay anyone any charge for registration."},
+    {"q": "Who can register?",
+     "a": "Unorganised workers aged 16 to 59 who are not EPFO or ESIC members and do not pay income tax."},
+    {"q": "What do I get?",
+     "a": "An e-Shram card with a Universal Account Number (UAN), and access to linked welfare schemes through the One-Stop Solution."},
+    {"q": "Where do I register?",
+     "a": "On the e-Shram portal, or at a Common Service Centre or State Seva Kendra."},
+    {"q": "Do I need to renew the card?",
+     "a": "No. The e-Shram card never expires, but keep your details updated."}
+  ],
+  "faqs_hi": [
+    {"q": "क्या ई-श्रम रजिस्ट्रेशन मुफ़्त है?",
+     "a": "हाँ। रजिस्ट्रेशन के लिए कामगारों को किसी को कोई पैसा नहीं देना होता।"},
+    {"q": "कौन रजिस्टर कर सकता है?",
+     "a": "16 से 59 साल के असंगठित कामगार, जो EPFO या ESIC के सदस्य नहीं हैं और इनकम टैक्स नहीं भरते।"},
+    {"q": "मुझे क्या मिलेगा?",
+     "a": "यूनिवर्सल अकाउंट नंबर (UAN) वाला ई-श्रम कार्ड, और वन-स्टॉप सॉल्यूशन से जुड़ी कल्याण योजनाओं तक पहुँच।"},
+    {"q": "रजिस्ट्रेशन कहाँ करें?",
+     "a": "ई-श्रम पोर्टल पर, या कॉमन सर्विस सेंटर या राज्य सेवा केंद्र पर।"},
+    {"q": "क्या कार्ड रिन्यू कराना पड़ता है?",
+     "a": "नहीं। ई-श्रम कार्ड की कोई एक्सपायरी नहीं, पर अपनी जानकारी अपडेट रखें।"}
+  ],
+  "faqs_bn": [
+    {"q": "ই-শ্রম রেজিস্ট্রেশন কি বিনামূল্যে?",
+     "a": "হ্যাঁ। রেজিস্ট্রেশনের জন্য শ্রমিকদের কাউকে কোনো টাকা দিতে হয় না।"},
+    {"q": "কে রেজিস্টার করতে পারেন?",
+     "a": "16 থেকে 59 বছর বয়সী অসংগঠিত শ্রমিক, যাঁরা EPFO বা ESIC-এর সদস্য নন আর আয়কর দেন না।"},
+    {"q": "আমি কী পাব?",
+     "a": "ইউনিভার্সাল অ্যাকাউন্ট নম্বর (UAN) সহ ই-শ্রম কার্ড, আর ওয়ান-স্টপ সলিউশনের মাধ্যমে যুক্ত কল্যাণ প্রকল্পে পৌঁছনোর সুযোগ।"},
+    {"q": "কোথায় রেজিস্টার করব?",
+     "a": "ই-শ্রম পোর্টালে, অথবা কমন সার্ভিস সেন্টার বা রাজ্য সেবা কেন্দ্রে।"},
+    {"q": "কার্ড কি রিনিউ করাতে হয়?",
+     "a": "না। ই-শ্রম কার্ডের মেয়াদ শেষ হয় না, তবে নিজের তথ্য হালনাগাদ রাখুন।"}
+  ],
+  "sources": [
+    {"url": "https://eshram.gov.in/faqs", "title": "e-Shram portal (MoLE): FAQs", "accessed": "2027-01-01"},
+    {"url": "https://eshram.gov.in/indexmain", "title": "e-Shram portal: main page", "accessed": "2027-01-01"},
+    {"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2286757&reg=3&lang=1", "title": "PIB (20 Jul 2026): Social security for unorganised workers through e-Shram portal", "accessed": "2027-01-01"},
+    {"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2099153&reg=3&lang=1", "title": "PIB (3 Feb 2025): e-Shram One Stop Solution", "accessed": "2027-01-01"}
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Verified 2027-01-01 (central-verified/e-shram.json). RESOLVED (age): the live e-Shram portal FAQ says 'aged between 16-59 years' (Q11) and that a 16-year-old can register (Q38); no action needed after 60 (Q29). The earlier '16 and above' claim (a 2026 PIB document) could not be checked (static.pib.gov.in not reachable). Income-tax and EPFO/ESIC exclusions confirmed in the portal FAQ. 31.78 crore registrations as on 14 Jul 2026 (PIB). NOT CONFIRMED (kept off the page): '12-digit' UAN; bank-account requirement; PMMVY eligibility-route claim; older 'free Rs 2 lakh accident cover'. register.eshram.gov.in not reachable; the apply link is the portal main page. Finder occupation: worker (unorganised), self-employed (self-employed workers in the unorganised sector) and farmer (landless farmers and agricultural labourers are named)."
+}

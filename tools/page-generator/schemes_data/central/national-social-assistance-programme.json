@@ -1,0 +1,234 @@
+{
+  "slug": "national-social-assistance-programme",
+  "level": "central",
+  "state": null,
+  "name_en": "National Social Assistance Programme (NSAP)",
+  "name_hi": "राष्ट्रीय सामाजिक सहायता कार्यक्रम (NSAP)",
+  "name_bn": "জাতীয় সামাজিক সহায়তা কর্মসূচি (NSAP)",
+  "ministry": "Government of India, Ministry of Rural Development; paid through State governments",
+  "ministry_hi": "भारत सरकार, ग्रामीण विकास मंत्रालय; भुगतान राज्य सरकारों के ज़रिए",
+  "ministry_bn": "ভারত সরকার, গ্রামোন্নয়ন মন্ত্রক; টাকা দেয় রাজ্য সরকারের মাধ্যমে",
+  "category": "pension",
+  "audience": [
+    "seniors",
+    "women",
+    "disability",
+    "families"
+  ],
+  "summary": "NSAP: central help for old-age, widow and disability pensions and a one-time family benefit for BPL households. States add their own top-up.",
+  "summary_hi": "NSAP: BPL परिवारों के लिए वृद्धावस्था, विधवा और दिव्यांग पेंशन और एकमुश्त पारिवारिक सहायता में केंद्र की मदद। राज्य अपनी ओर से रक़म बढ़ाते हैं।",
+  "summary_bn": "NSAP: BPL পরিবারের জন্য বার্ধক্য, বিধবা ও প্রতিবন্ধী পেনশন আর এককালীন পারিবারিক সহায়তায় কেন্দ্রের সাহায্য। রাজ্য নিজের দিক থেকে টাকা বাড়ায়।",
+  "benefits": [
+    "Old-age pension (IGNOAPS): ₹200 a month central assistance for ages 60 to 79, and ₹500 a month from age 80.",
+    "Widow pension (IGNWPS): ₹300 a month for widows aged 40 to 79, and ₹500 a month from age 80.",
+    "Disability pension (IGNDPS): ₹300 a month for people aged 18 to 79 with severe or multiple disabilities, and ₹500 a month from age 80.",
+    "Family benefit (NFBS): a one-time ₹20,000 to a BPL household when its main earner dies between the ages of 18 and 59.",
+    "Annapurna: 10 kg of free foodgrains a month for senior citizens who are eligible for the old-age pension but are not getting it.",
+    "States and Union Territories add their own top-up. For the old-age pension the top-up ranges from ₹50 to ₹5,700 a month, giving an average pension of around ₹1,100 in many States and UTs. The amount you get depends on your State."
+  ],
+  "benefits_hi": [
+    "वृद्धावस्था पेंशन (IGNOAPS): 60 से 79 साल तक केंद्र की ओर से ₹200 महीना, और 80 साल से ₹500 महीना।",
+    "विधवा पेंशन (IGNWPS): 40 से 79 साल की विधवाओं को ₹300 महीना, और 80 साल से ₹500 महीना।",
+    "दिव्यांग पेंशन (IGNDPS): गंभीर या एक से ज़्यादा दिव्यांगता वाले 18 से 79 साल के लोगों को ₹300 महीना, और 80 साल से ₹500 महीना।",
+    "पारिवारिक लाभ (NFBS): परिवार के मुख्य कमाने वाले की 18 से 59 साल की उम्र में मृत्यु होने पर BPL परिवार को एक बार ₹20,000।",
+    "अन्नपूर्णा: जो बुज़ुर्ग वृद्धावस्था पेंशन के पात्र हैं पर उन्हें पेंशन नहीं मिल रही, उन्हें हर महीने 10 किलो अनाज मुफ़्त।",
+    "राज्य और केंद्र शासित प्रदेश अपनी ओर से रक़म जोड़ते हैं। वृद्धावस्था पेंशन में यह ₹50 से ₹5,700 महीना तक है, जिससे कई राज्यों में औसत पेंशन लगभग ₹1,100 होती है। आपको कितना मिलेगा, यह आपके राज्य पर निर्भर है।"
+  ],
+  "benefits_bn": [
+    "বার্ধক্য পেনশন (IGNOAPS): 60 থেকে 79 বছর পর্যন্ত কেন্দ্রের তরফে মাসে ₹200, আর 80 বছর থেকে মাসে ₹500।",
+    "বিধবা পেনশন (IGNWPS): 40 থেকে 79 বছরের বিধবাদের মাসে ₹300, আর 80 বছর থেকে মাসে ₹500।",
+    "প্রতিবন্ধী পেনশন (IGNDPS): গুরুতর বা একাধিক প্রতিবন্ধিতা থাকা 18 থেকে 79 বছরের মানুষদের মাসে ₹300, আর 80 বছর থেকে মাসে ₹500।",
+    "পারিবারিক সুবিধা (NFBS): পরিবারের প্রধান রোজগেরের 18 থেকে 59 বছর বয়সে মৃত্যু হলে BPL পরিবারকে এককালীন ₹20,000।",
+    "অন্নপূর্ণা: যে প্রবীণরা বার্ধক্য পেনশনের যোগ্য কিন্তু পেনশন পাচ্ছেন না, তাঁদের প্রতি মাসে 10 কেজি খাদ্যশস্য বিনামূল্যে।",
+    "রাজ্য ও কেন্দ্রশাসিত অঞ্চল নিজেদের দিক থেকে টাকা যোগ করে। বার্ধক্য পেনশনে এটা মাসে ₹50 থেকে ₹5,700 পর্যন্ত, ফলে অনেক রাজ্যে গড় পেনশন প্রায় ₹1,100। আপনি কত পাবেন, তা আপনার রাজ্যের উপর নির্ভর করে।"
+  ],
+  "eligibility": [
+    "Your household must be below the poverty line (BPL).",
+    "Old-age pension: aged 60 or above.",
+    "Widow pension: a widow aged 40 or above.",
+    "Disability pension: aged 18 or above with severe or multiple disabilities.",
+    "Family benefit: the death of the household's main earner aged 18 to 59.",
+    "Beneficiaries are identified with the help of Gram Panchayats and Municipalities, and each State or UT has a ceiling on numbers."
+  ],
+  "eligibility_hi": [
+    "परिवार गरीबी रेखा से नीचे (BPL) होना चाहिए।",
+    "वृद्धावस्था पेंशन: 60 साल या उससे ज़्यादा उम्र।",
+    "विधवा पेंशन: 40 साल या उससे ज़्यादा उम्र की विधवा।",
+    "दिव्यांग पेंशन: 18 साल या उससे ज़्यादा उम्र, गंभीर या एक से ज़्यादा दिव्यांगता।",
+    "पारिवारिक लाभ: परिवार के मुख्य कमाने वाले की 18 से 59 साल की उम्र में मृत्यु।",
+    "लाभार्थियों की पहचान ग्राम पंचायत और नगर पालिका की मदद से होती है, और हर राज्य या केंद्र शासित प्रदेश के लिए संख्या की एक सीमा तय है।"
+  ],
+  "eligibility_bn": [
+    "পরিবারকে দারিদ্র্যসীমার নিচে (BPL) হতে হবে।",
+    "বার্ধক্য পেনশন: 60 বছর বা তার বেশি বয়স।",
+    "বিধবা পেনশন: 40 বছর বা তার বেশি বয়সী বিধবা।",
+    "প্রতিবন্ধী পেনশন: 18 বছর বা তার বেশি বয়স, গুরুতর বা একাধিক প্রতিবন্ধিতা।",
+    "পারিবারিক সুবিধা: পরিবারের প্রধান রোজগেরের 18 থেকে 59 বছর বয়সে মৃত্যু।",
+    "উপভোক্তা চিহ্নিত হয় গ্রাম পঞ্চায়েত ও পুরসভার সাহায্যে, আর প্রতিটি রাজ্য বা কেন্দ্রশাসিত অঞ্চলের জন্য সংখ্যার একটা সীমা আছে।"
+  ],
+  "exclusions": [
+    "Households that are not BPL (State criteria apply)."
+  ],
+  "exclusions_hi": [
+    "जो परिवार BPL नहीं हैं (राज्य के नियम लागू होते हैं)।"
+  ],
+  "exclusions_bn": [
+    "যে পরিবার BPL নয় (রাজ্যের নিয়ম প্রযোজ্য)।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Apply on your State's social welfare or pension portal, where there is one (nsap.nic.in lists State links)."
+    ],
+    "offline": [
+      "Apply at your Gram Panchayat, Block Development Office or municipal office, on the State's application form."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "जहाँ उपलब्ध हो, अपने राज्य के समाज कल्याण या पेंशन पोर्टल पर आवेदन करें (nsap.nic.in पर राज्यों के लिंक हैं)।"
+    ],
+    "offline": [
+      "अपनी ग्राम पंचायत, ब्लॉक विकास कार्यालय या नगर पालिका दफ़्तर में राज्य के आवेदन फ़ॉर्म पर आवेदन करें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "যেখানে আছে, আপনার রাজ্যের সমাজকল্যাণ বা পেনশন পোর্টালে আবেদন করুন (nsap.nic.in-এ রাজ্যের লিংক আছে)।"
+    ],
+    "offline": [
+      "আপনার গ্রাম পঞ্চায়েত, ব্লক উন্নয়ন অফিস বা পুরসভা অফিসে রাজ্যের আবেদন ফর্মে আবেদন করুন।"
+    ]
+  },
+  "documents": [
+    "Age proof (Aadhaar or birth certificate)",
+    "BPL card or ration card",
+    "A bank or post office account linked to Aadhaar",
+    "Husband's death certificate (widow pension)",
+    "Disability certificate (disability pension)",
+    "Death certificate of the main earner (family benefit)"
+  ],
+  "documents_hi": [
+    "उम्र का प्रमाण (आधार या जन्म प्रमाण पत्र)",
+    "BPL कार्ड या राशन कार्ड",
+    "आधार से जुड़ा बैंक या पोस्ट ऑफ़िस खाता",
+    "पति का मृत्यु प्रमाण पत्र (विधवा पेंशन के लिए)",
+    "दिव्यांगता प्रमाण पत्र (दिव्यांग पेंशन के लिए)",
+    "मुख्य कमाने वाले का मृत्यु प्रमाण पत्र (पारिवारिक लाभ के लिए)"
+  ],
+  "documents_bn": [
+    "বয়সের প্রমাণ (আধার বা জন্ম শংসাপত্র)",
+    "BPL কার্ড বা রেশন কার্ড",
+    "আধারের সঙ্গে যুক্ত ব্যাংক বা পোস্ট অফিস অ্যাকাউন্ট",
+    "স্বামীর মৃত্যু শংসাপত্র (বিধবা পেনশনের জন্য)",
+    "প্রতিবন্ধিতার শংসাপত্র (প্রতিবন্ধী পেনশনের জন্য)",
+    "প্রধান রোজগেরের মৃত্যু শংসাপত্র (পারিবারিক সুবিধার জন্য)"
+  ],
+  "status_check": [
+    "Check beneficiary and payment status on nsap.nic.in or your State pension portal."
+  ],
+  "status_check_hi": [
+    "लाभार्थी और भुगतान की स्थिति nsap.nic.in या अपने राज्य के पेंशन पोर्टल पर देखें।"
+  ],
+  "status_check_bn": [
+    "উপভোক্তা আর টাকা পাওয়ার অবস্থা nsap.nic.in বা আপনার রাজ্যের পেনশন পোর্টালে দেখুন।"
+  ],
+  "helpline": [
+    "Your State's social welfare department.",
+    "A national helpline number is not listed here yet (to be confirmed)."
+  ],
+  "helpline_hi": [
+    "आपके राज्य का समाज कल्याण विभाग।",
+    "राष्ट्रीय हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है (पुष्टि बाक़ी)।"
+  ],
+  "helpline_bn": [
+    "আপনার রাজ্যের সমাজকল্যাণ দফতর।",
+    "জাতীয় হেল্পলাইন নম্বর এখনও এখানে দেওয়া নেই (যাচাই বাকি)।"
+  ],
+  "official_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2187327&reg=3&lang=1",
+  "apply_url": null,
+  "finder": {
+    "age_min": 18,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "BPL households only. Age rules differ: 60+ (old age), widows 40+, 18+ (disability).",
+  "finder_note_hi": "सिर्फ़ BPL परिवारों के लिए। उम्र की शर्त अलग है: 60+ (वृद्धावस्था), 40+ विधवा, 18+ (दिव्यांग)।",
+  "finder_note_bn": "শুধু BPL পরিবারের জন্য। বয়সের শর্ত আলাদা: 60+ (বার্ধক্য), 40+ বিধবা, 18+ (প্রতিবন্ধী)।",
+  "related_calculators": [],
+  "related_schemes": [
+    "pm-garib-kalyan-anna-yojana",
+    "atal-pension-yojana",
+    "pm-shram-yogi-maandhan"
+  ],
+  "faqs": [
+    {
+      "q": "How much old-age pension does the Centre give?",
+      "a": "₹200 a month for ages 60 to 79 and ₹500 a month from age 80. States usually add more."
+    },
+    {
+      "q": "What does the widow pension give?",
+      "a": "₹300 a month central assistance for BPL widows aged 40 to 79 (₹500 from age 80), plus any State top-up."
+    },
+    {
+      "q": "What is the National Family Benefit Scheme?",
+      "a": "A one-time ₹20,000 to a BPL family when its main earner dies between the ages of 18 and 59."
+    },
+    {
+      "q": "Where do I apply?",
+      "a": "At your Gram Panchayat, block or municipal office, or on your State's pension portal."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "केंद्र कितनी वृद्धावस्था पेंशन देता है?",
+      "a": "60 से 79 साल तक ₹200 महीना और 80 साल से ₹500 महीना। राज्य आमतौर पर इसमें अपनी रक़म जोड़ते हैं।"
+    },
+    {
+      "q": "विधवा पेंशन में कितना मिलता है?",
+      "a": "40 से 79 साल की BPL विधवाओं को केंद्र की ओर से ₹300 महीना (80 साल से ₹500), साथ में राज्य की जोड़ी रक़म।"
+    },
+    {
+      "q": "राष्ट्रीय पारिवारिक लाभ योजना क्या है?",
+      "a": "परिवार के मुख्य कमाने वाले की 18 से 59 साल की उम्र में मृत्यु होने पर BPL परिवार को एक बार ₹20,000।"
+    },
+    {
+      "q": "आवेदन कहाँ करें?",
+      "a": "अपनी ग्राम पंचायत, ब्लॉक या नगर पालिका दफ़्तर में, या अपने राज्य के पेंशन पोर्टल पर।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "কেন্দ্র কত বার্ধক্য পেনশন দেয়?",
+      "a": "60 থেকে 79 বছর পর্যন্ত মাসে ₹200 আর 80 বছর থেকে মাসে ₹500। রাজ্য সাধারণত এর সঙ্গে নিজের টাকা যোগ করে।"
+    },
+    {
+      "q": "বিধবা পেনশনে কত মেলে?",
+      "a": "40 থেকে 79 বছরের BPL বিধবাদের কেন্দ্রের তরফে মাসে ₹300 (80 বছর থেকে ₹500), সঙ্গে রাজ্যের যোগ করা টাকা।"
+    },
+    {
+      "q": "জাতীয় পারিবারিক সুবিধা প্রকল্প কী?",
+      "a": "পরিবারের প্রধান রোজগেরের 18 থেকে 59 বছর বয়সে মৃত্যু হলে BPL পরিবারকে এককালীন ₹20,000।"
+    },
+    {
+      "q": "কোথায় আবেদন করব?",
+      "a": "আপনার গ্রাম পঞ্চায়েত, ব্লক বা পুরসভা অফিসে, অথবা রাজ্যের পেনশন পোর্টালে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2187327&reg=3&lang=1",
+      "title": "PIB Backgrounder (7 Nov 2025): National Social Assistance Programme",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "All amounts and ages confirmed in PIB backgrounder of 7 Nov 2025 (read 2027-01-01), incl. IGNOAPS Rs 200/500 and the Rs 500 rate at 80+ for widow and disability pensions. 3.09 crore beneficiaries (221 lakh IGNOAPS, 67 lakh IGNWPS, 8.33 lakh IGNDPS). '80%+ disability' threshold not stated on the page — removed. nsap.nic.in could not be opened; official_url moved to PIB, apply_url (nsap.nic.in) kept but NOT opened. Amounts are the CENTRAL share; final pension varies by state. SITE CONVERSION (group B, 2027-01-01): Name shortened to \"National Social Assistance Programme (NSAP)\"; the five sub-schemes are named in benefits. apply_url set to null: nsap.nic.in was not opened and applications go through State portals/offices. Finder age_min 18 is the lowest age among the sub-schemes (disability pension); per-scheme ages are in finder_note. income_max not set (BPL status is not a rupee limit)."
+}

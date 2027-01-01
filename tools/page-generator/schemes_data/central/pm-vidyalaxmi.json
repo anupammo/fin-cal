@@ -1,0 +1,212 @@
+{
+  "slug": "pm-vidyalaxmi",
+  "level": "central",
+  "state": null,
+  "status": "active",
+  "name_en": "PM-Vidyalaxmi (education loans)",
+  "name_hi": "पीएम-विद्यालक्ष्मी (शिक्षा लोन)",
+  "name_bn": "পিএম-বিদ্যালক্ষ্মী (শিক্ষা ঋণ)",
+  "ministry": "Government of India, Ministry of Education (Department of Higher Education)",
+  "ministry_hi": "भारत सरकार, शिक्षा मंत्रालय (उच्चतर शिक्षा विभाग)",
+  "ministry_bn": "ভারত সরকার, শিক্ষা মন্ত্রক (উচ্চশিক্ষা দপ্তর)",
+  "category": "children and education",
+  "audience": [
+    "students"
+  ],
+  "summary": "PM-Vidyalaxmi: bank education loans with no collateral or guarantor for students in listed top institutions, plus 3% interest help for family income up to ₹8 lakh.",
+  "summary_hi": "पीएम-विद्यालक्ष्मी: चुने हुए अच्छे संस्थानों के छात्रों को बिना गिरवी और बिना गारंटर बैंक से शिक्षा लोन; ₹8 लाख तक पारिवारिक आय पर 3% ब्याज सहायता।",
+  "summary_bn": "পিএম-বিদ্যালক্ষ্মী: তালিকাভুক্ত ভালো প্রতিষ্ঠানের ছাত্রছাত্রীদের বন্ধক আর জামিনদার ছাড়া ব্যাংকের শিক্ষা ঋণ; ₹8 লাখ পর্যন্ত পারিবারিক আয়ে 3% সুদ সহায়তা।",
+  "benefits": [
+    "Education loans from banks without collateral and without a guarantor, for students admitted on merit to listed Quality Higher Education Institutions (QHEIs).",
+    "A 75% Government credit guarantee to banks on loans up to ₹7.5 lakh.",
+    "3% interest subvention during the moratorium period on loans up to ₹10 lakh, for students whose annual family income is up to ₹8 lakh. It covers up to one lakh fresh students a year, with preference to students of government institutions in technical or professional courses.",
+    "The interest subvention is paid into a PM-Vidyalaxmi Digital Rupee (e-RUPI/CBDC) wallet and credited to the loan account when redeemed."
+  ],
+  "benefits_hi": [
+    "चुने हुए गुणवत्तापूर्ण उच्च शिक्षा संस्थानों (QHEI) में मेरिट से दाख़िला पाने वाले छात्रों को बैंकों से बिना गिरवी और बिना गारंटर के शिक्षा लोन।",
+    "₹7.5 लाख तक के लोन पर बैंकों को सरकार की 75% क्रेडिट गारंटी।",
+    "जिन छात्रों के परिवार की सालाना आय ₹8 लाख तक है, उन्हें ₹10 लाख तक के लोन पर मोरेटोरियम (छूट) अवधि में 3% ब्याज सहायता। यह हर साल ज़्यादा से ज़्यादा एक लाख नए छात्रों को मिलती है, और सरकारी संस्थानों के तकनीकी या प्रोफ़ेशनल कोर्स वाले छात्रों को प्राथमिकता है।",
+    "ब्याज सहायता पीएम-विद्यालक्ष्मी डिजिटल रुपया (e-RUPI/CBDC) वॉलेट में आती है और भुनाने पर लोन खाते में जमा हो जाती है।"
+  ],
+  "benefits_bn": [
+    "তালিকাভুক্ত মানসম্পন্ন উচ্চশিক্ষা প্রতিষ্ঠানে (QHEI) মেধার ভিত্তিতে ভর্তি হওয়া ছাত্রছাত্রীদের ব্যাংক থেকে বন্ধক আর জামিনদার ছাড়া শিক্ষা ঋণ।",
+    "₹7.5 লাখ পর্যন্ত ঋণে ব্যাংকগুলোকে সরকারের 75% ক্রেডিট গ্যারান্টি।",
+    "যাদের পরিবারের বার্ষিক আয় ₹8 লাখ পর্যন্ত, তাদের ₹10 লাখ পর্যন্ত ঋণে মোরাটোরিয়াম (ছাড়ের) সময়ে 3% সুদ সহায়তা। প্রতি বছর সর্বোচ্চ এক লাখ নতুন ছাত্রছাত্রী এটা পায়, আর সরকারি প্রতিষ্ঠানের কারিগরি বা পেশাদার কোর্সের ছাত্রছাত্রীরা অগ্রাধিকার পায়।",
+    "সুদ সহায়তা আসে পিএম-বিদ্যালক্ষ্মী ডিজিটাল রুপি (e-RUPI/CBDC) ওয়ালেটে, আর ভাঙালে ঋণের অ্যাকাউন্টে জমা হয়।"
+  ],
+  "eligibility": [
+    "Admission on merit to a listed QHEI: institutions in the NIRF top 100 (overall, category or domain), State Government institutions ranked 101 to 200, and all Central Government institutions. The list is updated every year (860 institutions at launch).",
+    "For the interest subvention: annual family income up to ₹8 lakh, and not getting benefits under any other Government scholarship or interest subvention scheme.",
+    "From the 2nd year onwards, the interest subvention depends on satisfactory academic performance."
+  ],
+  "eligibility_hi": [
+    "चुने हुए QHEI में मेरिट से दाख़िला: NIRF की टॉप 100 (कुल, श्रेणी या विषय) वाले संस्थान, 101 से 200 रैंक वाले राज्य सरकार के संस्थान, और केंद्र सरकार के सभी संस्थान। सूची हर साल नई होती है (शुरुआत में 860 संस्थान)।",
+    "ब्याज सहायता के लिए: परिवार की सालाना आय ₹8 लाख तक, और सरकार की किसी दूसरी छात्रवृत्ति या ब्याज सहायता योजना का लाभ न ले रहे हों।",
+    "दूसरे साल से ब्याज सहायता पढ़ाई में संतोषजनक प्रदर्शन पर निर्भर है।"
+  ],
+  "eligibility_bn": [
+    "তালিকাভুক্ত QHEI-তে মেধার ভিত্তিতে ভর্তি: NIRF-এর সেরা 100-তে থাকা প্রতিষ্ঠান (সামগ্রিক, বিভাগ বা বিষয়), 101 থেকে 200 র‍্যাঙ্কের রাজ্য সরকারি প্রতিষ্ঠান, আর কেন্দ্রীয় সরকারের সব প্রতিষ্ঠান। তালিকা প্রতি বছর নতুন হয় (শুরুতে 860টি প্রতিষ্ঠান)।",
+    "সুদ সহায়তার জন্য: পরিবারের বার্ষিক আয় ₹8 লাখ পর্যন্ত, আর সরকারের অন্য কোনো বৃত্তি বা সুদ সহায়তা প্রকল্পের সুবিধা না পাওয়া।",
+    "দ্বিতীয় বছর থেকে সুদ সহায়তা নির্ভর করে পড়াশোনায় সন্তোষজনক ফলের ওপর।"
+  ],
+  "exclusions": [
+    "Students not admitted to a listed QHEI.",
+    "The interest subvention is not available to students who get another Government scholarship or interest subvention."
+  ],
+  "exclusions_hi": [
+    "जो छात्र चुने हुए QHEI में दाख़िल नहीं हैं।",
+    "जो छात्र सरकार की कोई दूसरी छात्रवृत्ति या ब्याज सहायता ले रहे हैं, उन्हें ब्याज सहायता नहीं मिलती।"
+  ],
+  "exclusions_bn": [
+    "যারা তালিকাভুক্ত QHEI-তে ভর্তি নয়।",
+    "যারা সরকারের অন্য বৃত্তি বা সুদ সহায়তা পায়, তারা সুদ সহায়তা পায় না।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Apply for the loan and the interest subvention on the PM-Vidyalaxmi portal (pmvidyalaxmi.co.in), working since 25 February 2025. One simple application is used by all banks."
+    ],
+    "offline": []
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "लोन और ब्याज सहायता के लिए पीएम-विद्यालक्ष्मी पोर्टल (pmvidyalaxmi.co.in) पर आवेदन करें, जो 25 फ़रवरी 2025 से चल रहा है। सभी बैंक एक ही आसान आवेदन का इस्तेमाल करते हैं।"
+    ],
+    "offline": []
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "ঋণ আর সুদ সহায়তার জন্য পিএম-বিদ্যালক্ষ্মী পোর্টালে (pmvidyalaxmi.co.in) আবেদন করুন, যা 25 ফেব্রুয়ারি 2025 থেকে চালু। সব ব্যাংক একটাই সহজ আবেদন ব্যবহার করে।"
+    ],
+    "offline": []
+  },
+  "documents": [
+    "Admission letter from the QHEI",
+    "Aadhaar (used to prevent duplicate applications)",
+    "Fee structure",
+    "Family income certificate (for the interest subvention)",
+    "Mark sheets"
+  ],
+  "documents_hi": [
+    "QHEI का दाख़िला पत्र",
+    "आधार (दोहरे आवेदन रोकने के लिए)",
+    "फ़ीस का ब्योरा",
+    "परिवार की आय का प्रमाणपत्र (ब्याज सहायता के लिए)",
+    "अंकतालिकाएँ"
+  ],
+  "documents_bn": [
+    "QHEI-র ভর্তির চিঠি",
+    "আধার (একই আবেদন দু’বার আটকাতে)",
+    "ফি-র বিবরণ",
+    "পরিবারের আয়ের শংসাপত্র (সুদ সহায়তার জন্য)",
+    "মার্কশিট"
+  ],
+  "status_check": [
+    "Track your loan application on the PM-Vidyalaxmi portal (pmvidyalaxmi.co.in)."
+  ],
+  "status_check_hi": [
+    "अपने लोन आवेदन की स्थिति पीएम-विद्यालक्ष्मी पोर्टल (pmvidyalaxmi.co.in) पर देखें।"
+  ],
+  "status_check_bn": [
+    "ঋণের আবেদনের অবস্থা পিএম-বিদ্যালক্ষ্মী পোর্টালে (pmvidyalaxmi.co.in) দেখুন।"
+  ],
+  "helpline": [
+    "Not listed here yet (to be confirmed)."
+  ],
+  "helpline_hi": [
+    "अभी यहाँ नहीं दिया गया (पुष्टि बाकी)।"
+  ],
+  "helpline_bn": [
+    "এখনও এখানে দেওয়া নেই (যাচাই বাকি)।"
+  ],
+  "official_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290079&reg=3&lang=1",
+  "apply_url": null,
+  "finder": {
+    "age_min": null,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "student"
+    ],
+    "residence": "any",
+    "states": [
+      "all"
+    ]
+  },
+  "finder_note": "Only for merit admission to a listed institution; the 3% interest help needs family income up to ₹8 lakh.",
+  "finder_note_hi": "सिर्फ़ चुने हुए संस्थान में मेरिट से दाख़िले पर; 3% ब्याज सहायता के लिए परिवार की आय ₹8 लाख तक हो।",
+  "finder_note_bn": "শুধু তালিকাভুক্ত প্রতিষ্ঠানে মেধার ভিত্তিতে ভর্তি হলে; 3% সুদ সহায়তার জন্য পরিবারের আয় ₹8 লাখ পর্যন্ত হতে হবে।",
+  "related_calculators": [],
+  "related_schemes": [
+    "national-scholarship-portal",
+    "pm-yasasvi-post-matric-scholarships"
+  ],
+  "faqs": [
+    {
+      "q": "Do I need collateral or a guarantor?",
+      "a": "No. PM-Vidyalaxmi loans need no collateral and no guarantor for students admitted to listed institutions."
+    },
+    {
+      "q": "Who gets the interest subvention?",
+      "a": "Students whose family income is up to ₹8 lakh a year get 3% interest subvention during the moratorium on loans up to ₹10 lakh, if they get no other Government scholarship or interest subvention."
+    },
+    {
+      "q": "Which colleges are covered?",
+      "a": "Quality Higher Education Institutions listed on the portal, chosen using NIRF rankings and updated every year."
+    },
+    {
+      "q": "Where do I apply?",
+      "a": "On the PM-Vidyalaxmi portal (pmvidyalaxmi.co.in), which sends your application to banks."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "क्या गिरवी या गारंटर चाहिए?",
+      "a": "नहीं। चुने हुए संस्थानों में दाख़िल छात्रों को पीएम-विद्यालक्ष्मी लोन बिना गिरवी और बिना गारंटर मिलता है।"
+    },
+    {
+      "q": "ब्याज सहायता किसे मिलती है?",
+      "a": "जिन छात्रों के परिवार की सालाना आय ₹8 लाख तक है, उन्हें ₹10 लाख तक के लोन पर मोरेटोरियम अवधि में 3% ब्याज सहायता मिलती है, अगर वे सरकार की कोई दूसरी छात्रवृत्ति या ब्याज सहायता नहीं ले रहे।"
+    },
+    {
+      "q": "कौन-से कॉलेज शामिल हैं?",
+      "a": "पोर्टल पर दिए गुणवत्तापूर्ण उच्च शिक्षा संस्थान, जो NIRF रैंकिंग से चुने जाते हैं और सूची हर साल नई होती है।"
+    },
+    {
+      "q": "आवेदन कहाँ करें?",
+      "a": "पीएम-विद्यालक्ष्मी पोर्टल (pmvidyalaxmi.co.in) पर, जो आपका आवेदन बैंकों तक भेजता है।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "বন্ধক বা জামিনদার লাগবে কি?",
+      "a": "না। তালিকাভুক্ত প্রতিষ্ঠানে ভর্তি ছাত্রছাত্রীরা বন্ধক আর জামিনদার ছাড়াই পিএম-বিদ্যালক্ষ্মী ঋণ পায়।"
+    },
+    {
+      "q": "সুদ সহায়তা কারা পায়?",
+      "a": "যাদের পরিবারের বার্ষিক আয় ₹8 লাখ পর্যন্ত, তারা ₹10 লাখ পর্যন্ত ঋণে মোরাটোরিয়ামের সময়ে 3% সুদ সহায়তা পায়, যদি সরকারের অন্য কোনো বৃত্তি বা সুদ সহায়তা না পায়।"
+    },
+    {
+      "q": "কোন কলেজগুলো আছে?",
+      "a": "পোর্টালে তালিকাভুক্ত মানসম্পন্ন উচ্চশিক্ষা প্রতিষ্ঠান, যেগুলো NIRF র‍্যাঙ্কিং দেখে বাছা হয় আর তালিকা প্রতি বছর নতুন হয়।"
+    },
+    {
+      "q": "কোথায় আবেদন করব?",
+      "a": "পিএম-বিদ্যালক্ষ্মী পোর্টালে (pmvidyalaxmi.co.in), যা আপনার আবেদন ব্যাংকে পাঠায়।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2071131&reg=3&lang=1",
+      "title": "PIB (6 Nov 2024): Cabinet approves PM-Vidyalaxmi",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290079&reg=3&lang=1",
+      "title": "PIB (27 Jul 2026): PM-Vidyalaxmi portal for higher education loans",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "Confirmed (PIB Nov 2024, Jul 2026): collateral/guarantor-free; 75% guarantee up to Rs 7.5 lakh; 3% subvention on up to Rs 10 lakh for income up to Rs 8 lakh; 1 lakh students/year; QHEI selection rule; outlay Rs 3,600 crore (2024-25 to 2030-31); portal live since 25 Feb 2025; Digital Rupee wallet; academic-performance condition; all scheduled banks/RRBs/cooperative banks eligible (64 onboarded); 1,12,817 loans, Rs 15,634.78 crore sanctioned to 21 Jul 2026. Students with family income up to Rs 4.5 lakh in technical/professional courses can get full interest subvention under PM-USP CSIS (separate scheme). NOT CONFIRMED: 'no cap on loan amount'; EBLR + 0.5% interest cap; 15-year repayment; ~1,425 institutions (2026) — removed. pmvidyalaxmi.co.in is the official portal named by PIB but could not be opened this run (not on allowed list). Site conversion: official_url is the PIB release of 27 Jul 2026 (opened) because pmvidyalaxmi.co.in is not on the validator allowlist and could not be opened; apply_url is null. The portal address is named in the text only, because PIB names it as the official portal. Helpline: none confirmed. finder.age_min left null: the verified file had 16, but no age condition is among the confirmed eligibility facts."
+}

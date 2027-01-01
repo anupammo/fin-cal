@@ -1,0 +1,230 @@
+{
+  "slug": "pm-awas-yojana-urban-2",
+  "level": "central",
+  "state": null,
+  "name_en": "Pradhan Mantri Awas Yojana – Urban 2.0 (PMAY-U 2.0)",
+  "name_hi": "प्रधानमंत्री आवास योजना – शहरी 2.0 (PMAY-U 2.0)",
+  "name_bn": "প্রধানমন্ত্রী আবাস যোজনা – শহুরে 2.0 (PMAY-U 2.0)",
+  "ministry": "Government of India, Ministry of Housing and Urban Affairs",
+  "ministry_hi": "भारत सरकार, आवास और शहरी कार्य मंत्रालय",
+  "ministry_bn": "ভারত সরকার, আবাসন ও নগর বিষয়ক মন্ত্রক",
+  "category": "housing",
+  "audience": [
+    "families"
+  ],
+  "summary": "PMAY-U 2.0: help for urban families with income up to ₹9 lakh and no pucca house to build, buy or rent a home, incl. a home-loan interest subsidy.",
+  "summary_hi": "PMAY-U 2.0: ₹9 लाख तक सालाना आमदनी वाले, बिना पक्के घर के शहरी परिवारों को घर बनाने, ख़रीदने या किराये पर लेने में मदद, होम लोन ब्याज सब्सिडी भी।",
+  "summary_bn": "PMAY-U 2.0: বছরে ₹9 লাখ পর্যন্ত আয়ের, পাকা বাড়ি নেই এমন শহুরে পরিবারকে বাড়ি বানাতে, কিনতে বা ভাড়া নিতে সাহায্য, হোম লোনে সুদ ভর্তুকিও।",
+  "benefits": [
+    "Beneficiary-Led Construction (BLC) and Affordable Housing in Partnership (AHP), for EWS families: Government assistance of ₹2.5 lakh per house, shared by the Centre and the State. Centre ₹2.25 lakh + State at least ₹0.25 lakh in the North-Eastern States, Himachal Pradesh, Uttarakhand, Jammu and Kashmir, Puducherry and Delhi; Centre ₹2.5 lakh in the other Union Territories; Centre ₹1.5 lakh + State at least ₹1 lakh in the other States. States may add more.",
+    "AHP: Redeemable Housing Vouchers for EWS families buying a home in whitelisted private projects.",
+    "Interest Subsidy Scheme (ISS), for EWS, LIG and MIG families: a 4% interest subsidy on the first ₹8 lakh of a home loan of up to ₹25 lakh, for a house worth up to ₹35 lakh and a loan tenure of up to 12 years. The maximum subsidy is ₹1.80 lakh, released in 5 yearly instalments.",
+    "Affordable Rental Housing (ARH) for working women, industrial workers, urban migrants, homeless and destitute people, students and other eligible people."
+  ],
+  "benefits_hi": [
+    "लाभार्थी द्वारा ख़ुद निर्माण (BLC) और साझेदारी में किफ़ायती आवास (AHP), EWS परिवारों के लिए: हर घर पर ₹2.5 लाख की सरकारी मदद, जो केंद्र और राज्य मिलकर देते हैं। पूर्वोत्तर राज्य, हिमाचल प्रदेश, उत्तराखंड, जम्मू-कश्मीर, पुडुचेरी और दिल्ली में केंद्र ₹2.25 लाख + राज्य कम से कम ₹0.25 लाख; बाक़ी केंद्र शासित प्रदेशों में केंद्र ₹2.5 लाख; बाक़ी राज्यों में केंद्र ₹1.5 लाख + राज्य कम से कम ₹1 लाख। राज्य इससे ज़्यादा भी दे सकते हैं।",
+    "AHP: चुनी हुई (व्हाइटलिस्टेड) निजी परियोजनाओं में घर ख़रीदने वाले EWS परिवारों के लिए रिडीम होने वाले हाउसिंग वाउचर।",
+    "ब्याज सब्सिडी योजना (ISS), EWS, LIG और MIG परिवारों के लिए: ₹25 लाख तक के होम लोन की पहली ₹8 लाख रक़म पर 4% ब्याज सब्सिडी, ₹35 लाख तक क़ीमत वाले घर और 12 साल तक की लोन अवधि के लिए। ज़्यादा से ज़्यादा सब्सिडी ₹1.80 लाख, जो 5 सालाना किस्तों में मिलती है।",
+    "किफ़ायती किराये के मकान (ARH): कामकाजी महिलाओं, औद्योगिक मज़दूरों, शहर आए प्रवासियों, बेघर और बेसहारा लोगों, छात्रों और दूसरे पात्र लोगों के लिए।"
+  ],
+  "benefits_bn": [
+    "উপভোক্তার নিজের নির্মাণ (BLC) আর অংশীদারিতে সাশ্রয়ী আবাস (AHP), EWS পরিবারের জন্য: প্রতিটি বাড়িতে ₹2.5 লাখ সরকারি সাহায্য, কেন্দ্র ও রাজ্য মিলে দেয়। উত্তর-পূর্বের রাজ্য, হিমাচলপ্রদেশ, উত্তরাখণ্ড, জম্মু-কাশ্মীর, পুদুচেরি ও দিল্লিতে কেন্দ্র ₹2.25 লাখ + রাজ্য অন্তত ₹0.25 লাখ; অন্য কেন্দ্রশাসিত অঞ্চলে কেন্দ্র ₹2.5 লাখ; অন্য রাজ্যে কেন্দ্র ₹1.5 লাখ + রাজ্য অন্তত ₹1 লাখ। রাজ্য আরও বেশি দিতে পারে।",
+    "AHP: তালিকাভুক্ত (হোয়াইটলিস্টেড) বেসরকারি প্রকল্পে বাড়ি কেনা EWS পরিবারের জন্য ভাঙানো যায় এমন হাউজিং ভাউচার।",
+    "সুদ ভর্তুকি প্রকল্প (ISS), EWS, LIG ও MIG পরিবারের জন্য: ₹25 লাখ পর্যন্ত হোম লোনের প্রথম ₹8 লাখে 4% সুদ ভর্তুকি, ₹35 লাখ পর্যন্ত দামের বাড়ি আর 12 বছর পর্যন্ত লোনের মেয়াদের জন্য। সর্বোচ্চ ভর্তুকি ₹1.80 লাখ, 5টি বার্ষিক কিস্তিতে দেওয়া হয়।",
+    "সাশ্রয়ী ভাড়ার বাড়ি (ARH): কর্মরত মহিলা, শিল্প শ্রমিক, শহরে আসা পরিযায়ী, গৃহহীন ও নিরাশ্রয় মানুষ, ছাত্রছাত্রী আর অন্য যোগ্য মানুষদের জন্য।"
+  ],
+  "eligibility": [
+    "EWS: annual household income up to ₹3 lakh. LIG: ₹3 lakh to ₹6 lakh. MIG: ₹6 lakh to ₹9 lakh.",
+    "The family must not own a pucca house anywhere in the country.",
+    "BLC and AHP are for EWS families; ISS is for EWS, LIG and MIG families.",
+    "It covers statutory towns (Census 2011), towns notified later, and notified planning or development areas."
+  ],
+  "eligibility_hi": [
+    "EWS: परिवार की सालाना आमदनी ₹3 लाख तक। LIG: ₹3 लाख से ₹6 लाख। MIG: ₹6 लाख से ₹9 लाख।",
+    "परिवार के पास देश में कहीं भी पक्का घर नहीं होना चाहिए।",
+    "BLC और AHP सिर्फ़ EWS परिवारों के लिए हैं; ISS, EWS, LIG और MIG तीनों के लिए।",
+    "यह जनगणना 2011 के वैधानिक शहरों, बाद में अधिसूचित शहरों और अधिसूचित योजना या विकास क्षेत्रों में लागू है।"
+  ],
+  "eligibility_bn": [
+    "EWS: পরিবারের বছরের আয় ₹3 লাখ পর্যন্ত। LIG: ₹3 লাখ থেকে ₹6 লাখ। MIG: ₹6 লাখ থেকে ₹9 লাখ।",
+    "পরিবারের দেশের কোথাও পাকা বাড়ি থাকা চলবে না।",
+    "BLC আর AHP শুধু EWS পরিবারের জন্য; ISS, EWS, LIG ও MIG তিনটির জন্যই।",
+    "এটি 2011 জনগণনার বিধিবদ্ধ শহর, পরে বিজ্ঞাপিত শহর আর বিজ্ঞাপিত পরিকল্পনা বা উন্নয়ন এলাকায় প্রযোজ্য।"
+  ],
+  "exclusions": [
+    "Families that already own a pucca house anywhere in India.",
+    "Households with an annual income above ₹9 lakh."
+  ],
+  "exclusions_hi": [
+    "जिन परिवारों के पास भारत में कहीं भी पहले से पक्का घर है।",
+    "जिन परिवारों की सालाना आमदनी ₹9 लाख से ज़्यादा है।"
+  ],
+  "exclusions_bn": [
+    "যে পরিবারের ভারতের কোথাও আগে থেকেই পাকা বাড়ি আছে।",
+    "যে পরিবারের বছরের আয় ₹9 লাখের বেশি।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Apply on the PMAY-U 2.0 portal (pmay-urban.gov.in, the portal named on the official PMAY MIS site).",
+      "For the interest subsidy (ISS), apply through your bank or housing finance company."
+    ],
+    "offline": [
+      "Apply through your Urban Local Body (municipality)."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "PMAY-U 2.0 पोर्टल पर आवेदन करें (pmay-urban.gov.in, जिसका नाम आधिकारिक PMAY MIS साइट पर दिया गया है)।",
+      "ब्याज सब्सिडी (ISS) के लिए अपने बैंक या हाउसिंग फ़ाइनेंस कंपनी के ज़रिए आवेदन करें।"
+    ],
+    "offline": [
+      "अपने शहरी स्थानीय निकाय (नगर पालिका / नगर निगम) के ज़रिए आवेदन करें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "PMAY-U 2.0 পোর্টালে আবেদন করুন (pmay-urban.gov.in, যার নাম সরকারি PMAY MIS সাইটে দেওয়া আছে)।",
+      "সুদ ভর্তুকির (ISS) জন্য আপনার ব্যাংক বা হাউজিং ফিনান্স কোম্পানির মাধ্যমে আবেদন করুন।"
+    ],
+    "offline": [
+      "আপনার পুর সংস্থার (পুরসভা / পুরনিগম) মাধ্যমে আবেদন করুন।"
+    ]
+  },
+  "documents": [
+    "Aadhaar of family members",
+    "Income certificate or self-declaration",
+    "Bank account details",
+    "Land documents (for BLC)"
+  ],
+  "documents_hi": [
+    "परिवार के सदस्यों का आधार",
+    "आय प्रमाण पत्र या स्व-घोषणा",
+    "बैंक खाते की जानकारी",
+    "ज़मीन के काग़ज़ (BLC के लिए)"
+  ],
+  "documents_bn": [
+    "পরিবারের সদস্যদের আধার",
+    "আয়ের শংসাপত্র বা স্ব-ঘোষণা",
+    "ব্যাংক অ্যাকাউন্টের তথ্য",
+    "জমির কাগজপত্র (BLC-র জন্য)"
+  ],
+  "status_check": [
+    "Track your application on the PMAY-U 2.0 portal or ask at your Urban Local Body."
+  ],
+  "status_check_hi": [
+    "PMAY-U 2.0 पोर्टल पर आवेदन देखें या अपने शहरी स्थानीय निकाय में पूछें।"
+  ],
+  "status_check_bn": [
+    "PMAY-U 2.0 পোর্টালে আবেদনের অবস্থা দেখুন বা আপনার পুর সংস্থায় জিজ্ঞেস করুন।"
+  ],
+  "helpline": [
+    "Your Urban Local Body (municipality).",
+    "Grievances by email: grievance-pmay@gov.in (as shown on pmaymis.gov.in).",
+    "A helpline number is not listed here yet (to be confirmed)."
+  ],
+  "helpline_hi": [
+    "आपका शहरी स्थानीय निकाय (नगर पालिका / नगर निगम)।",
+    "शिकायत ईमेल से: grievance-pmay@gov.in (जैसा pmaymis.gov.in पर दिया है)।",
+    "हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है (पुष्टि बाक़ी)।"
+  ],
+  "helpline_bn": [
+    "আপনার পুর সংস্থা (পুরসভা / পুরনিগম)।",
+    "অভিযোগ ইমেলে: grievance-pmay@gov.in (যেমন pmaymis.gov.in-এ দেওয়া আছে)।",
+    "হেল্পলাইন নম্বর এখনও এখানে দেওয়া নেই (যাচাই বাকি)।"
+  ],
+  "official_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2043927&reg=3&lang=1",
+  "apply_url": null,
+  "finder": {
+    "age_min": null,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "urban",
+    "states": [
+      "all"
+    ],
+    "income_max": 900000
+  },
+  "finder_note": "Only if your family does not own a pucca house anywhere in India.",
+  "finder_note_hi": "तभी, जब परिवार के पास भारत में कहीं भी पक्का घर न हो।",
+  "finder_note_bn": "শুধু তখনই, যদি পরিবারের ভারতের কোথাও পাকা বাড়ি না থাকে।",
+  "related_calculators": [
+    "home-loan-emi-calculator"
+  ],
+  "related_schemes": [
+    "pm-awas-yojana-gramin",
+    "pm-surya-ghar-muft-bijli-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "Who can get PMAY-U 2.0?",
+      "a": "Urban EWS, LIG and MIG families with annual income up to ₹9 lakh who do not own a pucca house anywhere in the country."
+    },
+    {
+      "q": "How much interest subsidy is there?",
+      "a": "4% on the first ₹8 lakh of a home loan of up to ₹25 lakh, for a house worth up to ₹35 lakh; at most ₹1.80 lakh, paid in 5 yearly instalments."
+    },
+    {
+      "q": "How much help is given to build a house?",
+      "a": "Under BLC and AHP, Government assistance of ₹2.5 lakh per house for EWS families, shared by the Centre and the State."
+    },
+    {
+      "q": "Can I apply online?",
+      "a": "Yes, on the PMAY-U 2.0 portal. For the interest subsidy, apply through your bank or housing finance company."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "PMAY-U 2.0 किसे मिल सकती है?",
+      "a": "शहर के EWS, LIG और MIG परिवार, जिनकी सालाना आमदनी ₹9 लाख तक है और जिनके पास देश में कहीं भी पक्का घर नहीं है।"
+    },
+    {
+      "q": "ब्याज सब्सिडी कितनी है?",
+      "a": "₹25 लाख तक के होम लोन की पहली ₹8 लाख रक़म पर 4%, ₹35 लाख तक के घर के लिए; ज़्यादा से ज़्यादा ₹1.80 लाख, 5 सालाना किस्तों में।"
+    },
+    {
+      "q": "घर बनाने के लिए कितनी मदद मिलती है?",
+      "a": "BLC और AHP में EWS परिवारों को हर घर पर ₹2.5 लाख की सरकारी मदद, जो केंद्र और राज्य मिलकर देते हैं।"
+    },
+    {
+      "q": "क्या ऑनलाइन आवेदन कर सकते हैं?",
+      "a": "हाँ, PMAY-U 2.0 पोर्टल पर। ब्याज सब्सिडी के लिए अपने बैंक या हाउसिंग फ़ाइनेंस कंपनी से आवेदन करें।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "PMAY-U 2.0 কারা পেতে পারেন?",
+      "a": "শহরের EWS, LIG ও MIG পরিবার, যাদের বছরের আয় ₹9 লাখ পর্যন্ত আর দেশের কোথাও পাকা বাড়ি নেই।"
+    },
+    {
+      "q": "সুদ ভর্তুকি কত?",
+      "a": "₹25 লাখ পর্যন্ত হোম লোনের প্রথম ₹8 লাখে 4%, ₹35 লাখ পর্যন্ত দামের বাড়ির জন্য; সর্বোচ্চ ₹1.80 লাখ, 5টি বার্ষিক কিস্তিতে।"
+    },
+    {
+      "q": "বাড়ি বানাতে কত সাহায্য মেলে?",
+      "a": "BLC আর AHP-তে EWS পরিবার প্রতিটি বাড়িতে ₹2.5 লাখ সরকারি সাহায্য পায়, কেন্দ্র ও রাজ্য মিলে দেয়।"
+    },
+    {
+      "q": "অনলাইনে আবেদন করা যায়?",
+      "a": "হ্যাঁ, PMAY-U 2.0 পোর্টালে। সুদ ভর্তুকির জন্য আপনার ব্যাংক বা হাউজিং ফিনান্স কোম্পানির মাধ্যমে আবেদন করুন।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2043927&reg=3&lang=1",
+      "title": "PIB (9 Aug 2024): Cabinet approves PMAY-Urban 2.0",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://pmaymis.gov.in/",
+      "title": "PMAY(U) MIS portal (MoHUA/NIC) — references pmay-urban.gov.in",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "All benefit and eligibility figures from the Cabinet release (PIB 9 Aug 2024), which now also resolves the Centre/State split. NOT CONFIRMED (removed): helpline 1800-11-6163; the 20-year prior-benefit exclusion; the 'loans sanctioned on or after 1 Sep 2024' ISS condition; caste certificate; CSC route; age 18. pmay-urban.gov.in and mohua.gov.in were not reachable from this session — apply_url is the portal named on pmaymis.gov.in but was NOT opened; check before publishing. Old CLSS terms (PMAY-U 1.0) have ended — do not mix. SITE CONVERSION (group B, 2027-01-01): apply_url set to null: pmay-urban.gov.in is named on pmaymis.gov.in but was not opened; the portal is still mentioned in how_to_apply text. Exclusion \"income above Rs 9 lakh\" restates the verified eligibility ceiling. Finder: income_max 900000, residence urban, age left open (age 18 not confirmed).",
+  "calculator_is_own": false
+}

@@ -1,0 +1,240 @@
+{
+  "slug": "pm-awas-yojana-gramin",
+  "level": "central",
+  "state": null,
+  "name_en": "Pradhan Mantri Awas Yojana – Gramin (PMAY-G)",
+  "name_hi": "प्रधानमंत्री आवास योजना – ग्रामीण (PMAY-G)",
+  "name_bn": "প্রধানমন্ত্রী আবাস যোজনা – গ্রামীণ (PMAY-G)",
+  "ministry": "Government of India, Ministry of Rural Development",
+  "ministry_hi": "भारत सरकार, ग्रामीण विकास मंत्रालय",
+  "ministry_bn": "ভারত সরকার, গ্রামোন্নয়ন মন্ত্রক",
+  "category": "housing",
+  "audience": [
+    "families"
+  ],
+  "summary": "PMAY-G: ₹1.20 lakh (₹1.30 lakh in hilly and North-Eastern States) for poor rural families in kutcha houses to build a pucca house.",
+  "summary_hi": "PMAY-G: कच्चे घर में रहने वाले गरीब ग्रामीण परिवारों को पक्का घर बनाने के लिए ₹1.20 लाख (पहाड़ी और पूर्वोत्तर राज्यों में ₹1.30 लाख)।",
+  "summary_bn": "PMAY-G: কাঁচা বাড়িতে থাকা গরিব গ্রামীণ পরিবারকে পাকা বাড়ি বানাতে ₹1.20 লাখ (পাহাড়ি ও উত্তর-পূর্বের রাজ্যে ₹1.30 লাখ)।",
+  "benefits": [
+    "₹1.20 lakh per house in plain areas.",
+    "₹1.30 lakh per house in North-Eastern States and hilly States, including the Union Territories of Jammu and Kashmir and Ladakh.",
+    "Wages for 90/95 days of unskilled labour, through convergence with the rural employment guarantee scheme.",
+    "₹12,000 for building a toilet, through Swachh Bharat Mission (Gramin), the rural employment scheme or another dedicated source.",
+    "The scheme has been continued for 2024-25 to 2028-29 (till March 2029) to build 2 crore more houses."
+  ],
+  "benefits_hi": [
+    "मैदानी इलाक़ों में हर घर के लिए ₹1.20 लाख।",
+    "पूर्वोत्तर राज्यों और पहाड़ी राज्यों में, जम्मू-कश्मीर और लद्दाख केंद्र शासित प्रदेश समेत, हर घर के लिए ₹1.30 लाख।",
+    "ग्रामीण रोज़गार गारंटी योजना के साथ जोड़कर 90/95 दिन की अकुशल मज़दूरी।",
+    "शौचालय बनाने के लिए ₹12,000, स्वच्छ भारत मिशन (ग्रामीण), ग्रामीण रोज़गार योजना या किसी और तय स्रोत से।",
+    "योजना 2024-25 से 2028-29 (मार्च 2029 तक) के लिए आगे बढ़ाई गई है, ताकि 2 करोड़ और घर बनें।"
+  ],
+  "benefits_bn": [
+    "সমতল এলাকায় প্রতিটি বাড়ির জন্য ₹1.20 লাখ।",
+    "উত্তর-পূর্বের রাজ্য ও পাহাড়ি রাজ্যে, জম্মু-কাশ্মীর ও লাদাখ কেন্দ্রশাসিত অঞ্চল সহ, প্রতিটি বাড়ির জন্য ₹1.30 লাখ।",
+    "গ্রামীণ কর্মসংস্থান গ্যারান্টি প্রকল্পের সঙ্গে যুক্ত করে 90/95 দিনের অদক্ষ শ্রমের মজুরি।",
+    "শৌচাগার বানাতে ₹12,000, স্বচ্ছ ভারত মিশন (গ্রামীণ), গ্রামীণ কর্মসংস্থান প্রকল্প বা অন্য নির্দিষ্ট উৎস থেকে।",
+    "প্রকল্পটি 2024-25 থেকে 2028-29 (মার্চ 2029 পর্যন্ত) চালু রাখা হয়েছে, আরও 2 কোটি বাড়ি বানানোর জন্য।"
+  ],
+  "eligibility": [
+    "Rural households living in kutcha houses with up to 2 rooms.",
+    "Your household must be in the verified Permanent Wait List (based on SECC-2011) or the Awaas+ list. The Awaas+ 2024 survey was launched on 17 September 2024.",
+    "The list is verified by the Gram Sabha."
+  ],
+  "eligibility_hi": [
+    "कच्चे घर (2 कमरे तक) में रहने वाले ग्रामीण परिवार।",
+    "आपका परिवार जाँची गई स्थायी प्रतीक्षा सूची (SECC-2011 पर आधारित) या Awaas+ सूची में होना चाहिए। Awaas+ 2024 सर्वे 17 सितंबर 2024 को शुरू हुआ।",
+    "इस सूची की जाँच ग्राम सभा करती है।"
+  ],
+  "eligibility_bn": [
+    "কাঁচা বাড়িতে (2টি ঘর পর্যন্ত) থাকা গ্রামীণ পরিবার।",
+    "আপনার পরিবারকে যাচাই করা স্থায়ী অপেক্ষা তালিকায় (SECC-2011 ভিত্তিক) বা Awaas+ তালিকায় থাকতে হবে। Awaas+ 2024 সমীক্ষা শুরু হয়েছে 17 সেপ্টেম্বর 2024।",
+    "এই তালিকা যাচাই করে গ্রামসভা।"
+  ],
+  "exclusions": [
+    "Households living in a house with a pucca roof and/or pucca walls, or with more than 2 rooms.",
+    "Owning a motorised three- or four-wheeler.",
+    "Owning mechanised three- or four-wheeler farm equipment.",
+    "A Kisan Credit Card with a credit limit of ₹50,000 or more.",
+    "Any household member who is a Government employee.",
+    "Households with a non-farm enterprise registered with the Government.",
+    "Any family member earning more than ₹15,000 a month.",
+    "Paying income tax or professional tax.",
+    "Owning 2.5 acres or more of irrigated land, or 5 acres or more of unirrigated land."
+  ],
+  "exclusions_hi": [
+    "पक्की छत और/या पक्की दीवारों वाले घर में, या 2 से ज़्यादा कमरों वाले घर में रहने वाले परिवार।",
+    "मोटर वाला तिपहिया या चारपहिया वाहन हो।",
+    "मशीन से चलने वाला तिपहिया या चारपहिया खेती का उपकरण हो।",
+    "₹50,000 या उससे ज़्यादा लिमिट वाला किसान क्रेडिट कार्ड हो।",
+    "परिवार का कोई सदस्य सरकारी कर्मचारी हो।",
+    "परिवार का सरकार में रजिस्टर्ड ग़ैर-खेती वाला कारोबार हो।",
+    "परिवार का कोई सदस्य महीने में ₹15,000 से ज़्यादा कमाता हो।",
+    "इनकम टैक्स या प्रोफ़ेशनल टैक्स भरते हों।",
+    "2.5 एकड़ या उससे ज़्यादा सिंचित ज़मीन, या 5 एकड़ या उससे ज़्यादा असिंचित ज़मीन हो।"
+  ],
+  "exclusions_bn": [
+    "পাকা ছাদ আর/অথবা পাকা দেওয়ালের বাড়িতে, বা 2টির বেশি ঘরের বাড়িতে থাকা পরিবার।",
+    "মোটরচালিত তিন চাকা বা চার চাকার গাড়ি থাকলে।",
+    "যন্ত্রচালিত তিন চাকা বা চার চাকার কৃষি সরঞ্জাম থাকলে।",
+    "₹50,000 বা তার বেশি সীমার কিষাণ ক্রেডিট কার্ড থাকলে।",
+    "পরিবারের কেউ সরকারি কর্মচারী হলে।",
+    "পরিবারের সরকারের কাছে নথিভুক্ত অ-কৃষি ব্যবসা থাকলে।",
+    "পরিবারের কেউ মাসে ₹15,000-এর বেশি আয় করলে।",
+    "আয়কর বা বৃত্তি কর (প্রফেশনাল ট্যাক্স) দিলে।",
+    "2.5 একর বা তার বেশি সেচের জমি, বা 5 একর বা তার বেশি সেচহীন জমি থাকলে।"
+  ],
+  "how_to_apply": {
+    "online": [],
+    "offline": [
+      "Families are identified from the SECC-2011 Permanent Wait List and through the Awaas+ 2024 survey, which is done with a mobile app.",
+      "During the survey, contact your Gram Panchayat or Block office.",
+      "The list is verified by the Gram Sabha. If your household is left out, there is an appeal process."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [],
+    "offline": [
+      "परिवारों की पहचान SECC-2011 की स्थायी प्रतीक्षा सूची से और Awaas+ 2024 सर्वे से होती है, जो मोबाइल ऐप से किया जाता है।",
+      "सर्वे के दौरान अपनी ग्राम पंचायत या ब्लॉक ऑफ़िस से संपर्क करें।",
+      "सूची की जाँच ग्राम सभा करती है। अगर आपका परिवार छूट जाए, तो अपील करने की व्यवस्था है।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [],
+    "offline": [
+      "পরিবার চিহ্নিত হয় SECC-2011-এর স্থায়ী অপেক্ষা তালিকা থেকে আর Awaas+ 2024 সমীক্ষা থেকে, যা মোবাইল অ্যাপে করা হয়।",
+      "সমীক্ষার সময় আপনার গ্রাম পঞ্চায়েত বা ব্লক অফিসে যোগাযোগ করুন।",
+      "তালিকা যাচাই করে গ্রামসভা। আপনার পরিবার বাদ পড়লে আপিল করার ব্যবস্থা আছে।"
+    ]
+  },
+  "documents": [
+    "Aadhaar card",
+    "Bank account details",
+    "Job card under the rural employment scheme (for the wage support)"
+  ],
+  "documents_hi": [
+    "आधार कार्ड",
+    "बैंक खाते की जानकारी",
+    "ग्रामीण रोज़गार योजना का जॉब कार्ड (मज़दूरी वाली मदद के लिए)"
+  ],
+  "documents_bn": [
+    "আধার কার্ড",
+    "ব্যাংক অ্যাকাউন্টের তথ্য",
+    "গ্রামীণ কর্মসংস্থান প্রকল্পের জব কার্ড (মজুরির সহায়তার জন্য)"
+  ],
+  "status_check": [
+    "Ask at your Gram Panchayat or Block office."
+  ],
+  "status_check_hi": [
+    "अपनी ग्राम पंचायत या ब्लॉक ऑफ़िस में पूछें।"
+  ],
+  "status_check_bn": [
+    "আপনার গ্রাম পঞ্চায়েত বা ব্লক অফিসে জিজ্ঞেস করুন।"
+  ],
+  "helpline": [
+    "Your Gram Panchayat or Block office.",
+    "A helpline number is not listed here yet (to be confirmed)."
+  ],
+  "helpline_hi": [
+    "आपकी ग्राम पंचायत या ब्लॉक ऑफ़िस।",
+    "हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है (पुष्टि बाक़ी)।"
+  ],
+  "helpline_bn": [
+    "আপনার গ্রাম পঞ্চায়েত বা ব্লক অফিস।",
+    "হেল্পলাইন নম্বর এখনও এখানে দেওয়া নেই (যাচাই বাকি)।"
+  ],
+  "official_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2101871&reg=3&lang=1",
+  "apply_url": null,
+  "finder": {
+    "age_min": null,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "rural",
+    "states": [
+      "all"
+    ],
+    "not_for_taxpayers": true
+  },
+  "finder_note": "For families in kutcha houses (up to 2 rooms); no member may earn over ₹15,000 a month.",
+  "finder_note_hi": "कच्चे घर (2 कमरे तक) वाले परिवारों के लिए; कोई सदस्य महीने में ₹15,000 से ज़्यादा न कमाता हो।",
+  "finder_note_bn": "কাঁচা বাড়ির (2টি ঘর পর্যন্ত) পরিবারের জন্য; কেউ মাসে ₹15,000-এর বেশি আয় করলে চলবে না।",
+  "related_calculators": [],
+  "related_schemes": [
+    "pm-awas-yojana-urban-2",
+    "vb-g-ram-g-rural-employment-guarantee",
+    "pm-ujjwala-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "How much money is given to build a house?",
+      "a": "₹1.20 lakh in plain areas and ₹1.30 lakh in North-Eastern and hilly States, including Jammu and Kashmir and Ladakh."
+    },
+    {
+      "q": "Who is left out?",
+      "a": "Households with a pucca house or more than 2 rooms, or that meet any of the 10 automatic exclusion criteria, for example a member earning over ₹15,000 a month, paying income or professional tax, a Government employee in the family, a Kisan Credit Card limit of ₹50,000 or more, or owning 2.5 acres of irrigated or 5 acres of unirrigated land."
+    },
+    {
+      "q": "How are families chosen?",
+      "a": "From the SECC-2011 Permanent Wait List and the Awaas+ survey, verified by the Gram Sabha."
+    },
+    {
+      "q": "Till when does the scheme run?",
+      "a": "The Cabinet continued it for 2024-25 to 2028-29 (till March 2029) for 2 crore more houses."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "घर बनाने के लिए कितना पैसा मिलता है?",
+      "a": "मैदानी इलाक़ों में ₹1.20 लाख और पूर्वोत्तर व पहाड़ी राज्यों में, जम्मू-कश्मीर और लद्दाख समेत, ₹1.30 लाख।"
+    },
+    {
+      "q": "किसे यह मदद नहीं मिलती?",
+      "a": "जिन परिवारों के पास पक्का घर है या 2 से ज़्यादा कमरे हैं, या जिन पर अपने-आप बाहर करने वाली 10 शर्तों में से कोई लागू होती है, जैसे कोई सदस्य महीने में ₹15,000 से ज़्यादा कमाता हो, इनकम टैक्स या प्रोफ़ेशनल टैक्स भरता हो, परिवार में सरकारी कर्मचारी हो, ₹50,000 या ज़्यादा लिमिट का किसान क्रेडिट कार्ड हो, या 2.5 एकड़ सिंचित या 5 एकड़ असिंचित ज़मीन हो।"
+    },
+    {
+      "q": "परिवार कैसे चुने जाते हैं?",
+      "a": "SECC-2011 की स्थायी प्रतीक्षा सूची और Awaas+ सर्वे से, जिसकी जाँच ग्राम सभा करती है।"
+    },
+    {
+      "q": "योजना कब तक चलेगी?",
+      "a": "केंद्रीय मंत्रिमंडल ने इसे 2024-25 से 2028-29 (मार्च 2029 तक) 2 करोड़ और घरों के लिए आगे बढ़ाया है।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "বাড়ি বানাতে কত টাকা দেওয়া হয়?",
+      "a": "সমতল এলাকায় ₹1.20 লাখ, আর উত্তর-পূর্ব ও পাহাড়ি রাজ্যে, জম্মু-কাশ্মীর ও লাদাখ সহ, ₹1.30 লাখ।"
+    },
+    {
+      "q": "কারা এই সাহায্য পান না?",
+      "a": "যে পরিবারের পাকা বাড়ি বা 2টির বেশি ঘর আছে, বা নিজে থেকে বাদ পড়ার 10টি শর্তের কোনোটি খাটে, যেমন কেউ মাসে ₹15,000-এর বেশি আয় করেন, আয়কর বা বৃত্তি কর দেন, পরিবারে সরকারি কর্মচারী আছেন, ₹50,000 বা বেশি সীমার কিষাণ ক্রেডিট কার্ড আছে, বা 2.5 একর সেচের অথবা 5 একর সেচহীন জমি আছে।"
+    },
+    {
+      "q": "পরিবার কীভাবে বাছা হয়?",
+      "a": "SECC-2011-এর স্থায়ী অপেক্ষা তালিকা আর Awaas+ সমীক্ষা থেকে, যা গ্রামসভা যাচাই করে।"
+    },
+    {
+      "q": "প্রকল্প কত দিন চলবে?",
+      "a": "কেন্দ্রীয় মন্ত্রিসভা এটি 2024-25 থেকে 2028-29 (মার্চ 2029 পর্যন্ত) আরও 2 কোটি বাড়ির জন্য চালু রেখেছে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2080091&reg=3&lang=1",
+      "title": "PIB (3 Dec 2024): Automatic exclusion criteria for PMAY-G beneficiaries",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2101871&reg=3&lang=1",
+      "title": "PIB (11 Feb 2025): Funds for construction of houses under PMAY-G",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "RESOLVED exclusion list: PIB 3 Dec 2024 gives the revised 10 automatic exclusion criteria (Cabinet 9 Aug 2024): two-wheeler, fishing boat, landline and refrigerator criteria deleted; income limit raised from Rs 10,000 to Rs 15,000 a month. Unit assistance, convergence (90/95 days, Rs 12,000 toilet) and continuation to Mar 2029 from PIB 11 Feb 2025. NOT CONFIRMED: helpline 1800-11-6446 (removed); self-survey by applicants on the app; AwaasSoft status check. pmayg.nic.in not reachable (CONNECT 502) — official_url moved to PIB; apply_url kept as pmayg.nic.in but NOT opened; check before publishing. SITE CONVERSION (group B, 2027-01-01): apply_url set to null: pmayg.nic.in was not opened and families are identified through the survey, not by an online form. Finder age left open (no age rule in the verified eligibility); income_max not set because the Rs 15,000 limit is per member per month, shown in finder_note instead; not_for_taxpayers true (income-tax payers excluded)."
+}
