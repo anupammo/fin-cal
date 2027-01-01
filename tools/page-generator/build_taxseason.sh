@@ -14,6 +14,7 @@ NG_DATE=2026-12-22 python3 p_sgbred.py en && NG_DATE=2026-12-31 python3 p_sgbred
 NG_DATE=2026-12-25 python3 p_wishes.py && NG_DATE=2026-12-25 python3 p_editorial.py && NG_DATE=2026-12-25 python3 wire_wishes.py >/dev/null
 NG_DATE=2026-12-26 python3 p_bankhub.py
 NG_DATE=2026-12-31 python3 build.py p_xirr_hi p_xirr_bn >/dev/null
+python3 desc_overrides.py >/dev/null  # first pass, so the hub cards below read the same descriptions
 NG_DATE=2026-12-22 python3 p_hubs.py
 python3 inject_links.py >/dev/null && python3 inject_links_2.py >/dev/null
 python3 ../apply-theme.py >/dev/null && python3 fix_logo.py >/dev/null
@@ -41,7 +42,7 @@ python3 xirr_hibn.py
 python3 interest_hibn.py >/dev/null
 python3 tax_apply.py
 python3 dedupe_pipeline.py
-python3 desc_overrides.py  # plain factual descriptions for older English pages; feeds og_images
+python3 desc_overrides.py  # plain factual descriptions for older en/hi/bn pages; feeds og_images
 python3 og_images.py  # share images res/og/<lang>/<slug>.jpg + og/twitter tags; after every step that rewrites <head>
 python3 network_strip.py  # home-page "More from Nivesguru" product cards
 python3 plain_body_copy.py  # last: older steps still emit lead fs-6 body copy
