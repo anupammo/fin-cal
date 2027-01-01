@@ -37,7 +37,9 @@ break-even and advance-tax tables). `tax_blocks.py` renders the blocks; `base.pa
 regenerating a page keeps them current. Run `tax_apply.py` again after any regeneration or pipeline run,
 then `node scripts/migrate-page.mjs` on the pages it lists, and fix the lines it reports as still quoting
 an old value (FAQs and their JSON-LD, form labels, worked examples outside the blocks).
-`budget_2027_draft.py` is the unpublished "Budget 2027: what changed" page; its header lists the Budget-day steps.
+`budget_2027_draft.py` is the unpublished "Budget 2027: what changed" page (English, Hindi, Bengali; drafts in
+`drafts/`). On Budget day, after entering the announced values, `./budget_day.sh --verify` publishes and wires all three
+(`budget_wire.py`, a no-op pipeline step until then). Checklist: `docs/BUDGET-DAY.md`; steps in the draft's header.
 
 ### Hindi and Bengali pages
 
