@@ -44,5 +44,6 @@ python3 tax_apply.py
 python3 dedupe_pipeline.py
 python3 desc_overrides.py  # plain factual descriptions for older en/hi/bn pages; feeds og_images
 python3 og_images.py  # share images res/og/<lang>/<slug>.jpg + og/twitter tags; after every step that rewrites <head>
+python3 twitter_basic.py  # minimal twitter tags for 404, offline and redirect stubs
 python3 network_strip.py  # home-page "More from Nivesguru" product cards
 python3 plain_body_copy.py  # last: older steps still emit lead fs-6 body copy
