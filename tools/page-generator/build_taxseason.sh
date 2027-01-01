@@ -42,6 +42,7 @@ python3 xirr_hibn.py
 python3 interest_hibn.py >/dev/null
 python3 tax_apply.py
 python3 budget_wire.py  # Budget 2027 article cards, sitemap and url-map; does nothing until budget_day.sh has published it
+python3 taxseason_links.py  # Jan–Mar "invest by 31 March 2027" links on the tax-saving pages; removes itself after that date
 python3 dedupe_pipeline.py
 python3 desc_overrides.py  # plain factual descriptions for older en/hi/bn pages; feeds og_images
 python3 og_images.py  # share images res/og/<lang>/<slug>.jpg + og/twitter tags; after every step that rewrites <head>
