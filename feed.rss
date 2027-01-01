@@ -6,7 +6,7 @@
 		<link><![CDATA[https://nivesguru.in]]></link>
 		<description>Nivesguru is a online calculation tool for investments absolutely free of cost. A initiative for Indian to motivate on investments for their finance related</description>
 		<language>en</language>
-		<pubDate>Fri, 25 Dec 2026 15:00:00 +0530</pubDate>
+		<pubDate>Fri, 01 Jan 2027 10:00:00 +0530</pubDate>
 		<generator>MySitemapGenerator (www.mysitemapgenerator.com)</generator>
 
 		<item>
@@ -16,6 +16,16 @@
 			<author>Anupam Mondal</author>
 			<category>Calculators</category>
 			<description>Work out your Section 80D deduction for FY 2026-27: health insurance for self, family and parents, the ₹5,000 check-up, senior citizen limits and the tax saved in the old regime.</description>
+			<pubDate>Fri, 01 Jan 2027 10:00:00 +0530</pubDate>
+		</item>
+
+		<item>
+			<guid isPermaLink="true">https://nivesguru.in/elss-calculator</guid>
+			<title>ELSS calculator: SIP or lump sum, 80C tax saved and the 3-year lock-in</title>
+			<link>https://nivesguru.in/elss-calculator</link>
+			<author>Anupam Mondal</author>
+			<category>Calculators</category>
+			<description>Estimated value at an assumed return, the 80C deduction and tax saved in the old regime, when each SIP instalment unlocks, and LTCG tax on redemption. English, Hindi and Bengali.</description>
 			<pubDate>Fri, 01 Jan 2027 10:00:00 +0530</pubDate>
 		</item>
 
