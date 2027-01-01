@@ -472,3 +472,6 @@
 /bn/bank-savings-interest-calculator
 /fd-calculator
 /sukanya-samriddhi-
+/health-insurance-80d-calculator
+/hi/health-insurance-80d-calculator
+/bn/health-insurance-80d-calculator

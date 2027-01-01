@@ -22,7 +22,8 @@ SLUG = {
     'td': 'post-office-time-deposit-td-calculator', 'scss': 'senior-citizens-savings-scheme-scss-calculator',
     'fd': 'fixed-deposit-fd-calculator', 'pmj': 'pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator',
     'epf': 'epf-calculator', 'hra': 'hra-calculator', 'rent': 'rent-receipt-generator', 'adv': 'advance-tax-calculator',
-    'sal': 'salary-calculator', 'hub': 'tax-calculators',
+    'sal': 'salary-calculator', 'hub': 'tax-calculators', 'd80': 'health-insurance-80d-calculator',
+    'elss': 'elss-calculator',
 }
 # Link labels. The SIP pages are the only ones that explain ELSS SIPs and 80C, hence "(ELSS)" there.
 LAB = {
@@ -31,19 +32,19 @@ LAB = {
            'npe': 'NPS vs PPF vs EPF', 'ssy': 'Sukanya Samriddhi (SSY)', 'nsc': 'NSC calculator',
            'td': 'Post Office 5-year TD', 'scss': 'SCSS (60+)', 'fd': 'Tax-saver FD', 'pmj': 'PMJJBY life cover',
            'epf': 'EPF / VPF', 'hra': 'HRA exemption', 'rent': 'Rent receipt generator', 'adv': 'Advance tax',
-           'sal': 'In-hand salary', 'hub': 'All tax calculators'},
+           'sal': 'In-hand salary', 'hub': 'All tax calculators', 'd80': '80D health insurance', 'elss': 'ELSS calculator'},
     'hi': {'80c': '80C टैक्स बचत प्लानर', 'reg': 'पुरानी बनाम नई कर व्यवस्था', 'itc': 'इनकम टैक्स कैलकुलेटर',
            'ppf': 'PPF कैलकुलेटर', 'sip': 'SIP कैलकुलेटर (ELSS)', 'ssip': 'स्टेप-अप SIP', 'nps': 'NPS – 80CCD(1B)',
            'npe': 'NPS बनाम PPF बनाम EPF', 'ssy': 'सुकन्या समृद्धि (SSY)', 'nsc': 'NSC कैलकुलेटर',
            'td': 'पोस्ट ऑफ़िस 5 साल का TD', 'scss': 'SCSS (60+)', 'fd': 'टैक्स-सेवर FD', 'pmj': 'PMJJBY जीवन बीमा',
            'epf': 'EPF / VPF', 'hra': 'HRA छूट', 'rent': 'किराया रसीद जनरेटर', 'adv': 'एडवांस टैक्स',
-           'sal': 'इन-हैंड सैलरी', 'hub': 'सभी टैक्स कैलकुलेटर'},
+           'sal': 'इन-हैंड सैलरी', 'hub': 'सभी टैक्स कैलकुलेटर', 'd80': '80D हेल्थ इंश्योरेंस', 'elss': 'ELSS कैलकुलेटर'},
     'bn': {'80c': '80C কর সাশ্রয় প্ল্যানার', 'reg': 'পুরনো বনাম নতুন কর ব্যবস্থা', 'itc': 'আয়কর ক্যালকুলেটর',
            'ppf': 'PPF ক্যালকুলেটর', 'sip': 'SIP ক্যালকুলেটর (ELSS)', 'ssip': 'স্টেপ-আপ SIP', 'nps': 'NPS – 80CCD(1B)',
            'npe': 'NPS বনাম PPF বনাম EPF', 'ssy': 'সুকন্যা সমৃদ্ধি (SSY)', 'nsc': 'NSC ক্যালকুলেটর',
            'td': 'পোস্ট অফিস 5 বছরের TD', 'scss': 'SCSS (60+)', 'fd': 'ট্যাক্স-সেভার FD', 'pmj': 'PMJJBY জীবন বিমা',
            'epf': 'EPF / VPF', 'hra': 'HRA ছাড়', 'rent': 'ভাড়ার রসিদ জেনারেটর', 'adv': 'অ্যাডভান্স ট্যাক্স',
-           'sal': 'ইন-হ্যান্ড স্যালারি', 'hub': 'সব কর ক্যালকুলেটর'},
+           'sal': 'ইন-হ্যান্ড স্যালারি', 'hub': 'সব কর ক্যালকুলেটর', 'd80': '80D স্বাস্থ্য বিমা', 'elss': 'ELSS ক্যালকুলেটর'},
 }
 TEXT = {
     'en': ('Saving tax for FY 2026-27? Invest by 31 March 2027',
@@ -61,9 +62,9 @@ TEXT = {
 }
 # Page -> links, most relevant first. The 80C planner and the regime comparison come first everywhere else.
 PICK = {
-    '80c': ['reg', 'itc', 'ppf', 'nps', 'sip', 'hub'],
-    'reg': ['80c', 'itc', 'hra', 'nps', 'adv', 'hub'],
-    'itc': ['80c', 'reg', 'hra', 'nps', 'adv', 'hub'],
+    '80c': ['reg', 'itc', 'd80', 'ppf', 'nps', 'sip', 'hub'],
+    'reg': ['80c', 'itc', 'd80', 'hra', 'nps', 'adv', 'hub'],
+    'itc': ['80c', 'reg', 'd80', 'hra', 'nps', 'adv', 'hub'],
     'ppf': ['80c', 'reg', 'nsc', 'ssy', 'nps', 'itc'],
     'sip': ['80c', 'reg', 'ppf', 'nps', 'itc'],
     'ssip': ['80c', 'reg', 'sip', 'ppf', 'nps'],
@@ -74,12 +75,13 @@ PICK = {
     'td': ['80c', 'reg', 'nsc', 'ppf', 'scss'],
     'scss': ['80c', 'reg', 'td', 'nsc', 'itc'],
     'fd': ['80c', 'reg', 'td', 'nsc', 'itc'],
-    'pmj': ['80c', 'reg', 'itc', 'nps', 'ppf'],
+    'pmj': ['80c', 'reg', 'd80', 'itc', 'nps', 'ppf'],
     'epf': ['80c', 'reg', 'ppf', 'nps', 'npe'],
     'hra': ['80c', 'reg', 'itc', 'rent', 'sal'],
     'adv': ['80c', 'reg', 'itc', 'hub'],
     'sal': ['80c', 'reg', 'itc', 'hra', 'nps'],
     'hub': ['80c', 'reg', 'ppf', 'nps', 'nsc', 'sip'],
+    'd80': ['80c', 'reg', 'itc', 'elss', 'pmj', 'nps', 'hub'],
 }
 PREFIX = {'en': '', 'hi': 'hi/', 'bn': 'bn/'}
 OPEN, CLOSE = '<!-- taxseason-links -->', '<!-- /taxseason-links -->'

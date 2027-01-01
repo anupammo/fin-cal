@@ -7,6 +7,7 @@ NG_DATE=2026-12-22 python3 p_compare.py
 NG_DATE=2026-12-22 python3 build.py p_tax_bn
 NG_DATE=2026-12-31 python3 build.py p_80c_bn
 NG_DATE=2026-12-22 python3 p_batch7.py en && NG_DATE=2026-12-31 python3 p_batch7.py hi bn
+NG_DATE=2027-01-01 python3 p_80d.py
 NG_DATE=2026-12-22 python3 p_bankfd.py
 NG_DATE=2026-12-22 python3 p_bankrd.py
 NG_DATE=2026-12-22 python3 p_banksb.py
@@ -32,6 +33,7 @@ python3 inject_links_11.py
 python3 inject_links_12.py
 python3 inject_links_13.py
 python3 inject_links_9.py
+python3 inject_links_80d.py  # Section 80D calculator in menus, footer and related lines
 python3 seo_snippets.py
 python3 retire_banks.py
 python3 loan_deep.py >/dev/null

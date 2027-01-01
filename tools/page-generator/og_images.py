@@ -88,7 +88,7 @@ def category(slug):
         return 'retirement'
     if 'loan' in s or s.startswith('emi-'):
         return 'loan'
-    if any(k in s for k in ('tax', 'tds', 'gst', 'vat', 'rent-receipt', '80c', 'budget')):
+    if any(k in s for k in ('tax', 'tds', 'gst', 'vat', 'rent-receipt', '80c', '80d', 'budget')):
         return 'tax'
     if any(k in s for k in ('salary', 'da-calc', 'gratuity', 'leave-encash', 'hra')):
         return 'salary'

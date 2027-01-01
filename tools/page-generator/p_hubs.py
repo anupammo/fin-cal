@@ -25,7 +25,7 @@ HUBS = [
      ('Income tax, regime choice, advance tax, HRA, 80C, rent receipts, TDS, capital gains and GST for FY 2026-27.',
       'FY 2026-27 के लिए इनकम टैक्स, व्यवस्था का चुनाव, एडवांस टैक्स, HRA, 80C, किराया रसीद, TDS, कैपिटल गेन और GST।',
       'FY 2026-27-এর জন্য আয়কর, ব্যবস্থা বাছাই, অগ্রিম কর, HRA, 80C, ভাড়ার রসিদ, TDS, মূলধনী লাভ আর GST।'),
-     ['income-tax-calculator', 'old-vs-new-tax-regime-calculator', 'advance-tax-calculator', 'hra-calculator', '80c-tax-saving-calculator',
+     ['income-tax-calculator', 'old-vs-new-tax-regime-calculator', 'advance-tax-calculator', 'hra-calculator', '80c-tax-saving-calculator', 'health-insurance-80d-calculator',
       'rent-receipt-generator', 'tds-calculator', 'capital-gain-tax-calculator', 'gst-calculator', 'salary-calculator']),
     ('loan-emi-calculators', ('Loan & EMI Calculators', 'लोन और EMI कैलकुलेटर', 'ঋণ আর EMI ক্যালকুলেটর'),
      ('EMI, total interest and prepayment savings for home, car and personal loans.',
