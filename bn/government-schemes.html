@@ -747,13 +747,14 @@
     var idx = JSON.parse(document.getElementById('ng-sch-index').textContent);
     var txt = JSON.parse(document.getElementById('ng-sch-txt').textContent);
     var q = document.getElementById('schQ'), out = document.getElementById('schCount'), none = document.getElementById('schNone');
-    var state = { c: '', a: '' };
+    var state = { c: '', a: '', l: '' };
     function norm(s) { return (s || '').toLowerCase().normalize('NFC'); }
     function run() {
         var words = norm(q.value).split(/\s+/).filter(Boolean), shown = 0;
         idx.forEach(function (e) {
             var hay = norm([e.n, e.en, e.d, txt.cat[e.c] || '', e.c].concat(e.a.map(function (a) { return txt.aud[a] || a; })).join(' '));
             var ok = (!state.c || e.c === state.c) && (!state.a || e.a.indexOf(state.a) >= 0 || e.a.indexOf('all') >= 0)
+                && (!state.l || e.l === state.l)
                 && words.every(function (w) { return hay.indexOf(w) >= 0; });
             var el = document.querySelector('[data-s="' + e.s + '"]');
             if (el) el.hidden = !ok;
