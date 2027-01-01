@@ -113,7 +113,7 @@ faqs = [
 
 PAGE = dict(
     slug='gst-calculator',
-    title='GST Calculator 2026: New GST 2.0 Rates (5%, 18%, 40%) | Nivesguru',
+    title='GST Calculator 2027: New GST 2.0 Rates (5%, 18%, 40%) | Nivesguru',
     description='Free GST calculator with new GST 2.0 rates (5%, 18%, 40%, 3%). Add or remove GST, get CGST, SGST & IGST split instantly. Formula, examples and rate list.',
     app_name='GST Calculator (GST 2.0)',
     h1='GST Calculator – Add or Remove GST (New 2026 Rates)',

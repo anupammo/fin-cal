@@ -205,19 +205,19 @@ def faqs(prod, lang):
 
 
 META = {
-    'fd': (('Bank FD Calculator 2026: SBI, HDFC, ICICI, Axis & 7 More Banks | Nivesguru', 'बैंक FD कैलकुलेटर 2026: SBI, HDFC, ICICI, एक्सिस और 7 और बैंक | Nivesguru', 'ব্যাংক FD ক্যালকুলেটর 2026: SBI, HDFC, ICICI, অ্যাক্সিস আর আরও 7টা ব্যাংক | Nivesguru'),
+    'fd': (('Bank FD Calculator 2027: SBI, HDFC, ICICI, Axis & 7 More Banks | Nivesguru', 'बैंक FD कैलकुलेटर 2027: SBI, HDFC, ICICI, एक्सिस और 7 और बैंक | Nivesguru', 'ব্যাংক FD ক্যালকুলেটর 2027: SBI, HDFC, ICICI, অ্যাক্সিস আর আরও 7টা ব্যাংক | Nivesguru'),
            ('FD maturity calculator for SBI, HDFC, ICICI, Axis, Kotak, PNB, Bank of Baroda, Bank of India, Canara, Union and IDBI Bank: pick a bank, enter its rate, see maturity, payout and TDS.',
             'SBI, HDFC, ICICI, एक्सिस, कोटक, PNB, बैंक ऑफ़ बड़ौदा, बैंक ऑफ़ इंडिया, केनरा, यूनियन और IDBI बैंक का FD कैलकुलेटर: बैंक चुनें, दर डालें, मैच्योरिटी, ब्याज और TDS देखें।',
             'SBI, HDFC, ICICI, অ্যাক্সিস, কোটাক, PNB, ব্যাংক অফ বরোদা, ব্যাংক অফ ইন্ডিয়া, কানাড়া, ইউনিয়ন আর IDBI ব্যাংকের FD ক্যালকুলেটর: ব্যাংক বাছুন, হার বসান, ম্যাচিউরিটি, সুদ আর TDS দেখুন।'),
            ('Bank FD Calculator', 'बैंक FD कैलकुलेटर', 'ব্যাংক FD ক্যালকুলেটর'),
            ('Pick from 11 banks · quarterly compounding · senior citizen +0.50% · TDS check', '11 बैंकों में से चुनें · तिमाही चक्रवृद्धि · वरिष्ठ नागरिक +0.50% · TDS जाँच', '11টা ব্যাংক থেকে বাছুন · ত্রৈমাসিক চক্রবৃদ্ধি · প্রবীণ নাগরিক +0.50% · TDS যাচাই')),
-    'rd': (('Bank RD Calculator 2026: SBI, HDFC, ICICI, Axis & 7 More Banks | Nivesguru', 'बैंक RD कैलकुलेटर 2026: SBI, HDFC, ICICI, एक्सिस और 7 और बैंक | Nivesguru', 'ব্যাংক RD ক্যালকুলেটর 2026: SBI, HDFC, ICICI, অ্যাক্সিস আর আরও 7টা ব্যাংক | Nivesguru'),
+    'rd': (('Bank RD Calculator 2027: SBI, HDFC, ICICI, Axis & 7 More Banks | Nivesguru', 'बैंक RD कैलकुलेटर 2027: SBI, HDFC, ICICI, एक्सिस और 7 और बैंक | Nivesguru', 'ব্যাংক RD ক্যালকুলেটর 2027: SBI, HDFC, ICICI, অ্যাক্সিস আর আরও 7টা ব্যাংক | Nivesguru'),
            ('Recurring deposit calculator for 11 banks including SBI, HDFC, ICICI, Axis, Kotak, PNB, Bank of Baroda, Canara and Union Bank: monthly instalment to maturity, with senior-citizen rate and TDS.',
             'SBI, HDFC, ICICI, एक्सिस, कोटक, PNB, बैंक ऑफ़ बड़ौदा, केनरा और यूनियन बैंक समेत 11 बैंकों का RD कैलकुलेटर: मासिक किस्त से मैच्योरिटी, वरिष्ठ नागरिक दर और TDS के साथ।',
             'SBI, HDFC, ICICI, অ্যাক্সিস, কোটাক, PNB, ব্যাংক অফ বরোদা, কানাড়া আর ইউনিয়ন ব্যাংক সহ 11টা ব্যাংকের RD ক্যালকুলেটর: মাসিক কিস্তি থেকে ম্যাচিউরিটি, প্রবীণ হার আর TDS সহ।'),
            ('Bank RD Calculator', 'बैंक RD कैलकुलेटर', 'ব্যাংক RD ক্যালকুলেটর'),
            ('Pick from 11 banks · monthly instalments · quarterly compounding · TDS check', '11 बैंकों में से चुनें · मासिक किस्त · तिमाही चक्रवृद्धि · TDS जाँच', '11টা ব্যাংক থেকে বাছুন · মাসিক কিস্তি · ত্রৈমাসিক চক্রবৃদ্ধি · TDS যাচাই')),
-    'sb': (('Savings Account Interest Calculator 2026: SBI, HDFC, ICICI & 8 More Banks | Nivesguru', 'बचत खाता ब्याज कैलकुलेटर 2026: SBI, HDFC, ICICI और 8 और बैंक | Nivesguru', 'সেভিংস অ্যাকাউন্ট সুদ ক্যালকুলেটর 2026: SBI, HDFC, ICICI আর আরও 8টা ব্যাংক | Nivesguru'),
+    'sb': (('Savings Account Interest Calculator 2027: SBI, HDFC, ICICI & 8 More Banks | Nivesguru', 'बचत खाता ब्याज कैलकुलेटर 2027: SBI, HDFC, ICICI और 8 और बैंक | Nivesguru', 'সেভিংস অ্যাকাউন্ট সুদ ক্যালকুলেটর 2027: SBI, HDFC, ICICI আর আরও 8টা ব্যাংক | Nivesguru'),
            ('Savings account interest calculator for 11 banks: yearly and quarterly interest on your balance, how much more an FD would earn, and the 80TTA/80TTB tax-free limit.',
             '11 बैंकों का बचत खाता ब्याज कैलकुलेटर: बैलेंस पर सालाना और तिमाही ब्याज, FD में कितना ज़्यादा मिलता, और 80TTA/80TTB की टैक्स-फ़्री सीमा।',
             '11টা ব্যাংকের সেভিংস অ্যাকাউন্ট সুদ ক্যালকুলেটর: ব্যালান্সে বছরে আর ত্রৈমাসিকে সুদ, FD-তে কত বেশি পেতেন, আর 80TTA/80TTB-র করমুক্ত সীমা।'),

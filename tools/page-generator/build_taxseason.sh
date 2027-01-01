@@ -49,6 +49,9 @@ python3 budget_wire.py  # Budget 2027 article cards, sitemap and url-map; does n
 python3 taxseason_links.py  # Jan–Mar "invest by 31 March 2027" links on the tax-saving pages; removes itself after that date
 python3 dedupe_pipeline.py
 python3 desc_overrides.py  # plain factual descriptions for older en/hi/bn pages; feeds og_images
+python3 title_year.py  # page-title year (Calculator 2027) on hand-maintained pages, same in en/hi/bn
+python3 hreflang_sync.py >/dev/null  # en/hi/bn language links: complete, reciprocal, canonical targets; before og_images (og:locale:alternate)
+python3 ../fix-lang-menu.py >/dev/null  # again, so the phone language menu follows the synced links
 python3 og_images.py  # share images res/og/<lang>/<slug>.jpg + og/twitter tags; after every step that rewrites <head>
 python3 twitter_basic.py  # minimal twitter tags for 404, offline and redirect stubs
 python3 network_strip.py  # home-page "More from Nivesguru" product cards

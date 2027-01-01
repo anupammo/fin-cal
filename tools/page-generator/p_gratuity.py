@@ -81,7 +81,7 @@ faqs = [
 
 PAGE = dict(
     slug='gratuity-calculator',
-    title='Gratuity Calculator 2026: Formula & Labour Code Rules | Nivesguru',
+    title='Gratuity Calculator 2027: Formula & Labour Code Rules | Nivesguru',
     description='Calculate gratuity with the 15/26 formula. Covers new Labour Code rules (1-year gratuity for fixed-term staff, 50% wage rule) and the ₹20 lakh tax-free limit.',
     app_name='Gratuity Calculator',
     h1='Gratuity Calculator – How Much Gratuity Will You Get?',

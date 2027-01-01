@@ -39,9 +39,15 @@ function extract(srcPath) {
   const canonicalHref = attr(/rel="canonical" href="([^"]*)"/);
   const robots = attr(/<meta name="robots" content="([^"]*)"/);
 
-  // hreflang list, preserving order; ignore x-default (layout emits it)
-  const translations = [...head.matchAll(/hreflang="([a-z-]+)"/g)]
-    .map(m => m[1]).filter(l => l !== "x-default");
+  // hreflang list, preserving order; ignore x-default (layout emits it). Commented-out tags do not count.
+  const liveHead = head.replace(/<!--[\s\S]*?-->/g, "");
+  const altTags = [...liveHead.matchAll(/<link\b[^>]*\bhreflang="([a-z-]+)"[^>]*>/g)]
+    .map(m => ({ lang: m[1], href: (m[0].match(/\bhref="([^"]*)"/) || [])[1] }));
+  const translations = altTags.map(a => a.lang).filter(l => l !== "x-default");
+  // The layout builds hreflang URLs from this page's slug. Where a translation lives at another slug (hi/bn MIS
+  // pages -> /post-office-monthly-income-scheme-calculator) or the URL is a home page, keep the exact links.
+  const layoutHref = l => SITE + (l === "en" || l === "x-default" ? "/" : `/${l}/`) + slug;
+  const alternates = altTags.some(a => a.href !== layoutHref(a.lang)) ? altTags : null;
 
   // page style blocks, plus the shared wish-page stylesheet link (kept in head order, before theme.css)
   const styles = [...head.matchAll(/<style[^>]*>[\s\S]*?<\/style>|<link rel="stylesheet" href="\/assets\/css\/wish\.css[^"]*">/g)].map(m => m[0]);
@@ -62,6 +68,7 @@ function extract(srcPath) {
   if (bodyAttrs) fm.bodyAttrs = bodyAttrs;
   if (canonicalHref && canonicalHref !== SITE + pageUrl) fm.canonical = canonicalHref.replace(SITE, "");
   if (!translations.length) delete fm.translations;
+  if (alternates) fm.alternates = alternates;
   if (robots && /noindex/.test(robots)) fm.robots = robots;
 
   if (styles.length) {

@@ -115,7 +115,7 @@ faqs = [
 
 PAGE = dict(
     slug='home-loan-emi-calculator',
-    title='Home Loan EMI Calculator with Prepayment 2026 | Nivesguru',
+    title='Home Loan EMI Calculator with Prepayment 2027 | Nivesguru',
     description='Calculate your home loan EMI, total interest and repayment schedule. See how monthly or one-time prepayments cut your tenure and save lakhs in interest.',
     app_name='Home Loan EMI Calculator with Prepayment',
     h1='Home Loan EMI Calculator with Prepayment',

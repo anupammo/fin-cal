@@ -89,7 +89,7 @@ faqs = [
 
 PAGE = dict(
     slug='post-office-rd-calculator',
-    title='Post Office RD Calculator 2026 (6.7%): Maturity Amount | Nivesguru',
+    title='Post Office RD Calculator 2027 (6.7%): Maturity Amount | Nivesguru',
     description='Post Office RD calculator at 6.7% for Oct–Dec 2026. Find maturity value and interest for any monthly deposit, with India Post’s quarterly compounding method.',
     app_name='Post Office RD Calculator',
     h1='Post Office RD Calculator (Recurring Deposit)',

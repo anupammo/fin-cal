@@ -19,10 +19,10 @@ PROD_D = {
 }
 SNIP = {
     'post-office-monthly-income-scheme-calculator': (
-        'Post Office MIS Calculator 2026: Monthly Income Scheme Payout',
+        'Post Office MIS Calculator 2027: Monthly Income Scheme Payout',
         'Free POMIS calculator: enter your deposit to see the monthly income you get, total interest and maturity. Single account up to ₹9 lakh, joint up to ₹15 lakh.'),
     'senior-citizens-savings-scheme-scss-calculator': (
-        'SCSS Calculator 2026: Senior Citizen Savings Scheme Interest',
+        'SCSS Calculator 2027: Senior Citizen Savings Scheme Interest',
         'Senior Citizen Savings Scheme calculator: quarterly and monthly interest, total interest and maturity on deposits up to ₹30 lakh, at the Post Office or a bank.'),
     'scss-interest-rate-calculator': (
         'SCSS Interest Rate Calculator: Senior Citizen Savings Scheme',
@@ -34,45 +34,45 @@ SNIP = {
         'Bank Balance Check Number: Missed Call for SBI, Canara, PNB & More',
         'Missed-call and SMS balance check numbers for SBI, Canara Bank, PNB, Bank of Baroda, Bank of India, Indian Bank and more. Tap to call; no internet needed.'),
     'rd-calculator': (
-        'RD Calculator: Recurring Deposit Maturity & Interest (Any Bank)',
+        'RD Calculator 2027: Recurring Deposit Maturity & Interest (Any Bank)',
         'Recurring deposit calculator: enter the monthly instalment, rate and tenure to see the maturity amount and interest with quarterly compounding, for any bank.' + NS),
     'fixed-deposit-fd-calculator': (
-        'FD Calculator: Fixed Deposit Maturity & Interest (Any Bank)',
+        'FD Calculator 2027: Fixed Deposit Maturity & Interest (Any Bank)',
         'FD calculator: enter deposit, rate and tenure to see the maturity value and interest with quarterly compounding, the senior-citizen rate and TDS, for any bank.'),
     'sb-calculator': (
         'Savings Account Interest Calculator (Any Bank, Monthly & Yearly)',
         'Savings account interest calculator: interest per month, quarter and year on your balance at any bank\'s rate, and what an FD would pay instead.' + NS),
     'apy-calculator': (
-        'APY Calculator 2026: Atal Pension Yojana Contribution by Age',
+        'APY Calculator 2027: Atal Pension Yojana Contribution by Age',
         'Atal Pension Yojana calculator: pick your age (18–40) and pension of ₹1,000–₹5,000 a month to see your monthly contribution until 60.' + NS),
     'kvp-calculator': (
-        'KVP Calculator 2026: Kisan Vikas Patra Maturity & Doubling',
+        'KVP Calculator 2027: Kisan Vikas Patra Maturity & Doubling',
         'Kisan Vikas Patra calculator: see when your money doubles and the maturity value of any KVP deposit at the current Post Office rate.' + NS),
     'pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator': (
         'PMJJBY Calculator: ₹436 Premium & ₹2 Lakh Life Cover Explained',
         'Pradhan Mantri Jeevan Jyoti Bima Yojana calculator: yearly premium, ₹2 lakh life cover, age limits and how to join through your bank account.'),
     'post-office-time-deposit-td-calculator': (
-        'Post Office TD Calculator 2026: Time Deposit Maturity & Interest',
+        'Post Office TD Calculator 2027: Time Deposit Maturity & Interest',
         'Post Office Time Deposit calculator: maturity and interest for 1, 2, 3 and 5-year TDs, the yearly payout, and the 80C benefit on the 5-year TD.' + NS),
-    'sbi-fd-calculator': ('SBI FD Calculator 2026: Maturity, Interest & Senior Citizen Rate', None),
-    'sbi-rd-calculator': ('SBI RD Calculator 2026: Recurring Deposit Maturity & Interest', None),
-    'sbi-sb-calculator': ('SBI Savings Account Interest Calculator 2026 (Monthly & Yearly)', None),
-    'pnb-fd-calculator': ('PNB FD Calculator 2026: Punjab National Bank FD Maturity', PROD_D['fd'].format(b=BANK['pnb'])),
-    'pnb-rd-calculator': ('PNB RD Calculator 2026: Punjab National Bank Recurring Deposit', PROD_D['rd'].format(b=BANK['pnb'])),
-    'pnb-sb-calculator': ('PNB Savings Account Interest Calculator 2026 (Monthly & Yearly)', PROD_D['sb'].format(b=BANK['pnb'])),
-    'bob-fd-calculator': ('Bank of Baroda FD Calculator 2026: BOB FD Maturity & Interest', PROD_D['fd'].format(b=BANK['bob'])),
-    'bob-rd-calculator': ('Bank of Baroda RD Calculator 2026: BOB Recurring Deposit', PROD_D['rd'].format(b=BANK['bob'])),
-    'bob-sb-calculator': ('Bank of Baroda Savings Interest Calculator 2026 (BOB SB)', PROD_D['sb'].format(b=BANK['bob'])),
-    'boi-fd-calculator': ('Bank of India FD Calculator 2026: BOI FD Maturity & Interest', PROD_D['fd'].format(b=BANK['boi'])),
-    'boi-rd-calculator': ('Bank of India RD Calculator 2026: BOI Recurring Deposit', PROD_D['rd'].format(b=BANK['boi'])),
-    'boi-sb-calculator': ('Bank of India Savings Interest Calculator 2026 (BOI SB)', PROD_D['sb'].format(b=BANK['boi'])),
-    'ubi-fd-calculator': ('Union Bank FD Calculator 2026: UBI Fixed Deposit Maturity', PROD_D['fd'].format(b=BANK['ubi'])),
-    'ubi-rd-calculator': ('Union Bank RD Calculator 2026: UBI Recurring Deposit', PROD_D['rd'].format(b=BANK['ubi'])),
-    'ubi-sb-calculator': ('Union Bank Savings Interest Calculator 2026 (UBI SB)', PROD_D['sb'].format(b=BANK['ubi'])),
+    'sbi-fd-calculator': ('SBI FD Calculator 2027: Maturity, Interest & Senior Citizen Rate', None),
+    'sbi-rd-calculator': ('SBI RD Calculator 2027: Recurring Deposit Maturity & Interest', None),
+    'sbi-sb-calculator': ('SBI Savings Account Interest Calculator 2027 (Monthly & Yearly)', None),
+    'pnb-fd-calculator': ('PNB FD Calculator 2027: Punjab National Bank FD Maturity', PROD_D['fd'].format(b=BANK['pnb'])),
+    'pnb-rd-calculator': ('PNB RD Calculator 2027: Punjab National Bank Recurring Deposit', PROD_D['rd'].format(b=BANK['pnb'])),
+    'pnb-sb-calculator': ('PNB Savings Account Interest Calculator 2027 (Monthly & Yearly)', PROD_D['sb'].format(b=BANK['pnb'])),
+    'bob-fd-calculator': ('Bank of Baroda FD Calculator 2027: BOB FD Maturity & Interest', PROD_D['fd'].format(b=BANK['bob'])),
+    'bob-rd-calculator': ('Bank of Baroda RD Calculator 2027: BOB Recurring Deposit', PROD_D['rd'].format(b=BANK['bob'])),
+    'bob-sb-calculator': ('Bank of Baroda Savings Interest Calculator 2027 (BOB SB)', PROD_D['sb'].format(b=BANK['bob'])),
+    'boi-fd-calculator': ('Bank of India FD Calculator 2027: BOI FD Maturity & Interest', PROD_D['fd'].format(b=BANK['boi'])),
+    'boi-rd-calculator': ('Bank of India RD Calculator 2027: BOI Recurring Deposit', PROD_D['rd'].format(b=BANK['boi'])),
+    'boi-sb-calculator': ('Bank of India Savings Interest Calculator 2027 (BOI SB)', PROD_D['sb'].format(b=BANK['boi'])),
+    'ubi-fd-calculator': ('Union Bank FD Calculator 2027: UBI Fixed Deposit Maturity', PROD_D['fd'].format(b=BANK['ubi'])),
+    'ubi-rd-calculator': ('Union Bank RD Calculator 2027: UBI Recurring Deposit', PROD_D['rd'].format(b=BANK['ubi'])),
+    'ubi-sb-calculator': ('Union Bank Savings Interest Calculator 2027 (UBI SB)', PROD_D['sb'].format(b=BANK['ubi'])),
     'bn/compound-interest-calculator': (
         'চক্রবৃদ্ধি সুদ ও মুনাফার ক্যালকুলেটর (Compound Interest) — বাংলায় | Nivesguru', None),
     'hi/sgb-calculator': ('सॉवरेन गोल्ड बॉन्ड (बांड) कैलकुलेटर: SGB पर कुल कितना फ़ायदा? | Nivesguru', None),
-    'hi/senior-citizens-savings-scheme-scss-calculator': ('वरिष्ठ नागरिक बचत योजना (SCSS) कैलकुलेटर 2026: कितना ब्याज? | Nivesguru', None),
+    'hi/senior-citizens-savings-scheme-scss-calculator': ('वरिष्ठ नागरिक बचत योजना (SCSS) कैलकुलेटर 2027: कितना ब्याज? | Nivesguru', None),
 }
 BN_LEAD = 'চক্রবৃদ্ধি মুনাফা বা সুদ ক্যালকুলেটর:'
 CANON = {'scss-interest-rate-calculator': 'senior-citizens-savings-scheme-scss-calculator'}

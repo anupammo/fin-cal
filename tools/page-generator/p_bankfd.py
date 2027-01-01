@@ -201,7 +201,7 @@ def fd_page(key, lang):
                ('মেয়াদের আগে কি FD ভাঙা যায়?', 'হ্যাঁ, ট্যাক্স-সেভার FD ছাড়া। ব্যাংক সাধারণত যতদিন টাকা ছিল সেই হার থেকে 0.50–1% কেটে সুদ দেয়।')],
     }[lang]
     return dict(lang=lang, alternates=ALL, slug=f'{key}-fd-calculator', image=f'https://nivesguru.in/res/meta/{key}-fd-calculator.png',
-                title=L(lang, f'{n} FD Calculator 2026: Maturity, Interest & Senior Citizen Rate | Nivesguru', f'{n} FD कैलकुलेटर 2026: मैच्योरिटी, ब्याज और वरिष्ठ नागरिक दर | Nivesguru', f'{n} FD ক্যালকুলেটর 2026: ম্যাচিউরিটি, সুদ আর প্রবীণ নাগরিকের হার | Nivesguru'),
+                title=L(lang, f'{n} FD Calculator 2027: Maturity, Interest & Senior Citizen Rate | Nivesguru', f'{n} FD कैलकुलेटर 2027: मैच्योरिटी, ब्याज और वरिष्ठ नागरिक दर | Nivesguru', f'{n} FD ক্যালকুলেটর 2027: ম্যাচিউরিটি, সুদ আর প্রবীণ নাগরিকের হার | Nivesguru'),
                 description=L(lang, f'{n} fixed deposit calculator: maturity amount, interest, monthly or quarterly payout, senior-citizen rate and TDS, with quarterly compounding.',
                               f'{n} फ़िक्स्ड डिपॉज़िट कैलकुलेटर: मैच्योरिटी राशि, ब्याज, मासिक या तिमाही ब्याज, वरिष्ठ नागरिक दर और TDS, तिमाही चक्रवृद्धि के साथ।',
                               f'{n} ফিক্সড ডিপোজিট ক্যালকুলেটর: ম্যাচিউরিটির টাকা, সুদ, মাসিক বা ত্রৈমাসিক সুদ, প্রবীণ নাগরিকের হার আর TDS, ত্রৈমাসিক চক্রবৃদ্ধি সহ।'),

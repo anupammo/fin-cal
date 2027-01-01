@@ -112,7 +112,7 @@ faqs = [
 
 PAGE = dict(
     slug='epf-calculator',
-    title='EPF Calculator 2026: PF Maturity at 8.25% Interest | Nivesguru',
+    title='EPF Calculator 2027: PF Maturity at 8.25% Interest | Nivesguru',
     description='Free EPF calculator: estimate your provident fund corpus at retirement with 8.25% interest, salary hikes, employer share and EPS split. Year-wise balance.',
     app_name='EPF Calculator',
     h1='EPF Calculator – Provident Fund Corpus at Retirement',

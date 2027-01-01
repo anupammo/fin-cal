@@ -170,7 +170,7 @@ def rd_page(key, lang):
                ('মেয়াদের আগে কি RD বন্ধ করা যায়?', 'হ্যাঁ। ব্যাংক সাধারণত পূর্ণ সময়ের হার থেকে প্রায় 1% কেটে সুদ দেয়। অনেক ব্যাংক বন্ধ না করে RD-র ওপর ঋণও দেয়।')],
     }[lang]
     return dict(lang=lang, alternates=ALL, slug=f'{key}-rd-calculator', image=f'https://nivesguru.in/res/meta/{key}-rd-calculator.png',
-                title=L(lang, f'{n} RD Calculator 2026: Recurring Deposit Maturity & Interest | Nivesguru', f'{n} RD कैलकुलेटर 2026: रेकरिंग डिपॉज़िट मैच्योरिटी और ब्याज | Nivesguru', f'{n} RD ক্যালকুলেটর 2026: রেকারিং ডিপোজিটের ম্যাচিউরিটি আর সুদ | Nivesguru'),
+                title=L(lang, f'{n} RD Calculator 2027: Recurring Deposit Maturity & Interest | Nivesguru', f'{n} RD कैलकुलेटर 2027: रेकरिंग डिपॉज़िट मैच्योरिटी और ब्याज | Nivesguru', f'{n} RD ক্যালকুলেটর 2027: রেকারিং ডিপোজিটের ম্যাচিউরিটি আর সুদ | Nivesguru'),
                 description=L(lang, f'{n} recurring deposit calculator: maturity amount and interest for any monthly instalment, with quarterly compounding, the senior-citizen rate and a TDS check.',
                               f'{n} रेकरिंग डिपॉज़िट कैलकुलेटर: किसी भी मासिक किस्त पर मैच्योरिटी राशि और ब्याज, तिमाही चक्रवृद्धि, वरिष्ठ नागरिक दर और TDS जाँच के साथ।',
                               f'{n} রেকারিং ডিপোজিট ক্যালকুলেটর: যেকোনো মাসিক কিস্তিতে ম্যাচিউরিটির টাকা আর সুদ, ত্রৈমাসিক চক্রবৃদ্ধি, প্রবীণ নাগরিকের হার আর TDS যাচাই সহ।'),

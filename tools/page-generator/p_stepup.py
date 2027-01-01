@@ -87,7 +87,7 @@ faqs = [
 
 PAGE = dict(
     slug='step-up-sip-calculator',
-    title='Step-Up SIP Calculator: Top-Up SIP Returns | Nivesguru',
+    title='Step-Up SIP Calculator 2027: Top-Up SIP Returns | Nivesguru',
     description='Free step-up SIP calculator. See how increasing your SIP by 5–15% every year grows your mutual fund corpus versus a regular SIP. Year-wise table and examples.',
     app_name='Step-Up SIP Calculator',
     h1='Step-Up SIP Calculator (Top-Up SIP)',

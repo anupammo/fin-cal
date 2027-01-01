@@ -91,9 +91,9 @@ def compare_page(lang):
         NG.bind(calc);'''
     return dict(
         lang=lang, alternates=ALL, slug='nps-vs-ppf-vs-epf-calculator', image='https://nivesguru.in/res/meta/nps-vs-ppf-vs-epf-calculator.png',
-        title=L(lang, 'NPS vs PPF vs EPF Calculator 2026: Which Is Better? | Nivesguru',
-                'NPS बनाम PPF बनाम EPF कैलकुलेटर 2026: कौन बेहतर है? | Nivesguru',
-                'NPS বনাম PPF বনাম EPF ক্যালকুলেটর 2026: কোনটা ভালো? | Nivesguru'),
+        title=L(lang, 'NPS vs PPF vs EPF Calculator 2027: Which Is Better? | Nivesguru',
+                'NPS बनाम PPF बनाम EPF कैलकुलेटर 2027: कौन बेहतर है? | Nivesguru',
+                'NPS বনাম PPF বনাম EPF ক্যালকুলেটর 2027: কোনটা ভালো? | Nivesguru'),
         description=L(lang, 'Compare NPS, PPF and EPF/VPF side by side: corpus, tax-free lump sum, pension and lock-in for the same monthly investment. Updated for the December 2025 NPS exit rules.',
                       'एक ही मासिक निवेश पर NPS, PPF और EPF/VPF की तुलना: कुल फ़ंड, टैक्स-फ़्री रकम, पेंशन और लॉक-इन। दिसंबर 2025 के NPS निकासी नियमों के साथ।',
                       'একই মাসিক বিনিয়োগে NPS, PPF আর EPF/VPF-এর তুলনা: মোট তহবিল, করমুক্ত টাকা, পেনশন আর লক-ইন। ডিসেম্বর 2025-এর NPS নিয়ম অনুযায়ী।'),

@@ -144,7 +144,7 @@ def hub_page(hub, lang, names):
     if guide:
         faqs += guide_faqs(slug) if lang == 'en' else hub_guides_hibn.guide_faqs(lang, slug)
     p = dict(lang=lang, alternates=ALL, slug=slug, image=SITE + 'res/meta/' + slug + '.png',
-             title=L(lang, f'{t}: {len(listed)} Free Calculators (2026) | Nivesguru', f'{t}: {len(listed)} मुफ़्त कैलकुलेटर (2026) | Nivesguru', f'{t}: {len(listed)}টি বিনামূল্যের ক্যালকুলেটর (2026) | Nivesguru'),
+             title=L(lang, f'{t}: {len(listed)} Free Calculators (2027) | Nivesguru', f'{t}: {len(listed)} मुफ़्त कैलकुलेटर (2027) | Nivesguru', f'{t}: {len(listed)}টি বিনামূল্যের ক্যালকুলেটর (2027) | Nivesguru'),
              description=intro[ALL.index(lang)], app_name=t, h1=t, crumb=t,
              tagline=L(lang, f'{len(listed)} calculators · free · in English, Hindi and Bengali', f'{len(listed)} कैलकुलेटर · मुफ़्त · हिंदी, अंग्रेज़ी और बांग्ला में', f'{len(listed)}টি ক্যালকুলেটর · বিনামূল্যে · বাংলা, হিন্দি আর ইংরেজিতে'),
              basis=L(lang, 'Rules and rates for FY 2026-27', 'FY 2026-27 के नियम और दरें', 'FY 2026-27-এর নিয়ম আর হার'),

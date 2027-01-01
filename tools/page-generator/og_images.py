@@ -314,7 +314,7 @@ def build_spec(p):
     elif L == 'en' and slug in EN_SHORT:
         titles = [EN_SHORT[slug], h1_head, t_head]
     elif L == 'en':
-        # English SEO titles are cleaner than the older h1s: "Axis Bank FD Calculator 2026: Maturity…"
+        # English SEO titles are cleaner than the older h1s: "Axis Bank FD Calculator 2027: Maturity…"
         titles = [t_head if len(t_head) >= 12 else title_txt, h1_head]
     else:
         titles = [h1_head if len(h1_head) >= 6 else (h1 or t_head), t_head]

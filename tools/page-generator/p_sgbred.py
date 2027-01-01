@@ -174,9 +174,9 @@ def sgb_page(lang):
                ('SGB-র সুদে কি কর লাগে?', 'হ্যাঁ। বছরে 2.5% সুদ আয়ে যোগ হয় আর স্ল্যাবে কর লাগে। TDS কাটে না।')],
     }[lang]
     return dict(lang=lang, alternates=ALL, published='2026-12-22T10:00:00+05:30', slug='sgb-redemption-calculator', image='https://nivesguru.in/res/meta/sgb-redemption-calculator.png',
-                title=L(lang, 'SGB Redemption Calculator 2026: Premature Redemption Value & Tax | Nivesguru',
-                        'SGB रिडेम्पशन कैलकुलेटर 2026: जल्दी रिडीम पर कितना पैसा और टैक्स | Nivesguru',
-                        'SGB রিডেম্পশন ক্যালকুলেটর 2026: আগে রিডিমে কত টাকা আর কর | Nivesguru'),
+                title=L(lang, 'SGB Redemption Calculator 2027: Premature Redemption Value & Tax | Nivesguru',
+                        'SGB रिडेम्पशन कैलकुलेटर 2027: जल्दी रिडीम पर कितना पैसा और टैक्स | Nivesguru',
+                        'SGB রিডেম্পশন ক্যালকুলেটর 2027: আগে রিডিমে কত টাকা আর কর | Nivesguru'),
                 description=L(lang, f'SGB redemption calculator: what RBI pays at today\'s redemption price (₹{RED:,}/g on 16 Dec 2026), your gain, 2.5% interest, and the new 12.5% tax on early redemption from April 2026.',
                               f'SGB रिडेम्पशन कैलकुलेटर: RBI के रिडेम्पशन भाव (16 दिसंबर 2026 को ₹{RED:,}/ग्राम) पर कितना मिलेगा, मुनाफ़ा, 2.5% ब्याज और अप्रैल 2026 से जल्दी रिडीम पर 12.5% टैक्स।',
                               f'SGB রিডেম্পশন ক্যালকুলেটর: RBI-র রিডেম্পশন দরে (16 ডিসেম্বর 2026-এ ₹{RED:,}/গ্রাম) কত পাবেন, লাভ, 2.5% সুদ আর এপ্রিল 2026 থেকে আগে রিডিমে 12.5% কর।'),

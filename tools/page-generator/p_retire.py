@@ -98,7 +98,7 @@ faqs = [
 
 PAGE = dict(
     slug='retirement-calculator',
-    title='Retirement Calculator India 2026: Corpus & Monthly SIP | Nivesguru',
+    title='Retirement Calculator India 2027: Corpus & Monthly SIP | Nivesguru',
     description='Free retirement planning calculator for India. Find the corpus you need, adjusted for inflation, and the monthly SIP (with yearly step-up) to get there.',
     app_name='Retirement Planning Calculator',
     h1='Retirement Calculator – How Much Do You Need to Retire?',

@@ -153,7 +153,7 @@ def sb_page(key, lang):
                ('সেভিংসের সুদে কি কর লাগে?', 'হ্যাঁ। পুরনো ব্যবস্থায় 80TTA-তে ₹10,000 পর্যন্ত ছাড় (প্রবীণদের 80TTB-তে FD আর RD সহ ₹50,000)। নতুন ব্যবস্থায় পুরোটাই করযোগ্য। TDS কাটে না।')],
     }[lang]
     return dict(lang=lang, alternates=ALL, slug=f'{key}-sb-calculator', image=f'https://nivesguru.in/res/meta/{key}-sb-calculator.png',
-                title=L(lang, f'{n} Savings Account Interest Calculator 2026 | Nivesguru', f'{n} बचत खाता ब्याज कैलकुलेटर 2026 | Nivesguru', f'{n} সেভিংস অ্যাকাউন্ট সুদ ক্যালকুলেটর 2026 | Nivesguru'),
+                title=L(lang, f'{n} Savings Account Interest Calculator 2027 | Nivesguru', f'{n} बचत खाता ब्याज कैलकुलेटर 2027 | Nivesguru', f'{n} সেভিংস অ্যাকাউন্ট সুদ ক্যালকুলেটর 2027 | Nivesguru'),
                 description=L(lang, f'{n} savings account interest calculator: yearly and quarterly interest on your balance, how much more an FD would earn, and the 80TTA/80TTB tax exemption.',
                               f'{n} बचत खाता ब्याज कैलकुलेटर: बैलेंस पर सालाना और तिमाही ब्याज, FD में कितना ज़्यादा मिलता, और 80TTA/80TTB टैक्स छूट।',
                               f'{n} সেভিংস অ্যাকাউন্ট সুদ ক্যালকুলেটর: ব্যালান্সে বার্ষিক আর ত্রৈমাসিক সুদ, FD-তে কত বেশি পেতেন, আর 80TTA/80TTB করছাড়।'),

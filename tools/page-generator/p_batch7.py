@@ -178,7 +178,7 @@ def car_page(lang):
                             L(lang, '', 'कारोबारी ख़र्च में दिखा सकते हैं।', 'ব্যবসার খরচ হিসেবে দেখানো যায়।') + H.car_tax(lang) + '</p>')
         faqs = faqs + H.car_faq(lang)
     return dict(lang=lang, alternates=ALL, published=H.PUBLISHED, slug='car-loan-emi-calculator', image='https://nivesguru.in/res/meta/car-loan-emi-calculator.png',
-                title=L(lang, 'Car Loan EMI Calculator 2026: EMI, Interest & Total Cost | Nivesguru', 'कार लोन EMI कैलकुलेटर 2026: EMI, ब्याज और कुल लागत | Nivesguru', 'গাড়ির ঋণ EMI ক্যালকুলেটর 2026: EMI, সুদ আর মোট খরচ | Nivesguru'),
+                title=L(lang, 'Car Loan EMI Calculator 2027: EMI, Interest & Total Cost | Nivesguru', 'कार लोन EMI कैलकुलेटर 2027: EMI, ब्याज और कुल लागत | Nivesguru', 'গাড়ির ঋণ EMI ক্যালকুলেটর 2027: EMI, সুদ আর মোট খরচ | Nivesguru'),
                 description=L(lang, 'Car loan EMI calculator with down payment, processing fee and a year-by-year schedule. See how tenure and rate change your EMI and total interest.',
                               'डाउन पेमेंट, प्रोसेसिंग फ़ीस और साल-दर-साल हिसाब के साथ कार लोन EMI कैलकुलेटर। देखें अवधि और दर से EMI और कुल ब्याज कैसे बदलते हैं।',
                               'ডাউন পেমেন্ট, প্রসেসিং ফি আর বছর-ভিত্তিক হিসাব সহ গাড়ির ঋণের EMI ক্যালকুলেটর। মেয়াদ আর হারে EMI ও মোট সুদ কীভাবে বদলায় দেখুন।'),
@@ -271,7 +271,7 @@ def personal_page(lang):
         content = H.insert(content, lang, H.pl_block(lang))
         faqs = faqs + H.pl_faq(lang)
     return dict(lang=lang, alternates=ALL, published=H.PUBLISHED, slug='personal-loan-emi-calculator', image='https://nivesguru.in/res/meta/personal-loan-emi-calculator.png',
-                title=L(lang, 'Personal Loan EMI Calculator 2026: EMI, Interest & Fees | Nivesguru', 'पर्सनल लोन EMI कैलकुलेटर 2026: EMI, ब्याज और फ़ीस | Nivesguru', 'পার্সোনাল লোন EMI ক্যালকুলেটর 2026: EMI, সুদ আর ফি | Nivesguru'),
+                title=L(lang, 'Personal Loan EMI Calculator 2027: EMI, Interest & Fees | Nivesguru', 'पर्सनल लोन EMI कैलकुलेटर 2027: EMI, ब्याज और फ़ीस | Nivesguru', 'পার্সোনাল লোন EMI ক্যালকুলেটর 2027: EMI, সুদ আর ফি | Nivesguru'),
                 description=L(lang, 'Personal loan EMI calculator with processing fee and GST, total cost and a year-by-year schedule. Compare tenures and rates before you borrow.',
                               'प्रोसेसिंग फ़ीस और GST, कुल लागत और साल-दर-साल हिसाब के साथ पर्सनल लोन EMI कैलकुलेटर। उधार लेने से पहले अवधि और दरों की तुलना करें।',
                               'প্রসেসিং ফি আর GST, মোট খরচ আর বছর-ভিত্তিক হিসাব সহ পার্সোনাল লোন EMI ক্যালকুলেটর। ধার নেওয়ার আগে মেয়াদ আর হার তুলনা করুন।'),
@@ -407,7 +407,7 @@ def da_page(lang):
         content = H.insert(content, lang, H.da_block(lang))
         faqs = faqs + H.da_faq(lang)
     return dict(lang=lang, alternates=ALL, published=H.PUBLISHED, slug='da-calculator', image='https://nivesguru.in/res/meta/da-calculator.png',
-                title=L(lang, f'DA Calculator 2026: {DA_NOW}% DA, Arrears & 8th Pay Commission Salary | Nivesguru', f'DA कैलकुलेटर 2026: {DA_NOW}% DA, एरियर और 8वें वेतन आयोग की सैलरी | Nivesguru', f'DA ক্যালকুলেটর 2026: {DA_NOW}% DA, এরিয়ার আর অষ্টম বেতন কমিশনের বেতন | Nivesguru'),
+                title=L(lang, f'DA Calculator 2027: {DA_NOW}% DA, Arrears & 8th Pay Commission Salary | Nivesguru', f'DA कैलकुलेटर 2027: {DA_NOW}% DA, एरियर और 8वें वेतन आयोग की सैलरी | Nivesguru', f'DA ক্যালকুলেটর 2027: {DA_NOW}% DA, এরিয়ার আর অষ্টম বেতন কমিশনের বেতন | Nivesguru'),
                 description=L(lang, f'Calculate dearness allowance at {DA_NOW}% (from July 2026), the monthly increase and arrears, HRA, and an 8th Pay Commission salary estimate for any fitment factor.',
                               f'{DA_NOW}% (जुलाई 2026 से) पर महँगाई भत्ता, हर महीने की बढ़त और एरियर, HRA, और किसी भी फ़िटमेंट फ़ैक्टर पर 8वें वेतन आयोग की सैलरी का अनुमान निकालें।',
                               f'{DA_NOW}% (জুলাই 2026 থেকে) হারে মহার্ঘ ভাতা, মাসিক বৃদ্ধি আর এরিয়ার, HRA, আর যেকোনো ফিটমেন্ট ফ্যাক্টরে অষ্টম বেতন কমিশনের বেতনের অনুমান।'),
@@ -537,7 +537,7 @@ def leave_page(lang):
         content = H.insert(content, lang, H.le_block(lang))
         faqs = faqs + H.le_faq(lang)
     return dict(lang=lang, alternates=ALL, published=H.PUBLISHED, slug='leave-encashment-calculator', image='https://nivesguru.in/res/meta/leave-encashment-calculator.png',
-                title=L(lang, 'Leave Encashment Calculator 2026: Amount & Tax Exemption (₹25 Lakh) | Nivesguru', 'लीव एनकैशमेंट कैलकुलेटर 2026: रकम और टैक्स छूट (₹25 लाख) | Nivesguru', 'লিভ এনক্যাশমেন্ট ক্যালকুলেটর 2026: টাকা আর করছাড় (₹25 লাখ) | Nivesguru'),
+                title=L(lang, 'Leave Encashment Calculator 2027: Amount & Tax Exemption (₹25 Lakh) | Nivesguru', 'लीव एनकैशमेंट कैलकुलेटर 2027: रकम और टैक्स छूट (₹25 लाख) | Nivesguru', 'লিভ এনক্যাশমেন্ট ক্যালকুলেটর 2027: টাকা আর করছাড় (₹25 লাখ) | Nivesguru'),
                 description=L(lang, 'Calculate leave encashment and how much is tax-free: full exemption for government staff, ₹25 lakh limit and the four-part rule for private employees.',
                               'लीव एनकैशमेंट और उसमें कितना टैक्स-फ़्री है, निकालें: सरकारी कर्मचारियों को पूरी छूट, प्राइवेट कर्मचारियों के लिए ₹25 लाख सीमा और चार शर्तों वाला नियम।',
                               'লিভ এনক্যাশমেন্ট আর তার কতটা করমুক্ত হিসাব করুন: সরকারি কর্মীদের পুরো ছাড়, বেসরকারি কর্মীদের ₹25 লাখ সীমা আর চার শর্তের নিয়ম।'),

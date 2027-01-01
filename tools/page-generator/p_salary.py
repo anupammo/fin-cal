@@ -115,7 +115,7 @@ faqs = [
 
 PAGE = dict(
     slug='salary-calculator',
-    title='In-Hand Salary Calculator 2026: CTC to Take-Home Pay | Nivesguru',
+    title='In-Hand Salary Calculator 2026-27: CTC to Take-Home Pay | Nivesguru',
     description='Calculate monthly in-hand salary from CTC for FY 2026-27. Includes PF, gratuity, professional tax and income tax (new & old regime) with the 50% wage rule.',
     app_name='In-Hand Salary Calculator',
     h1='In-Hand Salary Calculator (CTC to Take-Home)',

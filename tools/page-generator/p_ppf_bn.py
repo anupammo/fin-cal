@@ -136,7 +136,7 @@ PICKS = ('dep', [(12000, 'মাসে ₹1,000'), (60000, 'মাসে ₹5,00
 form, result, script = calc_ppf('bn', PICKS, R, Q)
 check_digits(content, faqs)
 PAGE = make('ppf', 'bn', picks=PICKS, published='2026-12-11T10:00:00+05:30',
-            title=f'PPF ক্যালকুলেটর 2026: 15 বছরে কত টাকা পাবেন? ({pct(R)} সুদ) | Nivesguru',
+            title=f'PPF ক্যালকুলেটর 2027: 15 বছরে কত টাকা পাবেন? ({pct(R)} সুদ) | Nivesguru',
             description=f'বাংলায় PPF ক্যালকুলেটর: বছরের জমা বসান আর দেখুন 15, 20 বা 25 বছরে কত করমুক্ত টাকা দাঁড়ায়। {pct(R)} সুদ, বছরভিত্তিক টেবিল, লোন আর টাকা তোলার নিয়ম, PPF বনাম NSC, NPS।',
             app_name='PPF ক্যালকুলেটর', h1='PPF ক্যালকুলেটর — 15 বছর পরে হাতে কত আসবে?', crumb='PPF ক্যালকুলেটর',
             tagline=f'{pct(R)} সুদ ({Q}) · বছরভিত্তিক ব্যালান্স · সুদ করমুক্ত',
