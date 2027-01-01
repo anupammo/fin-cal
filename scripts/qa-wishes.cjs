@@ -12,8 +12,8 @@ const srv = http.createServer((q, r) => {
   if (fs.existsSync(f + '.html')) f += '.html'; else if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
   if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); }
   r.writeHead(200, { 'content-type': T[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r);
-}).listen(8122);
-const B = 'http://localhost:8122';
+}).listen(+process.env.QA_PORT || 8122);
+const B = 'http://localhost:' + (+process.env.QA_PORT || 8122);
 const fails = []; const bad = (m) => { fails.push(m); };
 const pages = [];
 for (const l of ['', 'hi/', 'bn/']) for (const f of fs.readdirSync(path.join(SITE, l || '.')))
@@ -48,7 +48,13 @@ for (const l of ['', 'hi/', 'bn/']) for (const f of fs.readdirSync(path.join(SIT
         const body = html.slice(html.indexOf('<h1'), html.indexOf('<footer'));
         const calc = new Set((body.match(/href="\/[^"#?]*"/g) || []).map(x => x.slice(6, -1)).filter(x => !/-wishes$|\/wishes$|^\/(hi\/|bn\/)?$|^\/res\/|editorial/.test(x)));
         if (calc.size < 6) bad(`${tag}: only ${calc.size} calculator links`);
-        if (!/class="wp-tools"/.test(html) || !/class="wp-inline"/.test(html) || !/id="wcNext"/.test(html)) bad(`${tag}: calculator blocks missing`);
+        if (!/class="wp-tools"/.test(html) || !/class="wp-occtip"/.test(html) || !/id="wcNext"/.test(html)) bad(`${tag}: calculator blocks missing`);
+        // Occasion money tip: after the card maker (never above it or inside it), before the first wish section, 1-2 same-language links that exist
+        const ot = html.indexOf('class="wp-occtip"'), otEnd = html.indexOf('</aside>', ot), lp = (u.match(/^\/(hi|bn)\//) || [, ''])[1];
+        if (!(ot > html.indexOf('id="ng-wish-cfg"') && ot < html.indexOf('id="w1"'))) bad(`${tag}: money tip card not right after the card maker`);
+        const otl = (html.slice(ot, otEnd).match(/href="([^"]+)"/g) || []).map(x => x.slice(6, -1));
+        if (otl.length < 1 || otl.length > 2) bad(`${tag}: money tip card has ${otl.length} links`);
+        for (const l of otl) if ((lp ? !l.startsWith('/' + lp + '/') : /^\/(hi|bn)\//.test(l)) || !fs.existsSync(path.join(SITE, l.slice(1) + '.html'))) bad(`${tag}: money tip link ${l} missing or wrong language`);
         if (!r.poster || !fs.existsSync(path.join(SITE, r.poster))) bad(`${tag}: sample card image missing ${r.poster}`);
         const ics = r.ics && path.join(SITE, r.ics);
         const evergreen = /\/(birthday|anniversary)-wishes$/.test(u) || !/wcCount/.test(html);

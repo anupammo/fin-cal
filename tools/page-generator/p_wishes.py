@@ -9,6 +9,7 @@ are refreshed every season: update DATE / the year in the titles and add a few n
 import glob, importlib, json, os, re, sys
 from base import page, esc, REPO, SITE, TODAY
 from wish_links import tools_for, href as tool_href
+from wish_tips import occ_tip
 from p_bankfd import L
 
 ALL = ['en', 'hi', 'bn']
@@ -394,7 +395,7 @@ UI = {
                money_h='', cards_alt='শুভেচ্ছা কার্ড'),
 }
 
-WISH_CSS = '/assets/css/wish.css?v=1'  # shared wish styles; bump ?v= when assets/css/wish.css changes
+WISH_CSS = '/assets/css/wish.css?v=2'  # shared wish styles; bump ?v= when assets/css/wish.css changes
 
 # Occasion pages: shared stylesheet + the two rules that differ from the hubs (kept inline).
 CSS = '    <link rel="stylesheet" href="' + WISH_CSS + '''">
@@ -575,19 +576,17 @@ def occ_page(key, lang):
                    [f'<a class="ng-chip" href="#w{k + 1}">{esc(h)}</a>' for k, (h, ws) in enumerate(secs)] +
                    [f'<a class="ng-chip" href="#money">{x["jump_money"]}</a>', f'<a class="ng-chip" href="#faq">{x["jump_faq"]}</a>'])
     tl = tools_for(o, lang); nm0 = o['name'][i]
-    inline = (f'                        <aside class="wp-inline" aria-label="{esc(x["tools_all"])}"><span>{esc(x["inline"].replace("{n}", nm0))}</span>'
-              f'<a href="{tool_href(tl[0][0], lang)}">{esc(tl[0][1][i])} →</a><a href="{tool_href(tl[1][0], lang)}">{esc(tl[1][1][i])} →</a></aside>\n')
     wishes = ''.join(f'''                        <section class="wp-sec" id="w{k + 1}" aria-labelledby="w{k + 1}h">
                             <h2 class="wp-sec-h" id="w{k + 1}h">{esc(h)} <span class="wp-count">{len(ws)}</span></h2>
                             {wish_list(ws, lang, url)}
                         </section>
-''' + (inline if k == 1 else '') for k, (h, ws) in enumerate(secs))
+''' for k, (h, ws) in enumerate(secs))
     tools = (f'''                    <section class="wp-tools" aria-labelledby="wpToolsH"><h2 id="wpToolsH">{esc(x['tools_h'].replace('{n}', nm0))}</h2><ul>'''
              + ''.join(f'<li><a href="{tool_href(t[0], lang)}"{" class=\"is-hub\"" if t[0] == "money-hub" else ""}><b>{esc(t[1][i])}</b><small>{esc(t[2][i])}</small></a></li>' for t in tl)
              + f'''</ul><p class="mb-0"><a class="wp-all" href="{'/' if lang == 'en' else f'/{lang}/'}">{x['tools_all']} →</a></p></section>\n''')
     app = (f'''                        <div class="wp-hero" style="--wp-accent:{accent}"><span class="ng-eyebrow"><i></i>{esc(o['date'][i])}</span>{'' if ev else f'<span class="wp-cd" id="wcCount" hidden></span><a class="ng-chip wp-ics" href="/{ics_path(o["slug"], lang)}" download>{ICON["cal"]}{x["ics"]}</a>'}</div>
                         <nav class="wp-jump" aria-label="{L(lang, 'On this page', 'इस पेज पर', 'এই পাতায়')}">{jump}</nav>
-''' + maker_html(o, lang) + f'<div style="--wp-accent:{accent}">\n' + wishes + '</div>\n')
+''' + maker_html(o, lang) + f'<div style="--wp-accent:{accent}">\n' + occ_tip(o['slug'], lang) + wishes + '</div>\n')
     m = re.search(r'href="([^"]+)"', o['money'][lang])
     cta = f'<a class="btn btn-primary rounded-pill px-4 mt-2" href="{m.group(1)}">{x["open_calc"]} →</a>' if m else ''
     ks = list(O)

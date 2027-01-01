@@ -207,6 +207,7 @@ Order matters: the tool comes first, then content, then the product tip.
 │   └ Panel (4 fieldsets with numbered legends): 1 Personalise (name, send-to, photo, logo) · 2 Choose a wish (every wish, grouped by section) · 3 Design (colours, Bold/Light, tall card) · 4 Save or send (Download, Share, Video)
 │   └ Phones only: bottom dock with live thumbnail + Download + Share while the form is on screen and the preview is not
 │            [Download card] [Share] · 🔒 "Made in your browser. Nothing is uploaded."
+├ OCCASION MONEY TIP card (.wp-occtip, right AFTER the maker, before the first wish section): eyebrow "Money tip" · one line · 1–2 calculator pills
 ├ WISH SECTIONS (each: H2 + count pill + grid of wish cards)
 │   └ Wish card: text · [Copy] [Use on card] [WhatsApp]   (left accent stripe in the occasion colour)
 ├ ─── content column ───
@@ -376,12 +377,37 @@ The canonical tag stays clean (no query string), so UTM URLs never become duplic
 | Home | Home "categories" chip → hub; seasonal banner → the next occasion (Section 17) | Fresh seasonal links from the strongest page |
 | Product | Money/tip block → 1–3 product pages in the same language | Converts visitors, adds topical relevance |
 | **Tools block** | After the tip: a grid of 5 product pages chosen for the occasion's money moment + the flagship product (Money Hub), and an "All free calculators" link | The main path from wish traffic to the core product |
-| **Inline link** | After the 2nd wish section: one quiet line ("Planning money around Diwali?") with 2 tools | Catches readers who never reach the bottom |
+| **Occasion money tip** | Right after the card maker (never above it, never between the card and its buttons), before the first wish section: one occasion-specific line + 1–2 same-language calculators. Replaced the old "inline" line after the 2nd wish section (Jan 2027), which repeated the same two tools | Catches every reader, including those who never reach the bottom |
 | **Next step** | Appears in the card maker right after Download / Share / Video: top tool + flagship product | Highest-intent moment: the visitor has just got value |
 | Language | Language menu → the same occasion in the other languages | hreflang cluster |
 | Footer | The site's standard footer link blocks | Consistent sitewide navigation |
 
 **Choosing the tools (intent map).** Keep a table of tools (slug + name + one-line benefit per language) and map each occasion to the 4 that fit its money moment; fill to 5 with defaults; skip any tool missing in that language; always end with the flagship product. [Ref] `tools/page-generator/wish_links.py`: by month (Jan–Mar tax saving → income tax, old vs new regime, PPF, SIP; Apr → regime, salary, step-up SIP; Oct–Nov festive buying → gold bonds, car and personal loan EMI) with occasion overrides (Raksha Bandhan / Children's Day / Girl Child Day → Sukanya Samriddhi; Mother's / Father's / Teachers' Day → retirement, NPS, EPF; Valentine's / Karva Chauth / Anniversary → goal SIP, home loan; Birthday → Sukanya, SIP, retirement; Dhanteras / Diwali → gold bonds, lump sum, loans). Result: 7–8 distinct calculator links per page instead of 1–3, none of them generic.
+
+**Occasion money tip (the card after the maker).** [Ref] `tools/page-generator/wish_tips.py` (`BY_SLUG` occasion → tip key, `TIP` key → one line in en/hi/bn + calculator keys, `CALC` key → slug + link label); rendered by `occ_tip()` from `occ_page()` in `p_wishes.py`; styles `.wp-occtip*` in `assets/css/wish.css`; `scripts/qa-wishes.cjs` fails a page if the card is missing, not right after the maker, or links a page that doesn't exist in that language. Copy rules: no rates or numbers, no guarantees, no religious claims. Links are filtered to pages that exist in the page's language (all current targets exist in en/hi/bn); if none remain the card links the Money Hub.
+
+| Tip key | Occasions | One line (en; hi/bn written natively) | Calculators |
+|---|---|---|---|
+| `newyear` | New Year, Poila Baisakh | Set one money goal, work out the monthly amount, or see the family's whole money picture | Goal SIP, Family Money Hub |
+| `gold` | Dhanteras, Diwali, Akshaya Tritiya | Before buying gold, see how gold bonds and a monthly SIP each work over the years | SGB (`sgb-calculator`), SIP |
+| `gift` | Raksha Bandhan, Bhai Dooj | Plan next year's gift for your sibling with a small monthly RD, or a bigger goal | RD, Goal SIP |
+| `child` | Children's Day, Saraswati Puja | Saving for a child's education: the monthly amount, and Sukanya Samriddhi for a daughter | Goal SIP, SSY |
+| `girl` | National Girl Child Day | How Sukanya Samriddhi (a government savings scheme) adds up, or any goal for her | SSY, Goal SIP |
+| `parents` | Mother's Day, Father's Day | Peace of mind: check with your parents whether their retirement savings are on track | Retirement, NPS |
+| `couple` | Anniversary, Valentine's Day, Karva Chauth, Jamai Shashthi | One shared goal, and basic life cover for the family | Goal SIP, PMJJBY |
+| `nation` | Republic Day, Independence Day, Netaji Jayanti | Long-term savings through government schemes | PPF, NPS |
+| `teacher` | Teachers' Day, Guru Purnima | Steady long-term saving adds up | PPF, Retirement |
+| `harvest` | Pongal, Makar Sankranti, Lohri, Bohag Bihu, Onam, Baisakhi | Set some money aside; compare an FD with Kisan Vikas Patra | FD, KVP |
+| `fy` | New Financial Year | Compare the tax regimes early, then check the year's tax | Old vs New Regime, Income Tax |
+| `women` | Women's Day | Her money, her plan: a goal and the monthly SIP it needs | Goal SIP, SIP |
+| `savings` | World Savings Day, Kojagari Lakshmi Puja | Start a saving habit: what a fixed monthly amount adds up to | RD, SIP |
+| `health` | Yoga Day | Your money's health too: money health score + basic accident cover | Family Money Hub, PMSBY |
+| `friends` | Friendship Day | Save monthly for a trip with friends | Goal SIP, RD |
+| `birthday` | Birthday (evergreen) | A good day to start a goal, or Sukanya Samriddhi for a daughter | Goal SIP, SSY |
+| `habit` | Rabindra Jayanti, Gandhi Jayanti, Ambedkar Jayanti, Buddha Purnima, Mahalaya, Maha Shivratri, Ram Navami | One small step: what a regular monthly SIP can grow to | SIP, Family Money Hub |
+| `festive` (default) | Everything else: Holi, Eid ul-Fitr, Bakrid, Christmas, Easter, Durga Puja, Navratri, Chaitra Navratri, Dussehra, Ganesh Chaturthi, Janmashtami, Chhath, Guru Nanak Jayanti | Put a little aside every month so next year's festival is already planned | RD, Goal SIP |
+
+To add an occasion, add its slug to `BY_SLUG` (or let it fall to `festive`); to add a tip, add a `TIP` entry in all three languages using only `CALC` keys.
 
 **Wiring script contract** (`wire_wishes`): re-runnable. On each run it **removes** every existing wish entry and **re-inserts** all of them in date order into:
 - `sitemap.xml`
@@ -407,7 +433,7 @@ It is idempotent, so a yearly refresh is a single run.
 | `wish_card_share` | occasion, method (`native` / `whatsapp_text`) | Card shared |
 | `wish_card_video` | occasion, format (`mp4` / `webm`) | Animated card made |
 | `wish_use_on_card` | occasion | Wish picked from the list for the card |
-| `wish_to_calculator` | occasion, link_url, placement (`money` / `tools` / `inline` / `next`) | **The key conversion event**: wish visitor → product page |
+| `wish_to_calculator` | occasion, link_url, placement (`occtip` / `money` / `tools` / `next`; `inline` on pages built before Jan 2027), tip (only for `occtip`: the tip key, e.g. `gold`) | **The key conversion event**: wish visitor → product page |
 | `wish_next_step_shown` | occasion | Next-step nudge shown after a save/share |
 | `wish_card_photo` / `wish_card_logo` / `wish_card_style` | occasion (style) | Card personalised |
 | `wish_link_create` / `wish_link_open` | occasion | Personalised greeting link sent / opened (the share loop's k) |
@@ -825,6 +851,8 @@ document.querySelectorAll('.wh-card[data-iso]').forEach(function (a) {
 | `tools/page-generator/og_wishes.cjs` | Share images (Playwright) → `res/meta/<slug>.png` |
 | `tools/page-generator/build_taxseason.sh` | The one build script: generators → wiring → theme/header/menus pipeline |
 | `assets/css/wish.css` | Shared wish-page + hub styles (linked before theme.css; was a 14 KB inline `<style>` per page). Bump `WISH_CSS` `?v=` in `p_wishes.py` when it changes |
+| `tools/page-generator/wish_tips.py` | Occasion money-tip card after the card maker: occasion → tip line (en/hi/bn) → 1–2 calculators |
+| `tools/page-generator/wish_links.py` | Tools grid + "next step" calculators per occasion (intent map) |
 | `assets/js/wish-card.js` | Card maker, copy/use/WhatsApp handlers, personalised links (`?to=&from=&w=`), countdown, GA4 events, UTM links |
 | `tools/page-generator/cards_wishes.cjs` | Static sample-card WebP per page → `res/wishes/` (poster image + image sitemap) |
 | `tools/page-generator/p_editorial.py` | Editorial policy page (en/hi/bn) |
