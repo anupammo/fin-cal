@@ -13,6 +13,8 @@ NG_DATE=2026-12-22 python3 p_bankrd.py
 NG_DATE=2026-12-22 python3 p_banksb.py
 NG_DATE=2026-12-22 python3 p_sgbred.py en && NG_DATE=2026-12-31 python3 p_sgbred.py hi bn
 NG_DATE=2027-01-01 python3 p_elss.py  # ELSS calculator (en/hi/bn)
+NG_DATE=2027-01-01 python3 p_pord_hibn.py  # Post Office RD calculator (hi/bn); rate from the English page
+NG_DATE=2027-01-01 python3 p_legal_hibn.py  # privacy policy and terms (hi/bn)
 NG_DATE=2026-12-25 python3 p_wishes.py && NG_DATE=2026-12-25 python3 p_editorial.py && NG_DATE=2026-12-25 python3 wire_wishes.py >/dev/null
 NG_DATE=2026-12-26 python3 p_bankhub.py
 NG_DATE=2026-12-31 python3 build.py p_xirr_hi p_xirr_bn >/dev/null
@@ -47,6 +49,7 @@ python3 interest_hibn.py >/dev/null
 python3 tax_apply.py
 python3 budget_wire.py  # Budget 2027 article cards, sitemap and url-map; does nothing until budget_day.sh has published it
 python3 taxseason_links.py  # Jan–Mar "invest by 31 March 2027" links on the tax-saving pages; removes itself after that date
+python3 hibn_legal_links.py  # hi/bn footers -> same-language privacy/terms; en hreflang; PO RD chip on hi/bn RD pages
 python3 dedupe_pipeline.py
 python3 desc_overrides.py  # plain factual descriptions for older en/hi/bn pages; feeds og_images
 python3 title_year.py  # page-title year (Calculator 2027) on hand-maintained pages, same in en/hi/bn

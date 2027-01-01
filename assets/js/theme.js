@@ -89,6 +89,8 @@
         ['Retirement Calculator', 'retirement-calculator', 'Retirement', 'corpus pension fire early retirement'],
         ['XIRR Calculator', 'xirr-calculator', 'Mutual funds', 'sip return irr annualised'],
         ['Post Office RD Calculator', 'post-office-rd-calculator', 'Post office', 'recurring deposit india post'],
+        ['पोस्ट ऑफिस RD कैलकुलेटर (हिंदी)', 'hi/post-office-rd-calculator', 'Post office', 'post office rd hindi recurring deposit'],
+        ['পোস্ট অফিস RD ক্যালকুলেটর (বাংলা)', 'bn/post-office-rd-calculator', 'Post office', 'post office rd bengali bangla recurring deposit'],
         ['PPF Calculator', 'ppf-calculator', 'Government schemes', 'public provident fund'],
         ['Sukanya Samriddhi (SSY) Calculator', 'sukanya-samriddhi-yojana-ssy-calculator', 'Government schemes', 'girl child'],
         ['NPS Calculator', 'national-pension-system-nps-calculator', 'Retirement', 'national pension system'],

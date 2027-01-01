@@ -71,6 +71,7 @@ NAMES = {('en', 'post-office-monthly-income-scheme-mis-calculator'): 'Post Offic
          ('en', 'sovereign-gold-bond-calculator'): 'Sovereign Gold Bond (SGB) Calculator',
          ('en', 'post-office-time-deposit-td-calculator'): 'Post Office Time Deposit Calculator',
          ('en', 'tds-calculator'): 'TDS Calculator',
+         ('hi', 'post-office-rd-calculator'): 'पोस्ट ऑफिस RD कैलकुलेटर', ('bn', 'post-office-rd-calculator'): 'পোস্ট অফিস RD ক্যালকুলেটর',
          ('en', 'elss-calculator'): 'ELSS Calculator', ('hi', 'elss-calculator'): 'ELSS कैलकुलेटर', ('bn', 'elss-calculator'): 'ELSS ক্যালকুলেটর'}
 
 

@@ -478,3 +478,9 @@
 /elss-calculator
 /hi/elss-calculator
 /bn/elss-calculator
+/hi/post-office-rd-calculator
+/bn/post-office-rd-calculator
+/hi/privacy-policy
+/bn/privacy-policy
+/hi/terms-and-conditions
+/bn/terms-and-conditions

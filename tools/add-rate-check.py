@@ -26,7 +26,7 @@ RATES = {
     'post-office-time-deposit-td-calculator': {'en': '6.9% (1 year), 7.0% (2 years), 7.1% (3 years), 7.5% (5 years)',
                                                'hi': '6.9% (1 साल), 7.0% (2 साल), 7.1% (3 साल), 7.5% (5 साल)',
                                                'bn': '6.9% (1 বছর), 7.0% (2 বছর), 7.1% (3 বছর), 7.5% (5 বছর)'},
-    'post-office-rd-calculator': {'en': '6.7% a year (5-year RD)'},
+    'post-office-rd-calculator': {'en': '6.7% a year (5-year RD)', 'hi': '6.7% सालाना (5 साल की RD)', 'bn': 'বছরে 6.7% (5 বছরের RD)'},
     'mahila-samman-savings-certificate-mssc-calculator': {'en': '7.5% a year on existing certificates (closed to new deposits since 31 March 2025)',
                                                          'hi': 'मौजूदा सर्टिफिकेट पर 7.5% सालाना (31 मार्च 2025 के बाद नया निवेश बंद)',
                                                          'bn': 'বিদ্যমান সার্টিফিকেটে বছরে 7.5% (31 মার্চ 2025-এর পর নতুন জমা বন্ধ)'},
