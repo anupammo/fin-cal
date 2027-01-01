@@ -8,10 +8,13 @@ name: claude-code-review
 
 on:
   pull_request:
-    types: [opened, synchronize]
+    # Once per pull request (not on every push) to keep Anthropic API spend low.
+    # Comment @claude on the PR for another review after larger changes.
+    types: [opened, ready_for_review]
 
 jobs:
   review:
+    if: github.event.pull_request.draft == false
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
