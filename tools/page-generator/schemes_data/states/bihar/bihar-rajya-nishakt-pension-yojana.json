@@ -1,0 +1,195 @@
+{
+  "slug": "bihar-rajya-nishakt-pension-yojana",
+  "level": "state",
+  "state": "bihar",
+  "name_en": "Bihar State Disability Pension (Bihar Rajya Nishaktata Pension Yojana)",
+  "name_hi": "बिहार राज्य निःशक्तता पेंशन योजना (दिव्यांग पेंशन)",
+  "name_bn": "বিহার রাজ্য নিঃশক্ততা পেনশন যোজনা (প্রতিবন্ধী পেনশন)",
+  "ministry": "Government of Bihar, Department of Social Welfare",
+  "ministry_hi": "बिहार सरकार, समाज कल्याण विभाग",
+  "ministry_bn": "বিহার সরকার, সমাজকল্যাণ দপ্তর",
+  "category": "disability",
+  "audience": [
+    "disability"
+  ],
+  "summary": "Bihar's state disability pension: ₹1,100 a month by DBT for people with 40% or more disability, with no age or income limit.",
+  "summary_hi": "बिहार की राज्य दिव्यांग पेंशन: 40% या ज़्यादा दिव्यांगता वाले लोगों को DBT से हर महीने ₹1,100, बिना किसी उम्र या आय सीमा के।",
+  "summary_bn": "বিহারের রাজ্য প্রতিবন্ধী পেনশন: 40% বা তার বেশি প্রতিবন্ধকতা থাকলে DBT-তে মাসে ₹1,100, বয়স বা আয়ের কোনো সীমা নেই।",
+  "benefits": [
+    "A pension of ₹1,100 a month (disability pensions were raised from ₹400 to ₹1,100 from July 2025).",
+    "Paid straight into the bank account by DBT; the Government of Bihar has said pensions are sent on the 10th of each month."
+  ],
+  "benefits_hi": [
+    "हर महीने ₹1,100 पेंशन (दिव्यांग पेंशन जुलाई 2025 से ₹400 से बढ़कर ₹1,100 हुई)।",
+    "पैसा DBT से सीधे बैंक खाते में आता है; बिहार सरकार के अनुसार पेंशन हर महीने की 10 तारीख़ को भेजी जाती है।"
+  ],
+  "benefits_bn": [
+    "মাসে ₹1,100 পেনশন (প্রতিবন্ধী পেনশন জুলাই 2025 থেকে ₹400 থেকে বেড়ে ₹1,100 হয়েছে)।",
+    "টাকা DBT-তে সরাসরি ব্যাংক অ্যাকাউন্টে আসে; বিহার সরকারের কথায় পেনশন প্রতি মাসের 10 তারিখে পাঠানো হয়।"
+  ],
+  "eligibility": [
+    "A person with a certificate of at least 40% disability.",
+    "No minimum or maximum age, and no upper limit on annual income.",
+    "A resident of Bihar, or living in Bihar for at least the past 10 years on the date of application."
+  ],
+  "eligibility_hi": [
+    "कम से कम 40% दिव्यांगता का प्रमाण पत्र रखने वाले व्यक्ति।",
+    "कोई न्यूनतम या अधिकतम उम्र नहीं, और सालाना आय की कोई ऊपरी सीमा नहीं।",
+    "बिहार के निवासी हों, या आवेदन की तारीख़ तक कम से कम पिछले 10 साल से बिहार में रह रहे हों।"
+  ],
+  "eligibility_bn": [
+    "কমপক্ষে 40% প্রতিবন্ধকতার শংসাপত্র থাকা ব্যক্তি।",
+    "বয়সের কোনো ন্যূনতম বা সর্বোচ্চ সীমা নেই, বার্ষিক আয়েরও কোনো ঊর্ধ্বসীমা নেই।",
+    "বিহারের বাসিন্দা, বা আবেদনের তারিখ পর্যন্ত অন্তত গত 10 বছর বিহারে থাকছেন।"
+  ],
+  "exclusions": [
+    "People already covered by the central Pradhan Mantri Divyangjan Pension Yojana (IGNDPS under NSAP); the state scheme is only for those not covered by it.",
+    "People with less than 40% disability."
+  ],
+  "exclusions_hi": [
+    "जो लोग पहले से केंद्र की प्रधानमंत्री दिव्यांगजन पेंशन योजना (NSAP के तहत IGNDPS) में हैं; राज्य योजना सिर्फ़ उनके लिए है जो उसमें नहीं आते।",
+    "40% से कम दिव्यांगता वाले लोग।"
+  ],
+  "exclusions_bn": [
+    "যাঁরা আগে থেকেই কেন্দ্রের প্রধানমন্ত্রী দিব্যাংগজন পেনশন যোজনায় (NSAP-এর IGNDPS) আছেন; রাজ্য প্রকল্পটি শুধু তাঁদের জন্য যাঁরা তাতে পড়েন না।",
+    "40%-এর কম প্রতিবন্ধকতা থাকা মানুষ।"
+  ],
+  "how_to_apply": {
+    "online": [],
+    "offline": [
+      "Apply at your block office (social security cell / RTPS counter) with your disability certificate; ask there for the current form."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [],
+    "offline": [
+      "दिव्यांगता प्रमाण पत्र के साथ अपने प्रखंड कार्यालय (सामाजिक सुरक्षा कोषांग / RTPS काउंटर) में आवेदन करें; वहीं से मौजूदा फ़ॉर्म लें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [],
+    "offline": [
+      "প্রতিবন্ধকতার শংসাপত্র নিয়ে আপনার ব্লক অফিসে (সামাজিক সুরক্ষা সেল / RTPS কাউন্টার) আবেদন করুন; সেখান থেকেই চালু ফর্মটি নিন।"
+    ]
+  },
+  "documents": [
+    "Disability certificate showing at least 40% disability",
+    "Ask the block office for the rest of the current list; keep Aadhaar, voter ID and bank account details ready."
+  ],
+  "documents_hi": [
+    "कम से कम 40% दिव्यांगता दिखाने वाला दिव्यांगता प्रमाण पत्र",
+    "बाक़ी मौजूदा सूची प्रखंड कार्यालय से लें; आधार, मतदाता पहचान पत्र और बैंक खाते की जानकारी तैयार रखें।"
+  ],
+  "documents_bn": [
+    "অন্তত 40% প্রতিবন্ধকতা দেখানো প্রতিবন্ধী শংসাপত্র",
+    "বাকি চালু তালিকা ব্লক অফিস থেকে জেনে নিন; আধার, ভোটার পরিচয়পত্র আর ব্যাংক অ্যাকাউন্টের তথ্য তৈরি রাখুন।"
+  ],
+  "status_check": [
+    "On sspmis.bihar.gov.in, open 'Beneficiary Status' and search by beneficiary ID, RTPS application number, bank account, Aadhaar, voter ID or mobile number."
+  ],
+  "status_check_hi": [
+    "sspmis.bihar.gov.in पर 'Beneficiary Status' खोलें और लाभार्थी ID, RTPS आवेदन संख्या, बैंक खाता, आधार, मतदाता पहचान पत्र या मोबाइल नंबर से खोजें।"
+  ],
+  "status_check_bn": [
+    "sspmis.bihar.gov.in-এ 'Beneficiary Status' খুলে উপভোক্তা ID, RTPS আবেদন নম্বর, ব্যাংক অ্যাকাউন্ট, আধার, ভোটার পরিচয়পত্র বা মোবাইল নম্বর দিয়ে খুঁজুন।"
+  ],
+  "helpline": [
+    "Social security pension helpline (toll-free): 1800 345 6262"
+  ],
+  "helpline_hi": [
+    "सामाजिक सुरक्षा पेंशन हेल्पलाइन (टोल-फ़्री): 1800 345 6262"
+  ],
+  "helpline_bn": [
+    "সামাজিক সুরক্ষা পেনশন হেল্পলাইন (টোল-ফ্রি): 1800 345 6262"
+  ],
+  "official_url": "https://www.sspmis.bihar.gov.in/aboutUs",
+  "apply_url": null,
+  "finder": {
+    "age_min": null,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "disability"
+    ],
+    "residence": "any",
+    "states": [
+      "bihar"
+    ]
+  },
+  "finder_note": "For people in Bihar with 40% or more disability; no age or income limit.",
+  "finder_note_hi": "40% या ज़्यादा दिव्यांगता वाले बिहार के लोगों के लिए; उम्र या आय की कोई सीमा नहीं।",
+  "finder_note_bn": "40% বা তার বেশি প্রতিবন্ধকতা থাকা বিহারের মানুষের জন্য; বয়স বা আয়ের সীমা নেই।",
+  "related_calculators": [],
+  "related_schemes": [
+    "national-social-assistance-programme",
+    "mukhyamantri-vridhjan-pension-yojana-bihar",
+    "laxmibai-samajik-suraksha-pension-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "How much is the Bihar disability pension?",
+      "a": "₹1,100 a month. Disability pensions in Bihar were raised from ₹400 to ₹1,100 from July 2025."
+    },
+    {
+      "q": "Is there an age or income limit?",
+      "a": "No. There is no minimum or maximum age and no upper income limit. You need a certificate of at least 40% disability."
+    },
+    {
+      "q": "I moved to Bihar from another state. Can I apply?",
+      "a": "Yes, if you have been living in Bihar for at least the past 10 years on the date you apply."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "बिहार दिव्यांग पेंशन कितनी है?",
+      "a": "हर महीने ₹1,100। बिहार में दिव्यांग पेंशन जुलाई 2025 से ₹400 से बढ़ाकर ₹1,100 की गई।"
+    },
+    {
+      "q": "क्या उम्र या आय की कोई सीमा है?",
+      "a": "नहीं। कोई न्यूनतम या अधिकतम उम्र नहीं है और आय की कोई ऊपरी सीमा नहीं है। कम से कम 40% दिव्यांगता का प्रमाण पत्र चाहिए।"
+    },
+    {
+      "q": "मैं दूसरे राज्य से बिहार आया/आई हूँ। क्या मैं आवेदन कर सकता/सकती हूँ?",
+      "a": "हाँ, अगर आवेदन की तारीख़ तक आप कम से कम पिछले 10 साल से बिहार में रह रहे हैं।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "বিহারের প্রতিবন্ধী পেনশন কত?",
+      "a": "মাসে ₹1,100। বিহারে প্রতিবন্ধী পেনশন জুলাই 2025 থেকে ₹400 থেকে বাড়িয়ে ₹1,100 করা হয়েছে।"
+    },
+    {
+      "q": "বয়স বা আয়ের কোনো সীমা আছে কি?",
+      "a": "না। বয়সের ন্যূনতম বা সর্বোচ্চ সীমা নেই, আয়েরও ঊর্ধ্বসীমা নেই। অন্তত 40% প্রতিবন্ধকতার শংসাপত্র লাগবে।"
+    },
+    {
+      "q": "আমি অন্য রাজ্য থেকে বিহারে এসেছি। আবেদন করতে পারি?",
+      "a": "হ্যাঁ, যদি আবেদনের তারিখ পর্যন্ত অন্তত গত 10 বছর বিহারে থাকেন।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.sspmis.bihar.gov.in/aboutUs",
+      "title": "SSPMIS, Department of Social Welfare, Government of Bihar: About Us (Bihar State Disability Pension: 40% disability, no age or income limit, 10-year residence)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.newsonair.gov.in/bihar-govt-hikes-social-security-pensions-by-%e2%82%b9700",
+      "title": "All India Radio News: Bihar hikes pensions of senior citizens, widows and people with disability to ₹1,100 (21 June 2025)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://cm.bihar.gov.in/users/viewnews.aspx?id=3980",
+      "title": "Chief Minister's Secretariat, Bihar: social security pensions raised from ₹400 to ₹1,100 a month from July, paid on the 10th (2025)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11455",
+      "title": "Chief Minister's Secretariat, Bihar: press release of 10 October 2026 (pensions to elderly, disabled and widows at ₹1,100 a person)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "partly verified",
+  "notes": "STATE VERIFY 2027-01-01: eligibility (40%, no age/income limit, resident or 10 years' residence) and 'only those not covered under the central Divyangjan pension' read on SSPMIS About; ₹1,100 from AIR + CM Secretariat. Official English name on SSPMIS is 'Bihar State Disability Pension'. NOT CONFIRMED (serviceonline / elabharthi blocked): application route and full document list; page gives a generic block-office route. Research's siwan.nic.in source not used."
+}

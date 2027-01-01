@@ -1,0 +1,238 @@
+{
+  "slug": "rajarshi-shahu-maharaj-shikshan-shulk-shishyavrutti",
+  "level": "state",
+  "state": "maharashtra",
+  "name_en": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojana",
+  "name_hi": "राजर्षि छत्रपति शाहू महाराज शिक्षण शुल्क शिष्यवृत्ति योजना",
+  "name_bn": "রাজর্ষি ছত্রপতি শাহু মহারাজ শিক্ষণ শুল্ক শিষ্যবৃত্তি যোজনা",
+  "ministry": "Government of Maharashtra, Higher and Technical Education Department",
+  "ministry_hi": "महाराष्ट्र सरकार, उच्च एवं तकनीकी शिक्षा विभाग",
+  "ministry_bn": "মহারাষ্ট্র সরকার, উচ্চ ও কারিগরি শিক্ষা দপ্তর",
+  "category": "children and education",
+  "audience": [
+    "students",
+    "girls"
+  ],
+  "summary": "Rajarshi Shahu Maharaj fee scholarship: tuition and exam fees for EBC/EWS students with family income up to ₹8 lakh; girls get 100%.",
+  "summary_hi": "राजर्षि शाहू महाराज शुल्क छात्रवृत्ति: ₹8 लाख तक पारिवारिक आय वाले EBC/EWS छात्रों की ट्यूशन और परीक्षा फ़ीस; छात्राओं को 100%।",
+  "summary_bn": "রাজর্ষি শাহু মহারাজ ফি বৃত্তি: ₹8 লাখ পর্যন্ত পারিবারিক আয়ের EBC/EWS ছাত্রছাত্রীদের টিউশন ও পরীক্ষার ফি; ছাত্রীরা পায় 100%।",
+  "benefits": [
+    "Technical and professional courses admitted through CAP: girls get 100% of tuition and exam fees, boys 50%.",
+    "Courses under the Directorate of Higher Education: girls get 100%; boys get 100% or 50% of the tuition fee depending on family income and the type of college.",
+    "Paid in two instalments into an Aadhaar-seeded bank account through MahaDBT."
+  ],
+  "benefits_hi": [
+    "CAP से दाख़िले वाले तकनीकी और व्यावसायिक पाठ्यक्रम: छात्राओं को ट्यूशन और परीक्षा फ़ीस का 100%, छात्रों को 50%।",
+    "उच्च शिक्षा निदेशालय के पाठ्यक्रम: छात्राओं को 100%; छात्रों को पारिवारिक आय और कॉलेज के प्रकार के हिसाब से ट्यूशन फ़ीस का 100% या 50%।",
+    "MahaDBT से दो किस्तों में आधार से जुड़े बैंक खाते में भुगतान।"
+  ],
+  "benefits_bn": [
+    "CAP-এর মাধ্যমে ভর্তি হওয়া কারিগরি ও পেশাগত কোর্স: ছাত্রীরা টিউশন ও পরীক্ষার ফির 100%, ছাত্ররা 50% পায়।",
+    "উচ্চশিক্ষা অধিদপ্তরের কোর্স: ছাত্রীরা 100%; ছাত্ররা পারিবারিক আয় ও কলেজের ধরন অনুযায়ী টিউশন ফির 100% বা 50% পায়।",
+    "MahaDBT-র মাধ্যমে দুই কিস্তিতে আধার-যুক্ত ব্যাংক অ্যাকাউন্টে টাকা আসে।"
+  ],
+  "eligibility": [
+    "An Indian national with Maharashtra domicile, from the Economically Backward Class (EBC) or Economically Weaker Section (EWS).",
+    "Total annual family or guardian income up to ₹8 lakh.",
+    "Technical and professional courses: a bona fide student admitted through the Centralized Admission Process (CAP) to a diploma, degree or postgraduate course.",
+    "At least 50% attendance in the previous semester (not for first-semester students).",
+    "Only 2 children from a family can get the benefit in an academic year."
+  ],
+  "eligibility_hi": [
+    "महाराष्ट्र अधिवास वाला भारतीय नागरिक, आर्थिक रूप से पिछड़ा वर्ग (EBC) या आर्थिक रूप से कमज़ोर वर्ग (EWS) से।",
+    "परिवार या अभिभावक की कुल सालाना आय ₹8 लाख तक।",
+    "तकनीकी और व्यावसायिक पाठ्यक्रम: केंद्रीकृत प्रवेश प्रक्रिया (CAP) से डिप्लोमा, डिग्री या पोस्टग्रेजुएट पाठ्यक्रम में दाख़िला लेने वाला नियमित छात्र।",
+    "पिछले सेमेस्टर में कम से कम 50% हाज़िरी (पहले सेमेस्टर के छात्रों पर लागू नहीं)।",
+    "एक शैक्षणिक वर्ष में एक परिवार के सिर्फ़ 2 बच्चों को लाभ।"
+  ],
+  "eligibility_bn": [
+    "মহারাষ্ট্রের স্থায়ী বাসিন্দা ভারতীয় নাগরিক, অর্থনৈতিকভাবে পিছিয়ে পড়া শ্রেণি (EBC) বা অর্থনৈতিকভাবে দুর্বল অংশ (EWS) থেকে।",
+    "পরিবার বা অভিভাবকের মোট বার্ষিক আয় ₹8 লাখ পর্যন্ত।",
+    "কারিগরি ও পেশাগত কোর্স: কেন্দ্রীভূত ভর্তি প্রক্রিয়া (CAP)-র মাধ্যমে ডিপ্লোমা, ডিগ্রি বা স্নাতকোত্তর কোর্সে ভর্তি নিয়মিত ছাত্রছাত্রী।",
+    "আগের সেমিস্টারে অন্তত 50% উপস্থিতি (প্রথম সেমিস্টারের ছাত্রছাত্রীদের জন্য নয়)।",
+    "এক শিক্ষাবর্ষে একটি পরিবারের মাত্র 2 জন সন্তান সুবিধা পায়।"
+  ],
+  "exclusions": [
+    "Students getting any other scholarship or stipend.",
+    "Students at deemed or private universities.",
+    "Family income above ₹8 lakh.",
+    "A gap of 2 or more years during the course (technical and professional courses)."
+  ],
+  "exclusions_hi": [
+    "जिन्हें कोई दूसरी छात्रवृत्ति या वज़ीफ़ा मिल रहा है।",
+    "डीम्ड या निजी विश्वविद्यालयों के छात्र।",
+    "₹8 लाख से ज़्यादा पारिवारिक आय।",
+    "पाठ्यक्रम के दौरान 2 या ज़्यादा साल का अंतराल (तकनीकी और व्यावसायिक पाठ्यक्रम)।"
+  ],
+  "exclusions_bn": [
+    "যাঁরা অন্য কোনো বৃত্তি বা ভাতা পাচ্ছেন।",
+    "ডিমড বা বেসরকারি বিশ্ববিদ্যালয়ের ছাত্রছাত্রী।",
+    "₹8 লাখের বেশি পারিবারিক আয়।",
+    "কোর্স চলাকালীন 2 বা তার বেশি বছরের বিরতি (কারিগরি ও পেশাগত কোর্স)।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "For academic year 2026-27, fresh and renewal applications are taken only on the MahaDBT 2.0 portal (mahadbt2.maharashtra.gov.in).",
+      "Register with Aadhaar, fill in the profile and apply for the scheme; renew every year."
+    ],
+    "offline": [
+      "Ask your college scholarship cell for help with the online form."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "शैक्षणिक वर्ष 2026-27 के लिए नए और नवीनीकरण आवेदन सिर्फ़ MahaDBT 2.0 पोर्टल (mahadbt2.maharashtra.gov.in) पर लिए जाते हैं।",
+      "आधार से पंजीकरण करें, प्रोफ़ाइल भरें और योजना के लिए आवेदन करें; हर साल नवीनीकरण करें।"
+    ],
+    "offline": [
+      "ऑनलाइन फ़ॉर्म में मदद के लिए अपने कॉलेज के छात्रवृत्ति विभाग से पूछें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "শিক্ষাবর্ষ 2026-27-এর জন্য নতুন ও নবীকরণের আবেদন শুধু MahaDBT 2.0 পোর্টালে (mahadbt2.maharashtra.gov.in) নেওয়া হয়।",
+      "আধার দিয়ে নাম নথিভুক্ত করুন, প্রোফাইল পূরণ করে প্রকল্পে আবেদন করুন; প্রতি বছর নবীকরণ করুন।"
+    ],
+    "offline": [
+      "অনলাইন ফর্মে সাহায্যের জন্য নিজের কলেজের বৃত্তি বিভাগে জিজ্ঞেস করুন।"
+    ]
+  },
+  "documents": [
+    "Mark sheets from Class 10 (SSC) onwards",
+    "Maharashtra domicile certificate",
+    "Family annual income certificate for the previous year",
+    "Undertaking that not more than 2 children of the family get the benefit this year",
+    "CAP admission documents",
+    "For renewal: previous year's income certificate and mark sheet"
+  ],
+  "documents_hi": [
+    "कक्षा 10 (SSC) और उसके बाद की मार्कशीट",
+    "महाराष्ट्र अधिवास प्रमाण पत्र",
+    "पिछले साल का पारिवारिक आय प्रमाण पत्र",
+    "इस साल परिवार के 2 से ज़्यादा बच्चों के लाभ न लेने का शपथ पत्र",
+    "CAP प्रवेश से जुड़े दस्तावेज़",
+    "नवीनीकरण के लिए: पिछले साल का आय प्रमाण पत्र और मार्कशीट"
+  ],
+  "documents_bn": [
+    "দশম শ্রেণি (SSC) ও তার পরের মার্কশিট",
+    "মহারাষ্ট্রের স্থায়ী বাসিন্দার (ডোমিসাইল) শংসাপত্র",
+    "আগের বছরের পারিবারিক আয় শংসাপত্র",
+    "এ বছর পরিবারের 2 জনের বেশি সন্তান সুবিধা নিচ্ছে না, এই অঙ্গীকারপত্র",
+    "CAP ভর্তির নথি",
+    "নবীকরণের জন্য: আগের বছরের আয় শংসাপত্র ও মার্কশিট"
+  ],
+  "status_check": [
+    "Use \"Track Your Application\" after logging in on the MahaDBT portal."
+  ],
+  "status_check_hi": [
+    "MahaDBT पोर्टल पर लॉग-इन करके \"Track Your Application\" से देखें।"
+  ],
+  "status_check_bn": [
+    "MahaDBT পোর্টালে লগ-ইন করে \"Track Your Application\" থেকে দেখুন।"
+  ],
+  "helpline": [
+    "MahaDBT helpline: 022-49150800",
+    "Chief Minister helpline, 24x7 toll-free: 1800 120 8040 (as shown on MahaDBT)"
+  ],
+  "helpline_hi": [
+    "MahaDBT हेल्पलाइन: 022-49150800",
+    "मुख्यमंत्री हेल्पलाइन, 24x7 टोल-फ़्री: 1800 120 8040 (MahaDBT पर दिए अनुसार)"
+  ],
+  "helpline_bn": [
+    "MahaDBT হেল্পলাইন: 022-49150800",
+    "মুখ্যমন্ত্রী হেল্পলাইন, 24x7 টোল-ফ্রি: 1800 120 8040 (MahaDBT-তে দেওয়া অনুযায়ী)"
+  ],
+  "official_url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A7F4D327BDEB7125DE0BA4AE1C51180C272281017EBEF6F7C",
+  "apply_url": "https://mahadbt2.maharashtra.gov.in/",
+  "finder": {
+    "age_min": 16,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "student"
+    ],
+    "residence": "any",
+    "states": [
+      "maharashtra"
+    ],
+    "income_max": 800000
+  },
+  "finder_note": "For EBC and EWS students; girls get the full fee.",
+  "finder_note_hi": "EBC और EWS छात्रों के लिए; छात्राओं को पूरी फ़ीस मिलती है।",
+  "finder_note_bn": "EBC ও EWS ছাত্রছাত্রীদের জন্য; ছাত্রীরা পুরো ফি পায়।",
+  "related_calculators": [],
+  "related_schemes": [
+    "national-scholarship-portal",
+    "pm-vidyalaxmi",
+    "pm-yasasvi-post-matric-scholarships"
+  ],
+  "faqs": [
+    {
+      "q": "Who can get the Rajarshi Shahu Maharaj fee scholarship?",
+      "a": "EBC and EWS students with Maharashtra domicile whose family income is up to ₹8 lakh a year, admitted to an eligible course (through CAP for technical and professional courses)."
+    },
+    {
+      "q": "Do girls get the full fee?",
+      "a": "Yes. Girls get 100% of the tuition and exam fees; boys on technical and professional courses get 50%."
+    },
+    {
+      "q": "Where do I apply for 2026-27?",
+      "a": "Only on the MahaDBT 2.0 portal, mahadbt2.maharashtra.gov.in. There is no fee."
+    },
+    {
+      "q": "How many children in a family can get it?",
+      "a": "Only 2 children from a family in an academic year."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "राजर्षि शाहू महाराज शुल्क छात्रवृत्ति किसे मिलती है?",
+      "a": "महाराष्ट्र अधिवास वाले EBC और EWS छात्रों को, जिनकी पारिवारिक आय सालाना ₹8 लाख तक है और जिन्होंने पात्र पाठ्यक्रम में दाख़िला लिया है (तकनीकी और व्यावसायिक पाठ्यक्रमों में CAP से)।"
+    },
+    {
+      "q": "क्या छात्राओं को पूरी फ़ीस मिलती है?",
+      "a": "हाँ। छात्राओं को ट्यूशन और परीक्षा फ़ीस का 100% मिलता है; तकनीकी और व्यावसायिक पाठ्यक्रमों के छात्रों को 50%।"
+    },
+    {
+      "q": "2026-27 के लिए आवेदन कहाँ करें?",
+      "a": "सिर्फ़ MahaDBT 2.0 पोर्टल mahadbt2.maharashtra.gov.in पर। कोई फ़ीस नहीं है।"
+    },
+    {
+      "q": "एक परिवार के कितने बच्चों को मिल सकता है?",
+      "a": "एक शैक्षणिक वर्ष में परिवार के सिर्फ़ 2 बच्चों को।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "রাজর্ষি শাহু মহারাজ ফি বৃত্তি কারা পান?",
+      "a": "মহারাষ্ট্রের স্থায়ী বাসিন্দা EBC ও EWS ছাত্রছাত্রী, যাঁদের পারিবারিক আয় বছরে ₹8 লাখ পর্যন্ত এবং যোগ্য কোর্সে ভর্তি হয়েছেন (কারিগরি ও পেশাগত কোর্সে CAP-এর মাধ্যমে)।"
+    },
+    {
+      "q": "ছাত্রীরা কি পুরো ফি পায়?",
+      "a": "হ্যাঁ। ছাত্রীরা টিউশন ও পরীক্ষার ফির 100% পায়; কারিগরি ও পেশাগত কোর্সের ছাত্ররা 50%।"
+    },
+    {
+      "q": "2026-27-এর জন্য কোথায় আবেদন করব?",
+      "a": "শুধু MahaDBT 2.0 পোর্টাল mahadbt2.maharashtra.gov.in-এ। কোনো ফি লাগে না।"
+    },
+    {
+      "q": "একটি পরিবারের কতজন সন্তান পেতে পারে?",
+      "a": "এক শিক্ষাবর্ষে পরিবারের মাত্র 2 জন সন্তান।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A7F4D327BDEB7125DE0BA4AE1C51180C272281017EBEF6F7C",
+      "title": "MahaDBT: Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Yojna (EBC), Technical Education — benefits, eligibility (GRs up to 8 July 2024), documents, helpline, MahaDBT 2.0 notice for 2026-27",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AA86467549C6E0CFFDFD61E992C8610ED352EC9DEF886C9CD",
+      "title": "MahaDBT: Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti Scheme, Directorate of Higher Education — tuition-fee table by income and college type",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "VERIFY RUN 2027-01-01: two MahaDBT scheme pages read (DTE version and DHE version). CORRECTIONS: 2026-27 applications only on MahaDBT 2.0 (mahadbt2.maharashtra.gov.in — linked from MahaDBT, not opened this run); EWS added; exclusions now per MahaDBT (deemed/private universities, 2-year gap); DHE table: income up to ₹2.5 lakh boys 100% in government/aided colleges, 50% in unaided; ₹2.5-8 lakh boys 50% on professional courses; non-professional courses 100% for all. REMOVED: \"management/institute quota excluded\" (not stated; CAP requirement covers it). DTE page (dte.maharashtra.gov.in) not reachable from this session. finder age_min 16 is an assumption (post-Class 10 diploma)."
+}

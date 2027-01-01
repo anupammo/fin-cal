@@ -83,6 +83,8 @@ def menus_and_cards(schemes):
                 assert m, f'{f}: ELSS card not found'
                 s = s[:m.end()] + (f'\n{m.group(1)}<div class="col-12 col-md-6 col-lg-4"><a class="card h-100 border-0 shadow-sm text-decoration-none" href="/{lang}/{C.HUB}">'
                                    f'\n{m.group(1)}    <div class="card-body"><h3 class="h6 mb-1">{t}</h3><p class="small text-body-secondary mb-0">{blurb}</p></div></a></div>') + s[m.end():]
+        if base not in own and '<!-- ng-scheme-guide -->' in s:
+            s = GBLOCK.sub('', s)  # a scheme no longer claims this calculator
         if base in own:
             d = own[base]
             s = GBLOCK.sub('', s)

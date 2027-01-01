@@ -1,0 +1,221 @@
+{
+  "slug": "social-security-pensions-west-bengal",
+  "level": "state",
+  "state": "west-bengal",
+  "name_en": "Old Age, Widow and Disability Pensions (West Bengal)",
+  "name_hi": "वृद्धावस्था, विधवा और दिव्यांग पेंशन (पश्चिम बंगाल)",
+  "name_bn": "বার্ধক্য, বিধবা ও প্রতিবন্ধী ভাতা (পশ্চিমবঙ্গ)",
+  "ministry": "Government of West Bengal (social welfare pension schemes), with the Government of India's National Social Assistance Programme",
+  "ministry_hi": "पश्चिम बंगाल सरकार (सामाजिक कल्याण पेंशन योजनाएँ), भारत सरकार के राष्ट्रीय सामाजिक सहायता कार्यक्रम के साथ",
+  "ministry_bn": "পশ্চিমবঙ্গ সরকার (সমাজকল্যাণ পেনশন প্রকল্প), ভারত সরকারের জাতীয় সামাজিক সহায়তা কর্মসূচির সঙ্গে",
+  "category": "pension",
+  "audience": [
+    "seniors",
+    "women",
+    "disability"
+  ],
+  "summary": "West Bengal old age, widow and disability pensions: ₹1,500 a month by direct transfer from 1 August 2026, up from ₹1,000.",
+  "summary_hi": "पश्चिम बंगाल में वृद्धावस्था, विधवा और दिव्यांग पेंशन: 1 अगस्त 2026 से हर महीने ₹1,500 सीधे खाते में, पहले ₹1,000 थी।",
+  "summary_bn": "পশ্চিমবঙ্গে বার্ধক্য, বিধবা ও প্রতিবন্ধী ভাতা: 1 অগস্ট 2026 থেকে প্রতি মাসে ₹1,500 সরাসরি অ্যাকাউন্টে, আগে ছিল ₹1,000।",
+  "benefits": [
+    "₹1,500 a month from 1 August 2026 under the State's social welfare pension schemes for old age, widow and disability pensions, up from ₹1,000.",
+    "The same ₹1,500 a month is paid in West Bengal to beneficiaries of the national pensions: the Indira Gandhi National Old Age, Widow and Disability Pension Schemes (NSAP).",
+    "The money is paid to all eligible beneficiaries through the existing Direct Benefit Transfer (DBT) system, into a bank or post office account.",
+    "A woman with a disability can get both the disability pension and the State's Annapurna Yojana."
+  ],
+  "benefits_hi": [
+    "1 अगस्त 2026 से राज्य की सामाजिक कल्याण पेंशन योजनाओं में वृद्धावस्था, विधवा और दिव्यांग पेंशन हर महीने ₹1,500, पहले ₹1,000 थी।",
+    "पश्चिम बंगाल में राष्ट्रीय पेंशन, यानी इंदिरा गांधी राष्ट्रीय वृद्धावस्था, विधवा और दिव्यांग पेंशन योजनाओं (NSAP) के लाभार्थियों को भी हर महीने यही ₹1,500 मिलते हैं।",
+    "पैसा सभी पात्र लाभार्थियों को मौजूदा प्रत्यक्ष लाभ अंतरण (DBT) व्यवस्था से बैंक या डाकघर खाते में भेजा जाता है।",
+    "दिव्यांग महिला दिव्यांग पेंशन और राज्य की अन्नपूर्णा योजना, दोनों पा सकती है।"
+  ],
+  "benefits_bn": [
+    "1 অগস্ট 2026 থেকে রাজ্যের সমাজকল্যাণ পেনশন প্রকল্পে বার্ধক্য, বিধবা ও প্রতিবন্ধী ভাতা প্রতি মাসে ₹1,500, আগে ছিল ₹1,000।",
+    "পশ্চিমবঙ্গে জাতীয় পেনশন, অর্থাৎ ইন্দিরা গান্ধী জাতীয় বার্ধক্য, বিধবা ও প্রতিবন্ধী পেনশন প্রকল্পের (NSAP) প্রাপকরাও প্রতি মাসে এই ₹1,500 পান।",
+    "টাকা সব যোগ্য প্রাপকের কাছে বর্তমান সরাসরি সুবিধা হস্তান্তর (DBT) ব্যবস্থায় ব্যাংক বা ডাকঘরের অ্যাকাউন্টে যায়।",
+    "বিশেষভাবে সক্ষম মহিলারা প্রতিবন্ধী ভাতা আর রাজ্যের অন্নপূর্ণা যোজনা, দুটোই পেতে পারেন।"
+  ],
+  "eligibility": [
+    "National old age pension (IGNOAPS): aged 60 or above, from a family below the poverty line (BPL).",
+    "National widow pension (IGNWPS): a widow aged 40 or above, from a BPL family.",
+    "National disability pension (IGNDPS): aged 18 or above with severe or multiple disabilities, from a BPL family.",
+    "The State's own pension schemes have their own rules, which could not be checked here: ask at your gram panchayat, Block Development Office or municipality."
+  ],
+  "eligibility_hi": [
+    "राष्ट्रीय वृद्धावस्था पेंशन (IGNOAPS): 60 साल या उससे ज़्यादा उम्र, गरीबी रेखा से नीचे (BPL) का परिवार।",
+    "राष्ट्रीय विधवा पेंशन (IGNWPS): 40 साल या उससे ज़्यादा उम्र की विधवा, BPL परिवार से।",
+    "राष्ट्रीय दिव्यांग पेंशन (IGNDPS): 18 साल या उससे ज़्यादा उम्र, गंभीर या एक से ज़्यादा दिव्यांगता, BPL परिवार से।",
+    "राज्य की अपनी पेंशन योजनाओं के नियम अलग हैं, जिनकी यहाँ जाँच नहीं हो पाई: अपनी ग्राम पंचायत, प्रखंड विकास कार्यालय या नगरपालिका से पूछें।"
+  ],
+  "eligibility_bn": [
+    "জাতীয় বার্ধক্য পেনশন (IGNOAPS): 60 বছর বা তার বেশি বয়স, দারিদ্র্যসীমার নিচের (BPL) পরিবার।",
+    "জাতীয় বিধবা পেনশন (IGNWPS): 40 বছর বা তার বেশি বয়সী বিধবা, BPL পরিবারের।",
+    "জাতীয় প্রতিবন্ধী পেনশন (IGNDPS): 18 বছর বা তার বেশি বয়স, গুরুতর বা একাধিক প্রতিবন্ধকতা, BPL পরিবারের।",
+    "রাজ্যের নিজস্ব পেনশন প্রকল্পের নিয়ম আলাদা, যা এখানে যাচাই করা যায়নি: আপনার গ্রাম পঞ্চায়েত, ব্লক উন্নয়ন অফিস বা পুরসভায় জেনে নিন।"
+  ],
+  "exclusions": [
+    "For the national pensions: families that are not below the poverty line.",
+    "A woman aged 25 to 60 whose widow pension or other social security allowance is less than ₹3,000 gets only the Annapurna Yojana amount, not both."
+  ],
+  "exclusions_hi": [
+    "राष्ट्रीय पेंशन के लिए: जो परिवार गरीबी रेखा से नीचे नहीं हैं।",
+    "25 से 60 साल की जिस महिला की विधवा पेंशन या कोई दूसरा सामाजिक सुरक्षा भत्ता ₹3,000 से कम है, उसे सिर्फ़ अन्नपूर्णा योजना की राशि मिलती है, दोनों नहीं।"
+  ],
+  "exclusions_bn": [
+    "জাতীয় পেনশনের ক্ষেত্রে: যে পরিবার দারিদ্র্যসীমার নিচে নয়।",
+    "25 থেকে 60 বছরের যে মহিলা ₹3,000-এর কম বিধবা ভাতা বা অন্য সামাজিক সুরক্ষা ভাতা পান, তিনি শুধু অন্নপূর্ণা যোজনার টাকাই পান, দুটো নয়।"
+  ],
+  "how_to_apply": {
+    "online": [],
+    "offline": [
+      "Ask at your gram panchayat or Block Development Office (rural areas) or your municipality (urban areas). Gram panchayats and municipalities help identify eligible people.",
+      "People who already get one of these pensions do not need to apply for the increase: it is paid through the existing DBT system."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [],
+    "offline": [
+      "अपनी ग्राम पंचायत या प्रखंड विकास कार्यालय (गाँव) या नगरपालिका (शहर) से संपर्क करें। पात्र लोगों की पहचान में ग्राम पंचायतें और नगरपालिकाएँ मदद करती हैं।",
+      "जिन्हें इनमें से कोई पेंशन पहले से मिल रही है, उन्हें बढ़ी हुई राशि के लिए आवेदन नहीं करना है: यह मौजूदा DBT व्यवस्था से आती है।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [],
+    "offline": [
+      "আপনার গ্রাম পঞ্চায়েত বা ব্লক উন্নয়ন অফিস (গ্রাম) অথবা পুরসভায় (শহর) যোগাযোগ করুন। যোগ্য মানুষদের চিহ্নিত করতে গ্রাম পঞ্চায়েত ও পুরসভা সাহায্য করে।",
+      "যাঁরা আগে থেকেই এর কোনো একটি ভাতা পান, বাড়তি টাকার জন্য তাঁদের আবেদন করতে হবে না: এটি বর্তমান DBT ব্যবস্থায় আসে।"
+    ]
+  },
+  "documents": [
+    "A bank or post office savings account (the pension is paid by DBT)",
+    "The list of documents could not be checked on an official page: ask at your gram panchayat, Block Development Office or municipality"
+  ],
+  "documents_hi": [
+    "बैंक या डाकघर का बचत खाता (पेंशन DBT से आती है)",
+    "दस्तावेज़ों की सूची आधिकारिक पेज पर जाँची नहीं जा सकी: अपनी ग्राम पंचायत, प्रखंड विकास कार्यालय या नगरपालिका से पूछें"
+  ],
+  "documents_bn": [
+    "ব্যাংক বা ডাকঘরের সেভিংস অ্যাকাউন্ট (ভাতা DBT-তে আসে)",
+    "নথির তালিকা সরকারি পেজে যাচাই করা যায়নি: আপনার গ্রাম পঞ্চায়েত, ব্লক উন্নয়ন অফিস বা পুরসভায় জেনে নিন"
+  ],
+  "status_check": [
+    "Ask at your Block Development Office or municipality."
+  ],
+  "status_check_hi": [
+    "अपने प्रखंड विकास कार्यालय या नगरपालिका से पूछें।"
+  ],
+  "status_check_bn": [
+    "আপনার ব্লক উন্নয়ন অফিস বা পুরসভায় জিজ্ঞেস করুন।"
+  ],
+  "helpline": [
+    "Not listed here yet. Ask at your Block Development Office or municipality."
+  ],
+  "helpline_hi": [
+    "अभी यहाँ नहीं दिया गया है। अपने प्रखंड विकास कार्यालय या नगरपालिका से पूछें।"
+  ],
+  "helpline_bn": [
+    "এখনও এখানে দেওয়া হয়নি। আপনার ব্লক উন্নয়ন অফিস বা পুরসভায় জিজ্ঞেস করুন।"
+  ],
+  "official_url": "https://wb.gov.in/",
+  "apply_url": null,
+  "finder": {
+    "age_min": 18,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "west-bengal"
+    ]
+  },
+  "finder_note": "Old age pension from 60, widow pension from 40, disability pension from 18; national pensions are for BPL families.",
+  "finder_note_hi": "वृद्धावस्था पेंशन 60 साल से, विधवा पेंशन 40 से, दिव्यांग पेंशन 18 से; राष्ट्रीय पेंशन BPL परिवारों के लिए है।",
+  "finder_note_bn": "বার্ধক্য ভাতা 60 বছর থেকে, বিধবা ভাতা 40 থেকে, প্রতিবন্ধী ভাতা 18 থেকে; জাতীয় পেনশন BPL পরিবারের জন্য।",
+  "related_calculators": [],
+  "related_schemes": [
+    "national-social-assistance-programme",
+    "annapurna-yojana-west-bengal",
+    "atal-pension-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "How much is the pension now?",
+      "a": "₹1,500 a month from 1 August 2026, up from ₹1,000."
+    },
+    {
+      "q": "Which pensions got the increase?",
+      "a": "The State's old age, widow and disability pensions, and the national old age, widow and disability pensions (IGNOAPS, IGNWPS and IGNDPS) paid in West Bengal."
+    },
+    {
+      "q": "Do I need to apply for the higher amount?",
+      "a": "No. The higher amount is paid to all eligible beneficiaries through the existing DBT system."
+    },
+    {
+      "q": "Where do I apply for a new pension?",
+      "a": "At your gram panchayat or Block Development Office in rural areas, or your municipality in towns."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "अब पेंशन कितनी है?",
+      "a": "1 अगस्त 2026 से हर महीने ₹1,500, पहले ₹1,000 थी।"
+    },
+    {
+      "q": "किन पेंशनों में बढ़ोतरी हुई?",
+      "a": "राज्य की वृद्धावस्था, विधवा और दिव्यांग पेंशन, और पश्चिम बंगाल में दी जाने वाली राष्ट्रीय वृद्धावस्था, विधवा और दिव्यांग पेंशन (IGNOAPS, IGNWPS और IGNDPS)।"
+    },
+    {
+      "q": "क्या बढ़ी हुई राशि के लिए आवेदन करना होगा?",
+      "a": "नहीं। बढ़ी हुई राशि सभी पात्र लाभार्थियों को मौजूदा DBT व्यवस्था से मिलती है।"
+    },
+    {
+      "q": "नई पेंशन के लिए कहाँ आवेदन करें?",
+      "a": "गाँव में अपनी ग्राम पंचायत या प्रखंड विकास कार्यालय में, और शहर में अपनी नगरपालिका में।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "এখন ভাতা কত?",
+      "a": "1 অগস্ট 2026 থেকে প্রতি মাসে ₹1,500, আগে ছিল ₹1,000।"
+    },
+    {
+      "q": "কোন কোন ভাতা বেড়েছে?",
+      "a": "রাজ্যের বার্ধক্য, বিধবা ও প্রতিবন্ধী ভাতা, এবং পশ্চিমবঙ্গে দেওয়া জাতীয় বার্ধক্য, বিধবা ও প্রতিবন্ধী পেনশন (IGNOAPS, IGNWPS ও IGNDPS)।"
+    },
+    {
+      "q": "বাড়তি টাকার জন্য কি আবেদন করতে হবে?",
+      "a": "না। বাড়তি টাকা সব যোগ্য প্রাপক বর্তমান DBT ব্যবস্থাতেই পাবেন।"
+    },
+    {
+      "q": "নতুন ভাতার জন্য কোথায় আবেদন করব?",
+      "a": "গ্রামে আপনার গ্রাম পঞ্চায়েত বা ব্লক উন্নয়ন অফিসে, আর শহরে আপনার পুরসভায়।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://newsonair.gov.in/west-bengal-govt-raises-monthly-financial-assistance-under-social-welfare-pension-schemes/",
+      "title": "News On AIR (21 Jul 2026): West Bengal raises old age, widow and disability pensions from ₹1,000 to ₹1,500 from 1 August 2026 (State schemes and NSAP)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://newsonair.gov.in/hi/west-bengal-state-government-increases-monthly-pensions-for-senior-citizens-widows-and-persons-with-disabilities/",
+      "title": "News On AIR Hindi (21 Jul 2026): monthly pensions raised to ₹1,500",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2187327&reg=3&lang=1",
+      "title": "PIB Backgrounder (7 Nov 2025): National Social Assistance Programme - eligibility, DBT, identification by panchayats and municipalities",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://newsonair.gov.in/bn/%e0%a6%ac%e0%a6%b9%e0%a7%81-%e0%a6%b8%e0%a6%82%e0%a6%96%e0%a7%8d%e0%a6%af%e0%a6%95-%e0%a6%a8%e0%a6%a4%e0%a7%81%e0%a6%a8-%e0%a6%89%e0%a6%aa%e0%a6%ad%e0%a7%8b%e0%a6%95%e0%a7%8d%e0%a6%a4%e0%a6%be/",
+      "title": "News On AIR Bengali (13 Aug 2026): Annapurna Yojana and disability / widow pensions",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "partly verified",
+  "notes": "VERIFY RUN 2027-01-01: ₹1,000 -> ₹1,500 from 1 Aug 2026 via DBT, for the State social welfare pension schemes (old age, widow, disability) AND the NSAP IGNOAPS/IGNWPS/IGNDPS in WB - read on News On AIR (English + Hindi, 21 Jul 2026; 'official order released yesterday'). NSAP eligibility read on PIB backgrounder 7 Nov 2025. NOT CONFIRMED (kept off the page): which State department runs each pension (P&RD vs WCD&SW), State pension age/income rules (Jai Bangla umbrella: Jai Johar ST, Taposili Bandhu SC, Manabik disability, state widow pension - whether these are the 'social welfare pension schemes' raised is not stated by name), documents, helpline. prd.wb.gov.in refused by the proxy (403, not allowed); wb.gov.in resets TLS. official_url is the State portal home page (not opened this run). Slug changed from west-bengal-social-security-pensions to social-security-pensions-west-bengal (brief's example). Overlaps with central national-social-assistance-programme (which shows the central share ₹200/₹300/₹500)."
+}

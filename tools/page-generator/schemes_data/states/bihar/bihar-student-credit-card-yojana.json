@@ -1,0 +1,235 @@
+{
+  "slug": "bihar-student-credit-card-yojana",
+  "level": "state",
+  "state": "bihar",
+  "name_en": "Bihar Student Credit Card Yojana (BSCC)",
+  "name_hi": "बिहार स्टूडेंट क्रेडिट कार्ड योजना (BSCC)",
+  "name_bn": "বিহার স্টুডেন্ট ক্রেডিট কার্ড যোজনা (BSCC)",
+  "ministry": "Government of Bihar, Education Department (Bihar State Education Finance Corporation)",
+  "ministry_hi": "बिहार सरकार, शिक्षा विभाग (बिहार राज्य शिक्षा वित्त निगम)",
+  "ministry_bn": "বিহার সরকার, শিক্ষা দপ্তর (বিহার রাজ্য শিক্ষা বিত্ত নিগম)",
+  "category": "children and education",
+  "audience": [
+    "students"
+  ],
+  "summary": "Bihar Student Credit Card: an interest-free education loan of up to ₹4 lakh for higher studies, repaid over up to 7 or 10 years after the course.",
+  "summary_hi": "बिहार स्टूडेंट क्रेडिट कार्ड: उच्च शिक्षा के लिए ₹4 लाख तक का ब्याज-मुक्त शिक्षा ऋण, जिसे पढ़ाई के बाद 7 या 10 साल तक में चुकाया जा सकता है।",
+  "summary_bn": "বিহার স্টুডেন্ট ক্রেডিট কার্ড: উচ্চশিক্ষার জন্য ₹4 লাখ পর্যন্ত সুদমুক্ত শিক্ষাঋণ, পড়া শেষের পর 7 বা 10 বছর পর্যন্ত সময়ে শোধ করা যায়।",
+  "benefits": [
+    "An education loan of up to ₹4 lakh through the Bihar State Education Finance Corporation.",
+    "The loan is now interest-free for all applicants (earlier 4%, and 1% for women, persons with disability and transgender applicants). Students already repaying pay back only the remaining principal, without interest.",
+    "Repayment starts after a moratorium of one year after the course ends: loans up to ₹2 lakh in up to 84 monthly instalments (7 years), larger loans in up to 120 instalments (10 years).",
+    "Fees are paid to the institution; students not in the college hostel also get a set amount for living costs and for books and study material.",
+    "Recovery is put on hold if you have no job or income (with a declaration every June and December), and the loan is waived if the student dies."
+  ],
+  "benefits_hi": [
+    "बिहार राज्य शिक्षा वित्त निगम के ज़रिए ₹4 लाख तक का शिक्षा ऋण।",
+    "अब यह ऋण सभी आवेदकों के लिए ब्याज-मुक्त है (पहले 4%, और महिलाओं, दिव्यांगों व ट्रांसजेंडर आवेदकों के लिए 1%)। जो पहले से ऋण चुका रहे हैं, उन्हें सिर्फ़ बचा हुआ मूलधन बिना ब्याज लौटाना है।",
+    "पढ़ाई ख़त्म होने के एक साल की मोहलत के बाद वापसी शुरू: ₹2 लाख तक का ऋण ज़्यादा से ज़्यादा 84 मासिक किस्तों (7 साल) में, उससे बड़ा ऋण 120 किस्तों (10 साल) तक में।",
+    "फ़ीस सीधे संस्थान को दी जाती है; कॉलेज हॉस्टल में न रहने वाले छात्रों को रहने के ख़र्च और किताबों व पढ़ाई की सामग्री के लिए तय राशि भी मिलती है।",
+    "नौकरी या आय न होने पर वसूली रोकी जाती है (हर जून और दिसंबर में शपथ पत्र देकर), और छात्र की मृत्यु होने पर ऋण माफ़ किया जाता है।"
+  ],
+  "benefits_bn": [
+    "বিহার রাজ্য শিক্ষা বিত্ত নিগমের মাধ্যমে ₹4 লাখ পর্যন্ত শিক্ষাঋণ।",
+    "এখন এই ঋণ সব আবেদনকারীর জন্য সুদমুক্ত (আগে 4%, আর মহিলা, প্রতিবন্ধী ও রূপান্তরকামী আবেদনকারীদের 1%)। যাঁরা আগে থেকে ঋণ শোধ করছেন, তাঁদের শুধু বাকি আসল টাকা সুদ ছাড়া ফেরত দিতে হবে।",
+    "পড়া শেষ হওয়ার এক বছরের ছাড়ের পর শোধ শুরু: ₹2 লাখ পর্যন্ত ঋণ সর্বোচ্চ 84টি মাসিক কিস্তিতে (7 বছর), তার বেশি হলে সর্বোচ্চ 120টি কিস্তিতে (10 বছর)।",
+    "ফি সরাসরি প্রতিষ্ঠানকে দেওয়া হয়; কলেজ হস্টেলে না থাকলে থাকার খরচ আর বই ও পড়াশোনার সামগ্রীর জন্য নির্দিষ্ট টাকাও মেলে।",
+    "চাকরি বা আয় না থাকলে আদায় স্থগিত থাকে (প্রতি জুন ও ডিসেম্বরে হলফনামা দিয়ে), আর ছাত্রছাত্রীর মৃত্যু হলে ঋণ মকুব হয়।"
+  ],
+  "eligibility": [
+    "A resident of Bihar who passed Class 12 (Class 10 for polytechnic courses) from a recognised institution in Bihar; students from the border blocks who passed from a school or board in Jharkhand, Uttar Pradesh or West Bengal can also apply.",
+    "Admitted to, or selected for, a higher-education course at an institution recognised by the relevant regulator (in Bihar or elsewhere), from the approved course list.",
+    "Aged 25 or below on the date of application (up to 30 for postgraduate courses that need a degree for admission).",
+    "Not getting an allowance, scholarship, another student credit card or education loan, or other government assistance."
+  ],
+  "eligibility_hi": [
+    "बिहार के निवासी जिन्होंने बिहार के किसी मान्यता प्राप्त संस्थान से 12वीं (पॉलिटेक्निक के लिए 10वीं) पास की हो; सीमावर्ती प्रखंडों के वे छात्र भी आवेदन कर सकते हैं जिन्होंने झारखंड, उत्तर प्रदेश या पश्चिम बंगाल के स्कूल या बोर्ड से पास किया हो।",
+    "संबंधित नियामक से मान्यता प्राप्त संस्थान (बिहार में या बाहर) में मंज़ूर सूची के किसी उच्च शिक्षा पाठ्यक्रम में नामांकन हुआ हो या चयन हुआ हो।",
+    "आवेदन की तारीख़ पर उम्र 25 साल से ज़्यादा न हो (जिन स्नातकोत्तर पाठ्यक्रमों में दाख़िले के लिए स्नातक ज़रूरी है, उनके लिए 30 साल तक)।",
+    "कोई भत्ता, छात्रवृत्ति, दूसरा स्टूडेंट क्रेडिट कार्ड या शिक्षा ऋण, या अन्य सरकारी सहायता न मिल रही हो।"
+  ],
+  "eligibility_bn": [
+    "বিহারের বাসিন্দা, যিনি বিহারের কোনো স্বীকৃত প্রতিষ্ঠান থেকে দ্বাদশ শ্রেণি (পলিটেকনিকের জন্য দশম শ্রেণি) পাশ করেছেন; সীমান্তবর্তী ব্লকের যে ছাত্রছাত্রীরা ঝাড়খণ্ড, উত্তরপ্রদেশ বা পশ্চিমবঙ্গের স্কুল বা বোর্ড থেকে পাশ করেছেন, তাঁরাও আবেদন করতে পারেন।",
+    "সংশ্লিষ্ট নিয়ামকের স্বীকৃত প্রতিষ্ঠানে (বিহারে বা বাইরে) অনুমোদিত তালিকার কোনো উচ্চশিক্ষা কোর্সে ভর্তি হয়েছেন বা নির্বাচিত হয়েছেন।",
+    "আবেদনের তারিখে বয়স 25 বছরের বেশি নয় (যে স্নাতকোত্তর কোর্সে ভর্তির জন্য স্নাতক লাগে, সেখানে 30 বছর পর্যন্ত)।",
+    "কোনো ভাতা, বৃত্তি, অন্য স্টুডেন্ট ক্রেডিট কার্ড বা শিক্ষাঋণ, বা অন্য সরকারি সাহায্য পাচ্ছেন না।"
+  ],
+  "exclusions": [
+    "A second degree at the same level (for example a second BA or BSc); this does not apply to technical or management courses such as an MBA or MCA.",
+    "If you drop out, the remaining instalments of the loan are not paid."
+  ],
+  "exclusions_hi": [
+    "उसी स्तर की दूसरी डिग्री (जैसे दूसरा BA या BSc); यह नियम तकनीकी या प्रबंधन पाठ्यक्रमों, जैसे MBA या MCA, पर लागू नहीं होता।",
+    "पढ़ाई बीच में छोड़ने पर ऋण की बाक़ी किस्तें नहीं दी जातीं।"
+  ],
+  "exclusions_bn": [
+    "একই স্তরের দ্বিতীয় ডিগ্রি (যেমন দ্বিতীয় BA বা BSc); তবে MBA বা MCA-র মতো কারিগরি বা ম্যানেজমেন্ট কোর্সে এই নিয়ম খাটে না।",
+    "মাঝপথে পড়া ছেড়ে দিলে ঋণের বাকি কিস্তি আর দেওয়া হয় না।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Register on 7nishchay-yuvaupmission.bihar.gov.in ('New Application Registration') with your mobile number and email; you get an OTP, then log in and choose the Student Credit Card scheme. No documents are uploaded online."
+    ],
+    "offline": [
+      "Take the printed application and your original documents to your District Registration and Counselling Centre (DRCC) for verification."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "7nishchay-yuvaupmission.bihar.gov.in पर मोबाइल नंबर और ईमेल से पंजीकरण करें ('New Application Registration'); OTP मिलने के बाद लॉग इन करके स्टूडेंट क्रेडिट कार्ड योजना चुनें। ऑनलाइन कोई दस्तावेज़ अपलोड नहीं करना है।"
+    ],
+    "offline": [
+      "आवेदन का प्रिंट और मूल दस्तावेज़ लेकर सत्यापन के लिए अपने ज़िला निबंधन एवं परामर्श केंद्र (DRCC) जाएँ।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "7nishchay-yuvaupmission.bihar.gov.in-এ মোবাইল নম্বর আর ইমেল দিয়ে রেজিস্টার করুন ('New Application Registration'); OTP পেয়ে লগ ইন করে স্টুডেন্ট ক্রেডিট কার্ড প্রকল্প বেছে নিন। অনলাইনে কোনো নথি আপলোড করতে হয় না।"
+    ],
+    "offline": [
+      "আবেদনের প্রিন্ট আর আসল নথি নিয়ে যাচাইয়ের জন্য আপনার জেলা নিবন্ধন ও পরামর্শ কেন্দ্রে (DRCC) যান।"
+    ]
+  },
+  "documents": [
+    "Aadhaar card of the applicant and the co-applicant (parent, husband or guardian)",
+    "Class 10 and Class 12 (Class 10 for polytechnic) mark sheets and certificates, and those of the last exam passed",
+    "Scholarship or free-education certificate, if any",
+    "Bank passbook copy showing branch, account number and IFSC",
+    "Admission certificate showing the course duration (or the prospectus for an institution outside Bihar) and the fee details",
+    "Two passport-size photos each of the applicant and co-applicant",
+    "Address proof: residence certificate, bank passbook first page, electricity or phone bill, passport, driving licence or voter ID"
+  ],
+  "documents_hi": [
+    "आवेदक और सह-आवेदक (माता/पिता/पति/अभिभावक) का आधार कार्ड",
+    "10वीं और 12वीं (पॉलिटेक्निक के लिए 10वीं) की अंक-तालिका और प्रमाण पत्र, और आख़िरी पास परीक्षा के भी",
+    "छात्रवृत्ति या निःशुल्क शिक्षा का प्रमाण पत्र, अगर हो",
+    "बैंक पासबुक की कॉपी जिसमें शाखा, खाता संख्या और IFSC हो",
+    "पाठ्यक्रम की अवधि वाला नामांकन प्रमाण पत्र (बिहार से बाहर के संस्थान के लिए विवरणिका) और फ़ीस का ब्योरा",
+    "आवेदक और सह-आवेदक के दो-दो पासपोर्ट साइज़ फ़ोटो",
+    "पते का प्रमाण: आवासीय प्रमाण पत्र, बैंक पासबुक का पहला पन्ना, बिजली या टेलीफ़ोन बिल, पासपोर्ट, ड्राइविंग लाइसेंस या मतदाता पहचान पत्र"
+  ],
+  "documents_bn": [
+    "আবেদনকারী আর সহ-আবেদনকারীর (বাবা/মা/স্বামী/অভিভাবক) আধার কার্ড",
+    "দশম আর দ্বাদশ শ্রেণির (পলিটেকনিকের জন্য দশম) মার্কশিট ও শংসাপত্র, আর শেষ পাশ করা পরীক্ষারও",
+    "বৃত্তি বা বিনামূল্যে শিক্ষার শংসাপত্র, যদি থাকে",
+    "ব্যাংক পাসবইয়ের কপি, যাতে শাখা, অ্যাকাউন্ট নম্বর আর IFSC আছে",
+    "কোর্সের মেয়াদ লেখা ভর্তির শংসাপত্র (বিহারের বাইরের প্রতিষ্ঠান হলে প্রসপেক্টাস) আর ফি-র বিবরণ",
+    "আবেদনকারী ও সহ-আবেদনকারীর দুটি করে পাসপোর্ট সাইজের ছবি",
+    "ঠিকানার প্রমাণ: বাসস্থানের শংসাপত্র, ব্যাংক পাসবইয়ের প্রথম পাতা, বিদ্যুৎ বা টেলিফোন বিল, পাসপোর্ট, ড্রাইভিং লাইসেন্স বা ভোটার পরিচয়পত্র"
+  ],
+  "status_check": [
+    "Log in on 7nishchay-yuvaupmission.bihar.gov.in and open 'Application Status'. You also get updates by SMS and email."
+  ],
+  "status_check_hi": [
+    "7nishchay-yuvaupmission.bihar.gov.in पर लॉग इन करके 'Application Status' देखें। SMS और ईमेल से भी जानकारी मिलती है।"
+  ],
+  "status_check_bn": [
+    "7nishchay-yuvaupmission.bihar.gov.in-এ লগ ইন করে 'Application Status' দেখুন। SMS আর ইমেলেও খবর আসে।"
+  ],
+  "helpline": [
+    "Toll-free helpline of the 7 Nishchay Yuva Upmission schemes: 1800 345 6444"
+  ],
+  "helpline_hi": [
+    "सात निश्चय युवा उपमिशन योजनाओं की टोल-फ़्री हेल्पलाइन: 1800 345 6444"
+  ],
+  "helpline_bn": [
+    "সাত নিশ্চয় যুব উপমিশন প্রকল্পগুলির টোল-ফ্রি হেল্পলাইন: 1800 345 6444"
+  ],
+  "official_url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/",
+  "apply_url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/",
+  "finder": {
+    "age_min": 16,
+    "age_max": 30,
+    "gender": "any",
+    "occupation": [
+      "student"
+    ],
+    "residence": "any",
+    "states": [
+      "bihar"
+    ]
+  },
+  "finder_note": "For Bihar students going into higher education; age limit 25 (30 for some postgraduate courses).",
+  "finder_note_hi": "उच्च शिक्षा में जाने वाले बिहार के छात्रों के लिए; उम्र सीमा 25 साल (कुछ स्नातकोत्तर पाठ्यक्रमों में 30)।",
+  "finder_note_bn": "উচ্চশিক্ষায় যাওয়া বিহারের ছাত্রছাত্রীদের জন্য; বয়সসীমা 25 বছর (কিছু স্নাতকোত্তর কোর্সে 30)।",
+  "related_calculators": [],
+  "related_schemes": [
+    "pm-vidyalaxmi",
+    "national-scholarship-portal",
+    "mukhyamantri-nishchay-swayam-sahayata-bhatta-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "Is the Bihar Student Credit Card loan really interest-free?",
+      "a": "Yes. The revised scheme guideline says the loan is now given interest-free to all applicants, and those already repaying return only the remaining principal without interest."
+    },
+    {
+      "q": "How long do I get to repay?",
+      "a": "Repayment starts one year after the course ends. Loans up to ₹2 lakh can be repaid in up to 84 monthly instalments and larger loans in up to 120."
+    },
+    {
+      "q": "What if I do not get a job?",
+      "a": "Recovery is put on hold while you have no job, self-employment or other income, if you give a declaration at the DRCC every June and December."
+    },
+    {
+      "q": "Can I use it for a course outside Bihar?",
+      "a": "Yes, if the institution is recognised by the relevant regulator and the course is on the approved list. You must have passed Class 12 from Bihar (or a listed border-area board)."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "क्या बिहार स्टूडेंट क्रेडिट कार्ड का ऋण सच में ब्याज-मुक्त है?",
+      "a": "हाँ। संशोधित दिशा-निर्देश के अनुसार अब यह ऋण सभी आवेदकों को ब्याज-मुक्त दिया जाता है, और जो पहले से चुका रहे हैं वे सिर्फ़ बचा मूलधन बिना ब्याज लौटाएँगे।"
+    },
+    {
+      "q": "ऋण चुकाने के लिए कितना समय मिलता है?",
+      "a": "पढ़ाई ख़त्म होने के एक साल बाद वापसी शुरू होती है। ₹2 लाख तक का ऋण ज़्यादा से ज़्यादा 84 मासिक किस्तों में और उससे बड़ा ऋण 120 किस्तों तक में चुकाया जा सकता है।"
+    },
+    {
+      "q": "अगर नौकरी न मिले तो?",
+      "a": "जब तक नौकरी, स्वरोज़गार या कोई आय नहीं है, वसूली रुकी रहती है; इसके लिए हर जून और दिसंबर में DRCC पर शपथ पत्र देना होता है।"
+    },
+    {
+      "q": "क्या बिहार से बाहर के पाठ्यक्रम के लिए मिल सकता है?",
+      "a": "हाँ, अगर संस्थान संबंधित नियामक से मान्यता प्राप्त है और पाठ्यक्रम मंज़ूर सूची में है। 12वीं बिहार से (या तय सीमावर्ती बोर्ड से) पास होनी चाहिए।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "বিহার স্টুডেন্ট ক্রেডিট কার্ডের ঋণ কি সত্যিই সুদমুক্ত?",
+      "a": "হ্যাঁ। সংশোধিত নির্দেশিকা অনুযায়ী এখন এই ঋণ সব আবেদনকারীকে সুদমুক্ত দেওয়া হয়, আর যাঁরা আগে থেকে শোধ করছেন তাঁরা শুধু বাকি আসল সুদ ছাড়া ফেরত দেবেন।"
+    },
+    {
+      "q": "ঋণ শোধের জন্য কত সময় পাওয়া যায়?",
+      "a": "পড়া শেষের এক বছর পরে শোধ শুরু। ₹2 লাখ পর্যন্ত ঋণ সর্বোচ্চ 84টি মাসিক কিস্তিতে, তার বেশি হলে সর্বোচ্চ 120টি কিস্তিতে শোধ করা যায়।"
+    },
+    {
+      "q": "চাকরি না পেলে কী হবে?",
+      "a": "চাকরি, স্বনিযুক্তি বা অন্য আয় না থাকলে আদায় স্থগিত থাকে; এর জন্য প্রতি জুন ও ডিসেম্বরে DRCC-তে হলফনামা দিতে হয়।"
+    },
+    {
+      "q": "বিহারের বাইরের কোর্সের জন্য পাওয়া যায় কি?",
+      "a": "হ্যাঁ, যদি প্রতিষ্ঠানটি সংশ্লিষ্ট নিয়ামকের স্বীকৃত হয় আর কোর্সটি অনুমোদিত তালিকায় থাকে। দ্বাদশ শ্রেণি বিহার থেকে (বা নির্দিষ্ট সীমান্ত এলাকার বোর্ড থেকে) পাশ করা চাই।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/resources/New_Guideline_Final_Update1.pdf",
+      "title": "Education Department, Government of Bihar: revised Bihar Student Credit Card Yojana guideline (loan up to ₹4 lakh, interest-free for all, 84/120 instalments, eligibility, documents)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/faq",
+      "title": "7 Nishchay Yuva Upmission portal: FAQ (eligibility, one scheme per applicant, application process, toll-free 18003456444)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://newsonair.gov.in/hi/%E0%A4%AC%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B0-%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0-%E0%A4%A8%E0%A5%87-%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%82%E0%A4%A1%E0%A5%87%E0%A4%82%E0%A4%9F-%E0%A4%95/",
+      "title": "Akashvani News (Hindi): Bihar makes the ₹4 lakh Student Credit Card loan interest-free (earlier 4%, 1% for women, disabled and transgender applicants) (2025)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "STATE VERIFY 2027-01-01: read the revised guideline PDF (Kruti Dev text converted), the FAQ, home page and AIR Hindi. CORRECTIONS vs research: effective date '16 September 2025' NOT CONFIRMED on an official page (removed; the AIR article is undated in the fetched text); repayment 84/120 months is in the official guideline (not only news); added age limit 25 (30 for some PG), border-state rule, moratorium 1 year, hold on recovery, death waiver, one-scheme rule, helpline 1800 345 6444. Living-cost/book amounts are in annexures not read (not stated). Scanned Letter 355 of 17.10.2025 not readable (no OCR). Finder age_min 16 is a practical floor for Class 12 pass, not an official rule."
+}

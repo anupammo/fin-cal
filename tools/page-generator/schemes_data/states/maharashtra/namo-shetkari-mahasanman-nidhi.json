@@ -1,0 +1,179 @@
+{
+  "slug": "namo-shetkari-mahasanman-nidhi",
+  "level": "state",
+  "state": "maharashtra",
+  "name_en": "Namo Shetkari Mahasanman Nidhi Yojana",
+  "name_hi": "नमो शेतकरी महासन्मान निधी योजना",
+  "name_bn": "নমো শেতকরী মহাসম্মান নিধি যোজনা",
+  "ministry": "Government of Maharashtra, Agriculture Department",
+  "ministry_hi": "महाराष्ट्र सरकार, कृषि विभाग",
+  "ministry_bn": "মহারাষ্ট্র সরকার, কৃষি দপ্তর",
+  "category": "agriculture",
+  "audience": [
+    "farmers"
+  ],
+  "summary": "Namo Shetkari: Maharashtra pays PM-KISAN farmer families in the state an extra ₹6,000 a year, so they get ₹12,000 a year in all.",
+  "summary_hi": "नमो शेतकरी: महाराष्ट्र सरकार राज्य के PM-KISAN किसान परिवारों को हर साल ₹6,000 अलग से देती है, यानी कुल ₹12,000 सालाना।",
+  "summary_bn": "নমো শেতকরী: মহারাষ্ট্র সরকার রাজ্যের PM-KISAN কৃষক পরিবারগুলিকে বছরে আরও ₹6,000 দেয়, অর্থাৎ মোট বছরে ₹12,000।",
+  "benefits": [
+    "₹6,000 a year from the Government of Maharashtra, paid into the bank account by DBT.",
+    "This is on top of ₹6,000 a year from PM-KISAN, so an eligible farmer family gets ₹12,000 a year in all."
+  ],
+  "benefits_hi": [
+    "महाराष्ट्र सरकार की ओर से हर साल ₹6,000, जो DBT से बैंक खाते में आते हैं।",
+    "यह PM-KISAN के सालाना ₹6,000 के अलावा है, यानी पात्र किसान परिवार को कुल ₹12,000 सालाना मिलते हैं।"
+  ],
+  "benefits_bn": [
+    "মহারাষ্ট্র সরকারের তরফে বছরে ₹6,000, DBT-র মাধ্যমে ব্যাংক অ্যাকাউন্টে আসে।",
+    "এটি PM-KISAN-এর বছরে ₹6,000-এর অতিরিক্ত, অর্থাৎ যোগ্য কৃষক পরিবার বছরে মোট ₹12,000 পান।"
+  ],
+  "eligibility": [
+    "Farmer families in Maharashtra who are beneficiaries of PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)."
+  ],
+  "eligibility_hi": [
+    "महाराष्ट्र के वे किसान परिवार जो PM-KISAN (प्रधानमंत्री किसान सम्मान निधि) के लाभार्थी हैं।"
+  ],
+  "eligibility_bn": [
+    "মহারাষ্ট্রের সেই কৃষক পরিবার, যাঁরা PM-KISAN (প্রধানমন্ত্রী কিষাণ সম্মান নিধি)-র সুবিধাভোগী।"
+  ],
+  "exclusions": [
+    "Farmers who are not PM-KISAN beneficiaries (the PM-KISAN exclusions, such as income-tax payers and institutional landholders, apply)."
+  ],
+  "exclusions_hi": [
+    "जो किसान PM-KISAN के लाभार्थी नहीं हैं (PM-KISAN की शर्तें, जैसे आयकरदाता और संस्थागत भूमिधारक बाहर, यहाँ भी लागू हैं)।"
+  ],
+  "exclusions_bn": [
+    "যে কৃষকরা PM-KISAN-এর সুবিধাভোগী নন (PM-KISAN-এর শর্ত, যেমন আয়করদাতা ও প্রাতিষ্ঠানিক জমির মালিক বাদ, এখানেও প্রযোজ্য)।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "No separate application is described: the scheme is for PM-KISAN beneficiaries in Maharashtra. Register for PM-KISAN on pmkisan.gov.in and keep its e-KYC and Aadhaar-linked bank account up to date."
+    ],
+    "offline": [
+      "If your name is missing, ask the village agriculture assistant or the taluka agriculture office."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "अलग आवेदन की बात नहीं कही गई है: योजना महाराष्ट्र के PM-KISAN लाभार्थियों के लिए है। pmkisan.gov.in पर PM-KISAN में पंजीकरण करें और उसका e-KYC और आधार से जुड़ा बैंक खाता अपडेट रखें।"
+    ],
+    "offline": [
+      "अगर नाम नहीं है तो गाँव के कृषि सहायक या तालुका कृषि कार्यालय से पूछें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "আলাদা আবেদনের কথা বলা নেই: প্রকল্পটি মহারাষ্ট্রের PM-KISAN সুবিধাভোগীদের জন্য। pmkisan.gov.in-এ PM-KISAN-এ নাম নথিভুক্ত করুন এবং তার e-KYC ও আধার-যুক্ত ব্যাংক অ্যাকাউন্ট হালনাগাদ রাখুন।"
+    ],
+    "offline": [
+      "নাম না থাকলে গ্রামের কৃষি সহায়ক বা তালুকা কৃষি অফিসে জিজ্ঞেস করুন।"
+    ]
+  },
+  "documents": [
+    "The same as for PM-KISAN: Aadhaar, land record and an Aadhaar-linked bank account"
+  ],
+  "documents_hi": [
+    "वही जो PM-KISAN के लिए: आधार, ज़मीन का रिकॉर्ड और आधार से जुड़ा बैंक खाता"
+  ],
+  "documents_bn": [
+    "PM-KISAN-এর মতোই: আধার, জমির রেকর্ড আর আধার-যুক্ত ব্যাংক অ্যাকাউন্ট"
+  ],
+  "status_check": [
+    "Ask the taluka agriculture office; the Agriculture Department's website also links the scheme's state portal."
+  ],
+  "status_check_hi": [
+    "तालुका कृषि कार्यालय से पूछें; कृषि विभाग की वेबसाइट पर योजना के राज्य पोर्टल का लिंक भी है।"
+  ],
+  "status_check_bn": [
+    "তালুকা কৃষি অফিসে জিজ্ঞেস করুন; কৃষি দপ্তরের ওয়েবসাইটে প্রকল্পের রাজ্য পোর্টালের লিংকও আছে।"
+  ],
+  "helpline": [
+    "Taluka agriculture office (no scheme helpline number listed here yet)"
+  ],
+  "helpline_hi": [
+    "तालुका कृषि कार्यालय (योजना का हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है)"
+  ],
+  "helpline_bn": [
+    "তালুকা কৃষি অফিস (প্রকল্পের হেল্পলাইন নম্বর এখনও এখানে দেওয়া হয়নি)"
+  ],
+  "official_url": "https://krishi.maharashtra.gov.in/",
+  "apply_url": null,
+  "finder": {
+    "age_min": 18,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "farmer"
+    ],
+    "residence": "any",
+    "states": [
+      "maharashtra"
+    ]
+  },
+  "finder_note": "Only for farmer families who already get PM-KISAN.",
+  "finder_note_hi": "सिर्फ़ उन किसान परिवारों के लिए जिन्हें पहले से PM-KISAN मिलता है।",
+  "finder_note_bn": "শুধু সেই কৃষক পরিবারের জন্য, যাঁরা আগে থেকেই PM-KISAN পান।",
+  "related_calculators": [],
+  "related_schemes": [
+    "pm-kisan-maandhan",
+    "magel-tyala-saur-krushi-pump-yojana",
+    "mukhyamantri-baliraja-mofat-veej-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "How much does Namo Shetkari pay?",
+      "a": "₹6,000 a year from the Government of Maharashtra, on top of PM-KISAN's ₹6,000, so ₹12,000 a year in all."
+    },
+    {
+      "q": "Who is eligible?",
+      "a": "Farmer families in Maharashtra who are PM-KISAN beneficiaries."
+    },
+    {
+      "q": "Why did I not get the money?",
+      "a": "Check that your PM-KISAN registration, e-KYC and Aadhaar-linked bank account are complete, then ask the taluka agriculture office."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "नमो शेतकरी योजना में कितना मिलता है?",
+      "a": "महाराष्ट्र सरकार से हर साल ₹6,000, PM-KISAN के ₹6,000 के ऊपर, यानी कुल ₹12,000 सालाना।"
+    },
+    {
+      "q": "कौन पात्र है?",
+      "a": "महाराष्ट्र के वे किसान परिवार जो PM-KISAN के लाभार्थी हैं।"
+    },
+    {
+      "q": "मुझे पैसा क्यों नहीं मिला?",
+      "a": "देखें कि PM-KISAN पंजीकरण, e-KYC और आधार से जुड़ा बैंक खाता पूरा है, फिर तालुका कृषि कार्यालय से पूछें।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "নমো শেতকরী যোজনায় কত পাওয়া যায়?",
+      "a": "মহারাষ্ট্র সরকারের কাছ থেকে বছরে ₹6,000, PM-KISAN-এর ₹6,000-এর ওপরে, অর্থাৎ মোট বছরে ₹12,000।"
+    },
+    {
+      "q": "কারা যোগ্য?",
+      "a": "মহারাষ্ট্রের সেই কৃষক পরিবার, যাঁরা PM-KISAN-এর সুবিধাভোগী।"
+    },
+    {
+      "q": "টাকা পাইনি কেন?",
+      "a": "দেখুন PM-KISAN-এ নাম নথিভুক্তি, e-KYC আর আধার-যুক্ত ব্যাংক অ্যাকাউন্ট সম্পূর্ণ আছে কি না, তারপর তালুকা কৃষি অফিসে জিজ্ঞেস করুন।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1971575",
+      "title": "PIB, 26 Oct 2023: launch of Namo Shetkari Mahasanman Nidhi Yojana — additional ₹6,000 a year to PM-KISAN beneficiaries in Maharashtra (over 86 lakh)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://krishi.maharashtra.gov.in/",
+      "title": "Agriculture Department, Government of Maharashtra: home page (Namo Shetkari disbursement counter and link to the state portal)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "partly verified",
+  "notes": "VERIFY RUN 2027-01-01: PIB launch release read (₹6,000 a year extra for PM-KISAN beneficiaries; ₹12,000 in all); krishi.maharashtra.gov.in home page shows a live Namo Shetkari counter (97,26,544 farmer disbursals, ₹8,893 crore, cumulative) — scheme is active. NOT CONFIRMED (removed): three instalments of ₹2,000 (not on an official page read this run); 2026 link with the farm loan waiver; automatic inclusion wording (reworded to \"no separate application is described\"). State portal nsmny.mahait.org is not on the allowlist (not linked). Budget speech PDF on maharashtra.gov.in not fetched (host not in allowlist)."
+}

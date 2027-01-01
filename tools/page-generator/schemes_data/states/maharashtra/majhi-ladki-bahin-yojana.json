@@ -1,0 +1,230 @@
+{
+  "slug": "majhi-ladki-bahin-yojana",
+  "level": "state",
+  "state": "maharashtra",
+  "name_en": "Mukhyamantri Majhi Ladki Bahin Yojana",
+  "name_hi": "मुख्यमंत्री माझी लाडकी बहीण योजना",
+  "name_bn": "মুখ্যমন্ত্রী মাঝি লাডকি বহীণ যোজনা",
+  "ministry": "Government of Maharashtra, Women and Child Development Department",
+  "ministry_hi": "महाराष्ट्र सरकार, महिला एवं बाल विकास विभाग",
+  "ministry_bn": "মহারাষ্ট্র সরকার, নারী ও শিশু উন্নয়ন দপ্তর",
+  "category": "women and girls",
+  "audience": [
+    "women"
+  ],
+  "summary": "Ladki Bahin: ₹1,500 a month to eligible women in Maharashtra aged 21 to 65 from families earning up to ₹2.5 lakh a year; e-KYC is compulsory.",
+  "summary_hi": "लाडकी बहीण: महाराष्ट्र की 21 से 65 साल की पात्र महिलाओं को, जिनके परिवार की सालाना आय ₹2.5 लाख तक है, हर महीने ₹1,500; e-KYC ज़रूरी है।",
+  "summary_bn": "লাডকি বহীণ: মহারাষ্ট্রের 21 থেকে 65 বছরের যোগ্য মহিলাদের, যাঁদের পরিবারের বার্ষিক আয় ₹2.5 লাখ পর্যন্ত, মাসে ₹1,500; e-KYC বাধ্যতামূলক।",
+  "benefits": [
+    "₹1,500 a month, paid into the woman's bank account by direct benefit transfer (DBT)."
+  ],
+  "benefits_hi": [
+    "हर महीने ₹1,500, जो सीधे लाभ अंतरण (DBT) से महिला के बैंक खाते में आते हैं।"
+  ],
+  "benefits_bn": [
+    "মাসে ₹1,500, সরাসরি সুবিধা হস্তান্তর (DBT)-এর মাধ্যমে মহিলার ব্যাংক অ্যাকাউন্টে আসে।"
+  ],
+  "eligibility": [
+    "A woman in Maharashtra aged 21 to 65.",
+    "Annual family income of up to ₹2.5 lakh.",
+    "e-KYC completed on the official portal."
+  ],
+  "eligibility_hi": [
+    "महाराष्ट्र की 21 से 65 साल की महिला।",
+    "परिवार की सालाना आय ₹2.5 लाख तक हो।",
+    "आधिकारिक पोर्टल पर e-KYC पूरा किया हो।"
+  ],
+  "eligibility_bn": [
+    "মহারাষ্ট্রের 21 থেকে 65 বছর বয়সী মহিলা।",
+    "পরিবারের বার্ষিক আয় ₹2.5 লাখ পর্যন্ত।",
+    "সরকারি পোর্টালে e-KYC সম্পূর্ণ করা থাকতে হবে।"
+  ],
+  "exclusions": [
+    "Women from families with an annual income above ₹2.5 lakh.",
+    "Women younger than 21 or older than 65.",
+    "Beneficiaries found ineligible when applications are scrutinised."
+  ],
+  "exclusions_hi": [
+    "जिन परिवारों की सालाना आय ₹2.5 लाख से ज़्यादा है, उनकी महिलाएँ।",
+    "21 साल से कम या 65 साल से ज़्यादा उम्र की महिलाएँ।",
+    "जाँच में अपात्र पाई गई लाभार्थी।"
+  ],
+  "exclusions_bn": [
+    "যে পরিবারের বার্ষিক আয় ₹2.5 লাখের বেশি, সেই পরিবারের মহিলারা।",
+    "21 বছরের কম বা 65 বছরের বেশি বয়সী মহিলারা।",
+    "যাচাইয়ে অযোগ্য প্রমাণিত সুবিধাভোগীরা।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Beneficiaries complete e-KYC on the official portal, ladakibahin.maharashtra.gov.in.",
+      "Check on the portal whether new registrations are open before you apply."
+    ],
+    "offline": [
+      "Women whose husband or father has died, or who are divorced, do their own e-KYC and then submit the certificate or court order to the district Women and Child Development officer."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "लाभार्थी आधिकारिक पोर्टल ladakibahin.maharashtra.gov.in पर e-KYC पूरा करें।",
+      "आवेदन से पहले पोर्टल पर देख लें कि नए पंजीकरण खुले हैं या नहीं।"
+    ],
+    "offline": [
+      "जिन महिलाओं के पति या पिता जीवित नहीं हैं, या जिनका तलाक़ हो चुका है, वे ख़ुद e-KYC करें और फिर प्रमाण पत्र या अदालत का आदेश ज़िले के महिला एवं बाल विकास अधिकारी के पास जमा करें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "সুবিধাভোগীরা সরকারি পোর্টাল ladakibahin.maharashtra.gov.in-এ e-KYC সম্পূর্ণ করুন।",
+      "আবেদনের আগে পোর্টালে দেখে নিন নতুন নাম নথিভুক্তি চালু আছে কি না।"
+    ],
+    "offline": [
+      "যে মহিলাদের স্বামী বা বাবা জীবিত নেই, বা যাঁদের বিবাহবিচ্ছেদ হয়েছে, তাঁরা নিজে e-KYC করে শংসাপত্র বা আদালতের আদেশ জেলার নারী ও শিশু উন্নয়ন আধিকারিকের কাছে জমা দিন।"
+    ]
+  },
+  "documents": [
+    "Aadhaar, for e-KYC",
+    "If the husband or father has died, or you are divorced: the death certificate, divorce certificate or a true copy of the court order",
+    "Other documents as listed on the official portal"
+  ],
+  "documents_hi": [
+    "e-KYC के लिए आधार",
+    "पति या पिता जीवित न हों या तलाक़ हुआ हो तो: मृत्यु प्रमाण पत्र, तलाक़ प्रमाण पत्र या अदालत के आदेश की सत्यापित प्रति",
+    "आधिकारिक पोर्टल पर बताए गए बाक़ी दस्तावेज़"
+  ],
+  "documents_bn": [
+    "e-KYC-র জন্য আধার",
+    "স্বামী বা বাবা জীবিত না থাকলে বা বিবাহবিচ্ছেদ হলে: মৃত্যু শংসাপত্র, বিবাহবিচ্ছেদের শংসাপত্র বা আদালতের আদেশের প্রত্যয়িত প্রতিলিপি",
+    "সরকারি পোর্টালে দেওয়া অন্যান্য নথি"
+  ],
+  "status_check": [
+    "Log in on ladakibahin.maharashtra.gov.in to see your application and e-KYC status."
+  ],
+  "status_check_hi": [
+    "आवेदन और e-KYC की स्थिति देखने के लिए ladakibahin.maharashtra.gov.in पर लॉग-इन करें।"
+  ],
+  "status_check_bn": [
+    "আবেদন আর e-KYC-র অবস্থা দেখতে ladakibahin.maharashtra.gov.in-এ লগ-ইন করুন।"
+  ],
+  "helpline": [
+    "Scheme helpline: not listed here yet; ask the district Women and Child Development office."
+  ],
+  "helpline_hi": [
+    "योजना हेल्पलाइन: अभी यहाँ नहीं दी गई है; ज़िले के महिला एवं बाल विकास कार्यालय से पूछें।"
+  ],
+  "helpline_bn": [
+    "প্রকল্পের হেল্পলাইন: এখনও এখানে দেওয়া হয়নি; জেলার নারী ও শিশু উন্নয়ন দপ্তরে জিজ্ঞেস করুন।"
+  ],
+  "official_url": "https://ladakibahin.maharashtra.gov.in/",
+  "apply_url": "https://ladakibahin.maharashtra.gov.in/",
+  "finder": {
+    "age_min": 21,
+    "age_max": 65,
+    "gender": "female",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "maharashtra"
+    ],
+    "income_max": 250000
+  },
+  "finder_note": "e-KYC on the official portal is compulsory to keep getting the money.",
+  "finder_note_hi": "पैसा मिलता रहे, इसके लिए आधिकारिक पोर्टल पर e-KYC ज़रूरी है।",
+  "finder_note_bn": "টাকা পেতে থাকার জন্য সরকারি পোর্টালে e-KYC বাধ্যতামূলক।",
+  "related_calculators": [],
+  "related_schemes": [
+    "pm-jan-dhan-yojana",
+    "mahila-samman-savings-certificate",
+    "sanjay-gandhi-niradhar-anudan-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "How much does Ladki Bahin pay?",
+      "a": "₹1,500 a month, paid by DBT into the woman's bank account."
+    },
+    {
+      "q": "Who can get it?",
+      "a": "Women in Maharashtra aged 21 to 65 whose family income is up to ₹2.5 lakh a year."
+    },
+    {
+      "q": "Is e-KYC compulsory?",
+      "a": "Yes. All beneficiaries must complete e-KYC on ladakibahin.maharashtra.gov.in. Check the portal for the current deadline."
+    },
+    {
+      "q": "Do I have to pay anyone to register?",
+      "a": "No. Never pay an agent or official; the scheme is free and handled only through the official portal and government offices."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "लाडकी बहीण योजना में कितना पैसा मिलता है?",
+      "a": "हर महीने ₹1,500, जो DBT से महिला के बैंक खाते में आते हैं।"
+    },
+    {
+      "q": "यह किसे मिल सकता है?",
+      "a": "महाराष्ट्र की 21 से 65 साल की उन महिलाओं को, जिनके परिवार की सालाना आय ₹2.5 लाख तक है।"
+    },
+    {
+      "q": "क्या e-KYC ज़रूरी है?",
+      "a": "हाँ। सभी लाभार्थियों को ladakibahin.maharashtra.gov.in पर e-KYC पूरा करना होता है। मौजूदा आख़िरी तारीख़ पोर्टल पर देखें।"
+    },
+    {
+      "q": "क्या पंजीकरण के लिए किसी को पैसे देने होंगे?",
+      "a": "नहीं। किसी एजेंट या अधिकारी को पैसे न दें; योजना मुफ़्त है और सिर्फ़ आधिकारिक पोर्टल और सरकारी दफ़्तरों से चलती है।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "লাডকি বহীণ যোজনায় কত টাকা পাওয়া যায়?",
+      "a": "মাসে ₹1,500, DBT-র মাধ্যমে মহিলার ব্যাংক অ্যাকাউন্টে আসে।"
+    },
+    {
+      "q": "কারা পেতে পারেন?",
+      "a": "মহারাষ্ট্রের 21 থেকে 65 বছরের সেই মহিলারা, যাঁদের পরিবারের বার্ষিক আয় ₹2.5 লাখ পর্যন্ত।"
+    },
+    {
+      "q": "e-KYC কি বাধ্যতামূলক?",
+      "a": "হ্যাঁ। সব সুবিধাভোগীকে ladakibahin.maharashtra.gov.in-এ e-KYC করতে হয়। বর্তমান শেষ তারিখ পোর্টালে দেখুন।"
+    },
+    {
+      "q": "নাম নথিভুক্তির জন্য কাউকে টাকা দিতে হবে?",
+      "a": "না। কোনো এজেন্ট বা আধিকারিককে টাকা দেবেন না; প্রকল্পটি বিনামূল্যে, শুধু সরকারি পোর্টাল আর সরকারি দপ্তরের মাধ্যমে চলে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://newsonair.gov.in/mr/tag/mukhyamantri-ladki-bahin-yojana/",
+      "title": "All India Radio News (Marathi), 12 Jan 2026: regular/pending ₹1,500 monthly benefit may be paid during the civic-poll code; no advance for January",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://newsonair.gov.in/mr/majhi-ladki-bahin-yojana/",
+      "title": "All India Radio News (Marathi), 19 Sep 2025: e-KYC compulsory for all beneficiaries on ladakibahin.maharashtra.gov.in",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://newsonair.gov.in/mr/tag/ladki-bahin-yojana/",
+      "title": "All India Radio News (Marathi), 17 Nov 2025: e-KYC deadline extended to 31 Dec; rule for women whose husband/father has died or who are divorced",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://newsonair.gov.in/mr/ladki-bahin-yojna-e-kyc/",
+      "title": "All India Radio News (Marathi), 13 Dec 2025: one-time e-KYC correction by 31 Dec",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://newsonair.gov.in/age-limit-for-mukhyamantri-majhi-ladki-bahin-yojana-extended-to-65-years-announces-maharashtra-cm/",
+      "title": "All India Radio News, 2 Jul 2024: age limit extended to 65; ₹1,500 a month; do not pay bribes",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://newsonair.gov.in/mr/laadki-bahin-yojna/",
+      "title": "All India Radio News (Marathi), 25 Aug 2025: scrutiny of 26 lakh beneficiaries flagged as ineligible",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "partly verified",
+  "notes": "VERIFY RUN 2027-01-01. ladakibahin.maharashtra.gov.in returned HTTP 403 (origin block) to curl and Chromium, so the portal itself was NOT read; facts come from All India Radio News (newsonair.gov.in). CONFIRMED: ₹1,500/month still paid (AIR 12 Jan 2026: Dec+Jan = ₹3,000); age 21-65 (AIR 2 Jul 2024); income ₹2.5 lakh (AIR tag page, 21 Jan 2025); e-KYC compulsory (AIR 19 Sep 2025), deadline extended to 31 Dec 2025 (AIR 17 Nov 2025), one-time correction by 31 Dec 2025 (AIR 13 Dec 2025). NOT CONFIRMED (removed from page fields): ₹2,100 increase (only election promises; no official order found, amount kept at ₹1,500); any 2026 e-KYC deadline; whether new registrations are open (page tells users to check the portal); detailed exclusion list (income-tax payer, government employee, four-wheeler, MP/MLA family) and the \"difference up to ₹1,500\" rule (UMANG/district snippets only); full document list; helpline 181. Research said domicile/marital-status categories (married, widowed, divorced, deserted, one unmarried woman per family) — not read on an official page this run, left out."
+}

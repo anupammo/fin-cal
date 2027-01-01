@@ -1,0 +1,196 @@
+{
+  "slug": "mukhyamantri-pratigya-yojana",
+  "level": "state",
+  "state": "bihar",
+  "name_en": "Mukhyamantri Pratigya Yojana (CM-PRATIGYA internship scheme)",
+  "name_hi": "मुख्यमंत्री प्रतिज्ञा योजना (CM-PRATIGYA इंटर्नशिप योजना)",
+  "name_bn": "মুখ্যমন্ত্রী প্রতিজ্ঞা যোজনা (CM-PRATIGYA ইন্টার্নশিপ প্রকল্প)",
+  "ministry": "Government of Bihar, Department of Youth, Employment and Skill Development (Bihar Skill Development Mission)",
+  "ministry_hi": "बिहार सरकार, युवा, रोज़गार एवं कौशल विकास विभाग (बिहार कौशल विकास मिशन)",
+  "ministry_bn": "বিহার সরকার, যুব, কর্মসংস্থান ও দক্ষতা উন্নয়ন দপ্তর (বিহার দক্ষতা উন্নয়ন মিশন)",
+  "category": "employment and business",
+  "audience": [
+    "students",
+    "workers"
+  ],
+  "summary": "CM-PRATIGYA: paid internships of 3 to 12 months for Bihar youth aged 18 to 28, with a stipend of ₹4,000 to ₹6,000 a month by DBT.",
+  "summary_hi": "CM-PRATIGYA: 18 से 28 साल के बिहार के युवाओं के लिए 3 से 12 महीने की इंटर्नशिप, DBT से हर महीने ₹4,000 से ₹6,000 तक का स्टाइपेंड।",
+  "summary_bn": "CM-PRATIGYA: 18 থেকে 28 বছরের বিহারের তরুণদের জন্য 3 থেকে 12 মাসের ইন্টার্নশিপ, DBT-তে মাসে ₹4,000 থেকে ₹6,000 স্টাইপেন্ড।",
+  "benefits": [
+    "An internship of at least 3 months and up to 12 months with a PSU, government body, Bihar MSME or large company.",
+    "A monthly stipend by DBT during the internship: ₹4,000 (Class 12 pass), ₹5,000 (ITI / diploma holders), ₹6,000 (graduates and postgraduates). The amount is linked to monthly attendance.",
+    "An extra ₹2,000 a month for the first three months if the internship is outside your home district, or ₹5,000 a month for the whole internship if it is outside Bihar.",
+    "A government certificate after you complete the internship."
+  ],
+  "benefits_hi": [
+    "किसी PSU, सरकारी संस्था, बिहार के MSME या बड़ी कंपनी में कम से कम 3 और ज़्यादा से ज़्यादा 12 महीने की इंटर्नशिप।",
+    "इंटर्नशिप के दौरान DBT से मासिक स्टाइपेंड: ₹4,000 (12वीं पास), ₹5,000 (ITI / डिप्लोमा धारक), ₹6,000 (स्नातक और स्नातकोत्तर)। राशि हर महीने की उपस्थिति से जुड़ी है।",
+    "इंटर्नशिप अपने गृह ज़िले से बाहर हो तो पहले तीन महीने हर महीने ₹2,000 अतिरिक्त, और बिहार से बाहर हो तो पूरी इंटर्नशिप के दौरान हर महीने ₹5,000 अतिरिक्त।",
+    "इंटर्नशिप पूरी होने पर सरकारी प्रमाण पत्र।"
+  ],
+  "benefits_bn": [
+    "কোনো PSU, সরকারি সংস্থা, বিহারের MSME বা বড় কোম্পানিতে অন্তত 3 মাস থেকে সর্বোচ্চ 12 মাসের ইন্টার্নশিপ।",
+    "ইন্টার্নশিপের সময় DBT-তে মাসিক স্টাইপেন্ড: ₹4,000 (দ্বাদশ পাশ), ₹5,000 (ITI / ডিপ্লোমা), ₹6,000 (স্নাতক ও স্নাতকোত্তর)। টাকা মাসিক হাজিরার সঙ্গে যুক্ত।",
+    "নিজের জেলার বাইরে ইন্টার্নশিপ হলে প্রথম তিন মাস মাসে ₹2,000 বাড়তি, আর বিহারের বাইরে হলে গোটা ইন্টার্নশিপ জুড়ে মাসে ₹5,000 বাড়তি।",
+    "ইন্টার্নশিপ শেষ করলে সরকারি শংসাপত্র।"
+  ],
+  "eligibility": [
+    "A permanent resident of Bihar aged 18 to 28 on the date of application.",
+    "At least Class 12 pass, or an ITI / diploma holder, or has completed government skill training or another certificate course of 6 months or more, or a graduate / postgraduate in any subject."
+  ],
+  "eligibility_hi": [
+    "बिहार के स्थायी निवासी, आवेदन की तारीख़ पर उम्र 18 से 28 साल।",
+    "कम से कम 12वीं पास, या ITI / डिप्लोमा धारक, या सरकारी कौशल प्रशिक्षण या 6 महीने या उससे लंबा कोई सर्टिफ़िकेट कोर्स पूरा किया हो, या किसी भी विषय में स्नातक / स्नातकोत्तर।"
+  ],
+  "eligibility_bn": [
+    "বিহারের স্থায়ী বাসিন্দা, আবেদনের তারিখে বয়স 18 থেকে 28 বছর।",
+    "অন্তত দ্বাদশ পাশ, বা ITI / ডিপ্লোমাধারী, বা সরকারি দক্ষতা প্রশিক্ষণ বা 6 মাস বা তার বেশি সময়ের কোনো সার্টিফিকেট কোর্স শেষ করেছেন, বা যে কোনো বিষয়ে স্নাতক / স্নাতকোত্তর।"
+  ],
+  "exclusions": [
+    "Candidates currently in any skill training, apprenticeship, internship or student training programme under a central or state government scheme.",
+    "Candidates who are presently employed.",
+    "It is an internship with a stipend, not a job."
+  ],
+  "exclusions_hi": [
+    "जो उम्मीदवार अभी केंद्र या राज्य सरकार की किसी योजना के तहत कौशल प्रशिक्षण, अप्रेंटिसशिप, इंटर्नशिप या छात्र प्रशिक्षण कार्यक्रम में हैं।",
+    "जो उम्मीदवार अभी नौकरी कर रहे हैं।",
+    "यह स्टाइपेंड वाली इंटर्नशिप है, नौकरी नहीं।"
+  ],
+  "exclusions_bn": [
+    "যে প্রার্থীরা এখন কেন্দ্র বা রাজ্য সরকারের কোনো প্রকল্পে দক্ষতা প্রশিক্ষণ, অ্যাপ্রেন্টিসশিপ, ইন্টার্নশিপ বা ছাত্র প্রশিক্ষণ কর্মসূচিতে আছেন।",
+    "যে প্রার্থীরা এখন চাকরি করছেন।",
+    "এটি স্টাইপেন্ড-সহ ইন্টার্নশিপ, চাকরি নয়।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Register on cmpratigya.bihar.gov.in as a candidate, complete your profile and upload the required documents.",
+      "Browse the internship openings and apply; establishments shortlist candidates.",
+      "Shortlisted candidates get their documents verified by the DRCC or the District Employment Officer, then accept the offer letter and join."
+    ],
+    "offline": []
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "cmpratigya.bihar.gov.in पर उम्मीदवार के रूप में पंजीकरण करें, प्रोफ़ाइल पूरी करें और ज़रूरी दस्तावेज़ अपलोड करें।",
+      "उपलब्ध इंटर्नशिप देखें और आवेदन करें; संस्थान उम्मीदवारों को शॉर्टलिस्ट करते हैं।",
+      "शॉर्टलिस्ट हुए उम्मीदवारों के दस्तावेज़ों का सत्यापन DRCC या ज़िला नियोजन पदाधिकारी करते हैं, फिर ऑफ़र लेटर स्वीकार करके इंटर्नशिप शुरू करें।"
+    ],
+    "offline": []
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "cmpratigya.bihar.gov.in-এ প্রার্থী হিসেবে রেজিস্টার করুন, প্রোফাইল সম্পূর্ণ করুন আর দরকারি নথি আপলোড করুন।",
+      "ইন্টার্নশিপের সুযোগগুলি দেখে আবেদন করুন; প্রতিষ্ঠানগুলি প্রার্থী বাছাই করে।",
+      "বাছাই হওয়া প্রার্থীদের নথি যাচাই করে DRCC বা জেলা কর্মসংস্থান আধিকারিক; তারপর অফার লেটার গ্রহণ করে কাজে যোগ দিন।"
+    ],
+    "offline": []
+  },
+  "documents": [
+    "The documents the portal asks you to upload when you complete your profile.",
+    "A bank account for the DBT stipend"
+  ],
+  "documents_hi": [
+    "प्रोफ़ाइल पूरी करते समय पोर्टल पर अपलोड करने के लिए माँगे गए दस्तावेज़।",
+    "DBT स्टाइपेंड के लिए बैंक खाता"
+  ],
+  "documents_bn": [
+    "প্রোফাইল সম্পূর্ণ করার সময় পোর্টাল যে নথি আপলোড করতে বলে।",
+    "DBT স্টাইপেন্ডের জন্য ব্যাংক অ্যাকাউন্ট"
+  ],
+  "status_check": [
+    "Log in on cmpratigya.bihar.gov.in to see your applications, shortlisting and offers."
+  ],
+  "status_check_hi": [
+    "अपने आवेदन, शॉर्टलिस्ट और ऑफ़र देखने के लिए cmpratigya.bihar.gov.in पर लॉग इन करें।"
+  ],
+  "status_check_bn": [
+    "আবেদন, বাছাই আর অফার দেখতে cmpratigya.bihar.gov.in-এ লগ ইন করুন।"
+  ],
+  "helpline": [
+    "CM-PRATIGYA toll-free: 1800 296 5656",
+    "Bihar Skill Development Mission, 5th Floor, Niyojan Bhawan, Patna 800001"
+  ],
+  "helpline_hi": [
+    "CM-PRATIGYA टोल-फ़्री: 1800 296 5656",
+    "बिहार कौशल विकास मिशन, 5वीं मंज़िल, नियोजन भवन, पटना 800001"
+  ],
+  "helpline_bn": [
+    "CM-PRATIGYA টোল-ফ্রি: 1800 296 5656",
+    "বিহার দক্ষতা উন্নয়ন মিশন, 5 তলা, নিয়োজন ভবন, পাটনা 800001"
+  ],
+  "official_url": "https://cmpratigya.bihar.gov.in/",
+  "apply_url": "https://cmpratigya.bihar.gov.in/",
+  "finder": {
+    "age_min": 18,
+    "age_max": 28,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "bihar"
+    ]
+  },
+  "finder_note": "For Bihar youth aged 18 to 28 who are not employed or already in a government training or internship programme.",
+  "finder_note_hi": "18 से 28 साल के बिहार के उन युवाओं के लिए जो नौकरी में नहीं हैं और किसी सरकारी प्रशिक्षण या इंटर्नशिप में पहले से नहीं हैं।",
+  "finder_note_bn": "18 থেকে 28 বছরের বিহারের সেই তরুণদের জন্য, যাঁরা চাকরিতে নেই এবং আগে থেকে কোনো সরকারি প্রশিক্ষণ বা ইন্টার্নশিপে নেই।",
+  "related_calculators": [],
+  "related_schemes": [
+    "mukhyamantri-nishchay-swayam-sahayata-bhatta-yojana",
+    "bihar-student-credit-card-yojana",
+    "pm-viksit-bharat-rozgar-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "How much stipend does CM-PRATIGYA pay?",
+      "a": "₹4,000 a month for Class 12 pass, ₹5,000 for ITI or diploma holders and ₹6,000 for graduates and postgraduates, paid by DBT and linked to attendance."
+    },
+    {
+      "q": "Is there extra help if the internship is far from home?",
+      "a": "Yes. ₹2,000 a month for the first three months if it is outside your home district, or ₹5,000 a month for the whole internship if it is outside Bihar."
+    },
+    {
+      "q": "How long is the internship?",
+      "a": "At least 3 months and up to 12 months, depending on the establishment's needs and your interest."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "CM-PRATIGYA में कितना स्टाइपेंड मिलता है?",
+      "a": "12वीं पास को हर महीने ₹4,000, ITI या डिप्लोमा धारकों को ₹5,000 और स्नातक व स्नातकोत्तर को ₹6,000; भुगतान DBT से और उपस्थिति के आधार पर।"
+    },
+    {
+      "q": "इंटर्नशिप घर से दूर हो तो क्या अतिरिक्त मदद मिलती है?",
+      "a": "हाँ। गृह ज़िले से बाहर हो तो पहले तीन महीने हर महीने ₹2,000, और बिहार से बाहर हो तो पूरी इंटर्नशिप में हर महीने ₹5,000।"
+    },
+    {
+      "q": "इंटर्नशिप कितने समय की होती है?",
+      "a": "कम से कम 3 महीने और ज़्यादा से ज़्यादा 12 महीने, संस्थान की ज़रूरत और आपकी रुचि के अनुसार।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "CM-PRATIGYA-য় কত স্টাইপেন্ড মেলে?",
+      "a": "দ্বাদশ পাশ হলে মাসে ₹4,000, ITI বা ডিপ্লোমা হলে ₹5,000, আর স্নাতক ও স্নাতকোত্তর হলে ₹6,000; টাকা DBT-তে আসে, হাজিরার ভিত্তিতে।"
+    },
+    {
+      "q": "ইন্টার্নশিপ বাড়ি থেকে দূরে হলে বাড়তি সাহায্য মেলে কি?",
+      "a": "হ্যাঁ। নিজের জেলার বাইরে হলে প্রথম তিন মাস মাসে ₹2,000, আর বিহারের বাইরে হলে গোটা ইন্টার্নশিপে মাসে ₹5,000।"
+    },
+    {
+      "q": "ইন্টার্নশিপ কত দিনের?",
+      "a": "অন্তত 3 মাস থেকে সর্বোচ্চ 12 মাস, প্রতিষ্ঠানের প্রয়োজন আর আপনার আগ্রহ অনুযায়ী।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://cmpratigya.bihar.gov.in/",
+      "title": "CM-PRATIGYA official portal, Department of Youth, Employment and Skill Development / BSDM, Government of Bihar (eligibility, stipend, sustenance allowance, duration, steps, toll-free 1800 296 5656; text read from the portal's own application bundle)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "STATE VERIFY 2027-01-01: the portal is a JavaScript app; its English/Hindi text was read from https://cmpratigya.bihar.gov.in/static/js/main.fb684d8b.js (same official host). CORRECTIONS vs research: sustenance allowance is ₹2,000/month for the first 3 months (outside home district) and ₹5,000/month for the entire internship (outside Bihar), not 'up to 3 months' for both; eligibility adds 6-month skill/certificate courses; exclusions now the official ones (in government training/apprenticeship/internship, or employed); stipend linked to monthly attendance; helpline now the official toll-free number. Portal says registrations began September 2025 and a 5,000-internship proof-of-concept runs in FY 2025-26. Exact document list NOT CONFIRMED (not stated on the portal text), so the page is generic."
+}

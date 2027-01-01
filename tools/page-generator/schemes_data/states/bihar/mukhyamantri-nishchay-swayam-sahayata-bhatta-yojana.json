@@ -1,0 +1,208 @@
+{
+  "slug": "mukhyamantri-nishchay-swayam-sahayata-bhatta-yojana",
+  "level": "state",
+  "state": "bihar",
+  "name_en": "Mukhyamantri Nishchay Swayam Sahayata Bhatta Yojana (self-help allowance)",
+  "name_hi": "मुख्यमंत्री निश्चय स्वयं सहायता भत्ता योजना",
+  "name_bn": "মুখ্যমন্ত্রী নিশ্চয় স্বয়ং সহায়তা ভাতা যোজনা",
+  "ministry": "Government of Bihar (7 Nishchay Yuva Upmission: Education, Planning and Development, and Youth, Employment and Skill Development Departments)",
+  "ministry_hi": "बिहार सरकार (सात निश्चय युवा उपमिशन: शिक्षा, योजना एवं विकास, और युवा, रोज़गार एवं कौशल विकास विभाग)",
+  "ministry_bn": "বিহার সরকার (সাত নিশ্চয় যুব উপমিশন: শিক্ষা, পরিকল্পনা ও উন্নয়ন, এবং যুব, কর্মসংস্থান ও দক্ষতা উন্নয়ন দপ্তর)",
+  "category": "employment and business",
+  "audience": [
+    "workers"
+  ],
+  "summary": "Bihar's self-help allowance: ₹1,000 a month for up to 2 years for job-seeking youth aged 20 to 25 who passed Class 12 or graduated.",
+  "summary_hi": "बिहार का स्वयं सहायता भत्ता: 12वीं पास या स्नातक, नौकरी ढूँढ रहे 20 से 25 साल के युवाओं को 2 साल तक हर महीने ₹1,000।",
+  "summary_bn": "বিহারের স্বয়ং সহায়তা ভাতা: দ্বাদশ পাশ বা স্নাতক, কাজ খুঁজছেন এমন 20 থেকে 25 বছরের তরুণদের 2 বছর পর্যন্ত মাসে ₹1,000।",
+  "benefits": [
+    "₹1,000 a month for a maximum of two years while you look for work.",
+    "Compulsory free training in language, communication and basic computer skills under the Kushal Yuva Programme (240 hours, about 3 months)."
+  ],
+  "benefits_hi": [
+    "काम ढूँढने के दौरान ज़्यादा से ज़्यादा दो साल तक हर महीने ₹1,000।",
+    "कुशल युवा कार्यक्रम के तहत भाषा, संवाद और बुनियादी कंप्यूटर का अनिवार्य मुफ़्त प्रशिक्षण (240 घंटे, लगभग 3 महीने)।"
+  ],
+  "benefits_bn": [
+    "কাজ খোঁজার সময় সর্বোচ্চ দুই বছর মাসে ₹1,000।",
+    "কুশল যুব কর্মসূচিতে ভাষা, যোগাযোগ আর প্রাথমিক কম্পিউটারের বাধ্যতামূলক বিনামূল্যে প্রশিক্ষণ (240 ঘণ্টা, প্রায় 3 মাস)।"
+  ],
+  "eligibility": [
+    "A permanent resident of Bihar aged 20 to 25.",
+    "Passed Intermediate (Class 12) from a recognised institution in Bihar and not in further studies; since September 2025 unemployed graduates in arts, science and commerce who are not studying further can also apply.",
+    "Unemployed and looking for work: not in a government, private or non-government job and not self-employed.",
+    "Not getting any allowance, scholarship, student credit card, education loan or other government assistance."
+  ],
+  "eligibility_hi": [
+    "बिहार के स्थायी निवासी, उम्र 20 से 25 साल।",
+    "बिहार के किसी मान्यता प्राप्त संस्थान से इंटर (12वीं) पास और आगे की पढ़ाई नहीं कर रहे; सितंबर 2025 से कला, विज्ञान और वाणिज्य के बेरोज़गार स्नातक भी, जो आगे नहीं पढ़ रहे, आवेदन कर सकते हैं।",
+    "बेरोज़गार हों और काम ढूँढ रहे हों: सरकारी, निजी या ग़ैर-सरकारी नौकरी न हो और स्वरोज़गार भी न हो।",
+    "कोई भत्ता, छात्रवृत्ति, स्टूडेंट क्रेडिट कार्ड, शिक्षा ऋण या अन्य सरकारी सहायता न मिल रही हो।"
+  ],
+  "eligibility_bn": [
+    "বিহারের স্থায়ী বাসিন্দা, বয়স 20 থেকে 25 বছর।",
+    "বিহারের কোনো স্বীকৃত প্রতিষ্ঠান থেকে ইন্টার (দ্বাদশ) পাশ এবং আর পড়াশোনা করছেন না; সেপ্টেম্বর 2025 থেকে কলা, বিজ্ঞান ও বাণিজ্যের বেকার স্নাতকরাও, যাঁরা আর পড়ছেন না, আবেদন করতে পারেন।",
+    "বেকার এবং কাজ খুঁজছেন: সরকারি, বেসরকারি বা অসরকারি চাকরি নেই, স্বনিযুক্তও নন।",
+    "কোনো ভাতা, বৃত্তি, স্টুডেন্ট ক্রেডিট কার্ড, শিক্ষাঋণ বা অন্য সরকারি সাহায্য পাচ্ছেন না।"
+  ],
+  "exclusions": [
+    "Youth who are still studying, employed or self-employed.",
+    "Anyone already getting another government allowance, scholarship or education loan.",
+    "You can take only one of the three 7 Nishchay youth schemes (self-help allowance, Student Credit Card, Kushal Yuva Programme); the Kushal Yuva training is compulsory for allowance holders."
+  ],
+  "exclusions_hi": [
+    "जो युवा अभी पढ़ रहे हैं, नौकरी कर रहे हैं या स्वरोज़गार में हैं।",
+    "जिन्हें पहले से कोई दूसरा सरकारी भत्ता, छात्रवृत्ति या शिक्षा ऋण मिल रहा है।",
+    "सात निश्चय की तीन युवा योजनाओं (स्वयं सहायता भत्ता, स्टूडेंट क्रेडिट कार्ड, कुशल युवा कार्यक्रम) में से सिर्फ़ एक का लाभ लिया जा सकता है; भत्ता पाने वालों के लिए कुशल युवा प्रशिक्षण अनिवार्य है।"
+  ],
+  "exclusions_bn": [
+    "যে তরুণরা এখনও পড়ছেন, চাকরি করছেন বা স্বনিযুক্ত।",
+    "যাঁরা আগে থেকেই অন্য কোনো সরকারি ভাতা, বৃত্তি বা শিক্ষাঋণ পাচ্ছেন।",
+    "সাত নিশ্চয়ের তিনটি যুব প্রকল্পের (স্বয়ং সহায়তা ভাতা, স্টুডেন্ট ক্রেডিট কার্ড, কুশল যুব কর্মসূচি) মধ্যে শুধু একটির সুবিধা নেওয়া যায়; ভাতা পেলে কুশল যুব প্রশিক্ষণ বাধ্যতামূলক।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Register on 7nishchay-yuvaupmission.bihar.gov.in ('New Application Registration') with your mobile number and email, verify the OTP, log in and choose the self-help allowance. No documents are uploaded online."
+    ],
+    "offline": [
+      "Within 60 days of applying online, visit your District Registration and Counselling Centre (DRCC) on any working day, 10 am to 5 pm, with your original documents for verification.",
+      "Get your bank account seeded with Aadhaar so the allowance can be paid."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "7nishchay-yuvaupmission.bihar.gov.in पर मोबाइल नंबर और ईमेल से पंजीकरण करें ('New Application Registration'), OTP की जाँच के बाद लॉग इन करके स्वयं सहायता भत्ता चुनें। ऑनलाइन कोई दस्तावेज़ अपलोड नहीं करना है।"
+    ],
+    "offline": [
+      "ऑनलाइन आवेदन के 60 दिनों के अंदर किसी भी कार्य दिवस पर सुबह 10 से शाम 5 बजे के बीच मूल दस्तावेज़ों के साथ अपने ज़िला निबंधन एवं परामर्श केंद्र (DRCC) जाकर सत्यापन कराएँ।",
+      "भत्ते के भुगतान के लिए अपने बैंक खाते को आधार से जुड़वा (सीडिंग) लें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "7nishchay-yuvaupmission.bihar.gov.in-এ মোবাইল নম্বর আর ইমেল দিয়ে রেজিস্টার করুন ('New Application Registration'), OTP যাচাই করে লগ ইন করুন আর স্বয়ং সহায়তা ভাতা বেছে নিন। অনলাইনে কোনো নথি আপলোড করতে হয় না।"
+    ],
+    "offline": [
+      "অনলাইনে আবেদনের 60 দিনের মধ্যে যে কোনো কাজের দিনে সকাল 10টা থেকে বিকেল 5টার মধ্যে আসল নথি নিয়ে আপনার জেলা নিবন্ধন ও পরামর্শ কেন্দ্রে (DRCC) গিয়ে যাচাই করান।",
+      "ভাতা পেতে আপনার ব্যাংক অ্যাকাউন্ট আধারের সঙ্গে যুক্ত (সিডিং) করিয়ে নিন।"
+    ]
+  },
+  "documents": [
+    "Original documents for verification at the DRCC; the checklist is on the portal's 'How to Apply' page.",
+    "Class 12 certificate (and your degree, if applying as a graduate)",
+    "A bank account seeded with Aadhaar"
+  ],
+  "documents_hi": [
+    "DRCC पर सत्यापन के लिए मूल दस्तावेज़; चेकलिस्ट पोर्टल के 'How to Apply' पेज पर है।",
+    "12वीं का प्रमाण पत्र (स्नातक के रूप में आवेदन करने पर डिग्री भी)",
+    "आधार से जुड़ा (सीडेड) बैंक खाता"
+  ],
+  "documents_bn": [
+    "DRCC-তে যাচাইয়ের জন্য আসল নথি; তালিকা পোর্টালের 'How to Apply' পাতায় আছে।",
+    "দ্বাদশ শ্রেণির শংসাপত্র (স্নাতক হিসেবে আবেদন করলে ডিগ্রিও)",
+    "আধারের সঙ্গে যুক্ত (সিডেড) ব্যাংক অ্যাকাউন্ট"
+  ],
+  "status_check": [
+    "Open 'Application Status' on 7nishchay-yuvaupmission.bihar.gov.in. A PDF of the application is also emailed to you once the process is complete."
+  ],
+  "status_check_hi": [
+    "7nishchay-yuvaupmission.bihar.gov.in पर 'Application Status' खोलें। प्रक्रिया पूरी होने पर आवेदन की PDF आपके ईमेल पर भी आती है।"
+  ],
+  "status_check_bn": [
+    "7nishchay-yuvaupmission.bihar.gov.in-এ 'Application Status' খুলুন। প্রক্রিয়া শেষ হলে আবেদনের PDF আপনার ইমেলেও আসে।"
+  ],
+  "helpline": [
+    "Toll-free helpline of the 7 Nishchay Yuva Upmission schemes: 1800 345 6444"
+  ],
+  "helpline_hi": [
+    "सात निश्चय युवा उपमिशन योजनाओं की टोल-फ़्री हेल्पलाइन: 1800 345 6444"
+  ],
+  "helpline_bn": [
+    "সাত নিশ্চয় যুব উপমিশন প্রকল্পগুলির টোল-ফ্রি হেল্পলাইন: 1800 345 6444"
+  ],
+  "official_url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/",
+  "apply_url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/",
+  "finder": {
+    "age_min": 20,
+    "age_max": 25,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "bihar"
+    ]
+  },
+  "finder_note": "For unemployed Bihar youth aged 20 to 25 who passed Class 12 or graduated and are not studying.",
+  "finder_note_hi": "20 से 25 साल के उन बेरोज़गार बिहारी युवाओं के लिए जो 12वीं पास या स्नातक हैं और पढ़ाई नहीं कर रहे।",
+  "finder_note_bn": "20 থেকে 25 বছরের সেই বেকার বিহারি তরুণদের জন্য, যাঁরা দ্বাদশ পাশ বা স্নাতক এবং পড়াশোনা করছেন না।",
+  "related_calculators": [],
+  "related_schemes": [
+    "mukhyamantri-pratigya-yojana",
+    "bihar-student-credit-card-yojana",
+    "pm-viksit-bharat-rozgar-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "How much is the self-help allowance and for how long?",
+      "a": "₹1,000 a month for a maximum of two years."
+    },
+    {
+      "q": "Can graduates apply?",
+      "a": "Yes. Since September 2025 unemployed graduates in arts, science and commerce aged 20 to 25 who are not studying further can also get it. Earlier it was only for Class 12 pass youth."
+    },
+    {
+      "q": "Do I have to do any training?",
+      "a": "Yes. Kushal Yuva Programme training in language, communication and basic computers is compulsory for those who get the allowance."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "स्वयं सहायता भत्ता कितना है और कितने समय तक मिलता है?",
+      "a": "हर महीने ₹1,000, ज़्यादा से ज़्यादा दो साल तक।"
+    },
+    {
+      "q": "क्या स्नातक आवेदन कर सकते हैं?",
+      "a": "हाँ। सितंबर 2025 से कला, विज्ञान और वाणिज्य के 20 से 25 साल के बेरोज़गार स्नातक, जो आगे नहीं पढ़ रहे, भी इसे पा सकते हैं। पहले यह सिर्फ़ 12वीं पास युवाओं के लिए था।"
+    },
+    {
+      "q": "क्या कोई प्रशिक्षण लेना होगा?",
+      "a": "हाँ। भत्ता पाने वालों के लिए कुशल युवा कार्यक्रम का भाषा, संवाद और बुनियादी कंप्यूटर प्रशिक्षण अनिवार्य है।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "স্বয়ং সহায়তা ভাতা কত আর কতদিন পাওয়া যায়?",
+      "a": "মাসে ₹1,000, সর্বোচ্চ দুই বছর।"
+    },
+    {
+      "q": "স্নাতকরা কি আবেদন করতে পারেন?",
+      "a": "হ্যাঁ। সেপ্টেম্বর 2025 থেকে কলা, বিজ্ঞান ও বাণিজ্যের 20 থেকে 25 বছরের বেকার স্নাতকরা, যাঁরা আর পড়ছেন না, এটি পেতে পারেন। আগে এটি শুধু দ্বাদশ পাশ তরুণদের জন্য ছিল।"
+    },
+    {
+      "q": "কোনো প্রশিক্ষণ নিতে হবে কি?",
+      "a": "হ্যাঁ। ভাতা পেলে কুশল যুব কর্মসূচির ভাষা, যোগাযোগ আর প্রাথমিক কম্পিউটার প্রশিক্ষণ বাধ্যতামূলক।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/",
+      "title": "7 Nishchay Yuva Upmission portal, Government of Bihar: home (₹1,000 a month for up to 2 years, 20-25, Class 12 pass; DRCC within 60 days; Aadhaar seeding)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in/faq",
+      "title": "7 Nishchay Yuva Upmission portal: FAQ (eligibility and conditions, one scheme only, KYP compulsory, toll-free 18003456444)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.newsonair.gov.in/bihar-cm-nitish-kumar-expands-nishchay-self-help-allowance-scheme-to-benefit-graduate-youths",
+      "title": "All India Radio News: self-help allowance extended to unemployed graduates aged 20-25 (18 September 2025)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "STATE VERIFY 2027-01-01: portal home, FAQ, guidelines and how-to-apply pages read; graduate extension from AIR (18 Sep 2025); the portal's Guidelines page also lists an 'SHA Graduation Ghosna Patra' (scanned PDF, not readable without OCR). The old SHA guideline PDF is garbled (font). Document checklist itself not read (How-to-Apply PDFs not fetched), so the page refers to it. Helpline 1800 345 6444 is on the official FAQ. Audience set to workers only (not students: must not be studying)."
+}

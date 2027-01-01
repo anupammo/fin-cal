@@ -1,0 +1,209 @@
+{
+  "slug": "sanjay-gandhi-niradhar-anudan-yojana",
+  "level": "state",
+  "state": "maharashtra",
+  "name_en": "Sanjay Gandhi Niradhar Anudan Yojana",
+  "name_hi": "संजय गांधी निराधार अनुदान योजना",
+  "name_bn": "সঞ্জয় গান্ধী নিরাধার অনুদান যোজনা",
+  "ministry": "Government of Maharashtra, Social Justice and Special Assistance Department",
+  "ministry_hi": "महाराष्ट्र सरकार, सामाजिक न्याय एवं विशेष सहायता विभाग",
+  "ministry_bn": "মহারাষ্ট্র সরকার, সামাজিক ন্যায় ও বিশেষ সহায়তা দপ্তর",
+  "category": "pension",
+  "audience": [
+    "women",
+    "disability",
+    "families"
+  ],
+  "summary": "Sanjay Gandhi Niradhar: ₹1,500 a month for destitute people aged 18 to 65 in Maharashtra, including widows, disabled people, orphans and the seriously ill.",
+  "summary_hi": "संजय गांधी निराधार: महाराष्ट्र में 18 से 65 साल के निराधार लोगों, जैसे विधवा, दिव्यांग, अनाथ और गंभीर रोगियों को हर महीने ₹1,500।",
+  "summary_bn": "সঞ্জয় গান্ধী নিরাধার: মহারাষ্ট্রে 18 থেকে 65 বছরের নিরাশ্রয় মানুষ, যেমন বিধবা, প্রতিবন্ধী, অনাথ ও গুরুতর রোগীদের মাসে ₹1,500।",
+  "benefits": [
+    "₹1,500 a month in financial assistance.",
+    "For disabled beneficiaries who also get the central disability pension, the total is ₹1,500: ₹300 from the Government of India and ₹1,200 from this scheme."
+  ],
+  "benefits_hi": [
+    "हर महीने ₹1,500 की आर्थिक सहायता।",
+    "जिन दिव्यांग लाभार्थियों को केंद्र की दिव्यांग पेंशन भी मिलती है, उन्हें कुल ₹1,500 मिलते हैं: ₹300 भारत सरकार से और ₹1,200 इस योजना से।"
+  ],
+  "benefits_bn": [
+    "মাসে ₹1,500 আর্থিক সহায়তা।",
+    "যে প্রতিবন্ধী সুবিধাভোগীরা কেন্দ্রের প্রতিবন্ধী পেনশনও পান, তাঁরা মোট ₹1,500 পান: ভারত সরকারের ₹300 আর এই প্রকল্পের ₹1,200।"
+  ],
+  "eligibility": [
+    "Destitute men and women aged 18 to 65, and orphaned children.",
+    "Covers people with any kind of disability; people unable to support themselves because of serious illness such as TB, cancer, AIDS or leprosy; destitute widows; divorced women without alimony or women in divorce proceedings; women rescued from abuse or prostitution; transgender persons; Devadasis; unmarried women over 35; wives of prisoners serving a sentence; and people with sickle cell disease.",
+    "The name must be on the BPL list, or annual family income must be up to ₹21,000."
+  ],
+  "eligibility_hi": [
+    "18 से 65 साल के निराधार पुरुष और महिलाएँ, और अनाथ बच्चे।",
+    "इसमें हर तरह के दिव्यांग; TB, कैंसर, एड्स या कुष्ठ जैसी गंभीर बीमारी से ख़ुद का गुज़ारा न कर पाने वाले; निराधार विधवाएँ; गुज़ारा भत्ता न पाने वाली तलाक़शुदा या तलाक़ का मुक़दमा झेल रही महिलाएँ; अत्याचार या वेश्यावृत्ति से छुड़ाई गई महिलाएँ; ट्रांसजेंडर; देवदासी; 35 साल से ज़्यादा उम्र की अविवाहित महिलाएँ; सज़ा काट रहे क़ैदियों की पत्नियाँ; और सिकल सेल रोग वाले लोग आते हैं।",
+    "नाम BPL सूची में हो, या परिवार की सालाना आय ₹21,000 तक हो।"
+  ],
+  "eligibility_bn": [
+    "18 থেকে 65 বছরের নিরাশ্রয় পুরুষ ও মহিলা, এবং অনাথ শিশু।",
+    "এর মধ্যে আছেন সব ধরনের প্রতিবন্ধী; TB, ক্যানসার, এইডস বা কুষ্ঠের মতো গুরুতর রোগে নিজের ভরণপোষণ করতে না-পারা মানুষ; নিরাশ্রয় বিধবা; খোরপোশ না-পাওয়া বিবাহবিচ্ছিন্না বা বিবাহবিচ্ছেদের মামলা চলা মহিলা; নির্যাতন বা দেহব্যবসা থেকে উদ্ধার হওয়া মহিলা; রূপান্তরকামী মানুষ; দেবদাসী; 35 বছরের বেশি বয়সী অবিবাহিত মহিলা; সাজাপ্রাপ্ত বন্দিদের স্ত্রী; এবং সিকল সেল রোগে আক্রান্ত মানুষ।",
+    "নাম BPL তালিকায় থাকতে হবে, অথবা পরিবারের বার্ষিক আয় ₹21,000 পর্যন্ত হতে হবে।"
+  ],
+  "exclusions": [
+    "People not on the BPL list whose family income is above ₹21,000 a year.",
+    "People aged 65 or above (see the Shravanbal Seva State Pension Scheme)."
+  ],
+  "exclusions_hi": [
+    "जो BPL सूची में नहीं हैं और जिनके परिवार की सालाना आय ₹21,000 से ज़्यादा है।",
+    "65 साल या उससे ज़्यादा उम्र के लोग (उनके लिए श्रावणबाळ सेवा राज्य पेंशन योजना देखें)।"
+  ],
+  "exclusions_bn": [
+    "যাঁরা BPL তালিকায় নেই এবং যাঁদের পরিবারের বার্ষিক আয় ₹21,000-এর বেশি।",
+    "65 বছর বা তার বেশি বয়সী মানুষ (তাঁদের জন্য শ্রাবণবাল সেবা রাজ্য পেনশন যোজনা দেখুন)।"
+  ],
+  "how_to_apply": {
+    "online": [],
+    "offline": [
+      "Apply at the District Collector's office, the Tehsildar's office (Sanjay Gandhi Niradhar Anudan Yojana branch) or the Talathi office."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [],
+    "offline": [
+      "ज़िला कलेक्टर कार्यालय, तहसीलदार कार्यालय (संजय गांधी निराधार अनुदान योजना शाखा) या तलाठी कार्यालय में आवेदन करें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [],
+    "offline": [
+      "জেলা কালেক্টরের অফিস, তহসিলদারের অফিস (সঞ্জয় গান্ধী নিরাধার অনুদান যোজনা শাখা) বা তলাঠি অফিসে আবেদন করুন।"
+    ]
+  },
+  "documents": [
+    "Proof of age",
+    "Proof of BPL listing, or an income certificate showing family income up to ₹21,000",
+    "Proof of the category you apply under (for example a disability certificate, a medical certificate or the husband's death certificate)",
+    "Bank account details",
+    "Ask the Tehsil office for the full list"
+  ],
+  "documents_hi": [
+    "उम्र का प्रमाण",
+    "BPL सूची में नाम का प्रमाण, या ₹21,000 तक की पारिवारिक आय वाला आय प्रमाण पत्र",
+    "जिस श्रेणी में आवेदन कर रहे हैं उसका प्रमाण (जैसे दिव्यांगता प्रमाण पत्र, चिकित्सा प्रमाण पत्र या पति का मृत्यु प्रमाण पत्र)",
+    "बैंक खाते की जानकारी",
+    "पूरी सूची तहसील कार्यालय से पूछें"
+  ],
+  "documents_bn": [
+    "বয়সের প্রমাণ",
+    "BPL তালিকায় নামের প্রমাণ, অথবা ₹21,000 পর্যন্ত পারিবারিক আয়ের আয় শংসাপত্র",
+    "যে শ্রেণিতে আবেদন করছেন তার প্রমাণ (যেমন প্রতিবন্ধী শংসাপত্র, চিকিৎসা শংসাপত্র বা স্বামীর মৃত্যু শংসাপত্র)",
+    "ব্যাংক অ্যাকাউন্টের তথ্য",
+    "পুরো তালিকা তহসিল অফিসে জিজ্ঞেস করুন"
+  ],
+  "status_check": [
+    "Ask at the Tehsildar's office (Sanjay Gandhi Niradhar Anudan Yojana branch)."
+  ],
+  "status_check_hi": [
+    "तहसीलदार कार्यालय (संजय गांधी निराधार अनुदान योजना शाखा) में पूछें।"
+  ],
+  "status_check_bn": [
+    "তহসিলদারের অফিসে (সঞ্জয় গান্ধী নিরাধার অনুদান যোজনা শাখা) জিজ্ঞেস করুন।"
+  ],
+  "helpline": [
+    "Tehsildar's office, Sanjay Gandhi Niradhar Anudan Yojana branch (no state helpline number listed here yet)"
+  ],
+  "helpline_hi": [
+    "तहसीलदार कार्यालय, संजय गांधी निराधार अनुदान योजना शाखा (राज्य हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है)"
+  ],
+  "helpline_bn": [
+    "তহসিলদারের অফিস, সঞ্জয় গান্ধী নিরাধার অনুদান যোজনা শাখা (রাজ্যের হেল্পলাইন নম্বর এখনও এখানে দেওয়া হয়নি)"
+  ],
+  "official_url": "https://sjsa.maharashtra.gov.in/en/scheme/sanjay-gandhi-niradhar-anudan-yojana/",
+  "apply_url": null,
+  "finder": {
+    "age_min": 0,
+    "age_max": 64,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "maharashtra"
+    ],
+    "income_max": 21000
+  },
+  "finder_note": "For destitute people; orphaned children are also covered. BPL families qualify whatever the income figure.",
+  "finder_note_hi": "निराधार लोगों के लिए; अनाथ बच्चे भी शामिल हैं। BPL परिवार आय की इस सीमा के बिना भी पात्र हैं।",
+  "finder_note_bn": "নিরাশ্রয় মানুষের জন্য; অনাথ শিশুরাও অন্তর্ভুক্ত। BPL পরিবার এই আয়সীমা ছাড়াই যোগ্য।",
+  "related_calculators": [],
+  "related_schemes": [
+    "shravanbal-seva-rajya-nivruttivetan-yojana",
+    "national-social-assistance-programme",
+    "majhi-ladki-bahin-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "How much is the Sanjay Gandhi Niradhar assistance?",
+      "a": "₹1,500 a month, according to the Social Justice and Special Assistance Department."
+    },
+    {
+      "q": "What is the income limit?",
+      "a": "The name must be on the BPL list, or annual family income must be up to ₹21,000."
+    },
+    {
+      "q": "Where do I apply?",
+      "a": "At the Collector's office, the Tehsildar's office (Sanjay Gandhi Niradhar Anudan Yojana branch) or the Talathi office."
+    },
+    {
+      "q": "What if I am 65 or older?",
+      "a": "People aged 65 and above are covered by the Shravanbal Seva State Pension Scheme instead, which also pays ₹1,500 a month."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "संजय गांधी निराधार योजना में कितनी मदद मिलती है?",
+      "a": "सामाजिक न्याय एवं विशेष सहायता विभाग के अनुसार हर महीने ₹1,500।"
+    },
+    {
+      "q": "आय की सीमा क्या है?",
+      "a": "नाम BPL सूची में हो, या परिवार की सालाना आय ₹21,000 तक हो।"
+    },
+    {
+      "q": "आवेदन कहाँ करें?",
+      "a": "कलेक्टर कार्यालय, तहसीलदार कार्यालय (संजय गांधी निराधार अनुदान योजना शाखा) या तलाठी कार्यालय में।"
+    },
+    {
+      "q": "अगर मेरी उम्र 65 साल या ज़्यादा है तो?",
+      "a": "65 साल और उससे ज़्यादा उम्र के लोगों के लिए श्रावणबाळ सेवा राज्य पेंशन योजना है, जिसमें भी हर महीने ₹1,500 मिलते हैं।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "সঞ্জয় গান্ধী নিরাধার যোজনায় কত সহায়তা মেলে?",
+      "a": "সামাজিক ন্যায় ও বিশেষ সহায়তা দপ্তরের হিসেবে মাসে ₹1,500।"
+    },
+    {
+      "q": "আয়ের সীমা কত?",
+      "a": "নাম BPL তালিকায় থাকতে হবে, অথবা পরিবারের বার্ষিক আয় ₹21,000 পর্যন্ত হতে হবে।"
+    },
+    {
+      "q": "কোথায় আবেদন করব?",
+      "a": "কালেক্টরের অফিস, তহসিলদারের অফিস (সঞ্জয় গান্ধী নিরাধার অনুদান যোজনা শাখা) বা তলাঠি অফিসে।"
+    },
+    {
+      "q": "আমার বয়স 65 বা তার বেশি হলে?",
+      "a": "65 বছর ও তার বেশি বয়সীদের জন্য শ্রাবণবাল সেবা রাজ্য পেনশন যোজনা আছে, সেখানেও মাসে ₹1,500 পাওয়া যায়।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://sjsa.maharashtra.gov.in/en/scheme/sanjay-gandhi-niradhar-anudan-yojana/",
+      "title": "Social Justice and Special Assistance Department: Sanjay Gandhi Niradhar Anudan Yojana (₹1,500 a month, eligibility, how to apply; page last updated 25.04.2025)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://sjsa.maharashtra.gov.in/en/scheme/indira-gandhi-national-disability-pension-scheme/",
+      "title": "Social Justice and Special Assistance Department: Indira Gandhi National Disability Pension Scheme (₹300 central + ₹1,200 under Sanjay Gandhi Niradhar = ₹1,500)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "partly verified",
+  "notes": "VERIFY RUN 2027-01-01: SJSA scheme page read. CORRECTIONS: amount ₹1,500 (the research said the SJSA page showed ₹600/₹900 — the current page shows ₹1,500); age 18 to 65 per SJSA; eligibility list replaced with the SJSA list (adds transgender persons, Devadasis, unmarried women over 35, prisoners' wives, sickle cell); application offices per SJSA. NOT CONFIRMED (removed): ₹2,500 a month for disabled beneficiaries from Oct 2025 (Thane collectorate/news only; thane.nic.in is not reachable from this session, and the SJSA pages still say ₹1,500; no GR found on the SJSA GR list) — re-check before adding; ₹50,000 income limit for disabled applicants (district snippet only); 15-year residence rule; Aaple Sarkar online route; detailed document list (kept only generic items). SJSA lists the portal sas.mahait.org (not on the allowlist; not linked). finder age_min 0 because orphaned children are covered."
+}

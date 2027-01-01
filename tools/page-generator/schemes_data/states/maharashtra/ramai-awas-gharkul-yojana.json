@@ -1,0 +1,225 @@
+{
+  "slug": "ramai-awas-gharkul-yojana",
+  "level": "state",
+  "state": "maharashtra",
+  "name_en": "Ramai Awas (Gharkul) Yojana",
+  "name_hi": "रमाई आवास (घरकुल) योजना",
+  "name_bn": "রমাই আবাস (ঘরকুল) যোজনা",
+  "ministry": "Government of Maharashtra, Social Justice and Special Assistance Department",
+  "ministry_hi": "महाराष्ट्र सरकार, सामाजिक न्याय एवं विशेष सहायता विभाग",
+  "ministry_bn": "মহারাষ্ট্র সরকার, সামাজিক ন্যায় ও বিশেষ সহায়তা দপ্তর",
+  "category": "housing",
+  "audience": [
+    "families"
+  ],
+  "summary": "Ramai Awas: money to build a pucca house for Scheduled Caste and Neo-Buddhist families in Maharashtra: ₹1.32 lakh in villages, ₹2.5 lakh in towns.",
+  "summary_hi": "रमाई आवास: महाराष्ट्र के अनुसूचित जाति और नवबौद्ध परिवारों को पक्का घर बनाने के लिए सहायता: गाँव में ₹1.32 लाख, शहर में ₹2.5 लाख।",
+  "summary_bn": "রমাই আবাস: মহারাষ্ট্রের তফসিলি জাতি ও নববৌদ্ধ পরিবারকে পাকা বাড়ি তৈরির সহায়তা: গ্রামে ₹1.32 লাখ, শহরে ₹2.5 লাখ।",
+  "benefits": [
+    "Rural areas: ₹1.32 lakh, including ₹12,000 for building a toilet.",
+    "Hilly and Naxal-affected areas: ₹1.42 lakh, including ₹12,000 for a toilet.",
+    "Municipal council, Nagar Panchayat and municipal corporation areas: ₹2.50 lakh."
+  ],
+  "benefits_hi": [
+    "ग्रामीण क्षेत्र: ₹1.32 लाख, जिसमें शौचालय बनाने के ₹12,000 शामिल हैं।",
+    "पहाड़ी और नक्सल प्रभावित क्षेत्र: ₹1.42 लाख, जिसमें शौचालय के ₹12,000 शामिल हैं।",
+    "नगर परिषद, नगर पंचायत और महानगरपालिका क्षेत्र: ₹2.50 लाख।"
+  ],
+  "benefits_bn": [
+    "গ্রামীণ এলাকা: ₹1.32 লাখ, এর মধ্যে শৌচাগার তৈরির ₹12,000।",
+    "পাহাড়ি ও নকশাল-প্রভাবিত এলাকা: ₹1.42 লাখ, এর মধ্যে শৌচাগারের ₹12,000।",
+    "পুরসভা, নগর পঞ্চায়েত ও পুরনিগম এলাকা: ₹2.50 লাখ।"
+  ],
+  "eligibility": [
+    "A Scheduled Caste or Neo-Buddhist family.",
+    "Living in Maharashtra for at least 15 years.",
+    "Owns a plot of land or a temporary (kutcha) house.",
+    "Annual family income up to ₹1.20 lakh in rural areas and up to ₹3 lakh in urban areas.",
+    "Only one person per family gets the benefit."
+  ],
+  "eligibility_hi": [
+    "अनुसूचित जाति या नवबौद्ध परिवार।",
+    "कम से कम 15 साल से महाराष्ट्र में रह रहे हों।",
+    "अपना प्लॉट या कच्चा मकान हो।",
+    "परिवार की सालाना आय ग्रामीण क्षेत्र में ₹1.20 लाख तक और शहरी क्षेत्र में ₹3 लाख तक हो।",
+    "एक परिवार में सिर्फ़ एक व्यक्ति को लाभ मिलता है।"
+  ],
+  "eligibility_bn": [
+    "তফসিলি জাতি বা নববৌদ্ধ পরিবার।",
+    "অন্তত 15 বছর ধরে মহারাষ্ট্রে বাস করছেন।",
+    "নিজের জমির প্লট বা কাঁচা বাড়ি আছে।",
+    "পরিবারের বার্ষিক আয় গ্রামে ₹1.20 লাখ পর্যন্ত এবং শহরে ₹3 লাখ পর্যন্ত।",
+    "একটি পরিবারে শুধু একজন সুবিধা পান।"
+  ],
+  "exclusions": [
+    "Families that already got a house under any other housing scheme.",
+    "Families on the priority list of the Socio-Economic and Caste Census 2011 (SECC-2011), who are covered by other housing schemes."
+  ],
+  "exclusions_hi": [
+    "जिन परिवारों को पहले किसी दूसरी आवास योजना में लाभ मिल चुका है।",
+    "सामाजिक-आर्थिक और जाति जनगणना 2011 (SECC-2011) की प्राथमिकता सूची वाले परिवार, जो दूसरी आवास योजनाओं में आते हैं।"
+  ],
+  "exclusions_bn": [
+    "যে পরিবার আগে অন্য কোনো আবাস প্রকল্পে সুবিধা পেয়েছে।",
+    "আর্থ-সামাজিক ও জাতিগত জনগণনা 2011 (SECC-2011)-এর অগ্রাধিকার তালিকার পরিবার, যাঁরা অন্য আবাস প্রকল্পের আওতায় পড়েন।"
+  ],
+  "how_to_apply": {
+    "online": [],
+    "offline": [
+      "Rural areas: beneficiaries are selected through the Gram Sabha, and the final selection is made by the house construction committee headed by the Zilla Parishad CEO. Ask at your Gram Panchayat.",
+      "Urban areas: the house construction committee headed by the Municipal Commissioner (corporations) or the District Collector (municipal councils and Nagar Panchayats) selects beneficiaries. Ask at your municipal office."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [],
+    "offline": [
+      "ग्रामीण क्षेत्र: लाभार्थियों का चयन ग्राम सभा से होता है और अंतिम चयन ज़िला परिषद के CEO की अध्यक्षता वाली घरकुल निर्माण समिति करती है। अपनी ग्राम पंचायत में पूछें।",
+      "शहरी क्षेत्र: महानगरपालिका में आयुक्त की और नगर परिषद व नगर पंचायत में ज़िला कलेक्टर की अध्यक्षता वाली घरकुल निर्माण समिति चयन करती है। अपने नगर कार्यालय में पूछें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [],
+    "offline": [
+      "গ্রামীণ এলাকা: গ্রামসভার মাধ্যমে সুবিধাভোগী বাছাই হয়, আর চূড়ান্ত বাছাই করে জেলা পরিষদের CEO-র নেতৃত্বাধীন গৃহনির্মাণ কমিটি। নিজের গ্রাম পঞ্চায়েতে জিজ্ঞেস করুন।",
+      "শহর এলাকা: পুরনিগমে কমিশনারের এবং পুরসভা ও নগর পঞ্চায়েতে জেলা কালেক্টরের নেতৃত্বাধীন গৃহনির্মাণ কমিটি বাছাই করে। নিজের পুর দপ্তরে জিজ্ঞেস করুন।"
+    ]
+  },
+  "documents": [
+    "One of: 7/12 extract, property card, or extract from the Gram Panchayat property register",
+    "One of: house tax, water tax or electricity bill",
+    "Caste certificate from the competent authority",
+    "Income certificate from the competent authority",
+    "Extract of names from the voter list as of 01/01/1995",
+    "Voter ID card",
+    "Ration card",
+    "Certificate from the Sarpanch or Talathi",
+    "Receipt of property tax paid to the municipal body (urban areas)"
+  ],
+  "documents_hi": [
+    "इनमें से एक: 7/12 उतारा, प्रॉपर्टी कार्ड, या ग्राम पंचायत के संपत्ति रजिस्टर का उतारा",
+    "इनमें से एक: घर पट्टी, पानी पट्टी या बिजली बिल",
+    "सक्षम अधिकारी का जाति प्रमाण पत्र",
+    "सक्षम अधिकारी का आय प्रमाण पत्र",
+    "01/01/1995 की मतदाता सूची में नाम का उतारा",
+    "मतदाता पहचान पत्र",
+    "राशन कार्ड",
+    "सरपंच या तलाठी का प्रमाण पत्र",
+    "नगर निकाय को दिए संपत्ति कर की रसीद (शहरी क्षेत्र)"
+  ],
+  "documents_bn": [
+    "এর মধ্যে একটি: 7/12 উতারা, প্রপার্টি কার্ড, বা গ্রাম পঞ্চায়েতের সম্পত্তি রেজিস্টারের উদ্ধৃতি",
+    "এর মধ্যে একটি: বাড়ির কর, জলকর বা বিদ্যুতের বিল",
+    "উপযুক্ত কর্তৃপক্ষের জাতি শংসাপত্র",
+    "উপযুক্ত কর্তৃপক্ষের আয় শংসাপত্র",
+    "01/01/1995-এর ভোটার তালিকায় নামের উদ্ধৃতি",
+    "ভোটার পরিচয়পত্র",
+    "রেশন কার্ড",
+    "সরপঞ্চ বা তলাঠির শংসাপত্র",
+    "পুর সংস্থাকে দেওয়া সম্পত্তি করের রসিদ (শহর এলাকা)"
+  ],
+  "status_check": [
+    "Ask at the Panchayat Samiti or Zilla Parishad (rural) or the municipal office (urban)."
+  ],
+  "status_check_hi": [
+    "पंचायत समिति या ज़िला परिषद (ग्रामीण) या नगर कार्यालय (शहरी) में पूछें।"
+  ],
+  "status_check_bn": [
+    "পঞ্চায়েত সমিতি বা জেলা পরিষদ (গ্রাম) বা পুর দপ্তরে (শহর) জিজ্ঞেস করুন।"
+  ],
+  "helpline": [
+    "Panchayat Samiti or municipal office (no state helpline number listed here yet)"
+  ],
+  "helpline_hi": [
+    "पंचायत समिति या नगर कार्यालय (राज्य हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है)"
+  ],
+  "helpline_bn": [
+    "পঞ্চায়েত সমিতি বা পুর দপ্তর (রাজ্যের হেল্পলাইন নম্বর এখনও এখানে দেওয়া হয়নি)"
+  ],
+  "official_url": "https://sjsa.maharashtra.gov.in/en/scheme/ramai-awas-yojana-rural-urban/",
+  "apply_url": null,
+  "finder": {
+    "age_min": 18,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "maharashtra"
+    ],
+    "income_max": 300000
+  },
+  "finder_note": "For SC and Neo-Buddhist families; the rural income limit is ₹1.20 lakh.",
+  "finder_note_hi": "अनुसूचित जाति और नवबौद्ध परिवारों के लिए; ग्रामीण क्षेत्र में आय सीमा ₹1.20 लाख है।",
+  "finder_note_bn": "তফসিলি জাতি ও নববৌদ্ধ পরিবারের জন্য; গ্রামে আয়ের সীমা ₹1.20 লাখ।",
+  "related_calculators": [],
+  "related_schemes": [
+    "pm-awas-yojana-gramin",
+    "pm-awas-yojana-urban-2"
+  ],
+  "faqs": [
+    {
+      "q": "How much money does Ramai Awas give?",
+      "a": "₹1.32 lakh in rural areas and ₹1.42 lakh in hilly or Naxal-affected areas (both including ₹12,000 for a toilet), and ₹2.50 lakh in towns and cities."
+    },
+    {
+      "q": "Who can apply?",
+      "a": "Scheduled Caste and Neo-Buddhist families living in Maharashtra for at least 15 years, with their own plot or a kutcha house, within the income limit."
+    },
+    {
+      "q": "What is the income limit?",
+      "a": "Up to ₹1.20 lakh a year in rural areas and up to ₹3 lakh in urban areas."
+    },
+    {
+      "q": "How are beneficiaries chosen?",
+      "a": "In villages through the Gram Sabha and a Zilla Parishad committee; in towns by a committee headed by the Municipal Commissioner or the District Collector."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "रमाई आवास में कितनी राशि मिलती है?",
+      "a": "ग्रामीण क्षेत्र में ₹1.32 लाख और पहाड़ी या नक्सल प्रभावित क्षेत्र में ₹1.42 लाख (दोनों में शौचालय के ₹12,000 शामिल), और शहरों में ₹2.50 लाख।"
+    },
+    {
+      "q": "कौन आवेदन कर सकता है?",
+      "a": "कम से कम 15 साल से महाराष्ट्र में रह रहे अनुसूचित जाति और नवबौद्ध परिवार, जिनके पास अपना प्लॉट या कच्चा मकान हो और आय सीमा के भीतर हो।"
+    },
+    {
+      "q": "आय सीमा क्या है?",
+      "a": "ग्रामीण क्षेत्र में सालाना ₹1.20 लाख तक और शहरी क्षेत्र में ₹3 लाख तक।"
+    },
+    {
+      "q": "लाभार्थी कैसे चुने जाते हैं?",
+      "a": "गाँवों में ग्राम सभा और ज़िला परिषद की समिति से; शहरों में आयुक्त या ज़िला कलेक्टर की अध्यक्षता वाली समिति से।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "রমাই আবাসে কত টাকা পাওয়া যায়?",
+      "a": "গ্রামে ₹1.32 লাখ আর পাহাড়ি বা নকশাল-প্রভাবিত এলাকায় ₹1.42 লাখ (দুটোতেই শৌচাগারের ₹12,000 ধরা), আর শহরে ₹2.50 লাখ।"
+    },
+    {
+      "q": "কারা আবেদন করতে পারেন?",
+      "a": "অন্তত 15 বছর ধরে মহারাষ্ট্রে থাকা তফসিলি জাতি ও নববৌদ্ধ পরিবার, যাঁদের নিজের প্লট বা কাঁচা বাড়ি আছে এবং আয় সীমার মধ্যে।"
+    },
+    {
+      "q": "আয়ের সীমা কত?",
+      "a": "গ্রামে বছরে ₹1.20 লাখ পর্যন্ত এবং শহরে ₹3 লাখ পর্যন্ত।"
+    },
+    {
+      "q": "সুবিধাভোগী কীভাবে বাছাই হয়?",
+      "a": "গ্রামে গ্রামসভা ও জেলা পরিষদের কমিটির মাধ্যমে; শহরে কমিশনার বা জেলা কালেক্টরের নেতৃত্বাধীন কমিটির মাধ্যমে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://sjsa.maharashtra.gov.in/en/scheme/ramai-awas-yojana-rural-urban/",
+      "title": "Social Justice and Special Assistance Department: Ramai Awas Yojana (Rural & Urban) — eligibility, documents, selection, amounts",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "VERIFY RUN 2027-01-01: SJSA page read. CORRECTIONS: rural grant ₹1.32 lakh incl. ₹12,000 toilet (research had ₹1.20 lakh as the main figure — that is the rural income limit); added hilly/Naxal ₹1.42 lakh and urban ₹2.50 lakh (research said urban amount not found); eligibility now \"owns a plot or temporary house\" (research said no pucca house); added SECC-2011 priority-list exclusion and the SJSA document list; selection procedure per SJSA. REMOVED (not confirmed): MGNREGA 90-day wage component (was by analogy from Shabari). SJSA note on GR 15 Mar 2016 (7/12 relaxed for protected slum dwellers on encroached land since 01/01/1995) kept out of page fields for brevity. District ZP/PMC pages not reachable from this session."
+}

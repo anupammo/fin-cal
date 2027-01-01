@@ -1,0 +1,256 @@
+{
+  "slug": "annapurna-yojana-west-bengal",
+  "level": "state",
+  "state": "west-bengal",
+  "name_en": "Annapurna Yojana (West Bengal)",
+  "name_hi": "अन्नपूर्णा योजना (पश्चिम बंगाल)",
+  "name_bn": "অন্নপূর্ণা যোজনা (পশ্চিমবঙ্গ)",
+  "ministry": "Government of West Bengal, Department of Women and Child Development and Social Welfare",
+  "ministry_hi": "पश्चिम बंगाल सरकार, महिला एवं बाल विकास और समाज कल्याण विभाग",
+  "ministry_bn": "পশ্চিমবঙ্গ সরকার, নারী ও শিশু উন্নয়ন এবং সমাজকল্যাণ দফতর",
+  "category": "women and girls",
+  "audience": [
+    "women"
+  ],
+  "summary": "Annapurna Yojana: ₹3,000 a month by direct transfer for women aged 25 to 60 in West Bengal. It replaced Lakshmir Bhandar from 1 June 2026.",
+  "summary_hi": "अन्नपूर्णा योजना: पश्चिम बंगाल में 25 से 60 साल की महिलाओं को हर महीने ₹3,000 सीधे बैंक खाते में। 1 जून 2026 से इसने लक्ष्मीर भंडार की जगह ली।",
+  "summary_bn": "অন্নপূর্ণা যোজনা: পশ্চিমবঙ্গে 25 থেকে 60 বছরের মহিলাদের প্রতি মাসে ₹3,000 সরাসরি ব্যাংক অ্যাকাউন্টে। 1 জুন 2026 থেকে লক্ষ্মীর ভাণ্ডারের জায়গায় চালু।",
+  "benefits": [
+    "₹3,000 a month, paid by Direct Benefit Transfer (DBT) into the woman's Aadhaar-linked bank account.",
+    "In force from 1 June 2026. It replaced the earlier Lakshmir Bhandar scheme.",
+    "The State aims to credit the money by the second week of each month.",
+    "A woman with a disability gets both the disability pension and Annapurna Yojana. A woman whose family gets PM-KISAN can also get Annapurna Yojana."
+  ],
+  "benefits_hi": [
+    "हर महीने ₹3,000, जो प्रत्यक्ष लाभ अंतरण (DBT) से महिला के आधार से जुड़े बैंक खाते में आते हैं।",
+    "1 जून 2026 से लागू। इसने पहले की लक्ष्मीर भंडार योजना की जगह ली है।",
+    "राज्य सरकार का लक्ष्य है कि पैसा हर महीने के दूसरे हफ़्ते तक खाते में पहुँच जाए।",
+    "दिव्यांग महिला को दिव्यांग पेंशन और अन्नपूर्णा योजना, दोनों मिलती हैं। जिस परिवार को PM-KISAN मिलता है, उसकी महिला को भी अन्नपूर्णा योजना मिल सकती है।"
+  ],
+  "benefits_bn": [
+    "প্রতি মাসে ₹3,000, সরাসরি সুবিধা হস্তান্তর (DBT)-এর মাধ্যমে মহিলার আধার-যুক্ত ব্যাংক অ্যাকাউন্টে।",
+    "1 জুন 2026 থেকে চালু। আগের লক্ষ্মীর ভাণ্ডার প্রকল্পের জায়গায় এটি এসেছে।",
+    "প্রতি মাসের দ্বিতীয় সপ্তাহের মধ্যে টাকা পাঠানোর লক্ষ্য নিয়েছে রাজ্য সরকার।",
+    "বিশেষভাবে সক্ষম মহিলারা প্রতিবন্ধী ভাতা আর অন্নপূর্ণা যোজনা, দুটোই পাবেন। প্রধানমন্ত্রী কিষাণ সম্মান নিধি (PM-KISAN) পাওয়া পরিবারের মহিলারাও অন্নপূর্ণা যোজনা পেতে পারেন।"
+  ],
+  "eligibility": [
+    "A woman living in West Bengal, aged 25 to 60.",
+    "She does not pay income tax.",
+    "She does not hold a permanent government job and does not get a regular salary or pension from the State or Central Government, a statutory body, panchayat, municipality, local body or government-aided educational institution.",
+    "Families of contractual and temporary workers are not excluded. In rural areas there is no longer a condition about having a three-room house."
+  ],
+  "eligibility_hi": [
+    "पश्चिम बंगाल में रहने वाली 25 से 60 साल की महिला।",
+    "वह आयकर नहीं भरती हो।",
+    "उसके पास स्थायी सरकारी नौकरी न हो, और उसे राज्य या केंद्र सरकार, किसी वैधानिक संस्था, पंचायत, नगरपालिका, स्थानीय निकाय या सरकारी सहायता पाने वाले शिक्षा संस्थान से नियमित वेतन या पेंशन न मिलती हो।",
+    "अनुबंध पर या अस्थायी रूप से काम करने वालों के परिवार बाहर नहीं हैं। गाँवों में तीन कमरों वाले घर की शर्त अब नहीं है।"
+  ],
+  "eligibility_bn": [
+    "পশ্চিমবঙ্গের বাসিন্দা, 25 থেকে 60 বছর বয়সী মহিলা।",
+    "তিনি আয়করদাতা নন।",
+    "তাঁর স্থায়ী সরকারি চাকরি নেই, এবং তিনি রাজ্য বা কেন্দ্র সরকার, কোনো সরকারি সংস্থা, পঞ্চায়েত, পুরসভা, স্থানীয় সংস্থা বা সরকারি সাহায্যপ্রাপ্ত শিক্ষাপ্রতিষ্ঠান থেকে নিয়মিত বেতন বা পেনশন পান না।",
+    "চুক্তিভিত্তিক ও অস্থায়ী কর্মীদের পরিবার বাদ পড়বে না। গ্রামীণ এলাকায় তিন কক্ষের বাড়ির শর্ত আর নেই।"
+  ],
+  "exclusions": [
+    "Income tax payers.",
+    "Permanent Central or State government employees, staff of government-aided educational institutions, and their families.",
+    "Women who get a regular salary or pension from the government or from a panchayat, municipality or other local body.",
+    "In the seven municipal corporation areas, the earlier land condition still applies to owners of more than 50 decimals of land.",
+    "Lakshmir Bhandar beneficiaries found deceased, shifted, deleted or absent in the 2026 special revision of electoral rolls (SIR-2026) were not moved over. Those with an appeal pending before the SIR Tribunal, or a pending citizenship application under the CAA, keep getting the money until it is decided."
+  ],
+  "exclusions_hi": [
+    "आयकर भरने वाली महिलाएँ।",
+    "केंद्र या राज्य सरकार के स्थायी कर्मचारी, सरकारी सहायता पाने वाले शिक्षा संस्थानों के कर्मचारी, और उनके परिवार।",
+    "जिन महिलाओं को सरकार या पंचायत, नगरपालिका या किसी दूसरे स्थानीय निकाय से नियमित वेतन या पेंशन मिलती है।",
+    "सात नगर निगम क्षेत्रों में 50 डेसिमल से ज़्यादा ज़मीन वालों पर ज़मीन की पुरानी शर्त अब भी लागू है।",
+    "लक्ष्मीर भंडार की जो लाभार्थी 2026 के मतदाता सूची विशेष पुनरीक्षण (SIR-2026) में मृत, स्थानांतरित, हटाई गई या अनुपस्थित पाई गईं, उन्हें नई योजना में नहीं लिया गया। जिनकी अपील SIR ट्रिब्यूनल में या CAA के तहत नागरिकता का आवेदन लंबित है, उन्हें फ़ैसला होने तक पैसा मिलता रहेगा।"
+  ],
+  "exclusions_bn": [
+    "আয়করদাতা মহিলারা।",
+    "কেন্দ্র বা রাজ্য সরকারের স্থায়ী কর্মী, সরকারি সাহায্যপ্রাপ্ত শিক্ষাপ্রতিষ্ঠানের কর্মী এবং তাঁদের পরিবার।",
+    "যে মহিলারা সরকার বা পঞ্চায়েত, পুরসভা বা অন্য স্থানীয় সংস্থা থেকে নিয়মিত বেতন বা পেনশন পান।",
+    "সাতটি পুরনিগম (কর্পোরেশন) এলাকায় 50 ডেসিমেলের বেশি জমির মালিকদের ক্ষেত্রে জমির আগের শর্ত বহাল থাকছে।",
+    "লক্ষ্মীর ভাণ্ডারের যে প্রাপকরা 2026-এর ভোটার তালিকার বিশেষ নিবিড় সংশোধনে (SIR-2026) মৃত, স্থানান্তরিত, বাদ পড়া বা অনুপস্থিত বলে চিহ্নিত হয়েছেন, তাঁদের স্থানান্তর করা হয়নি। যাঁদের আবেদন SIR ট্রাইব্যুনালে বা CAA-র অধীনে নাগরিকত্বের আবেদন বিচারাধীন, নিষ্পত্তি না হওয়া পর্যন্ত তাঁরা টাকা পাবেন।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "New applicants apply on the Annapurna Yojana portal, which opened in June 2026. Ask at your block or municipality office for the portal address; it is not listed here because it could not be checked."
+    ],
+    "offline": [
+      "Women who were getting Lakshmir Bhandar do not need to apply again: they were moved to Annapurna Yojana automatically.",
+      "Every new application is checked by the Block Development Officer (BDO) in rural areas, the Sub-Divisional Officer (SDO) in urban areas, or the Kolkata Municipal Corporation in its area. The District Magistrate (or the KMC Commissioner) approves it.",
+      "If your application had a mistake, you can correct it and apply again."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "नई आवेदक जून 2026 में शुरू हुए अन्नपूर्णा योजना पोर्टल पर आवेदन करती हैं। पोर्टल का पता अपने ब्लॉक या नगरपालिका कार्यालय से पूछें; इसकी जाँच नहीं हो पाई, इसलिए यहाँ नहीं दिया गया है।"
+    ],
+    "offline": [
+      "जो महिलाएँ लक्ष्मीर भंडार पा रही थीं, उन्हें फिर से आवेदन नहीं करना है: उन्हें अपने-आप अन्नपूर्णा योजना में ले लिया गया।",
+      "हर नए आवेदन की जाँच गाँवों में प्रखंड विकास अधिकारी (BDO), शहरों में अनुमंडल अधिकारी (SDO) और कोलकाता नगर निगम के इलाक़े में नगर निगम करता है। मंज़ूरी ज़िलाधिकारी (या KMC आयुक्त) देते हैं।",
+      "अगर आवेदन में कोई गलती थी, तो उसे ठीक करके फिर से आवेदन कर सकती हैं।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "নতুন আবেদনকারীরা জুন 2026-এ চালু হওয়া অন্নপূর্ণা যোজনা পোর্টালে আবেদন করবেন। পোর্টালের ঠিকানা আপনার ব্লক বা পুরসভা অফিসে জেনে নিন; এটি যাচাই করা যায়নি, তাই এখানে দেওয়া হয়নি।"
+    ],
+    "offline": [
+      "যাঁরা লক্ষ্মীর ভাণ্ডার পাচ্ছিলেন, তাঁদের আবার আবেদন করতে হবে না: তাঁদের স্বয়ংক্রিয়ভাবে অন্নপূর্ণা যোজনায় নেওয়া হয়েছে।",
+      "প্রতিটি নতুন আবেদন গ্রামে বিডিও, শহরে মহকুমাশাসক (SDO) এবং কলকাতা পুর এলাকায় কলকাতা পুরসভা যাচাই করে। অনুমোদন দেন জেলাশাসক (বা KMC কমিশনার)।",
+      "আবেদনে ভুল থাকলে সংশোধন করে আবার আবেদন করা যায়।"
+    ]
+  },
+  "documents": [
+    "An Aadhaar-linked bank account in your own name (the money is paid by DBT)",
+    "The full list of documents could not be checked on an official page: ask at your BDO, SDO or KMC ward office before you apply"
+  ],
+  "documents_hi": [
+    "आपके अपने नाम का आधार से जुड़ा बैंक खाता (पैसा DBT से आता है)",
+    "दस्तावेज़ों की पूरी सूची आधिकारिक पेज पर जाँची नहीं जा सकी: आवेदन से पहले अपने BDO, SDO या KMC वार्ड कार्यालय से पूछ लें"
+  ],
+  "documents_bn": [
+    "নিজের নামে আধার-যুক্ত ব্যাংক অ্যাকাউন্ট (টাকা DBT-তে আসে)",
+    "নথির পুরো তালিকা সরকারি পেজে যাচাই করা যায়নি: আবেদনের আগে আপনার বিডিও, মহকুমাশাসক বা KMC ওয়ার্ড অফিসে জেনে নিন"
+  ],
+  "status_check": [
+    "Beneficiary lists are published at block, panchayat and polling-booth level. You can raise an objection if an ineligible name appears, and eligible women left out can apply again.",
+    "Ask at your BDO, SDO or KMC ward office. A separate grievance portal was announced in August 2026."
+  ],
+  "status_check_hi": [
+    "लाभार्थियों की सूची ब्लॉक, पंचायत और मतदान केंद्र (बूथ) स्तर पर जारी होती है। किसी अपात्र का नाम दिखे तो आपत्ति कर सकते हैं, और छूट गई पात्र महिलाएँ फिर से आवेदन कर सकती हैं।",
+    "अपने BDO, SDO या KMC वार्ड कार्यालय से पूछें। शिकायतों के लिए अलग पोर्टल की घोषणा अगस्त 2026 में हुई थी।"
+  ],
+  "status_check_bn": [
+    "প্রাপকদের তালিকা ব্লক, পঞ্চায়েত ও বুথ স্তরে প্রকাশ করা হয়। অযোগ্য কারও নাম থাকলে আপত্তি জানানো যায়, আর বাদ পড়া যোগ্য মহিলারা আবার আবেদন করতে পারেন।",
+    "আপনার বিডিও, মহকুমাশাসক বা KMC ওয়ার্ড অফিসে জিজ্ঞেস করুন। অভিযোগ জানানোর জন্য আলাদা পোর্টালের ঘোষণা হয়েছে অগস্ট 2026-এ।"
+  ],
+  "helpline": [
+    "Not listed here yet. Ask at your BDO, SDO or KMC ward office."
+  ],
+  "helpline_hi": [
+    "अभी यहाँ नहीं दिया गया है। अपने BDO, SDO या KMC वार्ड कार्यालय से पूछें।"
+  ],
+  "helpline_bn": [
+    "এখনও এখানে দেওয়া হয়নি। আপনার বিডিও, মহকুমাশাসক বা KMC ওয়ার্ড অফিসে জিজ্ঞেস করুন।"
+  ],
+  "official_url": "https://wb.gov.in/",
+  "apply_url": null,
+  "finder": {
+    "age_min": 25,
+    "age_max": 60,
+    "gender": "female",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "west-bengal"
+    ],
+    "not_for_taxpayers": true
+  },
+  "finder_note": "For women aged 25 to 60 who do not pay income tax and are not permanent government employees.",
+  "finder_note_hi": "25 से 60 साल की उन महिलाओं के लिए जो आयकर नहीं भरतीं और स्थायी सरकारी कर्मचारी नहीं हैं।",
+  "finder_note_bn": "25 থেকে 60 বছরের সেই মহিলাদের জন্য, যাঁরা আয়কর দেন না এবং স্থায়ী সরকারি কর্মী নন।",
+  "related_calculators": [],
+  "related_schemes": [
+    "social-security-pensions-west-bengal",
+    "pm-jan-dhan-yojana",
+    "mahila-samman-savings-certificate"
+  ],
+  "faqs": [
+    {
+      "q": "How much does Annapurna Yojana pay?",
+      "a": "₹3,000 a month, paid directly into the woman's Aadhaar-linked bank account."
+    },
+    {
+      "q": "Who can get it?",
+      "a": "Women in West Bengal aged 25 to 60 who do not pay income tax, are not permanent government employees and do not get a regular government salary or pension."
+    },
+    {
+      "q": "I was getting Lakshmir Bhandar. Do I need to apply again?",
+      "a": "No. Existing Lakshmir Bhandar beneficiaries were moved to Annapurna Yojana automatically, except those removed in the SIR-2026 revision of electoral rolls."
+    },
+    {
+      "q": "I get a widow pension. Can I get both?",
+      "a": "A woman aged 25 to 60 whose widow pension or other social security allowance is less than ₹3,000 gets only the Annapurna Yojana amount. A woman with a disability gets both the disability pension and Annapurna Yojana."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "अन्नपूर्णा योजना में कितना पैसा मिलता है?",
+      "a": "हर महीने ₹3,000, जो सीधे महिला के आधार से जुड़े बैंक खाते में आते हैं।"
+    },
+    {
+      "q": "यह किसे मिल सकती है?",
+      "a": "पश्चिम बंगाल की 25 से 60 साल की वे महिलाएँ जो आयकर नहीं भरतीं, स्थायी सरकारी कर्मचारी नहीं हैं और जिन्हें सरकार से नियमित वेतन या पेंशन नहीं मिलती।"
+    },
+    {
+      "q": "मुझे लक्ष्मीर भंडार मिल रहा था। क्या फिर से आवेदन करना होगा?",
+      "a": "नहीं। लक्ष्मीर भंडार की मौजूदा लाभार्थियों को अपने-आप अन्नपूर्णा योजना में ले लिया गया है, सिवाय उनके जिनके नाम SIR-2026 मतदाता सूची पुनरीक्षण में हटे।"
+    },
+    {
+      "q": "मुझे विधवा पेंशन मिलती है। क्या दोनों मिलेंगी?",
+      "a": "25 से 60 साल की जिस महिला की विधवा पेंशन या कोई दूसरा सामाजिक सुरक्षा भत्ता ₹3,000 से कम है, उसे सिर्फ़ अन्नपूर्णा योजना की राशि मिलेगी। दिव्यांग महिला को दिव्यांग पेंशन और अन्नपूर्णा योजना, दोनों मिलती हैं।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "অন্নপূর্ণা যোজনায় কত টাকা পাওয়া যায়?",
+      "a": "প্রতি মাসে ₹3,000, সরাসরি মহিলার আধার-যুক্ত ব্যাংক অ্যাকাউন্টে।"
+    },
+    {
+      "q": "কারা পাবেন?",
+      "a": "পশ্চিমবঙ্গের 25 থেকে 60 বছর বয়সী সেই মহিলারা, যাঁরা আয়কর দেন না, স্থায়ী সরকারি কর্মী নন এবং সরকার থেকে নিয়মিত বেতন বা পেনশন পান না।"
+    },
+    {
+      "q": "আমি লক্ষ্মীর ভাণ্ডার পাচ্ছিলাম। আবার আবেদন করতে হবে?",
+      "a": "না। লক্ষ্মীর ভাণ্ডারের বর্তমান প্রাপকদের স্বয়ংক্রিয়ভাবে অন্নপূর্ণা যোজনায় নেওয়া হয়েছে, শুধু SIR-2026 ভোটার তালিকা সংশোধনে যাঁদের নাম বাদ পড়েছে তাঁরা ছাড়া।"
+    },
+    {
+      "q": "আমি বিধবা ভাতা পাই। দুটোই পাব?",
+      "a": "25 থেকে 60 বছরের যে মহিলা ₹3,000-এর কম বিধবা ভাতা বা অন্য সামাজিক সুরক্ষা ভাতা পান, তিনি শুধু অন্নপূর্ণা যোজনার টাকাই পাবেন। বিশেষভাবে সক্ষম মহিলারা প্রতিবন্ধী ভাতা আর অন্নপূর্ণা যোজনা, দুটোই পাবেন।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://newsonair.gov.in/west-bengal-government-to-roll-out-annapurna-scheme-with-monthly-aid-of-3000-rupees-for-women-from-june-1/",
+      "title": "News On AIR (20 May 2026): Annapurna Yojana notified, ₹3,000 a month from 1 June; eligibility, migration of Lakshmir Bhandar, verification",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://newsonair.gov.in/bn/%e0%a6%b0%e0%a6%be%e0%a6%9c%e0%a7%8d%e0%a6%af%e0%a7%87%e0%a6%b0-%e0%a6%ae%e0%a6%b9%e0%a6%bf%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%9c%e0%a6%a8%e0%a7%8d%e0%a6%af-%e0%a6%85/",
+      "title": "News On AIR Bengali (20 May 2026): Annapurna Yojana notification (WCD&SW guidelines)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://newsonair.gov.in/west-bengal-introduces-annapurna-yojana-with-direct-cash-transfers-to-women-beneficiaries/",
+      "title": "News On AIR (3 Jun 2026): Annapurna Yojana launched; women aged 25 to 60; beneficiary lists and objections",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://newsonair.gov.in/bn/%e0%a6%85%e0%a6%a8%e0%a7%8d%e0%a6%a8%e0%a6%aa%e0%a7%82%e0%a6%b0%e0%a7%8d%e0%a6%a3%e0%a6%be-%e0%a6%af%e0%a7%8b%e0%a6%9c%e0%a6%a8%e0%a6%be%e0%a6%b0-%e0%a6%a6%e0%a7%8d%e0%a6%ac%e0%a6%bf%e0%a6%a4%e0%a7%80/",
+      "title": "News On AIR Bengali (30 Jun 2026): second phase of payments; corrected applications",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://newsonair.gov.in/west-bengal-second-instalment-of-annapurna-yojana-distributed/",
+      "title": "News On AIR (1 Jul 2026): second instalment; WCD&SW department; ₹3,000 a month for women 25 to 60",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://newsonair.gov.in/bn/%e0%a6%ac%e0%a6%b9%e0%a7%81-%e0%a6%b8%e0%a6%82%e0%a6%96%e0%a7%8d%e0%a6%af%e0%a6%95-%e0%a6%a8%e0%a6%a4%e0%a7%81%e0%a6%a8-%e0%a6%89%e0%a6%aa%e0%a6%ad%e0%a7%8b%e0%a6%95%e0%a7%8d%e0%a6%a4%e0%a6%be/",
+      "title": "News On AIR Bengali (13 Aug 2026): third phase; revised conditions (house, land, contractual staff, pensions, PM-KISAN)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://newsonair.gov.in/west-bengal-government-announces-recruitment-of-1-lakh-vacant-posts-in-budget-2026-27/",
+      "title": "News On AIR (22 Jun 2026): State Budget 2026-27 earmarks ₹36,000 crore for the Annapurna scheme",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "partly verified",
+  "notes": "VERIFY RUN 2027-01-01: every fact on the page was read this run on newsonair.gov.in (English 20 May, 3 Jun, 1 Jul, 22 Jun 2026; Bengali 20 May, 30 Jun, 13 Aug 2026). No West Bengal government host could be opened: wb.gov.in, socialsecurity.wb.gov.in, socialregistry.wb.gov.in reset the TLS connection (retried after 30 s); WebFetch cannot resolve wb.gov.in. official_url is the State portal home page (not opened this run); the scheme page from the research pass (wb.gov.in/government-schemes-details-annaapurna-yojana.aspx) was not opened. NOT CONFIRMED (removed from page): portal address (socialsecurity vs socialregistry), documents list (EPIC, Aadhaar, mobile etc. from the family-level form), notification number 2411-WCD/O/AB-4/2026, helpline. Portal date conflict in AIR: 1 June (English 20 May) vs 15 June (Bengali 20 May) - page says 'opened in June 2026'. AIR 3 Jun: '90 days given to register' (not used: unclear from when). Aug 2026 changes (AIR Bengali 13 Aug): permanent govt employees' FAMILIES also excluded; contractual/temporary staff families not; rural three-room-house condition removed; land limit relaxed except 7 corporation areas (>50 decimals); disabled women get both; PM-KISAN families get both; women 25-60 with widow/other allowance <₹3,000 get only Annapurna; grievance portal announced. Name: official usage 'Annapurna Yojana' (cabinet item 18 May called it 'Annapurna Bhandar')."
+}

@@ -1,0 +1,193 @@
+{
+  "slug": "laxmibai-samajik-suraksha-pension-yojana",
+  "level": "state",
+  "state": "bihar",
+  "name_en": "Laxmibai Samajik Suraksha Pension Yojana (widow pension)",
+  "name_hi": "लक्ष्मीबाई सामाजिक सुरक्षा पेंशन योजना (विधवा पेंशन)",
+  "name_bn": "লক্ষ্মীবাই সামাজিক সুরক্ষা পেনশন যোজনা (বিধবা পেনশন)",
+  "ministry": "Government of Bihar, Department of Social Welfare",
+  "ministry_hi": "बिहार सरकार, समाज कल्याण विभाग",
+  "ministry_bn": "বিহার সরকার, সমাজকল্যাণ দপ্তর",
+  "category": "pension",
+  "audience": [
+    "women"
+  ],
+  "summary": "Bihar's state widow pension: ₹1,100 a month by DBT for widows aged 18 or above whose annual family income is below ₹60,000.",
+  "summary_hi": "बिहार की राज्य विधवा पेंशन: 18 साल से ऊपर की विधवाओं को, जिनकी सालाना पारिवारिक आय ₹60,000 से कम है, DBT से हर महीने ₹1,100।",
+  "summary_bn": "বিহারের রাজ্য বিধবা পেনশন: 18 বছরের বেশি বয়সী বিধবা, যাঁদের পারিবারিক বার্ষিক আয় ₹60,000-এর কম, তাঁদের DBT-তে মাসে ₹1,100।",
+  "benefits": [
+    "A pension of ₹1,100 a month (widows' pensions were raised from ₹400 to ₹1,100 from July 2025).",
+    "Paid straight into the bank account by DBT; the Government of Bihar has said pensions are sent on the 10th of each month."
+  ],
+  "benefits_hi": [
+    "हर महीने ₹1,100 पेंशन (विधवा पेंशन जुलाई 2025 से ₹400 से बढ़कर ₹1,100 हुई)।",
+    "पैसा DBT से सीधे बैंक खाते में आता है; बिहार सरकार के अनुसार पेंशन हर महीने की 10 तारीख़ को भेजी जाती है।"
+  ],
+  "benefits_bn": [
+    "মাসে ₹1,100 পেনশন (বিধবা পেনশন জুলাই 2025 থেকে ₹400 থেকে বেড়ে ₹1,100 হয়েছে)।",
+    "টাকা DBT-তে সরাসরি ব্যাংক অ্যাকাউন্টে আসে; বিহার সরকারের কথায় পেনশন প্রতি মাসের 10 তারিখে পাঠানো হয়।"
+  ],
+  "eligibility": [
+    "A widow above 18 years of age.",
+    "Annual family income below ₹60,000.",
+    "A resident of Bihar."
+  ],
+  "eligibility_hi": [
+    "18 साल से ज़्यादा उम्र की विधवा महिला।",
+    "सालाना पारिवारिक आय ₹60,000 से कम।",
+    "बिहार की निवासी।"
+  ],
+  "eligibility_bn": [
+    "18 বছরের বেশি বয়সী বিধবা মহিলা।",
+    "পারিবারিক বার্ষিক আয় ₹60,000-এর কম।",
+    "বিহারের বাসিন্দা।"
+  ],
+  "exclusions": [
+    "Families with an annual income of ₹60,000 or more.",
+    "The state scheme was set up for widows the central widow pension (ages 40 to 79, BPL) does not cover; ask the block office which of the two applies to you."
+  ],
+  "exclusions_hi": [
+    "जिन परिवारों की सालाना आय ₹60,000 या उससे ज़्यादा है।",
+    "यह राज्य योजना उन विधवाओं के लिए बनी है जो केंद्र की विधवा पेंशन (40 से 79 साल, BPL) में नहीं आतीं; आप पर कौन-सी लागू है, यह प्रखंड कार्यालय से पूछें।"
+  ],
+  "exclusions_bn": [
+    "যে পরিবারের বার্ষিক আয় ₹60,000 বা তার বেশি।",
+    "এই রাজ্য প্রকল্প সেই বিধবাদের জন্য, যাঁরা কেন্দ্রের বিধবা পেনশনে (40 থেকে 79 বছর, BPL) পড়েন না; আপনার ক্ষেত্রে কোনটি প্রযোজ্য, ব্লক অফিসে জেনে নিন।"
+  ],
+  "how_to_apply": {
+    "online": [],
+    "offline": [
+      "Apply at your block office (social security cell / RTPS counter) with the documents; ask there for the current form."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [],
+    "offline": [
+      "दस्तावेज़ों के साथ अपने प्रखंड कार्यालय (सामाजिक सुरक्षा कोषांग / RTPS काउंटर) में आवेदन करें; वहीं से मौजूदा फ़ॉर्म लें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [],
+    "offline": [
+      "নথি নিয়ে আপনার ব্লক অফিসে (সামাজিক সুরক্ষা সেল / RTPS কাউন্টার) আবেদন করুন; সেখান থেকেই চালু ফর্মটি নিন।"
+    ]
+  },
+  "documents": [
+    "Ask the block office for the current list. Keep Aadhaar, voter ID, bank account details and proof of family income ready."
+  ],
+  "documents_hi": [
+    "मौजूदा सूची प्रखंड कार्यालय से लें। आधार, मतदाता पहचान पत्र, बैंक खाते की जानकारी और पारिवारिक आय का प्रमाण तैयार रखें।"
+  ],
+  "documents_bn": [
+    "চালু তালিকা ব্লক অফিস থেকে জেনে নিন। আধার, ভোটার পরিচয়পত্র, ব্যাংক অ্যাকাউন্টের তথ্য আর পারিবারিক আয়ের প্রমাণ তৈরি রাখুন।"
+  ],
+  "status_check": [
+    "On sspmis.bihar.gov.in, open 'Beneficiary Status' and search by beneficiary ID, RTPS application number, bank account, Aadhaar, voter ID or mobile number."
+  ],
+  "status_check_hi": [
+    "sspmis.bihar.gov.in पर 'Beneficiary Status' खोलें और लाभार्थी ID, RTPS आवेदन संख्या, बैंक खाता, आधार, मतदाता पहचान पत्र या मोबाइल नंबर से खोजें।"
+  ],
+  "status_check_bn": [
+    "sspmis.bihar.gov.in-এ 'Beneficiary Status' খুলে উপভোক্তা ID, RTPS আবেদন নম্বর, ব্যাংক অ্যাকাউন্ট, আধার, ভোটার পরিচয়পত্র বা মোবাইল নম্বর দিয়ে খুঁজুন।"
+  ],
+  "helpline": [
+    "Social security pension helpline (toll-free): 1800 345 6262"
+  ],
+  "helpline_hi": [
+    "सामाजिक सुरक्षा पेंशन हेल्पलाइन (टोल-फ़्री): 1800 345 6262"
+  ],
+  "helpline_bn": [
+    "সামাজিক সুরক্ষা পেনশন হেল্পলাইন (টোল-ফ্রি): 1800 345 6262"
+  ],
+  "official_url": "https://www.sspmis.bihar.gov.in/aboutUs",
+  "apply_url": null,
+  "finder": {
+    "age_min": 18,
+    "age_max": null,
+    "gender": "female",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "bihar"
+    ],
+    "income_max": 60000
+  },
+  "finder_note": "For widows in Bihar with family income below ₹60,000 a year.",
+  "finder_note_hi": "बिहार की उन विधवाओं के लिए जिनकी पारिवारिक आय ₹60,000 सालाना से कम है।",
+  "finder_note_bn": "বিহারের সেই বিধবাদের জন্য, যাঁদের পারিবারিক আয় বছরে ₹60,000-এর কম।",
+  "related_calculators": [],
+  "related_schemes": [
+    "national-social-assistance-programme",
+    "mukhyamantri-vridhjan-pension-yojana-bihar",
+    "bihar-rajya-nishakt-pension-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "How much is the Laxmibai pension?",
+      "a": "₹1,100 a month. Widows' pensions in Bihar were raised from ₹400 to ₹1,100 from July 2025."
+    },
+    {
+      "q": "Is there an age limit?",
+      "a": "The scheme covers widows above 18 years of age. Unlike the central widow pension, there is no upper age limit stated."
+    },
+    {
+      "q": "What is the income limit?",
+      "a": "Annual family income must be below ₹60,000."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "लक्ष्मीबाई पेंशन कितनी है?",
+      "a": "हर महीने ₹1,100। बिहार में विधवा पेंशन जुलाई 2025 से ₹400 से बढ़ाकर ₹1,100 की गई।"
+    },
+    {
+      "q": "क्या उम्र की कोई सीमा है?",
+      "a": "यह योजना 18 साल से ज़्यादा उम्र की विधवाओं के लिए है। केंद्र की विधवा पेंशन की तरह इसमें ऊपरी उम्र सीमा नहीं बताई गई है।"
+    },
+    {
+      "q": "आय की सीमा क्या है?",
+      "a": "सालाना पारिवारिक आय ₹60,000 से कम होनी चाहिए।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "লক্ষ্মীবাই পেনশন কত?",
+      "a": "মাসে ₹1,100। বিহারে বিধবা পেনশন জুলাই 2025 থেকে ₹400 থেকে বাড়িয়ে ₹1,100 করা হয়েছে।"
+    },
+    {
+      "q": "বয়সের কোনো সীমা আছে কি?",
+      "a": "এই প্রকল্প 18 বছরের বেশি বয়সী বিধবাদের জন্য। কেন্দ্রের বিধবা পেনশনের মতো এতে কোনো ঊর্ধ্বসীমা বলা হয়নি।"
+    },
+    {
+      "q": "আয়ের সীমা কত?",
+      "a": "পারিবারিক বার্ষিক আয় ₹60,000-এর কম হতে হবে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.sspmis.bihar.gov.in/aboutUs",
+      "title": "SSPMIS, Department of Social Welfare, Government of Bihar: About Us (Laxmi Bai Social Security Pension: widows above 18, family income below ₹60,000)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.newsonair.gov.in/bihar-govt-hikes-social-security-pensions-by-%e2%82%b9700",
+      "title": "All India Radio News: Bihar hikes pensions of senior citizens, widows and people with disability to ₹1,100 (21 June 2025)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://cm.bihar.gov.in/users/viewnews.aspx?id=3980",
+      "title": "Chief Minister's Secretariat, Bihar: social security pensions raised from ₹400 to ₹1,100 a month from July, paid on the 10th (2025)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11455",
+      "title": "Chief Minister's Secretariat, Bihar: press release of 10 October 2026 (pensions to elderly, disabled and widows at ₹1,100 a person)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "partly verified",
+  "notes": "STATE VERIFY 2027-01-01: benefit (₹1,100, DBT, 10th of month), age (above 18) and income (below ₹60,000) read on official pages (SSPMIS About, AIR, CM Secretariat id=3980 and release 11455). NOT CONFIRMED (serviceonline.bihar.gov.in / elabharthi.bihar.gov.in blocked): the exact application route and the document list; page gives only a generic block-office route and 'ask for the current list'. Research's siwan.nic.in district source not used (host not in the allowlist for this session). The 'RTPS' mention is supported only by the SSPMIS status page offering 'RTPS Application No.' search."
+}

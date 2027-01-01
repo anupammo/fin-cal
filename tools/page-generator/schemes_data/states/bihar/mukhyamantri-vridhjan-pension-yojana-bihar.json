@@ -1,0 +1,215 @@
+{
+  "slug": "mukhyamantri-vridhjan-pension-yojana-bihar",
+  "level": "state",
+  "state": "bihar",
+  "name_en": "Mukhyamantri Vridhjan Pension Yojana (MVPY)",
+  "name_hi": "मुख्यमंत्री वृद्धजन पेंशन योजना (MVPY)",
+  "name_bn": "মুখ্যমন্ত্রী বৃদ্ধজন পেনশন যোজনা (MVPY)",
+  "ministry": "Government of Bihar, Department of Social Welfare",
+  "ministry_hi": "बिहार सरकार, समाज कल्याण विभाग",
+  "ministry_bn": "বিহার সরকার, সমাজকল্যাণ দপ্তর",
+  "category": "pension",
+  "audience": [
+    "seniors"
+  ],
+  "summary": "Bihar's state old-age pension: ₹1,100 a month, paid by DBT around the 10th of each month, for residents aged 60 or above.",
+  "summary_hi": "बिहार की राज्य वृद्धावस्था पेंशन: 60 साल या उससे ज़्यादा उम्र के निवासियों को हर महीने ₹1,100, DBT से हर महीने की 10 तारीख़ के आसपास।",
+  "summary_bn": "বিহারের রাজ্য বার্ধক্য পেনশন: 60 বছর বা তার বেশি বয়সী বাসিন্দাদের মাসে ₹1,100, DBT-তে প্রতি মাসের 10 তারিখ নাগাদ।",
+  "benefits": [
+    "A pension of ₹1,100 a month (raised from ₹400 from July 2025).",
+    "Paid straight into the bank account by DBT; the Government of Bihar has said pensions are sent on the 10th of each month."
+  ],
+  "benefits_hi": [
+    "हर महीने ₹1,100 पेंशन (जुलाई 2025 से ₹400 से बढ़ाकर)।",
+    "पैसा DBT से सीधे बैंक खाते में आता है; बिहार सरकार के अनुसार पेंशन हर महीने की 10 तारीख़ को भेजी जाती है।"
+  ],
+  "benefits_bn": [
+    "মাসে ₹1,100 পেনশন (জুলাই 2025 থেকে ₹400 থেকে বাড়িয়ে)।",
+    "টাকা DBT-তে সরাসরি ব্যাংক অ্যাকাউন্টে আসে; বিহার সরকারের কথায় পেনশন প্রতি মাসের 10 তারিখে পাঠানো হয়।"
+  ],
+  "eligibility": [
+    "Aged 60 or above.",
+    "A resident of Bihar with an EPIC (voter ID) card and an Aadhaar card; both are mandatory.",
+    "A bank account, with Aadhaar consent and consent to use the account for DBT."
+  ],
+  "eligibility_hi": [
+    "उम्र 60 साल या उससे ज़्यादा।",
+    "बिहार के निवासी, जिनके पास EPIC (मतदाता पहचान पत्र) और आधार कार्ड हो; दोनों अनिवार्य हैं।",
+    "बैंक खाता, साथ में आधार की सहमति और उस खाते को DBT के लिए इस्तेमाल करने की सहमति।"
+  ],
+  "eligibility_bn": [
+    "বয়স 60 বছর বা তার বেশি।",
+    "বিহারের বাসিন্দা, যাঁর EPIC (ভোটার পরিচয়পত্র) আর আধার কার্ড আছে; দুটোই বাধ্যতামূলক।",
+    "ব্যাংক অ্যাকাউন্ট, সঙ্গে আধারের সম্মতি আর সেই অ্যাকাউন্ট DBT-র জন্য ব্যবহারের সম্মতি।"
+  ],
+  "exclusions": [
+    "People younger than 60.",
+    "Applicants without an EPIC (voter ID) or Aadhaar card."
+  ],
+  "exclusions_hi": [
+    "60 साल से कम उम्र के लोग।",
+    "जिन आवेदकों के पास EPIC (मतदाता पहचान पत्र) या आधार कार्ड नहीं है।"
+  ],
+  "exclusions_bn": [
+    "60 বছরের কম বয়সী মানুষ।",
+    "যে আবেদনকারীদের EPIC (ভোটার পরিচয়পত্র) বা আধার কার্ড নেই।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Open the Social Security Pension portal sspmis.bihar.gov.in and choose 'Register for MVPY'.",
+      "Select your district and block, enter your EPIC (voter ID) number and Aadhaar number, and verify them. The name, date of birth and district must match your Aadhaar."
+    ],
+    "offline": [
+      "Ask at your block office (social security cell) for help with the application."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "सामाजिक सुरक्षा पेंशन पोर्टल sspmis.bihar.gov.in खोलें और 'Register for MVPY' चुनें।",
+      "अपना ज़िला और प्रखंड चुनें, EPIC (मतदाता पहचान पत्र) संख्या और आधार संख्या डालकर सत्यापित करें। नाम, जन्म तिथि और ज़िला आधार के अनुसार ही होने चाहिए।"
+    ],
+    "offline": [
+      "आवेदन में मदद के लिए अपने प्रखंड कार्यालय (सामाजिक सुरक्षा कोषांग) से संपर्क करें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "সামাজিক সুরক্ষা পেনশন পোর্টাল sspmis.bihar.gov.in খুলে 'Register for MVPY' বেছে নিন।",
+      "জেলা আর ব্লক বেছে EPIC (ভোটার পরিচয়পত্র) নম্বর ও আধার নম্বর দিয়ে যাচাই করুন। নাম, জন্মতারিখ আর জেলা আধারের সঙ্গে মিলতে হবে।"
+    ],
+    "offline": [
+      "আবেদনে সাহায্যের জন্য আপনার ব্লক অফিসে (সামাজিক সুরক্ষা সেল) যোগাযোগ করুন।"
+    ]
+  },
+  "documents": [
+    "EPIC (voter ID) card",
+    "Aadhaar card, with Aadhaar consent",
+    "Bank account details, with consent to use the account for DBT"
+  ],
+  "documents_hi": [
+    "EPIC (मतदाता पहचान पत्र)",
+    "आधार कार्ड, आधार सहमति के साथ",
+    "बैंक खाते की जानकारी, उस खाते को DBT के लिए इस्तेमाल करने की सहमति के साथ"
+  ],
+  "documents_bn": [
+    "EPIC (ভোটার পরিচয়পত্র)",
+    "আধার কার্ড, আধারের সম্মতি সহ",
+    "ব্যাংক অ্যাকাউন্টের তথ্য, সেই অ্যাকাউন্ট DBT-র জন্য ব্যবহারের সম্মতি সহ"
+  ],
+  "status_check": [
+    "On sspmis.bihar.gov.in, open 'Beneficiary Status' and search by beneficiary ID, RTPS application number, bank account, Aadhaar, voter ID or mobile number."
+  ],
+  "status_check_hi": [
+    "sspmis.bihar.gov.in पर 'Beneficiary Status' खोलें और लाभार्थी ID, RTPS आवेदन संख्या, बैंक खाता, आधार, मतदाता पहचान पत्र या मोबाइल नंबर से खोजें।"
+  ],
+  "status_check_bn": [
+    "sspmis.bihar.gov.in-এ 'Beneficiary Status' খুলে উপভোক্তা ID, RTPS আবেদন নম্বর, ব্যাংক অ্যাকাউন্ট, আধার, ভোটার পরিচয়পত্র বা মোবাইল নম্বর দিয়ে খুঁজুন।"
+  ],
+  "helpline": [
+    "Social security pension helpline (toll-free): 1800 345 6262",
+    "Email: sspmishelp@gmail.com (as listed on sspmis.bihar.gov.in)"
+  ],
+  "helpline_hi": [
+    "सामाजिक सुरक्षा पेंशन हेल्पलाइन (टोल-फ़्री): 1800 345 6262",
+    "ईमेल: sspmishelp@gmail.com (sspmis.bihar.gov.in पर दिया गया)"
+  ],
+  "helpline_bn": [
+    "সামাজিক সুরক্ষা পেনশন হেল্পলাইন (টোল-ফ্রি): 1800 345 6262",
+    "ইমেল: sspmishelp@gmail.com (sspmis.bihar.gov.in-এ দেওয়া)"
+  ],
+  "official_url": "https://www.sspmis.bihar.gov.in/aboutUs",
+  "apply_url": "https://www.sspmis.bihar.gov.in/CheckMvpyAadharAuth",
+  "finder": {
+    "age_min": 60,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "bihar"
+    ]
+  },
+  "finder_note": "For Bihar residents aged 60 or above.",
+  "finder_note_hi": "60 साल या उससे ज़्यादा उम्र के बिहार निवासियों के लिए।",
+  "finder_note_bn": "60 বছর বা তার বেশি বয়সী বিহারের বাসিন্দাদের জন্য।",
+  "related_calculators": [],
+  "related_schemes": [
+    "national-social-assistance-programme",
+    "laxmibai-samajik-suraksha-pension-yojana",
+    "bihar-rajya-nishakt-pension-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "How much is the Vridhjan pension now?",
+      "a": "₹1,100 a month. It was raised from ₹400 from July 2025, and the Government of Bihar was still paying ₹1,100 a person in October 2026."
+    },
+    {
+      "q": "Who can apply?",
+      "a": "Bihar residents aged 60 or above. An EPIC (voter ID) card, an Aadhaar card and a bank account for DBT are mandatory."
+    },
+    {
+      "q": "When is the pension paid?",
+      "a": "The Government of Bihar has said social security pensions are sent to beneficiaries' bank accounts by DBT on the 10th of each month."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "वृद्धजन पेंशन अभी कितनी है?",
+      "a": "हर महीने ₹1,100। जुलाई 2025 से इसे ₹400 से बढ़ाया गया, और अक्टूबर 2026 में भी बिहार सरकार प्रति व्यक्ति ₹1,100 दे रही थी।"
+    },
+    {
+      "q": "कौन आवेदन कर सकता है?",
+      "a": "60 साल या उससे ज़्यादा उम्र के बिहार निवासी। EPIC (मतदाता पहचान पत्र), आधार कार्ड और DBT के लिए बैंक खाता अनिवार्य हैं।"
+    },
+    {
+      "q": "पेंशन कब मिलती है?",
+      "a": "बिहार सरकार के अनुसार सामाजिक सुरक्षा पेंशन हर महीने की 10 तारीख़ को DBT से लाभार्थियों के बैंक खाते में भेजी जाती है।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "বৃদ্ধজন পেনশন এখন কত?",
+      "a": "মাসে ₹1,100। জুলাই 2025 থেকে এটি ₹400 থেকে বাড়ানো হয়, আর অক্টোবর 2026-এও বিহার সরকার মাথাপিছু ₹1,100 দিচ্ছিল।"
+    },
+    {
+      "q": "কে আবেদন করতে পারেন?",
+      "a": "60 বছর বা তার বেশি বয়সী বিহারের বাসিন্দারা। EPIC (ভোটার পরিচয়পত্র), আধার কার্ড আর DBT-র জন্য ব্যাংক অ্যাকাউন্ট বাধ্যতামূলক।"
+    },
+    {
+      "q": "পেনশন কবে আসে?",
+      "a": "বিহার সরকারের কথায় সামাজিক সুরক্ষা পেনশন প্রতি মাসের 10 তারিখে DBT-তে উপভোক্তাদের ব্যাংক অ্যাকাউন্টে পাঠানো হয়।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.sspmis.bihar.gov.in/aboutUs",
+      "title": "SSPMIS, Department of Social Welfare, Government of Bihar: About Us (MVPY: ₹1,100 a month, 60+, EPIC and Aadhaar mandatory; toll-free 18003456262)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.sspmis.bihar.gov.in/CheckMvpyAadharAuth",
+      "title": "SSPMIS: Register for MVPY (Aadhaar and EPIC verification)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://cm.bihar.gov.in/users/viewnews.aspx?id=3980",
+      "title": "Chief Minister's Secretariat, Bihar: social security pensions raised from ₹400 to ₹1,100 a month from July, paid on the 10th (2025)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.newsonair.gov.in/bihar-govt-hikes-social-security-pensions-by-%e2%82%b9700",
+      "title": "All India Radio News: Bihar hikes social security pensions by ₹700 (21 June 2025)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11455",
+      "title": "Chief Minister's Secretariat, Bihar: press release of 10 October 2026 (pensions for September 2026 at ₹1,100 a person; paid on the 10th of each month)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "STATE VERIFY 2027-01-01: read SSPMIS About Us, the MVPY registration page and the status page; CM Secretariat news id=3980 (2025) and press release id=11455 (10 Oct 2026, Kruti Dev PDF converted); AIR 21 Jun 2025. Slug renamed from mukhyamantri-vridhjan-pension-yojana to ...-bihar (generic name). REMOVED (NOT CONFIRMED on an official page: elabharthi.bihar.gov.in is blocked in this session): 'not getting any other government pension'; age proof, photo and residence proof as documents; 'usually around the 10th' replaced by the official 'on the 10th'. RTPS / serviceonline.bihar.gov.in route not read (host blocked); the status page does list 'RTPS Application No.' as a search option. No income limit is stated on SSPMIS for MVPY."
+}

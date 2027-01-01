@@ -52,7 +52,13 @@ BANK_HOSTS = {  # public-sector banks, for bank-run schemes only ("run_by": "ban
 # State/UT government portals outside gov.in / nic.in, per state key: {'west-bengal': {'example.org': 'why it is official'}}.
 # A host listed here is accepted only for schemes of that state (states/<key>/*.json), never for central schemes or
 # other states. Add one only after confirming on the state's gov.in / nic.in site that it links to the portal as its own.
-STATE_OFFICIAL_HOSTS = {}
+STATE_OFFICIAL_HOSTS = {
+    # MSEDCL (Mahavitaran), the Government of Maharashtra's power distribution company; the Energy Department
+    # links its pages as the application portal for the solar-pump and farm-power schemes.
+    'maharashtra': {'mahadiscom.in'},
+    # BSPHCL, the Government of Bihar's power holding company, which runs the free-electricity scheme.
+    'bihar': {'bsphcl.co.in'},
+}
 REQUIRED_TOP = ('slug', 'level', 'category', 'official_url', 'sources', 'last_checked', 'confidence', 'finder')
 LOCAL_DIGITS = re.compile('[०-९০-৯]')
 DEVANAGARI = re.compile('[\u0900-\u097f]')

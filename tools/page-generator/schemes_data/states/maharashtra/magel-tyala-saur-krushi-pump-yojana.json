@@ -1,0 +1,226 @@
+{
+  "slug": "magel-tyala-saur-krushi-pump-yojana",
+  "level": "state",
+  "state": "maharashtra",
+  "name_en": "Magel Tyala Saur Krushi Pump Yojana",
+  "name_hi": "मागेल त्याला सौर कृषि पंप योजना",
+  "name_bn": "মাগেল ত্যালা সৌর কৃষি পাম্প যোজনা",
+  "ministry": "Government of Maharashtra, Industries, Energy and Labour Department (implemented by MSEDCL, Mahavitaran)",
+  "ministry_hi": "महाराष्ट्र सरकार, उद्योग, ऊर्जा और श्रम विभाग (महावितरण/MSEDCL द्वारा लागू)",
+  "ministry_bn": "মহারাষ্ট্র সরকার, শিল্প, শক্তি ও শ্রম দপ্তর (মহাবিতরণ/MSEDCL রূপায়ণ করে)",
+  "category": "agriculture",
+  "audience": [
+    "farmers"
+  ],
+  "summary": "Magel Tyala: an off-grid solar farm pump set of 3 to 7.5 HP for farmers in Maharashtra who pay 10% of the cost (5% for SC and ST farmers).",
+  "summary_hi": "मागेल त्याला: महाराष्ट्र के किसानों को 3 से 7.5 HP का ऑफ़-ग्रिड सौर कृषि पंप सेट, क़ीमत का सिर्फ़ 10% देकर (SC और ST किसानों के लिए 5%)।",
+  "summary_bn": "মাগেল ত্যালা: মহারাষ্ট্রের কৃষকদের 3 থেকে 7.5 HP-র অফ-গ্রিড সৌর কৃষি পাম্প সেট, দামের মাত্র 10% দিয়ে (SC ও ST কৃষকদের 5%)।",
+  "benefits": [
+    "Solar panels and a complete farm pump set for only 10% of the price for general-category farmers, and 5% for Scheduled Caste and Scheduled Tribe farmers; the Central and State Governments pay the rest.",
+    "Pump size by land: up to 2.5 acres, 3 HP; 2.51 to 5 acres, 5 HP; above 5 acres, 7.5 HP (a smaller pump may be chosen).",
+    "Five-year repair guarantee including insurance, no electricity bill, and daytime power for irrigation."
+  ],
+  "benefits_hi": [
+    "सामान्य श्रेणी के किसानों को क़ीमत का सिर्फ़ 10% और अनुसूचित जाति व अनुसूचित जनजाति के किसानों को 5% देकर सौर पैनल और पूरा कृषि पंप सेट; बाक़ी पैसा केंद्र और राज्य सरकार देती हैं।",
+    "ज़मीन के हिसाब से पंप: 2.5 एकड़ तक 3 HP; 2.51 से 5 एकड़ तक 5 HP; 5 एकड़ से ज़्यादा पर 7.5 HP (छोटा पंप भी ले सकते हैं)।",
+    "बीमा सहित 5 साल की मरम्मत गारंटी, बिजली का कोई बिल नहीं, और सिंचाई के लिए दिन में बिजली।"
+  ],
+  "benefits_bn": [
+    "সাধারণ শ্রেণির কৃষকরা দামের মাত্র 10% আর তফসিলি জাতি ও উপজাতির কৃষকরা 5% দিয়ে সৌর প্যানেল ও পুরো কৃষি পাম্প সেট পান; বাকিটা কেন্দ্র ও রাজ্য সরকার দেয়।",
+    "জমি অনুযায়ী পাম্প: 2.5 একর পর্যন্ত 3 HP; 2.51 থেকে 5 একর 5 HP; 5 একরের বেশি হলে 7.5 HP (ছোট পাম্পও নেওয়া যায়)।",
+    "বিমা সহ 5 বছরের মেরামতের গ্যারান্টি, বিদ্যুতের বিল নেই, আর সেচের জন্য দিনের বেলায় বিদ্যুৎ।"
+  ],
+  "eligibility": [
+    "A farmer in Maharashtra with a sustainable water source: an individual or community farm pond, well or borewell, or land next to a perennial river or stream.",
+    "Farms that have not been given a conventional electricity supply for an agricultural pump."
+  ],
+  "eligibility_hi": [
+    "महाराष्ट्र का किसान, जिसके पास पानी का टिकाऊ स्रोत हो: निजी या सामुदायिक खेत तालाब, कुआँ या बोरवेल, या बारहमासी नदी या नाले से सटी ज़मीन।",
+    "जिन खेतों को कृषि पंप के लिए पारंपरिक बिजली कनेक्शन नहीं मिला है।"
+  ],
+  "eligibility_bn": [
+    "মহারাষ্ট্রের কৃষক, যাঁর স্থায়ী জলের উৎস আছে: ব্যক্তিগত বা যৌথ খামার-পুকুর, কুয়ো বা বোরওয়েল, অথবা সারা বছর বয়ে চলা নদী বা নালার পাশের জমি।",
+    "যে খেতে কৃষি পাম্পের জন্য প্রচলিত বিদ্যুৎ সংযোগ দেওয়া হয়নি।"
+  ],
+  "exclusions": [
+    "Farms that already have a conventional grid electricity supply for an agricultural pump.",
+    "The pumps cannot be used to draw water from reservoirs of water conservation works.",
+    "An installed solar pump must not be sold, transferred or moved."
+  ],
+  "exclusions_hi": [
+    "जिन खेतों में कृषि पंप के लिए पहले से पारंपरिक बिजली कनेक्शन है।",
+    "जल संरक्षण कार्यों के जलाशयों से पानी खींचने के लिए ये पंप इस्तेमाल नहीं किए जा सकते।",
+    "लगाया गया सौर पंप बेचा, हस्तांतरित या दूसरी जगह ले जाया नहीं जा सकता।"
+  ],
+  "exclusions_bn": [
+    "যে খেতে কৃষি পাম্পের জন্য আগে থেকেই প্রচলিত বিদ্যুৎ সংযোগ আছে।",
+    "জল সংরক্ষণ প্রকল্পের জলাধার থেকে জল তুলতে এই পাম্প ব্যবহার করা যাবে না।",
+    "বসানো সৌর পাম্প বিক্রি, হস্তান্তর বা অন্য জায়গায় সরানো যাবে না।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "Fill in the A-1 form online on MSEDCL's Magel Tyala Saur Krushi Pump portal (mahadiscom.in/solar_MTSKPY) and upload the documents.",
+      "After the survey, pay your share online on the same portal."
+    ],
+    "offline": [
+      "If you have trouble applying online, contact the taluka-level sub-divisional office of MSEDCL."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "महावितरण (MSEDCL) के मागेल त्याला सौर कृषि पंप पोर्टल (mahadiscom.in/solar_MTSKPY) पर A-1 फ़ॉर्म ऑनलाइन भरें और दस्तावेज़ अपलोड करें।",
+      "सर्वे के बाद अपना हिस्सा उसी पोर्टल पर ऑनलाइन जमा करें।"
+    ],
+    "offline": [
+      "ऑनलाइन आवेदन में दिक़्क़त हो तो महावितरण के तालुका स्तर के उपविभागीय कार्यालय से संपर्क करें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "মহাবিতরণের (MSEDCL) মাগেল ত্যালা সৌর কৃষি পাম্প পোর্টালে (mahadiscom.in/solar_MTSKPY) অনলাইনে A-1 ফর্ম পূরণ করে নথি আপলোড করুন।",
+      "সমীক্ষার পর নিজের ভাগের টাকা ওই পোর্টালেই অনলাইনে জমা দিন।"
+    ],
+    "offline": [
+      "অনলাইনে আবেদনে অসুবিধা হলে মহাবিতরণের তালুকা স্তরের উপবিভাগীয় অফিসে যোগাযোগ করুন।"
+    ]
+  },
+  "documents": [
+    "7/12 extract of the farm (the water source must be recorded)",
+    "Aadhaar card",
+    "Caste certificate (Scheduled Caste or Scheduled Tribe farmers)",
+    "No-objection certificate from the other co-owners, if you are not the sole owner of the land",
+    "No-objection certificate from the Ground Water Survey department, if the water source is in a dark zone"
+  ],
+  "documents_hi": [
+    "खेत का 7/12 उतारा (पानी के स्रोत का उल्लेख ज़रूरी)",
+    "आधार कार्ड",
+    "जाति प्रमाण पत्र (अनुसूचित जाति या अनुसूचित जनजाति के किसान)",
+    "अगर ज़मीन के अकेले मालिक नहीं हैं तो बाक़ी सह-मालिकों का अनापत्ति प्रमाण पत्र",
+    "अगर पानी का स्रोत डार्क ज़ोन में है तो भूजल सर्वेक्षण विभाग का अनापत्ति प्रमाण पत्र"
+  ],
+  "documents_bn": [
+    "খেতের 7/12 উতারা (জলের উৎস নথিভুক্ত থাকা জরুরি)",
+    "আধার কার্ড",
+    "জাতি শংসাপত্র (তফসিলি জাতি বা উপজাতির কৃষক)",
+    "জমির একমাত্র মালিক না হলে অন্য সহ-মালিকদের অনাপত্তি শংসাপত্র",
+    "জলের উৎস ডার্ক জোনে থাকলে ভূগর্ভস্থ জল সমীক্ষা দপ্তরের অনাপত্তি শংসাপত্র"
+  ],
+  "status_check": [
+    "Use \"Application Current Status\" on the MSEDCL solar pump portal with your beneficiary number; SMS updates are also sent at each stage."
+  ],
+  "status_check_hi": [
+    "महावितरण सौर पंप पोर्टल पर लाभार्थी नंबर से \"Application Current Status\" देखें; हर चरण पर SMS भी आता है।"
+  ],
+  "status_check_bn": [
+    "মহাবিতরণের সৌর পাম্প পোর্টালে সুবিধাভোগী নম্বর দিয়ে \"Application Current Status\" দেখুন; প্রতিটি ধাপে SMS-ও আসে।"
+  ],
+  "helpline": [
+    "MSEDCL toll-free: 1800-233-3435 or 1800-212-3435",
+    "National toll-free: 1912 / 19120 (as shown on the MSEDCL solar pump portal)"
+  ],
+  "helpline_hi": [
+    "महावितरण टोल-फ़्री: 1800-233-3435 या 1800-212-3435",
+    "राष्ट्रीय टोल-फ़्री: 1912 / 19120 (महावितरण सौर पंप पोर्टल पर दिए अनुसार)"
+  ],
+  "helpline_bn": [
+    "মহাবিতরণ টোল-ফ্রি: 1800-233-3435 বা 1800-212-3435",
+    "জাতীয় টোল-ফ্রি: 1912 / 19120 (মহাবিতরণ সৌর পাম্প পোর্টালে দেওয়া অনুযায়ী)"
+  ],
+  "official_url": "https://energy.maharashtra.gov.in/en/scheme/magel-tyala-saur-krishi-pump-yojana/",
+  "apply_url": "https://www.mahadiscom.in/solar_MTSKPY/index.php",
+  "finder": {
+    "age_min": 18,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "farmer"
+    ],
+    "residence": "any",
+    "states": [
+      "maharashtra"
+    ]
+  },
+  "finder_note": "For farms with a water source and no grid pump connection.",
+  "finder_note_hi": "पानी के स्रोत वाले उन खेतों के लिए जिनमें ग्रिड पंप कनेक्शन नहीं है।",
+  "finder_note_bn": "জলের উৎস আছে কিন্তু গ্রিড পাম্প সংযোগ নেই, এমন খেতের জন্য।",
+  "related_calculators": [],
+  "related_schemes": [
+    "mukhyamantri-baliraja-mofat-veej-yojana",
+    "namo-shetkari-mahasanman-nidhi",
+    "pm-surya-ghar-muft-bijli-yojana"
+  ],
+  "faqs": [
+    {
+      "q": "How much do I pay for the solar pump?",
+      "a": "10% of the pump price for general-category farmers and 5% for Scheduled Caste and Scheduled Tribe farmers; the Central and State Governments pay the rest."
+    },
+    {
+      "q": "Which pump size will I get?",
+      "a": "3 HP for up to 2.5 acres, 5 HP for 2.51 to 5 acres and 7.5 HP above 5 acres. You may ask for a smaller pump."
+    },
+    {
+      "q": "Where do I apply?",
+      "a": "Online with the A-1 form on MSEDCL's official Magel Tyala Saur Krushi Pump portal. For help, call 1800-233-3435 or 1800-212-3435 or visit the MSEDCL sub-divisional office."
+    },
+    {
+      "q": "Who repairs the pump?",
+      "a": "The installing agency repairs it free for 5 years. Register complaints on the MSEDCL toll-free numbers."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "सौर पंप के लिए मुझे कितना देना होगा?",
+      "a": "सामान्य श्रेणी के किसानों को पंप की क़ीमत का 10% और अनुसूचित जाति व जनजाति के किसानों को 5%; बाक़ी केंद्र और राज्य सरकार देती हैं।"
+    },
+    {
+      "q": "मुझे कितने HP का पंप मिलेगा?",
+      "a": "2.5 एकड़ तक 3 HP, 2.51 से 5 एकड़ तक 5 HP और 5 एकड़ से ज़्यादा पर 7.5 HP। आप छोटा पंप भी माँग सकते हैं।"
+    },
+    {
+      "q": "आवेदन कहाँ करें?",
+      "a": "महावितरण के आधिकारिक मागेल त्याला सौर कृषि पंप पोर्टल पर A-1 फ़ॉर्म से ऑनलाइन। मदद के लिए 1800-233-3435 या 1800-212-3435 पर फ़ोन करें या महावितरण के उपविभागीय कार्यालय जाएँ।"
+    },
+    {
+      "q": "पंप की मरम्मत कौन करेगा?",
+      "a": "पंप लगाने वाली एजेंसी 5 साल तक मुफ़्त मरम्मत करती है। शिकायत महावितरण के टोल-फ़्री नंबरों पर दर्ज करें।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "সৌর পাম্পের জন্য আমাকে কত দিতে হবে?",
+      "a": "সাধারণ শ্রেণির কৃষকদের পাম্পের দামের 10% আর তফসিলি জাতি ও উপজাতির কৃষকদের 5%; বাকিটা কেন্দ্র ও রাজ্য সরকার দেয়।"
+    },
+    {
+      "q": "কত HP-র পাম্প পাব?",
+      "a": "2.5 একর পর্যন্ত 3 HP, 2.51 থেকে 5 একর 5 HP আর 5 একরের বেশি হলে 7.5 HP। চাইলে ছোট পাম্পও নিতে পারেন।"
+    },
+    {
+      "q": "কোথায় আবেদন করব?",
+      "a": "মহাবিতরণের সরকারি মাগেল ত্যালা সৌর কৃষি পাম্প পোর্টালে A-1 ফর্মে অনলাইনে। সাহায্যের জন্য 1800-233-3435 বা 1800-212-3435-এ ফোন করুন বা মহাবিতরণের উপবিভাগীয় অফিসে যান।"
+    },
+    {
+      "q": "পাম্প কে মেরামত করবে?",
+      "a": "পাম্প বসানো সংস্থা 5 বছর বিনামূল্যে মেরামত করে। অভিযোগ মহাবিতরণের টোল-ফ্রি নম্বরে জানান।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://energy.maharashtra.gov.in/en/scheme/magel-tyala-saur-krishi-pump-yojana/",
+      "title": "Energy Department, Government of Maharashtra: Magel Tyala Saur Krishi Pump Yojana (10 lakh solar pumps in 5 years; apply on the MSEDCL portal)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.mahadiscom.in/solar_MTSKPY/scheme_info.php",
+      "title": "MSEDCL (Mahavitaran): Magel Tyala Saur Krushi Pump Yojana — salient features and beneficiary selection criteria",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://www.mahadiscom.in/solar_MTSKPY/faq.php",
+      "title": "MSEDCL (Mahavitaran): Magel Tyala Saur Krushi Pump Yojana — FAQ (documents, A-1 form, share, pump size, helplines)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "verified",
+  "notes": "VERIFY RUN 2027-01-01: Energy Department page + MSEDCL scheme_info and FAQ pages read. CORRECTIONS: added the water-source list, dark-zone NOC, no sale/transfer rule, 5-year repair guarantee with insurance, national toll-free 1912/19120. REMOVED: \"already received a solar pump under an earlier scheme\" exclusion — the MSEDCL page says farmers who have NOT availed Atal Saur Krushi Pump Yojana 1/2 or Mukhyamantri Saur Krushi Pump Yojana are eligible, so it is implied but worded differently; left out of page fields. Feb 2025 10 HP option not checked. HOST: www.mahadiscom.in (MSEDCL, state-owned discom; linked as the application portal from energy.maharashtra.gov.in) is not on the allowlist — apply_url and two sources need STATE_OFFICIAL_HOSTS[\"maharashtra\"][\"mahadiscom.in\"]. The actual A-1 form is on offgridmtsup.mahadiscom.in."
+}

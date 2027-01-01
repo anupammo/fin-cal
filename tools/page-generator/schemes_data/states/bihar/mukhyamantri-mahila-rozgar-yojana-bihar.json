@@ -1,0 +1,196 @@
+{
+  "slug": "mukhyamantri-mahila-rozgar-yojana-bihar",
+  "level": "state",
+  "state": "bihar",
+  "name_en": "Mukhyamantri Mahila Rozgar Yojana",
+  "name_hi": "मुख्यमंत्री महिला रोजगार योजना",
+  "name_bn": "মুখ্যমন্ত্রী মহিলা রোজগার যোজনা",
+  "ministry": "Government of Bihar, Rural Development Department (JEEViKA, Bihar Rural Livelihoods Promotion Society)",
+  "ministry_hi": "बिहार सरकार, ग्रामीण विकास विभाग (जीविका, बिहार ग्रामीण जीविकोपार्जन प्रोत्साहन समिति)",
+  "ministry_bn": "বিহার সরকার, গ্রামোন্নয়ন দপ্তর (জীবিকা, বিহার গ্রামীণ জীবিকা উন্নয়ন সমিতি)",
+  "category": "women and girls",
+  "audience": [
+    "women"
+  ],
+  "summary": "Bihar's Mahila Rozgar Yojana: ₹10,000 by DBT to help a woman start work of her choice, and later support of up to ₹2 lakh if the work goes well.",
+  "summary_hi": "बिहार की महिला रोजगार योजना: महिलाओं को अपनी पसंद का रोज़गार शुरू करने के लिए DBT से ₹10,000, और काम अच्छा चलने पर आगे ₹2 लाख तक की मदद।",
+  "summary_bn": "বিহারের মহিলা রোজগার যোজনা: পছন্দের কাজ শুরু করতে মহিলাদের DBT-তে ₹10,000, আর কাজ ভালো চললে পরে ₹2 লাখ পর্যন্ত সাহায্য।",
+  "benefits": [
+    "₹10,000 as initial help by DBT to start a business or livelihood activity of her choice.",
+    "If the work progresses, further help of up to ₹2 lakh after about six months, based on assessment and performance.",
+    "Later instalments have been paid: for example, women running JEEViKA Sudha milk-sales centres get about ₹60,000 in their second and third instalments together (August 2026)."
+  ],
+  "benefits_hi": [
+    "अपनी पसंद का कारोबार या रोज़गार शुरू करने के लिए DBT से ₹10,000 की शुरुआती मदद।",
+    "काम आगे बढ़ने पर लगभग छह महीने बाद, आकलन और प्रदर्शन के आधार पर, ₹2 लाख तक की और मदद।",
+    "आगे की किस्तें दी जा रही हैं: उदाहरण के लिए जीविका सुधा बिक्री केंद्र चलाने वाली महिलाओं को दूसरी और तीसरी किस्त मिलाकर करीब ₹60,000 (अगस्त 2026)।"
+  ],
+  "benefits_bn": [
+    "পছন্দের ব্যবসা বা রোজগার শুরু করতে DBT-তে ₹10,000 প্রাথমিক সাহায্য।",
+    "কাজ এগোলে মোটামুটি ছয় মাস পরে, মূল্যায়ন আর কাজের ভিত্তিতে, ₹2 লাখ পর্যন্ত আরও সাহায্য।",
+    "পরের কিস্তিও দেওয়া হচ্ছে: যেমন জীবিকা সুধা দুধ বিক্রয় কেন্দ্র চালানো মহিলারা দ্বিতীয় ও তৃতীয় কিস্তি মিলিয়ে প্রায় ₹60,000 পাচ্ছেন (আগস্ট 2026)।"
+  ],
+  "eligibility": [
+    "Women of Bihar families who want to start their own work; the scheme aims to reach a woman in every family.",
+    "Members of self-help groups (JEEViKA didis) are the main beneficiaries; the scheme is run through JEEViKA.",
+    "The detailed rules (age limits, income-tax or government-job conditions) were not available to check on an official page; confirm them with JEEViKA before you apply."
+  ],
+  "eligibility_hi": [
+    "बिहार के परिवारों की वे महिलाएँ जो अपना रोज़गार शुरू करना चाहती हैं; योजना का लक्ष्य हर परिवार की एक महिला तक पहुँचना है।",
+    "स्वयं सहायता समूहों की सदस्य (जीविका दीदियाँ) मुख्य लाभार्थी हैं; योजना जीविका के ज़रिए चलती है।",
+    "विस्तृत नियम (उम्र सीमा, आयकर या सरकारी नौकरी से जुड़ी शर्तें) किसी आधिकारिक पेज पर जाँचे नहीं जा सके; आवेदन से पहले जीविका से पक्का कर लें।"
+  ],
+  "eligibility_bn": [
+    "বিহারের পরিবারের সেই মহিলারা, যাঁরা নিজের কাজ শুরু করতে চান; প্রকল্পের লক্ষ্য প্রতিটি পরিবারের একজন মহিলার কাছে পৌঁছনো।",
+    "স্বনির্ভর গোষ্ঠীর সদস্যরা (জীবিকা দিদি) প্রধান উপভোক্তা; প্রকল্পটি জীবিকার মাধ্যমে চলে।",
+    "বিস্তারিত নিয়ম (বয়সসীমা, আয়কর বা সরকারি চাকরি সংক্রান্ত শর্ত) কোনো সরকারি পাতায় যাচাই করা যায়নি; আবেদনের আগে জীবিকার কাছে নিশ্চিত হয়ে নিন।"
+  ],
+  "exclusions": [
+    "The further help of up to ₹2 lakh is not automatic: it depends on how the work is doing at the assessment."
+  ],
+  "exclusions_hi": [
+    "₹2 लाख तक की आगे की मदद अपने-आप नहीं मिलती: यह आकलन के समय काम की प्रगति पर निर्भर करती है।"
+  ],
+  "exclusions_bn": [
+    "₹2 লাখ পর্যন্ত পরের সাহায্য নিজে থেকে আসে না: মূল্যায়নের সময় কাজ কেমন চলছে তার উপর নির্ভর করে।"
+  ],
+  "how_to_apply": {
+    "online": [
+      "The Government of Bihar launched an application portal for the scheme, run by JEEViKA (BRLPS); check the address with JEEViKA before you enter any details."
+    ],
+    "offline": [
+      "Ask your JEEViKA self-help group, village organisation or the block JEEViKA office how to apply."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [
+      "बिहार सरकार ने योजना के लिए जीविका (BRLPS) द्वारा चलाया जाने वाला आवेदन पोर्टल शुरू किया है; कोई भी जानकारी भरने से पहले पोर्टल का पता जीविका से पक्का कर लें।"
+    ],
+    "offline": [
+      "आवेदन कैसे करें, यह अपने जीविका स्वयं सहायता समूह, ग्राम संगठन या प्रखंड के जीविका कार्यालय से पूछें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [
+      "বিহার সরকার প্রকল্পের জন্য জীবিকা (BRLPS) পরিচালিত আবেদন পোর্টাল চালু করেছে; কোনো তথ্য দেওয়ার আগে পোর্টালের ঠিকানা জীবিকার কাছে নিশ্চিত করে নিন।"
+    ],
+    "offline": [
+      "কীভাবে আবেদন করবেন, আপনার জীবিকা স্বনির্ভর গোষ্ঠী, গ্রাম সংগঠন বা ব্লকের জীবিকা অফিসে জেনে নিন।"
+    ]
+  },
+  "documents": [
+    "A bank account for DBT",
+    "Ask JEEViKA for the current list of documents."
+  ],
+  "documents_hi": [
+    "DBT के लिए बैंक खाता",
+    "दस्तावेज़ों की मौजूदा सूची जीविका से लें।"
+  ],
+  "documents_bn": [
+    "DBT-র জন্য ব্যাংক অ্যাকাউন্ট",
+    "নথির চালু তালিকা জীবিকার কাছে জেনে নিন।"
+  ],
+  "status_check": [
+    "Ask your JEEViKA self-help group or block JEEViKA office about your application and instalments."
+  ],
+  "status_check_hi": [
+    "अपने आवेदन और किस्तों के बारे में जीविका स्वयं सहायता समूह या प्रखंड के जीविका कार्यालय से पूछें।"
+  ],
+  "status_check_bn": [
+    "আবেদন আর কিস্তির খবর জীবিকা স্বনির্ভর গোষ্ঠী বা ব্লকের জীবিকা অফিসে জেনে নিন।"
+  ],
+  "helpline": [
+    "Not listed here yet: contact your block JEEViKA office."
+  ],
+  "helpline_hi": [
+    "अभी यहाँ दर्ज नहीं: अपने प्रखंड के जीविका कार्यालय से संपर्क करें।"
+  ],
+  "helpline_bn": [
+    "এখানে এখনও দেওয়া নেই: ব্লকের জীবিকা অফিসে যোগাযোগ করুন।"
+  ],
+  "official_url": "https://www.newsonair.gov.in/bihar-government-launches-mukhyamantri-mahila-rojgar-yojana-to-boost-womens-employment",
+  "apply_url": null,
+  "finder": {
+    "age_min": 18,
+    "age_max": null,
+    "gender": "female",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "bihar"
+    ]
+  },
+  "finder_note": "For women in Bihar who want to start their own work; self-help group members are the main beneficiaries.",
+  "finder_note_hi": "बिहार की उन महिलाओं के लिए जो अपना काम शुरू करना चाहती हैं; स्वयं सहायता समूह की सदस्य मुख्य लाभार्थी हैं।",
+  "finder_note_bn": "বিহারের সেই মহিলাদের জন্য, যাঁরা নিজের কাজ শুরু করতে চান; স্বনির্ভর গোষ্ঠীর সদস্যরা প্রধান উপভোক্তা।",
+  "related_calculators": [],
+  "related_schemes": [
+    "pm-mudra-yojana",
+    "stand-up-india",
+    "mahila-samman-savings-certificate"
+  ],
+  "faqs": [
+    {
+      "q": "How much money does the Mahila Rozgar Yojana give?",
+      "a": "₹10,000 at first, by DBT, to start work of your choice. If the work progresses, further help of up to ₹2 lakh can follow after about six months, based on assessment."
+    },
+    {
+      "q": "Who runs the scheme?",
+      "a": "JEEViKA (Bihar Rural Livelihoods Promotion Society) under the Rural Development Department of the Government of Bihar. Self-help group members are the main beneficiaries."
+    },
+    {
+      "q": "Has anyone got the later instalments?",
+      "a": "Yes. In August 2026 the Government of Bihar said women running Sudha milk-sales centres under the scheme get about ₹60,000 in their second and third instalments together."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "महिला रोजगार योजना में कितना पैसा मिलता है?",
+      "a": "शुरुआत में अपनी पसंद का काम शुरू करने के लिए DBT से ₹10,000। काम आगे बढ़ने पर लगभग छह महीने बाद, आकलन के आधार पर, ₹2 लाख तक की और मदद मिल सकती है।"
+    },
+    {
+      "q": "योजना कौन चलाता है?",
+      "a": "बिहार सरकार के ग्रामीण विकास विभाग के तहत जीविका (बिहार ग्रामीण जीविकोपार्जन प्रोत्साहन समिति)। स्वयं सहायता समूह की सदस्य मुख्य लाभार्थी हैं।"
+    },
+    {
+      "q": "क्या किसी को आगे की किस्तें मिली हैं?",
+      "a": "हाँ। अगस्त 2026 में बिहार सरकार ने बताया कि योजना के तहत सुधा बिक्री केंद्र चलाने वाली महिलाओं को दूसरी और तीसरी किस्त मिलाकर करीब ₹60,000 दिए जा रहे हैं।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "মহিলা রোজগার যোজনায় কত টাকা মেলে?",
+      "a": "প্রথমে পছন্দের কাজ শুরু করতে DBT-তে ₹10,000। কাজ এগোলে মোটামুটি ছয় মাস পরে, মূল্যায়নের ভিত্তিতে, ₹2 লাখ পর্যন্ত আরও সাহায্য মিলতে পারে।"
+    },
+    {
+      "q": "প্রকল্পটি কে চালায়?",
+      "a": "বিহার সরকারের গ্রামোন্নয়ন দপ্তরের অধীনে জীবিকা (বিহার গ্রামীণ জীবিকা উন্নয়ন সমিতি)। স্বনির্ভর গোষ্ঠীর সদস্যরা প্রধান উপভোক্তা।"
+    },
+    {
+      "q": "কেউ কি পরের কিস্তি পেয়েছেন?",
+      "a": "হ্যাঁ। আগস্ট 2026-এ বিহার সরকার জানিয়েছে, প্রকল্পে সুধা বিক্রয় কেন্দ্র চালানো মহিলারা দ্বিতীয় ও তৃতীয় কিস্তি মিলিয়ে প্রায় ₹60,000 পাচ্ছেন।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.newsonair.gov.in/bihar-government-launches-mukhyamantri-mahila-rojgar-yojana-to-boost-womens-employment",
+      "title": "All India Radio News: Bihar launches Mukhyamantri Mahila Rozgar Yojana (₹10,000 by DBT; up to ₹2 lakh after six months; run by JEEViKA) (8 September 2025)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://cm.bihar.gov.in/users/viewnews.aspx?id=4050",
+      "title": "Chief Minister's Secretariat, Bihar: ₹10,000 each to 10 lakh more women; 1.56 crore women paid in all; up to ₹2 lakh for those whose work goes well (28 November 2025)",
+      "accessed": "2027-01-01"
+    },
+    {
+      "url": "https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11341",
+      "title": "Chief Minister's Secretariat, Bihar: press release of 25 August 2026 (second and third instalments of about ₹60,000 for women running Sudha sales centres)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "partly verified",
+  "notes": "STATE VERIFY 2027-01-01: core benefit (₹10,000 DBT; up to ₹2 lakh after ~6 months on assessment) read on AIR and CM Secretariat; later instalments in CM release 11341 (Kruti Dev PDF converted). Slug renamed to ...-bihar. NOT CONFIRMED (portal mmry.brlps.in returned 502 / upstream failure twice; state.bihar.gov.in/rdd has a TLS certificate error): age 18-60, one woman per family as a rule, income-tax and government-job exclusions, urban SHG route, document list, payment-status page. These were removed from the page and the eligibility item says the rules must be confirmed. official_url mmry.brlps.in kept from research (NOT OPENED this run; off the allowlist: needs STATE_OFFICIAL_HOSTS 'brlps.in'). Finder age_min 18 is an adult floor, not an official rule. | Site: official_url switched to an official gov.in source read; JEEViKA portal mmry.brlps.in could not be opened."
+}

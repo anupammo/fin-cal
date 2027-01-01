@@ -1,0 +1,187 @@
+{
+  "slug": "mukhyamantri-vayoshri-yojana-maharashtra",
+  "level": "state",
+  "state": "maharashtra",
+  "name_en": "Mukhyamantri Vayoshri Yojana (Maharashtra)",
+  "name_hi": "मुख्यमंत्री वयोश्री योजना (महाराष्ट्र)",
+  "name_bn": "মুখ্যমন্ত্রী বয়োশ্রী যোজনা (মহারাষ্ট্র)",
+  "ministry": "Government of Maharashtra, Social Justice and Special Assistance Department",
+  "ministry_hi": "महाराष्ट्र सरकार, सामाजिक न्याय एवं विशेष सहायता विभाग",
+  "ministry_bn": "মহারাষ্ট্র সরকার, সামাজিক ন্যায় ও বিশেষ সহায়তা দপ্তর",
+  "category": "social security",
+  "audience": [
+    "seniors"
+  ],
+  "summary": "Vayoshri: a one-time ₹3,000 by DBT for seniors aged 65+ in Maharashtra with family income up to ₹2 lakh, for aids and appliances or yoga centres.",
+  "summary_hi": "वयोश्री: महाराष्ट्र में 65+ उम्र के उन बुज़ुर्गों को, जिनकी पारिवारिक आय ₹2 लाख तक है, उपकरण या योग केंद्र के लिए DBT से एक बार ₹3,000।",
+  "summary_bn": "বয়োশ্রী: মহারাষ্ট্রে 65+ বয়সী, ₹2 লাখ পর্যন্ত পারিবারিক আয়ের প্রবীণদের সহায়ক যন্ত্র বা যোগকেন্দ্রের জন্য DBT-তে এককালীন ₹3,000।",
+  "benefits": [
+    "A one-time ₹3,000 paid by DBT, to buy medical equipment and aids for age-related problems, or to take training at mental health and yoga centres."
+  ],
+  "benefits_hi": [
+    "DBT से एक बार ₹3,000, उम्र से जुड़ी परेशानियों के लिए चिकित्सा उपकरण और सहायक साधन ख़रीदने, या मानसिक स्वास्थ्य और योग केंद्रों में प्रशिक्षण लेने के लिए।"
+  ],
+  "benefits_bn": [
+    "DBT-তে এককালীন ₹3,000, বয়সজনিত সমস্যার জন্য চিকিৎসা সরঞ্জাম ও সহায়ক যন্ত্র কিনতে, বা মানসিক স্বাস্থ্য ও যোগকেন্দ্রে প্রশিক্ষণ নিতে।"
+  ],
+  "eligibility": [
+    "Aged 65 or above (the official rule counts age as on 31 December 2023).",
+    "Has an Aadhaar card.",
+    "Annual family income up to ₹2 lakh, shown by a self-declaration.",
+    "Has not received the same equipment free from any government body in the past 3 years (self-declaration)."
+  ],
+  "eligibility_hi": [
+    "उम्र 65 साल या ज़्यादा (आधिकारिक नियम में उम्र 31 दिसंबर 2023 तक गिनी जाती है)।",
+    "आधार कार्ड हो।",
+    "परिवार की सालाना आय ₹2 लाख तक हो, जिसके लिए स्व-घोषणा देनी होती है।",
+    "पिछले 3 साल में किसी सरकारी संस्था से वही उपकरण मुफ़्त न लिया हो (स्व-घोषणा)।"
+  ],
+  "eligibility_bn": [
+    "বয়স 65 বছর বা তার বেশি (সরকারি নিয়মে বয়স ধরা হয় 31 ডিসেম্বর 2023 পর্যন্ত)।",
+    "আধার কার্ড থাকতে হবে।",
+    "পরিবারের বার্ষিক আয় ₹2 লাখ পর্যন্ত, স্ব-ঘোষণার মাধ্যমে।",
+    "গত 3 বছরে কোনো সরকারি সংস্থা থেকে একই সরঞ্জাম বিনামূল্যে নেওয়া চলবে না (স্ব-ঘোষণা)।"
+  ],
+  "exclusions": [
+    "Seniors who got the same equipment free from a government body in the past 3 years.",
+    "Families with an annual income above ₹2 lakh."
+  ],
+  "exclusions_hi": [
+    "जिन बुज़ुर्गों ने पिछले 3 साल में किसी सरकारी संस्था से वही उपकरण मुफ़्त लिया है।",
+    "जिन परिवारों की सालाना आय ₹2 लाख से ज़्यादा है।"
+  ],
+  "exclusions_bn": [
+    "যে প্রবীণরা গত 3 বছরে কোনো সরকারি সংস্থা থেকে একই সরঞ্জাম বিনামূল্যে পেয়েছেন।",
+    "যে পরিবারের বার্ষিক আয় ₹2 লাখের বেশি।"
+  ],
+  "how_to_apply": {
+    "online": [],
+    "offline": [
+      "Apply offline at the office of the Assistant Commissioner, Social Welfare, of your district."
+    ]
+  },
+  "how_to_apply_hi": {
+    "online": [],
+    "offline": [
+      "अपने ज़िले के सहायक आयुक्त, समाज कल्याण कार्यालय में ऑफ़लाइन आवेदन करें।"
+    ]
+  },
+  "how_to_apply_bn": {
+    "online": [],
+    "offline": [
+      "নিজের জেলার সহকারী কমিশনার, সমাজকল্যাণ দপ্তরে অফলাইনে আবেদন করুন।"
+    ]
+  },
+  "documents": [
+    "Aadhaar card",
+    "Self-declaration of family income up to ₹2 lakh",
+    "Self-declaration that the equipment was not received free in the past 3 years",
+    "Bank account details for DBT"
+  ],
+  "documents_hi": [
+    "आधार कार्ड",
+    "₹2 लाख तक पारिवारिक आय की स्व-घोषणा",
+    "पिछले 3 साल में उपकरण मुफ़्त न लेने की स्व-घोषणा",
+    "DBT के लिए बैंक खाते की जानकारी"
+  ],
+  "documents_bn": [
+    "আধার কার্ড",
+    "₹2 লাখ পর্যন্ত পারিবারিক আয়ের স্ব-ঘোষণা",
+    "গত 3 বছরে সরঞ্জাম বিনামূল্যে না নেওয়ার স্ব-ঘোষণা",
+    "DBT-র জন্য ব্যাংক অ্যাকাউন্টের তথ্য"
+  ],
+  "status_check": [
+    "Ask at the district Assistant Commissioner, Social Welfare office."
+  ],
+  "status_check_hi": [
+    "ज़िले के सहायक आयुक्त, समाज कल्याण कार्यालय में पूछें।"
+  ],
+  "status_check_bn": [
+    "জেলার সহকারী কমিশনার, সমাজকল্যাণ দপ্তরে জিজ্ঞেস করুন।"
+  ],
+  "helpline": [
+    "District Assistant Commissioner, Social Welfare office (no state helpline number listed here yet)"
+  ],
+  "helpline_hi": [
+    "ज़िले का सहायक आयुक्त, समाज कल्याण कार्यालय (राज्य हेल्पलाइन नंबर अभी यहाँ नहीं दिया गया है)"
+  ],
+  "helpline_bn": [
+    "জেলার সহকারী কমিশনার, সমাজকল্যাণ দপ্তর (রাজ্যের হেল্পলাইন নম্বর এখনও এখানে দেওয়া হয়নি)"
+  ],
+  "official_url": "https://sjsa.maharashtra.gov.in/en/scheme/chief-minister-vayoshree-scheme/",
+  "apply_url": null,
+  "finder": {
+    "age_min": 65,
+    "age_max": null,
+    "gender": "any",
+    "occupation": [
+      "any"
+    ],
+    "residence": "any",
+    "states": [
+      "maharashtra"
+    ],
+    "income_max": 200000
+  },
+  "finder_note": "Check with the district Social Welfare office whether applications are being taken now.",
+  "finder_note_hi": "अभी आवेदन लिए जा रहे हैं या नहीं, ज़िले के समाज कल्याण कार्यालय से पूछ लें।",
+  "finder_note_bn": "এখন আবেদন নেওয়া হচ্ছে কি না, জেলার সমাজকল্যাণ দপ্তরে জেনে নিন।",
+  "related_calculators": [],
+  "related_schemes": [
+    "shravanbal-seva-rajya-nivruttivetan-yojana",
+    "ayushman-bharat-pm-jay",
+    "senior-citizens-savings-scheme"
+  ],
+  "faqs": [
+    {
+      "q": "How much does Vayoshri give?",
+      "a": "A one-time ₹3,000 by DBT, to buy medical equipment and aids or for training at mental health and yoga centres."
+    },
+    {
+      "q": "Who is eligible?",
+      "a": "Seniors aged 65 or above with an Aadhaar card and family income up to ₹2 lakh a year, who have not received the same equipment free in the past 3 years."
+    },
+    {
+      "q": "Where do I apply?",
+      "a": "Offline, at the Assistant Commissioner, Social Welfare office of your district."
+    }
+  ],
+  "faqs_hi": [
+    {
+      "q": "वयोश्री योजना में कितना मिलता है?",
+      "a": "DBT से एक बार ₹3,000, चिकित्सा उपकरण और सहायक साधन ख़रीदने या मानसिक स्वास्थ्य और योग केंद्रों में प्रशिक्षण के लिए।"
+    },
+    {
+      "q": "कौन पात्र है?",
+      "a": "65 साल या ज़्यादा उम्र के, आधार कार्ड वाले, ₹2 लाख तक पारिवारिक आय वाले बुज़ुर्ग, जिन्होंने पिछले 3 साल में वही उपकरण मुफ़्त न लिया हो।"
+    },
+    {
+      "q": "आवेदन कहाँ करें?",
+      "a": "ऑफ़लाइन, अपने ज़िले के सहायक आयुक्त, समाज कल्याण कार्यालय में।"
+    }
+  ],
+  "faqs_bn": [
+    {
+      "q": "বয়োশ্রী যোজনায় কত পাওয়া যায়?",
+      "a": "DBT-তে এককালীন ₹3,000, চিকিৎসা সরঞ্জাম ও সহায়ক যন্ত্র কিনতে বা মানসিক স্বাস্থ্য ও যোগকেন্দ্রে প্রশিক্ষণের জন্য।"
+    },
+    {
+      "q": "কারা যোগ্য?",
+      "a": "65 বছর বা তার বেশি বয়সী, আধার কার্ড থাকা, ₹2 লাখ পর্যন্ত পারিবারিক আয়ের প্রবীণরা, যাঁরা গত 3 বছরে একই সরঞ্জাম বিনামূল্যে পাননি।"
+    },
+    {
+      "q": "কোথায় আবেদন করব?",
+      "a": "অফলাইনে, নিজের জেলার সহকারী কমিশনার, সমাজকল্যাণ দপ্তরে।"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://sjsa.maharashtra.gov.in/en/scheme/chief-minister-vayoshree-scheme/",
+      "title": "Social Justice and Special Assistance Department: Chief Minister Vayoshree Scheme (from 06/02/2024; ₹3,000 one-time DBT, 65+, ₹2 lakh, 3-year rule, offline application)",
+      "accessed": "2027-01-01"
+    }
+  ],
+  "last_checked": "2027-01-01",
+  "confidence": "partly verified",
+  "notes": "VERIFY RUN 2027-01-01: SJSA page read; all core facts confirmed. Age is counted \"as on 31st December, 2023\" on the page — not updated for later years; whether fresh applications are being taken in 2026-27 is NOT CONFIRMED (hence partly verified and the finder note). CORRECTIONS: how to apply is offline at the district Assistant Commissioner, Social Welfare (SJSA); the online portal cmvayoshree.mahait.org is listed on the SJSA page but is not on the allowlist, so it is not linked. Example list of aids (spectacles, hearing aids, walkers etc.) and the need for a photo/age proof were NOT CONFIRMED and removed. Maharashtra residence is implied, not stated on the page."
+}
