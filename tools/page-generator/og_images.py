@@ -77,7 +77,7 @@ def category(slug):
         return 'home'
     if s.endswith('-wishes') or s == 'wishes':
         return 'wishes'
-    if s.endswith('-scheme-guide') or s in ('government-schemes', 'scheme-finder'):
+    if s.endswith('-scheme-guide') or s.endswith('-government-schemes') or s in ('government-schemes', 'scheme-finder'):
         return 'schemes'
     if s in INFO:
         return 'info'

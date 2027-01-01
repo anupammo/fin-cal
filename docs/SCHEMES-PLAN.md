@@ -38,8 +38,9 @@ in English, Hindi and Bengali. The guide links to the site's calculators where t
   - Sources and last checked
 - `/scheme-finder`: an on-device eligibility checker that lists schemes to look at, each with its
   official apply link.
-- State hubs: `/state-schemes/<state>`, listing the state's schemes plus the central schemes available
-  there.
+- State hubs: the flat `/<state-key>-government-schemes` (for example `/west-bengal-government-schemes`; a
+  subfolder would be missed by the pipeline, see `schemes_data/README.md`), listing the state's schemes plus the
+  central schemes available there. A state gets its hub as soon as it has one scheme file.
 - Hindi `/hi/...` and Bengali `/bn/...` for every page, written natively with Western digits.
 
 ## Data model

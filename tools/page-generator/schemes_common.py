@@ -1,7 +1,7 @@
 """Shared data and labels for the government-schemes section (p_schemes.py, schemes_validate.py, schemes_wire.py).
 
-Data: one JSON file per scheme in schemes_data/central/<slug>.json (state schemes later in
-schemes_data/states/<state-key>/<slug>.json). The file format is documented in schemes_data/README.md.
+Data: one JSON file per scheme in schemes_data/central/<slug>.json (Government of India) or
+schemes_data/states/<state-key>/<slug>.json (a state or UT government; the folder is the scheme's `state`). The file format is documented in schemes_data/README.md.
 
 Text fields are English at the top level (`benefits`) with the Hindi and Bengali versions in the same file under the
 same name plus a language suffix (`benefits_hi`, `benefits_bn`); names use name_en / name_hi / name_bn. `text(d, f, lang)`
@@ -18,6 +18,7 @@ SITE = 'https://nivesguru.in/'
 PAGE_SUFFIX = '-scheme-guide'            # /atal-pension-yojana-scheme-guide (flat URL, see schemes_data/README.md)
 HUB = 'government-schemes'
 FINDER = 'scheme-finder'
+STATE_HUB_SUFFIX = '-government-schemes'  # /west-bengal-government-schemes: one hub per state that has a state scheme
 
 # Text fields, in page order. Lists of plain-text strings, except how_to_apply ({"online": [...], "offline": [...]})
 # and faqs ([{"q": ..., "a": ...}]). A string is accepted where a list is expected (status_check, helpline).
@@ -130,6 +131,7 @@ STATES = [  # all 28 states and 8 union territories: key, en, hi, bn
     ('puducherry', 'Puducherry', 'पुडुचेरी', 'পুদুচেরি'),
 ]
 STATE_KEYS = {s[0] for s in STATES}
+STATE_NAMES = {s[0]: s[1:] for s in STATES}  # key -> (en, hi, bn)
 CONFIDENCE = {
     'verified': ('Verified against the official source', 'आधिकारिक स्रोत से मिलाया गया', 'সরকারি সূত্রের সঙ্গে মেলানো'),
     'partly verified': ('Partly verified: confirm the details on the official site before you apply',
@@ -191,6 +193,21 @@ def page_slug(d):
     return d['slug'] + PAGE_SUFFIX
 
 
+def state_name(key, lang):
+    return STATE_NAMES[key][li(lang)]
+
+
+def state_hub_slug(key):
+    """The flat URL of a state's hub page: west-bengal -> west-bengal-government-schemes."""
+    return key + STATE_HUB_SUFFIX
+
+
+def scheme_states(schemes):
+    """State keys that have at least one state scheme, in STATES order (the states that get a hub page)."""
+    have = {d.get('state') for d in schemes if d.get('level') == 'state'}
+    return [s[0] for s in STATES if s[0] in have]
+
+
 def rel(lang, slug):
     return slug if lang == 'en' else f'{lang}/{slug}'
 
@@ -214,10 +231,11 @@ def files():
 
 
 def load_all():
-    """Every scheme, sorted: central first, then by English name."""
+    """Every scheme, sorted: central first (by English name), then state schemes by state key and English name."""
     out = []
     for f in files():
         d = json.load(open(f, encoding='utf-8'))
         d['_file'] = os.path.relpath(f, HERE)
         out.append(d)
-    return sorted(out, key=lambda d: (d.get('level') != 'central', (d.get('name_en') or '').lower()))
+    return sorted(out, key=lambda d: (d.get('level') != 'central', str(d.get('state') or '') if d.get('level') != 'central' else '',
+                                      (d.get('name_en') or '').lower()))

@@ -10,7 +10,11 @@ Fails when a scheme
   - uses Devanagari (०-९) or Bengali (০-৯) digits anywhere (the site writes 0-9 in every language);
   - has any http:// (non-https) link, or an official_url / apply_url / source that is not on the official allowlist below;
   - has an unknown category, audience, occupation, gender, residence or state, a bad date, or a slug that is not its
-    file name, or a related calculator that does not exist.
+    file name, or a related calculator that does not exist;
+  - is in the wrong folder: central/ holds level "central" with state null; states/<key>/ holds level "state" with
+    state == <key> (a key of schemes_common.STATES), and finder.states may only be ["all"] or [<key>];
+  - would overwrite a page that is not its own: a scheme guide (<slug>-scheme-guide.html) or a state hub
+    (<state-key>-government-schemes.html) whose file exists without the generator's marker.
 Warns (does not fail) when last_checked is more than 180 days old, when the languages have different numbers of FAQs,
 or when a related calculator is missing in one language.
 
@@ -18,7 +22,9 @@ Official allowlist (hosts; a host matches itself and its sub-domains):
   - any *.gov.in or *.nic.in site (ministries, myscheme.gov.in, india.gov.in, indiapost.gov.in, pib.gov.in, state portals);
   - OFFICIAL_HOSTS: regulators and official bodies that are not on gov.in (PFRDA, RBI, the NPS/APY central record-keeping
     agency, LIC, NABARD, SIDBI and its MUDRA / Stand-Up India portals);
-  - BANK_HOSTS: public-sector banks, allowed only for a scheme whose JSON says "run_by": "bank" (a bank-run scheme).
+  - BANK_HOSTS: public-sector banks, allowed only for a scheme whose JSON says "run_by": "bank" (a bank-run scheme);
+  - STATE_OFFICIAL_HOSTS: a state or UT government's own portals that are not on gov.in / nic.in (for example a state
+    scheme site on its own domain). Keyed by state key, and allowed only for that state's schemes. Empty for now.
 Add a host here only after checking that it is the scheme's own official site, with a comment saying why.
 """
 import datetime, os, re, sys
@@ -43,6 +49,10 @@ BANK_HOSTS = {  # public-sector banks, for bank-run schemes only ("run_by": "ban
     'canarabank.com', 'indianbank.in', 'centralbankofindia.co.in', 'iob.in', 'ucobank.com', 'bankofmaharashtra.in',
     'punjabandsindbank.co.in',
 }
+# State/UT government portals outside gov.in / nic.in, per state key: {'west-bengal': {'example.org': 'why it is official'}}.
+# A host listed here is accepted only for schemes of that state (states/<key>/*.json), never for central schemes or
+# other states. Add one only after confirming on the state's gov.in / nic.in site that it links to the portal as its own.
+STATE_OFFICIAL_HOSTS = {}
 REQUIRED_TOP = ('slug', 'level', 'category', 'official_url', 'sources', 'last_checked', 'confidence', 'finder')
 LOCAL_DIGITS = re.compile('[०-९০-৯]')
 DEVANAGARI = re.compile('[\u0900-\u097f]')
@@ -52,13 +62,15 @@ TODAY = datetime.date.fromisoformat(os.environ.get('NG_DATE') or datetime.date.t
 STALE_DAYS = 180
 
 
-def host_ok(url, bank_ok=False):
+def host_ok(url, bank_ok=False, state=None):
     u = urlsplit(url)
     h = (u.hostname or '').lower()
     if u.scheme != 'https' or not h:
         return False
     match = lambda d: h == d or h.endswith('.' + d)
     if any(match(s) for s in OFFICIAL_SUFFIXES) or any(match(s) for s in OFFICIAL_HOSTS):
+        return True
+    if state and any(match(s) for s in STATE_OFFICIAL_HOSTS.get(state, {})):
         return True
     return bank_ok and any(match(s) for s in BANK_HOSTS)
 
@@ -99,6 +111,17 @@ def check(d, existing):
         E('level must be "central" or "state"')
     if d.get('level') == 'state' and d.get('state') not in C.STATE_KEYS:
         E(f'state scheme needs a state key from schemes_common.STATES, got {d.get("state")!r}')
+    if d.get('level') == 'central' and d.get('state') not in (None, ''):
+        E(f'central scheme must have "state": null, got {d.get("state")!r}')
+    # the folder decides the level: central/<slug>.json or states/<state-key>/<slug>.json
+    parts = os.path.normpath(f).split(os.sep)
+    if len(parts) >= 3 and parts[-3] == 'states':
+        if d.get('level') != 'state':
+            E(f'files in states/{parts[-2]}/ must have "level": "state"')
+        if parts[-2] != d.get('state'):
+            E(f'folder states/{parts[-2]}/ does not match "state": {d.get("state")!r}')
+    elif len(parts) >= 2 and parts[-2] == 'central' and d.get('level') != 'central':
+        E('files in central/ must have "level": "central" (state schemes go in states/<state-key>/)')
     if d.get('category') not in C.CATEGORIES:
         E(f'unknown category {d.get("category")!r} (use one of: {", ".join(C.CATEGORIES)})')
     for a in d.get('audience') or ['all']:
@@ -148,9 +171,10 @@ def check(d, existing):
         if re.search(r'http://', s, re.I):
             E(f'{path}: http:// link; use the https:// address')
     bank_ok = d.get('run_by') == 'bank'
-    if d.get('official_url') and not host_ok(d['official_url'], bank_ok):
+    st = d.get('state') if d.get('level') == 'state' else None
+    if d.get('official_url') and not host_ok(d['official_url'], bank_ok, st):
         E(f'official_url {d["official_url"]} is not https on an official domain (see the allowlist)')
-    if d.get('apply_url') and not host_ok(d['apply_url'], bank_ok):
+    if d.get('apply_url') and not host_ok(d['apply_url'], bank_ok, st):
         E(f'apply_url {d["apply_url"]} is not https on an official domain (see the allowlist)')
     srcs = d.get('sources') or []
     if not isinstance(srcs, list):
@@ -158,7 +182,7 @@ def check(d, existing):
     for i, s in enumerate(srcs):
         if not isinstance(s, dict) or not s.get('url') or not s.get('title') or not s.get('accessed'):
             E(f'sources[{i}] needs url, title and accessed'); continue
-        if not host_ok(s['url'], bank_ok):
+        if not host_ok(s['url'], bank_ok, st):
             E(f'sources[{i}] {s["url"]} is not https on an official domain')
         if not date_ok(s['accessed']):
             E(f'sources[{i}].accessed must be YYYY-MM-DD')
@@ -188,6 +212,8 @@ def check(d, existing):
     for s in C.as_list(fd.get('states') or ['all']):
         if s != 'all' and s not in C.STATE_KEYS:
             E(f'finder.states {s!r} is not a state key')
+    if st and [s for s in C.as_list(fd.get('states') or ['all']) if s not in ('all', st)]:
+        E(f'finder.states of a {st} scheme may only be ["all"] or ["{st}"] (a state scheme matches only its own state)')
     if fd.get('income_max') is not None and not isinstance(fd['income_max'], int):
         E('finder.income_max must be rupees a year (whole number) or null')
     # related pages
@@ -212,12 +238,31 @@ def check(d, existing):
     return err, warn
 
 
+def state_hubs_ok(schemes):
+    """A state hub page must never take over a page that is not a state hub (state hubs carry data-ng-state-hub=)."""
+    err = []
+    for key in C.scheme_states(schemes):
+        slug = C.state_hub_slug(key)
+        for lang in C.LANGS:
+            p = os.path.join(C.REPO, C.rel(lang, slug) + '.html')
+            if os.path.exists(p) and 'data-ng-state-hub=' not in open(p, encoding='utf-8').read():
+                err.append(f'{C.rel(lang, slug)}.html exists and is not a state hub page')
+    slugs = {C.page_slug(d) for d in schemes if d.get('slug')}
+    for key in C.STATE_KEYS:
+        if C.state_hub_slug(key) in slugs or C.state_hub_slug(key) in (C.HUB, C.FINDER):
+            err.append(f'state hub slug {C.state_hub_slug(key)} clashes with another schemes page')
+    return err
+
+
 def main():
     schemes = C.load_all()
     if not schemes:
         sys.exit('schemes_validate: no scheme files in schemes_data/')
     existing = {d.get('slug') for d in schemes}
     bad = 0
+    for e in state_hubs_ok(schemes):
+        print(f'  x {e}')
+        bad += 1
     seen = set()
     for d in schemes:
         err, warn = check(d, existing)
@@ -229,7 +274,9 @@ def main():
         for e in err:
             print(f'  x {d["_file"]}: {e}')
         bad += bool(err)
-    print(f'schemes_validate: {len(schemes)} scheme(s), ' + (f'{bad} with problems' if bad else 'all valid'))
+    states = C.scheme_states(schemes)
+    print(f'schemes_validate: {len(schemes)} scheme(s)' + (f' ({len(states)} state(s) with state schemes)' if states else '')
+          + ', ' + (f'{bad} with problems' if bad else 'all valid'))
     sys.exit(1 if bad else 0)
 
 

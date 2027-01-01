@@ -8,7 +8,8 @@ scheme files, so a new schemes_data/**/<slug>.json needs no change here.
   - home pages: a "Government schemes" card after the ELSS card;
   - the scheme's own calculator (the first entry of its related_calculators) gets a "Scheme guide →" line under its
     heading, between <!-- ng-scheme-guide --> markers;
-  - sitemap.xml, docs/url-map.txt, sitemap.html and src/llms.njk list the hub, the finder and every scheme guide.
+  - sitemap.xml, docs/url-map.txt, sitemap.html and src/llms.njk list the hub, the finder, every state hub
+    (/<state-key>-government-schemes, one per state with a state scheme) and every scheme guide.
 """
 import html, os, re, sys
 
@@ -101,12 +102,13 @@ def menus_and_cards(schemes):
 
 
 def urls(schemes):
-    """(lang, slug) of every page in the section, hub first."""
-    slugs = [C.HUB, C.FINDER] + [C.page_slug(d) for d in schemes]
+    """(lang, slug) of every page in the section: hub, finder, state hubs, then the scheme guides."""
+    slugs = [C.HUB, C.FINDER] + [C.state_hub_slug(k) for k in C.scheme_states(schemes)] + [C.page_slug(d) for d in schemes]
     return [(lang, s) for s in slugs for lang in C.LANGS]
 
 
-OURS = r'(?:(?:hi|bn)/)?(?:' + C.HUB + '|' + C.FINDER + r'|[a-z0-9-]+' + C.PAGE_SUFFIX + ')'
+OURS = (r'(?:(?:hi|bn)/)?(?:' + C.HUB + '|' + C.FINDER + r'|[a-z0-9-]+' + C.PAGE_SUFFIX
+        + '|(?:' + '|'.join(sorted(C.STATE_KEYS)) + ')' + C.STATE_HUB_SUFFIX + ')')
 
 
 def meta(lang, slug, what):
@@ -155,6 +157,10 @@ def llms(schemes):
              'who can apply and how to apply on the official site; search and filters (also in Hindi and Bengali)',
              '- [Scheme finder](https://nivesguru.in/scheme-finder): optional questions (age, state, work, income) that list schemes to '
              'look at with the reason and the official link; runs in the browser, nothing stored or sent']
+    for k in C.scheme_states(schemes):
+        n = C.state_name(k, 'en')
+        lines.append(f'- [{n} government schemes]({SITE}{C.state_hub_slug(k)}): schemes of the Government of {n}, '
+                     f'plus the central schemes that also apply there (also in Hindi and Bengali)')
     for d in schemes:
         summ = d['summary'].split(': ', 1)[-1].rstrip('.')
         lines.append(f'- [{html.unescape(d["name_en"])}]({SITE}{C.page_slug(d)}): {summ} (last checked {d["last_checked"]})')

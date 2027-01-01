@@ -4,7 +4,8 @@
 
 Reads every schemes_data/**/<slug>.json (format: schemes_data/README.md) and writes
   /<slug>-scheme-guide, /hi/<slug>-scheme-guide, /bn/<slug>-scheme-guide   one guide per scheme
-  /government-schemes (+ hi, bn)                                              hub: search + category / audience filters
+  /government-schemes (+ hi, bn)                                              hub: search + category / audience (/ level) filters
+  /<state-key>-government-schemes (+ hi, bn)                                 one hub per state with a state scheme
   /scheme-finder (+ hi, bn)                                                   on-device finder, nothing stored or sent
 as bare pages through base.page(); build_taxseason.sh then runs the theme/menu pipeline over them, schemes_wire.py adds
 the menus, home cards, calculator links, sitemaps and llms.txt entries, and og_images.py draws the share images.
@@ -39,7 +40,8 @@ T = {
                      'Never share your OTP, PIN or password with anyone.',
                stale='This page was last checked more than 180 days ago and the rules may have changed. Confirm on the official website before you apply.',
                finder_cta='Not sure which schemes fit you?', finder_link='Try the scheme finder',
-               hub_link='All government schemes', guide='Read the guide', accessed='checked'),
+               hub_link='All government schemes', guide='Read the guide', accessed='checked',
+               gov_of='Government of {s}', state_hub='{s} government schemes'),
     'hi': dict(what='क्या मिलता है', who='कौन आवेदन कर सकता है', whonot='कौन आवेदन नहीं कर सकता', how='आवेदन कैसे करें',
                online='ऑनलाइन', offline='शाखा या दफ़्तर में', only_official='सिर्फ़ आधिकारिक वेबसाइट का इस्तेमाल करें:',
                apply_btn='आधिकारिक पोर्टल पर आवेदन करें', docs='ज़रूरी दस्तावेज़', status='स्टेटस कैसे देखें',
@@ -51,7 +53,8 @@ T = {
                      'अपना OTP, PIN या पासवर्ड कभी किसी को न बताएँ।',
                stale='यह पेज 180 दिन से ज़्यादा पहले जाँचा गया था, नियम बदल चुके हो सकते हैं। आवेदन से पहले आधिकारिक वेबसाइट पर पक्का कर लें।',
                finder_cta='पता नहीं कौन-सी योजना आपके काम की है?', finder_link='योजना खोजक आज़माएँ',
-               hub_link='सभी सरकारी योजनाएँ', guide='पूरी जानकारी पढ़ें', accessed='जाँचा'),
+               hub_link='सभी सरकारी योजनाएँ', guide='पूरी जानकारी पढ़ें', accessed='जाँचा',
+               gov_of='{s} सरकार', state_hub='{s} सरकार की योजनाएँ'),
     'bn': dict(what='কী পাবেন', who='কারা আবেদন করতে পারেন', whonot='কারা আবেদন করতে পারেন না', how='কীভাবে আবেদন করবেন',
                online='অনলাইনে', offline='শাখা বা অফিসে', only_official='শুধু সরকারি ওয়েবসাইট ব্যবহার করুন:',
                apply_btn='সরকারি পোর্টালে আবেদন করুন', docs='যে নথি লাগবে', status='স্ট্যাটাস কীভাবে দেখবেন',
@@ -63,7 +66,8 @@ T = {
                      'নিজের OTP, PIN বা পাসওয়ার্ড কখনো কাউকে বলবেন না।',
                stale='এই পাতা 180 দিনেরও আগে যাচাই করা, নিয়ম বদলে থাকতে পারে। আবেদনের আগে সরকারি ওয়েবসাইটে মিলিয়ে নিন।',
                finder_cta='কোন প্রকল্প আপনার কাজে লাগবে বুঝতে পারছেন না?', finder_link='প্রকল্প খোঁজার টুল ব্যবহার করুন',
-               hub_link='সব সরকারি প্রকল্প', guide='পুরো তথ্য পড়ুন', accessed='যাচাই'),
+               hub_link='সব সরকারি প্রকল্প', guide='পুরো তথ্য পড়ুন', accessed='যাচাই',
+               gov_of='{s} সরকার', state_hub='{s} সরকারের প্রকল্প'),
 }
 
 STYLE = '''    <style>
@@ -159,13 +163,27 @@ def fix_head(out, lang, slug, service=None, crumbs=None, collection=None):
     return out
 
 
-def hub_crumb(out, lang):
-    """Visible breadcrumb: Home › Government schemes › this page."""
-    li = (f'<li class="breadcrumb-item"><a href="{C.href(lang, C.HUB)}">{T[lang]["crumb_hub"]}</a></li>\n'
-          '                                <li class="breadcrumb-item active" aria-current="page">')
+def hub_crumb(out, lang, state=None):
+    """Visible breadcrumb: Home › Government schemes › [state hub ›] this page."""
+    li = f'<li class="breadcrumb-item"><a href="{C.href(lang, C.HUB)}">{T[lang]["crumb_hub"]}</a></li>\n'
+    if state:
+        li += (f'                                <li class="breadcrumb-item"><a href="{C.href(lang, C.state_hub_slug(state))}">'
+               f'{esc(C.state_name(state, lang))}</a></li>\n')
+    li += '                                <li class="breadcrumb-item active" aria-current="page">'
     out, k = re.subn(r'<li class="breadcrumb-item active" aria-current="page">', lambda m: li, out, count=1)
     assert k == 1
     return out
+
+
+def level_label(lang, d):
+    """'Central scheme: all states…' or 'Government of <State>' (the plan's neutral wording)."""
+    if d['level'] == 'central':
+        return T[lang]['central']
+    return T[lang]['gov_of'].format(s=C.state_name(d['state'], lang))
+
+
+def finder_href(lang, state=None):
+    return C.href(lang, C.FINDER) + (f'?state={state}' if state else '')
 
 
 def write(lang, slug, out):
@@ -180,7 +198,8 @@ def scheme_page(d, lang, by_slug):
     slug = C.page_slug(d)
     url = SITE + C.rel(lang, slug)
     cat = C.CATEGORIES[d['category']][C.li(lang)]
-    level = t['central'] if d['level'] == 'central' else dict((s[0], s[1 + C.li(lang)]) for s in C.STATES)[d['state']]
+    level = level_label(lang, d)
+    st = d['state'] if d['level'] == 'state' else None
     on, off = C.steps(d, lang)
     how = ''
     if on:
@@ -203,6 +222,8 @@ def scheme_page(d, lang, by_slug):
     for s in d.get('related_schemes') or []:
         if s in by_slug:
             rel_links.append(f'<a href="{C.href(lang, C.page_slug(by_slug[s]))}">{esc(C.text(by_slug[s], "name", lang))}</a>')
+    if st:
+        rel_links.append(f'<a href="{C.href(lang, C.state_hub_slug(st))}">{esc(t["state_hub"].format(s=C.state_name(st, lang)))}</a>')
     rel_links.append(f'<a href="{C.href(lang, C.HUB)}">{t["hub_link"]}</a>')
     src_items = ''.join(f'                        <li>{ext_link(s["url"], s["title"])} ({esc(host(s["url"]))}) · {t["accessed"]} '
                         f'{C.date_text(s["accessed"], lang)}</li>\n' for s in d['sources'])
@@ -223,7 +244,7 @@ def scheme_page(d, lang, by_slug):
                     {ul(C.as_list(C.text(d, "helpline", lang)))}
                     <h2 id="related">{t["related"]}</h2>
                     <p>{" · ".join(rel_links)}</p>
-                    <p>{t["finder_cta"]} <a href="{C.href(lang, C.FINDER)}">{t["finder_link"]} →</a></p>
+                    <p>{t["finder_cta"]} <a href="{esc(finder_href(lang, st))}">{t["finder_link"]} →</a></p>
                     <h2 id="sources">{t["sources"]}</h2>
                     <ul>
 {src_items}                    </ul>
@@ -258,13 +279,14 @@ def scheme_page(d, lang, by_slug):
                "description": C.text(d, 'summary', lang), "url": d['official_url'], "serviceType": cat,
                "provider": {"@type": "GovernmentOrganization", "name": L(lang, 'Government of India', 'भारत सरकार', 'ভারত সরকার')
                             if d['level'] == 'central' else level},
-               "areaServed": {"@type": "Country", "name": "India"} if d['level'] == 'central' else {"@type": "State", "name": level},
+               "areaServed": {"@type": "Country", "name": "India"} if d['level'] == 'central' else {"@type": "State", "name": C.state_name(st, lang)},
                "availableChannel": {"@type": "ServiceChannel", "serviceUrl": d.get('apply_url') or d['official_url']},
                "mainEntityOfPage": url, "inLanguage": {'en': 'en-IN', 'hi': 'hi-IN', 'bn': 'bn-IN'}[lang]}
-    out = fix_head(out, lang, slug, service=service, crumbs=[
-        (L(lang, 'Home', 'होम', 'হোম'), SITE + ('' if lang == 'en' else lang + '/')),
-        (T[lang]['crumb_hub'], SITE + C.rel(lang, C.HUB)), (name, url)])
-    write(lang, slug, hub_crumb(out, lang))
+    crumbs = [(L(lang, 'Home', 'होम', 'হোম'), SITE + ('' if lang == 'en' else lang + '/')), (T[lang]['crumb_hub'], SITE + C.rel(lang, C.HUB))]
+    if st:
+        crumbs.append((C.state_name(st, lang), SITE + C.rel(lang, C.state_hub_slug(st))))
+    out = fix_head(out, lang, slug, service=service, crumbs=crumbs + [(name, url)])
+    write(lang, slug, hub_crumb(out, lang, st))
 
 
 # ---------------------------------------------------------------- index used by the hub and the finder
@@ -306,7 +328,13 @@ HUB_TXT = {
                state='Schemes of each state and union territory will be added state by state, starting with the largest states. '
                      'The central schemes listed here apply in every state and UT.',
                finder='Answer a few optional questions to see which schemes to look at. Nothing you select is stored or sent.',
-               finder_btn='Open the scheme finder'),
+               finder_btn='Open the scheme finder',
+               intro_s='What each government scheme gives, from the Government of India and the state governments, who can apply, how to apply '
+                       'through the official route only, and the documents you need. Every page shows when it was last checked and its official source.',
+               lvl='Central or state', by_state_h='Schemes by state',
+               by_state='Pick your state to see its own schemes together with the central schemes you can use there. More states are being added.',
+               faq_s=('Which states are covered?',
+                      'State government schemes are listed for {list}. More states are being added; the central schemes here apply in every state and union territory.')),
     'hi': dict(h1='भारतीय परिवारों के लिए सरकारी योजनाएँ',
                intro='भारत सरकार की हर योजना में क्या मिलता है, कौन आवेदन कर सकता है, सिर्फ़ आधिकारिक रास्ते से आवेदन कैसे करें और कौन-से दस्तावेज़ लगते हैं। '
                      'हर पेज पर लिखा है कि जानकारी आख़िरी बार कब जाँची गई और उसका आधिकारिक स्रोत क्या है।',
@@ -317,7 +345,13 @@ HUB_TXT = {
                state='हर राज्य और केंद्र शासित प्रदेश की योजनाएँ एक-एक करके जोड़ी जाएँगी, शुरुआत बड़े राज्यों से। '
                      'यहाँ दी गई केंद्र सरकार की योजनाएँ हर राज्य और केंद्र शासित प्रदेश में लागू हैं।',
                finder='कुछ सवालों के जवाब दें (सब वैकल्पिक) और देखें कि कौन-सी योजनाएँ आपके काम की हो सकती हैं। आप जो चुनते हैं वह न सेव होता है, न कहीं भेजा जाता है।',
-               finder_btn='योजना खोजक खोलें'),
+               finder_btn='योजना खोजक खोलें',
+               intro_s='भारत सरकार और राज्य सरकारों की हर योजना में क्या मिलता है, कौन आवेदन कर सकता है, सिर्फ़ आधिकारिक रास्ते से आवेदन कैसे करें और कौन-से दस्तावेज़ लगते हैं। '
+                       'हर पेज पर लिखा है कि जानकारी आख़िरी बार कब जाँची गई और उसका आधिकारिक स्रोत क्या है।',
+               lvl='केंद्र या राज्य', by_state_h='राज्यों की योजनाएँ',
+               by_state='अपना राज्य चुनें और उसकी अपनी योजनाएँ, साथ में वहाँ मिलने वाली केंद्र की योजनाएँ देखें। और राज्य जोड़े जा रहे हैं।',
+               faq_s=('किन राज्यों की योजनाएँ हैं?',
+                      'अभी इन राज्यों की योजनाएँ दी गई हैं: {list}। और राज्य जोड़े जा रहे हैं; यहाँ दी गई केंद्र की योजनाएँ हर राज्य और केंद्र शासित प्रदेश में लागू हैं।')),
     'bn': dict(h1='ভারতের পরিবারগুলোর জন্য সরকারি প্রকল্প',
                intro='ভারত সরকারের প্রতিটা প্রকল্পে কী মেলে, কারা আবেদন করতে পারেন, শুধু সরকারি পথে কীভাবে আবেদন করবেন আর কোন নথি লাগে। '
                      'প্রতিটা পাতায় লেখা আছে তথ্য শেষ কবে যাচাই হয়েছে আর তার সরকারি সূত্র কী।',
@@ -328,20 +362,27 @@ HUB_TXT = {
                state='প্রতিটা রাজ্য ও কেন্দ্রশাসিত অঞ্চলের প্রকল্প একে একে যোগ হবে, শুরু বড় রাজ্যগুলো দিয়ে। '
                      'এখানে দেওয়া কেন্দ্রীয় প্রকল্পগুলো সব রাজ্য ও কেন্দ্রশাসিত অঞ্চলে চালু।',
                finder='কয়েকটা প্রশ্নের উত্তর দিন (সবই ঐচ্ছিক) আর দেখুন কোন প্রকল্পগুলো আপনার কাজে লাগতে পারে। আপনি যা বাছেন তা সেভ হয় না, কোথাও পাঠানোও হয় না।',
-               finder_btn='প্রকল্প খোঁজার টুল খুলুন'),
+               finder_btn='প্রকল্প খোঁজার টুল খুলুন',
+               intro_s='ভারত সরকার আর রাজ্য সরকারগুলোর প্রতিটা প্রকল্পে কী মেলে, কারা আবেদন করতে পারেন, শুধু সরকারি পথে কীভাবে আবেদন করবেন আর কোন নথি লাগে। '
+                       'প্রতিটা পাতায় লেখা আছে তথ্য শেষ কবে যাচাই হয়েছে আর তার সরকারি সূত্র কী।',
+               lvl='কেন্দ্র না রাজ্য', by_state_h='রাজ্যের প্রকল্প',
+               by_state='আপনার রাজ্য বাছুন আর দেখুন তার নিজস্ব প্রকল্প, সঙ্গে সেখানে পাওয়া যায় এমন কেন্দ্রীয় প্রকল্প। আরও রাজ্য যোগ হচ্ছে।',
+               faq_s=('কোন কোন রাজ্যের প্রকল্প আছে?',
+                      'এখন এই রাজ্যগুলোর প্রকল্প দেওয়া আছে: {list}। আরও রাজ্য যোগ হচ্ছে; এখানকার কেন্দ্রীয় প্রকল্পগুলো সব রাজ্য ও কেন্দ্রশাসিত অঞ্চলে চালু।')),
 }
 
 HUB_JS = r'''(function () {
     var idx = JSON.parse(document.getElementById('ng-sch-index').textContent);
     var txt = JSON.parse(document.getElementById('ng-sch-txt').textContent);
     var q = document.getElementById('schQ'), out = document.getElementById('schCount'), none = document.getElementById('schNone');
-    var state = { c: '', a: '' };
+    var state = { c: '', a: '', l: '' };
     function norm(s) { return (s || '').toLowerCase().normalize('NFC'); }
     function run() {
         var words = norm(q.value).split(/\s+/).filter(Boolean), shown = 0;
         idx.forEach(function (e) {
             var hay = norm([e.n, e.en, e.d, txt.cat[e.c] || '', e.c].concat(e.a.map(function (a) { return txt.aud[a] || a; })).join(' '));
             var ok = (!state.c || e.c === state.c) && (!state.a || e.a.indexOf(state.a) >= 0 || e.a.indexOf('all') >= 0)
+                && (!state.l || e.l === state.l)
                 && words.every(function (w) { return hay.indexOf(w) >= 0; });
             var el = document.querySelector('[data-s="' + e.s + '"]');
             if (el) el.hidden = !ok;
@@ -363,6 +404,21 @@ HUB_JS = r'''(function () {
 })();'''
 
 
+LEVELS = {'central': ('Central government', 'केंद्र सरकार', 'কেন্দ্র সরকার'), 'state': ('State government', 'राज्य सरकार', 'রাজ্য সরকার')}
+
+
+def list_text(names, lang):
+    """'A, B and C' in one language."""
+    if len(names) < 2:
+        return ''.join(names)
+    return ', '.join(names[:-1]) + L(lang, ' and ', ' और ', ' আর ') + names[-1]
+
+
+def state_chips(lang, states, current=None):
+    return ''.join(f'<a class="ng-chip" href="{C.href(lang, C.state_hub_slug(k))}">{esc(C.state_name(k, lang))}</a>'
+                   for k in states if k != current)
+
+
 def chips(lang, key, values, labels, all_label):
     b = [f'<button type="button" class="ng-chip" data-f="{key}" data-v="" aria-pressed="true">{all_label}</button>']
     b += [f'<button type="button" class="ng-chip" data-f="{key}" data-v="{esc(v)}" aria-pressed="false">{esc(labels[v][C.li(lang)])}</button>'
@@ -370,18 +426,49 @@ def chips(lang, key, values, labels, all_label):
     return ''.join(b)
 
 
+def hub_tagline(lang, idx):
+    nc = sum(e['l'] == 'central' for e in idx)
+    ns = len(idx) - nc
+    if not ns:
+        return L(lang, f'{nc} central schemes · official sources · English, Hindi and Bengali',
+                 f'केंद्र की {nc} योजनाएँ · आधिकारिक स्रोत · हिंदी, अंग्रेज़ी और बांग्ला में',
+                 f'{nc}টি কেন্দ্রীয় প্রকল্প · সরকারি সূত্র · বাংলা, হিন্দি আর ইংরেজিতে')
+    return L(lang, f'{nc} central and {ns} state schemes · official sources · English, Hindi and Bengali',
+             f'केंद्र की {nc} और राज्यों की {ns} योजनाएँ · आधिकारिक स्रोत · हिंदी, अंग्रेज़ी और बांग्ला में',
+             f'{nc}টি কেন্দ্রীয় ও {ns}টি রাজ্যের প্রকল্প · সরকারি সূত্র · বাংলা, হিন্দি আর ইংরেজিতে')
+
+
 def hub_page(schemes, lang):
     h = HUB_TXT[lang]
     idx = index(schemes, lang)
     cats = [c for c in C.CATEGORIES if any(e['c'] == c for e in idx)]
     auds = [a for a in C.AUDIENCES if a != 'all' and any(a in e['a'] for e in idx)]
-    level = lambda e: h['central'] if e['l'] == 'central' else dict((s[0], s[1 + C.li(lang)]) for s in C.STATES)[e['st']]
+    states = C.scheme_states(schemes)
+    level = lambda e: h['central'] if e['l'] == 'central' else C.state_name(e['st'], lang)
     cards = '\n'.join(card(lang, e, level(e)) for e in idx)
     txt = {'count': h['count'], 'cat': {c: C.CATEGORIES[c][C.li(lang)] for c in C.CATEGORIES},
            'aud': {a: C.AUDIENCES[a][C.li(lang)] for a in C.AUDIENCES}}
-    app = f'''                        <p class="lead fs-6 mb-3">{h["intro"]}</p>
+    if states:  # a "Schemes by state" box and a Central/State filter, once any state scheme exists
+        by_state = f'''                        <div class="card border-0 shadow-sm mb-3" data-ng-states><div class="card-body">
+                            <h2 class="h6 mb-1">{h["by_state_h"]}</h2>
+                            <p class="small mb-2">{h["by_state"]}</p>
+                            <div class="ng-sch-chips mb-0">{state_chips(lang, states)}</div>
+                        </div></div>
+'''
+        lvl_filter = (f'''                        <p class="small fw-semibold mb-0" id="schLvlL">{h["lvl"]}</p>
+                        <div class="ng-sch-chips" role="group" aria-labelledby="schLvlL">{chips(lang, "l", list(LEVELS), LEVELS, h["all"])}</div>
+''')
+        coming = ''
+    else:
+        by_state = lvl_filter = ''
+        coming = f'''                        <div class="card border-0 shadow-sm mb-3"><div class="card-body">
+                            <h2 class="h6 mb-1">{h["state_h"]}</h2>
+                            <p class="small mb-0">{h["state"]}</p>
+                        </div></div>
+'''
+    app = f'''                        <p class="lead fs-6 mb-3">{h["intro_s" if states else "intro"]}</p>
                         {fraud_box(lang)}
-                        <div class="mb-2">
+{by_state}                        <div class="mb-2">
                             <label class="form-label fw-semibold" for="schQ">{h["search"]}</label>
                             <input type="search" class="form-control" id="schQ" placeholder="{esc(h["ph"])}" autocomplete="off">
                         </div>
@@ -389,21 +476,17 @@ def hub_page(schemes, lang):
                         <div class="ng-sch-chips" role="group" aria-labelledby="schCatL">{chips(lang, "c", cats, C.CATEGORIES, h["all"])}</div>
                         <p class="small fw-semibold mb-0" id="schAudL">{h["aud"]}</p>
                         <div class="ng-sch-chips" role="group" aria-labelledby="schAudL">{chips(lang, "a", auds, C.AUDIENCES, h["all"])}</div>
-                        <p class="small text-body-secondary" id="schCount" aria-live="polite"></p>
+{lvl_filter}                        <p class="small text-body-secondary" id="schCount" aria-live="polite"></p>
                         <div class="row g-3 mb-3">
 {cards}
                         </div>
                         <p class="alert alert-light" id="schNone" hidden>{h["none"]}</p>
-                        <div class="card border-0 shadow-sm mb-3"><div class="card-body">
-                            <h2 class="h6 mb-1">{h["state_h"]}</h2>
-                            <p class="small mb-0">{h["state"]}</p>
-                        </div></div>
-                        <div class="card border-0 shadow-sm mb-3"><div class="card-body">
+{coming}                        <div class="card border-0 shadow-sm mb-3"><div class="card-body">
                             <h2 class="h6 mb-1">{T[lang]["finder_cta"]}</h2>
                             <p class="small mb-2">{h["finder"]}</p>
                             <a class="btn btn-primary rounded-pill px-4" href="{C.href(lang, C.FINDER)}">{h["finder_btn"]} →</a>
                         </div></div>
-                        {json_script("ng-sch-index", [{k: e[k] for k in ("s", "n", "en", "d", "c", "a")} for e in idx])}
+                        {json_script("ng-sch-index", [{k: e[k] for k in ("s", "n", "en", "d", "c", "a") + (("l",) if states else ())} for e in idx])}
                         {json_script("ng-sch-txt", txt)}'''
     faqs = {
         'en': [('Are these government websites?',
@@ -431,6 +514,9 @@ def hub_page(schemes, lang):
                ('এই তথ্য কতটা হালনাগাদ?',
                 'প্রতিটা প্রকল্পের পাতায় শেষ যাচাইয়ের তারিখ আর সরকারি সূত্র লেখা আছে। নিয়ম বদলায়, তাই আবেদনের আগে সরকারি ওয়েবসাইটে মিলিয়ে নিন।')],
     }[lang]
+    if states:
+        q, a = h['faq_s']
+        faqs[2] = (q, a.format(list=list_text([C.state_name(k, lang) for k in states], lang)))
     content = f'''                    <h2>{L(lang, 'How to use these guides', 'इन गाइड को कैसे पढ़ें', 'এই গাইডগুলো কীভাবে পড়বেন')}</h2>
                     <p>{L(lang, 'Each guide follows the same order: what you get, who can and cannot apply, how to apply, the documents, how to check your status, where to ask, and the official sources. '
                           'Where a scheme has a calculator on this site (pension, insurance premium or savings), the guide links to it.',
@@ -446,9 +532,7 @@ def hub_page(schemes, lang):
                      'सरकारी योजनाएँ: लाभ, पात्रता और आवेदन का तरीक़ा | Nivesguru',
                      'সরকারি প্রকল্প: সুবিধা, যোগ্যতা ও আবেদনের উপায় | Nivesguru'),
              description=d, app_name=h['h1'], h1=h['h1'], crumb=T[lang]['crumb_hub'],
-             tagline=L(lang, f'{len(idx)} central schemes · official sources · English, Hindi and Bengali',
-                       f'केंद्र की {len(idx)} योजनाएँ · आधिकारिक स्रोत · हिंदी, अंग्रेज़ी और बांग्ला में',
-                       f'{len(idx)}টি কেন্দ্রীয় প্রকল্প · সরকারি সূত্র · বাংলা, হিন্দি আর ইংরেজিতে'),
+             tagline=hub_tagline(lang, idx),
              basis=L(lang, 'Each scheme shows its own last-checked date', 'हर योजना पर उसकी आख़िरी जाँच की तारीख़ लिखी है', 'প্রতিটা প্রকল্পে তার শেষ যাচাইয়ের তারিখ লেখা'),
              form='', result='', script=HUB_JS, scripts=['/calc-core.js'], app_html=app, content=content,
              faqs=[(q, tx(a)) for q, a in faqs], extra_head=STYLE)
@@ -459,6 +543,154 @@ def hub_page(schemes, lang):
             "mainEntity": {"@type": "ItemList", "itemListElement": [
                 {"@type": "ListItem", "position": i + 1, "name": e['n'], "url": pre + e['s']} for i, e in enumerate(idx)]}}
     write(lang, slug, fix_head(out, lang, slug, collection=coll))
+
+
+# ---------------------------------------------------------------- one state's hub
+STATE_TXT = {
+    'en': dict(h1='{s} government schemes',
+               title='{s} Government Schemes: Benefits, Eligibility & How to Apply | Nivesguru',
+               desc='{s} government schemes explained: what each gives, who can apply and how to apply on the official site, plus central schemes you can use.',
+               desc_short='{s} government schemes: what each gives, who can apply and how to apply officially, plus central schemes.',
+               intro='Schemes of the Government of {s}: what each gives, who can apply and how to apply through the official route only. '
+                     'The Government of India schemes further down also apply in {s}.',
+               own_h='Schemes of the Government of {s}',
+               central_h='Central schemes you can also use in {s}',
+               central_p='These Government of India schemes apply in every state and union territory, including {s}. Each has its own rules.',
+               finder='Answer a few optional questions, with {s} already chosen, to see which schemes to look at. Nothing you select is stored or sent.',
+               finder_btn='Open the scheme finder for {s}', other='Other states',
+               tagline='{n} state schemes · {m} central schemes · official sources',
+               basis='Each scheme shows its own last-checked date',
+               how_h='How to use this page',
+               how='Open a scheme to read what you get, who can and cannot apply, how to apply, the documents, how to check your status and the official sources. '
+                   'Apply only on the official portal or at the official office.',
+               faqs=[('Who runs these {s} schemes?',
+                      'The schemes in the first list are run by the Government of {s} and its departments. Each guide names the department and links only to its '
+                      'official website. Nivesguru is not a government website and does not take applications.'),
+                     ('Can I also use central schemes in {s}?',
+                      'Yes. Government of India schemes, such as the pension, insurance and savings schemes listed on this page, apply in {s} as in every state, '
+                      'subject to each scheme’s own rules.'),
+                     ('Do I have to pay anyone to apply?',
+                      'No. Apply only on the official portal or at the official office or bank branch; no agent or fee is needed. Never share your OTP, PIN or password.')]),
+    'hi': dict(h1='{s} सरकार की योजनाएँ',
+               title='{s} सरकार की योजनाएँ: लाभ, पात्रता और आवेदन का तरीक़ा | Nivesguru',
+               desc='{s} सरकार की योजनाएँ आसान भाषा में: क्या मिलता है, कौन आवेदन कर सकता है, आधिकारिक साइट पर आवेदन कैसे करें, साथ में केंद्र की योजनाएँ।',
+               desc_short='{s} सरकार की योजनाएँ: क्या मिलता है, कौन आवेदन कर सकता है, आवेदन कैसे करें, साथ में केंद्र की योजनाएँ।',
+               intro='{s} सरकार की योजनाएँ: हर योजना में क्या मिलता है, कौन आवेदन कर सकता है और सिर्फ़ आधिकारिक रास्ते से आवेदन कैसे करें। '
+                     'नीचे दी गई भारत सरकार की योजनाएँ भी {s} में लागू हैं।',
+               own_h='{s} सरकार की अपनी योजनाएँ',
+               central_h='{s} में आप केंद्र की ये योजनाएँ भी ले सकते हैं',
+               central_p='भारत सरकार की ये योजनाएँ {s} समेत हर राज्य और केंद्र शासित प्रदेश में लागू हैं। हर योजना के अपने नियम हैं।',
+               finder='{s} पहले से चुना हुआ है: कुछ वैकल्पिक सवालों के जवाब दें और देखें कौन-सी योजनाएँ आपके काम की हो सकती हैं। आप जो चुनते हैं वह न सेव होता है, न कहीं भेजा जाता है।',
+               finder_btn='{s} के लिए योजना खोजक खोलें', other='दूसरे राज्य',
+               tagline='राज्य की {n} योजनाएँ · केंद्र की {m} योजनाएँ · आधिकारिक स्रोत',
+               basis='हर योजना पर उसकी आख़िरी जाँच की तारीख़ लिखी है',
+               how_h='इस पेज को कैसे पढ़ें',
+               how='किसी योजना को खोलें और पढ़ें कि क्या मिलता है, कौन आवेदन कर सकता है और कौन नहीं, आवेदन कैसे करें, दस्तावेज़, स्टेटस कैसे देखें और आधिकारिक स्रोत। '
+                   'आवेदन सिर्फ़ आधिकारिक पोर्टल पर या सरकारी दफ़्तर में करें।',
+               faqs=[('{s} की ये योजनाएँ कौन चलाता है?',
+                      'पहली सूची की योजनाएँ {s} सरकार और उसके विभाग चलाते हैं। हर गाइड में विभाग का नाम है और सिर्फ़ उसकी आधिकारिक वेबसाइट का लिंक है। '
+                      'Nivesguru सरकारी वेबसाइट नहीं है और कोई आवेदन नहीं लेता।'),
+                     ('क्या {s} में केंद्र की योजनाएँ भी मिलती हैं?',
+                      'हाँ। भारत सरकार की योजनाएँ, जैसे इस पेज पर दी गई पेंशन, बीमा और बचत योजनाएँ, हर राज्य की तरह {s} में भी लागू हैं, हर योजना के अपने नियमों के हिसाब से।'),
+                     ('क्या आवेदन के लिए किसी को पैसे देने होते हैं?',
+                      'नहीं। आवेदन सिर्फ़ आधिकारिक पोर्टल पर या सरकारी दफ़्तर/बैंक शाखा में करें; किसी एजेंट या फ़ीस की ज़रूरत नहीं। अपना OTP, PIN या पासवर्ड कभी किसी को न बताएँ।')]),
+    'bn': dict(h1='{s} সরকারের প্রকল্প',
+               title='{s} সরকারের প্রকল্প: সুবিধা, যোগ্যতা ও আবেদনের উপায় | Nivesguru',
+               desc='{s} সরকারের প্রকল্প সহজ ভাষায়: কী মেলে, কারা আবেদন করতে পারেন, সরকারি সাইটে কীভাবে আবেদন করবেন, সঙ্গে কেন্দ্রের প্রকল্পও।',
+               desc_short='{s} সরকারের প্রকল্প: কী মেলে, কারা আবেদন করতে পারেন, কীভাবে আবেদন করবেন, সঙ্গে কেন্দ্রের প্রকল্পও।',
+               intro='{s} সরকারের প্রকল্প: প্রতিটায় কী মেলে, কারা আবেদন করতে পারেন আর শুধু সরকারি পথে কীভাবে আবেদন করবেন। '
+                     'নিচের ভারত সরকারের প্রকল্পগুলোও {s}-এ চালু।',
+               own_h='{s} সরকারের নিজস্ব প্রকল্প',
+               central_h='{s}-এ কেন্দ্রের যে প্রকল্পগুলোও নিতে পারেন',
+               central_p='ভারত সরকারের এই প্রকল্পগুলো {s} সহ সব রাজ্য ও কেন্দ্রশাসিত অঞ্চলে চালু। প্রতিটার নিজের নিয়ম আছে।',
+               finder='{s} আগে থেকেই বাছা আছে: কয়েকটা ঐচ্ছিক প্রশ্নের উত্তর দিন আর দেখুন কোন প্রকল্পগুলো আপনার কাজে লাগতে পারে। আপনি যা বাছেন তা সেভ হয় না, কোথাও পাঠানোও হয় না।',
+               finder_btn='{s}-এর জন্য প্রকল্প খোঁজার টুল খুলুন', other='অন্য রাজ্য',
+               tagline='রাজ্যের {n}টি প্রকল্প · কেন্দ্রের {m}টি প্রকল্প · সরকারি সূত্র',
+               basis='প্রতিটা প্রকল্পে তার শেষ যাচাইয়ের তারিখ লেখা',
+               how_h='এই পাতা কীভাবে পড়বেন',
+               how='কোনো প্রকল্প খুলে পড়ুন কী পাবেন, কারা আবেদন করতে পারেন আর কারা পারেন না, কীভাবে আবেদন, নথি, স্ট্যাটাস কীভাবে দেখবেন আর সরকারি সূত্র। '
+                   'আবেদন করুন শুধু সরকারি পোর্টালে বা সরকারি অফিসে।',
+               faqs=[('{s} সরকারের এই প্রকল্পগুলো কারা চালায়?',
+                      'প্রথম তালিকার প্রকল্পগুলো চালায় {s} সরকার ও তার দফতরগুলো। প্রতিটা গাইডে দফতরের নাম আর শুধু তার সরকারি ওয়েবসাইটের লিংক আছে। '
+                      'Nivesguru সরকারি ওয়েবসাইট নয় আর কোনো আবেদন নেয় না।'),
+                     ('{s}-এ কি কেন্দ্রের প্রকল্পও পাওয়া যায়?',
+                      'হ্যাঁ। ভারত সরকারের প্রকল্প, যেমন এই পাতায় দেওয়া পেনশন, বিমা আর সঞ্চয় প্রকল্প, সব রাজ্যের মতো {s}-এও চালু, প্রতিটা প্রকল্পের নিজের নিয়ম মেনে।'),
+                     ('আবেদনের জন্য কি কাউকে টাকা দিতে হয়?',
+                      'না। আবেদন করুন শুধু সরকারি পোর্টালে বা সরকারি অফিস/ব্যাংক শাখায়; কোনো এজেন্ট বা ফি লাগে না। নিজের OTP, PIN বা পাসওয়ার্ড কখনো কাউকে বলবেন না।')]),
+}
+
+STATE_STYLE = '''    <style>
+        .ng-sch-list { list-style: none; padding-left: 0; margin: 0 0 1rem; }
+        .ng-sch-list li { padding: .35rem 0; border-bottom: 1px solid var(--ng-border, rgba(127, 127, 127, .2)); }
+        .ng-sch-list li:last-child { border-bottom: 0; }
+        @media (min-width: 768px) { .ng-sch-list { columns: 2; column-gap: 2rem; } .ng-sch-list li { break-inside: avoid; } }
+    </style>
+'''
+
+
+def state_desc(lang, name):
+    t = STATE_TXT[lang]
+    dsc = t['desc'].format(s=name)
+    if len(dsc) > 165:
+        dsc = t['desc_short'].format(s=name)
+    assert 70 <= len(dsc) <= 165, (lang, name, len(dsc))
+    return dsc
+
+
+def state_hub_page(schemes, key, lang, states):
+    """/<state-key>-government-schemes: the state's own schemes, then every central scheme, finder link with the state set."""
+    t = STATE_TXT[lang]
+    name = C.state_name(key, lang)
+    F = lambda x: x.format(s=name)
+    slug = C.state_hub_slug(key)
+    idx = index(schemes, lang)
+    own = [e for e in idx if e['l'] == 'state' and e['st'] == key]
+    central = [e for e in idx if e['l'] == 'central']
+    cards = '\n'.join(card(lang, e, name) for e in own)
+    items = ''.join(f'                            <li><a href="{C.href(lang, e["s"])}">{esc(e["n"])}</a> '
+                    f'<span class="small text-body-secondary">· {esc(C.CATEGORIES[e["c"]][C.li(lang)])}</span></li>\n' for e in central)
+    others = [k for k in states if k != key]
+    other = (f'''                        <h2 class="h6 mt-3 mb-1">{t["other"]}</h2>
+                        <div class="ng-sch-chips">{state_chips(lang, others, key)}</div>
+''' if others else '')
+    app = f'''                        <div data-ng-state-hub="{key}">
+                        <p class="lead fs-6 mb-3">{esc(F(t["intro"]))}</p>
+                        {fraud_box(lang)}
+                        <h2 class="h5 mt-3 mb-2">{esc(F(t["own_h"]))}</h2>
+                        <div class="row g-3 mb-3">
+{cards}
+                        </div>
+                        <div class="card border-0 shadow-sm mb-3"><div class="card-body">
+                            <h2 class="h6 mb-1">{T[lang]["finder_cta"]}</h2>
+                            <p class="small mb-2">{esc(F(t["finder"]))}</p>
+                            <a class="btn btn-primary rounded-pill px-4" href="{esc(finder_href(lang, key))}">{esc(F(t["finder_btn"]))} →</a>
+                        </div></div>
+                        <h2 class="h5 mt-3 mb-1">{esc(F(t["central_h"]))}</h2>
+                        <p class="small text-body-secondary mb-2">{esc(F(t["central_p"]))}</p>
+                        <ul class="ng-sch-list">
+{items}                        </ul>
+{other}                        <p class="small"><a href="{C.href(lang, C.HUB)}">{T[lang]["hub_link"]} →</a></p>
+                        </div>'''
+    content = f'''                    <h2>{t["how_h"]}</h2>
+                    <p>{t["how"]}</p>
+'''
+    faqs = [(F(q), tx(F(a))) for q, a in t['faqs']]
+    h1 = F(t['h1'])
+    p = dict(lang=lang, alternates=list(C.LANGS), published=PUBLISHED, slug=slug, image=f'{SITE}res/og/{lang}/{slug}.jpg',
+             title=F(t['title']), description=state_desc(lang, name), app_name=h1, h1=h1, crumb=name,
+             tagline=t['tagline'].format(n=len(own), m=len(central)), basis=t['basis'],
+             form='', result='', script='', scripts=['/calc-core.js'], app_html=app, content=content,
+             faqs=faqs, extra_head=STYLE + STATE_STYLE)
+    out = page(p)
+    pre = SITE + ('' if lang == 'en' else lang + '/')
+    coll = {"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": pre + slug,
+            "inLanguage": {'en': 'en-IN', 'hi': 'hi-IN', 'bn': 'bn-IN'}[lang],
+            "about": {"@type": "State", "name": name},
+            "mainEntity": {"@type": "ItemList", "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "name": e['n'], "url": pre + e['s']} for i, e in enumerate(own + central)]}}
+    out = fix_head(out, lang, slug, collection=coll, crumbs=[
+        (L(lang, 'Home', 'होम', 'হোম'), pre), (T[lang]['crumb_hub'], SITE + C.rel(lang, C.HUB)), (name, pre + slug)])
+    write(lang, slug, hub_crumb(out, lang))
 
 
 # ---------------------------------------------------------------- finder
@@ -476,7 +708,13 @@ FIND_TXT = {
                r_r='Available where you live', r_rfor='Only in: {r}', r_st='Central scheme: available in {s}', r_stall='Central scheme: every state and UT',
                r_inc='Income limit: up to {i} a year', r_incp='Check the income limit: up to {i} a year',
                years='{a} to {b}', years_up='{a} or above', official='Official site', guide='Read the guide',
-               state_note='State government schemes are coming; this finder covers central schemes for now.'),
+               state_note='State government schemes are coming; this finder covers central schemes for now.',
+               r_sown='{s} government scheme: for residents of {s}', g_c='Central government schemes', g_s='{s} government schemes',
+               all_st='All {s} government schemes →',
+               state_note_s='State government schemes are included for {list}: choose your state to see them. More states are being added.',
+               faq_s=('Which state schemes does the finder include?',
+                      'It includes the state government schemes in this guide, for {list}, and shows them only when you choose that state. '
+                      'More states are being added; central schemes apply in every state and union territory.')),
     'hi': dict(h1='सरकारी योजना खोजक',
                intro='इनमें से किसी भी सवाल का जवाब दें (सब वैकल्पिक) और देखें कि कौन-सी सरकारी योजनाएँ आपके काम की हो सकती हैं, हर योजना क्यों मिली और उसका आधिकारिक लिंक।',
                privacy='आप जो चुनते हैं वह न सेव होता है, न कहीं भेजा जाता है। मिलान सिर्फ़ आपके ब्राउज़र में होता है, और हम आपका नाम, आधार, फ़ोन या बैंक की जानकारी कभी नहीं माँगते।',
@@ -490,7 +728,13 @@ FIND_TXT = {
                r_r='जहाँ आप रहते हैं वहाँ उपलब्ध', r_rfor='सिर्फ़: {r}', r_st='केंद्र की योजना: {s} में उपलब्ध', r_stall='केंद्र की योजना: हर राज्य और केंद्र शासित प्रदेश में',
                r_inc='आमदनी सीमा: साल में {i} तक', r_incp='आमदनी सीमा जाँच लें: साल में {i} तक',
                years='{a} से {b} साल', years_up='{a} साल या उससे ज़्यादा', official='आधिकारिक साइट', guide='पूरी जानकारी',
-               state_note='राज्य सरकारों की योजनाएँ जल्द आ रही हैं; अभी यह खोजक केंद्र की योजनाएँ दिखाता है।'),
+               state_note='राज्य सरकारों की योजनाएँ जल्द आ रही हैं; अभी यह खोजक केंद्र की योजनाएँ दिखाता है।',
+               r_sown='{s} सरकार की योजना: {s} के निवासियों के लिए', g_c='केंद्र सरकार की योजनाएँ', g_s='{s} सरकार की योजनाएँ',
+               all_st='{s} सरकार की सभी योजनाएँ →',
+               state_note_s='इन राज्यों की योजनाएँ भी शामिल हैं: {list}; उन्हें देखने के लिए अपना राज्य चुनें। और राज्य जोड़े जा रहे हैं।',
+               faq_s=('खोजक में किन राज्यों की योजनाएँ हैं?',
+                      'इसमें इस गाइड की राज्य सरकारों की योजनाएँ हैं, इन राज्यों की: {list}; ये तभी दिखती हैं जब आप वह राज्य चुनते हैं। '
+                      'और राज्य जोड़े जा रहे हैं; केंद्र की योजनाएँ हर राज्य और केंद्र शासित प्रदेश में लागू हैं।')),
     'bn': dict(h1='সরকারি প্রকল্প খোঁজার টুল',
                intro='এই প্রশ্নগুলোর যে কোনোটার উত্তর দিন (সবই ঐচ্ছিক) আর দেখুন কোন সরকারি প্রকল্পগুলো আপনার কাজে লাগতে পারে, প্রতিটা কেন মিলল আর তার সরকারি লিংক।',
                privacy='আপনি যা বাছেন তা সেভ হয় না, কোথাও পাঠানোও হয় না। মেলানো হয় শুধু আপনার ব্রাউজারে, আর আমরা কখনো আপনার নাম, আধার, ফোন বা ব্যাংকের তথ্য চাই না।',
@@ -504,7 +748,13 @@ FIND_TXT = {
                r_r='আপনি যেখানে থাকেন সেখানে পাওয়া যায়', r_rfor='শুধু: {r}', r_st='কেন্দ্রীয় প্রকল্প: {s}-এ পাওয়া যায়', r_stall='কেন্দ্রীয় প্রকল্প: সব রাজ্য ও কেন্দ্রশাসিত অঞ্চলে',
                r_inc='আয়ের সীমা: বছরে {i} পর্যন্ত', r_incp='আয়ের সীমা দেখে নিন: বছরে {i} পর্যন্ত',
                years='{a} থেকে {b} বছর', years_up='{a} বছর বা তার বেশি', official='সরকারি সাইট', guide='পুরো তথ্য',
-               state_note='রাজ্য সরকারের প্রকল্প শিগগিরই আসছে; আপাতত এই টুল কেন্দ্রীয় প্রকল্প দেখায়।'),
+               state_note='রাজ্য সরকারের প্রকল্প শিগগিরই আসছে; আপাতত এই টুল কেন্দ্রীয় প্রকল্প দেখায়।',
+               r_sown='{s} সরকারের প্রকল্প: {s}-এর বাসিন্দাদের জন্য', g_c='কেন্দ্র সরকারের প্রকল্প', g_s='{s} সরকারের প্রকল্প',
+               all_st='{s} সরকারের সব প্রকল্প →',
+               state_note_s='এই রাজ্যগুলোর প্রকল্পও আছে: {list}; দেখতে হলে আপনার রাজ্য বাছুন। আরও রাজ্য যোগ হচ্ছে।',
+               faq_s=('এই টুলে কোন কোন রাজ্যের প্রকল্প আছে?',
+                      'এতে আছে এই গাইডের রাজ্য সরকারের প্রকল্প, এই রাজ্যগুলোর: {list}; সেগুলো দেখায় শুধু যখন আপনি সেই রাজ্য বাছেন। '
+                      'আরও রাজ্য যোগ হচ্ছে; কেন্দ্রীয় প্রকল্প সব রাজ্য ও কেন্দ্রশাসিত অঞ্চলে চালু।')),
 }
 
 FINDER_JS = r'''(function () {
@@ -534,7 +784,8 @@ FINDER_JS = r'''(function () {
             if (q.r && e.r.indexOf(q.r) < 0) return null;
             if (q.r) ok.push(T.r_r); else chk.push(f(T.r_rfor, { r: T.res[e.r[0]] }));
         } else if (q.r) ok.push(T.r_rany);
-        if (e.sts.indexOf('all') >= 0) ok.push(q.st ? f(T.r_st, { s: T.states[q.st] }) : T.r_stall);
+        if (e.l === 'state') { if (q.st !== e.st) return null; ok.push(f(T.r_sown, { s: T.states[e.st] })); }
+        else if (e.sts.indexOf('all') >= 0) ok.push(q.st ? f(T.r_st, { s: T.states[q.st] }) : T.r_stall);
         else if (q.st) { if (e.sts.indexOf(q.st) < 0) return null; ok.push(f(T.r_st, { s: T.states[q.st] })); }
         if (e.inc != null) {
             var ib = T.incs[q.i];
@@ -553,8 +804,14 @@ FINDER_JS = r'''(function () {
         var h = '<h2 class="h5 mt-4">' + esc(f(T.found, { n: rows.length })) + '</h2>';
         if (!any) h += '<p class="small">' + esc(f(T.all, { n: rows.length })) + '</p>';
         if (!rows.length) h += '<p class="alert alert-light">' + esc(T.none) + '</p>';
-        rows.forEach(function (r) {
+        var nst = rows.filter(function (r) { return r[0].l === 'state'; }).length;
+        if (nst) rows = rows.filter(function (r) { return r[0].l === 'state'; }).concat(rows.filter(function (r) { return r[0].l !== 'state'; }));
+        rows.forEach(function (r, i) {
             var e = r[0], m = r[1];
+            if (nst && (i === 0 || r[0].l !== rows[i - 1][0].l))
+                h += '<h3 class="h6 mt-3 mb-2">' + esc(e.l === 'state' ? f(T.g_s, { s: T.states[e.st] }) : T.g_c) + '</h3>'
+                    + (e.l === 'state' && T.hubs.indexOf(e.st) >= 0 ? '<p class="small mb-2"><a href="' + esc(T.base + e.st + T.hubsfx) + '">'
+                    + esc(f(T.all_st, { s: T.states[e.st] })) + '</a></p>' : '');
             h += '<div class="card border-0 shadow-sm mb-3 ng-sch-card"><div class="card-body">'
                 + '<h3 class="h6 mb-1"><a href="' + esc(T.base + e.s) + '">' + esc(e.n) + '</a></h3>'
                 + '<p class="small text-body-secondary mb-1">' + esc(e.d) + '</p><ul class="ng-sch-why small">'
@@ -573,6 +830,9 @@ FINDER_JS = r'''(function () {
     }
     form.addEventListener('submit', show);
     form.addEventListener('reset', function () { setTimeout(function () { out.innerHTML = ''; }, 0); });
+    // ?state=<state-key> (from a state hub): preselect that state and list the matches; unknown values are ignored
+    var ps = (/[?&]state=([a-z-]+)(?:&|$)/.exec(location.search) || [])[1], sel = document.getElementById('sfState');
+    if (ps && Object.prototype.hasOwnProperty.call(T.states, ps) && sel.querySelector('option[value="' + ps + '"]')) { sel.value = ps; show(); }
 })();'''
 
 
@@ -591,6 +851,8 @@ def finder_page(schemes, lang):
     h = FIND_TXT[lang]
     i = C.li(lang)
     idx = index(schemes, lang)
+    states = C.scheme_states(schemes)
+    st_list = list_text([C.state_name(k, lang) for k in states], lang)
     st_opts = (f'<option value="">{h["skip"]}</option><optgroup label="{h["states"]}">'
                + ''.join(f'<option value="{s[0]}">{esc(s[1 + i])}</option>' for s in C.STATES[:28])
                + f'</optgroup><optgroup label="{h["uts"]}">'
@@ -604,11 +866,15 @@ def finder_page(schemes, lang):
         sel('sfInc', h['inc'], options([(b[0], b[3][i]) for b in C.INCOME_BANDS], h['skip'])),
     ])
     txt = {k: h[k] for k in ('found', 'all', 'none', 'decide', 'r_age', 'r_agep', 'r_g', 'r_gfor', 'r_oany', 'r_o', 'r_ofor', 'r_rany',
-                             'r_r', 'r_rfor', 'r_st', 'r_stall', 'r_inc', 'r_incp', 'years', 'years_up', 'official', 'guide', 'state_note')}
+                             'r_r', 'r_rfor', 'r_st', 'r_stall', 'r_inc', 'r_incp', 'years', 'years_up', 'official', 'guide', 'state_note',
+                             'r_sown', 'g_c', 'g_s', 'all_st')}
+    if states:
+        txt['state_note'] = h['state_note_s'].format(list=st_list)
     txt.update(base=C.href(lang, ''), lakh=L(lang, 'lakh', 'लाख', 'লাখ'),
                ages={b[0]: [b[1], b[2]] for b in C.AGE_BANDS}, incs={b[0]: [b[1], b[2]] for b in C.INCOME_BANDS},
                genders={k: v[i] for k, v in C.GENDERS.items()}, occs={k: v[i] for k, v in C.OCCUPATIONS.items()},
-               res={k: v[i] for k, v in C.RESIDENCE.items()}, states={s[0]: s[1 + i] for s in C.STATES})
+               res={k: v[i] for k, v in C.RESIDENCE.items()}, states={s[0]: s[1 + i] for s in C.STATES},
+               hubs=states, hubsfx=C.STATE_HUB_SUFFIX)
     lock = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
             'aria-hidden="true" class="me-1 align-text-bottom"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>')
     app = f'''                        <p class="lead fs-6 mb-3">{h["intro"]}</p>
@@ -644,6 +910,9 @@ def finder_page(schemes, lang):
                ('রাজ্যের প্রকল্প দেখাচ্ছে না কেন?',
                 'রাজ্য সরকারের প্রকল্প একে একে রাজ্য ধরে যোগ হচ্ছে। আপাতত এই টুল কেন্দ্রীয় প্রকল্প দেখায়, যেগুলো সব রাজ্য ও কেন্দ্রশাসিত অঞ্চলে চালু।')],
     }[lang]
+    if states:
+        q, a = h['faq_s']
+        faqs[2] = (q, a.format(list=st_list))
     content = f'''                    <h2>{L(lang, 'How the finder matches', 'खोजक कैसे मिलान करता है', 'টুলটা কীভাবে মেলায়')}</h2>
                     <p>{L(lang, 'Each scheme in this guide has simple tags from its official rules: the age limits, who it is for, rural or urban areas, the states where it runs and any income limit. '
                           'A scheme is left out only when one of your answers clearly rules it out; anything your answers cannot settle is shown with a “!” so you can check it.',
@@ -662,7 +931,8 @@ def finder_page(schemes, lang):
              tagline=L(lang, 'Optional questions · runs in your browser · nothing stored or sent',
                        'सब सवाल वैकल्पिक · आपके ब्राउज़र में चलता है · कुछ भी सेव या भेजा नहीं जाता',
                        'সব প্রশ্ন ঐচ্ছিক · আপনার ব্রাউজারেই চলে · কিছুই সেভ বা পাঠানো হয় না'),
-             basis=L(lang, 'Central schemes in this guide', 'इस गाइड की केंद्र सरकार की योजनाएँ', 'এই গাইডের কেন্দ্রীয় প্রকল্প'),
+             basis=L(lang, 'Central schemes in this guide', 'इस गाइड की केंद्र सरकार की योजनाएँ', 'এই গাইডের কেন্দ্রীয় প্রকল্প') if not states else
+             L(lang, 'Central and state schemes in this guide', 'इस गाइड की केंद्र और राज्य सरकारों की योजनाएँ', 'এই গাইডের কেন্দ্র ও রাজ্যের প্রকল্প'),
              form='', result='', script=FINDER_JS, scripts=['/calc-core.js'], app_html=app, content=content,
              faqs=[(q, tx(a)) for q, a in faqs], extra_head=STYLE)
     out = page(p)
@@ -674,12 +944,16 @@ def finder_page(schemes, lang):
 def main():
     schemes = C.load_all()
     by_slug = {d['slug']: d for d in schemes}
+    states = C.scheme_states(schemes)
     for lang in C.LANGS:
         for d in schemes:
             scheme_page(d, lang, by_slug)
         hub_page(schemes, lang)
+        for key in states:
+            state_hub_page(schemes, key, lang, states)
         finder_page(schemes, lang)
-    print(f'p_schemes: {len(schemes)} scheme guides + hub + finder, in {len(C.LANGS)} languages')
+    print(f'p_schemes: {len(schemes)} scheme guides + hub' + (f' + {len(states)} state hub(s)' if states else '')
+          + f' + finder, in {len(C.LANGS)} languages')
 
 
 if __name__ == '__main__':
