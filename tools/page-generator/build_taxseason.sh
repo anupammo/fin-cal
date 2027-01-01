@@ -12,6 +12,7 @@ NG_DATE=2026-12-22 python3 p_bankfd.py
 NG_DATE=2026-12-22 python3 p_bankrd.py
 NG_DATE=2026-12-22 python3 p_banksb.py
 NG_DATE=2026-12-22 python3 p_sgbred.py en && NG_DATE=2026-12-31 python3 p_sgbred.py hi bn
+NG_DATE=2027-01-01 python3 p_elss.py  # ELSS calculator (en/hi/bn)
 NG_DATE=2026-12-25 python3 p_wishes.py && NG_DATE=2026-12-25 python3 p_editorial.py && NG_DATE=2026-12-25 python3 wire_wishes.py >/dev/null
 NG_DATE=2026-12-26 python3 p_bankhub.py
 NG_DATE=2026-12-31 python3 build.py p_xirr_hi p_xirr_bn >/dev/null
@@ -32,6 +33,7 @@ python3 inject_links_10.py
 python3 inject_links_11.py
 python3 inject_links_12.py
 python3 inject_links_13.py
+python3 inject_links_14.py  # ELSS calculator in menus, home pages and related lines
 python3 inject_links_9.py
 python3 inject_links_80d.py  # Section 80D calculator in menus, footer and related lines
 python3 seo_snippets.py

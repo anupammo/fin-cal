@@ -1,0 +1,1115 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- ng-theme:head -->
+    <meta name="color-scheme" content="light dark">
+    <script>(function(){var t;try{t=localStorage.getItem("ng-theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-bs-theme",t)})();</script>
+    <link rel="preload" href="/assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- ng-pwa -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="NivesGuru">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="application-name" content="NivesGuru">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YHX88MXWW4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+
+        gtag('config', 'G-YHX88MXWW4');
+    </script>
+    <!-- Google Adsense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1195438021979002"
+        crossorigin="anonymous"></script>
+    <!-- Google Adsense -->
+    <!-- JSON-LD markup -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "ELSS Calculator",
+  "url": "https://nivesguru.in/elss-calculator",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "en-IN",
+  "description": "ELSS calculator for a SIP or lump sum: estimated value, 80C deduction and tax saved in the old regime, when each instalment's 3-year lock-in ends, and LTCG tax.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Nivesguru",
+    "url": "https://nivesguru.in/"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "ELSS Calculator: Returns, 80C Tax Saving and Lock-in",
+  "url": "https://nivesguru.in/elss-calculator",
+  "image": [
+    "https://nivesguru.in/res/meta/elss-calculator.png"
+  ],
+  "datePublished": "2027-01-01T10:00:00+05:30",
+  "dateModified": "2027-01-01T10:00:00+05:30",
+  "author": {
+    "@type": "Person",
+    "name": "Anupam Mondal",
+    "url": "https://anupammondal.in"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Nivesguru",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://nivesguru.in/android-icon-192x192.png"
+    }
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://nivesguru.in/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ELSS calculator",
+      "item": "https://nivesguru.in/elss-calculator"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the lock-in period of ELSS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Three years from the date you buy the units. With a SIP, each instalment is locked for three years from its own date, so the units unlock month by month."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I claim ELSS under the new tax regime?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The 80C deduction, including ELSS, is available only in the old regime. In the new regime ELSS is simply an equity fund with a lock-in."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much tax can I save with ELSS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ELSS shares the ₹1,50,000 80C limit with EPF, PPF, insurance and the rest. A full ₹1,50,000 deduction saves ₹7,800 at 5%, ₹31,200 at 20% and ₹46,800 at 30%, with 4% cess."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are ELSS returns guaranteed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. ELSS invests in shares, so returns are market-linked and the value can fall below what you invested. The return in the calculator is only an assumption."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is ELSS taxed when I redeem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Redemptions after the lock-in are long-term capital gains: 12.5% on gains above ₹1.25 lakh in a financial year (all equity gains together), plus 4% cess, for sales from 23 July 2024."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I start a SIP or invest a lump sum before 31 March?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only what you invest by 31 March counts for that year. A SIP started in January adds just three instalments; a lump sum by 31 March can use more of the limit. Neither is sure to earn more."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens when the lock-in ends?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nothing is paid out automatically. The units stay invested and you can redeem them, fully or partly, whenever you choose."
+      }
+    }
+  ]
+}
+    </script>
+    <!-- Primary Meta Tags -->
+    <title>ELSS Calculator: SIP Returns, 80C Tax Saving &amp; 3-Year Lock-in | Nivesguru</title>
+    <meta name="title" content="ELSS Calculator: SIP Returns, 80C Tax Saving &amp; 3-Year Lock-in | Nivesguru">
+    <meta name="description" content="ELSS calculator for a SIP or lump sum: estimated value, 80C deduction and tax saved in the old regime, when each instalment&#x27;s 3-year lock-in ends, and LTCG tax.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <!-- Share preview: tools/page-generator/og_images.py -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Nivesguru">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:locale:alternate" content="hi_IN">
+    <meta property="og:locale:alternate" content="bn_IN">
+    <meta property="og:url" content="https://nivesguru.in/elss-calculator">
+    <meta property="og:title" content="ELSS Calculator: SIP Returns, 80C Tax Saving &amp; 3-Year Lock-in | Nivesguru">
+    <meta property="og:description" content="ELSS calculator for a SIP or lump sum: estimated value, 80C deduction and tax saved in the old regime, when each instalment&#x27;s 3-year lock-in ends, and LTCG tax.">
+    <meta property="og:image" content="https://nivesguru.in/res/og/en/elss-calculator.jpg?v=1643e604">
+    <meta property="og:image:secure_url" content="https://nivesguru.in/res/og/en/elss-calculator.jpg?v=1643e604">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="ELSS Calculator: SIP Returns, 80C Tax Saving &amp; 3-Year Lock-in — Nivesguru">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@Nivesguru">
+    <meta name="twitter:title" content="ELSS Calculator: SIP Returns, 80C Tax Saving &amp; 3-Year Lock-in | Nivesguru">
+    <meta name="twitter:description" content="ELSS calculator for a SIP or lump sum: estimated value, 80C deduction and tax saved in the old regime, when each instalment&#x27;s 3-year lock-in ends, and LTCG tax.">
+    <meta name="twitter:image" content="https://nivesguru.in/res/og/en/elss-calculator.jpg?v=1643e604">
+    <meta name="twitter:image:alt" content="ELSS Calculator: SIP Returns, 80C Tax Saving &amp; 3-Year Lock-in — Nivesguru">
+    <meta property="article:modified_time" content="2027-01-01T10:00:00+05:30">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="57x57" href="apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="manifest" href="manifest.json">
+    <!-- Favicon -->
+
+    <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css">
+    <style>
+        nav.navbar {
+            background-color: #00000077;
+        }
+
+        a.navbar-brand img {
+            margin-top: -5px;
+        }
+
+        /* Tricolor header background with Ashoka Chakra overlay */
+        header {
+            background: linear-gradient(165deg,
+                    #FF9933 0%,
+                    #FF9933 25%,
+                    #fff 25%,
+                    #fff 65%,
+                    #138808 65%,
+                    #138808 100%);
+            background-attachment: fixed;
+            background-size: cover;
+            position: relative;
+        }
+        header::before {
+            content: "";
+            position: absolute;
+            top: 25%;
+            right: 5%;
+            width: 150px;
+            height: 150px;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            transform: translate(-50%, -50%);
+            opacity: 0.4;
+            pointer-events: none;
+            z-index: 0;
+        }
+        /* Section background wave */
+        .wave1 {
+            background: linear-gradient(180deg,
+                    rgba(255, 255, 255, 0) 0%,
+                    rgba(255, 255, 255, 0) 75%,
+                    #fff 75%,
+                    #fff 100%);
+        }
+
+        .bg-duo {
+            background: rgb(255, 255, 255);
+            background: linear-gradient(180deg, rgba(255, 255, 255, 1) 50%, rgba(0, 0, 0, 0) 50%);
+        }
+
+        .wave1 {
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='%23ffffff' fill-opacity='1' d='M0 224L24 234.7C48 245 96 267 144 256C192 245 240 203 288 165.3C336 128 384 96 432 90.7C480 85 528 107 576 128C624 149 672 171 720 186.7C768 203 816 213 864 234.7C912 256 960 288 1008 266.7C1056 245 1104 171 1152 165.3C1200 160 1248 224 1296 224C1344 224 1392 160 1416 128L1440 96L1440 320L1416 320C1392 320 1344 320 1296 320C1248 320 1200 320 1152 320C1104 320 1056 320 1008 320C960 320 912 320 864 320C816 320 768 320 720 320C672 320 624 320 576 320C528 320 480 320 432 320C384 320 336 320 288 320C240 320 192 320 144 320C96 320 48 320 24 320L0 320Z'%3E%3C/path%3E%3C/svg%3E");
+            background-position: bottom center;
+            background-repeat: no-repeat;
+        }
+
+        .right-dark-strip-bg {
+            background: rgb(255, 255, 255);
+            background: linear-gradient(225deg, rgba(255, 255, 255, 1) 80%, rgba(0, 17, 105, 1) 80%, rgba(0, 17, 105, 1) 100%);
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        h2,
+        ul li a {
+            color: rgba(0, 17, 105, 1);
+        }
+
+        ul li {
+            list-style: none;
+        }
+
+        .modal-content {
+            background: linear-gradient(125deg, #ffc107 0%, #ffc107 30%, #FFFFFF calc(30% + 1px), #FFFFFF 60%, #FFFFFF calc(60% + 1px), #FFFFFF 72%, #FFFFFF calc(72% + 1px), #FFFFFF 100%);
+        }
+
+        a small,
+        a svg {
+            display: block;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        a small {
+            font-size: .6rem;
+        }
+
+        a.nav-link {
+            transition: none;
+        }
+
+        #myChart {
+            display: block;
+            margin: auto;
+            width: 100%;
+            max-width: 340px
+        }
+    </style>
+    <link rel="canonical" href="https://nivesguru.in/elss-calculator">
+    <link rel="alternate" href="https://nivesguru.in/elss-calculator" hreflang="en" />
+    <link rel="alternate" href="https://nivesguru.in/hi/elss-calculator" hreflang="hi" />
+    <link rel="alternate" href="https://nivesguru.in/bn/elss-calculator" hreflang="bn" />
+    <link rel="alternate" href="https://nivesguru.in/elss-calculator" hreflang="x-default" />
+    <link rel="expect" href="#ng-calc-ready" blocking="render">
+    <link rel="stylesheet" href="/assets/css/theme.css?v=5">
+</head>
+<body>
+    <a class="visually-hidden-focusable ng-skip" href="#main">Skip to content</a>
+    <nav class="navbar ng-nav navbar-expand-lg" aria-label="Main">
+                <div class="container">
+                    <a class="navbar-brand fw-bold" href="./" title="Nivesguru">
+                        <img src="maskable_icon_x96.png"
+                            width="32" height="32" class="d-inline-block align-text-top rounded-circle"
+                            alt="Nivesguru Logo" title="Nivesguru Logo">
+                        <p class="d-inline-block h4">Nivesguru</p>
+                    </a>
+                    <div class="ng-actions d-flex align-items-center order-lg-last ms-auto ms-lg-2">
+                        <span id="ngLang" class="d-none d-sm-inline-flex"></span>
+                        <button type="button" class="ng-icon-btn ng-search-btn" data-ng-search aria-label="Search calculators"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="d-none d-xl-inline">Search</span><kbd class="d-none d-xl-inline">/</kbd></button>
+                        <button type="button" class="ng-icon-btn ng-theme-btn" id="ngTheme" aria-label="Toggle dark theme"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+                    </div>
+                    <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="">
+                            <svg
+                                xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                                class="bi bi-grid-fill" viewBox="0 0 16 16">
+                                <path
+                                    d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v3A1.5 1.5 0 0 1 5.5 7h-3A1.5 1.5 0 0 1 1 5.5v-3zm8 0A1.5 1.5 0 0 1 10.5 1h3A1.5 1.5 0 0 1 15 2.5v3A1.5 1.5 0 0 1 13.5 7h-3A1.5 1.5 0 0 1 9 5.5v-3zm-8 8A1.5 1.5 0 0 1 2.5 9h3A1.5 1.5 0 0 1 7 10.5v3A1.5 1.5 0 0 1 5.5 15h-3A1.5 1.5 0 0 1 1 13.5v-3zm8 0A1.5 1.5 0 0 1 10.5 9h3a1.5 1.5 0 0 1 1.5 1.5v3a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 9 13.5v-3z" />
+                            </svg>
+                        </span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto fw-bold mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link ng-nav-hub" href="/money-hub"><span class="ng-nav-hub-dot" aria-hidden="true"></span>Money Hub</a></li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Investment Calculators
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item"
+                                            href="senior-citizens-savings-scheme-scss-calculator">SCSS Calculator</a>
+                                    </li>
+                                    <li><a class="dropdown-item"
+                                            href="post-office-monthly-income-scheme-mis-calculator">MIS Calculator</a>
+                                    </li>
+                                    <li><a class="dropdown-item"
+                                            href="mahila-samman-savings-certificate-mssc-calculator">MSSC Calculator</a>
+                                    </li>
+                                    <li><a class="dropdown-item" href="post-office-time-deposit-td-calculator">TD
+                                            Calculator</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="sgb-calculator">SGB Calculator</a></li>
+                                    <li><a class="dropdown-item" href="sgb-redemption-calculator">SGB Redemption Calculator</a></li>
+                                    <li><a class="dropdown-item" href="kvp-calculator">KVP
+                                            Calculator</a></li>
+                                    <li><a class="dropdown-item" href="national-savings-certificate-nsc-calculator">NSC
+                                            Calculator</a></li>
+                                    <li><a class="dropdown-item" href="sukanya-samriddhi-yojana-ssy-calculator">SSY
+                                            Calculator</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item" href="apy-calculator">APY
+                                            Calculator</a></li>
+                                    <li><a class="dropdown-item" href="national-pension-system-nps-calculator">NPS
+                                            Calculator</a></li>
+                                    <li><a class="dropdown-item" href="nps-vs-ppf-vs-epf-calculator">NPS vs PPF vs EPF</a></li>
+                                    <li><a class="dropdown-item" href="ppf-calculator">PPF
+                                            Calculator</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
+                                    <li><a class="dropdown-item"
+                                            href="pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator">PMJJBY
+                                            Calculator</a></li>
+                                    <li><a class="dropdown-item"
+                                            href="pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">PMSBY
+                                            Calculator</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Finance Calculators
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="income-tax-calculator">Income Tax Calculator</a>
+                                    </li>
+                                    <li><a class="dropdown-item" href="gst-calculator">GST Calculator</a></li>
+                                    <li><a class="dropdown-item" href="simple-interest-calculator">Simple Interest
+                                            Calculator</a></li>
+                                    <li><a class="dropdown-item" href="service-tax-calculator">Service Tax Calculator</a>
+                                    </li>
+                                    <li><a class="dropdown-item" href="capital-gain-tax-calculator">Capital Gain Tax
+                                            Calculator</a></li>
+                                    <li><a class="dropdown-item" href="tds-calculator">TDS Calculator</a></li>
+                                    <li><a class="dropdown-item" href="vat-calculator">VAT Calculator</a></li>
+                                    <li><a class="dropdown-item"
+                                            href="systematic-investment-plan-sip-return-calculator">SIP
+                                            Calculator</a></li>
+                                    <li><a class="dropdown-item" href="inflation-calculator-india">Inflation
+                                            Calculator</a></li>
+                                    <li><a class="dropdown-item" href="emi-calculator-online">EMI Calculator</a></li>
+                                    <li><a class="dropdown-item" href="swp-calculator-online">SWP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="compound-interest-calculator">Compound Interest
+                                            Calculator</a></li>
+                                    <li><a class="dropdown-item" href="lumpsum-calculator-online">Lumpsum
+                                            Calculator</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="salary-calculator">In-Hand Salary Calculator</a></li>
+                                    <li><a class="dropdown-item" href="epf-calculator">EPF Calculator</a></li>
+                                    <li><a class="dropdown-item" href="hra-calculator">HRA Calculator</a></li>
+                                    <li><a class="dropdown-item" href="gratuity-calculator">Gratuity Calculator</a></li>
+                                    <li><a class="dropdown-item" href="da-calculator">DA Calculator (63%)</a></li>
+                                    <li><a class="dropdown-item" href="leave-encashment-calculator">Leave Encashment Calculator</a></li>
+                                    <li><a class="dropdown-item" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="elss-calculator">ELSS Calculator</a></li>
+                                    <li><a class="dropdown-item" href="goal-sip-calculator">Goal SIP Calculator</a></li>
+                                    <li><a class="dropdown-item" href="cagr-calculator">CAGR Calculator</a></li>
+                                    <li><a class="dropdown-item" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
+                                    <li><a class="dropdown-item" href="car-loan-emi-calculator">Car Loan EMI Calculator</a></li>
+                                    <li><a class="dropdown-item" href="personal-loan-emi-calculator">Personal Loan EMI Calculator</a></li>
+                                    <li><a class="dropdown-item" href="retirement-calculator">Retirement Calculator</a></li>
+                                    <li><a class="dropdown-item" href="xirr-calculator">XIRR Calculator</a></li>
+                                    <li><a class="dropdown-item" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
+                                    <li><a class="dropdown-item" href="health-insurance-80d-calculator">Section 80D Health Insurance Calculator</a></li>
+                                    <li><a class="dropdown-item" href="old-vs-new-tax-regime-calculator">Old vs New Regime Calculator</a></li>
+                                    <li><a class="dropdown-item" href="rent-receipt-generator">Rent Receipt Generator</a></li>
+                                    <li><a class="dropdown-item" href="advance-tax-calculator">Advance Tax Calculator</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Savings Calculators
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="fixed-deposit-fd-calculator">FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="bob-fd-calculator">BOB FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="boi-fd-calculator">BOI FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="pnb-fd-calculator">PNB FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="sbi-fd-calculator">SBI FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="ubi-fd-calculator">UBI FD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="/bank-fd-calculator">Bank FD Calculator</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="rd-calculator">RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="bob-rd-calculator">BOB RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="boi-rd-calculator">BOI RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="pnb-rd-calculator">PNB RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="sbi-rd-calculator">SBI RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="ubi-rd-calculator">UBI RD Calculator</a></li>
+                                    <li><a class="dropdown-item" href="/bank-rd-calculator">Bank RD Calculator</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item" href="sb-calculator">SB Calculator</a></li>
+                                    <li><a class="dropdown-item" href="bob-sb-calculator">BOB SB Calculator</a></li>
+                                    <li><a class="dropdown-item" href="boi-sb-calculator">BOI SB Calculator</a></li>
+                                    <li><a class="dropdown-item" href="pnb-sb-calculator">PNB SB Calculator</a></li>
+                                    <li><a class="dropdown-item" href="sbi-sb-calculator">SBI SB Calculator</a></li>
+                                    <li><a class="dropdown-item" href="ubi-sb-calculator">UBI SB Calculator</a></li>
+                                    <li><a class="dropdown-item" href="/bank-savings-interest-calculator">Savings Account Interest Calculator</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    About
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="about-us">About us</a></li>
+                                    <li><a class="dropdown-item" href="contact-us">Contact us</a></li>
+                                    <li><a class="dropdown-item" href="faq-page">FAQ</a></li>
+                                </ul>
+                            </li>
+                            <!-- <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="d-inline-block">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            fill="currentColor" class="bi bi-translate" viewBox="0 0 16 16">
+                                            <path
+                                                d="M4.545 6.714 4.11 8H3l1.862-5h1.284L8 8H6.833l-.435-1.286zm1.634-.736L5.5 3.956h-.049l-.679 2.022z">
+                                            </path>
+                                            <path
+                                                d="M0 2a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zm7.138 9.995q.289.451.63.846c-.748.575-1.673 1.001-2.768 1.292.178.217.451.635.555.867 1.125-.359 2.08-.844 2.886-1.494.777.665 1.739 1.165 2.93 1.472.133-.254.414-.673.629-.89-1.125-.253-2.057-.694-2.82-1.284.681-.747 1.222-1.651 1.621-2.757H14V8h-3v1.047h.765c-.318.844-.74 1.546-1.272 2.13a6 6 0 0 1-.415-.492 2 2 0 0 1-.94.31">
+                                            </path>
+                                        </svg>
+                                    </span>
+                                </a>
+                                <ul class="dropdown-menu" data-bs-popper="static">
+                                    <li><a class="dropdown-item" href="/elss-calculator">English</a></li>
+                                    <li><a class="dropdown-item" href="/hi/elss-calculator">हिंदी</a></li>
+                                    <li><a class="dropdown-item" href="/bn/elss-calculator">বাংলা</a></li>
+                                </ul>
+                            </li> -->
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+    <span id="main"></span>
+    <header id="calculator">
+        <div class="wave1">
+            
+            <div class="container py-5">
+                <div class="row g-3">
+                    <div class="col-lg-6 col-12">
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5">
+                                <nav aria-label="breadcrumb">
+                                    <ol class="breadcrumb">
+                                        <li class="breadcrumb-item"><a href="./">Home</a></li>
+                                        <li class="breadcrumb-item active" aria-current="page">ELSS calculator</li>
+                                    </ol>
+                                </nav>
+                                <h1 class="lead fs-3 mb-2">ELSS Calculator: Returns, 80C Tax Saving and Lock-in</h1>
+                                <p class="text-muted small mb-4">SIP or lump sum · 80C up to ₹1.5 lakh (old regime only) · 3-year lock-in for each instalment · LTCG 12.5% above ₹1.25 lakh</p>
+                                <form class="ng-calc" onsubmit="return false">
+        <div class="mb-3">
+            <label class="form-label" for="mode">How you invest</label>
+            <select class="form-select" id="mode"><option value="1" selected>Monthly SIP</option><option value="2">Lump sum (one time)</option></select>
+        </div>
+        <div id="sipBox">
+        <div class="mb-3">
+            <label class="form-label" for="sip">Monthly SIP amount</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="sip" data-sync="sipR"
+                min="0" step="any" value="12500"></div>
+            <input type="range" class="form-range" id="sipR" data-sync="sip" min="500" max="100000" step="500" value="12500" aria-label="Monthly SIP amount slider">
+            <div class="form-text">₹12,500 a month adds up to ₹1,50,000 in a full year, the whole 80C limit.</div>
+        </div>
+        </div>
+        <div id="lumpBox" hidden>
+        <div class="mb-3">
+            <label class="form-label" for="lump">Lump sum amount</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="lump" data-sync="lumpR"
+                min="0" step="any" value="150000"></div>
+            <input type="range" class="form-range" id="lumpR" data-sync="lump" min="5000" max="1500000" step="5000" value="150000" aria-label="Lump sum amount slider">
+        </div>
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="rate">Expected return a year (assumption)</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="rate" data-sync="rateR"
+                min="0" step="any" value="12"><span class="input-group-text">%</span></div>
+            <input type="range" class="form-range" id="rateR" data-sync="rate" min="1" max="20" step="0.5" value="12" aria-label="Expected return a year (assumption) slider">
+            <div class="form-text">An assumption you can change, not a promise. Equity fund returns go up and down and can be negative.</div>
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="yrs">Years (SIP period, or how long you hold the lump sum)</label>
+            <div class="input-group"><input type="number" inputmode="decimal" class="form-control" id="yrs" data-sync="yrsR"
+                min="0" step="any" value="10"><span class="input-group-text">years</span></div>
+            <input type="range" class="form-range" id="yrsR" data-sync="yrs" min="1" max="30" step="1" value="10" aria-label="Years (SIP period, or how long you hold the lump sum) slider">
+        </div>
+        <div class="row g-2">
+            <div class="col-7">
+        <div class="mb-3">
+            <label class="form-label" for="sm">Start month</label>
+            <select class="form-select" id="sm"><option value="1" selected>Jan</option><option value="2">Feb</option><option value="3">Mar</option><option value="4">Apr</option><option value="5">May</option><option value="6">Jun</option><option value="7">Jul</option><option value="8">Aug</option><option value="9">Sep</option><option value="10">Oct</option><option value="11">Nov</option><option value="12">Dec</option></select>
+        </div>
+            </div>
+            <div class="col-5">
+        <div class="mb-3">
+            <label class="form-label" for="sy">Year</label>
+            <select class="form-select" id="sy"><option value="2024">2024</option><option value="2025">2025</option><option value="2026">2026</option><option value="2027" selected>2027</option><option value="2028">2028</option><option value="2029">2029</option><option value="2030">2030</option><option value="2031">2031</option><option value="2032">2032</option><option value="2033">2033</option><option value="2034">2034</option><option value="2035">2035</option><option value="2036">2036</option><option value="2037">2037</option><option value="2038">2038</option><option value="2039">2039</option><option value="2040">2040</option></select>
+        </div>
+            </div>
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="slab">Your income tax slab</label>
+            <select class="form-select" id="slab"><option value="5">5% (old regime)</option><option value="20" selected>20% (old regime)</option><option value="30">30% (old regime)</option><option value="0">New regime: no 80C deduction</option></select>
+        </div>
+        <div class="mb-3">
+            <label class="form-label" for="other">Other 80C already used this year</label>
+            <div class="input-group"><span class="input-group-text">₹</span><input type="number" inputmode="decimal" class="form-control" id="other"
+                min="0" step="any" value="0"></div>
+            <div class="form-text">EPF, PPF, life insurance premium, home-loan principal, children's tuition fees, NSC, tax-saver FD: all share the same ₹1.5 lakh.</div>
+        </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-12">
+                        <div class="card shadow h-100 border-0">
+                            <div class="card-body p-4 p-md-5" aria-live="polite">
+                                <h2 class="h5 mb-3">Your ELSS estimate</h2>
+                                <div class="ng-kpi mb-3"><small>Estimated value in <span id="endl">–</span></small><span class="ng-big" id="val">–</span></div>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small>You invest</small><b id="inv">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Estimated gain</small><b id="gain">–</b></div></div>
+                                </div>
+                                <div class="ng-bar mb-1"><span id="b1" style="background:#03a9f4"></span><span id="b2" style="background:#00a86b"></span></div>
+                                <div class="ng-legend small mb-3"><span style="background:#03a9f4"></span>Invested &nbsp;<span style="background:#00a86b"></span>Estimated gain</div>
+                                <h3 class="h6">80C tax saving (old regime only)</h3>
+                                <div class="row g-2 mb-2">
+                                    <div class="col-6"><div class="ng-kpi"><small>Deduction in <span id="fyl">FY</span></small><b id="ded">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi ng-best ng-nolabel"><small>Tax saved (with 4% cess)</small><b id="saved">–</b></div></div>
+                                </div>
+                                <div class="row g-2 mb-3" id="fullRow">
+                                    <div class="col-6"><div class="ng-kpi"><small>Deduction in each full year</small><b id="dedFull">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Tax saved each full year</small><b id="savedFull">–</b></div></div>
+                                </div>
+                                <h3 class="h6">3-year lock-in</h3>
+                                <table class="table table-sm ng-table mb-2"><thead><tr><th scope="col">Units bought</th><th scope="col">Invested in</th><th scope="col">Free to redeem from</th></tr></thead><tbody id="lockRows"></tbody></table>
+                                <div class="row g-2 mb-3">
+                                    <div class="col-6"><div class="ng-kpi"><small>Free to redeem at the end</small><b id="unv">–</b></div></div>
+                                    <div class="col-6"><div class="ng-kpi"><small>Still locked at the end</small><b id="lockv">–</b></div></div>
+                                </div>
+                                <div class="ng-kpi mb-2"><small>LTCG tax if you redeem the unlocked part in one year</small><b id="ltcg">–</b></div>
+                                <p class="small text-muted mb-2">12.5% on long-term gains above ₹1.25 lakh in a financial year (all your equity gains together), plus 4% cess; surcharge not included.</p>
+                                <p class="small mb-2" id="note"></p>
+                                <p class="small text-muted mb-0">ELSS returns are market-linked and not guaranteed; the value can fall below what you invested. The tax saved assumes the whole deduction falls in your slab.</p>
+                                <div class="ng-share mt-4 pt-3 border-top">
+                                    <a class="btn btn-success btn-sm rounded-pill px-3" href="https://wa.me/?text=ELSS%20Calculator%20%E2%80%93%20free%20%26%20accurate%3A%20https%3A//nivesguru.in/elss-calculator" target="_blank" rel="noopener">Share on WhatsApp</a>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm rounded-pill px-3" onclick="window.print()">Print / Save PDF</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="card shadow border-0 my-3">
+                            <div class="card-body px-4 px-md-5 small">
+                                <time datetime="2027-01-01">Updated 1 January 2027</time> · Author: <a
+                                    href="https://anupammondal.in" title="Posts by Anupam Mondal" rel="author">Anupam Mondal</a>
+                                · Income-tax rules for FY 2026-27
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ng-early-calc -->
+    <script src="/calc-core.js"></script>
+    <script>
+var T = {"mon": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], "first": "First SIP instalment", "last": "Last SIP instalment", "lump": "Lump sum", "newreg": "In the new tax regime (the default) there is no 80C deduction, so ELSS saves no tax; it is then simply an equity fund with a 3-year lock-in.", "full": "Your ₹1.5 lakh 80C limit is already used, so this investment adds no deduction.", "fewfy": "In {fy} (up to 31 March) only {k} of your SIP instalments fall due, so only they count towards that year's deduction. A lump sum before 31 March would use more of the limit.", "rebate": "At the 5% slab, check first: if your taxable income is ₹5,00,000 or less, the 87A rebate already makes your old-regime tax nil, and the deduction saves nothing more.", "short": "A lump sum cannot be redeemed before 3 years, so nothing is free to redeem at the end of this period."};
+        var LIMIT = 150000, CESS = 0.04, LOCK = 36;
+        function ltcg(g) { return Math.max(g - 125000, 0) * 0.125 * (1 + CESS); }
+        (function () {   // start month and year default to this month
+            var d = new Date(), m = document.getElementById('sm'), y = document.getElementById('sy');
+            if (m && y && y.querySelector('option[value="' + d.getFullYear() + '"]')) { m.value = String(d.getMonth() + 1); y.value = String(d.getFullYear()); }
+        })();
+        function calc() {
+            var f = NG.inr, sip = NG.val('mode') !== 2, amt = NG.val(sip ? 'sip' : 'lump'), r = NG.val('rate') / 100,
+                n = Math.round(NG.val('yrs') * 12), slab = NG.val('slab') / 100, other = NG.val('other'),
+                m0 = NG.val('sm') || 1, y0 = NG.val('sy') || new Date().getFullYear();
+            document.getElementById('sipBox').hidden = !sip; document.getElementById('lumpBox').hidden = sip;
+            document.getElementById('fullRow').hidden = !sip;
+            function mon(k) { var t = y0 * 12 + m0 - 1 + k; return T.mon[t % 12] + ' ' + Math.floor(t / 12); }
+            if (!amt || !n) { ['val', 'inv', 'gain', 'ded', 'saved', 'dedFull', 'savedFull', 'unv', 'lockv', 'ltcg'].forEach(function (id) { NG.setText(id, '–'); }); return; }
+            var inv, val = 0, unInv = 0, unVal = 0;
+            if (sip) {
+                var i = r / 12; inv = amt * n;
+                for (var k = 0; k < n; k++) { var v = amt * Math.pow(1 + i, n - k); val += v; if (n - k >= LOCK) { unVal += v; unInv += amt; } }
+            } else {
+                inv = amt; val = amt * Math.pow(1 + r, n / 12); if (n >= LOCK) { unVal = val; unInv = inv; }
+            }
+            var gain = val - inv, fy = m0 >= 4 ? y0 : y0 - 1, left = m0 >= 4 ? 16 - m0 : 4 - m0, cnt = Math.min(left, n);
+            var thisFy = sip ? amt * cnt : amt, room = slab > 0 ? Math.max(LIMIT - other, 0) : 0;
+            var ded = Math.min(thisFy, room), dedFull = Math.min(amt * 12, room);
+            var tax = ltcg(unVal - unInv);
+            NG.setText('val', f(val)); NG.setText('inv', f(inv)); NG.setText('gain', f(gain));
+            NG.setText('fyl', 'FY ' + fy + '-' + String(fy + 1).slice(2));
+            NG.setText('ded', f(ded)); NG.setText('saved', f(ded * slab * (1 + CESS)));
+            NG.setText('dedFull', f(dedFull)); NG.setText('savedFull', f(dedFull * slab * (1 + CESS)));
+            NG.setText('unv', f(unVal)); NG.setText('lockv', f(val - unVal)); NG.setText('ltcg', f(tax));
+            NG.setText('endl', mon(n));
+            var t = Math.max(val, 1); document.getElementById('b1').style.width = Math.min(inv, val) / t * 100 + '%';
+            document.getElementById('b2').style.width = Math.max(gain, 0) / t * 100 + '%';
+            function row(a, b, c) { return '<tr><td>' + a + '</td><td>' + b + '</td><td>' + c + '</td></tr>'; }
+            NG.setHTML('lockRows', sip ? row(T.first, mon(0), mon(LOCK)) + (n > 1 ? row(T.last, mon(n - 1), mon(n - 1 + LOCK)) : '')
+                                       : row(T.lump, mon(0), mon(LOCK)));
+            var notes = [];
+            if (slab === 0) notes.push(T.newreg);
+            else {
+                if (room === 0) notes.push(T.full);
+                else if (sip && thisFy < room) notes.push(T.fewfy.replace('{k}', cnt).replace('{fy}', 'FY ' + fy + '-' + String(fy + 1).slice(2)));
+                if (slab === 0.05) notes.push(T.rebate);
+            }
+            if (!sip && n < LOCK) notes.push(T.short);
+            NG.setText('note', notes.join(' '));
+        }
+        NG.bind(calc);
+    </script>
+    <span id="ng-calc-ready" hidden></span>
+    <!-- taxseason-links -->
+    <section class="ng-taxseason my-3" aria-labelledby="ng-taxseason-h">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-lg-10 mx-auto" style="max-width: 860px">
+                    <div class="card border-0 p-3" role="note">
+                    <h2 class="h6 mb-1" id="ng-taxseason-h">Saving tax for FY 2026-27? Invest by 31 March 2027</h2>
+                    <p class="small mb-2">80C (up to ₹1.5 lakh), 80D and NPS 80CCD(1B) (an extra ₹50,000) count only in the old tax regime. Compare both regimes before you invest for tax.</p>
+                    <nav class="d-flex flex-wrap gap-2" aria-label="Tax-saving calculators">
+                        <a class="ng-chip" href="/80c-tax-saving-calculator">80C tax-saving planner</a>
+                        <a class="ng-chip" href="/old-vs-new-tax-regime-calculator">Old vs new regime (break-even)</a>
+                        <a class="ng-chip" href="/health-insurance-80d-calculator">80D health insurance</a>
+                        <a class="ng-chip" href="/systematic-investment-plan-sip-return-calculator">SIP calculator</a>
+                        <a class="ng-chip" href="/ppf-calculator">PPF calculator</a>
+                        <a class="ng-chip" href="/national-savings-certificate-nsc-calculator">NSC calculator</a>
+                    </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- /taxseason-links -->
+    <section class="ng-content">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-lg-10">
+                    <h2>How ELSS works</h2>
+                    <p>An ELSS (equity-linked savings scheme, often called a tax-saver fund) is an equity mutual fund that invests
+                        at least 80% of its money in shares. What you put in, up to ₹1,50,000 in a financial year, can be deducted from
+                        your taxable income under section 80C, but <b>only in the old tax regime</b>. The ₹1.5 lakh is one limit for
+                        everything in 80C together: EPF, PPF, life insurance, home-loan principal, tuition fees, NSC, tax-saver FDs and ELSS.</p>
+                    <p>The return is <b>not fixed and not guaranteed</b>. It depends on the share market, so the value can fall below
+                        what you invested, especially over a few years. The 12% in the calculator is only an assumption you can change;
+                        try a lower figure too.</p>
+                    <h2>The 3-year lock-in, instalment by instalment</h2>
+                    <p>ELSS units cannot be redeemed for 3 years from the date you buy them. With a SIP, <b>each instalment has its own
+                        3 years</b>: a SIP started in January 2027 unlocks its January 2027 units in January 2030, its December 2027 units
+                        in December 2030, and so on. A lump sum unlocks on one date, 3 years after you invest. Nothing is paid out when
+                        the lock-in ends; the units simply stay invested until you choose to redeem.</p>
+                    <h2>Old vs new regime</h2>
+                    <p>The new regime is the default and gives no 80C deduction. If you file under it, ELSS saves no tax and is just an
+                        equity fund with a lock-in. ELSS helps with tax only if the old regime works out cheaper for you after all your
+                        deductions: check with the <a href="old-vs-new-tax-regime-calculator">old vs new regime calculator</a>. Section numbers here are those of the Income-tax Act, 1961; the Income-tax
+                        Act, 2025, in force from 1 April 2026, renumbers them.</p>
+                    <p>A full ₹1,50,000 deduction saves ₹7,800 at the 5% slab, ₹31,200 at 20% and ₹46,800 at 30% (4% cess
+                        included), if the whole amount falls in that slab.</p>
+                    <h2>SIP or lump sum for 80C?</h2>
+                    <p>The deduction for a financial year counts only what you actually invest between 1 April and 31 March. A SIP of
+                        ₹12,500 a month started in January puts in just three instalments (₹37,500) before 31 March, a saving of
+                        ₹11,700 at the 30% slab. To use the full limit this year you would need a lump sum by 31 March; from April a
+                        ₹12,500 SIP fills the limit over the year. A SIP spreads your buying over many market levels; a lump sum buys at
+                        one level. Neither is sure to do better, and it is sensible not to leave tax investing to the last week of March.</p>
+                    <h2>Tax when you redeem</h2>
+                    <p>Because of the lock-in, every ELSS redemption is a long-term capital gain. For sales from 23 July 2024, long-term
+                        gains on equity funds are taxed at <b>12.5% above ₹1.25 lakh in a financial year</b>, plus 4% cess. The ₹1.25 lakh
+                        covers all your equity gains in that year together, so spreading redemptions over several years can keep more of
+                        the gain tax-free. Dividends (IDCW), if you choose that option, are taxed at your slab. See the <a href="capital-gain-tax-calculator">capital gains tax calculator</a>.</p>
+                    <h2>Worked example</h2>
+                    <p>Suppose ₹12,500 a month for 10 years at an assumed 12% a year. You invest ₹15,00,000 and the estimated value
+                        is ₹29,04,238 (gain ₹14,04,238). At the end, ₹23,78,277 is free to redeem and ₹5,25,961 from the last three
+                        years of instalments is still locked. Redeeming the whole unlocked part in one year would mean about ₹1,54,801
+                        of LTCG tax. A one-time ₹1,50,000 for the same 10 years at the same assumed return would grow to about
+                        ₹4,65,877.</p>
+                    <div class="table-responsive"><table class="table table-sm ng-table">
+                        <thead><tr><th scope="col">After</th><th class="text-end" scope="col">Invested</th><th class="text-end" scope="col">Estimated value</th><th class="text-end" scope="col">Estimated gain</th><th class="text-end" scope="col">Free to redeem then</th></tr></thead>
+                        <tbody><tr><td>3 years</td><td class="text-end">₹4,50,000</td><td class="text-end">₹5,43,846</td><td class="text-end">₹93,846</td><td class="text-end">₹17,885</td></tr><tr><td>5 years</td><td class="text-end">₹7,50,000</td><td class="text-end">₹10,31,080</td><td class="text-end">₹2,81,080</td><td class="text-end">₹5,05,119</td></tr><tr><td>10 years</td><td class="text-end">₹15,00,000</td><td class="text-end">₹29,04,238</td><td class="text-end">₹14,04,238</td><td class="text-end">₹23,78,277</td></tr><tr><td>15 years</td><td class="text-end">₹22,50,000</td><td class="text-end">₹63,07,200</td><td class="text-end">₹40,57,200</td><td class="text-end">₹57,81,239</td></tr></tbody></table></div>
+                    <p class="small text-muted">Assumed 12% a year; real returns will differ and can be negative.</p>
+                    <h2>ELSS compared with PPF, NSC and tax-saver FD</h2>
+                    <div class="table-responsive"><table class="table table-sm ng-table">
+                        <thead><tr><th scope="col">80C option</th><th scope="col">Lock-in</th><th scope="col">Risk</th></tr></thead>
+                        <tbody><tr><th scope="row">ELSS</th><td>3 years (each SIP instalment separately)</td><td>Market-linked: value can rise or fall</td></tr><tr><th scope="row"><a href="ppf-calculator">PPF</a></th><td>15 years; partial withdrawal from the 7th financial year</td><td>Government-backed; rate set every quarter</td></tr><tr><th scope="row"><a href="national-savings-certificate-nsc-calculator">NSC</a></th><td>5 years</td><td>Government-backed; rate fixed when you buy</td></tr><tr><th scope="row"><a href="fixed-deposit-fd-calculator">Tax-saver FD</a></th><td>5 years; cannot be closed early</td><td>Bank deposit; DICGC insures up to ₹5 lakh per bank</td></tr></tbody></table></div>
+                    <p>ELSS has the shortest lock-in of the 80C options but the value is not protected. PPF, NSC and tax-saver FDs pay a
+                        known rate and lock your money for longer.</p>
+                    <h2>When ELSS may suit you</h2>
+                    <ul>
+                        <li>You file under the old regime and still have 80C room after EPF, insurance and loan principal (the <a href="80c-tax-saving-calculator">80C planner</a>
+                            shows what is left).</li>
+                        <li>You will not need the money for at least 3 years, and ideally longer: equity needs time to ride out falls.</li>
+                        <li>You are comfortable seeing the value go down for a while.</li>
+                    </ul>
+                    <p>It may not suit you if you need the money soon, if you are in the new regime and want a tax benefit, or if your
+                        80C limit is already full. This page does not recommend any fund.</p>
+                    <h2>Related calculators</h2>
+                    <p><a href="80c-tax-saving-calculator">80C tax-saving planner</a> · <a href="old-vs-new-tax-regime-calculator">Old vs new regime</a> · <a href="systematic-investment-plan-sip-return-calculator">SIP calculator</a> · <a href="lumpsum-calculator-online">Lump sum calculator</a> · <a href="capital-gain-tax-calculator">Capital gains tax</a> · <a href="ppf-calculator">PPF calculator</a> · <a href="health-insurance-80d-calculator">Health insurance 80D</a> · <a href="income-tax-calculator">Income tax calculator</a></p>
+
+                    <h2 id="faq">Frequently asked questions</h2>
+                    <h3>What is the lock-in period of ELSS?</h3>
+                    <p>Three years from the date you buy the units. With a SIP, each instalment is locked for three years from its own date, so the units unlock month by month.</p>
+                    <h3>Can I claim ELSS under the new tax regime?</h3>
+                    <p>No. The 80C deduction, including ELSS, is available only in the old regime. In the new regime ELSS is simply an equity fund with a lock-in.</p>
+                    <h3>How much tax can I save with ELSS?</h3>
+                    <p>ELSS shares the ₹1,50,000 80C limit with EPF, PPF, insurance and the rest. A full ₹1,50,000 deduction saves ₹7,800 at 5%, ₹31,200 at 20% and ₹46,800 at 30%, with 4% cess.</p>
+                    <h3>Are ELSS returns guaranteed?</h3>
+                    <p>No. ELSS invests in shares, so returns are market-linked and the value can fall below what you invested. The return in the calculator is only an assumption.</p>
+                    <h3>How is ELSS taxed when I redeem?</h3>
+                    <p>Redemptions after the lock-in are long-term capital gains: 12.5% on gains above ₹1.25 lakh in a financial year (all equity gains together), plus 4% cess, for sales from 23 July 2024.</p>
+                    <h3>Should I start a SIP or invest a lump sum before 31 March?</h3>
+                    <p>Only what you invest by 31 March counts for that year. A SIP started in January adds just three instalments; a lump sum by 31 March can use more of the limit. Neither is sure to earn more.</p>
+                    <h3>What happens when the lock-in ends?</h3>
+                    <p>Nothing is paid out automatically. The units stay invested and you can redeem them, fully or partly, whenever you choose.</p>
+                    <p class="small text-muted mt-5">Disclaimer: Results are estimates for planning. Tax and scheme rules change; confirm with official sources or a qualified advisor before acting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="internal-links py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card border-0 bg-light my-2">
+                        <div class="card-body">
+                            <h2 class="fs-6 ps-3 mt-2">Popular salary &amp; tax calculators</h2>
+                            <hr class="mx-3 w-25" />
+                            <ul class="nav">
+                                <li class="nav-item"><a class="nav-link" href="income-tax-calculator">Income Tax Calculator 2026-27</a></li>
+                                <li class="nav-item"><a class="nav-link" href="salary-calculator">In-Hand Salary Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="epf-calculator">EPF Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="hra-calculator">HRA Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="gratuity-calculator">Gratuity Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="gst-calculator">GST Calculator (GST 2.0)</a></li>
+                                <li class="nav-item"><a class="nav-link" href="step-up-sip-calculator">Step-Up SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="elss-calculator">ELSS Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="goal-sip-calculator">Goal SIP Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="cagr-calculator">CAGR Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="home-loan-emi-calculator">Home Loan EMI Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="retirement-calculator">Retirement Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="xirr-calculator">XIRR Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="post-office-rd-calculator">Post Office RD Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="80c-tax-saving-calculator">80C Tax-Saving Planner</a></li>
+                                <li class="nav-item"><a class="nav-link" href="health-insurance-80d-calculator">Section 80D Health Insurance Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="old-vs-new-tax-regime-calculator">Old vs New Regime Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="rent-receipt-generator">Rent Receipt Generator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="advance-tax-calculator">Advance Tax Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="nps-vs-ppf-vs-epf-calculator">NPS vs PPF vs EPF Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="leave-encashment-calculator">Leave Encashment Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="da-calculator">DA Calculator (63%)</a></li>
+                                <li class="nav-item"><a class="nav-link" href="personal-loan-emi-calculator">Personal Loan EMI Calculator</a></li>
+                                <li class="nav-item"><a class="nav-link" href="car-loan-emi-calculator">Car Loan EMI Calculator</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="card lead fs-6 my-4">
+                        <div class="card-body">
+                            <h2 class="fs-6 ps-3 mt-3">Few more Tax Calculators</h2>
+                            <hr class="mx-3 w-50" />
+                            <ul class="nav flex-column">
+                                <li class="nav-item">
+                                    <a class="nav-link" href="capital-gain-tax-calculator">Capital Gain Tax
+                                        Calculator</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="income-tax-calculator">Income Tax Calculator</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="gst-calculator">GST Calculator</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="service-tax-calculator">Service Tax Calculator</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="tds-calculator">TDS Calculator</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="vat-calculator">VAT Calculator</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="card bg-light lead fs-6 my-2">
+                        <div class="card-body">
+                            <h2 class="fs-6 ps-3 mt-3">Our Finance Calculators</h2>
+                            <hr class="mx-3 w-50" />
+                            <ul class="nav flex-column">
+                                <li class="nav-item">
+                                    <a class="nav-link" href="emi-calculator-online">EMI Calculator Online</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="systematic-investment-plan-sip-return-calculator">SIP
+                                        Return Calculator</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="swp-calculator-online">SWP Calculator Online</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="inflation-calculator-india">Inflation Calculator India</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="lumpsum-calculator-online">Lumpsum Calculator Online</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="simple-interest-calculator">Simple Interest Calculator</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="compound-interest-calculator">Compound Interest
+                                        Calculator</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12">
+                    <div class="card lead fs-6 my-4">
+                        <div class="card-body">
+                            <h2 class="fs-6 ps-3 mt-3">Some Savings Calculators</h2>
+                            <hr class="mx-3 w-50" />
+                            <ul class="nav flex-column">
+                                <li class="nav-item">
+                                    <a class="nav-link" href="senior-citizens-savings-scheme-scss-calculator">SCSS
+                                        Calculator</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="mahila-samman-savings-certificate-mssc-calculator">MSSC
+                                        Calculator</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="post-office-monthly-income-scheme-mis-calculator">MIS
+                                        Calculator</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="post-office-time-deposit-td-calculator">TD Calculator</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="fixed-deposit-fd-calculator">FD Calculator</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="rd-calculator">RD Calculator</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="bg-dark">
+        <div class="container-fluid bg-duo">
+            <div class="row">
+                <div class="col-12">
+                    <ul class="nav justify-content-center my-3">
+                        <li class="nav-item">
+                            <a class="nav-link fs-3 p-2 text-white bg-dark rounded border mx-1"
+                                href="https://www.facebook.com/Nivesguru-118950734466440/" target="_blank">
+                                <svg xmlns="https://www.w3.org/2000/svg" width="32" height="32" fill="currentColor"
+                                    class="bi bi-facebook" viewBox="0 0 16 16">
+                                    <path
+                                        d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z" />
+                                </svg>
+                                <small class="mt-1">Facebook</small>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fs-3 px-2 text-white bg-dark rounded border mx-1"
+                                href="https://instagram.com/niveshguru_official?igshid=ZDdkNTZiNTM=" target="_blank">
+                                <svg xmlns="https://www.w3.org/2000/svg" width="32" height="32" fill="currentColor"
+                                    class="bi bi-instagram" viewBox="0 0 16 16">
+                                    <path
+                                        d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z" />
+                                </svg>
+                                <small class="mt-1">Instagram</small>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fs-3 px-2 text-white bg-dark rounded border mx-1"
+                                href="https://www.youtube.com/@nivesguru-india" target="_blank">
+                                <svg xmlns="https://www.w3.org/2000/svg" width="32" height="32" fill="currentColor"
+                                    class="bi bi-youtube" viewBox="0 0 16 16">
+                                    <path
+                                        d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.007 2.007 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.007 2.007 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31.4 31.4 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.007 2.007 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A99.788 99.788 0 0 1 7.858 2h.193zM6.4 5.209v4.818l4.157-2.408L6.4 5.209z" />
+                                </svg>
+                                <small class="mt-1">YouTube</small>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fs-3 px-2 text-white bg-dark rounded border mx-1"
+                                href="https://twitter.com/Nivesguru" target="_blank">
+                                <svg xmlns="https://www.w3.org/2000/svg" width="32" height="32" fill="currentColor"
+                                    class="bi bi-twitter" viewBox="0 0 16 16">
+                                    <path
+                                        d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z" />
+                                </svg>
+                                <small class="mt-1">Twitter</small>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link fs-3 px-2 text-white bg-dark rounded border mx-1"
+                                href="https://www.linkedin.com/company/nivesguru/" target="_blank">
+                                <svg xmlns="https://www.w3.org/2000/svg" width="32" height="32" fill="currentColor"
+                                    class="bi bi-linkedin" viewBox="0 0 16 16">
+                                    <path
+                                        d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z" />
+                                </svg>
+                                <small class="mt-1">Linkedin</small>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 col-12">
+                    <ul class="nav flex-column text-center mt-4">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="./">Homepage</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="about-us">About us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="contact-us">Contact us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="faq-page">FAQ page</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="privacy-policy">Privacy policy</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="terms-and-conditions">Terms & condition</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12">
+                    <ul class="nav flex-column text-center mt-4">
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="fixed-deposit-fd-calculator">FD Calculator</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="sb-calculator">SB Calculator</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="rd-calculator">RD Calculator</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="sukanya-samriddhi-yojana-ssy-calculator">SSY
+                                Calculator</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="ppf-calculator">PPF
+                                Calculator</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="national-pension-system-nps-calculator">NPS
+                                Calculator</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12">
+                    <ul class="nav flex-column text-center mt-4">
+
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="apy-calculator">APY Calculator</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white"
+                                href="pradhan-mantri-jeevan-jyoti-bima-yojana-pmjjby-calculator">PMJJBY Calculator</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white"
+                                href="pradhan-mantri-suraksha-bima-yojana-pmsby-calculator">PMSBY Calculator</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="kvp-calculator">KVP Calculator</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="national-savings-certificate-nsc-calculator">NSC
+                                Calculator</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="sgb-calculator">SGB Calculator</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12 mt-3">
+                    <img src="maskable_icon_x192.png" width="130" height="130"
+                        class="rounded-circle mx-auto mt-3 d-block" loading="lazy"
+                        alt="Investment make easy with Nivesguru" title="Investment make easy with Nivesguru">
+                    <p class="h5 text-white text-center mt-3">Investment make<br>easy with Nivesguru</p>
+                    <p class="text-center text-white"><a class="text-white" href="sitemap">HTML Sitemap</a> | <a
+                            class="text-white" href="sitemap.xml">XML Sitemap</a></p>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-light text-center">
+                    <p class="ng-disclaimer small mx-auto mb-3" style="max-width:60rem">Nivesguru's calculators and articles are for education only and are not investment, tax or legal advice. Results are estimates: check current rates and rules, or ask a SEBI-registered adviser, before you decide.</p>
+                    <p>🇮🇳 Nivesguru &copy; <span class="ng-year">2027</span> | A product of <a class="text-warning" href="https://anupammondal.in/" target="_blank" rel="noopener" title="Anupam Mondal: apps, plugins and SaaS products">anupammondal.in</a>
+                        <br>
+                        Designed & Developed by : Team
+                        <a class="text-warning" href="https://anupammondal.in" target="_blank">Anupam Mondal</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
+    <script src="/app.js"></script>
+    <script src="/assets/js/theme.js?v=5" defer></script>
+</body>
+</html>

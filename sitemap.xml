@@ -1093,6 +1093,21 @@
   <priority>0.60</priority>
 </url>
 <url>
+  <loc>https://nivesguru.in/elss-calculator</loc>
+  <lastmod>2027-01-01T10:00:00+05:30</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://nivesguru.in/hi/elss-calculator</loc>
+  <lastmod>2027-01-01T10:00:00+05:30</lastmod>
+  <priority>0.70</priority>
+</url>
+<url>
+  <loc>https://nivesguru.in/bn/elss-calculator</loc>
+  <lastmod>2027-01-01T10:00:00+05:30</lastmod>
+  <priority>0.70</priority>
+</url>
+<url>
   <loc>https://nivesguru.in/wishes</loc>
   <lastmod>2026-12-25T12:00:00+05:30</lastmod>
   <priority>0.80</priority>

@@ -25,7 +25,7 @@ HUBS = [
      ('Income tax, regime choice, advance tax, HRA, 80C, rent receipts, TDS, capital gains and GST for FY 2026-27.',
       'FY 2026-27 के लिए इनकम टैक्स, व्यवस्था का चुनाव, एडवांस टैक्स, HRA, 80C, किराया रसीद, TDS, कैपिटल गेन और GST।',
       'FY 2026-27-এর জন্য আয়কর, ব্যবস্থা বাছাই, অগ্রিম কর, HRA, 80C, ভাড়ার রসিদ, TDS, মূলধনী লাভ আর GST।'),
-     ['income-tax-calculator', 'old-vs-new-tax-regime-calculator', 'advance-tax-calculator', 'hra-calculator', '80c-tax-saving-calculator', 'health-insurance-80d-calculator',
+     ['income-tax-calculator', 'old-vs-new-tax-regime-calculator', 'advance-tax-calculator', 'hra-calculator', '80c-tax-saving-calculator', 'health-insurance-80d-calculator', 'elss-calculator',
       'rent-receipt-generator', 'tds-calculator', 'capital-gain-tax-calculator', 'gst-calculator', 'salary-calculator']),
     ('loan-emi-calculators', ('Loan & EMI Calculators', 'लोन और EMI कैलकुलेटर', 'ঋণ আর EMI ক্যালকুলেটর'),
      ('EMI, total interest and prepayment savings for home, car and personal loans.',
@@ -59,7 +59,7 @@ HUBS = [
      ('SIP, step-up SIP, goal-based SIP, lump sum, SWP, CAGR, XIRR and inflation.',
       'SIP, स्टेप-अप SIP, लक्ष्य के लिए SIP, एकमुश्त निवेश, SWP, CAGR, XIRR और महँगाई।',
       'SIP, স্টেপ-আপ SIP, লক্ষ্যভিত্তিক SIP, এককালীন বিনিয়োগ, SWP, CAGR, XIRR আর মুদ্রাস্ফীতি।'),
-     ['systematic-investment-plan-sip-return-calculator', 'step-up-sip-calculator', 'goal-sip-calculator', 'lumpsum-calculator-online', 'swp-calculator-online',
+     ['systematic-investment-plan-sip-return-calculator', 'step-up-sip-calculator', 'elss-calculator', 'goal-sip-calculator', 'lumpsum-calculator-online', 'swp-calculator-online',
       'cagr-calculator', 'xirr-calculator', 'inflation-calculator-india', 'sovereign-gold-bond-calculator']),
 ]
 
@@ -70,7 +70,8 @@ NAMES = {('en', 'post-office-monthly-income-scheme-mis-calculator'): 'Post Offic
          ('en', 'systematic-investment-plan-sip-return-calculator'): 'SIP Calculator',
          ('en', 'sovereign-gold-bond-calculator'): 'Sovereign Gold Bond (SGB) Calculator',
          ('en', 'post-office-time-deposit-td-calculator'): 'Post Office Time Deposit Calculator',
-         ('en', 'tds-calculator'): 'TDS Calculator'}
+         ('en', 'tds-calculator'): 'TDS Calculator',
+         ('en', 'elss-calculator'): 'ELSS Calculator', ('hi', 'elss-calculator'): 'ELSS कैलकुलेटर', ('bn', 'elss-calculator'): 'ELSS ক্যালকুলেটর'}
 
 
 def menu_names(lang):

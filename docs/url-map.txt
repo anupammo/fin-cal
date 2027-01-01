@@ -475,3 +475,6 @@
 /health-insurance-80d-calculator
 /hi/health-insurance-80d-calculator
 /bn/health-insurance-80d-calculator
+/elss-calculator
+/hi/elss-calculator
+/bn/elss-calculator
